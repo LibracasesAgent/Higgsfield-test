@@ -1092,7 +1092,8 @@ def expand(out, hooks=4, seed=1, only=None, budget=None, quiet=False):
         need_src = need | {dupes_all[f] for f in need if f in dupes_all}
         tts_all = [t for t in tts_all if t["file"] in need_src]
         dupes_all = {d: s_ for d, s_ in dupes_all.items() if d in need}
-    est = round(CREDITS_PER_LINE * len(tts_all), 1)
+    import make_batch as _mb
+    est = round(CREDITS_PER_LINE * _mb.tts_engine()["credit_factor"] * len(tts_all), 1)
     limit = budget if budget is not None else p.get("budget") or float(
         (json.load(open(os.path.join(HERE, "config.json"))).get("budget") or {}).get("max_credits_per_batch") or 100)
     if est > limit:
@@ -1135,7 +1136,8 @@ def expand(out, hooks=4, seed=1, only=None, budget=None, quiet=False):
                 if os.path.exists(os.path.join(out, x)):
                     os.remove(os.path.join(out, x))
     dump({**said_before, **now}, sp)
-    dump(tts_all, os.path.join(out, "tts_needed.json"))
+    import make_batch as _mb
+    dump(_mb.with_engine(tts_all), os.path.join(out, "tts_needed.json"))
     p.update(videos=entries, projects=projects, hooks=n, hooks_seed=seed, tts_lines=len(tts_all), tts_dupes=dupes_all,
              est_credits=est, warnings=list(dict.fromkeys((p.get("warnings") or []) + warnings)))
     dump(p, os.path.join(out, "plan.json"))

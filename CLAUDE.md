@@ -64,7 +64,8 @@ The repo's default branch is `claude/loving-meitner-4amjii`. Read `docs/PLAYBOOK
    **Never ask a model for "pores / fine lines / unretouched / no smoothing"** (owner 2026-10-21: that wording gave etched wrinkles and orange shiny
    skin, "totally fake"): the prompts in `presenter.py` ask for soft, even, natural phone-photo skin; a new host is made the same way.
    The usual AI statics rules stay (the statics have no faces).
-2. **The only Higgsfield calls:** `generate_audio_batch` (text2speech_v2) for the lines in `tts_needed.json`;
+2. **The only Higgsfield calls:** `generate_audio_batch` for the lines in `tts_needed.json`, with the model and params each item carries
+   (`pipeline/data/voice.json` "engine": the brand voice on **Seed Audio 1.0** `seed_audio`, speech_rate 15, since owner 2026-12-07: "more realistic"; ~2x the credits of text2speech_v2);
    for the AI assets `media_upload` + `media_confirm`, `generate_image_batch`, `generate_video_batch`; and `jobs_wait`,
    `balance`, `transactions`; for a NEW presenter (not a batch): `generate_image_batch` with `soul_2`, `show_characters`
    (train a Soul ID) and `show_reference_elements`. One ugc project (one voice take per chapter + 4 hook lines) costs about 4-5 credits, a full
@@ -418,9 +419,9 @@ python3 pipeline/make_batch.py plan <flags> --ideas $OUT/ideas.json --request "<
    The batch number is claimed in Drive (`pipeline/batch_lock.py`), so runs started at the same time never share one; the warnings
    `batch number: another run took ...` and `another batch of <product> is being made right now` go into the reply (two batches of
    one bag made at once can share a hook or a static).
-2. **Voiceovers:** for every item in `$OUT/tts_needed.json` call `generate_audio_batch` (model
-   `text2speech_v2`, variant `elevenlabs`, `use_unlim: false`, `voice_type` + `voice_id` from the item,
-   prompt = item `text`; max 12 per call; resubmit any that fail with 429), `jobs_wait`, then download each
+2. **Voiceovers:** for every item in `$OUT/tts_needed.json` call `generate_audio_batch` (model = the item's `model` with
+   its `params` spread in (today `seed_audio`, `format` mp3, `sample_rate` 44100, `speech_rate` 15), `use_unlim: false`, `voice_type` +
+   `voice_id` from the item, prompt = item `text`; max 12 per call; resubmit any that fail with 429), `jobs_wait`, then download each
    result url to `$OUT/<item file>` (`curl -sSL -o`). Identical lines are listed once; render copies them.
    Winner projects need none (only fill projects are listed). A ugc project's lines are one take per chapter
    (`V01_c1.mp3` ... the 4 hook versions share them) + one short line per hook (`P01H2_hook.mp3` ...): read the take as

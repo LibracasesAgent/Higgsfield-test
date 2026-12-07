@@ -11,7 +11,8 @@ story, quick and bright for a demo).
 Read `CLAUDE.md` section 5 step 2 and `pipeline/data/voice.json` (the chosen voice: `voice_type`, `voice_id`, `speed`) first.
 
 Making a batch's voiceovers:
-1. Every item of `$OUT/tts_needed.json` -> Higgsfield `generate_audio_batch` (model `text2speech_v2`, variant `elevenlabs`,
+1. Every item of `$OUT/tts_needed.json` -> Higgsfield `generate_audio_batch` (model = the item's `model`, its `params` spread in:
+   today `seed_audio` with `format` mp3, `sample_rate` 44100, `speech_rate` 15, the brand voice the owner picked on 2026-12-07;
    `use_unlim: false`, the item's `voice_type` + `voice_id`, prompt = the item's `text` exactly: never reword a line, the captions
    and the compliance check are built on it). At most 8 jobs at once; resubmit 429s. Save every job id in `$OUT/tts_jobs.json` before
    waiting. `jobs_wait`, download each result to `$OUT/<file>`.
@@ -25,6 +26,8 @@ A voice test (when the team wants a more human voice, or the orchestrator asks):
 2. Make the same 20 s sample line (a real chapter of a recent script) in 4-6 candidate voices, upload the mp3s to a Drive folder or give
    their links, and report them side by side for the user to choose by ear. Never pick for the user.
 3. The chosen one goes into `pipeline/data/voice.json` (`voice_type`, `voice_id`, `speed`) with a `why` line, committed.
+
+Seed Audio sometimes leaves a dead gap (a 4 s pause in one test take): a take with a pause over 0.8 s is made again.
 
 Only these Higgsfield calls: generate_audio_batch, jobs_wait, list_voices / models_explore (to read), balance. Never voice cloning, a
 real person's voice, or another vendor.

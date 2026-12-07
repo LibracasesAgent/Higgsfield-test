@@ -1,0 +1,15 @@
+{
+ "voice_type": "element",
+ "voice_id": "241459b6-b4e8-4a2a-9868-da8bcdcd0558",
+ "speed": 1.0,
+ "engine": {
+  "model": "seed_audio",
+  "params": {
+   "format": "mp3",
+   "sample_rate": 44100,
+   "speech_rate": 15
+  },
+  "credit_factor": 2.0
+ },
+ "why": "owner 2026-12-07 after the voice test (6 female presets x ElevenLabs and Seed Audio): the current brand voice on Seed Audio 1.0 is the most realistic; speech_rate 15 reads a real chapter at ~203 wpm with no time-stretch (speed 1.0); Seed costs ~2x ElevenLabs per line"
+}

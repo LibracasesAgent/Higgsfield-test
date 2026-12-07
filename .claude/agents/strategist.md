@@ -30,6 +30,20 @@ Then think like a senior DTC creative strategist:
 - Statics: each one a full story (the moment in the picture, one story line, the offer as a hero element), in a new design every
   batch; the proven ideas (pick your color, the set's value, one problem and its fix) come back only as NEW designs. Never a video frame.
 
+**Write like a person, not like an AI script** (owner 2026-12-07: "the story is not believable ... it's like some AI generated
+script has been made into a video"). Before writing, read 3-4 of the real creators' winning transcripts (`pipeline/data/transcripts/
+*_words.json`: C9_V2, raw94_H4, raw123_H4, pack113H1 ...) aloud in your head: that rhythm is the target.
+- ONE continuous story told in order, the way you'd tell a friend in a voice note: one person, one situation, one thing that goes
+  wrong or could, what happens, how it ends. Every sentence follows from the one before (so, and then, which is why, the thing is);
+  you could not shuffle the chapters. A chapter is the next moment of the story, never a new bullet point.
+- Concrete, true details carry it: where she is, what her hands are holding, what she's late for. No slogans, no stacked fragments
+  ("One snap. Shut. Done."), no listicle beats, no feature names said like a spec sheet.
+- No AI tics: no self-answered questions ("Where are your keys right now? Yeah..."), no "Okay, quick question", "Here's the thing",
+  "Let's be real", "Honestly?", "Trust me" (the rulebook warns on them). A question is fine only when a real person would ask it.
+- The real winners speak in the first person; we may not invent a customer, so the story is told either to "you" (you are in the
+  moment) or by a narrator about "her" as a scenario (your sister, a woman on her commute), never as a testimonial.
+- Read the whole script out loud before handing it over: if any line sounds like an ad wrote it, rewrite it.
+
 Hard rules (the check refuses them): no dates or day-bound premises (no "ends 30 Nov", "order by", "tomorrow", "the night before
 Christmas Eve"); US English (Mom, color, favorite, organized, cozy); never a static or hook an earlier batch ran; only the packet's
 facts; no first person, invented customers, health claims, fake urgency or stock claims; the product's own % only.

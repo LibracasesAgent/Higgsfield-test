@@ -272,6 +272,18 @@ Julian launched B054, B055, B056, B058 and B049r3 in the AI Agent Test campaign;
   is refused in sheets from 2026-12-07 and a `story` static needs its own `scene` (made in Higgsfield). Every static is a designed, full
   story: picture of the moment + one story line + the offer.
 
+
+### 4t. The voice and the script (owner 2026-12-07, after the voice test)
+
+- **Voice:** the brand voice (`element 241459b6...`, "Libra persona 3") on **Seed Audio 1.0** (`seed_audio`), speech_rate 15 (~203 wpm on
+  a real chapter, no time-stretch: render speed 1.0). Tested against 6 female presets on ElevenLabs and on Seed Audio: "current one is
+  really good ... Seed Audio, it's more realistic". `pipeline/data/voice.json` "engine"; every tts_needed item carries `model` + `params`;
+  ~2x the credits of ElevenLabs. A Seed take with a dead pause (one test take had 4 s) is made again.
+- **The script must be believable:** "Where are your keys right now? Yeah..." read as "some AI generated script made into a video".
+  One continuous story told like a voice note to a friend, every sentence following from the last, concrete true details, no
+  self-answered questions or filler openers (rulebook `ai_script_tics`, soft), modelled on the real creators' winning transcripts
+  (`pipeline/data/transcripts/`). The strategist agent (`.claude/agents/strategist.md`) reads them before writing.
+
 ## 6. Quality checklist (each item was a real bug once)
 
 | Check | Bug we had | Fix in place |

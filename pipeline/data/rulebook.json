@@ -343,6 +343,13 @@
         "level": "hard",
         "where": "all",
         "why": "Julian 2026-12-07: US English please (Mom, not Mum; color, favorite, organized, cozy): most of our spend is in the US (weekly review 2026-12-07)"
+      },
+      {
+        "id": "ai_script_tics",
+        "rx": "\\b(?:okay,? (?:so,? )?quick question|quick question|here['’]s the thing|let['’]s be real|real talk|trust me|plot twist|spoiler alert|game over|no, really)\\b|(?:^|[.?!] )yeah\\.\\.\\.|\\bhonestly\\?",
+        "level": "soft",
+        "where": "all",
+        "why": "owner 2026-12-07 on the voice-test script: 'Where are your keys right now? Yeah...' reads like an AI script made into a video, not a believable continuous story: no self-answered questions, no filler openers (weekly review 2026-12-07)"
       }
     ]
   },
@@ -687,6 +694,11 @@
       "date": "2026-12-07",
       "who": "weekly review",
       "change": "ban (hard, all): us_english: Julian 2026-12-07: US English please (Mom, not Mum; color, favorite, organized, cozy): most of our spend is in the US"
+    },
+    {
+      "date": "2026-12-07",
+      "who": "weekly review",
+      "change": "ban (soft, all): ai_script_tics: owner 2026-12-07 on the voice-test script: 'Where are your keys right now? Yeah...' reads like an AI script made into a video, not a believable continuous story: no self-answered questions, no filler openers"
     }
   ]
 }

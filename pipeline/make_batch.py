@@ -924,6 +924,25 @@ def voice_cfg():
     return voice, speed
 
 
+def tts_engine():
+    """The voiceover engine (pipeline/data/voice.json "engine": {"model", "params", "credit_factor"}): every item of tts_needed.json
+    carries it, so whoever voices the batch calls that model with those settings. Default: text2speech_v2 / elevenlabs (owner
+    2026-12-07 picked seed_audio for the brand voice: 'more realistic')."""
+    try:
+        e = (json.load(open(VOICE_FILE)) or {}).get("engine") or {}
+    except (OSError, ValueError, AttributeError):
+        e = {}
+    model = e.get("model") or "text2speech_v2"
+    params = dict(e.get("params") or ({"variant": "elevenlabs"} if model == "text2speech_v2" else {}))
+    return dict(model=model, params=params, credit_factor=float(e.get("credit_factor") or 1.0))
+
+
+def with_engine(items):
+    """tts items + the engine's model and params (never over an item's own)."""
+    e = tts_engine()
+    return [dict({"model": e["model"], "params": e["params"]}, **t) for t in items]
+
+
 def est_ugc(spec, texts):
     """Length of a ugc board before any voiceover exists: each take's words / (UGC_WPS x voice_speed) + the silence kept at
     its ends + the pad after it (the hook's UGC_HOOK_PAD, the last take's UGC_END_PAD, else the board's pad)."""
@@ -3276,7 +3295,7 @@ def plan(a):
         warnings.append(f"story format asked for 1.5-2 min, but {', '.join(vname(v) + ' ~' + str(round(v['est_seconds'])) + ' s' for v in story_short)}: "
                         f"all of {pr['name']}'s real material (features, customer clips, reviews, colours) is used. Tell the "
                         "client; for longer, add narrated story lines with --lines or pick a product with more footage")
-    est = round(0.35 * len(tts_u), 1)
+    est = round(0.35 * tts_engine()["credit_factor"] * len(tts_u), 1)
     limit = a.budget if a.budget is not None else MAX_CREDITS
     pct, gift = deal_of(pr["offer"])
     warnings[:] = list(dict.fromkeys(warnings))
@@ -3311,7 +3330,7 @@ def plan(a):
     #                                                                          copy an earlier apply saved of the plan before it)
     for name, spec in specs.items():
         json.dump(spec, open(os.path.join(out, name + ".json"), "w"), indent=1)
-    json.dump(tts_u, open(os.path.join(out, "tts_needed.json"), "w"), indent=1)
+    json.dump(with_engine(tts_u), open(os.path.join(out, "tts_needed.json"), "w"), indent=1)
     brief = sel["brief"] if sel else None
     p = dict(prefix=prefix, rev=rev, batch_id=lb, created=datetime.date.today().isoformat(), request=a.request or "", product=pr["name"],
              product_key=pk, product_source=pr["source"], theme=theme_key, theme_name=tname, offer=summary["offer"],
