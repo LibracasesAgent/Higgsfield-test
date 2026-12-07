@@ -217,12 +217,12 @@ THEMES = {
                "[It arrives with {gift_sp}. ]Tap the link below."],
         sub="{P} off[ + {gift_sp} in the box].", cta="Shop the gift", lead="It makes a gift that gets used every day."),
     "mothers day": dict(
-        label="FOR MUM", hooks=["Still trying to figure out what to get your mum?", "Most gifts end up in a drawer. Not this one.",
-                                 "Here's a gift your mum will actually use every day."],
-        hero="For the mum who carries everything.", bold=["FOR", "MUM."], offer_title="{P} OFF", offer_sub="[{card}]",
+        label="FOR MOM", hooks=["Still trying to figure out what to get your mom?", "Most gifts end up in a drawer. Not this one.",
+                                 "Here's a gift your mom will actually use every day."],
+        hero="For the mom who carries everything.", bold=["FOR", "MOM."], offer_title="{P} OFF", offer_sub="[{card}]",
         close=["[It arrives with {gift_sp}, and ]it's {off_sp} right now. Tap the link below.",
                "[It arrives with {gift_sp}. ]Tap the link below."],
-        sub="{P} off[ + {gift_sp}].", cta="Shop for mum", lead="It makes the perfect gift for mum."),
+        sub="{P} off[ + {gift_sp}].", cta="Shop for mom", lead="It makes the perfect gift for mom."),
     "travel": dict(
         label="TRAVEL DAY", hooks=["Travel day is where a bottomless bag really hurts.",
                                    "Heading away soon? Here's the bag to take.", "Packing for a trip? Start with the bag."],
@@ -612,6 +612,7 @@ ACRONYMS = {"RFID", "US", "UK", "USB", "ID", "PU", "XL", "XS"}
 
 
 FRAMES_PER_BATCH = 9    # real footage frames a batch of 20 statics shows (native statics: one caption each)
+STATICS_FROM_FOOTAGE = False   # owner 2026-12-07: a static is never a frame of a video (+ a 50% sticker): every static is designed
 
 
 def static_cycle(clean_mode, hobo, life, classic=False, frames=0):
@@ -714,14 +715,17 @@ def offer_texts(pr, th):
     return dict(badge=o.get("badge") or None, promo_badge=dict(o["badge"], top="SALE") if o.get("badge") else None,
                 gift_tail=f" and a {gift}." if gift else ".",
                 promo_sub=("+ " + re.sub(r"^free\b", "FREE", gift, flags=re.I)) if gift else statics_sub or (f"Now {pct}% off." if pct else ""),
-                colours_sub=f"Every colour comes with a {gift}." if gift else statics_sub or (f"Now {pct}% off." if pct else ""),
-                colours_line=f"Every colour comes with a {gift}." if gift else "Which one is yours?",
+                colours_sub=f"Every color comes with a {gift}." if gift else statics_sub or (f"Now {pct}% off." if pct else ""),
+                colours_line=f"Every color comes with a {gift}." if gift else "Which one is yours?",
                 bold_sub=(T("sub") or statics_sub or (f"Now {pct}% off." if pct else "")) if bi else statics_sub,
                 cta=T("cta") or "Shop now", offer_title=T("offer_title") or ("" if bi else o.get("offer_title") or ""),
                 offer_sub=(camp["card_sub"] if camp and camp.get("card_sub") else (T("offer_sub") or "") if bi else o.get("offer_sub") or ""),
                 offer_word=str(pct) if pct else ("free" if gift else None),
                 close=close,
-                end_title=(camp or {}).get("end_title"), end_offer=(camp or {}).get("end_pill"), campaign=(camp or {}).get("id"),
+                # the end card's offer is the PRODUCT's own % (Julian 2026-12-07: B049r3's Vintage said 'up to 60% off', the
+                # campaign's pill, while the Vintage is 50%); the campaign pill only for a product without a % of its own
+                end_title=(camp or {}).get("end_title"),
+                end_offer=(f"{pct}% OFF" if pct else (camp or {}).get("end_pill")), campaign=(camp or {}).get("id"),
                 hooks=hooks, hero=T("hero") or tpl(d["hero"], v), bold=bold,
                 keywords=([f"{pct}%"] if pct else []) + gift_words + (["hidden", "pocket"] if bi else []) + ["leather"],
                 compare_left=["Keys lost at the bottom", "One big empty space",
@@ -1622,8 +1626,8 @@ def plan(a):
         if not frame_cache:
             got = []
             name_ = INDEX_PRODUCT.get(pk)
-            if need and a.statics and pr["source"] == "built-in" and name_ and not getattr(a, "classic", False) \
-                    and not getattr(a, "no_frames", False):
+            if STATICS_FROM_FOOTAGE and need and a.statics and pr["source"] == "built-in" and name_ \
+                    and not getattr(a, "classic", False) and not getattr(a, "no_frames", False):
                 try:
                     import footage_index
                     want_ = min(FRAMES_PER_BATCH, max(5, round(0.45 * a.statics) + 1))       # (20 statics: 9 frames; 5 statics: 5)
@@ -1847,8 +1851,8 @@ def plan(a):
                         cta=tx["cta"])
         if lay == "colours":
             ph = [dict(src=rel(f), name=n) for n, f in s_colours][:6] or [dict(src=rel(f), name="") for f in s_packs[:4]]
-            return dict(layout="colours", photos=rot(ph, hv), headline=V(ov("Pick your colour.", "colours"), "Which one is yours?",
-                                                                         "Which colour are you?"), sub=tx["colours_sub"], cta=tx["cta"])
+            return dict(layout="colours", photos=rot(ph, hv), headline=V(ov("Pick your color.", "colours"), "Which one is yours?",
+                                                                         "Which color are you?"), sub=tx["colours_sub"], cta=tx["cta"])
         if lay in ("lifestyle", "native"):
             heads = [hero, f"The {pr['short']}."] + ([". ".join(tcase(t) for t in tags[:2]) + "."] if tags else [])
             if ptag.get(photo) and not t and f"{tcase(ptag[photo])}." not in {x.get("caption") or x.get("headline") for x in statics}:
@@ -2241,8 +2245,8 @@ def plan(a):
         # B-roll, where the features start and where the reviews start, so a later pass or another seed differs everywhere
         hooks = tx["hooks"]
         if fmt == "colours":
-            hooks = (["Be honest. Which colour are you?", "Which colour would you pick?"] if theme_key == "default" else
-                     [h + " Which colour are you?" for h in hooks])
+            hooks = (["Be honest. Which color are you?", "Which color would you pick?"] if theme_key == "default" else
+                     [h + " Which color are you?" for h in hooks])
         elif fmt in ("showcase", "story"):   # V09's hook first; the theme's hooks on a later pass
             hooks = [f"Take a closer look at the {pr['short']}."] + hooks
         elif fmt == "offer":                 # the deal first (the product's own offer: never more than it backs)
@@ -2416,7 +2420,7 @@ def plan(a):
             if cnt["colours"] or len(ns) < 2:
                 return
             cnt["colours"] = 1
-            note_block("colours", "Choose your colour: " + ", ".join(ns[:-1]) + ", or " + ns[-1] + ". " + colours_tail,
+            note_block("colours", "Choose your color: " + ", ".join(ns[:-1]) + ", or " + ns[-1] + ". " + colours_tail,
                        tag=f"{len(ns)} COLOURS")
 
         def add_recap():                  # the features' own tags in one sentence, then the product's name
@@ -3453,6 +3457,13 @@ def plan(a):
         pj_ = json.load(open(os.path.join(out, "plan.json")))
         pj_["warnings"] = list(dict.fromkeys(list(pj_.get("warnings") or []) + reps))
         json.dump(pj_, open(os.path.join(out, "plan.json"), "w"), indent=1)
+        s_reps = [r for r in reps if re.match(r"repeat: S\d", r)]
+        if s_reps and not getattr(a, "allow_repeats", False):      # Julian 2026-12-07: never remake a static we already ran
+            print("static repeats (a static an earlier batch of this product already ran; Julian 2026-12-07 'don't remake statics we "
+                  "already ran'): give each a new concept in ideas.json (a new picture, a new story line; a colours / value / offer / "
+                  "stars layout runs once per product: make it an `ad` or `story` static instead)\n  - " + "\n  - ".join(s_reps),
+                  file=sys.stderr)
+            sys.exit(2)
     print(json.dumps(dict(plan=os.path.join(out, "plan.json"), **summary, **({"intake": intake} if intake else {}),
                           tts_needed=os.path.join(out, "tts_needed.json"),
                           **({"presenter": pres_sum} if pres_sum else {}),
@@ -4685,6 +4696,7 @@ def main():
     pl.add_argument("--ai", action="store_true", help="make the AI scene statics / clips (ai_gen.py) even when the product has enough "
                     "real photos and footage (by default AI only fills what the real material cannot)")
     pl.add_argument("--no-frames", action="store_true", help="no statics from real footage frames (footage_index.frame_bank)")
+    pl.add_argument("--allow-repeats", action="store_true", help="let statics an earlier batch already ran through (only when the request asks to rerun one)")
     pl.add_argument("--no-ai", action="store_true", help="no AI scene stills / clips (ai_gen.py): real photos and footage only. "
                     "Default: about 40%% of the statics and a few video shots are the real bag placed in new scenes "
                     "(owner 2026-10-20), generated after plan (ai_needed.json) and kept only when they pass the quality gate")

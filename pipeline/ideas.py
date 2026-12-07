@@ -167,7 +167,8 @@ STORY_MAX_FEATURES = 3                               # features one video may ta
 PROOF_TAGS = {"zip", "zip_hand", "side_zip", "snap", "lock", "pocket", "packing", "strap", "tie", "inside"}   # a movement the shot proves
 PEOPLE_TAGS = {"worn", "walking"}                    # the bag on a person
 STILL_TAGS = {"hero", "placed", "colours"}           # the bag just sitting there: never a hook's opening picture
-NO_OFFER_HOOK_FROM = "2026-11-24"   # sheets from this day: no hook opens on the offer or asks to buy (owner 2026-11-24)
+NO_OFFER_HOOK_FROM = "2026-11-24"
+DESIGNED_STATICS_FROM = "2026-12-07"   # sheets from this day: no video-frame statics (native, a story without its own scene)   # sheets from this day: no hook opens on the offer or asks to buy (owner 2026-11-24)
 CTA_WORDS = re.compile(r"\btap\b|\blink\b|\bshop now\b|\bbuy now\b|\border (?:now|today|yours)\b|\bget yours\b|\bclaim\b", re.I)
 PRICE_WORDS = re.compile(r"\d+\s?%|\bpercent\b|\bhalf[- ]price\b|\bsale\b|\bblack friday\b|\bcyber monday\b|\bdiscount\w*|\$\s?\d|"
                          r"\bbundles?\b|\bprices?\b|\bfree (?:gifts?|shipping|pouch|wallet|jewell?e?ry)", re.I)
@@ -323,7 +324,7 @@ def story_problems(p, pid, pr, cov, keys, slib, P, W, date=""):
     return feats[0] if feats else None
 
 
-def closer_problems(p, pid, pr, cov, keys, P, W):
+def closer_problems(p, pid, pr, cov, keys, P, W, date=""):
     """The rules of a closer (format "closer", the 30-day winner 190-H3: 27 s, $19.9k, 2026-11-06): the offer from the first line, how
     to get it, the sale's real end date, the bag shown doing something. It replaces the story rules (a closer IS the offer, so the
     price may be in every chapter and in every hook); it keeps the truth rules (the % said, a real deadline, at most 3 features)."""
@@ -334,7 +335,8 @@ def closer_problems(p, pid, pr, cov, keys, P, W):
     if not any(h.get("type") == "warning" for h in hooks[:4]):
         W.append(f"{pid}: no warning hook: all ten openings of the winners 190 and 198 are warnings ('Once this is gone ...', "
                  f"'Do not buy ... until ...')")
-    if not any(DEADLINE.search(c.get("text") or "") for c in chs):
+    if (date or "9999") < DESIGNED_STATICS_FROM and not any(DEADLINE.search(c.get("text") or "") for c in chs):   # (from 2026-12-07
+        #                                      Julian: no dates at all: a closer's urgency is the offer itself, never a deadline)
         P.append(f"{pid}: a closer says when the sale really ends ('the sale ends on the thirtieth of November'; for a gift, 'order by "
                  f"the fourteenth of December for the best chance before Christmas'): never 'today' or 'tonight' before the last day")
     feats = []
@@ -735,7 +737,7 @@ def check(sheet, pr, n_projects=None, n_statics=None, exclude=None, day=None):
         if p.get("format") not in (None, "closer"):
             P.append(f"{pid}: format {p.get('format')!r} (none = the story video, or \"closer\")")
         if closer:
-            closer_problems(p, pid, pr, cov, keys, P, W)
+            closer_problems(p, pid, pr, cov, keys, P, W, sheet.get("date") or day or "")
         elif story:
             lead = story_problems(p, pid, pr, cov, keys, slib, P, W, sheet.get("date") or "")
             if lead:
@@ -864,6 +866,9 @@ def check(sheet, pr, n_projects=None, n_statics=None, exclude=None, day=None):
     try:                         # the craft rules (docs/RULEBOOK.md, data/rulebook.json): hooks, banned phrases, claim words, counts
         import playbook_check
         p_, w_ = playbook_check.sheet_problems(sheet, pr, ctx=compliance.context(pr), exclude=exclude, log=nl)
+        if (sheet.get("date") or day or "9999") < DESIGNED_STATICS_FROM:      # Julian's 2026-12-07 bans (dates, US English): newer sheets
+            w_ += [x for x in p_ if re.match(r"playbook (?:dates|us_english):", x)]
+            p_ = [x for x in p_ if not re.match(r"playbook (?:dates|us_english):", x)]
         if (sheet.get("date") or day or datetime.date.today().isoformat()) >= PLAYBOOK_FROM:
             P += p_
         else:
@@ -883,6 +888,14 @@ def check(sheet, pr, n_projects=None, n_statics=None, exclude=None, day=None):
         if offer_rule and s.get("layout") == "concept" and not s.get("pill") and \
                 not any(offer_shown(s.get(x_), pct) for x_ in ("kicker", "headline", "sub", "badge")):
             P.append(f"{sid}: no offer on the concept static (Wouter 2026-11-04): \"pill\": true (the {pct}% OFF badge) or the % in its words")
+        if (sheet.get("date") or "") < DESIGNED_STATICS_FROM:
+            pass
+        elif s.get("layout") == "native":     # owner 2026-12-07: no static is a video frame with a 50% sticker on it
+            P.append(f"{sid}: layout 'native' is a frame of a video: statics are designed ads now (layout ad / story with its own "
+                     f"scene / concept / studio)")
+        elif s.get("layout") == "story" and not s.get("scene"):
+            P.append(f"{sid}: a story static needs its own `scene` (the moment of its hook, made in Higgsfield): without one its photo "
+                     f"would be a video frame (owner 2026-12-07)")
         if s.get("layout") not in LAYOUTS:
             P.append(f"{sid}: layout {s.get('layout')!r} (one of {', '.join(LAYOUTS)})")
         elif s.get("layout") in SALE_LAYOUTS and not (camp and camp.get({"gifts": "gifts", "bundle": "bundle_any"}[s["layout"]])):
@@ -1122,7 +1135,7 @@ def packet(pr, theme, n_projects, n_statics, request=""):
           "story line of 3-8 words says WHY, and the picture shows that very moment. Name it in the sheet: `story` (problem_fix, moment, "
           "proof, gift, value, ways: section 5) and, for a feature story, `feature` (one of the product's feature tags). 'Packed train. "
           "Cards on your side.' over a photo from behind on a platform, the bag worn; 'Keys at the bottom again?' / 'Two gold side zips.' "
-          "over a hand at the zip; 'For Mum. Bag + matching wallet.' on a gift tag by the ribbon; '3 bags. 1 set.' over the set lineup. "
+          "over a hand at the zip; 'For Mom. Bag + matching wallet.' on a gift tag by the ribbon; '3 bags. 1 set.' over the set lineup. "
           "Never a line that only names the bag ('The everyday hobo.', 'The hidden-pocket hobo') and never a bare sale word as the only "
           "line. Across the batch at least 3 story types, none on more than 40% of the statics, no feature on more than a third, the "
           "offer or colours layout alone at most once. Only facts of section 1; no invented reaction, no quote that is not a verbatim review.",

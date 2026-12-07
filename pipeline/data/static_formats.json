@@ -19,7 +19,7 @@
    "liked": 2,
    "people": "none",
    "words": 18,
-   "art": "A premium fashion-magazine cover, shot and laid out like a real printed issue: the bag photographed large as the cover star on a seamless studio backdrop in one rich colour, soft directional studio light with a gentle shadow, a tall elegant serif masthead across the top behind the top of the bag, a few short cover lines in a clean sans-serif down the left side, generous margins, the look of glossy paper.",
+   "art": "A premium fashion-magazine cover, shot and laid out like a real printed issue: the bag photographed large as the cover star on a seamless studio backdrop in one rich color, soft directional studio light with a gentle shadow, a tall elegant serif masthead across the top behind the top of the bag, a few short cover lines in a clean sans-serif down the left side, generous margins, the look of glossy paper.",
    "words_hint": "masthead LIBRA + 2-3 cover lines of 3-6 words (one may be the sale)",
    "type": "the masthead in a tall high-contrast serif, the cover lines in a clean condensed sans-serif",
    "example": [
@@ -50,11 +50,11 @@
   {
    "id": "bold_poster",
    "tag": "poster",
-   "name": "Bold one-colour poster",
+   "name": "Bold one-color poster",
    "liked": 4,
    "people": "none",
    "words": 10,
-   "art": "A bold graphic poster: one saturated flat colour fills the frame, the bag photographed as a clean cut-out with a soft natural drop shadow, very large heavy type that fills the width above it, one short story line below in clean readable type, nothing else, confident Swiss-style layout.",
+   "art": "A bold graphic poster: one saturated flat color fills the frame, the bag photographed as a clean cut-out with a soft natural drop shadow, very large heavy type that fills the width above it, one short story line below in clean readable type, nothing else, confident Swiss-style layout.",
    "words_hint": "1-3 huge words (the offer) + one story line",
    "type": "the big words in a heavy bold grotesque sans-serif, the small line in the same family, light weight",
    "example": [
@@ -100,11 +100,11 @@
    "liked": 8,
    "people": "none",
    "words": 10,
-   "art": "A candid photo of a real, lived-in home in soft daylight from a window (a sofa or armchair with a throw, a book, a cup of tea), the bag sitting there with a slightly uneven satin ribbon around its handle and a small brown kraft-paper tag tied to it with string, the tag written by hand in pen with real ink. Natural colours, not glossy, no studio look. One short headline set in a clean serif in a calm empty part of the room.",
-   "words_hint": "the handwritten tag (1-3 words: 'For Mum', 'For you') + a short headline",
+   "art": "A candid photo of a real, lived-in home in soft daylight from a window (a sofa or armchair with a throw, a book, a cup of tea), the bag sitting there with a slightly uneven satin ribbon around its handle and a small brown kraft-paper tag tied to it with string, the tag written by hand in pen with real ink. Natural colors, not glossy, no studio look. One short headline set in a clean serif in a calm empty part of the room.",
+   "words_hint": "the handwritten tag (1-3 words: 'For Mom', 'For you') + a short headline",
    "type": "the tag in natural handwriting in dark ink, the headline in a clean serif",
    "example": [
-    "For Mum",
+    "For Mom",
     "A gift for every day."
    ]
   },
@@ -127,8 +127,8 @@
    "art": "A clean split-screen comparison, the left side 'them', the right side 'us': on the LEFT a plain generic open-top canvas tote (no brand, no logo) slumped on a dull grey backdrop, shot flat and desaturated with a faint greenish cast and a soft, slightly grainy low-quality look, like an old phone photo; on the RIGHT the real bag, closed, on a warm rich tinted backdrop in bright studio light, crisp and colourful; a short label under each side and one headline across the top, every word sharp and readable on both sides.",
    "words_hint": "a headline + one 2-3 word label per side (true facts only: 'Open top' vs 'Zips shut')",
    "type": "the headline in a bold sans-serif, the labels in small caps",
-   "bag": "The other bag is a generic plain tote, never a brand or logo; it is shown dull, grey and low quality (the competition), never torn, dirty or broken: the contrast is the light and colour, not damage.",
-   "why": "Julian 2026-11-05: 'put a tote bag with a grey filter ... low quality ... and on the other side the Hobo Bag shown pretty nice, good colours'"
+   "bag": "The other bag is a generic plain tote, never a brand or logo; it is shown dull, grey and low quality (the competition), never torn, dirty or broken: the contrast is the light and color, not damage.",
+   "why": "Julian 2026-11-05: 'put a tote bag with a grey filter ... low quality ... and on the other side the Hobo Bag shown pretty nice, good colors'"
   },
   {
    "id": "street_poster",
@@ -136,7 +136,7 @@
    "name": "Poster on a city wall",
    "people": "none",
    "words": 8,
-   "art": "A real photo of a city street: a large printed paper poster pasted on a wall or in a bus-shelter frame, slightly weathered edges, daylight with real reflections, pavement and street details around it. The poster shows the bag large on a solid colour with one short headline. Shot at a slight angle like a passer-by took it.",
+   "art": "A real photo of a city street: a large printed paper poster pasted on a wall or in a bus-shelter frame, slightly weathered edges, daylight with real reflections, pavement and street details around it. The poster shows the bag large on a solid color with one short headline. Shot at a slight angle like a passer-by took it.",
    "words_hint": "a 2-5 word headline on the poster + an optional small line",
    "type": "the poster headline in a heavy sans-serif"
   },
@@ -146,7 +146,7 @@
    "name": "Macro detail close-up",
    "people": "none",
    "words": 8,
-   "art": "An extreme close-up macro photograph of one detail of the bag (the gold zip pull, the pebbled leather grain, the stitching where the handle meets the ring), razor-sharp on the detail with a soft fall-off, warm natural light, the colour of the reference exact, a short line of text in the soft out-of-focus area.",
+   "art": "An extreme close-up macro photograph of one detail of the bag (the gold zip pull, the pebbled leather grain, the stitching where the handle meets the ring), razor-sharp on the detail with a soft fall-off, warm natural light, the color of the reference exact, a short line of text in the soft out-of-focus area.",
    "words_hint": "one short line about that detail",
    "type": "a clean small sans-serif or serif",
    "bag": "Only a detail the reference image shows clearly."
@@ -175,10 +175,10 @@
   {
    "id": "colour_block",
    "tag": "colourblock",
-   "name": "Colour-block studio set",
+   "name": "Color-block studio set",
    "people": "none",
    "words": 6,
-   "art": "A playful studio set built from two or three solid colour blocks (a pastel cube, a curved step, a backdrop) that pick up the bag's colour, the bag resting on a block, soft even studio light, crisp clean shadows, one short line in bold sans-serif on the plain backdrop.",
+   "art": "A playful studio set built from two or three solid color blocks (a pastel cube, a curved step, a backdrop) that pick up the bag's color, the bag resting on a block, soft even studio light, crisp clean shadows, one short line in bold sans-serif on the plain backdrop.",
    "words_hint": "1-4 words",
    "type": "a bold rounded sans-serif"
   },
@@ -199,7 +199,7 @@
    "people": "none",
    "words": 10,
    "offer": true,
-   "art": "A bold studio ad: the offer's numerals set enormous, filling most of the frame edge to edge on a seamless saturated colour backdrop, and the bag standing in front of them so it overlaps the numbers and casts a soft shadow on the backdrop, real depth, crisp studio light; one short story line below in clean readable type. The numerals are the loudest thing in the picture after the bag.",
+   "art": "A bold studio ad: the offer's numerals set enormous, filling most of the frame edge to edge on a seamless saturated color backdrop, and the bag standing in front of them so it overlaps the numbers and casts a soft shadow on the backdrop, real depth, crisp studio light; one short story line below in clean readable type. The numerals are the loudest thing in the picture after the bag.",
    "words_hint": "the offer split as huge numerals + one story line ('50%' / 'OFF' / 'Cards stay on your side.')",
    "type": "the numerals in an extra-bold condensed grotesque, the small line in the same family, light weight",
    "example": [
@@ -241,13 +241,13 @@
   {
    "id": "colour_split",
    "tag": "split",
-   "name": "Diagonal colour split",
+   "name": "Diagonal color split",
    "people": "none",
    "words": 12,
    "offer": true,
-   "art": "A graphic ad split diagonally into two fields: one saturated flat colour field carrying the offer in very large bold type, the other a real photo of the bag in a calm setting; the bag crosses the split line slightly so it feels three-dimensional, clean modern layout, strong contrast that stops the scroll.",
+   "art": "A graphic ad split diagonally into two fields: one saturated flat color field carrying the offer in very large bold type, the other a real photo of the bag in a calm setting; the bag crosses the split line slightly so it feels three-dimensional, clean modern layout, strong contrast that stops the scroll.",
    "words_hint": "the offer + one story line ('50% OFF' / 'The pocket that sits flat against you.')",
-   "type": "a heavy bold grotesque sans-serif, white on the colour field",
+   "type": "a heavy bold grotesque sans-serif, white on the color field",
    "example": [
     "50% OFF",
     "The pocket that sits flat against you."
@@ -260,7 +260,7 @@
    "people": "none",
    "words": 10,
    "offer": true,
-   "art": "A real night-time boutique corner: warm neon tubes spelling the offer glow on a dark plaster or brick wall, the bag standing on a stool or plinth below the sign, lit by its own soft white spotlight so its true colour reads clearly (the neon only rims it), a little haze, shot on a phone, real reflections, nothing CGI; the story line is set small in clean white print type on the wall below the sign, not in neon.",
+   "art": "A real night-time boutique corner: warm neon tubes spelling the offer glow on a dark plaster or brick wall, the bag standing on a stool or plinth below the sign, lit by its own soft white spotlight so its true color reads clearly (the neon only rims it), a little haze, shot on a phone, real reflections, nothing CGI; the story line is set small in clean white print type on the wall below the sign, not in neon.",
    "words_hint": "the offer in neon (1-3 words) + one story line in small clean type ('50% OFF' / 'Late train. Zipped shut.')",
    "type": "neon tube lettering, warm pink-red or white glow, perfectly spelled",
    "example": [
@@ -292,11 +292,11 @@
    "words": 10,
    "offer": true,
    "art": "A top-down shot on thick cream or kraft paper: the bag lies flat and closed, and a huge red rubber-stamp impression of the offer sits beside it at a slight angle, real uneven ink texture and paper grain, soft daylight, a couple of small props (a pen, a ribbon) at the edges.",
-   "words_hint": "the stamped offer (1-3 words) + one story line ('HALF PRICE' / 'For Mum, with a matching wallet.')",
+   "words_hint": "the stamped offer (1-3 words) + one story line ('HALF PRICE' / 'For Mom, with a matching wallet.')",
    "type": "a distressed rubber-stamp slab serif in red ink, the small line in a typewriter face",
    "example": [
     "HALF PRICE",
-    "For Mum, with a matching wallet."
+    "For Mom, with a matching wallet."
    ]
   },
   {
@@ -307,11 +307,11 @@
    "words": 11,
    "offer": true,
    "art": "A luxe studio still life: a wide satin ribbon printed with the offer runs across the frame behind the base of the bag and drapes onto the surface in soft folds, the bag standing in front of it, soft directional light with real sheen on the satin, a calm tinted backdrop.",
-   "words_hint": "the offer printed on the ribbon (2-5 words) + one story line ('BLACK FRIDAY · 50% OFF' / 'Gift-ready for Mum.')",
+   "words_hint": "the offer printed on the ribbon (2-5 words) + one story line ('BLACK FRIDAY · 50% OFF' / 'Gift-ready for Mom.')",
    "type": "spaced bold capitals printed on the ribbon, crisp and perfectly spelled",
    "example": [
     "BLACK FRIDAY · 50% OFF",
-    "Gift-ready for Mum."
+    "Gift-ready for Mom."
    ]
   },
   {
@@ -386,11 +386,11 @@
    "words": 12,
    "offer": true,
    "story": true,
-   "art": "A candid close photo of a real home corner in soft daylight (a hallway console with keys and a small plant, a kitchen counter, a desk by a window): the bag standing there zipped, and in the foreground a large cream note card (about a quarter of the frame, close to the camera, facing it squarely) leaning against the bag, its short reminder written by hand in big bold pen strokes that read easily on a phone; the offer printed big on a red paper tag tied to the handle with string. Lived-in, natural colours, nothing glossy, no mirror.",
-   "words_hint": "the handwritten note (a moment or a gift, 3-6 words) + the offer on the tag ('Mum's birthday: sorted.' / '50% OFF')",
+   "art": "A candid close photo of a real home corner in soft daylight (a hallway console with keys and a small plant, a kitchen counter, a desk by a window): the bag standing there zipped, and in the foreground a large cream note card (about a quarter of the frame, close to the camera, facing it squarely) leaning against the bag, its short reminder written by hand in big bold pen strokes that read easily on a phone; the offer printed big on a red paper tag tied to the handle with string. Lived-in, natural colors, nothing glossy, no mirror.",
+   "words_hint": "the handwritten note (a moment or a gift, 3-6 words) + the offer on the tag ('Mom's birthday: sorted.' / '50% OFF')",
    "type": "the note in natural handwriting in dark blue ink; the tag's offer in a heavy bold sans-serif",
    "example": [
-    "Mum's birthday: sorted.",
+    "Mom's birthday: sorted.",
     "50% OFF"
    ]
   },
@@ -420,7 +420,7 @@
    "words": 12,
    "offer": true,
    "story": true,
-   "art": "Three real candid photos of the same bag stacked as three wide frames with thin white gaps, like a phone photo strip of one day: the morning commute seen from behind on a station platform, the bag on an office chair by a desk, the bag hung on a chair at a dinner table in warm evening light; a small one-word label in the corner of each frame (the time of day, in words, never digits) and the offer in a bold band across the bottom. The same bag in the same colour in every frame; real light, real places.",
+   "art": "Three real candid photos of the same bag stacked as three wide frames with thin white gaps, like a phone photo strip of one day: the morning commute seen from behind on a station platform, the bag on an office chair by a desk, the bag hung on a chair at a dinner table in warm evening light; a small one-word label in the corner of each frame (the time of day, in words, never digits) and the offer in a bold band across the bottom. The same bag in the same color in every frame; real light, real places.",
    "words_hint": "three one-word labels or one line + the offer ('Morning · Desk · Dinner' / 'One bag, all day.' / '50% OFF'); no digits (a number reads as a claim)",
    "type": "the time labels small in a clean white sans-serif, the line and the offer in a heavy condensed sans-serif",
    "people_note": "In the one frame with a person she is seen only from behind, walking away from the camera; nobody faces the camera.",
@@ -465,9 +465,9 @@
    "id": "gift",
    "name": "The gift",
    "feature": false,
-   "what": "who it is for and the moment of giving (Mum, a sister, a friend; the ribbon, the tag, the table); never a made-up reaction or quote",
+   "what": "who it is for and the moment of giving (Mom, a sister, a friend; the ribbon, the tag, the table); never a made-up reaction or quote",
    "example": [
-    "For Mum.",
+    "For Mom.",
     "Bag + matching wallet."
    ]
   },

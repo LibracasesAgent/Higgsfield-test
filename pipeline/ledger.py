@@ -122,6 +122,16 @@ def video_fp(hook, chapters=None):
     return f"v|{(hook or '').strip().lower()}|{body}"
 
 
+FIXED_LAYOUTS = ("colours", "value", "offer", "stars")   # a fixed design: the same product's packshots in the same frame (Julian
+#                                                          2026-12-07: B058 S11 'colours' was B050's again): one per product, ever
+
+
+def _layout_key(fp):
+    """'L|colours' for a fixed-design static's fingerprint ('s|colours||...'), else None."""
+    parts = fp.split("|")
+    return f"L|{parts[1]}" if fp.startswith("s|") and len(parts) > 1 and parts[1] in FIXED_LAYOUTS else None
+
+
 def repeats(product, fps, novelty_batches=(), exclude=None, p=None):
     """[(fingerprint, where)] of the planned ads (a dict name -> fingerprint) that an earlier batch of the product already had: from the
     ledger (its uploaded ads) and the novelty log (batches that predate the ledger). Hook lines are matched alone for videos."""
@@ -132,18 +142,23 @@ def repeats(product, fps, novelty_batches=(), exclude=None, p=None):
             continue
         for a in b.get("ads") or []:
             seen.setdefault(a["fp"], f"{bid(b['n'], b.get('rev'))} ({b['date']})")
+            if _layout_key(a["fp"]):
+                seen.setdefault(_layout_key(a["fp"]), f"{bid(b['n'], b.get('rev'))} ({b['date']})")
             if a["fp"].startswith("v|"):
                 seen.setdefault("h|" + a["fp"].split("|")[1], f"{bid(b['n'], b.get('rev'))} ({b['date']})")
     for nb in novelty_batches:
         tag = f"the {nb.get('date')} batch"
         for s in nb.get("statics") or []:
             seen.setdefault(static_fp(s), tag)
+            if _layout_key(static_fp(s)):
+                seen.setdefault(_layout_key(static_fp(s)), tag)
         for v in nb.get("videos") or []:
             if v.get("hook"):
                 seen.setdefault("h|" + v["hook"].strip().lower(), tag)
     out = []
     for name, fp in fps.items():
-        w = seen.get(fp) or (seen.get("h|" + fp.split("|")[1]) if fp.startswith("v|") else None)
+        w = seen.get(fp) or (seen.get("h|" + fp.split("|")[1]) if fp.startswith("v|") else None) or \
+            (seen.get(_layout_key(fp)) if _layout_key(fp) else None)
         if w:
             out.append((name, w))
     return out

@@ -253,6 +253,25 @@ wallet" (during the 2026 sale also the campaign: 4f), urgency lines ("ends tonig
 accent). Never "our biggest sale (of the year)": the same % runs all year (site banner), so it is unprovable
 (compliance flags it). Christmas/Mother's Day: gift angle (V13 recipe).
 
+
+### 4s. Julian on the launched Christmas batches (2026-12-07) + the owner: statics are designed, never video frames
+
+Julian launched B054, B055, B056, B058 and B049r3 in the AI Agent Test campaign; what he had to work around:
+- **No dates, ever** (videos, statics, copy): "Sale ends 30 Nov", "order by 14 Dec", "Christmas Eve is tomorrow" get old fast; he skipped
+  3 BF videos and B058 P01. Rulebook ban `dates` (hard, sheets from 2026-12-07): month + day, "the fourteenth of", tomorrow / tonight /
+  this weekend / last day / order by / ends ..., weekdays (not "Black Friday" / "Cyber Monday"). A closer no longer needs an end date:
+  its urgency is the offer itself. A story's premise is never a day that passes (not "the night before Christmas Eve").
+- **US English**: Mom, color, favorite, organized, cozy ... (most spend is in the US). Ban `us_english` (hard); the engine's own lines
+  (ad copy, the colours static, mother's day) are US now. The product's colour NAMES stay as on the site ("Grey").
+- **Never remake a static we already ran**: B058 S11 (pick your colour) was B050's again. `ledger.repeats` counts a fixed-design static
+  (colours / value / offer / stars) as the same ad whatever its headline; `plan` exits 2 on a static repeat (`--allow-repeats` only when
+  the request asks to rerun one). A proven layout comes back as a NEW design (an `ad` / `story` static with that idea).
+- **The end card's offer is the product's own %**: B049r3's Vintage said "UP TO 60% OFF" (the Black Friday pill). `offer_texts` now sets
+  `end_offer` from the product's %; the campaign pill only for a product without one.
+- **The owner: no static is a video frame with a 50% sticker on it**: `STATICS_FROM_FOOTAGE = False` (make_batch), the `native` layout
+  is refused in sheets from 2026-12-07 and a `story` static needs its own `scene` (made in Higgsfield). Every static is a designed, full
+  story: picture of the moment + one story line + the offer.
+
 ## 6. Quality checklist (each item was a real bug once)
 
 | Check | Bug we had | Fix in place |

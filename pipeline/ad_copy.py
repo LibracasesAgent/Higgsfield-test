@@ -59,7 +59,7 @@ OFFER_LINE = {
     "gifting": ["[It arrives with {gift_sp}, and ]it's {P} off right now.", "Now {P} off[, with {gift_sp} in the box]."],
     "default": ["Now {P} off[, with {gift_sp}].", "It's {P} off right now[, with {gift_sp}]."],
     "gift_only": ["It comes with {gift_sp}.", "Every order comes with {gift_sp}."],
-    "none": ["Free shipping.", "Available in {N} colours."],
+    "none": ["Free shipping.", "Available in {N} colors."],
 }
 SHORT_OFFER = {
     "sale": ["{TH}: {P} off the {short}[ + {gift_w}].", "{TH} deal: the {short} is {P} off[ + {gift_w}]."],
@@ -71,18 +71,18 @@ SHORT_OFFER = {
 CTA_LINE = {
     "Get Offer": ["Tap Get Offer to claim the deal.", "Tap Get Offer while the sale is on."],
     "Shop Now": ["Tap Shop Now to get yours.", "Tap Shop Now to find yours."],
-    "her": ["Tap Shop Now to get one for her."], "mum": ["Tap Shop Now to get one for mum."],
-    "colours": ["Tap Shop Now to pick your colour."],
+    "her": ["Tap Shop Now to get one for her."], "mum": ["Tap Shop Now to get one for mom."],
+    "colours": ["Tap Shop Now to pick your color."],
 }
 HEADLINES = {
     "offer": ["{short}: {P} Off[ + Free {GIFT_Wt}]", "{P} Off the {short}[ + Free {GIFT_Wt}]", "Now {P} Off: The {short}"],
     "sale": ["{TH}: {P} Off the {short}", "{TH} Deal: {P} Off[ + Free {GIFT_Wt}]", "{TH}: {P} Off"],
     "christmas": ["The Gift She'll Use Every Day", "Christmas Gift Sorted: The {short}", "Christmas Gift Sorted"],
     "gift": ["The Gift That Gets Used Every Day", "Gift Sorted: The {short}", "Gift Sorted"],
-    "mothers day": ["For the Mum Who Carries Everything", "The Gift for Mum: The {short}", "A Gift for Mum"],
+    "mothers day": ["For the Mom Who Carries Everything", "The Gift for Mom: The {short}", "A Gift for Mom"],
     "travel": ["Made for Travel Day", "Pack Smarter With the {short}", "Pack Smarter"],
     "feature": ["{t1} + {t2}", "Meet the {short}: {t1}", "The {short}: {t1}"],
-    "colours": ["{N} Colours. Which One Is Yours?", "Pick Your Colour: {N} to Choose From", "Which Colour Are You?"],
+    "colours": ["{N} Colors. Which One Is Yours?", "Pick Your Color: {N} to Choose From", "Which Color Are You?"],
     "review": ["\"{hq}\""],
     "gift_item": ["{Gift_t} Included"],
     "generic": ["Meet the {short}", "Shop the {short}"],
@@ -91,7 +91,7 @@ DESCRIPTIONS = {
     "sale": ["{TH}: {P} off", "{TH} deal: {P} off"],
     "offer": ["{P} off + free shipping", "Now {P} off"],
     "gift_item": ["{Gift_s}", "{Gift_s} included"],
-    "colours": ["{N} colours + free shipping", "{N} colours to choose from"],
+    "colours": ["{N} colors + free shipping", "{N} colors to choose from"],
     "trust": ["1-year warranty + easy returns", "Free shipping"],
     "generic": ["Free shipping", "Shop the {short}", "Meet the {short}", "Tap the link to see it"],
 }
