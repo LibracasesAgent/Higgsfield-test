@@ -43,7 +43,23 @@
   },
   "batch": {
     "statics": 12,
-    "why": "Julian 2026-11-05: 'better to have very good 12 ads instead of 25 or 27 that are average ... volume is good only if we can have quality': a batch with no numbers makes 12 statics (+ 5 projects)"
+    "why": "Julian 2026-11-05: 'better to have very good 12 ads instead of 25 or 27 that are average ... volume is good only if we can have quality': a batch with no numbers makes 12 statics (+ 5 projects)",
+    "weekly": {
+      "Hobo Bag": {
+        "video_projects": 7,
+        "image_projects": 3
+      },
+      "Hobo 2.0": {
+        "video_projects": 3,
+        "image_projects": 3
+      },
+      "Vintage Bag": {
+        "video_projects": 3,
+        "image_projects": 3
+      },
+      "variations_per_project": 4,
+      "note": "1 project = 4 variations: a video project = 1 body x 4 hooks; an image project = 1 static idea in 4 variations (4 statics)"
+    }
   },
   "hooks": {
     "_help": "Every hook: the 4 spoken openings of a project (ideas.json hooks[].text), the first line of a static's words, primary text 1's first line in ad_copy.csv.",
@@ -699,6 +715,11 @@
       "date": "2026-12-07",
       "who": "weekly review",
       "change": "ban (soft, all): ai_script_tics: owner 2026-12-07 on the voice-test script: 'Where are your keys right now? Yeah...' reads like an AI script made into a video, not a believable continuous story: no self-answered questions, no filler openers"
+    },
+    {
+      "date": "2026-12-07",
+      "who": "weekly review",
+      "change": "batch.weekly: None -> {'Hobo Bag': {'video_projects': 7, 'image_projects': 3}, 'Hobo 2.0': {'video_projects': 3, 'image_projects': 3}, 'Vintage Bag': {'video_projects': 3, 'image_projects': 3}, 'variations_per_project': 4, 'note': '1 project = 4 variations: a video project = 1 body x 4 hooks; an image project = 1 static idea in 4 variations (4 statics)'} (Wouter 2026-12-07: the weekly setup (Hobo 7 video + 3 image projects, Hobo 2.0 3 + 3, Vintage 3 + 3; 1 project = 4 variations))"
     }
   ]
 }

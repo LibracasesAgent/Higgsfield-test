@@ -160,6 +160,10 @@ do this by themselves; catalog needs `--batch`). Numbers given = exactly
 those, and a count not named is 0 ("6 statics" = 6 statics and no videos). "N videos" = "N projects" =
 `--projects N` (4N files; `--hooks 1`: N single videos).
 
+**Weekly plan (Wouter 2026-12-07, `rulebook.json batch.weekly`; 1 project = 4 variations):** Hobo Bag 7 video projects + 3 image
+projects a week, Hobo 2.0 3 + 3, Vintage Bag 3 + 3. A video project = one body x 4 hooks (as always); an image project = one static idea
+in 4 variations = 4 statics (`--statics 4` per image project). "The weekly batches" = one batch per bag with those numbers.
+
 ## A. The agent team (owner 2026-12-07: every batch from now on)
 
 The session that gets the request is the **orchestrator**: it never writes the scripts or makes the media itself; it runs the team in
