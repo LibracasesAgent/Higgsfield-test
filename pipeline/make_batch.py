@@ -934,7 +934,8 @@ def tts_engine():
         e = {}
     model = e.get("model") or "text2speech_v2"
     params = dict(e.get("params") or ({"variant": "elevenlabs"} if model == "text2speech_v2" else {}))
-    return dict(model=model, params=params, credit_factor=float(e.get("credit_factor") or 1.0))
+    return dict(model=model, params=params, credit_factor=float(e.get("credit_factor") or 1.0),
+                wps=float(e.get("wps") or UGC_WPS))   # the engine's own words a second before any speed-up
 
 
 def with_engine(items):
@@ -957,7 +958,7 @@ def est_ugc(spec, texts):
             t += blk["range"][1] - blk["range"][0]
             continue
         pad = blk.get("pad", spec.get("hook_pad", UGC_HOOK_PAD) if k == 0 and last else spec.get("pad", UGC_JOIN))
-        t += len(texts.get(blk["vo"], "").split()) / (UGC_WPS * sp) + UGC_TAKE + (max(pad, UGC_END_PAD) if k == last else pad) + \
+        t += len(texts.get(blk["vo"], "").split()) / (tts_engine()["wps"] * sp) + UGC_TAKE + (max(pad, UGC_END_PAD) if k == last else pad) + \
             (blk.get("hold", 0.0) if 0 < k < last else 0.0)
     return round(t, 1)
 
