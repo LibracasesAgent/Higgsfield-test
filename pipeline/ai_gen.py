@@ -47,7 +47,7 @@ if HERE not in sys.path:
     sys.path.insert(0, HERE)
 import novelty  # noqa: E402
 
-IMG = dict(model="gpt_image_2_5", params=dict(quality="medium", resolution="2k"), cost=1.0)   # tested 2026-10-20: keeps the bag
+IMG = dict(model="gpt_image_2_5", params=dict(quality="medium", resolution="2k"), cost=2.5)   # tested 2026-10-20: keeps the bag; ~2-3 credits a still since Dec 2026 (B059)
 CLIP_MODELS = {                      # tested 2026-10-20 on the same two stills (cafe push-in, walking on the street)
     "kling3_0": dict(model="kling3_0", params=dict(mode="std", sound="off", duration=3), cost=4.5, trim=3.0),
     "minimax_hailuo": dict(model="minimax_hailuo", params=dict(variant="minimax-2.3", duration=6, resolution="768"),

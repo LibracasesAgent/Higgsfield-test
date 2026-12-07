@@ -69,7 +69,7 @@ The repo's default branch is `claude/loving-meitner-4amjii`. Read `docs/PLAYBOOK
    for the AI assets `media_upload` + `media_confirm`, `generate_image_batch`, `generate_video_batch`; and `jobs_wait`,
    `balance`, `transactions`; for a NEW presenter (not a batch): `generate_image_batch` with `soul_2`, `show_characters`
    (train a Soul ID) and `show_reference_elements`. One ugc project (one voice take per chapter + 4 hook lines) costs about 4-5 credits, a full
-   batch (5 projects) about 22; a scene still ~1, a clip 4.5-6, a motion still ~8.75 (+ its still); the one presenter project of a batch of 2+ about 225 (section 4). **A batch is capped at 100 credits, voiceover + AI together** (a batch with a presenter adds her stills and takes on top:
+   batch (5 projects) about 22; a scene still ~2.5 (GPT Image 2.5 cost 2-3 a still in Dec 2026), a clip 4.5-6, a motion still ~8.75 (+ its still); the one presenter project of a batch of 2+ about 225 (section 4). **A batch is capped at 100 credits, voiceover + AI together** (a batch with a presenter adds her stills and takes on top:
    ~2.5 credits per second of her talking, a 4-project batch ~900; `plan` caps that part at 1000 (`--presenter-cap X` when the request names
    more) and prints it as `presenter`)
    (`plan` plans the AI part inside it: 100 - voiceover - a reserve of 8 for one re-make of a failed asset; `plan` refuses more

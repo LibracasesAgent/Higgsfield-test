@@ -9,9 +9,10 @@
    "sample_rate": 44100,
    "speech_rate": 15
   },
-  "credit_factor": 2.0,
+  "credit_factor": 3.7,
   "wps": 3.35,
-  "wps_why": "measured 2026-12-07: speech_rate 15 reads a real chapter at ~203 wpm with no speed-up"
+  "wps_why": "measured 2026-12-07: speech_rate 15 reads a real chapter at ~203 wpm with no speed-up",
+  "credit_why": "B059 (2026-12-07): Seed Audio cost ~1.3 credits a line (25.9 for 20 lines incl. 7 remakes) vs the 0.35 a line the estimate assumes"
  },
  "why": "owner 2026-12-07 after the voice test (6 female presets x ElevenLabs and Seed Audio): the current brand voice on Seed Audio 1.0 is the most realistic; speech_rate 15 reads a real chapter at ~203 wpm with no time-stretch (speed 1.0); Seed costs ~2x ElevenLabs per line"
 }
