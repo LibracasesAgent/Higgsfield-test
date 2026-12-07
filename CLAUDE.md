@@ -159,6 +159,32 @@ do this by themselves; catalog needs `--batch`). Numbers given = exactly
 those, and a count not named is 0 ("6 statics" = 6 statics and no videos). "N videos" = "N projects" =
 `--projects N` (4N files; `--hooks 1`: N single videos).
 
+## A. The agent team (owner 2026-12-07: every batch from now on)
+
+The session that gets the request is the **orchestrator**: it never writes the scripts or makes the media itself; it runs the team in
+`.claude/agents/` with the Agent tool (`subagent_type` = the file's name), gives each one the request, the product, the theme, the
+counts and `$OUT`, checks what comes back, and sends the one reply. Same pipeline (`ideas.py` → `make_batch.py plan` → Higgsfield →
+render → upload), same rules; the agents only split the work so each part gets full attention.
+
+| # | Agent | Does | Gate before the next step |
+|---|---|---|---|
+| 1 | `strategist` | studies the winners (weekly brief, Ad Library, performance, research) and writes `$OUT/ideas.json` + `strategy_notes.md` | `ideas.py check` passes; the orchestrator reads the sheet: a story per video, built on a named winner, no dates, US English |
+| 2 | orchestrator | `make_batch.py plan --ideas ...` (section 5 step 1), Higgsfield `balance` | plan exit 0 (static repeats, compliance, credits) |
+| 3 | `voice-director` and `statics-designer` (in parallel) | every voiceover line / every static (AI stills, gate, look, render `--only S`) | voices all downloaded; statics sheet looked at; stills that failed only the gate's OCR go to the user for `ai_gen.py accept` |
+| 4 | `edit-director` | the shot under every word, pacing, proof shots; `projects.py expand` | every chapter's shots show its words |
+| 5 | `video-producer` | AI scene clips, render `--only V`, scorecards, decode check | no `shot mismatch`, no `too short`, every file decodes |
+| 6 | `edit-director` (again) | reviews every contact sheet and footage row; fixes go back to 4-5 | |
+| 7 | `qa-reviewer` (fresh, only `$OUT`) | checks every file: transcript vs script, the hard rules, footage vs words, statics' words and bag, repeats | `qa_verdict.json` pass; a blocked file goes back to the agent that made it, once; still blocked: left out of the upload and named in the reply |
+| 8 | orchestrator | upload, tracker, specs commit, reply (section 5 steps 5-7) | |
+
+Run agents in the background where nothing waits on them, and keep their job ids in `$OUT` (container restarts happen). Winner
+remixes (section 1) keep their proven RAW: the strategist only writes their fill projects. A message for several bags: one team run per
+bag. Credits: the batch cap (rule 2) covers every agent together.
+
+**The weekly brief** (the strategist's input) comes from n8n today: the newest Doc in Drive `Research Briefs` (`pipeline/brief.py`). When
+the Libra Cases ad account is connected to Higgsfield (Wouter, Higgsfield Meta Ads login), a scheduled Claude task will write the same
+brief into the same folder from `meta_ads_read` (read only) and n8n is switched off: `brief.py` and the agents need no change.
+
 ## 0. Setup (fresh container, about a minute)
 
 ```
