@@ -5069,7 +5069,22 @@
      ]
     }
    ]
+  },
+  {
+   "id": "B059",
+   "n": 59,
+   "rev": 1,
+   "date": "2026-12-07",
+   "product": "Hobo Bag",
+   "theme": "Christmas",
+   "pipeline": "catalog",
+   "request": "Test batch for the Hobo Bag from the new weekly brief: 2 video projects and 1 image project (4 statics), character stories, no presenter",
+   "statics": 4,
+   "projects": 2,
+   "hooks": 4,
+   "seed": 1,
+   "status": "planned"
   }
  ],
- "next": 59
+ "next": 60
 }
