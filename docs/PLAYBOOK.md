@@ -283,6 +283,10 @@ Julian launched B054, B055, B056, B058 and B049r3 in the AI Agent Test campaign;
   One continuous story told like a voice note to a friend, every sentence following from the last, concrete true details, no
   self-answered questions or filler openers (rulebook `ai_script_tics`, soft), modelled on the real creators' winning transcripts
   (`pipeline/data/transcripts/`). The strategist agent (`.claude/agents/strategist.md`) reads them before writing.
+- **How the account's converting ads tell it** (Ad Library 2026-12-07, docs/research/2026-12-converting-stories.md): a person with a
+  reason to speak, a confession / doubt / warning hook, lived specifics, annoyance -> feature -> consequence, an identity turn, the deal
+  as an open loop's payoff. Ours (owner: "you decide"): a narrator's character story about a named woman (not a testimonial), at least
+  half the projects; Susan's claims only once the owner confirms them.
 
 ## 6. Quality checklist (each item was a real bug once)
 

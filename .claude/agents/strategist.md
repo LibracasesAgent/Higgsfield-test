@@ -40,8 +40,17 @@ script has been made into a video"). Before writing, read 3-4 of the real creato
   ("One snap. Shut. Done."), no listicle beats, no feature names said like a spec sheet.
 - No AI tics: no self-answered questions ("Where are your keys right now? Yeah..."), no "Okay, quick question", "Here's the thing",
   "Let's be real", "Honestly?", "Trust me" (the rulebook warns on them). A question is fine only when a real person would ask it.
-- The real winners speak in the first person; we may not invent a customer, so the story is told either to "you" (you are in the
-  moment) or by a narrator about "her" as a scenario (your sister, a woman on her commute), never as a testimonial.
+- **How the converting ads tell it** (`docs/research/2026-12-converting-stories.md`, the Ad Library long runners): a PERSON with a
+  reason to speak; the hook is a confession, a doubt, a warning or an overheard line, never a question answered by itself; lived
+  specifics ("Linda from work", "my lipstick could leak and ruin everything"); every feature arrives as the end of an annoyance with
+  its consequence ("if a lipstick leaks, it ruins one pocket, not the whole bag"); a turn about who she is ("not too much for a woman
+  who has taste"); the deal as the payoff of an open loop; spoken rhythm.
+- **Our form of it (owner 2026-12-07, "you decide"): a character story told by the narrator about a named woman**, not a testimonial:
+  "Diane is 61, and for years she told herself this bag was too flashy for her. Then she noticed whose voice that was: Linda from work."
+  The narrator knows her (her sister, her friend, her daughter), tells her moment in the past or present tense, and the lived details
+  are scenario details, never results she "got". At least half the projects of a batch are character stories; the rest may be "you"
+  stories (you are in the moment) for demos. Never "I bought / I love / my bag" from an invented customer; Susan (the maker persona)
+  and her claims (handmade, 31 years, arthritis, closing the workshop, last bags) only once the owner confirms them in writing.
 - Read the whole script out loud before handing it over: if any line sounds like an ad wrote it, rewrite it.
 
 Hard rules (the check refuses them): no dates or day-bound premises (no "ends 30 Nov", "order by", "tomorrow", "the night before
