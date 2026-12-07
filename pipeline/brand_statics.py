@@ -2229,11 +2229,32 @@ def l_story(a, sd):
 
     # ---- the panel looks: the photo above, a panel with the story below
     share = {"list": 0.55, "versus": 0.50, "stack": 0.54}[look]
+    if look in ("stack", "list") and (a.get("scene") or a.get("ai")):   # (a whole-bag scene needs the room; the panel keeps its words)
+        share = {"stack": 0.70, "list": 0.64}[look]
     ph_h = int(H * share)
     if not a.get("focus"):                     # (the part of the photo that holds the picture: the bag, not the floor)
         full = ImageOps.fit(im, (W, int(im.height * W / im.width)), Image.LANCZOS)
         a = dict(a, focus=[0.5, concept_crop_y(full, ph_h)])
     ph = cover_photo(im, a, (W, ph_h), 1.0)
+    if look in ("stack", "list") and (a.get("scene") or a.get("ai")):
+        # (owner 2026-11-24 / B059 S04: 'the whole bag visible': an AI scene is a tall 4:5 picture of the whole bag; cropping it to
+        #  the short photo band cut the bag's top and put the hook over it. The whole scene, scaled under the hook band, over a soft
+        #  blurred copy of itself)
+        d_ = ImageDraw.Draw(Image.new("RGB", (W, H)))
+        band = 110
+        if look == "stack":
+            fh_ = fit(d_, hook, XB, a.get("hsize", 70), W - 2 * M, 2, 48)
+            band = int(M + 52 + marked(None, d_, hook, fh_, M, 0, W - 2 * M, WHITE, hl, dry=True) + 24)
+        ih = max(200, ph_h - band - 24)
+        iw = min(W - 2 * M, int(im.width * ih / im.height))
+        ih = int(im.height * iw / im.width)
+        back = ph.filter(ImageFilter.GaussianBlur(28))
+        back = Image.blend(back, Image.new(back.mode, back.size, (40, 34, 30) if back.mode == "RGB" else (40, 34, 30, 255)), 0.25)
+        fg = im.convert(back.mode).resize((iw, ih), Image.LANCZOS)
+        mask = Image.new("L", (iw, ih), 0)
+        ImageDraw.Draw(mask).rounded_rectangle([0, 0, iw - 1, ih - 1], radius=18, fill=255)
+        back.paste(fg, ((W - iw) // 2, band + (ph_h - band - ih) // 2), mask.filter(ImageFilter.GaussianBlur(2)))
+        ph = back
     if look == "versus" and (a.get("scene") or a.get("ai")) and a.get("them_look", True):
         ph = them_half(ph, float(a.get("them_share", 0.48)))   # (Julian 2026-11-05: 'them' = the old tote, grey, a bit green, low quality; 'us' = ours, warm)
     calm = calm_of(ph)
