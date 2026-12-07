@@ -1,0 +1,1013 @@
+{
+ "prefix": "LC_261207_HoboBag_Christmas_B059",
+ "rev": 1,
+ "batch_id": {
+  "id": "B059",
+  "n": 59,
+  "rev": 1
+ },
+ "created": "2026-12-07",
+ "request": "Test batch for the Hobo Bag from the new weekly brief: 2 video projects and 1 image project (4 statics), character stories, no presenter",
+ "product": "Hobo Bag",
+ "product_key": "hobo bag",
+ "product_source": "built-in",
+ "theme": "christmas",
+ "theme_name": "Christmas",
+ "offer": "50% off + free matching pouch wallet",
+ "statics": [
+  "LC_261207_HoboBag_Christmas_B059_S01_letterboard",
+  "LC_261207_HoboBag_Christmas_B059_S02_burst",
+  "LC_261207_HoboBag_Christmas_B059_S03_pov",
+  "LC_261207_HoboBag_Christmas_B059_S04_stack"
+ ],
+ "videos": [
+  {
+   "name": "LC_261207_HoboBag_Christmas_B059_P01_H1_threechecks",
+   "id": "P01H1",
+   "format": "ugc",
+   "engine": "storyboard",
+   "hook": "H1",
+   "ugc": {
+    "script": "U01",
+    "angle": "threechecks",
+    "words": 257,
+    "structure": "the_three_checks",
+    "hook": {
+     "type": "warning",
+     "label": "BEFORE YOU BUY",
+     "feature": null
+    },
+    "alt_hooks": [
+     {
+      "text": "The mistake in your mom's gift: a bag where the keys sink.",
+      "type": "problem",
+      "label": "KEYS SINK",
+      "feature": null,
+      "show": [
+       "inside",
+       "packing"
+      ]
+     },
+     {
+      "text": "Joanne checks three things before a bag becomes her mom's gift.",
+      "type": "promise",
+      "label": "3 CHECKS",
+      "feature": null,
+      "show": [
+       "handheld",
+       "leather"
+      ]
+     },
+     {
+      "text": "Would your mom ever buy herself leather that looks this expensive?",
+      "type": "question",
+      "label": "FOR MOM",
+      "feature": null,
+      "show": [
+       "worn",
+       "leather"
+      ]
+     }
+    ],
+    "numbers": [
+     3
+    ],
+    "alt_shots": {
+     "The mistake in your mom's gift: a bag where the keys sink.": [
+      [
+       "10ev2Mfet9vPJ-jRrxK4fdn2sr3BmTFTV",
+       21.0,
+       1.0
+      ],
+      [
+       "1TIc3blFRxaHvZyWpOCe6nGyPxXb88wL2",
+       18.3,
+       1.0
+      ]
+     ],
+     "Joanne checks three things before a bag becomes her mom's gift.": [
+      [
+       "1uJ8lXpSyvNzOnU4JcyOqEljmj02JPzo_",
+       0.3,
+       1.0
+      ],
+      [
+       "1o11HyUwyGEg_VUBSTgygKW8UcjHGnV4e",
+       15.56,
+       1.0
+      ]
+     ],
+     "Would your mom ever buy herself leather that looks this expensive?": [
+      [
+       "1TEuLo_AHVpYwOzvaV3NnrRPxU6Pd2zpt",
+       15.71,
+       1.0
+      ],
+      [
+       "1PVkO22H9kksbsI49gtx_m9_qbdmB8S5W",
+       0.83,
+       1.0
+      ]
+     ]
+    }
+   },
+   "est_seconds": 78.4,
+   "project": "P01",
+   "hook_text": "Before you buy Mom a handbag, check the pocket on its back.",
+   "hook_label": "BEFORE YOU BUY",
+   "hook_type": "warning",
+   "opening_shot": [
+    "1vxD2_uEmihawSUj2aj3TZHmdJLEM2xCg",
+    158.98
+   ]
+  },
+  {
+   "name": "LC_261207_HoboBag_Christmas_B059_P01_H2_threechecks",
+   "id": "P01H2",
+   "format": "ugc",
+   "engine": "storyboard",
+   "hook": "H2",
+   "ugc": {
+    "script": "U01",
+    "angle": "threechecks",
+    "words": 257,
+    "structure": "the_three_checks",
+    "hook": {
+     "type": "warning",
+     "label": "BEFORE YOU BUY",
+     "feature": null
+    },
+    "alt_hooks": [
+     {
+      "text": "The mistake in your mom's gift: a bag where the keys sink.",
+      "type": "problem",
+      "label": "KEYS SINK",
+      "feature": null,
+      "show": [
+       "inside",
+       "packing"
+      ]
+     },
+     {
+      "text": "Joanne checks three things before a bag becomes her mom's gift.",
+      "type": "promise",
+      "label": "3 CHECKS",
+      "feature": null,
+      "show": [
+       "handheld",
+       "leather"
+      ]
+     },
+     {
+      "text": "Would your mom ever buy herself leather that looks this expensive?",
+      "type": "question",
+      "label": "FOR MOM",
+      "feature": null,
+      "show": [
+       "worn",
+       "leather"
+      ]
+     }
+    ],
+    "numbers": [
+     3
+    ],
+    "alt_shots": {
+     "The mistake in your mom's gift: a bag where the keys sink.": [
+      [
+       "10ev2Mfet9vPJ-jRrxK4fdn2sr3BmTFTV",
+       21.0,
+       1.0
+      ],
+      [
+       "1TIc3blFRxaHvZyWpOCe6nGyPxXb88wL2",
+       18.3,
+       1.0
+      ]
+     ],
+     "Joanne checks three things before a bag becomes her mom's gift.": [
+      [
+       "1uJ8lXpSyvNzOnU4JcyOqEljmj02JPzo_",
+       0.3,
+       1.0
+      ],
+      [
+       "1o11HyUwyGEg_VUBSTgygKW8UcjHGnV4e",
+       15.56,
+       1.0
+      ]
+     ],
+     "Would your mom ever buy herself leather that looks this expensive?": [
+      [
+       "1TEuLo_AHVpYwOzvaV3NnrRPxU6Pd2zpt",
+       15.71,
+       1.0
+      ],
+      [
+       "1PVkO22H9kksbsI49gtx_m9_qbdmB8S5W",
+       0.83,
+       1.0
+      ]
+     ]
+    }
+   },
+   "est_seconds": 78.4,
+   "project": "P01",
+   "hook_text": "The mistake in your mom's gift: a bag where the keys sink.",
+   "hook_label": "KEYS SINK",
+   "hook_type": "problem",
+   "opening_shot": [
+    "10ev2Mfet9vPJ-jRrxK4fdn2sr3BmTFTV",
+    21.0
+   ],
+   "hook_source": "script"
+  },
+  {
+   "name": "LC_261207_HoboBag_Christmas_B059_P01_H3_threechecks",
+   "id": "P01H3",
+   "format": "ugc",
+   "engine": "storyboard",
+   "hook": "H3",
+   "ugc": {
+    "script": "U01",
+    "angle": "threechecks",
+    "words": 257,
+    "structure": "the_three_checks",
+    "hook": {
+     "type": "warning",
+     "label": "BEFORE YOU BUY",
+     "feature": null
+    },
+    "alt_hooks": [
+     {
+      "text": "The mistake in your mom's gift: a bag where the keys sink.",
+      "type": "problem",
+      "label": "KEYS SINK",
+      "feature": null,
+      "show": [
+       "inside",
+       "packing"
+      ]
+     },
+     {
+      "text": "Joanne checks three things before a bag becomes her mom's gift.",
+      "type": "promise",
+      "label": "3 CHECKS",
+      "feature": null,
+      "show": [
+       "handheld",
+       "leather"
+      ]
+     },
+     {
+      "text": "Would your mom ever buy herself leather that looks this expensive?",
+      "type": "question",
+      "label": "FOR MOM",
+      "feature": null,
+      "show": [
+       "worn",
+       "leather"
+      ]
+     }
+    ],
+    "numbers": [
+     3
+    ],
+    "alt_shots": {
+     "The mistake in your mom's gift: a bag where the keys sink.": [
+      [
+       "10ev2Mfet9vPJ-jRrxK4fdn2sr3BmTFTV",
+       21.0,
+       1.0
+      ],
+      [
+       "1TIc3blFRxaHvZyWpOCe6nGyPxXb88wL2",
+       18.3,
+       1.0
+      ]
+     ],
+     "Joanne checks three things before a bag becomes her mom's gift.": [
+      [
+       "1uJ8lXpSyvNzOnU4JcyOqEljmj02JPzo_",
+       0.3,
+       1.0
+      ],
+      [
+       "1o11HyUwyGEg_VUBSTgygKW8UcjHGnV4e",
+       15.56,
+       1.0
+      ]
+     ],
+     "Would your mom ever buy herself leather that looks this expensive?": [
+      [
+       "1TEuLo_AHVpYwOzvaV3NnrRPxU6Pd2zpt",
+       15.71,
+       1.0
+      ],
+      [
+       "1PVkO22H9kksbsI49gtx_m9_qbdmB8S5W",
+       0.83,
+       1.0
+      ]
+     ]
+    }
+   },
+   "est_seconds": 78.0,
+   "project": "P01",
+   "hook_text": "Joanne checks three things before a bag becomes her mom's gift.",
+   "hook_label": "3 CHECKS",
+   "hook_type": "promise",
+   "opening_shot": [
+    "1uJ8lXpSyvNzOnU4JcyOqEljmj02JPzo_",
+    0.3
+   ],
+   "hook_source": "script"
+  },
+  {
+   "name": "LC_261207_HoboBag_Christmas_B059_P01_H4_threechecks",
+   "id": "P01H4",
+   "format": "ugc",
+   "engine": "storyboard",
+   "hook": "H4",
+   "ugc": {
+    "script": "U01",
+    "angle": "threechecks",
+    "words": 257,
+    "structure": "the_three_checks",
+    "hook": {
+     "type": "warning",
+     "label": "BEFORE YOU BUY",
+     "feature": null
+    },
+    "alt_hooks": [
+     {
+      "text": "The mistake in your mom's gift: a bag where the keys sink.",
+      "type": "problem",
+      "label": "KEYS SINK",
+      "feature": null,
+      "show": [
+       "inside",
+       "packing"
+      ]
+     },
+     {
+      "text": "Joanne checks three things before a bag becomes her mom's gift.",
+      "type": "promise",
+      "label": "3 CHECKS",
+      "feature": null,
+      "show": [
+       "handheld",
+       "leather"
+      ]
+     },
+     {
+      "text": "Would your mom ever buy herself leather that looks this expensive?",
+      "type": "question",
+      "label": "FOR MOM",
+      "feature": null,
+      "show": [
+       "worn",
+       "leather"
+      ]
+     }
+    ],
+    "numbers": [
+     3
+    ],
+    "alt_shots": {
+     "The mistake in your mom's gift: a bag where the keys sink.": [
+      [
+       "10ev2Mfet9vPJ-jRrxK4fdn2sr3BmTFTV",
+       21.0,
+       1.0
+      ],
+      [
+       "1TIc3blFRxaHvZyWpOCe6nGyPxXb88wL2",
+       18.3,
+       1.0
+      ]
+     ],
+     "Joanne checks three things before a bag becomes her mom's gift.": [
+      [
+       "1uJ8lXpSyvNzOnU4JcyOqEljmj02JPzo_",
+       0.3,
+       1.0
+      ],
+      [
+       "1o11HyUwyGEg_VUBSTgygKW8UcjHGnV4e",
+       15.56,
+       1.0
+      ]
+     ],
+     "Would your mom ever buy herself leather that looks this expensive?": [
+      [
+       "1TEuLo_AHVpYwOzvaV3NnrRPxU6Pd2zpt",
+       15.71,
+       1.0
+      ],
+      [
+       "1PVkO22H9kksbsI49gtx_m9_qbdmB8S5W",
+       0.83,
+       1.0
+      ]
+     ]
+    }
+   },
+   "est_seconds": 78.0,
+   "project": "P01",
+   "hook_text": "Would your mom ever buy herself leather that looks this expensive?",
+   "hook_label": "FOR MOM",
+   "hook_type": "question",
+   "opening_shot": [
+    "1TEuLo_AHVpYwOzvaV3NnrRPxU6Pd2zpt",
+    15.71
+   ],
+   "hook_source": "script"
+  },
+  {
+   "name": "LC_261207_HoboBag_Christmas_B059_P02_H1_twobags",
+   "id": "P02H1",
+   "format": "ugc",
+   "engine": "storyboard",
+   "hook": "H1",
+   "ugc": {
+    "script": "U02",
+    "angle": "twobags",
+    "words": 237,
+    "structure": "overheard_line",
+    "hook": {
+     "type": "question",
+     "label": "WHY TWO BAGS?",
+     "feature": null
+    },
+    "alt_hooks": [
+     {
+      "text": "For the woman who leaves the house with two bags, every time.",
+      "type": "problem",
+      "label": "TWO BAGS",
+      "feature": null,
+      "show": [
+       "worn",
+       "walking"
+      ]
+     },
+     {
+      "text": "Watch one clip turn Rita's handbag into a crossbody.",
+      "type": "promise",
+      "label": "ONE CLIP",
+      "feature": null,
+      "show": [
+       "strap",
+       "worn"
+      ]
+     },
+     {
+      "text": "How to keep your phone in a gold zip, hands free.",
+      "type": "promise",
+      "label": "HANDS FREE",
+      "feature": null,
+      "show": [
+       "side_zip",
+       "zip_hand"
+      ]
+     }
+    ],
+    "numbers": [],
+    "alt_shots": {
+     "For the woman who leaves the house with two bags, every time.": [
+      [
+       "1Hh3iKPWqlovbmfcTAQ8_RsXqyxZhLypi",
+       3.68,
+       1.0
+      ],
+      [
+       "1sqN76Sbj7sjx9lm4gh9zOK0eLM-n7l4w",
+       10.76,
+       1.0
+      ]
+     ],
+     "Watch one clip turn Rita's handbag into a crossbody.": [
+      [
+       "12Ec7mfUk6Ys9vxFA04eGQpmpcsLiPcbS",
+       6.92,
+       1.0
+      ],
+      [
+       "1XHyroj2cSjTIaPdcN3ChZsYMkRGRtRsG",
+       2.84,
+       1.0
+      ]
+     ],
+     "How to keep your phone in a gold zip, hands free.": [
+      [
+       "1Rj3QE3QSg73kbPB1qCg7qo7az2SvQEPb",
+       4.6,
+       1.0
+      ],
+      [
+       "1mnZ266w4JTvXOnLeuzhOhtTBQM-8dYiF",
+       14.54,
+       1.0
+      ]
+     ]
+    }
+   },
+   "est_seconds": 72.5,
+   "project": "P02",
+   "hook_text": "Her daughter said it in the car: Mom, why two bags?",
+   "hook_label": "WHY TWO BAGS?",
+   "hook_type": "question",
+   "opening_shot": [
+    "1n_n64uSzJxegasRwW_1cRTo1dYNuzy3G",
+    0.94
+   ]
+  },
+  {
+   "name": "LC_261207_HoboBag_Christmas_B059_P02_H2_twobags",
+   "id": "P02H2",
+   "format": "ugc",
+   "engine": "storyboard",
+   "hook": "H2",
+   "ugc": {
+    "script": "U02",
+    "angle": "twobags",
+    "words": 237,
+    "structure": "overheard_line",
+    "hook": {
+     "type": "question",
+     "label": "WHY TWO BAGS?",
+     "feature": null
+    },
+    "alt_hooks": [
+     {
+      "text": "For the woman who leaves the house with two bags, every time.",
+      "type": "problem",
+      "label": "TWO BAGS",
+      "feature": null,
+      "show": [
+       "worn",
+       "walking"
+      ]
+     },
+     {
+      "text": "Watch one clip turn Rita's handbag into a crossbody.",
+      "type": "promise",
+      "label": "ONE CLIP",
+      "feature": null,
+      "show": [
+       "strap",
+       "worn"
+      ]
+     },
+     {
+      "text": "How to keep your phone in a gold zip, hands free.",
+      "type": "promise",
+      "label": "HANDS FREE",
+      "feature": null,
+      "show": [
+       "side_zip",
+       "zip_hand"
+      ]
+     }
+    ],
+    "numbers": [],
+    "alt_shots": {
+     "For the woman who leaves the house with two bags, every time.": [
+      [
+       "1Hh3iKPWqlovbmfcTAQ8_RsXqyxZhLypi",
+       3.68,
+       1.0
+      ],
+      [
+       "1sqN76Sbj7sjx9lm4gh9zOK0eLM-n7l4w",
+       10.76,
+       1.0
+      ]
+     ],
+     "Watch one clip turn Rita's handbag into a crossbody.": [
+      [
+       "12Ec7mfUk6Ys9vxFA04eGQpmpcsLiPcbS",
+       6.92,
+       1.0
+      ],
+      [
+       "1XHyroj2cSjTIaPdcN3ChZsYMkRGRtRsG",
+       2.84,
+       1.0
+      ]
+     ],
+     "How to keep your phone in a gold zip, hands free.": [
+      [
+       "1Rj3QE3QSg73kbPB1qCg7qo7az2SvQEPb",
+       4.6,
+       1.0
+      ],
+      [
+       "1mnZ266w4JTvXOnLeuzhOhtTBQM-8dYiF",
+       14.54,
+       1.0
+      ]
+     ]
+    }
+   },
+   "est_seconds": 72.9,
+   "project": "P02",
+   "hook_text": "For the woman who leaves the house with two bags, every time.",
+   "hook_label": "TWO BAGS",
+   "hook_type": "problem",
+   "opening_shot": [
+    "1Hh3iKPWqlovbmfcTAQ8_RsXqyxZhLypi",
+    3.68
+   ],
+   "hook_source": "script"
+  },
+  {
+   "name": "LC_261207_HoboBag_Christmas_B059_P02_H3_twobags",
+   "id": "P02H3",
+   "format": "ugc",
+   "engine": "storyboard",
+   "hook": "H3",
+   "ugc": {
+    "script": "U02",
+    "angle": "twobags",
+    "words": 237,
+    "structure": "overheard_line",
+    "hook": {
+     "type": "question",
+     "label": "WHY TWO BAGS?",
+     "feature": null
+    },
+    "alt_hooks": [
+     {
+      "text": "For the woman who leaves the house with two bags, every time.",
+      "type": "problem",
+      "label": "TWO BAGS",
+      "feature": null,
+      "show": [
+       "worn",
+       "walking"
+      ]
+     },
+     {
+      "text": "Watch one clip turn Rita's handbag into a crossbody.",
+      "type": "promise",
+      "label": "ONE CLIP",
+      "feature": null,
+      "show": [
+       "strap",
+       "worn"
+      ]
+     },
+     {
+      "text": "How to keep your phone in a gold zip, hands free.",
+      "type": "promise",
+      "label": "HANDS FREE",
+      "feature": null,
+      "show": [
+       "side_zip",
+       "zip_hand"
+      ]
+     }
+    ],
+    "numbers": [],
+    "alt_shots": {
+     "For the woman who leaves the house with two bags, every time.": [
+      [
+       "1Hh3iKPWqlovbmfcTAQ8_RsXqyxZhLypi",
+       3.68,
+       1.0
+      ],
+      [
+       "1sqN76Sbj7sjx9lm4gh9zOK0eLM-n7l4w",
+       10.76,
+       1.0
+      ]
+     ],
+     "Watch one clip turn Rita's handbag into a crossbody.": [
+      [
+       "12Ec7mfUk6Ys9vxFA04eGQpmpcsLiPcbS",
+       6.92,
+       1.0
+      ],
+      [
+       "1XHyroj2cSjTIaPdcN3ChZsYMkRGRtRsG",
+       2.84,
+       1.0
+      ]
+     ],
+     "How to keep your phone in a gold zip, hands free.": [
+      [
+       "1Rj3QE3QSg73kbPB1qCg7qo7az2SvQEPb",
+       4.6,
+       1.0
+      ],
+      [
+       "1mnZ266w4JTvXOnLeuzhOhtTBQM-8dYiF",
+       14.54,
+       1.0
+      ]
+     ]
+    }
+   },
+   "est_seconds": 71.8,
+   "project": "P02",
+   "hook_text": "Watch one clip turn Rita's handbag into a crossbody.",
+   "hook_label": "ONE CLIP",
+   "hook_type": "promise",
+   "opening_shot": [
+    "12Ec7mfUk6Ys9vxFA04eGQpmpcsLiPcbS",
+    6.92
+   ],
+   "hook_source": "script"
+  },
+  {
+   "name": "LC_261207_HoboBag_Christmas_B059_P02_H4_twobags",
+   "id": "P02H4",
+   "format": "ugc",
+   "engine": "storyboard",
+   "hook": "H4",
+   "ugc": {
+    "script": "U02",
+    "angle": "twobags",
+    "words": 237,
+    "structure": "overheard_line",
+    "hook": {
+     "type": "question",
+     "label": "WHY TWO BAGS?",
+     "feature": null
+    },
+    "alt_hooks": [
+     {
+      "text": "For the woman who leaves the house with two bags, every time.",
+      "type": "problem",
+      "label": "TWO BAGS",
+      "feature": null,
+      "show": [
+       "worn",
+       "walking"
+      ]
+     },
+     {
+      "text": "Watch one clip turn Rita's handbag into a crossbody.",
+      "type": "promise",
+      "label": "ONE CLIP",
+      "feature": null,
+      "show": [
+       "strap",
+       "worn"
+      ]
+     },
+     {
+      "text": "How to keep your phone in a gold zip, hands free.",
+      "type": "promise",
+      "label": "HANDS FREE",
+      "feature": null,
+      "show": [
+       "side_zip",
+       "zip_hand"
+      ]
+     }
+    ],
+    "numbers": [],
+    "alt_shots": {
+     "For the woman who leaves the house with two bags, every time.": [
+      [
+       "1Hh3iKPWqlovbmfcTAQ8_RsXqyxZhLypi",
+       3.68,
+       1.0
+      ],
+      [
+       "1sqN76Sbj7sjx9lm4gh9zOK0eLM-n7l4w",
+       10.76,
+       1.0
+      ]
+     ],
+     "Watch one clip turn Rita's handbag into a crossbody.": [
+      [
+       "12Ec7mfUk6Ys9vxFA04eGQpmpcsLiPcbS",
+       6.92,
+       1.0
+      ],
+      [
+       "1XHyroj2cSjTIaPdcN3ChZsYMkRGRtRsG",
+       2.84,
+       1.0
+      ]
+     ],
+     "How to keep your phone in a gold zip, hands free.": [
+      [
+       "1Rj3QE3QSg73kbPB1qCg7qo7az2SvQEPb",
+       4.6,
+       1.0
+      ],
+      [
+       "1mnZ266w4JTvXOnLeuzhOhtTBQM-8dYiF",
+       14.54,
+       1.0
+      ]
+     ]
+    }
+   },
+   "est_seconds": 72.5,
+   "project": "P02",
+   "hook_text": "How to keep your phone in a gold zip, hands free.",
+   "hook_label": "HANDS FREE",
+   "hook_type": "promise",
+   "opening_shot": [
+    "1Rj3QE3QSg73kbPB1qCg7qo7az2SvQEPb",
+    4.6
+   ],
+   "hook_source": "script"
+  }
+ ],
+ "tts_lines": 20,
+ "tts_dupes": {},
+ "est_credits": 14.0,
+ "budget": 100.0,
+ "colour_images": {
+  "Dark Sienna": "/tmp/run/hobo-test/site/hobo_bag_colour_dark_sienna.jpg",
+  "Galaxy Black": "/tmp/run/hobo-test/site/hobo_bag_colour_galaxy_black.jpg",
+  "Blue": "/tmp/run/hobo-test/site/hobo_bag_colour_blue.jpg",
+  "Grey": "/tmp/run/hobo-test/site/hobo_bag_colour_grey.jpg",
+  "Burgundy": "/tmp/run/hobo-test/site/hobo_bag_colour_burgundy.jpg",
+  "Red": "/tmp/run/hobo-test/site/hobo_bag_colour_red.jpg"
+ },
+ "packshots": [
+  "/tmp/run/hobo-test/site/hobo_bag_colour_dark_sienna.jpg",
+  "/tmp/run/hobo-test/site/hobo_bag_colour_galaxy_black.jpg",
+  "/tmp/run/hobo-test/site/hobo_bag_colour_blue.jpg",
+  "/tmp/run/hobo-test/site/hobo_bag_colour_grey.jpg",
+  "/tmp/run/hobo-test/site/hobo_bag_colour_burgundy.jpg",
+  "/tmp/run/hobo-test/site/hobo_bag_colour_red.jpg"
+ ],
+ "brief": null,
+ "ai": {
+  "stills": 4,
+  "clips": 0,
+  "est_credits": 4.0,
+  "budget": {
+   "cap": 100.0,
+   "tts_est": 9.0,
+   "reserve": 8.0
+  },
+  "scenes": [
+   "p01_s01_letter_board",
+   "p01_s02_sticker_burst",
+   "p01_s03_pov_behind",
+   "p01_s04"
+  ],
+  "next": "python3 pipeline/ai_gen.py show --out /tmp/run/hobo-test"
+ },
+ "winners_source": null,
+ "winners_note": null,
+ "winners_used": [],
+ "unmatched_winners": [],
+ "warnings": [
+  "Hobo Bag: reviews [7, 8, 9, 10, 6] left out: reviews.json does not say they are about this bag (Julian 2026-11-19: quotes only from reviews of the bag in the ad)",
+  "ideas: playbook hook_third_person: P01 H3: \"Joanne checks three things before a bag becomes her mom's gift.\" talks about 'her' / 'him': the viewer is 'you'",
+  "ideas: playbook hook_third_person: P02 H1: 'Her daughter said it in the car: Mom, why two bags?' talks about 'her' / 'him': the viewer is 'you'",
+  "ideas: 4 AI statics of 4 (3 designed ads, 1 studio scenes; about 4 credits plus retries)",
+  "re-plan: keeps batch number B059 (planned in this --out, not uploaded yet)",
+  "Hobo Bag has 12 earlier batch(es) in the novelty log: the statics start 12 step(s) further in their photo / headline cycle (other photos and captions than before)",
+  "P02: hook types repeat (question, problem, promise, promise)",
+  "P01H4, P02H2, P02H3: edited by hand after the last expand; the new versions are built from _before_hooks/ without those edits (copies in _before_hooks/edited/). Body fixes go into _before_hooks/<Vnn spec>.json (then expand again), hook fixes into the P..H.. spec after the last expand"
+ ],
+ "winner_reviews": false,
+ "seed": 1,
+ "hooks": 4,
+ "pipeline": "catalog",
+ "video_format": "ugc",
+ "ugc_numbers": [
+  3
+ ],
+ "voice": {
+  "voice_type": "element",
+  "voice_id": "241459b6-b4e8-4a2a-9868-da8bcdcd0558",
+  "speed": 1.0
+ },
+ "projects": [
+  {
+   "id": "P01",
+   "from_id": "V01",
+   "angle": "threechecks",
+   "engine": "storyboard",
+   "format": "ugc",
+   "hooks": [
+    {
+     "hook": "H1",
+     "id": "P01H1",
+     "name": "LC_261207_HoboBag_Christmas_B059_P01_H1_threechecks",
+     "hook_text": "Before you buy Mom a handbag, check the pocket on its back.",
+     "label": "BEFORE YOU BUY",
+     "type": "warning",
+     "shot": [
+      "1vxD2_uEmihawSUj2aj3TZHmdJLEM2xCg",
+      158.98
+     ],
+     "est_seconds": 78.4
+    },
+    {
+     "hook": "H2",
+     "id": "P01H2",
+     "name": "LC_261207_HoboBag_Christmas_B059_P01_H2_threechecks",
+     "hook_text": "The mistake in your mom's gift: a bag where the keys sink.",
+     "label": "KEYS SINK",
+     "type": "problem",
+     "shot": [
+      "10ev2Mfet9vPJ-jRrxK4fdn2sr3BmTFTV",
+      21.0
+     ],
+     "est_seconds": 78.4
+    },
+    {
+     "hook": "H3",
+     "id": "P01H3",
+     "name": "LC_261207_HoboBag_Christmas_B059_P01_H3_threechecks",
+     "hook_text": "Joanne checks three things before a bag becomes her mom's gift.",
+     "label": "3 CHECKS",
+     "type": "promise",
+     "shot": [
+      "1uJ8lXpSyvNzOnU4JcyOqEljmj02JPzo_",
+      0.3
+     ],
+     "est_seconds": 78.0
+    },
+    {
+     "hook": "H4",
+     "id": "P01H4",
+     "name": "LC_261207_HoboBag_Christmas_B059_P01_H4_threechecks",
+     "hook_text": "Would your mom ever buy herself leather that looks this expensive?",
+     "label": "FOR MOM",
+     "type": "question",
+     "shot": [
+      "1TEuLo_AHVpYwOzvaV3NnrRPxU6Pd2zpt",
+      15.71
+     ],
+     "est_seconds": 78.0
+    }
+   ]
+  },
+  {
+   "id": "P02",
+   "from_id": "V02",
+   "angle": "twobags",
+   "engine": "storyboard",
+   "format": "ugc",
+   "hooks": [
+    {
+     "hook": "H1",
+     "id": "P02H1",
+     "name": "LC_261207_HoboBag_Christmas_B059_P02_H1_twobags",
+     "hook_text": "Her daughter said it in the car: Mom, why two bags?",
+     "label": "WHY TWO BAGS?",
+     "type": "question",
+     "shot": [
+      "1n_n64uSzJxegasRwW_1cRTo1dYNuzy3G",
+      0.94
+     ],
+     "est_seconds": 72.5
+    },
+    {
+     "hook": "H2",
+     "id": "P02H2",
+     "name": "LC_261207_HoboBag_Christmas_B059_P02_H2_twobags",
+     "hook_text": "For the woman who leaves the house with two bags, every time.",
+     "label": "TWO BAGS",
+     "type": "problem",
+     "shot": [
+      "1Hh3iKPWqlovbmfcTAQ8_RsXqyxZhLypi",
+      3.68
+     ],
+     "est_seconds": 72.9
+    },
+    {
+     "hook": "H3",
+     "id": "P02H3",
+     "name": "LC_261207_HoboBag_Christmas_B059_P02_H3_twobags",
+     "hook_text": "Watch one clip turn Rita's handbag into a crossbody.",
+     "label": "ONE CLIP",
+     "type": "promise",
+     "shot": [
+      "12Ec7mfUk6Ys9vxFA04eGQpmpcsLiPcbS",
+      6.92
+     ],
+     "est_seconds": 71.8
+    },
+    {
+     "hook": "H4",
+     "id": "P02H4",
+     "name": "LC_261207_HoboBag_Christmas_B059_P02_H4_twobags",
+     "hook_text": "How to keep your phone in a gold zip, hands free.",
+     "label": "HANDS FREE",
+     "type": "promise",
+     "shot": [
+      "1Rj3QE3QSg73kbPB1qCg7qo7az2SvQEPb",
+      4.6
+     ],
+     "est_seconds": 72.5
+    }
+   ]
+  }
+ ],
+ "hooks_seed": 1
+}

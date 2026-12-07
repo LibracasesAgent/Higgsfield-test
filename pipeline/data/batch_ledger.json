@@ -5083,7 +5083,111 @@
    "projects": 2,
    "hooks": 4,
    "seed": 1,
-   "status": "planned"
+   "status": "uploaded",
+   "folder": "B059r2 – 2026-12-07 – Hobo Bag Christmas – 4 statics",
+   "link": "https://drive.google.com/drive/folders/15agg2WWAgULLM0pf-lWpjr6MMqCvFDbq",
+   "ads": [
+    {
+     "name": "LC_261207_HoboBag_Christmas_B059_P01_H1_threechecks",
+     "kind": "video",
+     "fp": "v|before you buy mom a handbag, check the pocket on its back.|",
+     "label": "Before you buy Mom a handbag, check the pocket on its back.",
+     "flags": [
+      "scorecard: speech 76% (target >= 85%); pause 1.12s (target <= 0.8 s); 1 repeated shots (target <= 0)"
+     ]
+    },
+    {
+     "name": "LC_261207_HoboBag_Christmas_B059_P01_H2_threechecks",
+     "kind": "video",
+     "fp": "v|the mistake in your mom's gift: a bag where the keys sink.|",
+     "label": "The mistake in your mom's gift: a bag where the keys sink.",
+     "flags": [
+      "scorecard: speech 76% (target >= 85%); pause 1.12s (target <= 0.8 s); 1 repeated shots (target <= 0)"
+     ]
+    },
+    {
+     "name": "LC_261207_HoboBag_Christmas_B059_P01_H3_threechecks",
+     "kind": "video",
+     "fp": "v|joanne checks three things before a bag becomes her mom's gift.|",
+     "label": "Joanne checks three things before a bag becomes her mom's gift.",
+     "flags": [
+      "scorecard: speech 76% (target >= 85%); pause 1.12s (target <= 0.8 s); 1 repeated shots (target <= 0)"
+     ]
+    },
+    {
+     "name": "LC_261207_HoboBag_Christmas_B059_P01_H4_threechecks",
+     "kind": "video",
+     "fp": "v|would your mom ever buy herself leather that looks this expensive?|",
+     "label": "Would your mom ever buy herself leather that looks this expensive?",
+     "flags": [
+      "scorecard: speech 76% (target >= 85%); pause 1.12s (target <= 0.8 s); 1 repeated shots (target <= 0)"
+     ]
+    },
+    {
+     "name": "LC_261207_HoboBag_Christmas_B059_P02_H1_twobags",
+     "kind": "video",
+     "fp": "v|her daughter said it in the car: mom, why two bags?|",
+     "label": "Her daughter said it in the car: Mom, why two bags?",
+     "flags": [
+      "scorecard: speech 78% (target >= 85%); pause 0.90s (target <= 0.8 s); 1 repeated shots (target <= 0)"
+     ]
+    },
+    {
+     "name": "LC_261207_HoboBag_Christmas_B059_P02_H2_twobags",
+     "kind": "video",
+     "fp": "v|for the woman who leaves the house with two bags, every time.|",
+     "label": "For the woman who leaves the house with two bags, every time.",
+     "flags": [
+      "scorecard: speech 79% (target >= 85%); pause 0.90s (target <= 0.8 s); 1 repeated shots (target <= 0)"
+     ]
+    },
+    {
+     "name": "LC_261207_HoboBag_Christmas_B059_P02_H3_twobags",
+     "kind": "video",
+     "fp": "v|watch one clip turn rita's handbag into a crossbody.|",
+     "label": "Watch one clip turn Rita's handbag into a crossbody.",
+     "flags": [
+      "scorecard: speech 80% (target >= 85%); pause 0.90s (target <= 0.8 s); 1 repeated shots (target <= 0)"
+     ]
+    },
+    {
+     "name": "LC_261207_HoboBag_Christmas_B059_P02_H4_twobags",
+     "kind": "video",
+     "fp": "v|how to keep your phone in a gold zip, hands free.|",
+     "label": "How to keep your phone in a gold zip, hands free.",
+     "flags": [
+      "scorecard: speech 80% (target >= 85%); pause 0.90s (target <= 0.8 s); 1 repeated shots (target <= 0)"
+     ]
+    },
+    {
+     "name": "LC_261207_HoboBag_Christmas_B059r2_S01_clawmachine",
+     "kind": "static",
+     "fp": "s|ad|AS01.png|mom's top prize. she'd never buy it herself.",
+     "label": "Mom's top prize. She'd never buy it herself.",
+     "flags": []
+    },
+    {
+     "name": "LC_261207_HoboBag_Christmas_B059r2_S02_toyvillage",
+     "kind": "static",
+     "fp": "s|ad|AS02.png|mom's gift + free matching wallet",
+     "label": "Mom's gift + free matching wallet",
+     "flags": []
+    },
+    {
+     "name": "LC_261207_HoboBag_Christmas_B059r2_S03_wordsearchwr",
+     "kind": "static",
+     "fp": "s|ad|AS03.png|no more hunting for her keys.",
+     "label": "No more hunting for her keys.",
+     "flags": []
+    },
+    {
+     "name": "LC_261207_HoboBag_Christmas_B059r2_S04_snowglobe",
+     "kind": "static",
+     "fp": "s|ad|AS04.png|let it snow: water-resistant leather.",
+     "label": "Let it snow: water-resistant leather.",
+     "flags": []
+    }
+   ]
   }
  ],
  "next": 60

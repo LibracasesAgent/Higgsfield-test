@@ -1,0 +1,560 @@
+{
+ "mode": "ugc",
+ "voice_speed": 1.0,
+ "blocks": [
+  {
+   "vo": "P01H4_hook.mp3",
+   "broll": [
+    [
+     "1AZt4Xmc2UCLCeOIUsDndJfEIpG1NKKUY",
+     0.9,
+     1.0
+    ]
+   ],
+   "spare": [
+    [
+     "1PVkO22H9kksbsI49gtx_m9_qbdmB8S5W",
+     0.83,
+     1.0
+    ]
+   ]
+  },
+  {
+   "vo": "V01_c1.mp3",
+   "broll": [
+    [
+     "1w_YUX_1q2U8qOkxfWZHWEn2P-xlJRwZe",
+     6.7,
+     1.0,
+     {
+      "at": 0
+     }
+    ],
+    [
+     "ai/clips/AC01_c.mp4",
+     0.0,
+     1.0,
+     {
+      "at": 12
+     }
+    ],
+    [
+     "1ew4LpLFUTvH1qO52xwOpzLblWLFdr9y4",
+     1.6,
+     1.0,
+     {
+      "at": 22
+     }
+    ],
+    [
+     "1yy0byvJcTJnj-xlvUJlxwUG6g9Md_sv3",
+     0.3,
+     1.0,
+     {
+      "at": 32
+     }
+    ]
+   ],
+   "spare": [
+    [
+     "1mUmRSbAC9euA9r90fBIehdFwmPG1c3wA",
+     0.3,
+     1.0
+    ],
+    [
+     "19-PoZr5P0ig7n-K8ebaMqOTshi6XbaW9",
+     0.37,
+     1.0
+    ],
+    [
+     "1w_YUX_1q2U8qOkxfWZHWEn2P-xlJRwZe",
+     11.84,
+     1.0
+    ],
+    [
+     "1f_9Fjvv6B2cnF8Z0lFf__xn_RJEvpLQ0",
+     11.25,
+     1.0
+    ],
+    [
+     "1Nf_uv34APWabGxhiwHqz9o0RgfCvhHBh",
+     5.93,
+     1.0
+    ],
+    [
+     "10P7VEuWg8XrzZjwgFEFYSX8AAAX9Khdj",
+     14.01,
+     1.0
+    ],
+    [
+     "1c-dCsDNEU4bEUwHBwfbwVVjWgRT5KzWe",
+     13.21,
+     1.0
+    ]
+   ]
+  },
+  {
+   "vo": "V01_c2.mp3",
+   "broll": [
+    [
+     "177mQyA2s2ACZIjv7BnH4qbMCu0QDQ1qn",
+     3.0,
+     1.0,
+     {
+      "at": 0,
+      "natural": true
+     }
+    ],
+    [
+     "1n7DqtmIasEkSdk0PXJqhYF9MJSL7RTiI",
+     0.0,
+     1.0,
+     {
+      "at": 3
+     }
+    ],
+    [
+     "1JOPtTWzfttXuNFzJ7KI7ciQyfAKYu4x0",
+     11.5,
+     1.0,
+     {
+      "at": 10
+     }
+    ],
+    [
+     "1FlWe8ElZtZXmU6mPai0vuswsoVWqjhh4",
+     1.0,
+     1.0,
+     {
+      "at": 23
+     }
+    ],
+    [
+     "1EvMG7FM3iHBjj7nonDzWnMoM8bswgjg5",
+     1.2,
+     1.0,
+     {
+      "at": 37
+     }
+    ],
+    [
+     "1lJsFt50wgto7Fv61KsjqKZsPVp-Q80UZ",
+     0.3,
+     1.0,
+     {
+      "at": 43
+     }
+    ]
+   ],
+   "spare": [
+    [
+     "1J6TLYwW_SOJEzXCD09Doaw7w5n_WDVnx",
+     11.16,
+     1.0
+    ],
+    [
+     "1Rj3QE3QSg73kbPB1qCg7qo7az2SvQEPb",
+     0.3,
+     1.0
+    ],
+    [
+     "1rN2wV6XFGLG5felDVgxKP1R_6n_u-eSQ",
+     0.3,
+     1.0
+    ],
+    [
+     "1AriDjPfyIVhLoq87oLqWzhn5iIpwsAQR",
+     0.46,
+     1.0
+    ],
+    [
+     "1VtaFz7jQyakUR_5wqqodMvkI-Nu5GbiW",
+     15.62,
+     1.0
+    ]
+   ],
+   "number": 1,
+   "proof": true
+  },
+  {
+   "vo": "V01_c3.mp3",
+   "broll": [
+    [
+     "1Z8iNqLT_lv441Ow6mTbJ7kMkCFizByxm",
+     15.3,
+     1.0,
+     {
+      "at": 0
+     }
+    ],
+    [
+     "1tdhK5RpMNQNhGObrdfcRG2jlL5b8s1Pa",
+     15.7,
+     1.0,
+     {
+      "at": 3
+     }
+    ],
+    [
+     "1NuCVbKCrAGKgLyGpaVgNohAbss7I4zMS",
+     10.1,
+     1.0,
+     {
+      "at": 15
+     }
+    ],
+    [
+     "10uhhKdeKztcGarl-uoLMO4kJk8phF54N",
+     6.5,
+     1.0,
+     {
+      "at": 20
+     }
+    ],
+    [
+     "18BhL1GgesvH_uyQ5lciQL_JPQise3zca",
+     5.81,
+     1.0,
+     {
+      "at": 26
+     }
+    ],
+    [
+     "1wUQMlHgMYsSS3gEfCx8MoN11ptS3lRWN",
+     0.3,
+     1.0,
+     {
+      "at": 30
+     }
+    ]
+   ],
+   "spare": [
+    [
+     "1no4sfl12SIUF-IWkBX4Xo2ri58deQxsx",
+     9.5,
+     1.0
+    ],
+    [
+     "1TIc3blFRxaHvZyWpOCe6nGyPxXb88wL2",
+     1.76,
+     1.0
+    ],
+    [
+     "1wUQMlHgMYsSS3gEfCx8MoN11ptS3lRWN",
+     0.3,
+     1.0
+    ]
+   ],
+   "number": 2
+  },
+  {
+   "vo": "V01_c4.mp3",
+   "broll": [
+    [
+     "10P7VEuWg8XrzZjwgFEFYSX8AAAX9Khdj",
+     23.5,
+     1.0,
+     {
+      "at": 0
+     }
+    ],
+    [
+     "1nnsvEIfgqziYdrmeUrrtgL3Qo3YHV7Sw",
+     12.0,
+     1.0,
+     {
+      "at": 10
+     }
+    ],
+    [
+     "1GQ2ZD0p_Gjpu6vmjXYAxMCOEJqfX1IL-",
+     2.0,
+     1.0,
+     {
+      "at": 14
+     }
+    ],
+    [
+     "19-PoZr5P0ig7n-K8ebaMqOTshi6XbaW9",
+     5.6,
+     1.0,
+     {
+      "at": 20
+     }
+    ],
+    [
+     "11rZbUhOxUhSjXCmd_42eF4-AjdS2Rs4Z",
+     3.6,
+     1.0,
+     {
+      "at": 26
+     }
+    ]
+   ],
+   "spare": [
+    [
+     "1CcakagPN5oiWEneKORpvJblnPYnQvWHI",
+     4.0,
+     1.0
+    ],
+    [
+     "1nnsvEIfgqziYdrmeUrrtgL3Qo3YHV7Sw",
+     15.0,
+     1.0
+    ],
+    [
+     "1GQ2ZD0p_Gjpu6vmjXYAxMCOEJqfX1IL-",
+     2.17,
+     1.0
+    ],
+    [
+     "10P7VEuWg8XrzZjwgFEFYSX8AAAX9Khdj",
+     34.02,
+     1.0
+    ]
+   ],
+   "number": 3
+  },
+  {
+   "vo": "V01_c5.mp3",
+   "broll": [
+    [
+     "1r4YXR3QAVsj2CjVx2zjzAcP6TBHSzVRm",
+     46.7,
+     1.0,
+     {
+      "at": 0
+     }
+    ],
+    [
+     "15q1hE40jrwuLEweI2mKNCM4HSgeGqAOS",
+     4.8,
+     1.0,
+     {
+      "at": 9
+     }
+    ],
+    [
+     "1rW8joq7MZKj_AKkX4IJJzjfgqlnMg8ph",
+     5.4,
+     1.0,
+     {
+      "at": 15
+     }
+    ],
+    [
+     "1_S0UvWZSIsuisD9-virT1ZPzijMaF-08",
+     6.6,
+     1.0,
+     {
+      "at": 27
+     }
+    ],
+    [
+     "1ftNQdXFnvgYmcLhN12OdbC0R3YQur16X",
+     7.6,
+     1.0,
+     {
+      "at": 31
+     }
+    ]
+   ],
+   "spare": [
+    [
+     "1Hh3iKPWqlovbmfcTAQ8_RsXqyxZhLypi",
+     6.81,
+     1.0
+    ],
+    [
+     "1mUmRSbAC9euA9r90fBIehdFwmPG1c3wA",
+     0.3,
+     1.0
+    ],
+    [
+     "1XUq4X9KNfcT1jLhcO6Ghe8HJfYp7cy3R",
+     2.84,
+     1.0
+    ],
+    [
+     "15q1hE40jrwuLEweI2mKNCM4HSgeGqAOS",
+     5.46,
+     1.0
+    ],
+    [
+     "1Rj3QE3QSg73kbPB1qCg7qo7az2SvQEPb",
+     4.6,
+     1.0
+    ]
+   ]
+  },
+  {
+   "vo": "V01_c6.mp3",
+   "broll": [
+    [
+     "1hskk8rPdp8G_F6ZSmzanMuDVG5NxdTkA",
+     12.3,
+     1.0,
+     {
+      "at": 0
+     }
+    ],
+    [
+     "1h07xUSP4fnoUiJXeMRd4Rvr6BHKMIb5m",
+     10.8,
+     1.0,
+     {
+      "at": 9
+     }
+    ],
+    [
+     "1Y2oMC5e85phr54mvZG21xJhEj0dTaI2J",
+     5.8,
+     1.0,
+     {
+      "at": 18
+     }
+    ],
+    [
+     "1v8gKfP9ZYsuh7w5yBwlInmv_-U-pY2x_",
+     0.6,
+     1.0,
+     {
+      "at": 27
+     }
+    ],
+    [
+     "1iovtE-e43Nm1_WbLDAQFjQrt02s-cHxv",
+     9.2,
+     1.0,
+     {
+      "at": 32
+     }
+    ],
+    [
+     "site/hobo_bag_colour_grey.jpg",
+     0,
+     1.0,
+     {
+      "zoom": [
+       1.0,
+       1.06
+      ],
+      "fit": "auto",
+      "fit_y": 0.3,
+      "at": 37
+     }
+    ]
+   ],
+   "spare": [
+    [
+     "1TeEFWPEZ_jATN9so2DZNeyg-mOPQe8jL",
+     5.94,
+     1.0
+    ],
+    [
+     "1NuCVbKCrAGKgLyGpaVgNohAbss7I4zMS",
+     10.1,
+     1.0
+    ],
+    [
+     "1Nf_uv34APWabGxhiwHqz9o0RgfCvhHBh",
+     10.55,
+     1.0
+    ],
+    [
+     "1v8gKfP9ZYsuh7w5yBwlInmv_-U-pY2x_",
+     1.0,
+     1.0
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "label",
+   "text": "FOR MOM",
+   "block": 0,
+   "at": 0.1,
+   "dur": 1.8
+  },
+  {
+   "type": "tag",
+   "text": "HIDDEN BACK POCKET",
+   "block": 2,
+   "at": 0.15,
+   "dur": 2.6
+  },
+  {
+   "type": "tag",
+   "text": "SMART COMPARTMENTS",
+   "block": 3,
+   "at": 0.15,
+   "dur": 2.6
+  },
+  {
+   "type": "tag",
+   "text": "SOFT LEATHER",
+   "block": 4,
+   "at": 0.15,
+   "dur": 2.6
+  }
+ ],
+ "end_title": "The Luxury Hobo Bag",
+ "offer": {
+  "block": 6,
+  "word": "50",
+  "title": "50% OFF",
+  "sub": "+ FREE WALLET FOR HER"
+ },
+ "end_photo": "site/hobo_bag_colour_galaxy_black.jpg",
+ "end_offer": "50% OFF",
+ "keywords": [
+  "50%",
+  "free",
+  "pouch",
+  "wallet",
+  "hidden",
+  "pocket",
+  "leather",
+  "gift",
+  "christmas",
+  "on the back",
+  "nothing sinks",
+  "looks expensive"
+ ],
+ "spare_broll": [
+  [
+   "1viEJyIzgtQXsEU3C2n3cpY7NUNr6Hrqy",
+   0.59,
+   1.0
+  ],
+  [
+   "117P6aO1ank_vR6tSzwyFXsBI_ZpDAHtq",
+   1.5,
+   1.0
+  ],
+  [
+   "11mRxJemVgJPYmK8Ha6wKD8KGG95Bq4Rn",
+   12.71,
+   1.0
+  ],
+  [
+   "1f_9Fjvv6B2cnF8Z0lFf__xn_RJEvpLQ0",
+   0.75,
+   1.0
+  ],
+  [
+   "16bugUA13UINTh8mGcl237pNZ8KnnVjjA",
+   21.2,
+   1.0
+  ],
+  [
+   "1f_uobOObpjWFcDK1U8yedlh19SJbAzZB",
+   1.49,
+   1.0
+  ]
+ ],
+ "music": {
+  "seed": 1
+ }
+}

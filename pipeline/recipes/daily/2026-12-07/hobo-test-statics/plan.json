@@ -1,0 +1,77 @@
+{
+ "prefix": "LC_261207_HoboBag_Christmas_B059r2",
+ "rev": 2,
+ "batch_id": {
+  "id": "B059r2",
+  "n": 59,
+  "rev": 2
+ },
+ "created": "2026-12-07",
+ "request": "Test batch for the Hobo Bag from the new weekly brief: 2 video projects and 1 image project (4 statics), character stories, no presenter",
+ "product": "Hobo Bag",
+ "product_key": "hobo bag",
+ "product_source": "built-in",
+ "theme": "christmas",
+ "theme_name": "Christmas",
+ "offer": "50% off + free matching pouch wallet",
+ "statics": [
+  "LC_261207_HoboBag_Christmas_B059r2_S01_clawmachine",
+  "LC_261207_HoboBag_Christmas_B059r2_S02_toyvillage",
+  "LC_261207_HoboBag_Christmas_B059r2_S03_wordsearchwr",
+  "LC_261207_HoboBag_Christmas_B059r2_S04_snowglobe"
+ ],
+ "videos": [],
+ "tts_lines": 0,
+ "tts_dupes": {},
+ "est_credits": 0.0,
+ "budget": 100.0,
+ "colour_images": {
+  "Dark Sienna": "/tmp/run/hobo-test-s/site/hobo_bag_colour_dark_sienna.jpg",
+  "Galaxy Black": "/tmp/run/hobo-test-s/site/hobo_bag_colour_galaxy_black.jpg",
+  "Blue": "/tmp/run/hobo-test-s/site/hobo_bag_colour_blue.jpg",
+  "Grey": "/tmp/run/hobo-test-s/site/hobo_bag_colour_grey.jpg",
+  "Burgundy": "/tmp/run/hobo-test-s/site/hobo_bag_colour_burgundy.jpg",
+  "Red": "/tmp/run/hobo-test-s/site/hobo_bag_colour_red.jpg"
+ },
+ "packshots": [
+  "/tmp/run/hobo-test-s/site/hobo_bag_colour_dark_sienna.jpg",
+  "/tmp/run/hobo-test-s/site/hobo_bag_colour_galaxy_black.jpg",
+  "/tmp/run/hobo-test-s/site/hobo_bag_colour_blue.jpg",
+  "/tmp/run/hobo-test-s/site/hobo_bag_colour_grey.jpg",
+  "/tmp/run/hobo-test-s/site/hobo_bag_colour_burgundy.jpg",
+  "/tmp/run/hobo-test-s/site/hobo_bag_colour_red.jpg"
+ ],
+ "brief": null,
+ "ai": {
+  "stills": 4,
+  "clips": 0,
+  "est_credits": 4.0,
+  "budget": {
+   "cap": 100.0,
+   "tts_est": 9.0,
+   "reserve": 8.0
+  },
+  "scenes": [
+   "p01_s01_claw_machine",
+   "p01_s02_toy_village",
+   "p01_s03_word_search_wrap",
+   "p01_s04_snow_globe"
+  ],
+  "next": "python3 pipeline/ai_gen.py show --out /tmp/run/hobo-test-s"
+ },
+ "winners_source": null,
+ "winners_note": null,
+ "winners_used": [],
+ "unmatched_winners": [],
+ "warnings": [
+  "Hobo Bag: reviews [7, 8, 9, 10, 6] left out: reviews.json does not say they are about this bag (Julian 2026-11-19: quotes only from reviews of the bag in the ad)",
+  "ideas: playbook hook_third_person: P01 H3: \"Joanne checks three things before a bag becomes her mom's gift.\" talks about 'her' / 'him': the viewer is 'you'",
+  "ideas: playbook hook_third_person: P02 H1: 'Her daughter said it in the car: Mom, why two bags?' talks about 'her' / 'him': the viewer is 'you'",
+  "ideas: 4 AI statics of 4 (4 designed ads, 0 studio scenes; about 4 credits plus retries)"
+ ],
+ "winner_reviews": false,
+ "seed": 1,
+ "hooks": 1,
+ "pipeline": "catalog",
+ "video_format": "classic"
+}
