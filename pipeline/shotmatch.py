@@ -109,6 +109,8 @@ def wants(text, feature=None, show=()):
     (a strategist's own cue: ['snap', 'hand']) at CHAPTER_SHARE of their weight. A phrase with 'open' or 'close' only counts them with a
     zip / snap word nearby (a bag 'opens' everywhere)."""
     text = re.sub(r"\bblack friday\b|\bcyber monday\b", " ", text or "", flags=re.I)   # ('Black Friday' is no colour)
+    text = re.sub(r"\bno (?:\w+ )?(?:clips?|buckles?|clasps?|snaps?|magnets?)\b", " ", text, flags=re.I)   # ('no plastic clips, no
+    #                                                     bulky buckles' names what the bag does NOT have: no clasp shot, B065 P02)
     w = {t: WANT[t][1] for t, rx in _RE.items() if rx.search(text)}
     if not ({"zip", "side_zip", "snap", "pocket"} & set(w)):
         w.pop("zip_hand", None)
