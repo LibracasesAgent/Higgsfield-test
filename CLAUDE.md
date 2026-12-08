@@ -12,7 +12,12 @@ performance review changes it (`pipeline/weekly_review.py`, section W). When a m
 (a meeting's decision), add it with `weekly_review.py add/set` in the same commit as the batch.
 **Julian 2026-12-07 (hard rules, PLAYBOOK 4s): no dates anywhere (no "ends 30 Nov", "order by", "tomorrow", a premise that is a day);
 US English (Mom, color, favorite); never remake a static an earlier batch ran (plan exits 2); the end card shows the product's own %;
-and (owner) no static is a video frame: every static is a designed ad (`ad`, `story` with its own scene, `concept`, `studio`).**
+and (owner) no static is a video frame: every static is a designed ad.**
+**Owner 2026-12-08: statics are 2D posters, never AI pictures** ("fully AI generated ... look really bad ... not 3D, use 2D: the bag,
+the text and graphics doing the work"): layout `poster` (`pipeline/poster_statics.py`: the real packshot cut out on a flat designed
+page) or a real layout; `ideas.py check` refuses `ad`, `concept` and AI story scenes. Every batch the strategist first pulls fresh
+Pinterest references (`python3 pipeline/pinterest_refs.py --out $OUT --theme ...`, look at `$OUT/refs/sheet_*.jpg`); PLAYBOOK 4v.
+Where this file still describes AI-designed `ad` / `concept` statics below, this rule wins.
 You are the creative strategist of every batch (owner 2026-10-21: "the first step of every batch is the scripts, writing, new ideas,
 full scripts and everything ... each batch should contain something new or unique"): before anything is planned or generated you read the
 strategy packet (`ideas.py packet`: the product's true facts, what the footage library can SHOW, everything the earlier batches

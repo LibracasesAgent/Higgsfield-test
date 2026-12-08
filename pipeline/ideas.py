@@ -55,6 +55,22 @@ experience, no health / medical claims):
     "scene": {"colour": "Burgundy", "ref": "optional site photo (a back view)", "prompt": "what the picture shows: setting, props, light"}
  }]
 }
+POSTER statics (layout "poster", owner 2026-12-08: "the statics are fully AI generated and look really bad ... not 3D, use 2D: put the
+bag and make the text and everything do the work, or put some graphics"; sheets from that day: EVERY static is a poster or a real
+layout, never ad / concept / an AI story scene). The real white-backdrop packshot, cut out, on a flat designed page (poster_statics.py;
+references: docs/research/2026-12-pinterest-statics.md, fresh ones each batch: python3 pipeline/pinterest_refs.py --out $OUT/refs):
+    {"id": "S01", "layout": "poster", "look": "bigword|letter|callout|split|bigpct|paper|poster", "story": "gift", "idea": "...",
+     "headline": "the story line, 3-8 words", "sub": "optional second line", "colour": "Burgundy" (which packshot; optional),
+     "palette": "pine|cranberry|cream|blush|butter|cocoa|sage|snow|red" (optional),
+     "word": "HERS" (bigword: ONE word of 2-6 letters set giant behind the bag; letter: a word with an O, the bag stands in for it:
+              "MOM", "LOVE", "GO"; split: the product name set vertical),
+     "points": [{"x": 0.8, "y": 0.2, "text": "a zip on each side"}, ...] (callout: 2-3, x / y = where on the bag, 0-1, <= 6 words),
+     "ticks": ["Gold side zips", "Seven pockets", "Wallet included"] (split: 3, <= 4 words each)}
+  bigword: the giant word tone on tone, the bag over it, the headline under it, the % sticker; letter: "M[bag]M" + the headline in
+  italic + the sub + the % pill; callout: a serif headline, the bag, handwritten labels on thin lines, the % pill; split: two-tone page,
+  the name vertical in the dark strip, the headline in bold caps, 3 ticks, the % big; bigpct: the % in giant numerals, the bag over it,
+  the headline; paper: the bag in a taped polaroid, the headline on a sticky note in handwriting, a torn strip with the %; poster: a
+  street-poster question in bold caps (the headline), the bag, the sub in bold caps, the % sticker. Each look at most twice a batch.
 STORY statics (layout "story", 2026-11-04 "very basic, not top tier"): the layered anatomy of the DTC statics that keep running,
 set by our renderer in exact type over the photo of the moment (brand_statics.l_story):
     {"id": "S03", "layout": "story", "look": "hook|quote|list|versus|stack", "story": "problem_fix", "feature": "GOLD SIDE ZIPS",
@@ -107,7 +123,7 @@ import sys
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 
-LAYOUTS = ("ad", "story", "concept", "studio", "native", "quotes", "value", "offer", "stars", "colours", "checklist", "gifts", "bundle")
+LAYOUTS = ("poster", "ad", "story", "concept", "studio", "native", "quotes", "value", "offer", "stars", "colours", "checklist", "gifts", "bundle")
 SALE_LAYOUTS = ("gifts", "bundle")                   # only while a sale campaign runs (campaign.py): its free gifts / 2-3 bags together
 
 
@@ -145,7 +161,7 @@ NEW_FORMATS = ((3, 1),)                               # (ad statics in the batch
 OFFER_FROM = "2026-11-04"                              # Wouter 2026-11-04 'don't have the offer on it': every static shows the offer
 STATIC_STORY_FROM = "2026-11-04"                       # the team 2026-11-04 on the 9 offer-led samples ('story is not enough'):
 #                                                       every static tells a story next to the offer (ideas.check, sheets from this day)
-STORY_LAYOUTS = ("ad", "story", "concept", "studio", "native")   # the layouts whose words the strategist writes: each names its story
+STORY_LAYOUTS = ("poster", "ad", "story", "concept", "studio", "native")   # the layouts whose words the strategist writes: each names its story
 STORY_LOOKS = ("hook", "quote", "list", "versus", "stack")   # layout `story` (brand_statics.l_story): the long-running DTC static anatomy
 STORY_SELF = {"quotes": "proof", "stars": "proof", "checklist": "proof", "value": "value", "bundle": "value", "gifts": "gift"}  # (their own reason)
 NO_STORY = ("offer", "colours")                        # the offer / the colours alone: at most one a batch
@@ -168,6 +184,10 @@ PROOF_TAGS = {"zip", "zip_hand", "side_zip", "snap", "lock", "pocket", "packing"
 PEOPLE_TAGS = {"worn", "walking"}                    # the bag on a person
 STILL_TAGS = {"hero", "placed", "colours"}           # the bag just sitting there: never a hook's opening picture
 NO_OFFER_HOOK_FROM = "2026-11-24"
+POSTER_FROM = "2026-12-08"      # owner 2026-12-08 ("fully AI generated ... look really bad ... not 3D, use 2D"): sheets from this day
+#                                 make their statics `poster` (the real packshot cut out on a designed flat page), never an AI picture
+POSTER_LOOKS = ("bigword", "letter", "callout", "split", "bigpct", "paper", "poster")
+POSTER_PALETTES = ("pine", "cranberry", "cream", "blush", "butter", "cocoa", "sage", "snow", "red")
 DESIGNED_STATICS_FROM = "2026-12-07"   # sheets from this day: no video-frame statics (native, a story without its own scene)   # sheets from this day: no hook opens on the offer or asks to buy (owner 2026-11-24)
 CTA_WORDS = re.compile(r"\btap\b|\blink\b|\bshop now\b|\bbuy now\b|\border (?:now|today|yours)\b|\bget yours\b|\bclaim\b", re.I)
 PRICE_WORDS = re.compile(r"\d+\s?%|\bpercent\b|\bhalf[- ]price\b|\bsale\b|\bblack friday\b|\bcyber monday\b|\bdiscount\w*|\$\s?\d|"
@@ -580,6 +600,43 @@ def ad_problems(s, sid, lib, P, W, items):
         W.append(f"{sid}: the {fmt.get('id')} format has nobody in the picture, but the scene names a person: ai_gen tells the model nobody is there")
 
 
+def poster_problems(s, sid, P, W, items):
+    """A 2D poster static (poster_statics.py): a known look, its words short enough to set big, the look's own parts."""
+    lk = s.get("look")
+    if lk not in POSTER_LOOKS:
+        P.append(f"{sid}: look {lk!r}: one of {', '.join(POSTER_LOOKS)}")
+        return
+    if s.get("palette") and s["palette"] not in POSTER_PALETTES:
+        P.append(f"{sid}: palette {s['palette']!r}: one of {', '.join(POSTER_PALETTES)}")
+    if not s.get("headline"):
+        P.append(f"{sid}: headline: the story line the poster sets (3-8 words)")
+    w = str(s.get("word") or "").strip()
+    if lk in ("bigword", "letter"):
+        if not re.fullmatch(r"[A-Za-z']{2,6}", w):
+            P.append(f"{sid}: word: ONE word of 2-6 letters (bigword: set giant behind the bag; letter: the bag stands in for its O)")
+        elif lk == "letter" and "O" not in w.upper():
+            P.append(f"{sid}: word {w!r} has no O: the bag stands in for the O ('MOM', 'LOVE', 'GO')")
+    if w:
+        items.append(dict(where=f"{sid} word", text=w, source="ours"))
+    if lk == "callout":
+        pts = s.get("points") or []
+        if not 2 <= len(pts) <= 3 or not all(isinstance(p, dict) and 0 <= p.get("x", -1) <= 1 and 0 <= p.get("y", -1) <= 1
+                                             and p.get("text") and nwords(p["text"]) <= 6 for p in pts):
+            P.append(f"{sid}: points: 2-3 {{x, y, text}} (x / y 0-1 on the bag, text <= 6 words)")
+        for p in pts:
+            if isinstance(p, dict) and p.get("text"):
+                items.append(dict(where=f"{sid} point", text=p["text"], source="ours"))
+    if lk == "split":
+        tk = s.get("ticks") or []
+        if len(tk) != 3 or any(nwords(t) > 4 for t in tk):
+            P.append(f"{sid}: ticks: 3 short lines (<= 4 words each)")
+        for t in tk:
+            items.append(dict(where=f"{sid} tick", text=t, source="ours"))
+    lim = {"bigword": 8, "letter": 6, "callout": 6, "split": 4, "bigpct": 8, "paper": 8, "poster": 6}[lk]
+    if s.get("headline") and nwords(s["headline"]) > lim:
+        P.append(f"{sid}: headline over {lim} words for the {lk} look (it is set big: say less)")
+
+
 def static_story_problems(stats, pr, P, W):
     """Every static tells a story next to the offer (the team 2026-11-04 on the 9 offer-led samples: 'story is not enough'): a static
     whose words the strategist writes names its `story` (a type of data/static_formats.json 'stories') and, for a feature story, the
@@ -896,6 +953,12 @@ def check(sheet, pr, n_projects=None, n_statics=None, exclude=None, day=None):
         elif s.get("layout") == "story" and not s.get("scene"):
             P.append(f"{sid}: a story static needs its own `scene` (the moment of its hook, made in Higgsfield): without one its photo "
                      f"would be a video frame (owner 2026-12-07)")
+        if (sheet.get("date") or day or datetime.date.today().isoformat()) >= POSTER_FROM and \
+                (s.get("layout") in ("ad", "concept") or (s.get("layout") == "story" and s.get("scene"))):
+            P.append(f"{sid}: layout {s['layout']!r} is an AI picture: statics are 2D posters now (owner 2026-12-08: 'fully AI generated "
+                     f"... look really bad'): layout poster (the real bag cut out, type and graphics doing the work) or a real layout")
+        if s.get("layout") == "poster":
+            poster_problems(s, sid, P, W, items)
         if s.get("layout") not in LAYOUTS:
             P.append(f"{sid}: layout {s.get('layout')!r} (one of {', '.join(LAYOUTS)})")
         elif s.get("layout") in SALE_LAYOUTS and not (camp and camp.get({"gifts": "gifts", "bundle": "bundle_any"}[s["layout"]])):
@@ -950,6 +1013,9 @@ def check(sheet, pr, n_projects=None, n_statics=None, exclude=None, day=None):
             h = re.sub(r"\W+", " ", ad_headline(s).lower()).strip()
             if h and not offer_only(ad_headline(s)) and h in old_caps and h.removeprefix("the ") != re.sub(r"\W+", " ", pr["name"].lower()).strip():   # (the name alone may repeat)
                 P.append(f"{s.get('id')}: the line {ad_headline(s)!r} was on a static of an earlier batch: new words")
+    looks = [s.get("look") for s in stats if s.get("layout") == "poster"]
+    for lk in sorted({x for x in looks if x and looks.count(x) > 2}):
+        P.append(f"statics: the poster look {lk!r} on {looks.count(lk)} statics, at most 2 a batch: vary the design")
     moving = [s for s in stats if s.get("motion") is not None]
     for s in moving:                  # motion stills (owner 2026-11-03): a concept scene as a short loop, our typography over it
         sid, mo = s.get("id") or "?", s.get("motion")
