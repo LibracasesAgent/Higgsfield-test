@@ -5944,108 +5944,6 @@
   "vintage-bag": {
    "batches": [
     {
-     "clips": [],
-     "date": "2026-10-27",
-     "name": "B029 – 2026-10-27 – Vintage Bag BlackFriday – 15 statics",
-     "statics": [
-      {
-       "caption": "The one-hand clasp bag",
-       "colour": "Red",
-       "format": "magazine_cover",
-       "layout": "ad",
-       "scene": "p01_s01_magazine_cover"
-      },
-      {
-       "caption": "Timeless outside. Organized inside.",
-       "layout": "studio",
-       "photo": "vintage_colour_chocolate.jpg"
-      },
-      {
-       "caption": "POV: you close it with one hand",
-       "colour": "Red",
-       "format": "pov_behind",
-       "layout": "ad",
-       "scene": "p01_s03_pov_behind"
-      },
-      {
-       "caption": "Made for everyday",
-       "colour": "Black",
-       "format": "feature_diagram",
-       "layout": "ad",
-       "scene": "p01_s04_feature_diagram"
-      },
-      {
-       "caption": "One snap. Done.",
-       "frame_clip": "18DAFSqkzMMUEnbSdL5eeRhvxDTkAq80k",
-       "layout": "native",
-       "photo": "F_18DAFSqkzM_0069.jpg"
-      },
-      {
-       "caption": "Half price.",
-       "colour": "Chocolate",
-       "format": "bold_poster",
-       "layout": "ad",
-       "scene": "p01_s06_bold_poster"
-      },
-      {
-       "caption": "50% off swing tag",
-       "colour": "Red",
-       "format": "hang_tag",
-       "layout": "ad",
-       "scene": "p01_s07_hang_tag"
-      },
-      {
-       "caption": "Room for phone, wallet and keys.",
-       "frame_clip": "1XuDRVtIPPc5XLeXSKsn_ZUIcA30iBKZk",
-       "layout": "native",
-       "photo": "F_1XuDRVtIPP_0093.jpg"
-      },
-      {
-       "layout": "quotes",
-       "photo": "vintage_colour_black.jpg"
-      },
-      {
-       "caption": "A gift for every day.",
-       "colour": "Red",
-       "format": "gift_moment",
-       "layout": "ad",
-       "scene": "p01_s10_gift_moment"
-      },
-      {
-       "caption": "Handbag. Crossbody.",
-       "colour": "Black",
-       "format": "two_ways",
-       "layout": "ad",
-       "scene": "p01_s11_two_ways"
-      },
-      {
-       "caption": "Handbag or crossbody. Your call.",
-       "layout": "studio",
-       "photo": "vintage_colour_red.jpg"
-      },
-      {
-       "caption": "Chocolate",
-       "colour": "Chocolate",
-       "format": "colour_block",
-       "layout": "ad",
-       "scene": "p01_s13_colour_block"
-      },
-      {
-       "caption": "Black Friday prices are live now.",
-       "layout": "studio",
-       "photo": "vintage_colour_chocolate.jpg"
-      },
-      {
-       "caption": "Grab and go.",
-       "colour": "Black",
-       "format": "entryway_hook",
-       "layout": "ad",
-       "scene": "p01_s15_entryway_hook"
-      }
-     ],
-     "videos": []
-    },
-    {
      "clips": [
       {
        "clip_id": "1zWksUIjdI39dANvjXlGZoTaY11CJrBRZ"
@@ -7705,6 +7603,98 @@
        "structure": "friend_advice"
       }
      ]
+    },
+    {
+     "clips": [],
+     "date": "2026-12-08",
+     "name": "B060 – 2026-12-08 – Vintage Bag Christmas – 12 statics + 3 projects",
+     "statics": [
+      {
+       "caption": "Shopping in one hand? Your thumb closes it.",
+       "colour": "Ginger Brown",
+       "format": "float_price_circle",
+       "layout": "ad",
+       "scene": "p01_s01_float_price_circle"
+      },
+      {
+       "caption": "Dog leash in hand? Your bag snaps shut.",
+       "colour": "Red",
+       "format": "corner_seal_badge",
+       "layout": "ad",
+       "scene": "p01_s02_corner_seal_badge"
+      },
+      {
+       "caption": "Arms full of presents. The bag stays shut.",
+       "colour": "Black",
+       "format": "split_color_panel",
+       "layout": "ad",
+       "scene": "p01_s03_split_color_panel"
+      },
+      {
+       "caption": "Hot coffee? Close it with your thumb.",
+       "colour": "Chocolate",
+       "format": "stacked_numerals_corner",
+       "layout": "ad",
+       "scene": "p01_s04_stacked_numerals_corner"
+      },
+      {
+       "caption": "At the door? Your keys come right out.",
+       "colour": "Red",
+       "format": "bottom_type_band",
+       "layout": "ad",
+       "scene": "p02_s05_bottom_type_band"
+      },
+      {
+       "caption": "Line behind you? Your wallet slides right out.",
+       "colour": "Black",
+       "format": "corner_ribbon_band",
+       "layout": "ad",
+       "scene": "p02_s06_corner_ribbon_band"
+      },
+      {
+       "caption": "Gloves on? Your car key comes right out.",
+       "colour": "Chocolate",
+       "format": "side_type_strip",
+       "layout": "ad",
+       "scene": "p02_s07_side_type_strip"
+      },
+      {
+       "caption": "Late home? Your keys are right there.",
+       "colour": "Chocolate",
+       "format": "top_banner_bar",
+       "layout": "ad",
+       "scene": "p02_s08_top_banner_bar"
+      },
+      {
+       "caption": "Let the strap out. Now it's a crossbody.",
+       "colour": "Red",
+       "format": "shop_awning",
+       "layout": "ad",
+       "scene": "p03_s09_shop_awning"
+      },
+      {
+       "caption": "Her gift is waiting by her plate.",
+       "colour": "Red",
+       "format": "frame_border_offer",
+       "layout": "ad",
+       "scene": "p03_s10_frame_border_offer"
+      },
+      {
+       "caption": "For your sister, from you.",
+       "colour": "Ginger Brown",
+       "format": "flat_ink_stamp_overlay",
+       "layout": "ad",
+       "scene": "p03_s11_flat_ink_stamp_overlay"
+      },
+      {
+       "caption": "Short strap for dinner. Long for the walk.",
+       "colour": "Chocolate",
+       "format": "edge_half_badge",
+       "layout": "ad",
+       "scene": "p03_s12_edge_half_badge"
+      }
+     ],
+     "videos": []
     }
    ]
   }
