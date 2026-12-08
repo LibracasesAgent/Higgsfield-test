@@ -3950,7 +3950,7 @@
   "colour": "",
   "faces": "none",
   "usable": "yes",
-  "note": "alice keys in secue side pocket",
+  "note": "alice keys in secue side pocket (moments relabelled by eye 2026-12-08: keys into side zip pocket 4.5-7.5 s, zipped shut 8-10 s)",
   "text": "none",
   "auto": true,
   "fps": 59.94,
@@ -3967,37 +3967,55 @@
      "zip_hand"
     ],
     "q": "good",
-    "desc": "hand pulls black bag's gold side zip, other hand on strap"
+    "desc": "hand pulls black bag's gold side zip open, other hand on strap"
+   },
+   {
+    "t": 5.5,
+    "tags": [
+     "home",
+     "side_zip",
+     "pocket",
+     "packing",
+     "zip_hand"
+    ],
+    "q": "good",
+    "desc": "hand slides car keys into the gold side zip pocket of black bag"
    },
    {
     "t": 6.71,
     "tags": [
      "home",
      "side_zip",
-     "strap",
-     "zip",
+     "pocket",
+     "packing",
      "zip_hand"
     ],
     "q": "good",
-    "desc": "hand works gold side zip, other hand holds strap rings"
+    "desc": "car keys go into the side zip pocket, other hand holds strap rings"
+   },
+   {
+    "t": 9.5,
+    "tags": [
+     "home",
+     "side_zip",
+     "pocket",
+     "zip",
+     "zip_hand",
+     "closing"
+    ],
+    "q": "good",
+    "desc": "hand zips the side pocket closed over the keys"
    },
    {
     "t": 11.19,
     "tags": [
      "home",
      "side_zip",
+     "pocket",
      "strap"
     ],
-    "q": "weak",
-    "desc": "hand flat over black bag's side zip, other hand on strap"
-   },
-   {
-    "t": 15.66,
-    "tags": [
-     "home"
-    ],
-    "q": "weak",
-    "desc": "fourth frame missing from sheet, not seen"
+    "q": "good",
+    "desc": "hand flat over black bag's closed side zip pocket, other hand on strap"
    }
   ],
   "design": "eyelet"
