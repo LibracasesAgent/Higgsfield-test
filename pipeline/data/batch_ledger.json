@@ -5203,8 +5203,8 @@
    "hooks": 4,
    "seed": 1,
    "status": "uploaded",
-   "folder": "B061r2 – 2026-12-08 – Hobo 2.0 Christmas – 12 statics",
-   "link": "https://drive.google.com/drive/folders/1K02ighQHi_bLTrDtMECsOEj3PPdG0fL_",
+   "folder": "B061 – 2026-12-08 – Hobo 2.0 Christmas – 12 statics + 3 projects",
+   "link": "https://drive.google.com/drive/folders/1YXJetSs16eW46lcLdORp9D5vYRdmL8Jp",
    "ads": [
     {
      "name": "LC_261208_Hobo20_Christmas_B061_S01_lunchtagchai",
@@ -5375,6 +5375,43 @@
      "fp": "s|ad|AS06.png|crossbody on the train. handbag at dinner.",
      "label": "Crossbody on the train. Handbag at dinner.",
      "flags": []
+    },
+    {
+     "name": "LC_261208_Hobo20_Christmas_B061_P02_H1_momslunch",
+     "kind": "video",
+     "fp": "v|does your mom keep turning around to check her bag at lunch?|",
+     "label": "Does your mom keep turning around to check her bag at lunch?",
+     "flags": [
+      "scorecard: speech 85% (target >= 85%); pause 0.90s (target <= 0.8 s); 1 repeated shots (target <= 0)"
+     ]
+    },
+    {
+     "name": "LC_261208_Hobo20_Christmas_B061_P02_H2_momslunch",
+     "kind": "video",
+     "fp": "v|watch this strap clip a handbag to a restaurant chair.|",
+     "label": "Watch this strap clip a handbag to a restaurant chair.",
+     "flags": [
+      "scorecard: pause 0.90s (target <= 0.8 s); 2 repeated shots (target <= 0)",
+      "body differs from H1 (body match 14.5; under 10 = the same body): look at qa/P02.jpg"
+     ]
+    },
+    {
+     "name": "LC_261208_Hobo20_Christmas_B061_P02_H3_momslunch",
+     "kind": "video",
+     "fp": "v|before you wrap another scarf for mom, look at this handbag.|",
+     "label": "Before you wrap another scarf for Mom, look at this handbag.",
+     "flags": [
+      "scorecard: speech 84% (target >= 85%); pause 0.90s (target <= 0.8 s)"
+     ]
+    },
+    {
+     "name": "LC_261208_Hobo20_Christmas_B061_P02_H4_momslunch",
+     "kind": "video",
+     "fp": "v|packed restaurant, and mom keeps turning around to check her handbag.|",
+     "label": "Packed restaurant, and Mom keeps turning around to check her handbag.",
+     "flags": [
+      "scorecard: pause 0.90s (target <= 0.8 s); 1 repeated shots (target <= 0)"
+     ]
     }
    ]
   }

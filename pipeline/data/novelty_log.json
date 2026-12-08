@@ -1100,7 +1100,101 @@
      ]
     },
     {
-     "clips": [],
+     "clips": [
+      {
+       "scene": "xmas_shop_street"
+      },
+      {
+       "scene": "xmas_tree_floor"
+      },
+      {
+       "scene": "restaurant_chair"
+      },
+      {
+       "scene": "xmas_party_table"
+      },
+      {
+       "clip_id": "1PkP56aGjs6ZI2Hr3tRpJz4Qyy8hSN5qT"
+      },
+      {
+       "clip_id": "1EUn2G9e3MybyEgwQsdUaXgsbXu3bQXfa"
+      },
+      {
+       "clip_id": "1BIyTpW4MOBNJ3dCrNJ24FmqaoI8gTMnz"
+      },
+      {
+       "clip_id": "1q92559Q2tuT8XdkFxrNeoJ9r-S_8bymJ"
+      },
+      {
+       "clip_id": "102anEGqkM2gnS6c0FR615wAqdjCFVxhR"
+      },
+      {
+       "clip_id": "1uXgrPZLbk7r6YAhgTcw7-6twlZDfSRsO"
+      },
+      {
+       "clip_id": "1T2xv_vzw4SUZpcq9_rzhmS7GNeWXIEg6"
+      },
+      {
+       "clip_id": "1c9QcJMIyC4PI56UK2oXvmrVQEuRc5nx8"
+      },
+      {
+       "clip_id": "1FFnl2Gi3bfeQMOyhEvvh1BuvE_DQA61K"
+      },
+      {
+       "clip_id": "1q4iylS5UTrzCRPCxYtV8h2GO8i_RAJd_"
+      },
+      {
+       "clip_id": "154I_wJBJBSRmvQRZ7o90FkUnhdh2YgoN"
+      },
+      {
+       "clip_id": "1-9zQrGLHjuze_qWD0LOSugGqZivp7HPR"
+      },
+      {
+       "clip_id": "1I9WcHLd5KaIANP9QzC69YCO4pKa7vhmH"
+      },
+      {
+       "clip_id": "1k5t-OSFD1AOBHVK1C9LD14pOsK_M8u3A"
+      },
+      {
+       "clip_id": "1ETdwChKeZM9UwyYdxaAAu3Hz__0p-1QK"
+      },
+      {
+       "clip_id": "11tqk2IZR6czbE_Rol_zpxOSGyApOQDmy"
+      },
+      {
+       "clip_id": "17d0r1M1O-b-lX-Udll54t89HJyjgqCKl"
+      },
+      {
+       "clip_id": "1oxUdLpppTglKB5vHrLfaT0hsFWr7G5LG"
+      },
+      {
+       "clip_id": "1juPX-JUyhBssX6HkWEaTlZSS1WdrwQZz"
+      },
+      {
+       "clip_id": "11poF1pVppESMbpDqGtIrZTpBoR9ut1pK"
+      },
+      {
+       "clip_id": "1Hqw6w4u05Kp8CjuNu4Hvt37q_f2egxfJ"
+      },
+      {
+       "clip_id": "1rPHuXrIPMpEdfpE4SBCUw-kmiugOHU8V"
+      },
+      {
+       "clip_id": "19E8Mg91i8vmBe6AvTp8hY1PFpdLRjtiC"
+      },
+      {
+       "clip_id": "1TKLbTtGCIdOSyM1eE4YR6Xis6SklYKDT"
+      },
+      {
+       "clip_id": "1vC03P1A_eTO8tavCEUVV_vTR6MtYeIVX"
+      },
+      {
+       "clip_id": "1kI-6j376x_OJEMyqMJqLb8jsE82zHutI"
+      },
+      {
+       "clip_id": "1oWnYbZ3oxsUjlNVJBCq6up4u877bO_YF"
+      }
+     ],
      "date": "2026-12-08",
      "name": "B061 – 2026-12-08 – Hobo 2.0 Christmas – 12 statics + 3 projects",
      "statics": [
@@ -1189,7 +1283,45 @@
        "scene": "p03_s12_gate_dinner_split"
       }
      ],
-     "videos": []
+     "videos": [
+      {
+       "angle": "momslunch",
+       "chapters": [
+        "Grace's mom has a habit at restaurants. She hangs her handbag on the back of her chair, then turns around to check on it. Again and again, the whole meal.",
+        "Every Christmas, she tells Grace not to buy her anything. This year, Grace doesn't listen, because she knows exactly what her mom needs.",
+        "She gives her mom the Hobo 2.0. It's a handbag with a little strap that loops around her chair and clips on.",
+        "At the restaurant, her mom loops that little strap around her chair and clips it, and the bag stays right where she left it.",
+        "Now she doesn't turn around once. She just eats her lunch and talks with Grace, and the bag stays put.",
+        "Then on the crowded sidewalk back to the car, she zips it up and the two zipper pulls clip together, so nobody squeezing past can unzip it.",
+        "If your mom tells you not to buy her anything, get her the Hobo 2.0 anyway. It's fifty percent off right now, plus a free pouch wallet for her cards, and free shipping. Tap the link below."
+       ],
+       "hook": "Does your mom keep turning around to check her bag at lunch?",
+       "hook_type": "question",
+       "script": "U02",
+       "structure": "gift_reveal"
+      },
+      {
+       "angle": "momslunch",
+       "hook": "Watch this strap clip a handbag to a restaurant chair.",
+       "hook_type": "question",
+       "script": "U02",
+       "structure": "gift_reveal"
+      },
+      {
+       "angle": "momslunch",
+       "hook": "Before you wrap another scarf for Mom, look at this handbag.",
+       "hook_type": "question",
+       "script": "U02",
+       "structure": "gift_reveal"
+      },
+      {
+       "angle": "momslunch",
+       "hook": "Packed restaurant, and Mom keeps turning around to check her handbag.",
+       "hook_type": "question",
+       "script": "U02",
+       "structure": "gift_reveal"
+      }
+     ]
     },
     {
      "clips": [],
