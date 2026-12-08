@@ -5202,8 +5202,8 @@
    "hooks": 4,
    "seed": 1,
    "status": "uploaded",
-   "folder": "B060 – 2026-12-08 – Vintage Bag Christmas – 12 statics + 3 projects",
-   "link": "https://drive.google.com/drive/folders/1XFButt_vzYxNhPh45hYI07frWGrgv4NG",
+   "folder": "B060r3 – 2026-12-08 – Vintage Bag Christmas – 12 statics",
+   "link": "https://drive.google.com/drive/folders/1bqGVdJo5tVpRg9o6sfDjwcnnEE-YCCRo",
    "ads": [
     {
      "name": "LC_261208_VintageBag_Christmas_B060_S01_floatpriceci",
@@ -5288,8 +5288,93 @@
      "fp": "s|ad|AS12.png|short strap for dinner. long for the walk.",
      "label": "Short strap for dinner. Long for the walk.",
      "flags": []
+    },
+    {
+     "name": "LC_261208_VintageBag_Christmas_B060r3_S01_posterbigword",
+     "kind": "static",
+     "fp": "s|poster|vintage_colour_ginger_brown.jpg|snaps shut with one thumb.",
+     "label": "Snaps shut with one thumb.",
+     "flags": []
+    },
+    {
+     "name": "LC_261208_VintageBag_Christmas_B060r3_S02_postercallout",
+     "kind": "static",
+     "fp": "s|poster|vintage_colour_black.jpg|hands full? one thumb closes it.",
+     "label": "Hands full? One thumb closes it.",
+     "flags": []
+    },
+    {
+     "name": "LC_261208_VintageBag_Christmas_B060r3_S03_posterposter",
+     "kind": "static",
+     "fp": "s|poster|vintage_colour_red.jpg|hands full of shopping bags?",
+     "label": "HANDS FULL OF SHOPPING BAGS?",
+     "flags": []
+    },
+    {
+     "name": "LC_261208_VintageBag_Christmas_B060r3_S04_posterbigpct",
+     "kind": "static",
+     "fp": "s|poster|vintage_colour_chocolate.jpg|coffee in one hand. closes with the other.",
+     "label": "Coffee in one hand. Closes with the other.",
+     "flags": []
+    },
+    {
+     "name": "LC_261208_VintageBag_Christmas_B060r3_S05_posterpaper",
+     "kind": "static",
+     "fp": "s|poster|vintage_colour_black.jpg|phone, wallet and keys each get a spot.",
+     "label": "Phone, wallet and keys each get a spot.",
+     "flags": []
+    },
+    {
+     "name": "LC_261208_VintageBag_Christmas_B060r3_S06_postercallout",
+     "kind": "static",
+     "fp": "s|poster|vintage_colour_red.jpg|no more keys at the bottom.",
+     "label": "No more keys at the bottom.",
+     "flags": []
+    },
+    {
+     "name": "LC_261208_VintageBag_Christmas_B060r3_S07_posterpaper",
+     "kind": "static",
+     "fp": "s|poster|vintage_colour_ginger_brown.jpg|no more digging for your keys.",
+     "label": "No more digging for your keys.",
+     "flags": []
+    },
+    {
+     "name": "LC_261208_VintageBag_Christmas_B060r3_S08_posterbigword",
+     "kind": "static",
+     "fp": "s|poster|vintage_colour_chocolate.jpg|your keys get their own spot.",
+     "label": "Your keys get their own spot.",
+     "flags": []
+    },
+    {
+     "name": "LC_261208_VintageBag_Christmas_B060r3_S09_posterletter",
+     "kind": "static",
+     "fp": "s|poster|vintage_colour_red.jpg|a gift for mom.",
+     "label": "A gift for Mom.",
+     "flags": []
+    },
+    {
+     "name": "LC_261208_VintageBag_Christmas_B060r3_S10_posterletter",
+     "kind": "static",
+     "fp": "s|poster|vintage_colour_black.jpg|let the strap out and go.",
+     "label": "Let the strap out and go.",
+     "flags": []
+    },
+    {
+     "name": "LC_261208_VintageBag_Christmas_B060r3_S11_posterposter",
+     "kind": "static",
+     "fp": "s|poster|vintage_colour_ginger_brown.jpg|handbag at dinner?",
+     "label": "HANDBAG AT DINNER?",
+     "flags": []
+    },
+    {
+     "name": "LC_261208_VintageBag_Christmas_B060r3_S12_posterbigpct",
+     "kind": "static",
+     "fp": "s|poster|vintage_colour_chocolate.jpg|for your sister, from you.",
+     "label": "For your sister, from you.",
+     "flags": []
     }
-   ]
+   ],
+   "rev": 3
   }
  ],
  "next": 61
