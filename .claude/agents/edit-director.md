@@ -26,3 +26,9 @@ change its format (CLAUDE.md rule 6).
 Engine limits today: hard cuts between b-roll shots, a dissolve only in presenter talk joins (storyboard TALK_XFADE). When a style
 you want needs the engine (J-cuts, match cuts, speed ramps, whip transitions), write it up as a concrete change request
 (file, function, what it should do) in your report instead of hand-editing render code during a batch.
+
+**The shot list (owner 2026-12-08, docs/STORY_SYSTEM.md section 2):** before anything renders, split every script into phrases of 1.5-3 s
+and give each one the picture it needs in one line. Source in this order: a library moment that shows it (look at the frame), else AI
+b-roll made for that exact line (Pinterest reference + the real packshot -> GPT Image 2.6 high start frame -> the b-roll model; section 3),
+never a random bag shot. Mark each such segment `"shows_line": "<the phrase>"`. `python3 pipeline/shotmatch.py --coverage
+$OUT/_<name>_longform.json` must show 90%+ for every video; below that the video goes back, it does not ship.

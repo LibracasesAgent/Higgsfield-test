@@ -8,6 +8,7 @@ a moment's tags against them (`score`). make_batch.ugc_board picks each phrase's
 
   python3 pipeline/shotmatch.py "Keys go in one gold side zip, phone in the other."     # -> the wants of a phrase
 """
+import os
 import re
 import sys
 
@@ -328,7 +329,47 @@ def audit_lines(rows):
     return bad, unv
 
 
+def coverage(lf, idx=None, skip=()):
+    """How much of a rendered video's narration has a picture that shows what is said (owner 2026-12-08: "whatever the narrator is
+    saying is not matching the video ... very minimum part"). Every spoken shot is one of: 'match' (its labels answer the line's specific
+    wants), 'mismatch', 'planned' (the spec's segment carries `shows_line`: an AI b-roll clip made for exactly that line, or a library
+    shot the edit director picked for it by eye), 'unchecked' (a story line no label can judge and nobody planned a picture for: the
+    random b-roll the owner sees). Returns {spoken, match, planned, mismatch, unchecked (seconds), share (match+planned / spoken),
+    rows}."""
+    t, words = 0.0, lf.get("transcript") or []
+    acc = dict(spoken=0.0, match=0.0, planned=0.0, mismatch=0.0, unchecked=0.0)
+    rows = []
+    for s in lf.get("segments") or []:
+        L = float(s.get("dur") or 0)
+        a, b = t, t + L
+        t = b
+        src = str(s.get("src") or "")
+        if not L or src in skip or src.startswith("talk/") or "/talk/" in src:
+            continue
+        said = said_in(words, a, b)
+        if not said or OFFER_RX.search(said):
+            continue
+        acc["spoken"] += L
+        tg = shows(src, s.get("start", 0), L, s.get("speed", 1.0), idx)
+        v, sp = verify(tg, said)
+        kind = "planned" if s.get("shows_line") else ("match" if sp and v == "ok" else "mismatch" if v == "mismatch" else
+                                                     "unchecked")
+        acc[kind] += L
+        rows.append(dict(at=round(a, 2), dur=round(L, 2), words=said, kind=kind, src=src_key(src)[:24]))
+    acc = {k: round(v, 1) for k, v in acc.items()}
+    acc["share"] = round((acc["match"] + acc["planned"]) / acc["spoken"], 3) if acc["spoken"] else 1.0
+    acc["rows"] = rows
+    return acc
+
+
 if __name__ == "__main__":
+    if sys.argv[1:2] == ["--coverage"]:       # python3 pipeline/shotmatch.py --coverage $OUT/_<name>_longform.json ...
+        import json as _j
+        for f in sys.argv[2:]:
+            c = coverage(_j.load(open(f)))
+            print(f"{os.path.basename(f)[:60]}: {c['share']:.0%} of {c['spoken']:.0f}s narration shows what is said "
+                  f"(match {c['match']}s, planned {c['planned']}s, mismatch {c['mismatch']}s, unchecked {c['unchecked']}s)")
+        sys.exit(0)
     import json as _json
     if sys.argv[1:2] == ["--audit"]:          # python3 pipeline/shotmatch.py --audit $OUT/_<name>_longform.json
         for f in sys.argv[2:]:

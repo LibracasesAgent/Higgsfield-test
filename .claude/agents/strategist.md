@@ -61,12 +61,12 @@ script has been made into a video"). Before writing, read 3-4 of the real creato
   specifics ("Linda from work", "my lipstick could leak and ruin everything"); every feature arrives as the end of an annoyance with
   its consequence ("if a lipstick leaks, it ruins one pocket, not the whole bag"); a turn about who she is ("not too much for a woman
   who has taste"); the deal as the payoff of an open loop; spoken rhythm.
-- **Our form of it (owner 2026-12-07, "you decide"): a character story told by the narrator about a named woman**, not a testimonial:
-  "Diane is 61, and for years she told herself this bag was too flashy for her. Then she noticed whose voice that was: Linda from work."
-  The narrator knows her (her sister, her friend, her daughter), tells her moment in the past or present tense, and the lived details
-  are scenario details, never results she "got". At least half the projects of a batch are character stories; the rest may be "you"
-  stories (you are in the moment) for demos. Never "I bought / I love / my bag" from an invented customer; Susan (the maker persona)
-  and her claims (handmade, 31 years, arthritis, closing the workshop, last bags) only once the owner confirms them in writing.
+- **Winner first, never a made-up person (owner 2026-12-08, replacing the 2026-12-07 "character story" rule):** every project remakes
+  ONE named winner (docs/STORY_SYSTEM.md section 1): keep its speaker, premise, promise, proof and offer position, improve the telling
+  (a sharper first 3 s, a cleaner order, proof the footage shows, the theme as one touch). No invented "Rita" / "Joanne". The winners
+  today are Susan the maker (client-approved story; no NEW claims) and the honest customer turn ("I almost didn't buy this ...").
+- The last beat before the offer turns the story to the viewer: why this bag fits HER life, then the offer, then "Tap the link below."
+- Every phrase you write must have a picture: write each chapter's `show` so the edit director can find or make that exact shot.
 - Read the whole script out loud before handing it over: if any line sounds like an ad wrote it, rewrite it.
 
 **Statics look real or they don't ship (owner 2026-12-08: "see the hand ... not even real ... these will cost us our client").**

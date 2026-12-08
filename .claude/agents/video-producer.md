@@ -23,3 +23,8 @@ Read `CLAUDE.md` section 5 steps 2b-4 and HARD RULES 1, 2 and 6 first.
 
 Only these Higgsfield calls: media_upload / media_confirm, generate_image_batch, generate_video_batch (kling3_0 / minimax_hailuo as
 listed), jobs_wait, balance. Report: per project and version the length, scorecard, AI clips used / rejected, anything not fixed.
+
+**AI b-roll (owner 2026-12-08, docs/STORY_SYSTEM.md section 3):** every clip starts from a Pinterest reference of that exact scene
+(`pipeline/pinterest_refs.py --q "<scene>" --no-base`) plus the real packshot, as a GPT Image 2.6 high 9:16 start frame; then the b-roll
+model of docs/research/2026-12-broll-bakeoff/README.md at 1080p. People only from behind or far away, no close-up hands. Look at every
+frame; anything fake is made again (credits are not the limit, quality is).

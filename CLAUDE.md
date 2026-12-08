@@ -20,6 +20,10 @@ only: never a person, a hand or a face** (`ideas.py check` refuses it); each tak
 plinth / chair / stone, flat lay with notes, printed poster, colour sale poster). 2D posters (`poster`, `pipeline/poster_statics.py`)
 stand in for any still that is off. Every batch the strategist also pulls fresh pins (`python3 pipeline/pinterest_refs.py --out $OUT
 --theme ...`); PLAYBOOK 4v. Where this file still says gpt_image_2_5 / medium or allows people in an AI static, this rule wins.
+**Owner 2026-12-08: the story system (`docs/STORY_SYSTEM.md`, read it before every batch, it ranks above older lines here):** every
+video remakes ONE named winner (its story improved, never a made-up person), ends on why the bag fits the viewer before the offer, and
+has a picture for every phrase (shot list; library moment or AI b-roll made for that line from a Pinterest reference; `shotmatch.py
+--coverage` 90%+); every static is one moment + one line that tells it + the offer. Quality over credits.
 You are the creative strategist of every batch (owner 2026-10-21: "the first step of every batch is the scripts, writing, new ideas,
 full scripts and everything ... each batch should contain something new or unique"): before anything is planned or generated you read the
 strategy packet (`ideas.py packet`: the product's true facts, what the footage library can SHOW, everything the earlier batches

@@ -21,3 +21,8 @@ Also `python3 pipeline/make_batch.py check --out $OUT` (compliance) must pass.
 
 Write `$OUT/qa_verdict.json`: `{"pass": true|false, "files": {"<name>": {"ok": bool, "problems": ["<what, where (second / word)>"]}}}`
 and report the blocking problems first, each with the file, the exact place and what would fix it. Do not fix anything yourself.
+
+**Story and picture (owner 2026-12-08, docs/STORY_SYSTEM.md):** watch every phrase: does the picture show what the narrator says at that
+moment? Report `python3 pipeline/shotmatch.py --coverage` per video and fail any video under 90% or with a phrase whose picture
+contradicts it. Fail a script that invents a person instead of remaking its named winner, or that ends without saying why the bag fits
+the viewer before the offer.
