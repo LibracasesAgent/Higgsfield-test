@@ -356,7 +356,7 @@ def callout(a, bag, W, H):
     if a.get("sub"):
         f2, l2 = block(d, a["sub"], DIDONE_I, 46, W - 200, 1)
         y = draw_lines(d, l2, f2, acc, 72, y + 4)
-    margin = 250                               # the labels live in the side margins, never on the bag
+    margin = int(a.get("margin", 250))         # the labels live in the side margins, never on the bag (smaller: a bigger bag)
     box = place(c, bag, W / 2, H - 150, W - 2 * margin - 20, H - 150 - (y + 70))
     fl = HAND(50)
     lh = int(sum(fl.getmetrics()) * 0.92)
@@ -379,7 +379,7 @@ def callout(a, bag, W, H):
         d.ellipse([px - 9, py - 9, px + 9, py + 9], fill=acc, outline=bg, width=3)
         draw_lines(d, ls2, fl, ink, tx, ty, align="left" if left else "right", lh=0.92, kind="label")
     if offer(a):
-        pill(c, d, W / 2, H - 120, offer(a), acc, bg, 44)
+        pill(c, d, W / 2, H - 120, offer(a), acc, bg, int(a.get("pill_size", 44)))
     return c
 
 
