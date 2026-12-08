@@ -14,7 +14,7 @@ import sys
 
 # what a phrase asks for: tag -> (words that ask for it, weight). Specific features weigh most (a line about the clasp needs the clasp).
 WANT = {
-    "snap": (r"snaps?|clasps?|clicks?|magnet\w*|buckles?|fasten\w*|one[- ]hand|closures?|clos(?:e|es|ing)", 5),
+    "snap": (r"snaps?|clasps?|clicks?(?!\s+(?:buy|the link|here|below))|magnet\w*|buckles?|fasten\w*|one[- ]hand|closures?|clos(?:e|es|ing)", 5),
     "side_zip": (r"side zips?|gold (?:side )?zips?|zips? on (?:each|both|either) side|each side", 5),
     "zip": (r"zips?|zippers?|zipped|unzip\w*", 3),
     "zip_hand": (r"opens?|pull\w*|slides?|unzip\w*|open and close", 2),
