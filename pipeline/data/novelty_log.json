@@ -4121,6 +4121,102 @@
       },
       {
        "clip_id": "1eIpessC5UOT86ZKBhkyunH9V3W8f2CXY"
+      },
+      {
+       "clip_id": "12qiyl7FV85hnSYait8tRRCuxovMyad1L"
+      },
+      {
+       "clip_id": "11CJ79tF3sbQAlDvI8JIsjJIyTbyGdVjm"
+      },
+      {
+       "clip_id": "1ftNQdXFnvgYmcLhN12OdbC0R3YQur16X"
+      },
+      {
+       "clip_id": "1_usQ_ZJKJqd5EAu5KR1jM-pIjyQf1tWu"
+      },
+      {
+       "clip_id": "1f_9Fjvv6B2cnF8Z0lFf__xn_RJEvpLQ0"
+      },
+      {
+       "clip_id": "1audN6qYuCaN5d8O42kyq9HQKU7OUprGH"
+      },
+      {
+       "clip_id": "1_S0UvWZSIsuisD9-virT1ZPzijMaF-08"
+      },
+      {
+       "clip_id": "1G6RyG3jymGyVpCgZxqJLmQihJVNHYlM-"
+      },
+      {
+       "clip_id": "1JOPtTWzfttXuNFzJ7KI7ciQyfAKYu4x0"
+      },
+      {
+       "clip_id": "1Y2oMC5e85phr54mvZG21xJhEj0dTaI2J"
+      },
+      {
+       "clip_id": "1T-dMODm60gHJ4YV1QHowkhXwwQ8mSMs4"
+      },
+      {
+       "clip_id": "18wOkQ9ToI66y133XanUgEZT0I4Q25Ea1"
+      },
+      {
+       "clip_id": "10c2_gZUqck6flJfON5zOlmQDhXXWBqNT"
+      },
+      {
+       "clip_id": "1T9jkUynTVM406VuPbvnj6ZJB5TmECMx2"
+      },
+      {
+       "clip_id": "1IZyntRG7-VHd01spVJms3AQObclRPzUn"
+      },
+      {
+       "clip_id": "13WPNZDUpQdyDm4VKoJezn1StKDv4ixu4"
+      },
+      {
+       "clip_id": "1f7GnzS0MEhMODNOxh34xkeJ28bjzWR9x"
+      },
+      {
+       "clip_id": "1TIc3blFRxaHvZyWpOCe6nGyPxXb88wL2"
+      },
+      {
+       "clip_id": "1-MELBfFjv1pQEB9J4w8-fHE49UxveIDi"
+      },
+      {
+       "clip_id": "1JWa0uaB2tihKsVO4NghfMVAvqJxYXGbC"
+      },
+      {
+       "clip_id": "1C9xk64VLWK7Z2IDYf2RzvYUZZX5v-JL1"
+      },
+      {
+       "clip_id": "117P6aO1ank_vR6tSzwyFXsBI_ZpDAHtq"
+      },
+      {
+       "clip_id": "1V_Gl2uqBjEzrNrP-PuwY79zL2cnbTgeR"
+      },
+      {
+       "clip_id": "1AriDjPfyIVhLoq87oLqWzhn5iIpwsAQR"
+      },
+      {
+       "clip_id": "10uhhKdeKztcGarl-uoLMO4kJk8phF54N"
+      },
+      {
+       "clip_id": "1Z8iNqLT_lv441Ow6mTbJ7kMkCFizByxm"
+      },
+      {
+       "clip_id": "1rW8joq7MZKj_AKkX4IJJzjfgqlnMg8ph"
+      },
+      {
+       "clip_id": "1AZt4Xmc2UCLCeOIUsDndJfEIpG1NKKUY"
+      },
+      {
+       "clip_id": "19-PoZr5P0ig7n-K8ebaMqOTshi6XbaW9"
+      },
+      {
+       "clip_id": "10P7VEuWg8XrzZjwgFEFYSX8AAAX9Khdj"
+      },
+      {
+       "clip_id": "1x-9cSXeUtyq2HsuUU9p8BASaqDpzWlpi"
+      },
+      {
+       "clip_id": "1NORAQDH7zeOuu8q_6p2ujibtk6V6Q8-0"
       }
      ],
      "date": "2026-12-08",
@@ -4240,6 +4336,72 @@
        "hook_type": "promise",
        "script": "U01",
        "structure": "maker_goodbye"
+      },
+      {
+       "angle": "honestfirst",
+       "chapters": [
+        "I'm Susan. I've made this hobo bag for three decades, and I mean it: don't buy it yet. Not until you know exactly what you're getting.",
+        "It's soft leather, and every seam is stitched by hand, not by a machine. That's why the seams hold, even when it's packed full.",
+        "There's a hidden pocket on the back, flat against your body. Your cash and cards stay there, where you can feel them, even in a busy crowd.",
+        "Inside, divided compartments. Your keys in one, your phone in another, so you're never digging for your keys again.",
+        "I'm telling you all this first because I'd rather you buy it knowing why it's worth it. Whether it's for you, or wrapped for someone at Christmas.",
+        "Now you know exactly what you're getting. After three decades, I'm closing my workshop, and these are the last bags I'll make. Right now they're fifty percent off, with a matching wallet free. Tap the link below."
+       ],
+       "hook": "Before you buy one of my bags, let me be completely honest.",
+       "hook_type": "warning",
+       "script": "U02",
+       "structure": "honest_first"
+      },
+      {
+       "angle": "honestfirst",
+       "hook": "Ever had a bag's seams come loose within a month?",
+       "hook_type": "warning",
+       "script": "U02",
+       "structure": "honest_first"
+      },
+      {
+       "angle": "honestfirst",
+       "hook": "The real reason my bags hold up when they're packed full.",
+       "hook_type": "warning",
+       "script": "U02",
+       "structure": "honest_first"
+      },
+      {
+       "angle": "honestfirst",
+       "hook": "Most bags leave your cards right on top. These keep them flat against you.",
+       "hook_type": "warning",
+       "script": "U02",
+       "structure": "honest_first"
+      },
+      {
+       "angle": "wroteme",
+       "chapters": [
+        "A woman wrote to me the other day. Your bags are lovely, she wrote, but can you make them easier to afford? This time, I said yes. And here's why now.",
+        "I'm Susan. For three decades I've made every bag myself. Six hours a bag, every seam by hand.",
+        "Now my workshop is coming to an end for good. And I don't want my last bags sitting in boxes after everything I put into them.",
+        "I'd rather they end up with women who'll actually carry them. To work, to the shops, out to dinner, and home again.",
+        "And they're not just pretty. Inside there are divided compartments, so you're never digging for your keys. And the leather is soft to the touch.",
+        "So if you've wanted one for a while, or you want to give one this Christmas, this is the time.",
+        "They're fifty percent off now, with a matching wallet free. When the workshop closes, it closes. Tap the link below."
+       ],
+       "hook": "Can a bag stitched by hand ever be easy to afford?",
+       "hook_type": "problem",
+       "script": "U03",
+       "structure": "honest_answer"
+      },
+      {
+       "angle": "wroteme",
+       "hook": "The real reason these hobo bags are going out now.",
+       "hook_type": "problem",
+       "script": "U03",
+       "structure": "honest_answer"
+      },
+      {
+       "angle": "wroteme",
+       "hook": "Six hours a bag, every seam by hand. Now I'm letting them go.",
+       "hook_type": "problem",
+       "script": "U03",
+       "structure": "honest_answer"
       }
      ]
     }

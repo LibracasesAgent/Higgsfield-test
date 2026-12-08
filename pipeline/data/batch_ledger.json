@@ -5325,6 +5325,76 @@
      "flags": [
       "scorecard: speech 83% (target >= 85%); pause 0.83s (target <= 0.8 s); 3 repeated shots (target <= 0)"
      ]
+    },
+    {
+     "name": "LC_261208_HoboBag_Christmas_B067_P02_H1_honestfirst",
+     "kind": "video",
+     "fp": "v|before you buy one of my bags, let me be completely honest.|",
+     "label": "Before you buy one of my bags, let me be completely honest.",
+     "flags": [
+      "scorecard: speech 81% (target >= 85%); pause 0.85s (target <= 0.8 s); 2 repeated shots (target <= 0)",
+      "footage unverified: 2 shot(s) under a feature line come from unlabelled sources: look at qa/P02H1.jpg"
+     ]
+    },
+    {
+     "name": "LC_261208_HoboBag_Christmas_B067_P02_H2_honestfirst",
+     "kind": "video",
+     "fp": "v|ever had a bag's seams come loose within a month?|",
+     "label": "Ever had a bag's seams come loose within a month?",
+     "flags": [
+      "scorecard: speech 81% (target >= 85%); pause 0.85s (target <= 0.8 s); 1 repeated shots (target <= 0)",
+      "footage unverified: 2 shot(s) under a feature line come from unlabelled sources: look at qa/P02H2.jpg"
+     ]
+    },
+    {
+     "name": "LC_261208_HoboBag_Christmas_B067_P02_H3_honestfirst",
+     "kind": "video",
+     "fp": "v|the real reason my bags hold up when they're packed full.|",
+     "label": "The real reason my bags hold up when they're packed full.",
+     "flags": [
+      "scorecard: speech 81% (target >= 85%); pause 0.85s (target <= 0.8 s); 1 repeated shots (target <= 0)",
+      "footage unverified: 2 shot(s) under a feature line come from unlabelled sources: look at qa/P02H3.jpg"
+     ]
+    },
+    {
+     "name": "LC_261208_HoboBag_Christmas_B067_P02_H4_honestfirst",
+     "kind": "video",
+     "fp": "v|most bags leave your cards right on top. these keep them flat against you.|",
+     "label": "Most bags leave your cards right on top. These keep them flat against you.",
+     "flags": [
+      "scorecard: speech 81% (target >= 85%); pause 0.85s (target <= 0.8 s); 2 repeated shots (target <= 0)",
+      "footage unverified: 2 shot(s) under a feature line come from unlabelled sources: look at qa/P02H4.jpg"
+     ]
+    },
+    {
+     "name": "LC_261208_HoboBag_Christmas_B067_P03_H2_wroteme",
+     "kind": "video",
+     "fp": "v|can a bag stitched by hand ever be easy to afford?|",
+     "label": "Can a bag stitched by hand ever be easy to afford?",
+     "flags": [
+      "scorecard: speech 79% (target >= 85%); 1 repeated shots (target <= 0)",
+      "footage unverified: 1 shot(s) under a feature line come from unlabelled sources: look at qa/P03H2.jpg"
+     ]
+    },
+    {
+     "name": "LC_261208_HoboBag_Christmas_B067_P03_H3_wroteme",
+     "kind": "video",
+     "fp": "v|the real reason these hobo bags are going out now.|",
+     "label": "The real reason these hobo bags are going out now.",
+     "flags": [
+      "scorecard: speech 79% (target >= 85%); 1 repeated shots (target <= 0)",
+      "footage unverified: 1 shot(s) under a feature line come from unlabelled sources: look at qa/P03H3.jpg"
+     ]
+    },
+    {
+     "name": "LC_261208_HoboBag_Christmas_B067_P03_H4_wroteme",
+     "kind": "video",
+     "fp": "v|six hours a bag, every seam by hand. now i'm letting them go.|",
+     "label": "Six hours a bag, every seam by hand. Now I'm letting them go.",
+     "flags": [
+      "scorecard: speech 78% (target >= 85%); 1 repeated shots (target <= 0)",
+      "footage unverified: 1 shot(s) under a feature line come from unlabelled sources: look at qa/P03H4.jpg"
+     ]
     }
    ]
   }
