@@ -5203,8 +5203,8 @@
    "hooks": 4,
    "seed": 1,
    "status": "uploaded",
-   "folder": "B062r3 – 2026-12-08 – Hobo Bag Christmas – 12 statics",
-   "link": "https://drive.google.com/drive/folders/1pAZISnXSch5Z0KqnDQExbY-NILxL4mIC",
+   "folder": "B062 – 2026-12-08 – Hobo Bag Christmas – 12 statics + 7 projects",
+   "link": "https://drive.google.com/drive/folders/1_hVHYtHEYjw1ViecwKgNIPOscxS8_6Hv",
    "ads": [
     {
      "name": "LC_261208_HoboBag_Christmas_B062r3_S01_editorial",
@@ -5289,6 +5289,119 @@
      "fp": "s|poster|hobo_bag_colour_red.jpg|christmas crowds? cards in the hidden back pocket.",
      "label": "Christmas crowds? Cards in the hidden back pocket.",
      "flags": []
+    },
+    {
+     "name": "LC_261208_HoboBag_Christmas_B062_P04_H1_coffeetest",
+     "kind": "video",
+     "fp": "v|a hot drink in one hand. can you reach your card?|",
+     "label": "A hot drink in one hand. Can you reach your card?",
+     "flags": [
+      "scorecard: speech 83% (target >= 85%); pause 0.88s (target <= 0.8 s); 1 repeated shots (target <= 0)"
+     ]
+    },
+    {
+     "name": "LC_261208_HoboBag_Christmas_B062_P04_H2_coffeetest",
+     "kind": "video",
+     "fp": "v|how to pay at a busy counter without putting your drink down.|",
+     "label": "How to pay at a busy counter without putting your drink down.",
+     "flags": [
+      "scorecard: speech 82% (target >= 85%); pause 1.83s (target <= 0.8 s); shot 4.5s (target <= 4 s); 1 repeated shots (target <= 0)"
+     ]
+    },
+    {
+     "name": "LC_261208_HoboBag_Christmas_B062_P04_H3_coffeetest",
+     "kind": "video",
+     "fp": "v|one hand on your drink, the other one digging for your card.|",
+     "label": "One hand on your drink, the other one digging for your card.",
+     "flags": [
+      "scorecard: speech 84% (target >= 85%); pause 0.88s (target <= 0.8 s); 1 repeated shots (target <= 0)"
+     ]
+    },
+    {
+     "name": "LC_261208_HoboBag_Christmas_B062_P04_H4_coffeetest",
+     "kind": "video",
+     "fp": "v|the hidden back pocket sits flat against you in a crowd.|",
+     "label": "The hidden back pocket sits flat against you in a crowd.",
+     "flags": [
+      "scorecard: speech 84% (target >= 85%); pause 0.88s (target <= 0.8 s); 1 repeated shots (target <= 0)"
+     ]
+    },
+    {
+     "name": "LC_261208_HoboBag_Christmas_B062_P05_H1_lightswalk",
+     "kind": "video",
+     "fp": "v|two grandkids, one for each hand. where does her bag go?|",
+     "label": "Two grandkids, one for each hand. Where does her bag go?",
+     "flags": [
+      "scorecard: speech 76% (target >= 85%); pause 1.01s (target <= 0.8 s); shot 4.1s (target <= 4 s); 1 repeated shots (target <= 0)"
+     ]
+    },
+    {
+     "name": "LC_261208_HoboBag_Christmas_B062_P05_H2_lightswalk",
+     "kind": "video",
+     "fp": "v|watch one long strap turn this handbag into a crossbody.|",
+     "label": "Watch one long strap turn this handbag into a crossbody.",
+     "flags": [
+      "length 54.7s (want 55-85s)",
+      "scorecard: speech 77% (target >= 85%); pause 1.01s (target <= 0.8 s); shot 4.1s (target <= 4 s); 1 repeated shots (target <= 0)"
+     ]
+    },
+    {
+     "name": "LC_261208_HoboBag_Christmas_B062_P05_H3_lightswalk",
+     "kind": "video",
+     "fp": "v|two little hands to hold, and your bag slides off your shoulder.|",
+     "label": "Two little hands to hold, and your bag slides off your shoulder.",
+     "flags": [
+      "scorecard: speech 77% (target >= 85%); pause 1.01s (target <= 0.8 s); shot 4.1s (target <= 4 s); 1 repeated shots (target <= 0)",
+      "body differs from H1 (body match 12.3; under 10 = the same body): look at qa/P05.jpg"
+     ]
+    },
+    {
+     "name": "LC_261208_HoboBag_Christmas_B062_P05_H4_lightswalk",
+     "kind": "video",
+     "fp": "v|if you can hold two little hands, this bag goes hands free.|",
+     "label": "If you can hold two little hands, this bag goes hands free.",
+     "flags": [
+      "scorecard: speech 76% (target >= 85%); pause 1.01s (target <= 0.8 s); shot 4.1s (target <= 4 s); 1 repeated shots (target <= 0)",
+      "body differs from H1 (body match 12.3; under 10 = the same body): look at qa/P05.jpg"
+     ]
+    },
+    {
+     "name": "LC_261208_HoboBag_Christmas_B062_P06_H1_dontgetme",
+     "kind": "video",
+     "fp": "v|watch the hardest person on your list unzip this gift.|",
+     "label": "Watch the hardest person on your list unzip this gift.",
+     "flags": [
+      "length 54.8s (want 55-85s)",
+      "scorecard: pause 0.96s (target <= 0.8 s); 1 repeated shots (target <= 0)"
+     ]
+    },
+    {
+     "name": "LC_261208_HoboBag_Christmas_B062_P06_H2_dontgetme",
+     "kind": "video",
+     "fp": "v|who on your gift list always says she needs nothing at all?|",
+     "label": "Who on your gift list always says she needs nothing at all?",
+     "flags": [
+      "length 54.6s (want 55-85s)",
+      "scorecard: pause 0.96s (target <= 0.8 s); 1 repeated shots (target <= 0)"
+     ]
+    },
+    {
+     "name": "LC_261208_HoboBag_Christmas_B062_P06_H3_dontgetme",
+     "kind": "video",
+     "fp": "v|before you skip her gift, see what comes inside this box.|",
+     "label": "Before you skip her gift, see what comes inside this box.",
+     "flags": [
+      "scorecard: pause 0.96s (target <= 0.8 s); 1 repeated shots (target <= 0)"
+     ]
+    },
+    {
+     "name": "LC_261208_HoboBag_Christmas_B062_P06_H4_dontgetme",
+     "kind": "video",
+     "fp": "v|the hidden extra in this gift: a matching wallet inside.|",
+     "label": "The hidden extra in this gift: a matching wallet inside.",
+     "flags": [
+      "scorecard: pause 0.96s (target <= 0.8 s); 1 repeated shots (target <= 0)"
+     ]
     }
    ]
   }
