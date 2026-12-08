@@ -1,0 +1,520 @@
+{
+ "stills": [
+  {
+   "id": "AS01",
+   "use": "static",
+   "scene": "p01_s01_float_price_circle",
+   "kind": "hand",
+   "colour": "Ginger Brown",
+   "layout": "ad",
+   "format": "float_price_circle",
+   "tag": "floatpriceci",
+   "words": [
+    "50% OFF",
+    "Shopping in one hand? Your thumb closes it."
+   ],
+   "ref": "/tmp/run/vint1208/site/vintage_colour_ginger_brown.jpg",
+   "aspect": "4:5",
+   "file": "ai/AS01.png",
+   "model": "gpt_image_2_5",
+   "params": {
+    "quality": "medium",
+    "resolution": "2k",
+    "aspect_ratio": "4:5"
+   },
+   "slot": 0,
+   "prompt": "A real candid phone photo cropped at the shoulders (no face), with one clean designed graphic layer: a large flat red circle floating at the right edge with the offer in bold white type (a graphic, not an object in the scene); the photo: a woman in a camel wool coat on a busy shopping street, paper shopping bags hanging from one gloved hand, the thumb of her other hand pressing the brass flap clasp of the real bag worn at her hip, whole and closed; the story line in big clean type at the bottom; winter daylight, real fabric. A shopping street in winter daylight, a woman cropped at the shoulders in a camel wool coat, paper shopping bags hanging from her left gloved hand, her right thumb pressing the brass flap clasp of the ginger brown Vintage Bag worn closed and whole at her hip. The exact handbag from the reference image, unchanged: same colour (ginger brown), same shape and proportions, same handles or straps, same zipper pulls and hardware, same stitching and finish. Do not redesign it. The handbag is closed and zipped; its inside is never shown. The only words in the image, each exactly once and spelled exactly as written: \"50% OFF\" / \"Shopping in one hand? Your thumb closes it.\". Set them as clean, legible type, big, sharp and easy to read on a small phone screen (the main line spans most of the picture's width), never over the handbag. No other text anywhere: no logos, no brand names, no labels or writing on the handbag, no watermark. The offer \"50% OFF\" is the boldest, largest wording in the picture, read in under a second, with perfectly drawn numerals and percent sign. The line \"Shopping in one hand? Your thumb closes it.\" is the second voice of the ad: smaller than the offer but clearly readable on a phone, never tiny or faint; the picture shows the moment it tells. Only hands and forearms are in the frame: no head, no face. Every photographic part looks like a real photograph: true-to-life light and colour, real textures and materials, small natural imperfections, nothing glossy, plastic or computer-generated. Portrait 4:5 composition, the handbag large and clearly visible.",
+   "est_credits": 2.5
+  },
+  {
+   "id": "AS02",
+   "use": "static",
+   "scene": "p01_s02_corner_seal_badge",
+   "kind": "hand",
+   "colour": "Red",
+   "layout": "ad",
+   "format": "corner_seal_badge",
+   "tag": "cornersealba",
+   "words": [
+    "50% OFF",
+    "Dog leash in hand? Your bag snaps shut."
+   ],
+   "ref": "/tmp/run/vint1208/site/vintage_colour_red.jpg",
+   "aspect": "4:5",
+   "file": "ai/AS02.png",
+   "model": "gpt_image_2_5",
+   "params": {
+    "quality": "medium",
+    "resolution": "2k",
+    "aspect_ratio": "4:5"
+   },
+   "slot": 1,
+   "prompt": "A real candid photo, with one clean designed graphic layer: a large round deep-red seal badge in the top right corner with the offer in bold cream type, the story line in big clean white type across the bottom. The photo: a winter park path, a woman cropped at the shoulders (no face), her left gloved hand holding a dog leash taut with a small dog pulling ahead, the thumb of her right hand pressing the brass flap clasp of the real bag worn crossbody at her hip, whole and closed; soft overcast light. The offer is NOT printed on anything in the scene: it sits only in the designed graphic layer, never on the bag. A park path in soft winter light, a woman cropped at the shoulders, her left gloved hand holding a dog leash with a small dog pulling ahead, her right thumb pressing the brass flap clasp of the red Vintage Bag worn crossbody, closed and whole, at her hip. The exact handbag from the reference image, unchanged: same colour (red), same shape and proportions, same handles or straps, same zipper pulls and hardware, same stitching and finish. Do not redesign it. The handbag is closed and zipped; its inside is never shown. The only words in the image, each exactly once and spelled exactly as written: \"50% OFF\" / \"Dog leash in hand? Your bag snaps shut.\". Set them as clean, legible type, big, sharp and easy to read on a small phone screen (the main line spans most of the picture's width), never over the handbag. No other text anywhere: no logos, no brand names, no labels or writing on the handbag, no watermark. The offer \"50% OFF\" is the boldest, largest wording in the picture, read in under a second, with perfectly drawn numerals and percent sign. The line \"Dog leash in hand? Your bag snaps shut.\" is the second voice of the ad: smaller than the offer but clearly readable on a phone, never tiny or faint; the picture shows the moment it tells. Only hands and forearms are in the frame: no head, no face. Every photographic part looks like a real photograph: true-to-life light and colour, real textures and materials, small natural imperfections, nothing glossy, plastic or computer-generated. Portrait 4:5 composition, the handbag large and clearly visible.",
+   "est_credits": 2.5
+  },
+  {
+   "id": "AS03",
+   "use": "static",
+   "scene": "p01_s03_split_color_panel",
+   "kind": "hand",
+   "colour": "Black",
+   "layout": "ad",
+   "format": "split_color_panel",
+   "tag": "splitcolorpa",
+   "words": [
+    "50% OFF",
+    "Arms full of presents. The bag stays shut."
+   ],
+   "ref": "/tmp/run/vint1208/site/vintage_colour_black.jpg",
+   "aspect": "4:5",
+   "file": "ai/AS03.png",
+   "model": "gpt_image_2_5",
+   "params": {
+    "quality": "medium",
+    "resolution": "2k",
+    "aspect_ratio": "4:5"
+   },
+   "slot": 2,
+   "prompt": "A real candid photo cropped at the shoulders (no face) filling the left two thirds, and a solid deep-red designed panel filling the right third with the offer stacked in huge cream type (a graphic panel, not in the scene); the photo: a woman's arms hold a stack of brown-paper parcels tied with twine, the real bag worn crossbody at her hip, whole and closed with its brass clasp clearly snapped; the story line in big clean type along the bottom of the photo; soft front-porch daylight, real paper texture. On a front porch in soft winter daylight, a woman cropped at the shoulders carries a stack of brown-paper parcels tied with twine in both arms, the black Vintage Bag worn crossbody at her hip, closed and whole, its brass clasp snapped. The exact handbag from the reference image, unchanged: same colour (black), same shape and proportions, same handles or straps, same zipper pulls and hardware, same stitching and finish. Do not redesign it. The handbag is closed and zipped; its inside is never shown. The only words in the image, each exactly once and spelled exactly as written: \"50% OFF\" / \"Arms full of presents. The bag stays shut.\". Set them as clean, legible type, big, sharp and easy to read on a small phone screen (the main line spans most of the picture's width), never over the handbag. No other text anywhere: no logos, no brand names, no labels or writing on the handbag, no watermark. The offer \"50% OFF\" is the boldest, largest wording in the picture, read in under a second, with perfectly drawn numerals and percent sign. The line \"Arms full of presents. The bag stays shut.\" is the second voice of the ad: smaller than the offer but clearly readable on a phone, never tiny or faint; the picture shows the moment it tells. Only hands and forearms are in the frame: no head, no face. Every photographic part looks like a real photograph: true-to-life light and colour, real textures and materials, small natural imperfections, nothing glossy, plastic or computer-generated. Portrait 4:5 composition, the handbag large and clearly visible.",
+   "est_credits": 2.5
+  },
+  {
+   "id": "AS04",
+   "use": "static",
+   "scene": "p01_s04_stacked_numerals_corner",
+   "kind": "hand",
+   "colour": "Chocolate",
+   "layout": "ad",
+   "format": "stacked_numerals_corner",
+   "tag": "stackednumer",
+   "words": [
+    "50% OFF",
+    "Hot coffee? Close it with your thumb."
+   ],
+   "ref": "/tmp/run/vint1208/site/vintage_colour_chocolate.jpg",
+   "aspect": "4:5",
+   "file": "ai/AS04.png",
+   "model": "gpt_image_2_5",
+   "params": {
+    "quality": "medium",
+    "resolution": "2k",
+    "aspect_ratio": "4:5"
+   },
+   "slot": 3,
+   "prompt": "A real close-up photo at a cafe counter, with one clean designed graphic layer: the offer set in huge stacked cream numerals with a thin red outline in the bottom left corner (a graphic, not printed on anything in the scene); the photo: one hand (cropped, no face) holds a plain white takeaway coffee cup with no writing, the thumb of the other hand presses the brass flap clasp of the real bag standing whole and closed on the counter, large in frame; the story line in big clean type above; morning cafe light, light steam, no logos. A cafe counter in morning light, a hand holding a plain white takeaway coffee cup, the other hand's thumb pressing the brass flap clasp of the chocolate Vintage Bag standing closed and whole on the counter, a blurred espresso machine behind. The exact handbag from the reference image, unchanged: same colour (chocolate), same shape and proportions, same handles or straps, same zipper pulls and hardware, same stitching and finish. Do not redesign it. The handbag is closed and zipped; its inside is never shown. The only words in the image, each exactly once and spelled exactly as written: \"50% OFF\" / \"Hot coffee? Close it with your thumb.\". Set them as clean, legible type, big, sharp and easy to read on a small phone screen (the main line spans most of the picture's width), never over the handbag. No other text anywhere: no logos, no brand names, no labels or writing on the handbag, no watermark. The offer \"50% OFF\" is the boldest, largest wording in the picture, read in under a second, with perfectly drawn numerals and percent sign. The line \"Hot coffee? Close it with your thumb.\" is the second voice of the ad: smaller than the offer but clearly readable on a phone, never tiny or faint; the picture shows the moment it tells. Only hands and forearms are in the frame: no head, no face. Every photographic part looks like a real photograph: true-to-life light and colour, real textures and materials, small natural imperfections, nothing glossy, plastic or computer-generated. Portrait 4:5 composition, the handbag large and clearly visible.",
+   "est_credits": 2.5
+  },
+  {
+   "id": "AS05",
+   "use": "static",
+   "scene": "p02_s05_bottom_type_band",
+   "kind": "behind",
+   "colour": "Red",
+   "layout": "ad",
+   "format": "bottom_type_band",
+   "tag": "bottomtypeba",
+   "words": [
+    "50% OFF",
+    "At the door? Your keys come right out."
+   ],
+   "ref": "/tmp/run/vint1208/site/vintage_colour_red.jpg",
+   "aspect": "4:5",
+   "file": "ai/AS05.png",
+   "model": "gpt_image_2_5",
+   "params": {
+    "quality": "medium",
+    "resolution": "2k",
+    "aspect_ratio": "4:5"
+   },
+   "slot": 4,
+   "prompt": "A real candid photo seen from behind (no face), with one designed graphic layer: a solid deep-green type band across the bottom fifth carrying the offer in huge cream letters, the story line in big white type over the top of the photo. The photo: daytime at a house front door with a wreath, a woman in a wool coat from behind, the real bag on her shoulder, whole and closed, her hand pulling a ring of house keys out from under its flap toward the lock. The offer is NOT printed on anything in the scene: it sits only in the designed graphic layer, never on the bag. A house front door with a pine wreath in soft daylight, a woman seen from behind in a wool coat, the red Vintage Bag on her shoulder, closed and whole, her hand pulling a ring of house keys out from under its flap toward the lock. The exact handbag from the reference image, unchanged: same colour (red), same shape and proportions, same handles or straps, same zipper pulls and hardware, same stitching and finish. Do not redesign it. The handbag is closed and zipped; its inside is never shown. The only words in the image, each exactly once and spelled exactly as written: \"50% OFF\" / \"At the door? Your keys come right out.\". Set them as clean, legible type, big, sharp and easy to read on a small phone screen (the main line spans most of the picture's width), never over the handbag. No other text anywhere: no logos, no brand names, no labels or writing on the handbag, no watermark. The offer \"50% OFF\" is the boldest, largest wording in the picture, read in under a second, with perfectly drawn numerals and percent sign. The line \"At the door? Your keys come right out.\" is the second voice of the ad: smaller than the offer but clearly readable on a phone, never tiny or faint; the picture shows the moment it tells. The one person in the picture is seen only from behind, turned away from the camera. No face is visible anywhere: nobody looks at the camera, every other person is far away, blurred and facing away. Every photographic part looks like a real photograph: true-to-life light and colour, real textures and materials, small natural imperfections, nothing glossy, plastic or computer-generated. Portrait 4:5 composition, the handbag large and clearly visible.",
+   "est_credits": 2.5
+  },
+  {
+   "id": "AS06",
+   "use": "static",
+   "scene": "p02_s06_corner_ribbon_band",
+   "kind": "hand",
+   "colour": "Black",
+   "layout": "ad",
+   "format": "corner_ribbon_band",
+   "tag": "cornerribbon",
+   "words": [
+    "50% OFF",
+    "Line behind you? Your wallet slides right out."
+   ],
+   "ref": "/tmp/run/vint1208/site/vintage_colour_black.jpg",
+   "aspect": "4:5",
+   "file": "ai/AS06.png",
+   "model": "gpt_image_2_5",
+   "params": {
+    "quality": "medium",
+    "resolution": "2k",
+    "aspect_ratio": "4:5"
+   },
+   "slot": 5,
+   "prompt": "A real candid photo cropped at the shoulders (no face), with one designed graphic layer: a bold diagonal red band across the top left corner carrying the offer in big white type, the story line in big clean type along the bottom. The photo: a busy cafe counter, the real bag worn on her shoulder, whole and closed, its brass snap tab fastened, her hand holding up a slim wallet she just took out to pay, a coffee cup waiting on the counter; warm morning light. The offer is NOT printed on anything in the scene: it sits only in the designed graphic layer, never on the bag. A busy cafe counter in warm morning light, a woman cropped at the shoulders, the black Vintage Bag on her shoulder, closed and whole, its brass snap tab fastened, her hand holding up a slim wallet she just took out to pay, a coffee cup on the counter. The exact handbag from the reference image, unchanged: same colour (black), same shape and proportions, same handles or straps, same zipper pulls and hardware, same stitching and finish. Do not redesign it. The handbag is closed and zipped; its inside is never shown. The only words in the image, each exactly once and spelled exactly as written: \"50% OFF\" / \"Line behind you? Your wallet slides right out.\". Set them as clean, legible type, big, sharp and easy to read on a small phone screen (the main line spans most of the picture's width), never over the handbag. No other text anywhere: no logos, no brand names, no labels or writing on the handbag, no watermark. The offer \"50% OFF\" is the boldest, largest wording in the picture, read in under a second, with perfectly drawn numerals and percent sign. The line \"Line behind you? Your wallet slides right out.\" is the second voice of the ad: smaller than the offer but clearly readable on a phone, never tiny or faint; the picture shows the moment it tells. Only hands and forearms are in the frame: no head, no face. Every photographic part looks like a real photograph: true-to-life light and colour, real textures and materials, small natural imperfections, nothing glossy, plastic or computer-generated. Portrait 4:5 composition, the handbag large and clearly visible.",
+   "est_credits": 2.5
+  },
+  {
+   "id": "AS07",
+   "use": "static",
+   "scene": "p02_s07_side_type_strip",
+   "kind": "behind",
+   "colour": "Chocolate",
+   "layout": "ad",
+   "format": "side_type_strip",
+   "tag": "sidetypestri",
+   "words": [
+    "50% OFF",
+    "Gloves on? Your car key comes right out."
+   ],
+   "ref": "/tmp/run/vint1208/site/vintage_colour_chocolate.jpg",
+   "aspect": "4:5",
+   "file": "ai/AS07.png",
+   "model": "gpt_image_2_5",
+   "params": {
+    "quality": "medium",
+    "resolution": "2k",
+    "aspect_ratio": "4:5"
+   },
+   "slot": 6,
+   "prompt": "A real candid photo from behind (no face), with one designed graphic layer: a tall cream strip down the left edge with the offer stacked in huge red letters, the story line in big clean white type at the bottom. The photo: a woman in a wool coat walking across a winter parking lot toward her car, the real bag on her shoulder, whole and closed, her gloved hand pulling a car key out from under its flap; cold clear light. The offer is NOT printed on anything in the scene: it sits only in the designed graphic layer, never on the bag. A winter parking lot in cold clear light, a woman seen from behind in a wool coat walking toward her car, the chocolate Vintage Bag on her shoulder, closed and whole, her gloved hand pulling a car key out from under its flap. The exact handbag from the reference image, unchanged: same colour (chocolate), same shape and proportions, same handles or straps, same zipper pulls and hardware, same stitching and finish. Do not redesign it. The handbag is closed and zipped; its inside is never shown. The only words in the image, each exactly once and spelled exactly as written: \"50% OFF\" / \"Gloves on? Your car key comes right out.\". Set them as clean, legible type, big, sharp and easy to read on a small phone screen (the main line spans most of the picture's width), never over the handbag. No other text anywhere: no logos, no brand names, no labels or writing on the handbag, no watermark. The offer \"50% OFF\" is the boldest, largest wording in the picture, read in under a second, with perfectly drawn numerals and percent sign. The line \"Gloves on? Your car key comes right out.\" is the second voice of the ad: smaller than the offer but clearly readable on a phone, never tiny or faint; the picture shows the moment it tells. The one person in the picture is seen only from behind, turned away from the camera. No face is visible anywhere: nobody looks at the camera, every other person is far away, blurred and facing away. Every photographic part looks like a real photograph: true-to-life light and colour, real textures and materials, small natural imperfections, nothing glossy, plastic or computer-generated. Portrait 4:5 composition, the handbag large and clearly visible.",
+   "est_credits": 2.5
+  },
+  {
+   "id": "AS08",
+   "use": "static",
+   "scene": "p02_s08_top_banner_bar",
+   "kind": "hand",
+   "colour": "Chocolate",
+   "layout": "ad",
+   "format": "top_banner_bar",
+   "tag": "topbannerbar",
+   "words": [
+    "50% OFF",
+    "Late home? Your keys are right there."
+   ],
+   "ref": "/tmp/run/vint1208/site/vintage_colour_chocolate.jpg",
+   "aspect": "4:5",
+   "file": "ai/AS08.png",
+   "model": "gpt_image_2_5",
+   "params": {
+    "quality": "medium",
+    "resolution": "2k",
+    "aspect_ratio": "4:5"
+   },
+   "slot": 7,
+   "prompt": "A real candid photo cropped at the shoulders (no face), side-on, with one designed graphic layer: a bold red banner bar across the top with the offer in huge white letters, the story line in big clean type at the bottom. The photo: night, a warmly lit apartment hallway, a woman at her own apartment door, the real bag worn crossbody, whole and closed, her hand taking a ring of keys from under its flap; real wall textures. The offer is NOT printed on anything in the scene: it sits only in the designed graphic layer, never on the bag. A warmly lit apartment hallway at night, a woman cropped at the shoulders seen side-on at her apartment door, the chocolate Vintage Bag worn crossbody, closed and whole, her hand taking a ring of keys from under its flap. The exact handbag from the reference image, unchanged: same colour (chocolate), same shape and proportions, same handles or straps, same zipper pulls and hardware, same stitching and finish. Do not redesign it. The handbag is closed and zipped; its inside is never shown. The only words in the image, each exactly once and spelled exactly as written: \"50% OFF\" / \"Late home? Your keys are right there.\". Set them as clean, legible type, big, sharp and easy to read on a small phone screen (the main line spans most of the picture's width), never over the handbag. No other text anywhere: no logos, no brand names, no labels or writing on the handbag, no watermark. The offer \"50% OFF\" is the boldest, largest wording in the picture, read in under a second, with perfectly drawn numerals and percent sign. The line \"Late home? Your keys are right there.\" is the second voice of the ad: smaller than the offer but clearly readable on a phone, never tiny or faint; the picture shows the moment it tells. Only hands and forearms are in the frame: no head, no face. Every photographic part looks like a real photograph: true-to-life light and colour, real textures and materials, small natural imperfections, nothing glossy, plastic or computer-generated. Portrait 4:5 composition, the handbag large and clearly visible.",
+   "est_credits": 2.5
+  },
+  {
+   "id": "AS09",
+   "use": "static",
+   "scene": "p03_s09_shop_awning",
+   "kind": "behind",
+   "colour": "Red",
+   "layout": "ad",
+   "format": "shop_awning",
+   "tag": "shopawning",
+   "words": [
+    "50% OFF",
+    "Let the strap out. Now it's a crossbody."
+   ],
+   "ref": "/tmp/run/vint1208/site/vintage_colour_red.jpg",
+   "aspect": "4:5",
+   "file": "ai/AS09.png",
+   "model": "gpt_image_2_5",
+   "params": {
+    "quality": "medium",
+    "resolution": "2k",
+    "aspect_ratio": "4:5"
+   },
+   "slot": 8,
+   "prompt": "A real candid photo from behind (no face): a woman in a dark wool coat walks under a striped shop awning printed with the offer in huge letters, the real bag worn crossbody, its long strap clearly running across her back to the bag at her hip, whole and closed; the story line in big clean type at the bottom; evening street lights, real fabric. An evening shopping street, a woman seen from behind in a dark wool coat walking under a striped shop awning, the red Vintage Bag worn crossbody with its long strap across her back, the bag closed and whole at her hip. The exact handbag from the reference image, unchanged: same colour (red), same shape and proportions, same handles or straps, same zipper pulls and hardware, same stitching and finish. Do not redesign it. The handbag is closed and zipped; its inside is never shown. The only words in the image, each exactly once and spelled exactly as written: \"50% OFF\" / \"Let the strap out. Now it's a crossbody.\". Set them as clean, legible type, big, sharp and easy to read on a small phone screen (the main line spans most of the picture's width), never over the handbag. No other text anywhere: no logos, no brand names, no labels or writing on the handbag, no watermark. The offer \"50% OFF\" is the boldest, largest wording in the picture, read in under a second, with perfectly drawn numerals and percent sign. The line \"Let the strap out. Now it's a crossbody.\" is the second voice of the ad: smaller than the offer but clearly readable on a phone, never tiny or faint; the picture shows the moment it tells. The one person in the picture is seen only from behind, turned away from the camera. No face is visible anywhere: nobody looks at the camera, every other person is far away, blurred and facing away. Every photographic part looks like a real photograph: true-to-life light and colour, real textures and materials, small natural imperfections, nothing glossy, plastic or computer-generated. Portrait 4:5 composition, the handbag large and clearly visible.",
+   "est_credits": 2.5
+  },
+  {
+   "id": "AS10",
+   "use": "static",
+   "scene": "p03_s10_frame_border_offer",
+   "kind": "object",
+   "colour": "Red",
+   "layout": "ad",
+   "format": "frame_border_offer",
+   "tag": "framebordero",
+   "words": [
+    "50% OFF",
+    "MOM",
+    "Her gift is waiting by her plate."
+   ],
+   "ref": "/tmp/run/vint1208/site/vintage_colour_red.jpg",
+   "aspect": "4:5",
+   "file": "ai/AS10.png",
+   "model": "gpt_image_2_5",
+   "params": {
+    "quality": "medium",
+    "resolution": "2k",
+    "aspect_ratio": "4:5"
+   },
+   "slot": 9,
+   "prompt": "A real photo of a set holiday dinner table framed by one clean designed graphic layer: a thin deep-red border around the whole image with the offer in bold cream type set into the bottom border (a graphic, not on anything at the table); the photo: a folded cream place card reading the word MOM in red calligraphy in front of a plate, the real bag standing whole and closed on the table beside the plate with a red satin bow tied to its strap, nothing hiding it; candles, pine, linen napkin, warm low light, no people; the story line in big clean type at the top. A set holiday dinner table in warm candlelight, a plate and a linen napkin, a folded cream place card, the red Vintage Bag standing closed and whole on the table beside the plate with a red satin bow on its strap, no people. The exact handbag from the reference image, unchanged: same colour (red), same shape and proportions, same handles or straps, same zipper pulls and hardware, same stitching and finish. Do not redesign it. The handbag is closed and zipped; its inside is never shown. The only words in the image, each exactly once and spelled exactly as written: \"50% OFF\" / \"MOM\" / \"Her gift is waiting by her plate.\". Set them as clean, legible type, big, sharp and easy to read on a small phone screen (the main line spans most of the picture's width), never over the handbag. No other text anywhere: no logos, no brand names, no labels or writing on the handbag, no watermark. The offer \"50% OFF\" is the boldest, largest wording in the picture, read in under a second, with perfectly drawn numerals and percent sign. The lines \"MOM\" / \"Her gift is waiting by her plate.\" are the second voice of the ad: smaller than the offer but clearly readable on a phone, never tiny or faint; the picture shows the moment they tell. Nobody is in the picture, not even blurred in the background. Every photographic part looks like a real photograph: true-to-life light and colour, real textures and materials, small natural imperfections, nothing glossy, plastic or computer-generated. Portrait 4:5 composition, the handbag large and clearly visible.",
+   "est_credits": 2.5
+  },
+  {
+   "id": "AS11",
+   "use": "static",
+   "scene": "p03_s11_flat_ink_stamp_overlay",
+   "kind": "object",
+   "colour": "Ginger Brown",
+   "layout": "ad",
+   "format": "flat_ink_stamp_overlay",
+   "tag": "flatinkstamp",
+   "words": [
+    "50% OFF",
+    "For your sister, from you."
+   ],
+   "ref": "/tmp/run/vint1208/site/vintage_colour_ginger_brown.jpg",
+   "aspect": "4:5",
+   "file": "ai/AS11.png",
+   "model": "gpt_image_2_5",
+   "params": {
+    "quality": "medium",
+    "resolution": "2k",
+    "aspect_ratio": "4:5"
+   },
+   "slot": 10,
+   "prompt": "A real close-up photo on a dark wooden table, with one clean designed graphic layer: a large round red ink-stamp-style mark printed flat over the top right of the image with the offer in it (a graphic overlay, not on any paper in the scene); the photo: a cream envelope with a red wax seal and a plain cream card with no writing, the real bag lying whole and closed next to them, large in frame, a fountain pen and a pine sprig; the story line in large clean handwriting-style type at the bottom; warm lamp light, real paper fibers. A dark wooden table in warm lamp light: a cream envelope with a broken red wax seal, a cream card standing up, the ginger brown Vintage Bag lying closed and whole beside it, a fountain pen and a pine sprig. The exact handbag from the reference image, unchanged: same colour (ginger brown), same shape and proportions, same handles or straps, same zipper pulls and hardware, same stitching and finish. Do not redesign it. The handbag is closed and zipped; its inside is never shown. The only words in the image, each exactly once and spelled exactly as written: \"50% OFF\" / \"For your sister, from you.\". Set them as clean, legible type, big, sharp and easy to read on a small phone screen (the main line spans most of the picture's width), never over the handbag. No other text anywhere: no logos, no brand names, no labels or writing on the handbag, no watermark. The offer \"50% OFF\" is the boldest, largest wording in the picture, read in under a second, with perfectly drawn numerals and percent sign. The line \"For your sister, from you.\" is the second voice of the ad: smaller than the offer but clearly readable on a phone, never tiny or faint; the picture shows the moment it tells. Nobody is in the picture, not even blurred in the background. Every photographic part looks like a real photograph: true-to-life light and colour, real textures and materials, small natural imperfections, nothing glossy, plastic or computer-generated. Portrait 4:5 composition, the handbag large and clearly visible.",
+   "est_credits": 2.5
+  },
+  {
+   "id": "AS12",
+   "use": "static",
+   "scene": "p03_s12_edge_half_badge",
+   "kind": "behind",
+   "colour": "Chocolate",
+   "layout": "ad",
+   "format": "edge_half_badge",
+   "tag": "edgehalfbadg",
+   "words": [
+    "50% OFF",
+    "Short strap for dinner. Long for the walk."
+   ],
+   "ref": "/tmp/run/vint1208/site/vintage_colour_chocolate.jpg",
+   "aspect": "4:5",
+   "file": "ai/AS12.png",
+   "model": "gpt_image_2_5",
+   "params": {
+    "quality": "medium",
+    "resolution": "2k",
+    "aspect_ratio": "4:5"
+   },
+   "slot": 11,
+   "prompt": "A real candid photo from behind (no face), with one designed graphic layer: a big half-circle cream badge cut by the right edge with the offer in bold red type, the story line in big clean white type at the bottom. The photo: night, a woman in a dark wool coat just stepping out of a warmly lit restaurant onto the sidewalk, the real bag hanging at her side, whole and closed, her hand sliding the strap buckle to make the strap longer before the walk home; street lights, real textures. The offer is NOT printed on anything in the scene: it sits only in the designed graphic layer, never on the bag. Night, a woman seen from behind just outside a warmly lit restaurant entrance, close framing at her hip, the chocolate Vintage Bag hanging at her side, closed and whole, her hand sliding the strap buckle to lengthen the strap, the buckle large and well lit. The exact handbag from the reference image, unchanged: same colour (chocolate), same shape and proportions, same handles or straps, same zipper pulls and hardware, same stitching and finish. Do not redesign it. The handbag is closed and zipped; its inside is never shown. The only words in the image, each exactly once and spelled exactly as written: \"50% OFF\" / \"Short strap for dinner. Long for the walk.\". Set them as clean, legible type, big, sharp and easy to read on a small phone screen (the main line spans most of the picture's width), never over the handbag. No other text anywhere: no logos, no brand names, no labels or writing on the handbag, no watermark. The offer \"50% OFF\" is the boldest, largest wording in the picture, read in under a second, with perfectly drawn numerals and percent sign. The line \"Short strap for dinner. Long for the walk.\" is the second voice of the ad: smaller than the offer but clearly readable on a phone, never tiny or faint; the picture shows the moment it tells. The one person in the picture is seen only from behind, turned away from the camera. No face is visible anywhere: nobody looks at the camera, every other person is far away, blurred and facing away. Every photographic part looks like a real photograph: true-to-life light and colour, real textures and materials, small natural imperfections, nothing glossy, plastic or computer-generated. Portrait 4:5 composition, the handbag large and clearly visible.",
+   "est_credits": 2.5
+  },
+  {
+   "id": "AV01",
+   "use": "clip",
+   "scene": "xmas_party_table",
+   "kind": "object",
+   "colour": "Red",
+   "ref": "/tmp/run/vint1208/site/vintage_colour_red.jpg",
+   "aspect": "9:16",
+   "file": "ai/AV01.png",
+   "model": "gpt_image_2_5",
+   "params": {
+    "quality": "medium",
+    "resolution": "2k",
+    "aspect_ratio": "9:16"
+   },
+   "prompt": "Photorealistic candid lifestyle photograph, natural light, shot on a 35mm lens, shallow depth of field, true-to-life colours, fine film grain, no text, no logos, no watermark. The exact handbag from the reference image, unchanged: same colour (red), same shape and proportions, same handles or straps, same zipper pulls and hardware, same stitching and finish. Do not redesign it. The handbag rests closed on a chair beside a table set for a Christmas dinner party, candles, crackers and glasses of water softly blurred, warm evening light. No people. Vertical 9:16 composition, the handbag clearly visible, large in the frame, with space around it.",
+   "est_credits": 2.5
+  },
+  {
+   "id": "AV02",
+   "use": "clip",
+   "scene": "xmas_shop_street",
+   "kind": "worn",
+   "colour": "Ginger Brown",
+   "ref": "/tmp/run/vint1208/site/vintage_colour_ginger_brown.jpg",
+   "aspect": "9:16",
+   "file": "ai/AV02.png",
+   "model": "gpt_image_2_5",
+   "params": {
+    "quality": "medium",
+    "resolution": "2k",
+    "aspect_ratio": "9:16"
+   },
+   "prompt": "Photorealistic candid lifestyle photograph, natural light, shot on a 35mm lens, shallow depth of field, true-to-life colours, fine film grain, no text, no logos, no watermark. The exact handbag from the reference image, unchanged: same colour (ginger brown), same shape and proportions, same handles or straps, same zipper pulls and hardware, same stitching and finish. Do not redesign it. A woman seen from behind on a festive high street in December, paper shopping bags in her hand, the handbag worn, shop windows with Christmas lights softly blurred. The picture contains no face at all: nobody is looking at the camera and no eyes, nose or mouth are visible; the top edge of the frame cuts the person off at shoulder height. Vertical 9:16 composition, the handbag clearly visible, large in the frame, with space around it.",
+   "est_credits": 2.5
+  },
+  {
+   "id": "AV04",
+   "use": "clip",
+   "scene": "xmas_door_hand",
+   "kind": "hand",
+   "colour": "Chocolate",
+   "ref": "/tmp/run/vint1208/site/vintage_colour_chocolate.jpg",
+   "aspect": "9:16",
+   "file": "ai/AV04.png",
+   "model": "gpt_image_2_5",
+   "params": {
+    "quality": "medium",
+    "resolution": "2k",
+    "aspect_ratio": "9:16"
+   },
+   "prompt": "Photorealistic candid lifestyle photograph, natural light, shot on a 35mm lens, shallow depth of field, true-to-life colours, fine film grain, no text, no logos, no watermark. The exact handbag from the reference image, unchanged: same colour (chocolate), same shape and proportions, same handles or straps, same zipper pulls and hardware, same stitching and finish. Do not redesign it. A hand lifts the handbag by its strap from the handle of a dark green front door with a Christmas wreath, warm porch light, winter evening. The picture contains no face at all: nobody is looking at the camera and no eyes, nose or mouth are visible; the top edge of the frame cuts the person off at shoulder height. Vertical 9:16 composition, the handbag clearly visible, large in the frame, with space around it.",
+   "est_credits": 2.5
+  },
+  {
+   "id": "AV08",
+   "use": "clip",
+   "scene": "xmas_station_walk",
+   "kind": "worn",
+   "colour": "Chocolate",
+   "ref": "/tmp/run/vint1208/site/vintage_colour_chocolate.jpg",
+   "aspect": "9:16",
+   "file": "ai/AV08.png",
+   "model": "gpt_image_2_5",
+   "params": {
+    "quality": "medium",
+    "resolution": "2k",
+    "aspect_ratio": "9:16"
+   },
+   "prompt": "Photorealistic candid lifestyle photograph, natural light, shot on a 35mm lens, shallow depth of field, true-to-life colours, fine film grain, no text, no logos, no watermark. The exact handbag from the reference image, unchanged: same colour (chocolate), same shape and proportions, same handles or straps, same zipper pulls and hardware, same stitching and finish. Do not redesign it. A woman seen from behind on a busy train station platform decorated for Christmas, the handbag on her shoulder, wrapped presents in her arms, warm station lights and a garland softly blurred. The picture contains no face at all: nobody is looking at the camera and no eyes, nose or mouth are visible; the top edge of the frame cuts the person off at shoulder height. Vertical 9:16 composition, the handbag clearly visible, large in the frame, with space around it.",
+   "est_credits": 2.5
+  }
+ ],
+ "clips": [
+  {
+   "id": "AC01",
+   "scene": "xmas_party_table",
+   "kind": "object",
+   "tags": [
+    "christmas",
+    "party",
+    "dinner",
+    "evening",
+    "table",
+    "handbag",
+    "placed",
+    "office party"
+   ],
+   "start": "AV01",
+   "file": "ai/clips/AC01.mp4",
+   "model": "kling3_0",
+   "params": {
+    "mode": "std",
+    "sound": "off",
+    "duration": 3,
+    "aspect_ratio": "9:16"
+   },
+   "trim": 3.0,
+   "prompt": "Subtle realistic handheld camera, slow gentle push-in toward the handbag, soft natural light shifts a little, small ambient movement in the background. The handbag stays exactly the same shape, colour and details, no morphing. No people.",
+   "est_credits": 4.5
+  },
+  {
+   "id": "AC02",
+   "scene": "xmas_shop_street",
+   "kind": "worn",
+   "tags": [
+    "christmas",
+    "shopping",
+    "street",
+    "shops",
+    "high street",
+    "walking",
+    "worn",
+    "bags",
+    "crowd",
+    "till",
+    "outdoor"
+   ],
+   "start": "AV02",
+   "file": "ai/clips/AC02.mp4",
+   "model": "minimax_hailuo",
+   "params": {
+    "variant": "minimax-2.3",
+    "duration": 6,
+    "resolution": "768",
+    "aspect_ratio": "9:16"
+   },
+   "trim": 3.2,
+   "prompt": "Candid footage, steady camera follows the woman as she walks away from the camera, the handbag sways gently on her shoulder, background softly blurred. The handbag stays exactly the same shape, colour and details, no morphing. The frame stays cut at shoulder height: no face visible.",
+   "est_credits": 6.0
+  },
+  {
+   "id": "AC04",
+   "scene": "xmas_door_hand",
+   "kind": "hand",
+   "tags": [
+    "christmas",
+    "door",
+    "wreath",
+    "home",
+    "keys",
+    "hand",
+    "arrive",
+    "evening"
+   ],
+   "start": "AV04",
+   "file": "ai/clips/AC04.mp4",
+   "model": "minimax_hailuo",
+   "params": {
+    "variant": "minimax-2.3",
+    "duration": 6,
+    "resolution": "768",
+    "aspect_ratio": "9:16"
+   },
+   "trim": 3.2,
+   "prompt": "A hand gently lifts and swings the handbag a little by its handles, camera steady with a slight push-in, soft natural light. The handbag stays exactly the same shape, colour and details, no morphing. No face, no head in frame.",
+   "est_credits": 6.0
+  },
+  {
+   "id": "AC08",
+   "scene": "xmas_station_walk",
+   "kind": "worn",
+   "tags": [
+    "christmas",
+    "station",
+    "train",
+    "platform",
+    "crowd",
+    "travel",
+    "walking",
+    "worn",
+    "shoulder",
+    "presents"
+   ],
+   "start": "AV08",
+   "file": "ai/clips/AC08.mp4",
+   "model": "minimax_hailuo",
+   "params": {
+    "variant": "minimax-2.3",
+    "duration": 6,
+    "resolution": "768",
+    "aspect_ratio": "9:16"
+   },
+   "trim": 3.2,
+   "prompt": "Candid footage, steady camera follows the woman as she walks away from the camera, the handbag sways gently on her shoulder, background softly blurred. The handbag stays exactly the same shape, colour and details, no morphing. The frame stays cut at shoulder height: no face visible.",
+   "est_credits": 6.0
+  }
+ ],
+ "est_credits": 62.5,
+ "notes": [],
+ "grade_refs": [],
+ "budget": {
+  "cap": 1000.0,
+  "tts_est": 13.5,
+  "reserve": 8.0
+ },
+ "steps": [
+  "1. Upload each distinct `ref` once (media_upload, curl PUT, media_confirm); generate every still with generate_image_batch (model/params/prompt as listed, medias [{value: media_id, role: image_references}], max 12 per call); jobs_wait; download each result to $OUT/<file>.",
+  "2. python3 pipeline/ai_gen.py gate --out $OUT ; LOOK at $OUT/qa/ai_stills.jpg (reference | still): reject any still where the bag's shape, colour, handles or hardware differ from the reference, or that looks AI: python3 pipeline/ai_gen.py reject --out $OUT AS03 ...",
+  "3. For every clip whose start still passed: generate_video_batch (start_image = that still's job id, model/params/prompt as listed); jobs_wait; download to $OUT/<file>. Clips of a rejected still are skipped. If a submission comes back with a preset recommendation instead of a job, send it again with `declined_preset_id` = that preset's id (the project never uses presets).",
+  "3b. Motion stills (AM.. clips, `use: motion`): generate_video_batch with medias [{value: <the still's job id>, role: start_image}, {value: <the same job id>, role: end_image}] (the same still first and last, so the loop has no seam), model/params/prompt as listed.",
+  "4. python3 pipeline/ai_gen.py clips --out $OUT ; LOOK at $OUT/qa/ai_clips.jpg; reject morphing / odd-hand clips with `reject` (a motion still where the bag changes shape, opens, or anything morphs: `reject AM02`). Then render as usual (it applies the result; a motion still whose clip failed ships as the still static alone).",
+  "Report: credits before -> after (balance), how many AI assets passed. Never ship a still or clip you would not believe is real."
+ ]
+}

@@ -1,0 +1,555 @@
+{
+ "product": "Vintage Bag",
+ "theme": "christmas",
+ "date": "2026-12-08",
+ "no_presenter": "no presenter",
+ "research": [
+  "Weekly brief 30 Nov - 6 Dec (0.9 days old): Vintage winners ACH - YURA - 231 - H1 (ROAS 3.41, CPA 25.6, CTR 5.94%, increase) and ACH - ANT - BRUNO - 288 H4 (2.87, CPA 26.2, keep); P01/P03 build on 231-H1, P02 on 288-H4",
+  "Neither RAW is in clip_bank.json or the transcripts; the Ad Library (read in the Higgsfield sandbox) shows the Vintage long runners' copy (Susan three reasons, 203 d); their mechanics come from c9_V2, vin_becky_testimony and the converting-stories research",
+  "docs/research/2026-12-converting-stories.md: narrator character stories about a named woman (Rose, Maria), the doubt said out loud, feature = end of an annoyance; Susan's claims not used",
+  "PLAYBOOK 4r/4s/4u + strategist.md: one bag, plain words, no dates, US English, no hook is an offer; lines on big tags (snap 223, strap 209, handheld 121, home 112, worn 54, inside 30, car 20, packing 19)",
+  "Vintage has no reviews.json entries, so no story layout: 12 ad statics in 12 invented formats, 3 image projects x 4 variations (IP1 one free hand, IP2 keys never sink, IP3 dinner by hand / home crossbody)"
+ ],
+ "projects": [
+  {
+   "id": "P01",
+   "slug": "rosefreehand",
+   "title": "Rose's free hand",
+   "structure": "one_moment",
+   "big_idea": "Rose's left hand is full of Christmas shopping, so her handbag has to close with her right hand alone, and it does: one snap.",
+   "why_new": "Improves ACH - YURA - 231 - H1 (Slouchy Vintage, ROAS 3.41, CTR 5.94%): keeps its one person / one everyday moment / the bag doing it on camera, but sets it on an obviously real hands-full moment (shopping bags in one hand on a busy shopping street) and tells it as a narrator's character story about Rose, so no invented customer speaks. No earlier Vintage batch told a named woman's one continuous moment; B058's one-hand idea was a numbered test.",
+   "hooks": [
+    {
+     "text": "Shopping bags in one hand? Watch this handbag snap shut.",
+     "type": "promise",
+     "label": "ONE HAND",
+     "show": [
+      "snap",
+      "handheld"
+     ]
+    },
+    {
+     "text": "One hand full of Christmas shopping, and your handbag is still open?",
+     "type": "question",
+     "label": "STILL OPEN?",
+     "show": [
+      "walking",
+      "worn"
+     ]
+    },
+    {
+     "text": "Other hand full? Watch this handbag close with one thumb.",
+     "type": "promise",
+     "label": "ONE THUMB",
+     "show": [
+      "handheld",
+      "snap"
+     ]
+    },
+    {
+     "text": "Before you set your shopping down to close your bag, watch this.",
+     "type": "warning",
+     "label": "WATCH THIS",
+     "show": [
+      "worn",
+      "snap"
+     ]
+    }
+   ],
+   "chapters": [
+    {
+     "kind": "point",
+     "beat": "scene",
+     "text": "Rose does the Christmas shopping for her whole family every year. She does it with one small handbag on her shoulder, the Vintage Bag.",
+     "tag": null,
+     "show": [
+      "worn",
+      "walking"
+     ],
+     "ai_clip": "xmas_shop_street"
+    },
+    {
+     "kind": "point",
+     "beat": "friction",
+     "text": "By the last store, her left hand is full of shopping bags. She pays, and her wallet has to go back in her handbag. Only her right hand is empty.",
+     "tag": null,
+     "show": [
+      "handheld",
+      "street"
+     ],
+     "ai_clip": "xmas_shop_street"
+    },
+    {
+     "kind": "proof",
+     "beat": "move",
+     "text": "So she drops the wallet in, pulls the flap down and presses once with her thumb. The clasp snaps shut. The shopping bags never leave her other hand.",
+     "tag": "ONE-HAND CLASP",
+     "show": [
+      "snap",
+      "handheld"
+     ],
+     "highlight": [
+      "snaps shut"
+     ],
+     "proof_shot": true
+    },
+    {
+     "kind": "point",
+     "beat": "second_move",
+     "text": "Then she lets the strap out longer and wears the bag across her body. Now it sits closed at her hip, and both hands can carry the shopping.",
+     "tag": "ADJUSTABLE STRAP",
+     "show": [
+      "strap",
+      "worn"
+     ],
+     "highlight": [
+      "across her body"
+     ]
+    },
+    {
+     "kind": "point",
+     "beat": "payoff",
+     "text": "She walks back to the car with her arms full. Her handbag stays shut the whole way, with her phone, wallet and keys still inside.",
+     "tag": null,
+     "show": [
+      "worn",
+      "walking"
+     ],
+     "ai_clip": "xmas_station_walk"
+    },
+    {
+     "kind": "offer",
+     "beat": "offer",
+     "text": "If you're the one carrying the shopping this Christmas, this is the bag for it. Right now the Vintage Bag is fifty percent off, with free shipping. Tap the link below.",
+     "tag": null,
+     "show": [
+      "snap",
+      "handheld"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "P02",
+   "slug": "mariatoosmall",
+   "title": "Maria said it was too small",
+   "structure": "myth_fact",
+   "big_idea": "Maria thought the Vintage Bag was too small, until she opened it: compartments inside, so her keys stop sinking under everything.",
+   "why_new": "Improves ACH - ANT - BRUNO - 288 H4 (Slouchy Vintage, ROAS 2.87, CPA 26): the Vintage creator ads that sell say a doubt out loud and answer it by opening the bag; this keeps that spine with one named woman (told by the narrator) and one doubt ('too small'), answered by what the compartments do (nothing sinks, she sees it all) and an identity turn (the big bag held more, but it also hid more). No earlier Vintage batch built a video on the size doubt or led with the inside.",
+   "hooks": [
+    {
+     "text": "Watch what fits inside this small handbag.",
+     "type": "promise",
+     "label": "LOOK INSIDE",
+     "show": [
+      "handheld",
+      "inside"
+     ]
+    },
+    {
+     "text": "Do your keys always sink to the bottom of your handbag?",
+     "type": "question",
+     "label": "KEYS SINK?",
+     "show": [
+      "inside",
+      "packing"
+     ]
+    },
+    {
+     "text": "Before you call this handbag too small, see where the keys go.",
+     "type": "warning",
+     "label": "WHERE KEYS GO",
+     "show": [
+      "snap",
+      "inside"
+     ]
+    },
+    {
+     "text": "What if your phone, wallet and keys each had a compartment?",
+     "type": "question",
+     "label": "A PLACE EACH",
+     "show": [
+      "packing",
+      "inside"
+     ]
+    }
+   ],
+   "chapters": [
+    {
+     "kind": "point",
+     "beat": "myth",
+     "text": "Maria always carried a big bag, the kind you dig around in. So when her sister gave her the Vintage Bag, a small handbag with a snap flap, her first thought was: too small.",
+     "tag": null,
+     "show": [
+      "handheld",
+      "worn"
+     ]
+    },
+    {
+     "kind": "point",
+     "beat": "fact",
+     "text": "Then she opened the flap. Inside, it's divided into compartments. Her phone went in one. Her wallet went in another. Her keys got their own.",
+     "tag": "ROOM FOR EVERYTHING",
+     "show": [
+      "inside",
+      "packing"
+     ],
+     "highlight": [
+      "compartments"
+     ]
+    },
+    {
+     "kind": "proof",
+     "beat": "proof",
+     "text": "That's when it made sense. In her big bag, the keys always sank to the bottom, under everything. In this one, they stay right where she put them.",
+     "tag": null,
+     "show": [
+      "packing",
+      "inside"
+     ],
+     "highlight": [
+      "stay right where"
+     ],
+     "proof_shot": true
+    },
+    {
+     "kind": "point",
+     "beat": "second_fact",
+     "text": "Her big bag held more, but it also hid more. This one holds what she uses every day, and when it's open she can see all of it.",
+     "tag": null,
+     "show": [
+      "inside",
+      "handheld"
+     ]
+    },
+    {
+     "kind": "point",
+     "beat": "second_fact",
+     "text": "Then one snap of the flap with her thumb, and everything stays put as she heads out the door.",
+     "tag": "ONE-HAND CLASP",
+     "show": [
+      "snap",
+      "worn"
+     ]
+    },
+    {
+     "kind": "offer",
+     "beat": "offer",
+     "text": "So if you think a small bag can't keep up, look inside this one first. The Vintage Bag is fifty percent off at the moment, with free shipping. Tap the link below.",
+     "tag": null,
+     "show": [
+      "inside",
+      "handheld"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "P03",
+   "slug": "dinnerwalkhome",
+   "title": "Dinner, then the walk home",
+   "structure": "dinner_then_home",
+   "structure_name": "Dinner, then the walk home",
+   "shape": "One evening in the season told in order in 'you' form: you arrive and carry the bag by hand, the evening runs late, you let the strap out for the cold walk home, and the bag goes home closed at your hip.",
+   "big_idea": "Carry the Vintage Bag by its short strap to the holiday dinner, then let the strap out and wear it crossbody for the cold walk home.",
+   "why_new": "Improves ACH - YURA - 231 - H1's demo (the bag shown doing its job on a person): leads with the adjustable strap, the second most filmed movement (209 moments), in one seasonal evening instead of a list of ways to wear it. No earlier Vintage batch built a whole video on the handbag-to-crossbody switch or on a holiday dinner and the walk home.",
+   "hooks": [
+    {
+     "text": "Holiday dinner, then a cold walk home: which handbag do you bring?",
+     "type": "question",
+     "label": "WHICH BAG?",
+     "show": [
+      "walking",
+      "worn"
+     ]
+    },
+    {
+     "text": "Watch a handbag turn into a crossbody for the walk home.",
+     "type": "promise",
+     "label": "SAME BAG",
+     "show": [
+      "strap",
+      "handheld"
+     ]
+    },
+    {
+     "text": "Don't hold your handbag the whole cold walk home.",
+     "type": "warning",
+     "label": "BEFORE YOU GO",
+     "show": [
+      "handheld",
+      "strap"
+     ]
+    },
+    {
+     "text": "Leftovers in both hands and a long walk home. Where's your handbag?",
+     "type": "question",
+     "label": "HANDS FULL",
+     "show": [
+      "worn",
+      "strap"
+     ]
+    }
+   ],
+   "chapters": [
+    {
+     "kind": "point",
+     "beat": "arrive",
+     "text": "It's the holiday dinner at your sister's place. You bring the Vintage Bag, a small handbag, and carry it in your hand, its strap pulled short.",
+     "tag": null,
+     "show": [
+      "handheld",
+      "home"
+     ],
+     "ai_clip": "xmas_party_table"
+    },
+    {
+     "kind": "point",
+     "beat": "table",
+     "text": "At the table, it hangs on the back of your chair. The flap is snapped shut, so your phone and keys stay inside all through dinner.",
+     "tag": null,
+     "show": [
+      "snap",
+      "home"
+     ],
+     "ai_clip": "xmas_party_table"
+    },
+    {
+     "kind": "point",
+     "beat": "late",
+     "text": "Dinner runs late, the way it always does at your sister's. Then it's coats on, hugs at the door, and a cold walk home in the dark.",
+     "tag": null,
+     "show": [
+      "walking",
+      "outdoor"
+     ],
+     "ai_clip": "xmas_station_walk"
+    },
+    {
+     "kind": "proof",
+     "beat": "switch",
+     "text": "So you let the strap out, all the way. It goes over your head and across your body, and now it's a crossbody bag.",
+     "tag": "ADJUSTABLE STRAP",
+     "show": [
+      "strap",
+      "handheld"
+     ],
+     "highlight": [
+      "across your body"
+     ],
+     "proof_shot": true
+    },
+    {
+     "kind": "point",
+     "beat": "home",
+     "text": "Your hands carry the leftovers your sister packed for you, a whole bag of them. Your handbag sits closed at your hip the whole way home, and you never once have to hold it.",
+     "tag": null,
+     "show": [
+      "worn",
+      "walking"
+     ],
+     "ai_clip": "xmas_station_walk"
+    },
+    {
+     "kind": "offer",
+     "beat": "offer",
+     "text": "Get one for yourself, or wrap one for your sister this Christmas. And right now the Vintage Bag is fifty percent off, with free shipping. Tap the link below.",
+     "tag": null,
+     "show": [
+      "strap",
+      "worn"
+     ]
+    }
+   ]
+  }
+ ],
+ "statics": [
+  {
+   "id": "S01",
+   "project": "P01",
+   "image_project": "IP1",
+   "layout": "poster",
+   "look": "bigword",
+   "story": "problem_fix",
+   "idea": "IP1 one free hand: SNAP set giant behind the bag; the line says what the clasp does.",
+   "headline": "Snaps shut with one thumb.",
+   "colour": "Ginger Brown",
+   "palette": "butter",
+   "feature": "ONE-HAND CLASP",
+   "word": "SNAP"
+  },
+  {
+   "id": "S02",
+   "project": "P01",
+   "image_project": "IP1",
+   "layout": "poster",
+   "look": "callout",
+   "story": "proof",
+   "idea": "IP1 one free hand: handwritten labels point at the clasp and the strap of the real bag.",
+   "headline": "Hands full? One thumb closes it.",
+   "colour": "Black",
+   "palette": "cream",
+   "feature": "ONE-HAND CLASP",
+   "points": [
+    {
+     "x": 0.5,
+     "y": 0.55,
+     "text": "Snaps shut with one hand"
+    },
+    {
+     "x": 0.85,
+     "y": 0.08,
+     "text": "Adjustable strap"
+    }
+   ]
+  },
+  {
+   "id": "S03",
+   "project": "P01",
+   "image_project": "IP1",
+   "layout": "poster",
+   "look": "poster",
+   "story": "moment",
+   "idea": "IP1 one free hand: a street-poster question about the hands-full moment of Christmas shopping.",
+   "headline": "HANDS FULL OF SHOPPING BAGS?",
+   "colour": "Red",
+   "palette": "snow",
+   "feature": "ONE-HAND CLASP",
+   "sub": "THIS BAG SNAPS SHUT WITH ONE HAND."
+  },
+  {
+   "id": "S04",
+   "project": "P01",
+   "image_project": "IP1",
+   "layout": "poster",
+   "look": "bigpct",
+   "story": "moment",
+   "idea": "IP1 one free hand: 50% in giant numerals, the bag over it, the coffee-in-one-hand line.",
+   "headline": "Coffee in one hand. Closes with the other.",
+   "colour": "Chocolate",
+   "palette": "cranberry",
+   "feature": "ONE-HAND CLASP"
+  },
+  {
+   "id": "S05",
+   "project": "P02",
+   "image_project": "IP2",
+   "layout": "poster",
+   "look": "paper",
+   "story": "proof",
+   "idea": "IP2 keys never sink: the name vertical, what has its own spot inside as three ticks.",
+   "headline": "Phone, wallet and keys each get a spot.",
+   "colour": "Black",
+   "palette": "sage",
+   "feature": "ROOM FOR EVERYTHING"
+  },
+  {
+   "id": "S06",
+   "project": "P02",
+   "image_project": "IP2",
+   "layout": "poster",
+   "look": "callout",
+   "story": "problem_fix",
+   "idea": "IP2 keys never sink: handwritten labels on the bag say where everything goes.",
+   "headline": "No more keys at the bottom.",
+   "colour": "Red",
+   "palette": "blush",
+   "feature": "ROOM FOR EVERYTHING",
+   "points": [
+    {
+     "x": 0.45,
+     "y": 0.4,
+     "text": "Phone, wallet, keys: own spots inside"
+    },
+    {
+     "x": 0.5,
+     "y": 0.58,
+     "text": "Closes with one snap"
+    }
+   ]
+  },
+  {
+   "id": "S07",
+   "project": "P02",
+   "image_project": "IP2",
+   "layout": "poster",
+   "look": "paper",
+   "story": "problem_fix",
+   "idea": "IP2 keys never sink: the bag in a taped polaroid, the line on a sticky note, the % on a torn strip.",
+   "headline": "No more digging for your keys.",
+   "colour": "Ginger Brown",
+   "palette": "cream",
+   "feature": "ROOM FOR EVERYTHING"
+  },
+  {
+   "id": "S08",
+   "project": "P02",
+   "image_project": "IP2",
+   "layout": "poster",
+   "look": "bigword",
+   "story": "problem_fix",
+   "idea": "IP2 keys never sink: KEYS giant behind the bag; the line tells where they go.",
+   "headline": "Your keys get their own spot.",
+   "colour": "Chocolate",
+   "palette": "cocoa",
+   "feature": "ROOM FOR EVERYTHING",
+   "word": "KEYS"
+  },
+  {
+   "id": "S09",
+   "project": "P03",
+   "image_project": "IP3",
+   "layout": "poster",
+   "look": "letter",
+   "story": "gift",
+   "idea": "IP3 the gift: the bag is the O in MOM; a plain gift line.",
+   "headline": "A gift for Mom.",
+   "colour": "Red",
+   "palette": "cranberry",
+   "word": "MOM",
+   "sub": "She can carry it every day, by hand or crossbody."
+  },
+  {
+   "id": "S10",
+   "project": "P03",
+   "image_project": "IP3",
+   "layout": "poster",
+   "look": "letter",
+   "story": "ways",
+   "idea": "IP3 strap: the bag is the O in GO; let the strap out and go.",
+   "headline": "Let the strap out and go.",
+   "colour": "Black",
+   "palette": "pine",
+   "feature": "ADJUSTABLE STRAP",
+   "word": "GO",
+   "sub": "Handbag or crossbody, one adjustable strap."
+  },
+  {
+   "id": "S11",
+   "project": "P03",
+   "image_project": "IP3",
+   "layout": "poster",
+   "look": "poster",
+   "story": "ways",
+   "idea": "IP3 strap: the name vertical, the ways to carry as ticks.",
+   "headline": "HANDBAG AT DINNER?",
+   "colour": "Ginger Brown",
+   "palette": "butter",
+   "feature": "ADJUSTABLE STRAP",
+   "sub": "LONG STRAP FOR THE WALK HOME."
+  },
+  {
+   "id": "S12",
+   "project": "P03",
+   "image_project": "IP3",
+   "layout": "poster",
+   "look": "bigpct",
+   "story": "gift",
+   "idea": "IP3 the gift: 50% giant, the bag over it, a gift line for your sister.",
+   "headline": "For your sister, from you.",
+   "colour": "Chocolate",
+   "palette": "pine",
+   "sub": "The bag she'll use every day."
+  }
+ ]
+}

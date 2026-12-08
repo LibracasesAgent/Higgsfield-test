@@ -1,0 +1,65 @@
+{
+ "prefix": "LC_261208_VintageBag_Christmas_B060r3",
+ "rev": 3,
+ "batch_id": {
+  "id": "B060r3",
+  "n": 60,
+  "rev": 3
+ },
+ "created": "2026-12-08",
+ "request": "Weekly batch for the Vintage Bag: 3 image projects (12 statics) remade as 2D posters (owner: AI statics too AI / 3D), Christmas gifting season, no dates.",
+ "product": "Vintage Bag",
+ "product_key": "vintage",
+ "product_source": "built-in",
+ "theme": "christmas",
+ "theme_name": "Christmas",
+ "offer": "50% off",
+ "statics": [
+  "LC_261208_VintageBag_Christmas_B060r3_S01_posterbigword",
+  "LC_261208_VintageBag_Christmas_B060r3_S02_postercallout",
+  "LC_261208_VintageBag_Christmas_B060r3_S03_posterposter",
+  "LC_261208_VintageBag_Christmas_B060r3_S04_posterbigpct",
+  "LC_261208_VintageBag_Christmas_B060r3_S05_posterpaper",
+  "LC_261208_VintageBag_Christmas_B060r3_S06_postercallout",
+  "LC_261208_VintageBag_Christmas_B060r3_S07_posterpaper",
+  "LC_261208_VintageBag_Christmas_B060r3_S08_posterbigword",
+  "LC_261208_VintageBag_Christmas_B060r3_S09_posterletter",
+  "LC_261208_VintageBag_Christmas_B060r3_S10_posterletter",
+  "LC_261208_VintageBag_Christmas_B060r3_S11_posterposter",
+  "LC_261208_VintageBag_Christmas_B060r3_S12_posterbigpct"
+ ],
+ "videos": [],
+ "tts_lines": 0,
+ "tts_dupes": {},
+ "est_credits": 0.0,
+ "budget": 100.0,
+ "colour_images": {
+  "Ginger Brown": "/tmp/run/vint1208-posters/site/vintage_colour_ginger_brown.jpg",
+  "Black": "/tmp/run/vint1208-posters/site/vintage_colour_black.jpg",
+  "Chocolate": "/tmp/run/vint1208-posters/site/vintage_colour_chocolate.jpg",
+  "Red": "/tmp/run/vint1208-posters/site/vintage_colour_red.jpg"
+ },
+ "packshots": [
+  "/tmp/run/vint1208-posters/site/vintage_colour_ginger_brown.jpg",
+  "/tmp/run/vint1208-posters/site/vintage_colour_black.jpg",
+  "/tmp/run/vint1208-posters/site/vintage_colour_chocolate.jpg",
+  "/tmp/run/vint1208-posters/site/vintage_colour_red.jpg"
+ ],
+ "brief": null,
+ "winners_source": null,
+ "winners_note": null,
+ "winners_used": [],
+ "unmatched_winners": [],
+ "warnings": [
+  "Vintage Bag: reviews [6, 7, 9] left out: reviews.json does not say they are about this bag (Julian 2026-11-19: quotes only from reviews of the bag in the ad)",
+  "ideas: playbook keep_winners: no value static in this batch: a batch of 6+ statics carries the proven winners' layouts (pick your colour ROAS 2.93; set value 2.57) next to the new formats",
+  "ideas: playbook hook_formula: P03 H3: \"Don't hold your handbag the whole cold walk home.\" follows none of the rulebook's hook formulas (how to, a question, a number, a warning, a contrast, watch, a moment, at last, the truth about, imagine, if you, who else, hidden, the offer)",
+  "ideas: 0 AI statics of 12 (0 designed ads, 0 studio scenes; about 0 credits plus retries)",
+  "Vintage Bag has 12 earlier batch(es) in the novelty log: the statics start 12 step(s) further in their photo / headline cycle (other photos and captions than before)"
+ ],
+ "winner_reviews": false,
+ "seed": 1,
+ "hooks": 1,
+ "pipeline": "catalog",
+ "video_format": "classic"
+}

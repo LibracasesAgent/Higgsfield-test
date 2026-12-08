@@ -1,0 +1,213 @@
+{
+ "ads": [
+  {
+   "layout": "ad",
+   "photo": "ai/AS01.png",
+   "format": "float_price_circle",
+   "words": [
+    "50% OFF",
+    "Shopping in one hand? Your thumb closes it."
+   ],
+   "headline": "Shopping in one hand? Your thumb closes it.",
+   "name": "LC_261208_VintageBag_Christmas_B060_S01_floatpriceci",
+   "ai": {
+    "id": "AS01",
+    "scene": "p01_s01_float_price_circle",
+    "colour": "Ginger Brown",
+    "format": "float_price_circle"
+   }
+  },
+  {
+   "layout": "ad",
+   "photo": "ai/AS02.png",
+   "format": "corner_seal_badge",
+   "words": [
+    "50% OFF",
+    "Dog leash in hand? Your bag snaps shut."
+   ],
+   "headline": "Dog leash in hand? Your bag snaps shut.",
+   "name": "LC_261208_VintageBag_Christmas_B060_S02_cornersealba",
+   "ai": {
+    "id": "AS02",
+    "scene": "p01_s02_corner_seal_badge",
+    "colour": "Red",
+    "format": "corner_seal_badge"
+   }
+  },
+  {
+   "layout": "ad",
+   "photo": "ai/AS03.png",
+   "format": "split_color_panel",
+   "words": [
+    "50% OFF",
+    "Arms full of presents. The bag stays shut."
+   ],
+   "headline": "Arms full of presents. The bag stays shut.",
+   "name": "LC_261208_VintageBag_Christmas_B060_S03_splitcolorpa",
+   "ai": {
+    "id": "AS03",
+    "scene": "p01_s03_split_color_panel",
+    "colour": "Black",
+    "format": "split_color_panel"
+   }
+  },
+  {
+   "layout": "ad",
+   "photo": "ai/AS04.png",
+   "format": "stacked_numerals_corner",
+   "words": [
+    "50% OFF",
+    "Hot coffee? Close it with your thumb."
+   ],
+   "headline": "Hot coffee? Close it with your thumb.",
+   "name": "LC_261208_VintageBag_Christmas_B060_S04_stackednumer",
+   "ai": {
+    "id": "AS04",
+    "scene": "p01_s04_stacked_numerals_corner",
+    "colour": "Chocolate",
+    "format": "stacked_numerals_corner"
+   }
+  },
+  {
+   "layout": "ad",
+   "photo": "ai/AS05.png",
+   "format": "bottom_type_band",
+   "words": [
+    "50% OFF",
+    "At the door? Your keys come right out."
+   ],
+   "headline": "At the door? Your keys come right out.",
+   "name": "LC_261208_VintageBag_Christmas_B060_S05_bottomtypeba",
+   "ai": {
+    "id": "AS05",
+    "scene": "p02_s05_bottom_type_band",
+    "colour": "Red",
+    "format": "bottom_type_band"
+   }
+  },
+  {
+   "layout": "ad",
+   "photo": "ai/AS06.png",
+   "format": "corner_ribbon_band",
+   "words": [
+    "50% OFF",
+    "Line behind you? Your wallet slides right out."
+   ],
+   "headline": "Line behind you? Your wallet slides right out.",
+   "name": "LC_261208_VintageBag_Christmas_B060_S06_cornerribbon",
+   "ai": {
+    "id": "AS06",
+    "scene": "p02_s06_corner_ribbon_band",
+    "colour": "Black",
+    "format": "corner_ribbon_band",
+    "eye_ok": true
+   }
+  },
+  {
+   "layout": "ad",
+   "photo": "ai/AS07.png",
+   "format": "side_type_strip",
+   "words": [
+    "50% OFF",
+    "Gloves on? Your car key comes right out."
+   ],
+   "headline": "Gloves on? Your car key comes right out.",
+   "name": "LC_261208_VintageBag_Christmas_B060_S07_sidetypestri",
+   "ai": {
+    "id": "AS07",
+    "scene": "p02_s07_side_type_strip",
+    "colour": "Chocolate",
+    "format": "side_type_strip"
+   }
+  },
+  {
+   "layout": "ad",
+   "photo": "ai/AS08.png",
+   "format": "top_banner_bar",
+   "words": [
+    "50% OFF",
+    "Late home? Your keys are right there."
+   ],
+   "headline": "Late home? Your keys are right there.",
+   "name": "LC_261208_VintageBag_Christmas_B060_S08_topbannerbar",
+   "ai": {
+    "id": "AS08",
+    "scene": "p02_s08_top_banner_bar",
+    "colour": "Chocolate",
+    "format": "top_banner_bar",
+    "eye_ok": true
+   }
+  },
+  {
+   "layout": "ad",
+   "photo": "ai/AS09.png",
+   "format": "shop_awning",
+   "words": [
+    "50% OFF",
+    "Let the strap out. Now it's a crossbody."
+   ],
+   "headline": "Let the strap out. Now it's a crossbody.",
+   "name": "LC_261208_VintageBag_Christmas_B060_S09_shopawning",
+   "ai": {
+    "id": "AS09",
+    "scene": "p03_s09_shop_awning",
+    "colour": "Red",
+    "format": "shop_awning"
+   }
+  },
+  {
+   "layout": "ad",
+   "photo": "ai/AS10.png",
+   "format": "frame_border_offer",
+   "words": [
+    "50% OFF",
+    "MOM",
+    "Her gift is waiting by her plate."
+   ],
+   "headline": "Her gift is waiting by her plate.",
+   "name": "LC_261208_VintageBag_Christmas_B060_S10_framebordero",
+   "ai": {
+    "id": "AS10",
+    "scene": "p03_s10_frame_border_offer",
+    "colour": "Red",
+    "format": "frame_border_offer"
+   }
+  },
+  {
+   "layout": "ad",
+   "photo": "ai/AS11.png",
+   "format": "flat_ink_stamp_overlay",
+   "words": [
+    "50% OFF",
+    "For your sister, from you."
+   ],
+   "headline": "For your sister, from you.",
+   "name": "LC_261208_VintageBag_Christmas_B060_S11_flatinkstamp",
+   "ai": {
+    "id": "AS11",
+    "scene": "p03_s11_flat_ink_stamp_overlay",
+    "colour": "Ginger Brown",
+    "format": "flat_ink_stamp_overlay"
+   }
+  },
+  {
+   "layout": "ad",
+   "photo": "ai/AS12.png",
+   "format": "edge_half_badge",
+   "words": [
+    "50% OFF",
+    "Short strap for dinner. Long for the walk."
+   ],
+   "headline": "Short strap for dinner. Long for the walk.",
+   "name": "LC_261208_VintageBag_Christmas_B060_S12_edgehalfbadg",
+   "ai": {
+    "id": "AS12",
+    "scene": "p03_s12_edge_half_badge",
+    "colour": "Chocolate",
+    "format": "edge_half_badge",
+    "eye_ok": true
+   }
+  }
+ ],
+ "card_photos": []
+}

@@ -1,0 +1,631 @@
+{
+ "product": "Vintage Bag",
+ "theme": "christmas",
+ "date": "2026-12-08",
+ "no_presenter": "no presenter",
+ "research": [
+  "Weekly brief 30 Nov - 6 Dec (0.9 days old): Vintage winners ACH - YURA - 231 - H1 (ROAS 3.41, CPA 25.6, CTR 5.94%, increase) and ACH - ANT - BRUNO - 288 H4 (2.87, CPA 26.2, keep); P01/P03 build on 231-H1, P02 on 288-H4",
+  "Neither RAW is in clip_bank.json or the transcripts; the Ad Library (read in the Higgsfield sandbox) shows the Vintage long runners' copy (Susan three reasons, 203 d); their mechanics come from c9_V2, vin_becky_testimony and the converting-stories research",
+  "docs/research/2026-12-converting-stories.md: narrator character stories about a named woman (Rose, Maria), the doubt said out loud, feature = end of an annoyance; Susan's claims not used",
+  "PLAYBOOK 4r/4s/4u + strategist.md: one bag, plain words, no dates, US English, no hook is an offer; lines on big tags (snap 223, strap 209, handheld 121, home 112, worn 54, inside 30, car 20, packing 19)",
+  "Vintage has no reviews.json entries, so no story layout: 12 ad statics in 12 invented formats, 3 image projects x 4 variations (IP1 one free hand, IP2 keys never sink, IP3 dinner by hand / home crossbody)"
+ ],
+ "projects": [
+  {
+   "id": "P01",
+   "slug": "rosefreehand",
+   "title": "Rose's free hand",
+   "structure": "one_moment",
+   "big_idea": "Rose's left hand is full of Christmas shopping, so her handbag has to close with her right hand alone, and it does: one snap.",
+   "why_new": "Improves ACH - YURA - 231 - H1 (Slouchy Vintage, ROAS 3.41, CTR 5.94%): keeps its one person / one everyday moment / the bag doing it on camera, but sets it on an obviously real hands-full moment (shopping bags in one hand on a busy shopping street) and tells it as a narrator's character story about Rose, so no invented customer speaks. No earlier Vintage batch told a named woman's one continuous moment; B058's one-hand idea was a numbered test.",
+   "hooks": [
+    {
+     "text": "Shopping bags in one hand? Watch this handbag snap shut.",
+     "type": "promise",
+     "label": "ONE HAND",
+     "show": [
+      "snap",
+      "handheld"
+     ]
+    },
+    {
+     "text": "One hand full of Christmas shopping, and your handbag is still open?",
+     "type": "question",
+     "label": "STILL OPEN?",
+     "show": [
+      "walking",
+      "worn"
+     ]
+    },
+    {
+     "text": "Other hand full? Watch this handbag close with one thumb.",
+     "type": "promise",
+     "label": "ONE THUMB",
+     "show": [
+      "handheld",
+      "snap"
+     ]
+    },
+    {
+     "text": "Before you set your shopping down to close your bag, watch this.",
+     "type": "warning",
+     "label": "WATCH THIS",
+     "show": [
+      "worn",
+      "snap"
+     ]
+    }
+   ],
+   "chapters": [
+    {
+     "kind": "point",
+     "beat": "scene",
+     "text": "Rose does the Christmas shopping for her whole family every year. She does it with one small handbag on her shoulder, the Vintage Bag.",
+     "tag": null,
+     "show": [
+      "worn",
+      "walking"
+     ],
+     "ai_clip": "xmas_shop_street"
+    },
+    {
+     "kind": "point",
+     "beat": "friction",
+     "text": "By the last store, her left hand is full of shopping bags. She pays, and her wallet has to go back in her handbag. Only her right hand is empty.",
+     "tag": null,
+     "show": [
+      "handheld",
+      "street"
+     ],
+     "ai_clip": "xmas_shop_street"
+    },
+    {
+     "kind": "proof",
+     "beat": "move",
+     "text": "So she drops the wallet in, pulls the flap down and presses once with her thumb. The clasp snaps shut. The shopping bags never leave her other hand.",
+     "tag": "ONE-HAND CLASP",
+     "show": [
+      "snap",
+      "handheld"
+     ],
+     "highlight": [
+      "snaps shut"
+     ],
+     "proof_shot": true
+    },
+    {
+     "kind": "point",
+     "beat": "second_move",
+     "text": "Then she lets the strap out longer and wears the bag across her body. Now it sits closed at her hip, and both hands can carry the shopping.",
+     "tag": "ADJUSTABLE STRAP",
+     "show": [
+      "strap",
+      "worn"
+     ],
+     "highlight": [
+      "across her body"
+     ]
+    },
+    {
+     "kind": "point",
+     "beat": "payoff",
+     "text": "She walks back to the car with her arms full. Her handbag stays shut the whole way, with her phone, wallet and keys still inside.",
+     "tag": null,
+     "show": [
+      "worn",
+      "walking"
+     ],
+     "ai_clip": "xmas_station_walk"
+    },
+    {
+     "kind": "offer",
+     "beat": "offer",
+     "text": "If you're the one carrying the shopping this Christmas, this is the bag for it. Right now the Vintage Bag is fifty percent off, with free shipping. Tap the link below.",
+     "tag": null,
+     "show": [
+      "snap",
+      "handheld"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "P02",
+   "slug": "mariatoosmall",
+   "title": "Maria said it was too small",
+   "structure": "myth_fact",
+   "big_idea": "Maria thought the Vintage Bag was too small, until she opened it: compartments inside, so her keys stop sinking under everything.",
+   "why_new": "Improves ACH - ANT - BRUNO - 288 H4 (Slouchy Vintage, ROAS 2.87, CPA 26): the Vintage creator ads that sell say a doubt out loud and answer it by opening the bag; this keeps that spine with one named woman (told by the narrator) and one doubt ('too small'), answered by what the compartments do (nothing sinks, she sees it all) and an identity turn (the big bag held more, but it also hid more). No earlier Vintage batch built a video on the size doubt or led with the inside.",
+   "hooks": [
+    {
+     "text": "Watch what fits inside this small handbag.",
+     "type": "promise",
+     "label": "LOOK INSIDE",
+     "show": [
+      "handheld",
+      "inside"
+     ]
+    },
+    {
+     "text": "Do your keys always sink to the bottom of your handbag?",
+     "type": "question",
+     "label": "KEYS SINK?",
+     "show": [
+      "inside",
+      "packing"
+     ]
+    },
+    {
+     "text": "Before you call this handbag too small, see where the keys go.",
+     "type": "warning",
+     "label": "WHERE KEYS GO",
+     "show": [
+      "snap",
+      "inside"
+     ]
+    },
+    {
+     "text": "What if your phone, wallet and keys each had a compartment?",
+     "type": "question",
+     "label": "A PLACE EACH",
+     "show": [
+      "packing",
+      "inside"
+     ]
+    }
+   ],
+   "chapters": [
+    {
+     "kind": "point",
+     "beat": "myth",
+     "text": "Maria always carried a big bag, the kind you dig around in. So when her sister gave her the Vintage Bag, a small handbag with a snap flap, her first thought was: too small.",
+     "tag": null,
+     "show": [
+      "handheld",
+      "worn"
+     ]
+    },
+    {
+     "kind": "point",
+     "beat": "fact",
+     "text": "Then she opened the flap. Inside, it's divided into compartments. Her phone went in one. Her wallet went in another. Her keys got their own.",
+     "tag": "ROOM FOR EVERYTHING",
+     "show": [
+      "inside",
+      "packing"
+     ],
+     "highlight": [
+      "compartments"
+     ]
+    },
+    {
+     "kind": "proof",
+     "beat": "proof",
+     "text": "That's when it made sense. In her big bag, the keys always sank to the bottom, under everything. In this one, they stay right where she put them.",
+     "tag": null,
+     "show": [
+      "packing",
+      "inside"
+     ],
+     "highlight": [
+      "stay right where"
+     ],
+     "proof_shot": true
+    },
+    {
+     "kind": "point",
+     "beat": "second_fact",
+     "text": "Her big bag held more, but it also hid more. This one holds what she uses every day, and when it's open she can see all of it.",
+     "tag": null,
+     "show": [
+      "inside",
+      "handheld"
+     ]
+    },
+    {
+     "kind": "point",
+     "beat": "second_fact",
+     "text": "Then one snap of the flap with her thumb, and everything stays put as she heads out the door.",
+     "tag": "ONE-HAND CLASP",
+     "show": [
+      "snap",
+      "worn"
+     ]
+    },
+    {
+     "kind": "offer",
+     "beat": "offer",
+     "text": "So if you think a small bag can't keep up, look inside this one first. The Vintage Bag is fifty percent off at the moment, with free shipping. Tap the link below.",
+     "tag": null,
+     "show": [
+      "inside",
+      "handheld"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "P03",
+   "slug": "dinnerwalkhome",
+   "title": "Dinner, then the walk home",
+   "structure": "dinner_then_home",
+   "structure_name": "Dinner, then the walk home",
+   "shape": "One evening in the season told in order in 'you' form: you arrive and carry the bag by hand, the evening runs late, you let the strap out for the cold walk home, and the bag goes home closed at your hip.",
+   "big_idea": "Carry the Vintage Bag by its short strap to the holiday dinner, then let the strap out and wear it crossbody for the cold walk home.",
+   "why_new": "Improves ACH - YURA - 231 - H1's demo (the bag shown doing its job on a person): leads with the adjustable strap, the second most filmed movement (209 moments), in one seasonal evening instead of a list of ways to wear it. No earlier Vintage batch built a whole video on the handbag-to-crossbody switch or on a holiday dinner and the walk home.",
+   "hooks": [
+    {
+     "text": "Holiday dinner, then a cold walk home: which handbag do you bring?",
+     "type": "question",
+     "label": "WHICH BAG?",
+     "show": [
+      "walking",
+      "worn"
+     ]
+    },
+    {
+     "text": "Watch a handbag turn into a crossbody for the walk home.",
+     "type": "promise",
+     "label": "SAME BAG",
+     "show": [
+      "strap",
+      "handheld"
+     ]
+    },
+    {
+     "text": "Don't hold your handbag the whole cold walk home.",
+     "type": "warning",
+     "label": "BEFORE YOU GO",
+     "show": [
+      "handheld",
+      "strap"
+     ]
+    },
+    {
+     "text": "Leftovers in both hands and a long walk home. Where's your handbag?",
+     "type": "question",
+     "label": "HANDS FULL",
+     "show": [
+      "worn",
+      "strap"
+     ]
+    }
+   ],
+   "chapters": [
+    {
+     "kind": "point",
+     "beat": "arrive",
+     "text": "It's the holiday dinner at your sister's place. You bring the Vintage Bag, a small handbag, and carry it in your hand, its strap pulled short.",
+     "tag": null,
+     "show": [
+      "handheld",
+      "home"
+     ],
+     "ai_clip": "xmas_party_table"
+    },
+    {
+     "kind": "point",
+     "beat": "table",
+     "text": "At the table, it hangs on the back of your chair. The flap is snapped shut, so your phone and keys stay inside all through dinner.",
+     "tag": null,
+     "show": [
+      "snap",
+      "home"
+     ],
+     "ai_clip": "xmas_party_table"
+    },
+    {
+     "kind": "point",
+     "beat": "late",
+     "text": "Dinner runs late, the way it always does at your sister's. Then it's coats on, hugs at the door, and a cold walk home in the dark.",
+     "tag": null,
+     "show": [
+      "walking",
+      "outdoor"
+     ],
+     "ai_clip": "xmas_station_walk"
+    },
+    {
+     "kind": "proof",
+     "beat": "switch",
+     "text": "So you let the strap out, all the way. It goes over your head and across your body, and now it's a crossbody bag.",
+     "tag": "ADJUSTABLE STRAP",
+     "show": [
+      "strap",
+      "handheld"
+     ],
+     "highlight": [
+      "across your body"
+     ],
+     "proof_shot": true
+    },
+    {
+     "kind": "point",
+     "beat": "home",
+     "text": "Your hands carry the leftovers your sister packed for you, a whole bag of them. Your handbag sits closed at your hip the whole way home, and you never once have to hold it.",
+     "tag": null,
+     "show": [
+      "worn",
+      "walking"
+     ],
+     "ai_clip": "xmas_station_walk"
+    },
+    {
+     "kind": "offer",
+     "beat": "offer",
+     "text": "Get one for yourself, or wrap one for your sister this Christmas. And right now the Vintage Bag is fifty percent off, with free shipping. Tap the link below.",
+     "tag": null,
+     "show": [
+      "strap",
+      "worn"
+     ]
+    }
+   ]
+  }
+ ],
+ "statics": [
+  {
+   "id": "S01",
+   "project": "P01",
+   "image_project": "IP1",
+   "layout": "ad",
+   "format": "float_price_circle",
+   "format_name": "Floating red price circle",
+   "art": "A real candid phone photo cropped at the shoulders (no face), with one clean designed graphic layer: a large flat red circle floating at the right edge with the offer in bold white type (a graphic, not an object in the scene); the photo: a woman in a camel wool coat on a busy shopping street, paper shopping bags hanging from one gloved hand, the thumb of her other hand pressing the brass flap clasp of the real bag worn at her hip, whole and closed; the story line in big clean type at the bottom; winter daylight, real fabric.",
+   "people": "cropped",
+   "idea": "IP1 (one free hand): shopping bags in one hand, the thumb of the other closes the bag; the offer in a floating graphic circle.",
+   "words": [
+    "50% OFF",
+    "Shopping in one hand? Your thumb closes it."
+   ],
+   "headline": "Shopping in one hand? Your thumb closes it.",
+   "story": "moment",
+   "scene": {
+    "colour": "Ginger Brown",
+    "prompt": "A shopping street in winter daylight, a woman cropped at the shoulders in a camel wool coat, paper shopping bags hanging from her left gloved hand, her right thumb pressing the brass flap clasp of the ginger brown Vintage Bag worn closed and whole at her hip."
+   },
+   "feature": "ONE-HAND CLASP"
+  },
+  {
+   "id": "S02",
+   "project": "P01",
+   "image_project": "IP1",
+   "layout": "ad",
+   "format": "corner_seal_badge",
+   "format_name": "Round seal badge over a candid photo",
+   "art": "A real candid photo, with one clean designed graphic layer: a large round deep-red seal badge in the top right corner with the offer in bold cream type, the story line in big clean white type across the bottom. The photo: a winter park path, a woman cropped at the shoulders (no face), her left gloved hand holding a dog leash taut with a small dog pulling ahead, the thumb of her right hand pressing the brass flap clasp of the real bag worn crossbody at her hip, whole and closed; soft overcast light. The offer is NOT printed on anything in the scene: it sits only in the designed graphic layer, never on the bag.",
+   "people": "cropped",
+   "idea": "IP1 (one free hand): the dog pulls on the leash in one hand, her thumb snaps the bag shut with the other; the offer as a round seal badge.",
+   "words": [
+    "50% OFF",
+    "Dog leash in hand? Your bag snaps shut."
+   ],
+   "headline": "Dog leash in hand? Your bag snaps shut.",
+   "story": "problem_fix",
+   "feature": "ONE-HAND CLASP",
+   "scene": {
+    "colour": "Red",
+    "prompt": "A park path in soft winter light, a woman cropped at the shoulders, her left gloved hand holding a dog leash with a small dog pulling ahead, her right thumb pressing the brass flap clasp of the red Vintage Bag worn crossbody, closed and whole, at her hip."
+   }
+  },
+  {
+   "id": "S03",
+   "project": "P01",
+   "image_project": "IP1",
+   "layout": "ad",
+   "format": "split_color_panel",
+   "format_name": "Split photo + solid color panel",
+   "art": "A real candid photo cropped at the shoulders (no face) filling the left two thirds, and a solid deep-red designed panel filling the right third with the offer stacked in huge cream type (a graphic panel, not in the scene); the photo: a woman's arms hold a stack of brown-paper parcels tied with twine, the real bag worn crossbody at her hip, whole and closed with its brass clasp clearly snapped; the story line in big clean type along the bottom of the photo; soft front-porch daylight, real paper texture.",
+   "people": "cropped",
+   "idea": "IP1 (arms full): parcels in both arms, the bag stays snapped shut at her hip; the offer in a solid color panel beside the photo.",
+   "words": [
+    "50% OFF",
+    "Arms full of presents. The bag stays shut."
+   ],
+   "headline": "Arms full of presents. The bag stays shut.",
+   "story": "moment",
+   "scene": {
+    "colour": "Black",
+    "prompt": "On a front porch in soft winter daylight, a woman cropped at the shoulders carries a stack of brown-paper parcels tied with twine in both arms, the black Vintage Bag worn crossbody at her hip, closed and whole, its brass clasp snapped."
+   },
+   "feature": "ONE-HAND CLASP"
+  },
+  {
+   "id": "S04",
+   "project": "P01",
+   "image_project": "IP1",
+   "layout": "ad",
+   "format": "stacked_numerals_corner",
+   "format_name": "Huge stacked numerals in a corner",
+   "art": "A real close-up photo at a cafe counter, with one clean designed graphic layer: the offer set in huge stacked cream numerals with a thin red outline in the bottom left corner (a graphic, not printed on anything in the scene); the photo: one hand (cropped, no face) holds a plain white takeaway coffee cup with no writing, the thumb of the other hand presses the brass flap clasp of the real bag standing whole and closed on the counter, large in frame; the story line in big clean type above; morning cafe light, light steam, no logos.",
+   "people": "cropped",
+   "idea": "IP1 (hot coffee): the coffee hand stays busy, the thumb closes the bag; the offer as huge stacked numerals in a corner.",
+   "words": [
+    "50% OFF",
+    "Hot coffee? Close it with your thumb."
+   ],
+   "headline": "Hot coffee? Close it with your thumb.",
+   "story": "problem_fix",
+   "scene": {
+    "colour": "Chocolate",
+    "prompt": "A cafe counter in morning light, a hand holding a plain white takeaway coffee cup, the other hand's thumb pressing the brass flap clasp of the chocolate Vintage Bag standing closed and whole on the counter, a blurred espresso machine behind."
+   },
+   "feature": "ONE-HAND CLASP"
+  },
+  {
+   "id": "S05",
+   "project": "P02",
+   "image_project": "IP2",
+   "layout": "ad",
+   "format": "bottom_type_band",
+   "format_name": "Solid type band under the photo",
+   "art": "A real candid photo seen from behind (no face), with one designed graphic layer: a solid deep-green type band across the bottom fifth carrying the offer in huge cream letters, the story line in big white type over the top of the photo. The photo: daytime at a house front door with a wreath, a woman in a wool coat from behind, the real bag on her shoulder, whole and closed, her hand pulling a ring of house keys out from under its flap toward the lock. The offer is NOT printed on anything in the scene: it sits only in the designed graphic layer, never on the bag.",
+   "people": "behind",
+   "idea": "IP2 (keys never sink): home, and the keys come straight out from under the flap of the bag on her shoulder; the offer on a type band.",
+   "words": [
+    "50% OFF",
+    "At the door? Your keys come right out."
+   ],
+   "headline": "At the door? Your keys come right out.",
+   "story": "problem_fix",
+   "feature": "ROOM FOR EVERYTHING",
+   "scene": {
+    "colour": "Red",
+    "prompt": "A house front door with a pine wreath in soft daylight, a woman seen from behind in a wool coat, the red Vintage Bag on her shoulder, closed and whole, her hand pulling a ring of house keys out from under its flap toward the lock."
+   }
+  },
+  {
+   "id": "S06",
+   "project": "P02",
+   "image_project": "IP2",
+   "layout": "ad",
+   "format": "corner_ribbon_band",
+   "format_name": "Diagonal corner ribbon over a candid photo",
+   "art": "A real candid photo cropped at the shoulders (no face), with one designed graphic layer: a bold diagonal red band across the top left corner carrying the offer in big white type, the story line in big clean type along the bottom. The photo: a busy cafe counter, the real bag worn on her shoulder, whole and closed, its brass snap tab fastened, her hand holding up a slim wallet she just took out to pay, a coffee cup waiting on the counter; warm morning light. The offer is NOT printed on anything in the scene: it sits only in the designed graphic layer, never on the bag.",
+   "people": "cropped",
+   "idea": "IP2 (keys never sink): at the cafe counter, her wallet comes out from under the flap in one reach; the offer on a corner ribbon.",
+   "words": [
+    "50% OFF",
+    "Line behind you? Your wallet slides right out."
+   ],
+   "headline": "Line behind you? Your wallet slides right out.",
+   "story": "moment",
+   "feature": "ROOM FOR EVERYTHING",
+   "scene": {
+    "colour": "Black",
+    "prompt": "A busy cafe counter in warm morning light, a woman cropped at the shoulders, the black Vintage Bag on her shoulder, closed and whole, its brass snap tab fastened, her hand holding up a slim wallet she just took out to pay, a coffee cup on the counter."
+   }
+  },
+  {
+   "id": "S07",
+   "project": "P02",
+   "image_project": "IP2",
+   "layout": "ad",
+   "format": "side_type_strip",
+   "format_name": "Tall type strip down the side",
+   "art": "A real candid photo from behind (no face), with one designed graphic layer: a tall cream strip down the left edge with the offer stacked in huge red letters, the story line in big clean white type at the bottom. The photo: a woman in a wool coat walking across a winter parking lot toward her car, the real bag on her shoulder, whole and closed, her gloved hand pulling a car key out from under its flap; cold clear light. The offer is NOT printed on anything in the scene: it sits only in the designed graphic layer, never on the bag.",
+   "people": "behind",
+   "idea": "IP2 (keys never sink): walking to the car, the key already in her hand; the offer on a side strip.",
+   "words": [
+    "50% OFF",
+    "Gloves on? Your car key comes right out."
+   ],
+   "headline": "Gloves on? Your car key comes right out.",
+   "story": "moment",
+   "feature": "ROOM FOR EVERYTHING",
+   "scene": {
+    "colour": "Chocolate",
+    "prompt": "A winter parking lot in cold clear light, a woman seen from behind in a wool coat walking toward her car, the chocolate Vintage Bag on her shoulder, closed and whole, her gloved hand pulling a car key out from under its flap."
+   }
+  },
+  {
+   "id": "S08",
+   "project": "P02",
+   "image_project": "IP2",
+   "layout": "ad",
+   "format": "top_banner_bar",
+   "format_name": "Bold banner bar across the top",
+   "art": "A real candid photo cropped at the shoulders (no face), side-on, with one designed graphic layer: a bold red banner bar across the top with the offer in huge white letters, the story line in big clean type at the bottom. The photo: night, a warmly lit apartment hallway, a woman at her own apartment door, the real bag worn crossbody, whole and closed, her hand taking a ring of keys from under its flap; real wall textures. The offer is NOT printed on anything in the scene: it sits only in the designed graphic layer, never on the bag.",
+   "people": "cropped",
+   "idea": "IP2 (keys never sink): late home, keys taken straight from under the flap at the apartment door; the offer on a banner bar.",
+   "words": [
+    "50% OFF",
+    "Late home? Your keys are right there."
+   ],
+   "headline": "Late home? Your keys are right there.",
+   "story": "problem_fix",
+   "feature": "ROOM FOR EVERYTHING",
+   "scene": {
+    "colour": "Chocolate",
+    "prompt": "A warmly lit apartment hallway at night, a woman cropped at the shoulders seen side-on at her apartment door, the chocolate Vintage Bag worn crossbody, closed and whole, her hand taking a ring of keys from under its flap."
+   }
+  },
+  {
+   "id": "S09",
+   "project": "P03",
+   "image_project": "IP3",
+   "layout": "ad",
+   "format": "shop_awning",
+   "format_name": "Striped shop awning from behind",
+   "art": "A real candid photo from behind (no face): a woman in a dark wool coat walks under a striped shop awning printed with the offer in huge letters, the real bag worn crossbody, its long strap clearly running across her back to the bag at her hip, whole and closed; the story line in big clean type at the bottom; evening street lights, real fabric.",
+   "people": "behind",
+   "idea": "IP3 (strap): the strap let out long, the bag worn crossbody on the walk home; the offer on the awning above.",
+   "words": [
+    "50% OFF",
+    "Let the strap out. Now it's a crossbody."
+   ],
+   "headline": "Let the strap out. Now it's a crossbody.",
+   "story": "ways",
+   "scene": {
+    "colour": "Red",
+    "prompt": "An evening shopping street, a woman seen from behind in a dark wool coat walking under a striped shop awning, the red Vintage Bag worn crossbody with its long strap across her back, the bag closed and whole at her hip."
+   },
+   "feature": "ADJUSTABLE STRAP"
+  },
+  {
+   "id": "S10",
+   "project": "P03",
+   "image_project": "IP3",
+   "layout": "ad",
+   "format": "frame_border_offer",
+   "format_name": "Thin designed frame border with the offer",
+   "art": "A real photo of a set holiday dinner table framed by one clean designed graphic layer: a thin deep-red border around the whole image with the offer in bold cream type set into the bottom border (a graphic, not on anything at the table); the photo: a folded cream place card reading the word MOM in red calligraphy in front of a plate, the real bag standing whole and closed on the table beside the plate with a red satin bow tied to its strap, nothing hiding it; candles, pine, linen napkin, warm low light, no people; the story line in big clean type at the top.",
+   "people": "none",
+   "idea": "IP3 (gift): Mom's gift waits by her plate; the offer in a designed frame border, not on a card.",
+   "words": [
+    "50% OFF",
+    "MOM",
+    "Her gift is waiting by her plate."
+   ],
+   "headline": "Her gift is waiting by her plate.",
+   "story": "gift",
+   "scene": {
+    "colour": "Red",
+    "prompt": "A set holiday dinner table in warm candlelight, a plate and a linen napkin, a folded cream place card, the red Vintage Bag standing closed and whole on the table beside the plate with a red satin bow on its strap, no people."
+   }
+  },
+  {
+   "id": "S11",
+   "project": "P03",
+   "image_project": "IP3",
+   "layout": "ad",
+   "format": "flat_ink_stamp_overlay",
+   "format_name": "Flat graphic ink-stamp mark",
+   "art": "A real close-up photo on a dark wooden table, with one clean designed graphic layer: a large round red ink-stamp-style mark printed flat over the top right of the image with the offer in it (a graphic overlay, not on any paper in the scene); the photo: a cream envelope with a red wax seal and a plain cream card with no writing, the real bag lying whole and closed next to them, large in frame, a fountain pen and a pine sprig; the story line in large clean handwriting-style type at the bottom; warm lamp light, real paper fibers.",
+   "people": "none",
+   "idea": "IP3 (gift for your sister): a letter and her new bag on the table; the offer as a flat graphic stamp over the photo.",
+   "words": [
+    "50% OFF",
+    "For your sister, from you."
+   ],
+   "headline": "For your sister, from you.",
+   "story": "gift",
+   "scene": {
+    "colour": "Ginger Brown",
+    "prompt": "A dark wooden table in warm lamp light: a cream envelope with a broken red wax seal, a cream card standing up, the ginger brown Vintage Bag lying closed and whole beside it, a fountain pen and a pine sprig."
+   }
+  },
+  {
+   "id": "S12",
+   "project": "P03",
+   "image_project": "IP3",
+   "layout": "ad",
+   "format": "edge_half_badge",
+   "format_name": "Half-circle badge on the edge",
+   "art": "A real candid photo from behind (no face), with one designed graphic layer: a big half-circle cream badge cut by the right edge with the offer in bold red type, the story line in big clean white type at the bottom. The photo: night, a woman in a dark wool coat just stepping out of a warmly lit restaurant onto the sidewalk, the real bag hanging at her side, whole and closed, her hand sliding the strap buckle to make the strap longer before the walk home; street lights, real textures. The offer is NOT printed on anything in the scene: it sits only in the designed graphic layer, never on the bag.",
+   "people": "behind",
+   "idea": "IP3 (strap): leaving dinner, she lets the strap out for the walk home; the offer on an edge badge.",
+   "words": [
+    "50% OFF",
+    "Short strap for dinner. Long for the walk."
+   ],
+   "headline": "Short strap for dinner. Long for the walk.",
+   "story": "ways",
+   "feature": "ADJUSTABLE STRAP",
+   "scene": {
+    "colour": "Chocolate",
+    "prompt": "Night, a woman seen from behind just outside a warmly lit restaurant entrance, close framing at her hip, the chocolate Vintage Bag hanging at her side, closed and whole, her hand sliding the strap buckle to lengthen the strap, the buckle large and well lit."
+   }
+  }
+ ]
+}

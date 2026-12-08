@@ -5202,8 +5202,8 @@
    "hooks": 4,
    "seed": 1,
    "status": "uploaded",
-   "folder": "B060r3 – 2026-12-08 – Vintage Bag Christmas – 12 statics",
-   "link": "https://drive.google.com/drive/folders/1bqGVdJo5tVpRg9o6sfDjwcnnEE-YCCRo",
+   "folder": "B060 – 2026-12-08 – Vintage Bag Christmas – 12 statics + 3 projects",
+   "link": "https://drive.google.com/drive/folders/1XFButt_vzYxNhPh45hYI07frWGrgv4NG",
    "ads": [
     {
      "name": "LC_261208_VintageBag_Christmas_B060_S01_floatpriceci",
@@ -5372,6 +5372,117 @@
      "fp": "s|poster|vintage_colour_chocolate.jpg|for your sister, from you.",
      "label": "For your sister, from you.",
      "flags": []
+    },
+    {
+     "name": "LC_261208_VintageBag_Christmas_B060_P01_H1_rosefreehand",
+     "kind": "video",
+     "fp": "v|shopping bags in one hand? watch this handbag snap shut.|",
+     "label": "Shopping bags in one hand? Watch this handbag snap shut.",
+     "flags": [
+      "scorecard: 184 wpm (target 185 to 215); speech 81% (target >= 85%); pause 0.86s (target <= 0.8 s); 1 repeated shots (target <= 0)"
+     ]
+    },
+    {
+     "name": "LC_261208_VintageBag_Christmas_B060_P01_H2_rosefreehand",
+     "kind": "video",
+     "fp": "v|one hand full of christmas shopping, and your handbag is still open?|",
+     "label": "One hand full of Christmas shopping, and your handbag is still open?",
+     "flags": [
+      "scorecard: speech 82% (target >= 85%); 1 repeated shots (target <= 0)"
+     ]
+    },
+    {
+     "name": "LC_261208_VintageBag_Christmas_B060_P01_H3_rosefreehand",
+     "kind": "video",
+     "fp": "v|before you set your shopping down to close your bag, watch this.|",
+     "label": "Before you set your shopping down to close your bag, watch this.",
+     "flags": [
+      "scorecard: speech 81% (target >= 85%); 1 repeated shots (target <= 0)"
+     ]
+    },
+    {
+     "name": "LC_261208_VintageBag_Christmas_B060_P01_H4_rosefreehand",
+     "kind": "video",
+     "fp": "v|other hand full? watch this handbag close with one thumb.|",
+     "label": "Other hand full? Watch this handbag close with one thumb.",
+     "flags": [
+      "scorecard: speech 81% (target >= 85%); 1 repeated shots (target <= 0)"
+     ]
+    },
+    {
+     "name": "LC_261208_VintageBag_Christmas_B060_P02_H1_mariatoosmall",
+     "kind": "video",
+     "fp": "v|watch what fits inside this small handbag.|",
+     "label": "Watch what fits inside this small handbag.",
+     "flags": [
+      "scorecard: speech 74% (target >= 85%); pause 0.86s (target <= 0.8 s); 1 repeated shots (target <= 0)"
+     ]
+    },
+    {
+     "name": "LC_261208_VintageBag_Christmas_B060_P02_H2_mariatoosmall",
+     "kind": "video",
+     "fp": "v|do your keys always sink to the bottom of your handbag?|",
+     "label": "Do your keys always sink to the bottom of your handbag?",
+     "flags": [
+      "scorecard: speech 74% (target >= 85%); pause 0.86s (target <= 0.8 s); 1 repeated shots (target <= 0)",
+      "body differs from H1 (body match 21.4; under 10 = the same body): look at qa/P02.jpg"
+     ]
+    },
+    {
+     "name": "LC_261208_VintageBag_Christmas_B060_P02_H3_mariatoosmall",
+     "kind": "video",
+     "fp": "v|before you call this handbag too small, see where the keys go.|",
+     "label": "Before you call this handbag too small, see where the keys go.",
+     "flags": [
+      "length 54.7s (want 55-85s)",
+      "scorecard: speech 74% (target >= 85%); pause 0.86s (target <= 0.8 s); 1 repeated shots (target <= 0)"
+     ]
+    },
+    {
+     "name": "LC_261208_VintageBag_Christmas_B060_P02_H4_mariatoosmall",
+     "kind": "video",
+     "fp": "v|what if your phone, wallet and keys each had a compartment?|",
+     "label": "What if your phone, wallet and keys each had a compartment?",
+     "flags": [
+      "scorecard: speech 73% (target >= 85%); pause 0.86s (target <= 0.8 s); 1 repeated shots (target <= 0)",
+      "body differs from H1 (body match 21.4; under 10 = the same body): look at qa/P02.jpg"
+     ]
+    },
+    {
+     "name": "LC_261208_VintageBag_Christmas_B060_P03_H1_dinnerwalkhome",
+     "kind": "video",
+     "fp": "v|holiday dinner, then a cold walk home: which handbag do you bring?|",
+     "label": "Holiday dinner, then a cold walk home: which handbag do you bring?",
+     "flags": [
+      "scorecard: speech 83% (target >= 85%); pause 1.08s (target <= 0.8 s); 1 repeated shots (target <= 0)"
+     ]
+    },
+    {
+     "name": "LC_261208_VintageBag_Christmas_B060_P03_H2_dinnerwalkhome",
+     "kind": "video",
+     "fp": "v|watch a handbag turn into a crossbody for the walk home.|",
+     "label": "Watch a handbag turn into a crossbody for the walk home.",
+     "flags": [
+      "scorecard: speech 85% (target >= 85%); pause 1.08s (target <= 0.8 s); 1 repeated shots (target <= 0)"
+     ]
+    },
+    {
+     "name": "LC_261208_VintageBag_Christmas_B060_P03_H3_dinnerwalkhome",
+     "kind": "video",
+     "fp": "v|don't hold your handbag the whole cold walk home.|",
+     "label": "Don't hold your handbag the whole cold walk home.",
+     "flags": [
+      "scorecard: speech 84% (target >= 85%); pause 1.08s (target <= 0.8 s); 1 repeated shots (target <= 0)"
+     ]
+    },
+    {
+     "name": "LC_261208_VintageBag_Christmas_B060_P03_H4_dinnerwalkhome",
+     "kind": "video",
+     "fp": "v|leftovers in both hands and a long walk home. where's your handbag?|",
+     "label": "Leftovers in both hands and a long walk home. Where's your handbag?",
+     "flags": [
+      "scorecard: speech 84% (target >= 85%); pause 1.08s (target <= 0.8 s); 1 repeated shots (target <= 0)"
+     ]
     }
    ],
    "rev": 3

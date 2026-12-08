@@ -1,0 +1,1487 @@
+{
+ "prefix": "LC_261208_VintageBag_Christmas_B060",
+ "rev": 1,
+ "batch_id": {
+  "id": "B060",
+  "n": 60,
+  "rev": 1
+ },
+ "created": "2026-12-08",
+ "request": "Weekly batch for the Vintage Bag: 3 video projects and 3 image projects (1 project = 4 variations), Christmas gifting season but NO dates anywhere.",
+ "product": "Vintage Bag",
+ "product_key": "vintage",
+ "product_source": "built-in",
+ "theme": "christmas",
+ "theme_name": "Christmas",
+ "offer": "50% off",
+ "statics": [
+  "LC_261208_VintageBag_Christmas_B060_S01_floatpriceci",
+  "LC_261208_VintageBag_Christmas_B060_S02_cornersealba",
+  "LC_261208_VintageBag_Christmas_B060_S03_splitcolorpa",
+  "LC_261208_VintageBag_Christmas_B060_S04_stackednumer",
+  "LC_261208_VintageBag_Christmas_B060_S05_bottomtypeba",
+  "LC_261208_VintageBag_Christmas_B060_S06_cornerribbon",
+  "LC_261208_VintageBag_Christmas_B060_S07_sidetypestri",
+  "LC_261208_VintageBag_Christmas_B060_S08_topbannerbar",
+  "LC_261208_VintageBag_Christmas_B060_S09_shopawning",
+  "LC_261208_VintageBag_Christmas_B060_S10_framebordero",
+  "LC_261208_VintageBag_Christmas_B060_S11_flatinkstamp",
+  "LC_261208_VintageBag_Christmas_B060_S12_edgehalfbadg"
+ ],
+ "videos": [
+  {
+   "name": "LC_261208_VintageBag_Christmas_B060_P01_H1_rosefreehand",
+   "id": "P01H1",
+   "format": "ugc",
+   "engine": "storyboard",
+   "hook": "H1",
+   "ugc": {
+    "script": "U01",
+    "angle": "rosefreehand",
+    "words": 179,
+    "structure": "one_moment",
+    "hook": {
+     "type": "promise",
+     "label": "ONE HAND",
+     "feature": null
+    },
+    "alt_hooks": [
+     {
+      "text": "One hand full of Christmas shopping, and your handbag is still open?",
+      "type": "question",
+      "label": "STILL OPEN?",
+      "feature": null,
+      "show": [
+       "walking",
+       "worn"
+      ]
+     },
+     {
+      "text": "Other hand full? Watch this handbag close with one thumb.",
+      "type": "promise",
+      "label": "ONE THUMB",
+      "feature": null,
+      "show": [
+       "handheld",
+       "snap"
+      ]
+     },
+     {
+      "text": "Before you set your shopping down to close your bag, watch this.",
+      "type": "warning",
+      "label": "WATCH THIS",
+      "feature": null,
+      "show": [
+       "worn",
+       "snap"
+      ]
+     }
+    ],
+    "numbers": [],
+    "alt_shots": {
+     "One hand full of Christmas shopping, and your handbag is still open?": [
+      [
+       "1nCg9ulE1ZcwawGVIaGZvkMOcrZi_CrAG",
+       1.36,
+       1.0
+      ],
+      [
+       "17pDJceUeFQwkPdvcEbyheppSWHKA7lrx",
+       3.6,
+       1.0
+      ]
+     ],
+     "Other hand full? Watch this handbag close with one thumb.": [
+      [
+       "1QjuuSmdJghJjax9FAFoC7_FOql87OB0A",
+       0.3,
+       1.0
+      ],
+      [
+       "1jgkCse4uMTSToBBDAFFpF0gx_6qI4Zo6",
+       7.2,
+       1.0
+      ]
+     ],
+     "Before you set your shopping down to close your bag, watch this.": [
+      [
+       "1PqOCKXPzIB5F2F_GE0pGM34NXUDiS3au",
+       0.3,
+       1.0
+      ],
+      [
+       "1HNUEQK0mMmDiVbvsG41nEmwlON-IFoU9",
+       10.8,
+       1.0
+      ]
+     ]
+    }
+   },
+   "est_seconds": 55.2,
+   "project": "P01",
+   "hook_text": "Shopping bags in one hand? Watch this handbag snap shut.",
+   "hook_label": "ONE HAND",
+   "hook_type": "promise",
+   "opening_shot": [
+    "17d10LbskjU22G5XWKiZuz5ibKfc35D18",
+    3.0
+   ]
+  },
+  {
+   "name": "LC_261208_VintageBag_Christmas_B060_P01_H2_rosefreehand",
+   "id": "P01H2",
+   "format": "ugc",
+   "engine": "storyboard",
+   "hook": "H2",
+   "ugc": {
+    "script": "U01",
+    "angle": "rosefreehand",
+    "words": 179,
+    "structure": "one_moment",
+    "hook": {
+     "type": "promise",
+     "label": "ONE HAND",
+     "feature": null
+    },
+    "alt_hooks": [
+     {
+      "text": "One hand full of Christmas shopping, and your handbag is still open?",
+      "type": "question",
+      "label": "STILL OPEN?",
+      "feature": null,
+      "show": [
+       "walking",
+       "worn"
+      ]
+     },
+     {
+      "text": "Other hand full? Watch this handbag close with one thumb.",
+      "type": "promise",
+      "label": "ONE THUMB",
+      "feature": null,
+      "show": [
+       "handheld",
+       "snap"
+      ]
+     },
+     {
+      "text": "Before you set your shopping down to close your bag, watch this.",
+      "type": "warning",
+      "label": "WATCH THIS",
+      "feature": null,
+      "show": [
+       "worn",
+       "snap"
+      ]
+     }
+    ],
+    "numbers": [],
+    "alt_shots": {
+     "One hand full of Christmas shopping, and your handbag is still open?": [
+      [
+       "1nCg9ulE1ZcwawGVIaGZvkMOcrZi_CrAG",
+       1.36,
+       1.0
+      ],
+      [
+       "17pDJceUeFQwkPdvcEbyheppSWHKA7lrx",
+       3.6,
+       1.0
+      ]
+     ],
+     "Other hand full? Watch this handbag close with one thumb.": [
+      [
+       "1QjuuSmdJghJjax9FAFoC7_FOql87OB0A",
+       0.3,
+       1.0
+      ],
+      [
+       "1jgkCse4uMTSToBBDAFFpF0gx_6qI4Zo6",
+       7.2,
+       1.0
+      ]
+     ],
+     "Before you set your shopping down to close your bag, watch this.": [
+      [
+       "1PqOCKXPzIB5F2F_GE0pGM34NXUDiS3au",
+       0.3,
+       1.0
+      ],
+      [
+       "1HNUEQK0mMmDiVbvsG41nEmwlON-IFoU9",
+       10.8,
+       1.0
+      ]
+     ]
+    }
+   },
+   "est_seconds": 55.9,
+   "project": "P01",
+   "hook_text": "One hand full of Christmas shopping, and your handbag is still open?",
+   "hook_label": "STILL OPEN?",
+   "hook_type": "question",
+   "opening_shot": [
+    "1nCg9ulE1ZcwawGVIaGZvkMOcrZi_CrAG",
+    1.36
+   ],
+   "hook_source": "script"
+  },
+  {
+   "name": "LC_261208_VintageBag_Christmas_B060_P01_H3_rosefreehand",
+   "id": "P01H3",
+   "format": "ugc",
+   "engine": "storyboard",
+   "hook": "H3",
+   "ugc": {
+    "script": "U01",
+    "angle": "rosefreehand",
+    "words": 179,
+    "structure": "one_moment",
+    "hook": {
+     "type": "promise",
+     "label": "ONE HAND",
+     "feature": null
+    },
+    "alt_hooks": [
+     {
+      "text": "One hand full of Christmas shopping, and your handbag is still open?",
+      "type": "question",
+      "label": "STILL OPEN?",
+      "feature": null,
+      "show": [
+       "walking",
+       "worn"
+      ]
+     },
+     {
+      "text": "Other hand full? Watch this handbag close with one thumb.",
+      "type": "promise",
+      "label": "ONE THUMB",
+      "feature": null,
+      "show": [
+       "handheld",
+       "snap"
+      ]
+     },
+     {
+      "text": "Before you set your shopping down to close your bag, watch this.",
+      "type": "warning",
+      "label": "WATCH THIS",
+      "feature": null,
+      "show": [
+       "worn",
+       "snap"
+      ]
+     }
+    ],
+    "numbers": [],
+    "alt_shots": {
+     "One hand full of Christmas shopping, and your handbag is still open?": [
+      [
+       "1nCg9ulE1ZcwawGVIaGZvkMOcrZi_CrAG",
+       1.36,
+       1.0
+      ],
+      [
+       "17pDJceUeFQwkPdvcEbyheppSWHKA7lrx",
+       3.6,
+       1.0
+      ]
+     ],
+     "Other hand full? Watch this handbag close with one thumb.": [
+      [
+       "1QjuuSmdJghJjax9FAFoC7_FOql87OB0A",
+       0.3,
+       1.0
+      ],
+      [
+       "1jgkCse4uMTSToBBDAFFpF0gx_6qI4Zo6",
+       7.2,
+       1.0
+      ]
+     ],
+     "Before you set your shopping down to close your bag, watch this.": [
+      [
+       "1PqOCKXPzIB5F2F_GE0pGM34NXUDiS3au",
+       0.3,
+       1.0
+      ],
+      [
+       "1HNUEQK0mMmDiVbvsG41nEmwlON-IFoU9",
+       10.8,
+       1.0
+      ]
+     ]
+    }
+   },
+   "est_seconds": 55.9,
+   "project": "P01",
+   "hook_text": "Before you set your shopping down to close your bag, watch this.",
+   "hook_label": "WATCH THIS",
+   "hook_type": "warning",
+   "opening_shot": [
+    "1PqOCKXPzIB5F2F_GE0pGM34NXUDiS3au",
+    0.3
+   ],
+   "hook_source": "script"
+  },
+  {
+   "name": "LC_261208_VintageBag_Christmas_B060_P01_H4_rosefreehand",
+   "id": "P01H4",
+   "format": "ugc",
+   "engine": "storyboard",
+   "hook": "H4",
+   "ugc": {
+    "script": "U01",
+    "angle": "rosefreehand",
+    "words": 179,
+    "structure": "one_moment",
+    "hook": {
+     "type": "promise",
+     "label": "ONE HAND",
+     "feature": null
+    },
+    "alt_hooks": [
+     {
+      "text": "One hand full of Christmas shopping, and your handbag is still open?",
+      "type": "question",
+      "label": "STILL OPEN?",
+      "feature": null,
+      "show": [
+       "walking",
+       "worn"
+      ]
+     },
+     {
+      "text": "Other hand full? Watch this handbag close with one thumb.",
+      "type": "promise",
+      "label": "ONE THUMB",
+      "feature": null,
+      "show": [
+       "handheld",
+       "snap"
+      ]
+     },
+     {
+      "text": "Before you set your shopping down to close your bag, watch this.",
+      "type": "warning",
+      "label": "WATCH THIS",
+      "feature": null,
+      "show": [
+       "worn",
+       "snap"
+      ]
+     }
+    ],
+    "numbers": [],
+    "alt_shots": {
+     "One hand full of Christmas shopping, and your handbag is still open?": [
+      [
+       "1nCg9ulE1ZcwawGVIaGZvkMOcrZi_CrAG",
+       1.36,
+       1.0
+      ],
+      [
+       "17pDJceUeFQwkPdvcEbyheppSWHKA7lrx",
+       3.6,
+       1.0
+      ]
+     ],
+     "Other hand full? Watch this handbag close with one thumb.": [
+      [
+       "1QjuuSmdJghJjax9FAFoC7_FOql87OB0A",
+       0.3,
+       1.0
+      ],
+      [
+       "1jgkCse4uMTSToBBDAFFpF0gx_6qI4Zo6",
+       7.2,
+       1.0
+      ]
+     ],
+     "Before you set your shopping down to close your bag, watch this.": [
+      [
+       "1PqOCKXPzIB5F2F_GE0pGM34NXUDiS3au",
+       0.3,
+       1.0
+      ],
+      [
+       "1HNUEQK0mMmDiVbvsG41nEmwlON-IFoU9",
+       10.8,
+       1.0
+      ]
+     ]
+    }
+   },
+   "est_seconds": 55.2,
+   "project": "P01",
+   "hook_text": "Other hand full? Watch this handbag close with one thumb.",
+   "hook_label": "ONE THUMB",
+   "hook_type": "promise",
+   "opening_shot": [
+    "1QjuuSmdJghJjax9FAFoC7_FOql87OB0A",
+    0.3
+   ],
+   "hook_source": "script"
+  },
+  {
+   "name": "LC_261208_VintageBag_Christmas_B060_P02_H1_mariatoosmall",
+   "id": "P02H1",
+   "format": "ugc",
+   "engine": "storyboard",
+   "hook": "H1",
+   "ugc": {
+    "script": "U02",
+    "angle": "mariatoosmall",
+    "words": 173,
+    "structure": "myth_fact",
+    "hook": {
+     "type": "promise",
+     "label": "LOOK INSIDE",
+     "feature": null
+    },
+    "alt_hooks": [
+     {
+      "text": "Do your keys always sink to the bottom of your handbag?",
+      "type": "question",
+      "label": "KEYS SINK?",
+      "feature": null,
+      "show": [
+       "inside",
+       "packing"
+      ]
+     },
+     {
+      "text": "Before you call this handbag too small, see where the keys go.",
+      "type": "warning",
+      "label": "WHERE KEYS GO",
+      "feature": null,
+      "show": [
+       "snap",
+       "inside"
+      ]
+     },
+     {
+      "text": "What if your phone, wallet and keys each had a compartment?",
+      "type": "question",
+      "label": "A PLACE EACH",
+      "feature": null,
+      "show": [
+       "packing",
+       "inside"
+      ]
+     }
+    ],
+    "numbers": [],
+    "alt_shots": {
+     "Do your keys always sink to the bottom of your handbag?": [
+      [
+       "1jOeA-YhiSvgn7lf8YhKR87RNvSOGrTWT",
+       31.94,
+       1.0
+      ],
+      [
+       "1jOeA-YhiSvgn7lf8YhKR87RNvSOGrTWT",
+       45.12,
+       1.0
+      ]
+     ],
+     "Before you call this handbag too small, see where the keys go.": [
+      [
+       "1u_BcAe6ont2BTbyK5uSi7-QFbgZ8sgML",
+       8.63,
+       1.0
+      ],
+      [
+       "19ppUzbQeGxUQvZWpmf6HN9Bj8P_MC_t4",
+       2.3,
+       1.0
+      ]
+     ],
+     "What if your phone, wallet and keys each had a compartment?": [
+      [
+       "1u_BcAe6ont2BTbyK5uSi7-QFbgZ8sgML",
+       17.5,
+       1.0
+      ],
+      [
+       "1LvvnZKxAdkdxoYbD7CWAttjNbFgG_SRF",
+       13.6,
+       1.0
+      ]
+     ]
+    }
+   },
+   "est_seconds": 53.4,
+   "project": "P02",
+   "hook_text": "Watch what fits inside this small handbag.",
+   "hook_label": "LOOK INSIDE",
+   "hook_type": "promise",
+   "opening_shot": [
+    "1jOeA-YhiSvgn7lf8YhKR87RNvSOGrTWT",
+    18.6
+   ],
+   "thin_script": true
+  },
+  {
+   "name": "LC_261208_VintageBag_Christmas_B060_P02_H2_mariatoosmall",
+   "id": "P02H2",
+   "format": "ugc",
+   "engine": "storyboard",
+   "hook": "H2",
+   "ugc": {
+    "script": "U02",
+    "angle": "mariatoosmall",
+    "words": 173,
+    "structure": "myth_fact",
+    "hook": {
+     "type": "promise",
+     "label": "LOOK INSIDE",
+     "feature": null
+    },
+    "alt_hooks": [
+     {
+      "text": "Do your keys always sink to the bottom of your handbag?",
+      "type": "question",
+      "label": "KEYS SINK?",
+      "feature": null,
+      "show": [
+       "inside",
+       "packing"
+      ]
+     },
+     {
+      "text": "Before you call this handbag too small, see where the keys go.",
+      "type": "warning",
+      "label": "WHERE KEYS GO",
+      "feature": null,
+      "show": [
+       "snap",
+       "inside"
+      ]
+     },
+     {
+      "text": "What if your phone, wallet and keys each had a compartment?",
+      "type": "question",
+      "label": "A PLACE EACH",
+      "feature": null,
+      "show": [
+       "packing",
+       "inside"
+      ]
+     }
+    ],
+    "numbers": [],
+    "alt_shots": {
+     "Do your keys always sink to the bottom of your handbag?": [
+      [
+       "1jOeA-YhiSvgn7lf8YhKR87RNvSOGrTWT",
+       31.94,
+       1.0
+      ],
+      [
+       "1jOeA-YhiSvgn7lf8YhKR87RNvSOGrTWT",
+       45.12,
+       1.0
+      ]
+     ],
+     "Before you call this handbag too small, see where the keys go.": [
+      [
+       "1u_BcAe6ont2BTbyK5uSi7-QFbgZ8sgML",
+       8.63,
+       1.0
+      ],
+      [
+       "19ppUzbQeGxUQvZWpmf6HN9Bj8P_MC_t4",
+       2.3,
+       1.0
+      ]
+     ],
+     "What if your phone, wallet and keys each had a compartment?": [
+      [
+       "1u_BcAe6ont2BTbyK5uSi7-QFbgZ8sgML",
+       17.5,
+       1.0
+      ],
+      [
+       "1LvvnZKxAdkdxoYbD7CWAttjNbFgG_SRF",
+       13.6,
+       1.0
+      ]
+     ]
+    }
+   },
+   "est_seconds": 54.9,
+   "project": "P02",
+   "hook_text": "Do your keys always sink to the bottom of your handbag?",
+   "hook_label": "KEYS SINK?",
+   "hook_type": "question",
+   "opening_shot": [
+    "1jOeA-YhiSvgn7lf8YhKR87RNvSOGrTWT",
+    31.94
+   ],
+   "hook_source": "script",
+   "thin_script": true
+  },
+  {
+   "name": "LC_261208_VintageBag_Christmas_B060_P02_H3_mariatoosmall",
+   "id": "P02H3",
+   "format": "ugc",
+   "engine": "storyboard",
+   "hook": "H3",
+   "ugc": {
+    "script": "U02",
+    "angle": "mariatoosmall",
+    "words": 173,
+    "structure": "myth_fact",
+    "hook": {
+     "type": "promise",
+     "label": "LOOK INSIDE",
+     "feature": null
+    },
+    "alt_hooks": [
+     {
+      "text": "Do your keys always sink to the bottom of your handbag?",
+      "type": "question",
+      "label": "KEYS SINK?",
+      "feature": null,
+      "show": [
+       "inside",
+       "packing"
+      ]
+     },
+     {
+      "text": "Before you call this handbag too small, see where the keys go.",
+      "type": "warning",
+      "label": "WHERE KEYS GO",
+      "feature": null,
+      "show": [
+       "snap",
+       "inside"
+      ]
+     },
+     {
+      "text": "What if your phone, wallet and keys each had a compartment?",
+      "type": "question",
+      "label": "A PLACE EACH",
+      "feature": null,
+      "show": [
+       "packing",
+       "inside"
+      ]
+     }
+    ],
+    "numbers": [],
+    "alt_shots": {
+     "Do your keys always sink to the bottom of your handbag?": [
+      [
+       "1jOeA-YhiSvgn7lf8YhKR87RNvSOGrTWT",
+       31.94,
+       1.0
+      ],
+      [
+       "1jOeA-YhiSvgn7lf8YhKR87RNvSOGrTWT",
+       45.12,
+       1.0
+      ]
+     ],
+     "Before you call this handbag too small, see where the keys go.": [
+      [
+       "1u_BcAe6ont2BTbyK5uSi7-QFbgZ8sgML",
+       8.63,
+       1.0
+      ],
+      [
+       "19ppUzbQeGxUQvZWpmf6HN9Bj8P_MC_t4",
+       2.3,
+       1.0
+      ]
+     ],
+     "What if your phone, wallet and keys each had a compartment?": [
+      [
+       "1u_BcAe6ont2BTbyK5uSi7-QFbgZ8sgML",
+       17.5,
+       1.0
+      ],
+      [
+       "1LvvnZKxAdkdxoYbD7CWAttjNbFgG_SRF",
+       13.6,
+       1.0
+      ]
+     ]
+    }
+   },
+   "est_seconds": 55.2,
+   "project": "P02",
+   "hook_text": "Before you call this handbag too small, see where the keys go.",
+   "hook_label": "WHERE KEYS GO",
+   "hook_type": "warning",
+   "opening_shot": [
+    "1u_BcAe6ont2BTbyK5uSi7-QFbgZ8sgML",
+    8.63
+   ],
+   "hook_source": "script"
+  },
+  {
+   "name": "LC_261208_VintageBag_Christmas_B060_P02_H4_mariatoosmall",
+   "id": "P02H4",
+   "format": "ugc",
+   "engine": "storyboard",
+   "hook": "H4",
+   "ugc": {
+    "script": "U02",
+    "angle": "mariatoosmall",
+    "words": 173,
+    "structure": "myth_fact",
+    "hook": {
+     "type": "promise",
+     "label": "LOOK INSIDE",
+     "feature": null
+    },
+    "alt_hooks": [
+     {
+      "text": "Do your keys always sink to the bottom of your handbag?",
+      "type": "question",
+      "label": "KEYS SINK?",
+      "feature": null,
+      "show": [
+       "inside",
+       "packing"
+      ]
+     },
+     {
+      "text": "Before you call this handbag too small, see where the keys go.",
+      "type": "warning",
+      "label": "WHERE KEYS GO",
+      "feature": null,
+      "show": [
+       "snap",
+       "inside"
+      ]
+     },
+     {
+      "text": "What if your phone, wallet and keys each had a compartment?",
+      "type": "question",
+      "label": "A PLACE EACH",
+      "feature": null,
+      "show": [
+       "packing",
+       "inside"
+      ]
+     }
+    ],
+    "numbers": [],
+    "alt_shots": {
+     "Do your keys always sink to the bottom of your handbag?": [
+      [
+       "1jOeA-YhiSvgn7lf8YhKR87RNvSOGrTWT",
+       31.94,
+       1.0
+      ],
+      [
+       "1jOeA-YhiSvgn7lf8YhKR87RNvSOGrTWT",
+       45.12,
+       1.0
+      ]
+     ],
+     "Before you call this handbag too small, see where the keys go.": [
+      [
+       "1u_BcAe6ont2BTbyK5uSi7-QFbgZ8sgML",
+       8.63,
+       1.0
+      ],
+      [
+       "19ppUzbQeGxUQvZWpmf6HN9Bj8P_MC_t4",
+       2.3,
+       1.0
+      ]
+     ],
+     "What if your phone, wallet and keys each had a compartment?": [
+      [
+       "1u_BcAe6ont2BTbyK5uSi7-QFbgZ8sgML",
+       17.5,
+       1.0
+      ],
+      [
+       "1LvvnZKxAdkdxoYbD7CWAttjNbFgG_SRF",
+       13.6,
+       1.0
+      ]
+     ]
+    }
+   },
+   "est_seconds": 54.9,
+   "project": "P02",
+   "hook_text": "What if your phone, wallet and keys each had a compartment?",
+   "hook_label": "A PLACE EACH",
+   "hook_type": "question",
+   "opening_shot": [
+    "1u_BcAe6ont2BTbyK5uSi7-QFbgZ8sgML",
+    17.5
+   ],
+   "hook_source": "script",
+   "thin_script": true
+  },
+  {
+   "name": "LC_261208_VintageBag_Christmas_B060_P03_H1_dinnerwalkhome",
+   "id": "P03H1",
+   "format": "ugc",
+   "engine": "storyboard",
+   "hook": "H1",
+   "ugc": {
+    "script": "U03",
+    "angle": "dinnerwalkhome",
+    "words": 178,
+    "structure": "dinner_then_home",
+    "hook": {
+     "type": "question",
+     "label": "WHICH BAG?",
+     "feature": null
+    },
+    "alt_hooks": [
+     {
+      "text": "Watch a handbag turn into a crossbody for the walk home.",
+      "type": "promise",
+      "label": "SAME BAG",
+      "feature": null,
+      "show": [
+       "strap",
+       "handheld"
+      ]
+     },
+     {
+      "text": "Don't hold your handbag the whole cold walk home.",
+      "type": "warning",
+      "label": "BEFORE YOU GO",
+      "feature": null,
+      "show": [
+       "handheld",
+       "strap"
+      ]
+     },
+     {
+      "text": "Leftovers in both hands and a long walk home. Where's your handbag?",
+      "type": "question",
+      "label": "HANDS FULL",
+      "feature": null,
+      "show": [
+       "worn",
+       "strap"
+      ]
+     }
+    ],
+    "numbers": [],
+    "alt_shots": {
+     "Watch a handbag turn into a crossbody for the walk home.": [
+      [
+       "1Vmnc83ejq0iUAhhxmKpOq0gn8OnvM0W6",
+       4.06,
+       1.0
+      ],
+      [
+       "1KL2XpFLndRZFlMMrJMywKqdnOFohUYGI",
+       2.2,
+       1.0
+      ]
+     ],
+     "Don't hold your handbag the whole cold walk home.": [
+      [
+       "17IANSBGhFFCg5SQhFlzuG63ONmYPJppj",
+       15.05,
+       1.0
+      ],
+      [
+       "1ADfvEWAKMrFQiOui9z0_DXf_SQoGOEzc",
+       4.8,
+       1.0
+      ]
+     ],
+     "Leftovers in both hands and a long walk home. Where's your handbag?": [
+      [
+       "17pDJceUeFQwkPdvcEbyheppSWHKA7lrx",
+       0.53,
+       1.0
+      ],
+      [
+       "1ViQ_U6AhkuQz8RRi2q8Q0Bg_2X_oifXE",
+       18.69,
+       1.0
+      ]
+     ]
+    }
+   },
+   "est_seconds": 54.9,
+   "project": "P03",
+   "hook_text": "Holiday dinner, then a cold walk home: which handbag do you bring?",
+   "hook_label": "WHICH BAG?",
+   "hook_type": "question",
+   "opening_shot": [
+    "195deHD_NpwLsKGYpFQBlO3Nlqd9nvt4E",
+    0.3
+   ],
+   "thin_script": true
+  },
+  {
+   "name": "LC_261208_VintageBag_Christmas_B060_P03_H2_dinnerwalkhome",
+   "id": "P03H2",
+   "format": "ugc",
+   "engine": "storyboard",
+   "hook": "H2",
+   "ugc": {
+    "script": "U03",
+    "angle": "dinnerwalkhome",
+    "words": 178,
+    "structure": "dinner_then_home",
+    "hook": {
+     "type": "question",
+     "label": "WHICH BAG?",
+     "feature": null
+    },
+    "alt_hooks": [
+     {
+      "text": "Watch a handbag turn into a crossbody for the walk home.",
+      "type": "promise",
+      "label": "SAME BAG",
+      "feature": null,
+      "show": [
+       "strap",
+       "handheld"
+      ]
+     },
+     {
+      "text": "Don't hold your handbag the whole cold walk home.",
+      "type": "warning",
+      "label": "BEFORE YOU GO",
+      "feature": null,
+      "show": [
+       "handheld",
+       "strap"
+      ]
+     },
+     {
+      "text": "Leftovers in both hands and a long walk home. Where's your handbag?",
+      "type": "question",
+      "label": "HANDS FULL",
+      "feature": null,
+      "show": [
+       "worn",
+       "strap"
+      ]
+     }
+    ],
+    "numbers": [],
+    "alt_shots": {
+     "Watch a handbag turn into a crossbody for the walk home.": [
+      [
+       "1Vmnc83ejq0iUAhhxmKpOq0gn8OnvM0W6",
+       4.06,
+       1.0
+      ],
+      [
+       "1KL2XpFLndRZFlMMrJMywKqdnOFohUYGI",
+       2.2,
+       1.0
+      ]
+     ],
+     "Don't hold your handbag the whole cold walk home.": [
+      [
+       "17IANSBGhFFCg5SQhFlzuG63ONmYPJppj",
+       15.05,
+       1.0
+      ],
+      [
+       "1ADfvEWAKMrFQiOui9z0_DXf_SQoGOEzc",
+       4.8,
+       1.0
+      ]
+     ],
+     "Leftovers in both hands and a long walk home. Where's your handbag?": [
+      [
+       "17pDJceUeFQwkPdvcEbyheppSWHKA7lrx",
+       0.53,
+       1.0
+      ],
+      [
+       "1ViQ_U6AhkuQz8RRi2q8Q0Bg_2X_oifXE",
+       18.69,
+       1.0
+      ]
+     ]
+    }
+   },
+   "est_seconds": 54.5,
+   "project": "P03",
+   "hook_text": "Watch a handbag turn into a crossbody for the walk home.",
+   "hook_label": "SAME BAG",
+   "hook_type": "promise",
+   "opening_shot": [
+    "1Vmnc83ejq0iUAhhxmKpOq0gn8OnvM0W6",
+    4.06
+   ],
+   "hook_source": "script",
+   "thin_script": true
+  },
+  {
+   "name": "LC_261208_VintageBag_Christmas_B060_P03_H3_dinnerwalkhome",
+   "id": "P03H3",
+   "format": "ugc",
+   "engine": "storyboard",
+   "hook": "H3",
+   "ugc": {
+    "script": "U03",
+    "angle": "dinnerwalkhome",
+    "words": 178,
+    "structure": "dinner_then_home",
+    "hook": {
+     "type": "question",
+     "label": "WHICH BAG?",
+     "feature": null
+    },
+    "alt_hooks": [
+     {
+      "text": "Watch a handbag turn into a crossbody for the walk home.",
+      "type": "promise",
+      "label": "SAME BAG",
+      "feature": null,
+      "show": [
+       "strap",
+       "handheld"
+      ]
+     },
+     {
+      "text": "Don't hold your handbag the whole cold walk home.",
+      "type": "warning",
+      "label": "BEFORE YOU GO",
+      "feature": null,
+      "show": [
+       "handheld",
+       "strap"
+      ]
+     },
+     {
+      "text": "Leftovers in both hands and a long walk home. Where's your handbag?",
+      "type": "question",
+      "label": "HANDS FULL",
+      "feature": null,
+      "show": [
+       "worn",
+       "strap"
+      ]
+     }
+    ],
+    "numbers": [],
+    "alt_shots": {
+     "Watch a handbag turn into a crossbody for the walk home.": [
+      [
+       "1Vmnc83ejq0iUAhhxmKpOq0gn8OnvM0W6",
+       4.06,
+       1.0
+      ],
+      [
+       "1KL2XpFLndRZFlMMrJMywKqdnOFohUYGI",
+       2.2,
+       1.0
+      ]
+     ],
+     "Don't hold your handbag the whole cold walk home.": [
+      [
+       "17IANSBGhFFCg5SQhFlzuG63ONmYPJppj",
+       15.05,
+       1.0
+      ],
+      [
+       "1ADfvEWAKMrFQiOui9z0_DXf_SQoGOEzc",
+       4.8,
+       1.0
+      ]
+     ],
+     "Leftovers in both hands and a long walk home. Where's your handbag?": [
+      [
+       "17pDJceUeFQwkPdvcEbyheppSWHKA7lrx",
+       0.53,
+       1.0
+      ],
+      [
+       "1ViQ_U6AhkuQz8RRi2q8Q0Bg_2X_oifXE",
+       18.69,
+       1.0
+      ]
+     ]
+    }
+   },
+   "est_seconds": 53.8,
+   "project": "P03",
+   "hook_text": "Don't hold your handbag the whole cold walk home.",
+   "hook_label": "BEFORE YOU GO",
+   "hook_type": "warning",
+   "opening_shot": [
+    "17IANSBGhFFCg5SQhFlzuG63ONmYPJppj",
+    15.05
+   ],
+   "hook_source": "script",
+   "thin_script": true
+  },
+  {
+   "name": "LC_261208_VintageBag_Christmas_B060_P03_H4_dinnerwalkhome",
+   "id": "P03H4",
+   "format": "ugc",
+   "engine": "storyboard",
+   "hook": "H4",
+   "ugc": {
+    "script": "U03",
+    "angle": "dinnerwalkhome",
+    "words": 178,
+    "structure": "dinner_then_home",
+    "hook": {
+     "type": "question",
+     "label": "WHICH BAG?",
+     "feature": null
+    },
+    "alt_hooks": [
+     {
+      "text": "Watch a handbag turn into a crossbody for the walk home.",
+      "type": "promise",
+      "label": "SAME BAG",
+      "feature": null,
+      "show": [
+       "strap",
+       "handheld"
+      ]
+     },
+     {
+      "text": "Don't hold your handbag the whole cold walk home.",
+      "type": "warning",
+      "label": "BEFORE YOU GO",
+      "feature": null,
+      "show": [
+       "handheld",
+       "strap"
+      ]
+     },
+     {
+      "text": "Leftovers in both hands and a long walk home. Where's your handbag?",
+      "type": "question",
+      "label": "HANDS FULL",
+      "feature": null,
+      "show": [
+       "worn",
+       "strap"
+      ]
+     }
+    ],
+    "numbers": [],
+    "alt_shots": {
+     "Watch a handbag turn into a crossbody for the walk home.": [
+      [
+       "1Vmnc83ejq0iUAhhxmKpOq0gn8OnvM0W6",
+       4.06,
+       1.0
+      ],
+      [
+       "1KL2XpFLndRZFlMMrJMywKqdnOFohUYGI",
+       2.2,
+       1.0
+      ]
+     ],
+     "Don't hold your handbag the whole cold walk home.": [
+      [
+       "17IANSBGhFFCg5SQhFlzuG63ONmYPJppj",
+       15.05,
+       1.0
+      ],
+      [
+       "1ADfvEWAKMrFQiOui9z0_DXf_SQoGOEzc",
+       4.8,
+       1.0
+      ]
+     ],
+     "Leftovers in both hands and a long walk home. Where's your handbag?": [
+      [
+       "17pDJceUeFQwkPdvcEbyheppSWHKA7lrx",
+       0.53,
+       1.0
+      ],
+      [
+       "1ViQ_U6AhkuQz8RRi2q8Q0Bg_2X_oifXE",
+       18.69,
+       1.0
+      ]
+     ]
+    }
+   },
+   "est_seconds": 54.9,
+   "project": "P03",
+   "hook_text": "Leftovers in both hands and a long walk home. Where's your handbag?",
+   "hook_label": "HANDS FULL",
+   "hook_type": "question",
+   "opening_shot": [
+    "17pDJceUeFQwkPdvcEbyheppSWHKA7lrx",
+    0.53
+   ],
+   "hook_source": "script",
+   "thin_script": true
+  }
+ ],
+ "tts_lines": 30,
+ "tts_dupes": {},
+ "est_credits": 38.8,
+ "budget": 1000.0,
+ "colour_images": {
+  "Ginger Brown": "/tmp/run/vint1208/site/vintage_colour_ginger_brown.jpg",
+  "Black": "/tmp/run/vint1208/site/vintage_colour_black.jpg",
+  "Chocolate": "/tmp/run/vint1208/site/vintage_colour_chocolate.jpg",
+  "Red": "/tmp/run/vint1208/site/vintage_colour_red.jpg"
+ },
+ "packshots": [
+  "/tmp/run/vint1208/site/vintage_colour_ginger_brown.jpg",
+  "/tmp/run/vint1208/site/vintage_colour_black.jpg",
+  "/tmp/run/vint1208/site/vintage_colour_chocolate.jpg",
+  "/tmp/run/vint1208/site/vintage_colour_red.jpg"
+ ],
+ "brief": null,
+ "ai": {
+  "stills": 12,
+  "clips": 4,
+  "est_credits": 62.5,
+  "budget": {
+   "cap": 1000.0,
+   "tts_est": 13.5,
+   "reserve": 8.0
+  },
+  "scenes": [
+   "p01_s01_float_price_circle",
+   "p01_s02_corner_seal_badge",
+   "p01_s03_split_color_panel",
+   "p01_s04_stacked_numerals_corner",
+   "p02_s05_bottom_type_band",
+   "p02_s06_corner_ribbon_band",
+   "p02_s07_side_type_strip",
+   "p02_s08_top_banner_bar",
+   "p03_s09_shop_awning",
+   "p03_s10_frame_border_offer",
+   "p03_s11_flat_ink_stamp_overlay",
+   "p03_s12_edge_half_badge",
+   "xmas_door_hand",
+   "xmas_party_table",
+   "xmas_shop_street",
+   "xmas_station_walk"
+  ],
+  "next": "python3 pipeline/ai_gen.py show --out /tmp/run/vint1208"
+ },
+ "winners_source": null,
+ "winners_note": null,
+ "winners_used": [],
+ "unmatched_winners": [],
+ "warnings": [
+  "Vintage Bag: reviews [6, 7, 9] left out: reviews.json does not say they are about this bag (Julian 2026-11-19: quotes only from reviews of the bag in the ad)",
+  "ideas: playbook keep_winners: no value static in this batch: a batch of 6+ statics carries the proven winners' layouts (pick your colour ROAS 2.93; set value 2.57) next to the new formats",
+  "ideas: playbook hook_formula: P03 H3: \"Don't hold your handbag the whole cold walk home.\" follows none of the rulebook's hook formulas (how to, a question, a number, a warning, a contrast, watch, a moment, at last, the truth about, imagine, if you, who else, hidden, the offer)",
+  "ideas: 12 AI statics of 12 (12 designed ads, 0 studio scenes; about 12 credits plus retries)",
+  "re-plan: keeps batch number B060 (planned in this --out, not uploaded yet)",
+  "Vintage Bag has 12 earlier batch(es) in the novelty log: the statics start 12 step(s) further in their photo / headline cycle (other photos and captions than before)",
+  "AI b-roll (--ai): 8 clips of the real bag (xmas_party_table, xmas_shop_street, xmas_mantel, xmas_door_hand, xmas_tree_floor, xmas_market_walk, xmas_wrapping_hand, xmas_station_walk), ~63.5 credits with their start stills",
+  "P01: hook types repeat (promise, question, warning, promise)",
+  "P02 (H1, H2, H4) thin script: about 53-55 s (the ugc format runs 55-80 s; Vintage Bag has few feature lines, reviews or colours to talk about: it runs as it is; more feature lines or reviews in its notes make it longer)",
+  "P02: hook types repeat (promise, question, warning, question)",
+  "P03 (H1, H2, H3, H4) thin script: about 54-55 s (the ugc format runs 55-80 s; Vintage Bag has few feature lines, reviews or colours to talk about: it runs as it is; more feature lines or reviews in its notes make it longer)",
+  "P03: hook types repeat (question, promise, warning, question)",
+  "P01H2, P01H3, P01H4, P02H3, P02H4, P03H2, P03H4: edited by hand after the last expand; the new versions are built from _before_hooks/ without those edits (copies in _before_hooks/edited/). Body fixes go into _before_hooks/<Vnn spec>.json (then expand again), hook fixes into the P..H.. spec after the last expand"
+ ],
+ "winner_reviews": false,
+ "seed": 1,
+ "hooks": 4,
+ "pipeline": "catalog",
+ "video_format": "ugc",
+ "ugc_numbers": [],
+ "voice": {
+  "voice_type": "element",
+  "voice_id": "241459b6-b4e8-4a2a-9868-da8bcdcd0558",
+  "speed": 1.0
+ },
+ "projects": [
+  {
+   "id": "P01",
+   "from_id": "V01",
+   "angle": "rosefreehand",
+   "engine": "storyboard",
+   "format": "ugc",
+   "hooks": [
+    {
+     "hook": "H1",
+     "id": "P01H1",
+     "name": "LC_261208_VintageBag_Christmas_B060_P01_H1_rosefreehand",
+     "hook_text": "Shopping bags in one hand? Watch this handbag snap shut.",
+     "label": "ONE HAND",
+     "type": "promise",
+     "shot": [
+      "17d10LbskjU22G5XWKiZuz5ibKfc35D18",
+      3.0
+     ],
+     "est_seconds": 55.2
+    },
+    {
+     "hook": "H2",
+     "id": "P01H2",
+     "name": "LC_261208_VintageBag_Christmas_B060_P01_H2_rosefreehand",
+     "hook_text": "One hand full of Christmas shopping, and your handbag is still open?",
+     "label": "STILL OPEN?",
+     "type": "question",
+     "shot": [
+      "1nCg9ulE1ZcwawGVIaGZvkMOcrZi_CrAG",
+      1.36
+     ],
+     "est_seconds": 55.9
+    },
+    {
+     "hook": "H3",
+     "id": "P01H3",
+     "name": "LC_261208_VintageBag_Christmas_B060_P01_H3_rosefreehand",
+     "hook_text": "Before you set your shopping down to close your bag, watch this.",
+     "label": "WATCH THIS",
+     "type": "warning",
+     "shot": [
+      "1PqOCKXPzIB5F2F_GE0pGM34NXUDiS3au",
+      0.3
+     ],
+     "est_seconds": 55.9
+    },
+    {
+     "hook": "H4",
+     "id": "P01H4",
+     "name": "LC_261208_VintageBag_Christmas_B060_P01_H4_rosefreehand",
+     "hook_text": "Other hand full? Watch this handbag close with one thumb.",
+     "label": "ONE THUMB",
+     "type": "promise",
+     "shot": [
+      "1QjuuSmdJghJjax9FAFoC7_FOql87OB0A",
+      0.3
+     ],
+     "est_seconds": 55.2
+    }
+   ]
+  },
+  {
+   "id": "P02",
+   "from_id": "V02",
+   "angle": "mariatoosmall",
+   "engine": "storyboard",
+   "format": "ugc",
+   "hooks": [
+    {
+     "hook": "H1",
+     "id": "P02H1",
+     "name": "LC_261208_VintageBag_Christmas_B060_P02_H1_mariatoosmall",
+     "hook_text": "Watch what fits inside this small handbag.",
+     "label": "LOOK INSIDE",
+     "type": "promise",
+     "shot": [
+      "1jOeA-YhiSvgn7lf8YhKR87RNvSOGrTWT",
+      18.6
+     ],
+     "est_seconds": 53.4
+    },
+    {
+     "hook": "H2",
+     "id": "P02H2",
+     "name": "LC_261208_VintageBag_Christmas_B060_P02_H2_mariatoosmall",
+     "hook_text": "Do your keys always sink to the bottom of your handbag?",
+     "label": "KEYS SINK?",
+     "type": "question",
+     "shot": [
+      "1jOeA-YhiSvgn7lf8YhKR87RNvSOGrTWT",
+      31.94
+     ],
+     "est_seconds": 54.9
+    },
+    {
+     "hook": "H3",
+     "id": "P02H3",
+     "name": "LC_261208_VintageBag_Christmas_B060_P02_H3_mariatoosmall",
+     "hook_text": "Before you call this handbag too small, see where the keys go.",
+     "label": "WHERE KEYS GO",
+     "type": "warning",
+     "shot": [
+      "1u_BcAe6ont2BTbyK5uSi7-QFbgZ8sgML",
+      8.63
+     ],
+     "est_seconds": 55.2
+    },
+    {
+     "hook": "H4",
+     "id": "P02H4",
+     "name": "LC_261208_VintageBag_Christmas_B060_P02_H4_mariatoosmall",
+     "hook_text": "What if your phone, wallet and keys each had a compartment?",
+     "label": "A PLACE EACH",
+     "type": "question",
+     "shot": [
+      "1u_BcAe6ont2BTbyK5uSi7-QFbgZ8sgML",
+      17.5
+     ],
+     "est_seconds": 54.9
+    }
+   ]
+  },
+  {
+   "id": "P03",
+   "from_id": "V03",
+   "angle": "dinnerwalkhome",
+   "engine": "storyboard",
+   "format": "ugc",
+   "hooks": [
+    {
+     "hook": "H1",
+     "id": "P03H1",
+     "name": "LC_261208_VintageBag_Christmas_B060_P03_H1_dinnerwalkhome",
+     "hook_text": "Holiday dinner, then a cold walk home: which handbag do you bring?",
+     "label": "WHICH BAG?",
+     "type": "question",
+     "shot": [
+      "195deHD_NpwLsKGYpFQBlO3Nlqd9nvt4E",
+      0.3
+     ],
+     "est_seconds": 54.9
+    },
+    {
+     "hook": "H2",
+     "id": "P03H2",
+     "name": "LC_261208_VintageBag_Christmas_B060_P03_H2_dinnerwalkhome",
+     "hook_text": "Watch a handbag turn into a crossbody for the walk home.",
+     "label": "SAME BAG",
+     "type": "promise",
+     "shot": [
+      "1Vmnc83ejq0iUAhhxmKpOq0gn8OnvM0W6",
+      4.06
+     ],
+     "est_seconds": 54.5
+    },
+    {
+     "hook": "H3",
+     "id": "P03H3",
+     "name": "LC_261208_VintageBag_Christmas_B060_P03_H3_dinnerwalkhome",
+     "hook_text": "Don't hold your handbag the whole cold walk home.",
+     "label": "BEFORE YOU GO",
+     "type": "warning",
+     "shot": [
+      "17IANSBGhFFCg5SQhFlzuG63ONmYPJppj",
+      15.05
+     ],
+     "est_seconds": 53.8
+    },
+    {
+     "hook": "H4",
+     "id": "P03H4",
+     "name": "LC_261208_VintageBag_Christmas_B060_P03_H4_dinnerwalkhome",
+     "hook_text": "Leftovers in both hands and a long walk home. Where's your handbag?",
+     "label": "HANDS FULL",
+     "type": "question",
+     "shot": [
+      "17pDJceUeFQwkPdvcEbyheppSWHKA7lrx",
+      0.53
+     ],
+     "est_seconds": 54.9
+    }
+   ]
+  }
+ ],
+ "hooks_seed": 1
+}

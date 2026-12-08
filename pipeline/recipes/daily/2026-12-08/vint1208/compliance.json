@@ -1,0 +1,20 @@
+{
+ "ok": true,
+ "product": "Vintage Bag",
+ "offer": "50% off",
+ "checked": 291,
+ "problems": [],
+ "allowed": [],
+ "raw_story": [],
+ "raw_cuts": [],
+ "playbook_warnings": [
+  "LC_261208_VintageBag_Christmas_B060_S01_floatpriceci primary_text_2: hype_soft: 'perfect': Halbert's hype words date the copy and Meta's ranking reads them as low quality; show the thing instead",
+  "LC_261208_VintageBag_Christmas_B060_S07_sidetypestri primary_text_1: hype_soft: 'perfect': Halbert's hype words date the copy and Meta's ranking reads them as low quality; show the thing instead",
+  "LC_261208_VintageBag_Christmas_B060_P02_H1_mariatoosmall primary_text_2: hype_soft: 'perfect': Halbert's hype words date the copy and Meta's ranking reads them as low quality; show the thing instead",
+  "LC_261208_VintageBag_Christmas_B060_P02_H2_mariatoosmall primary_text_2: hype_soft: 'perfect': Halbert's hype words date the copy and Meta's ranking reads them as low quality; show the thing instead",
+  "LC_261208_VintageBag_Christmas_B060_P02_H3_mariatoosmall primary_text_2: hype_soft: 'perfect': Halbert's hype words date the copy and Meta's ranking reads them as low quality; show the thing instead",
+  "LC_261208_VintageBag_Christmas_B060_P02_H4_mariatoosmall primary_text_2: hype_soft: 'perfect': Halbert's hype words date the copy and Meta's ranking reads them as low quality; show the thing instead",
+  "LC_261208_VintageBag_Christmas_B060_P03_H3_dinnerwalkhome hook_first_line: hook_formula: \"Don't hold your handbag the whole cold walk home.\" follows none of the rulebook's hook formulas (how to, a question, a number, a warning, a contrast, watch, a moment, at last, the truth about, imagine, if you, who else, hidden, the offer)"
+ ],
+ "report": "/tmp/run/vint1208/compliance.json"
+}
