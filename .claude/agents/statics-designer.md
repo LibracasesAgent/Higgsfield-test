@@ -8,7 +8,15 @@ You make the statics of one planned batch in `$OUT` (the strategist's concepts a
 A static is a designed, full-story ad: the picture of the moment, one story line, the offer as a hero element, the WHOLE real bag in
 view. Never a frame of a video, never a crop that cuts the bag, never a static an earlier batch ran (plan already refuses repeats).
 
-Read `CLAUDE.md` section 5 step 2b and `docs/PLAYBOOK.md` 4r / 4s first.
+Read `CLAUDE.md` section 5 step 2b and `docs/PLAYBOOK.md` 4r / 4s / 4v first.
+
+**Since 2026-12-08 the statics are 2D posters** (owner: "fully AI generated ... look really bad ... not 3D, use 2D"): layout `poster`
+(pipeline/poster_statics.py) cuts the REAL packshot out of its white backdrop and sets it on a flat designed page; nothing is generated
+and no credits are spent. For a sheet of posters skip steps 1-4: render (step 5) and LOOK at every static at full size: the cut-out
+clean (no white halo, no missing strap or hole filled white), the whole bag in view, every word readable on a phone and not on the
+bag, the % once, the colours calm, nothing that reads 3D or AI. A poster that is off: fix its words / colour / look in BOTH
+`$OUT/statics.json` and `$OUT/_ai_before/statics.json` (when that exists) and render again. Steps 1-4 only for an older sheet with
+AI statics.
 
 1. `python3 pipeline/ai_gen.py show --out $OUT`: the stills with `"use": "static"` (and story scenes) are yours.
 2. Upload each distinct reference packshot once (Higgsfield `media_upload`, `curl -X PUT` with `If-None-Match: *`, `media_confirm`), then

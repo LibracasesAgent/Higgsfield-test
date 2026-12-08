@@ -296,6 +296,21 @@ looks like you try to sell 2 bags." and "the 3 bags is a bit odd". P02 is not la
 conversation between two friends ... so people can understand what this thing is saying." Rules (`.claude/agents/strategist.md`):
 the idea in one sentence a 12-year-old gets, plain words, short sentences, no decoding; ONE bag on screen and in the story (never a
 premise of two or more bags, except the 3-Piece Set); what it is and what it fixes within 5 s; novelty in the moment, not the setup.
+The owner, same day: "the story should make sense for a person other than us looking at it": every script and static's words pass a
+cold read (CLAUDE.md section A step 1b) by a fresh agent that sees only the text, before anything is planned or voiced.
+Wouter on B059 P01 ("Joanne checks three things before a bag becomes her mom's gift"): "3 checks is kinda odd". Not launched. No
+checklist dressed as a story (a character checking / testing / counting N things about the bag); the cold read also asks "would a
+real person do or say this? does anything sound staged or like an ad?".
+
+### 4v. Statics are 2D posters, not AI pictures (owner, 2026-12-08, on the weekly batches)
+
+"The statics are fully AI generated and they look really bad ... go to Pinterest, check for bags ... use them as references ... try
+not to do 3D stuff. Use 2D stuff, put the bag and make the text and everything do the work, or put some graphics ... you can just check
+into Pinterest for references [every time]." From that day every static is layout `poster` (pipeline/poster_statics.py: the real
+packshot cut out on a flat designed page; looks bigword, letter, callout, split, bigpct, paper, poster) or a real layout; `ideas.py
+check` refuses `ad`, `concept` and AI story scenes. Each batch the strategist pulls fresh references (`pipeline/pinterest_refs.py
+--out $OUT --theme ...`, contact sheets in `$OUT/refs/`) before writing the statics. Notes and the pins the looks came from:
+docs/research/2026-12-pinterest-statics.md. Statics cost 0 credits now.
 
 ## 6. Quality checklist (each item was a real bug once)
 

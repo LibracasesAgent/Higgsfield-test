@@ -1767,7 +1767,8 @@ def plan(a):
             if camp.get("bundle_any"):
                 seq[4:5] = ["bundle"]
     if sheet is not None and sheet.get("statics"):      # the sheet's own order; an AI studio scene's stand-in is a real footage frame
-        seq = [("native" if x["layout"] in ("concept", "ad", "story") else x["layout"]) for x in sheet["statics"]]
+        seq = [("native" if x["layout"] in ("concept", "ad", "story") else "studio" if x["layout"] == "poster" else x["layout"])
+               for x in sheet["statics"]]
     if not clean_mode and a.statics and lifestyle():
         warnings.append(f"only {len(s_packs)} clean packshot(s): statics use the client's lifestyle photos and framed photo "
                         f"cards")
@@ -2006,8 +2007,32 @@ def plan(a):
         if fm_:                       # a real footage frame: its clip (novelty log: the next batch takes other clips)
             s["frame"] = dict(clip=fm_["id"], t=fm_["t"])
         statics.append(s)
+    def poster_spec(x_, i_, base_):
+        """The spec of a sheet's `poster` static (poster_statics.py, owner 2026-12-08: 2D, no AI): a clean white-backdrop packshot,
+        the colour the sheet names when there is one (else the next one round), the sheet's words, the product's %."""
+        packs_ = [f_ for f_ in s_packs if rel(f_) not in cards and studio_pack(f_)]
+        if not packs_:
+            return None
+        want_ = re.sub(r"[^a-z]+", "_", str(x_.get("colour") or "").lower()).strip("_")
+        pick_ = [f_ for f_ in packs_ if want_ and want_ in os.path.basename(f_).lower()] or \
+            [packs_[(i_ + sseed) % len(packs_)]]
+        d_ = {k_: x_[k_] for k_ in ("look", "headline", "sub", "word", "points", "ticks", "palette", "bg", "accent", "ink")
+              if x_.get(k_)}
+        d_.update(layout="poster", photo=rel(pick_[0]),
+                  name=re.sub(r"(_S\d+_).*$", lambda m_: m_.group(1) + "poster" + (x_.get("look") or ""), base_["name"]))
+        if s_pct and 5 <= s_pct <= 90:
+            d_["pct"] = s_pct
+        return d_
     if sheet is not None:             # the strategist's own words on the real-photo statics
         for i_, x_ in enumerate(sheet.get("statics") or []):
+            if i_ < len(statics) and x_["layout"] == "poster":
+                ps_ = poster_spec(x_, i_, statics[i_])
+                if ps_:
+                    statics[i_] = ps_
+                else:
+                    warnings.append(f"ideas: {x_.get('id')}: a poster needs a clean white-backdrop packshot: none, the real "
+                                    f"{statics[i_].get('layout')} static stands in its slot")
+                continue
             if i_ < len(statics) and s_pct and 5 <= s_pct <= 90 and statics[i_].get("layout") in ("studio", "native", "hero", "colours") and \
                     (sheet.get("date") or "") >= "2026-11-04":
                 statics[i_]["pct"] = s_pct          # (Wouter 2026-11-04: every static shows the offer)
