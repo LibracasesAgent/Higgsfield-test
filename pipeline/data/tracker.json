@@ -1,8 +1,32 @@
 {
- "_help": "The ad tracker Google Sheet (tracker.py): every batch and ad, with links, and the columns the team fills in. make_batch.py upload syncs it after every upload. folder_overrides: batches whose files sit in another folder than their ledger link; skip_paths: subfolders of that folder that belong to another batch.",
+ "_help": "The ad tracker Google Sheet (tracker.py): every batch and ad, with links, and the columns the team fills in. make_batch.py upload syncs it after every upload. folder_overrides: batches whose files sit in another folder than their ledger link; skip_paths: subfolders of that folder that belong to another batch; also the old versions the owner took off the tracker (skip_notes says why; the files stay in Drive).",
  "sheet_id": "1jznf-Vq_AFWulDGjHFhVZUFuK6iF8qLHsvD6g-WGX7c",
  "link": "https://docs.google.com/spreadsheets/d/1jznf-Vq_AFWulDGjHFhVZUFuK6iF8qLHsvD6g-WGX7c/edit",
  "folder": "1jpQQQnePlAWB5ZGuUVDtISqF1I4dl36d",
- "folder_overrides": {"B001": "1Kc79MYcFyMD5gxBT07D1zuP-BJHgCzW_"},
- "skip_paths": {"B001": ["B012 – 2026-10-20 – Vintage Bag – 2 statics + 0 videos"]}
+ "folder_overrides": {
+  "B001": "1Kc79MYcFyMD5gxBT07D1zuP-BJHgCzW_"
+ },
+ "skip_paths": {
+  "B001": [
+   "B012 – 2026-10-20 – Vintage Bag – 2 statics + 0 videos"
+  ],
+  "B059": [
+   "Videos"
+  ],
+  "B059r2": [
+   "Statics"
+  ],
+  "B060": [
+   "Statics"
+  ],
+  "B061": [
+   "Statics"
+  ]
+ },
+ "skip_notes": {
+  "B059": "owner 2026-12-08: P01 three checks / P02 two bags not launched (Wouter)",
+  "B059r2": "owner 2026-12-08: 3D AI statics, replaced by the 2D / GPT Image 2.6 statics",
+  "B060": "owner 2026-12-08: AI statics with hands, replaced by B060r3",
+  "B061": "owner 2026-12-08: AI statics with hands, replaced by B061r2"
+ }
 }

@@ -412,7 +412,8 @@ def sync(batches=(), refresh_all=False, notes=None, dry=False, quiet=False, stat
         if new and bid not in have:
             added_b.append(bid)
         day = meta.get("Delivered")
-        if prune and bid in {b for b in batches if b} and new:   # (owner 2026-11-24: "only put the updated ones"): rows of this batch
+        if prune and bid in {b for b in batches if b}:   # (owner 2026-11-24: "only put the updated ones"; 2026-12-08: a batch whose every
+            #                                                  ad was trashed leaves the sheet too): rows of this batch
             gone = [k for k in keyed if k.split("|", 1)[0] == bid and k not in new]   # whose file left Drive (trashed old versions)
             for k in gone:
                 del keyed[k]
@@ -478,8 +479,9 @@ def main():
         print(json.dumps(dict(link=cfg["link"], batches=len({k.split("|", 1)[0] for k in keyed}), rows=len(keyed), by_hand=len(hand),
                               tabs=wb.sheetnames), indent=1))
         return 0
-    st = {x.upper(): a.status for x in a.batch} if a.status else None
-    print(json.dumps(sync([x.upper() for x in a.batch], refresh_all=a.all, dry=a.dry_run, status=st, prune=a.prune), indent=1, default=str))
+    bids = [re.sub(r"R(\d+)$", r"r\1", x.upper()) for x in a.batch]     # (B059r2: the revision keeps its small r)
+    st = {x: a.status for x in bids} if a.status else None
+    print(json.dumps(sync(bids, refresh_all=a.all, dry=a.dry_run, status=st, prune=a.prune), indent=1, default=str))
     return 0
 
 
