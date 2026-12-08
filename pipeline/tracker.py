@@ -390,6 +390,10 @@ def sync(batches=(), refresh_all=False, notes=None, dry=False, quiet=False, stat
     todo = {b for b in batches if b} | {b for b in dfold if b not in have} | recent    # (recent: re-renders and late uploads)
     if refresh_all or first:
         todo |= have | set(dfold) | {b for b in led if (led[b].get("link") or "")}
+    hidden = set(cfg.get("hidden_batches") or {})          # (owner 2026-12-08: whole batches the owner rejected: off the sheet, never re-added;
+    todo -= hidden                                          #  their files stay in Drive)
+    for k in [k for k in keyed if k.split("|", 1)[0] in hidden]:
+        del keyed[k]
     say(f"tracker: syncing {', '.join(sorted(todo, key=batch_order)) or 'nothing new'}")
     kind = dict(COLS)
     added_b, added, refreshed = [], 0, 0

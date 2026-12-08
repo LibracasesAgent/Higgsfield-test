@@ -184,6 +184,7 @@ PROOF_TAGS = {"zip", "zip_hand", "side_zip", "snap", "lock", "pocket", "packing"
 PEOPLE_TAGS = {"worn", "walking"}                    # the bag on a person
 STILL_TAGS = {"hero", "placed", "colours"}           # the bag just sitting there: never a hook's opening picture
 NO_OFFER_HOOK_FROM = "2026-11-24"
+STORY_SYSTEM_FROM = "2026-12-08"   # sheets from this day remake a named winner (docs/STORY_SYSTEM.md, owner 2026-12-08)
 POSTER_FROM = "2026-12-08"      # owner 2026-12-08 ("fully AI generated ... look really bad", "see the hand ... not even real"): sheets
 #                                 from this day: no AI static with a person or a hand; ads on GPT Image 2.6 high, product-only; posters 2D
 POSTER_LOOKS = ("bigword", "letter", "callout", "split", "bigpct", "paper", "poster")
@@ -799,6 +800,17 @@ def check(sheet, pr, n_projects=None, n_statics=None, exclude=None, day=None):
             lead = story_problems(p, pid, pr, cov, keys, slib, P, W, sheet.get("date") or "")
             if lead:
                 leads.setdefault(lead, []).append(pid)
+        susan = p.get("speaker") == "susan"     # (owner 2026-12-08: "yes use susan": the client-approved maker speaks as herself)
+        if p.get("speaker") not in (None, "narrator", "susan"):
+            P.append(f"{pid}: speaker {p.get('speaker')!r} (narrator, or susan for a remake of a Susan winner)")
+        if (sheet.get("date") or day or "") >= STORY_SYSTEM_FROM and not closer:
+            wn = str(p.get("winner") or "")
+            if len(wn) < 3:
+                P.append(f"{pid}: winner: the winning ad this project remakes (a transcript id like raw123_H4 or c9_V2, or the brief's ad "
+                         f"name): docs/STORY_SYSTEM.md section 1, owner 2026-12-08 'get the winning ad ... and improve on it'")
+            if not str(p.get("winner_story") or "").strip() or len(str(p.get("winner_story"))) < 40:
+                P.append(f"{pid}: winner_story: in 1-2 sentences what the winner says (speaker, premise, promise, proof, offer place), "
+                         f"which this script keeps and improves")
         pres = p.get("presenter")
         scene_ids = []
         if pres:
@@ -842,7 +854,7 @@ def check(sheet, pr, n_projects=None, n_statics=None, exclude=None, day=None):
                 P.append(f"{where} H{k}: type {h.get('type')!r} (one of {', '.join(HOOK_TYPES)})")
             if not label or len(label.split()) > 3 or label != label.upper():
                 P.append(f"{where} H{k}: label {label!r} (UPPER CASE, at most 3 words)")
-            if U.FIRST.search(t):
+            if U.FIRST.search(t) and not susan:
                 P.append(f"{where} H{k}: first person in the hook")
             if pres and h.get("scene") and h["scene"] not in scene_ids:
                 P.append(f"{where} H{k}: scene {h['scene']!r} is not one of the project's presenter scenes {scene_ids}")
@@ -870,8 +882,9 @@ def check(sheet, pr, n_projects=None, n_statics=None, exclude=None, day=None):
                 P.append(f"{cw}: {len(sents(t))} sentences / {nwords(t)} words (1-{MAX_SENTENCES} / at most {MAX_CHAPTER_WORDS}): one voice take")
             if c.get("kind") not in ("point", "proof", "objection", "offer"):
                 P.append(f"{cw}: kind {c.get('kind')!r}")
-            if U.FIRST.search(t):
-                P.append(f"{cw}: first person: the voice talks to the viewer in 'you' form, it never tells a customer's own experience")
+            if U.FIRST.search(t) and not susan:
+                P.append(f"{cw}: first person: the voice talks to the viewer in 'you' form, it never tells a customer's own experience "
+                         f"(only a project with \"speaker\": \"susan\" speaks as Susan, owner 2026-12-08)")
             if re.search(r"(?:^|\s)\d\.\s|\bnumber (?:one|two|three|four)\b", t, re.I) and c.get("number"):
                 P.append(f"{cw}: the chapter number is added by the video: do not write it in the text")
             for s in sents(t):
