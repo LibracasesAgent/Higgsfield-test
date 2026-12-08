@@ -288,6 +288,15 @@ Julian launched B054, B055, B056, B058 and B049r3 in the AI Agent Test campaign;
   as an open loop's payoff. Ours (owner: "you decide"): a narrator's character story about a named woman (not a testimonial), at least
   half the projects; Susan's claims only once the owner confirms them.
 
+
+### 4u. Simple scripts, one bag (Wouter + owner, 2026-12-08, on B059)
+
+Wouter on B059 P02 ("Why does Rita carry two bags?"): "Very confused ... doesn't make sense at all. Why would anyone carry 2 bags. It
+looks like you try to sell 2 bags." and "the 3 bags is a bit odd". P02 is not launched. The owner: "make the script simple ... like a
+conversation between two friends ... so people can understand what this thing is saying." Rules (`.claude/agents/strategist.md`):
+the idea in one sentence a 12-year-old gets, plain words, short sentences, no decoding; ONE bag on screen and in the story (never a
+premise of two or more bags, except the 3-Piece Set); what it is and what it fixes within 5 s; novelty in the moment, not the setup.
+
 ## 6. Quality checklist (each item was a real bug once)
 
 | Check | Bug we had | Fix in place |

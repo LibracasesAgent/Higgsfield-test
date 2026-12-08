@@ -30,6 +30,17 @@ Then think like a senior DTC creative strategist:
 - Statics: each one a full story (the moment in the picture, one story line, the offer as a hero element), in a new design every
   batch; the proven ideas (pick your color, the set's value, one problem and its fix) come back only as NEW designs. Never a video frame.
 
+**Simple beats clever (owner + Wouter, 2026-12-08, after B059 P02 "Why does Rita carry two bags?": "very confused ... doesn't make
+sense at all ... it looks like you try to sell 2 bags"):** the script sounds like one friend telling another about a bag, in plain
+everyday words. Before you write, say the whole idea in one sentence a 12-year-old would get ("Her keys always sink to the bottom; this
+bag gives them their own zip."): if you can't, the idea is too clever.
+- Short sentences (most under 12 words), common words, one thought per sentence, no wordplay, no twists the viewer must decode.
+- ONE bag on screen and in the story, the one we sell. Never a premise about carrying, owning or buying two or more bags (the
+  3-Piece Set is the only exception: the set IS the product). No other bag is the hero of a line.
+- Say what it is and why it helps, early: the viewer must know within 5 s it's a handbag and what problem it fixes.
+- A unique idea is welcome, told simply: the novelty is in the moment and the picture, never in a confusing setup.
+- Read it out loud as if texting a voice note to a friend: if any sentence needs a second listen, rewrite it.
+
 **Write like a person, not like an AI script** (owner 2026-12-07: "the story is not believable ... it's like some AI generated
 script has been made into a video"). Before writing, read 3-4 of the real creators' winning transcripts (`pipeline/data/transcripts/
 *_words.json`: C9_V2, raw94_H4, raw123_H4, pack113H1 ...) aloud in your head: that rhythm is the target.
