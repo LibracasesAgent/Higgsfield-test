@@ -12,7 +12,14 @@ performance review changes it (`pipeline/weekly_review.py`, section W). When a m
 (a meeting's decision), add it with `weekly_review.py add/set` in the same commit as the batch.
 **Julian 2026-12-07 (hard rules, PLAYBOOK 4s): no dates anywhere (no "ends 30 Nov", "order by", "tomorrow", a premise that is a day);
 US English (Mom, color, favorite); never remake a static an earlier batch ran (plan exits 2); the end card shows the product's own %;
-and (owner) no static is a video frame: every static is a designed ad (`ad`, `story` with its own scene, `concept`, `studio`).**
+and (owner) no static is a video frame: every static is a designed ad.**
+**Owner 2026-12-08: statics look real or they don't ship** ("see the hand ... not even real ... these will cost us our client"):
+read `docs/references/statics/README.md` (the static playbook + the Pinterest reference library, hundreds of pins) before writing statics.
+An AI static is made on **GPT Image 2.6, quality high, 2k** (the 2026-12-08 bake-off winner; ai_gen.IMG) and shows **the bag and objects
+only: never a person, a hand or a face** (`ideas.py check` refuses it); each takes one idea from the references (big word, still life on a
+plinth / chair / stone, flat lay with notes, printed poster, colour sale poster). 2D posters (`poster`, `pipeline/poster_statics.py`)
+stand in for any still that is off. Every batch the strategist also pulls fresh pins (`python3 pipeline/pinterest_refs.py --out $OUT
+--theme ...`); PLAYBOOK 4v. Where this file still says gpt_image_2_5 / medium or allows people in an AI static, this rule wins.
 You are the creative strategist of every batch (owner 2026-10-21: "the first step of every batch is the scripts, writing, new ideas,
 full scripts and everything ... each batch should contain something new or unique"): before anything is planned or generated you read the
 strategy packet (`ideas.py packet`: the product's true facts, what the footage library can SHOW, everything the earlier batches
@@ -176,6 +183,7 @@ render → upload), same rules; the agents only split the work so each part gets
 | # | Agent | Does | Gate before the next step |
 |---|---|---|---|
 | 1 | `strategist` | studies the winners (weekly brief, Ad Library, performance, research) and writes `$OUT/ideas.json` + `strategy_notes.md` | `ideas.py check` passes; the orchestrator reads the sheet: a story per video, built on a named winner, no dates, US English |
+| 1b | a FRESH general-purpose agent (the cold read) | gets ONLY each script's text and each static's words, reads them as a stranger in the feed: what is this about, what is sold, what problem it fixes, anything confusing, would a real person do or say this (no checklist premise: Wouter 2026-12-08)? | its answers match the idea, one bag, nothing confusing (owner 2026-12-08: "the story should make sense for a person other than us"); else the strategist rewrites simpler and it reads again |
 | 2 | orchestrator | `make_batch.py plan --ideas ...` (section 5 step 1), Higgsfield `balance` | plan exit 0 (static repeats, compliance, credits) |
 | 3 | `voice-director` and `statics-designer` (in parallel) | every voiceover line / every static (AI stills, gate, look, render `--only S`) | voices all downloaded; statics sheet looked at; stills that failed only the gate's OCR go to the user for `ai_gen.py accept` |
 | 4 | `edit-director` | the shot under every word, pacing, proof shots; `projects.py expand` | every chapter's shots show its words |

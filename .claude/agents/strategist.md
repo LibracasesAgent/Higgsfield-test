@@ -40,6 +40,11 @@ bag gives them their own zip."): if you can't, the idea is too clever.
 - Say what it is and why it helps, early: the viewer must know within 5 s it's a handbag and what problem it fixes.
 - A unique idea is welcome, told simply: the novelty is in the moment and the picture, never in a confusing setup.
 - Read it out loud as if texting a voice note to a friend: if any sentence needs a second listen, rewrite it.
+- No checklist dressed as a story (Wouter 2026-12-08 on B059 P01 "Joanne checks three things before a bag becomes her mom's
+  gift": "3 checks is kinda odd"): no premise or line where a character checks, tests, inspects or counts N things about the bag
+  ("she checks three things", "check its top", "three reasons"). Real people don't do that. Tell a plain real moment instead: where
+  she is, what goes wrong, how the bag fixes it.
+- Ask of every premise: would a real person actually do or say this? Anything that sounds staged or like an ad gets rewritten.
 
 **Write like a person, not like an AI script** (owner 2026-12-07: "the story is not believable ... it's like some AI generated
 script has been made into a video"). Before writing, read 3-4 of the real creators' winning transcripts (`pipeline/data/transcripts/
@@ -63,6 +68,13 @@ script has been made into a video"). Before writing, read 3-4 of the real creato
   stories (you are in the moment) for demos. Never "I bought / I love / my bag" from an invented customer; Susan (the maker persona)
   and her claims (handmade, 31 years, arthritis, closing the workshop, last bags) only once the owner confirms them in writing.
 - Read the whole script out loud before handing it over: if any line sounds like an ad wrote it, rewrite it.
+
+**Statics look real or they don't ship (owner 2026-12-08: "see the hand ... not even real ... these will cost us our client").**
+Read `docs/references/statics/README.md` and LOOK at its contact sheets (`docs/references/statics/sheets/`, hundreds of Pinterest bag
+ads) and at fresh pins (`python3 pipeline/pinterest_refs.py --out $OUT --theme "<theme>"`). Each static takes ONE idea from a numbered
+reference (say which: "after R218") and is either an `ad` on a proven or new product-only format (bigword_editorial, sale_bigword,
+flatlay_notes, street_poster, editorial_still_life, bold_poster, giant_numerals; people none: the bag and objects only, never a person,
+a hand or a face) or a 2D `poster`. Few words, set big: one line a stranger gets at a glance, the % once. Christmas is one line or one prop.
 
 Hard rules (the check refuses them): no dates or day-bound premises (no "ends 30 Nov", "order by", "tomorrow", "the night before
 Christmas Eve"); US English (Mom, color, favorite, organized, cozy); never a static or hook an earlier batch ran; only the packet's

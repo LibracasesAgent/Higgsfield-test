@@ -9,7 +9,7 @@ Higgsfield is reached through the agent's MCP tools, not from Python, so the flo
   1. plan (make_batch.py) calls plan_ai(): picks scenes the product has not shown in its last 3 batches (novelty.py), writes
      $OUT/ai_needed.json: the stills (reference photo, prompt, model, ~1 credit each) and the clips (start still, motion prompt,
      model, 4.5-6 credits each), inside the budget (100 - voiceover - a retry reserve).
-  2. the agent generates the stills (generate_image_batch, model gpt_image_2_5, medium, 2k), downloads each to its `file`;
+  2. the agent generates the stills (generate_image_batch, model gpt_image_2_6, high, 2k), downloads each to its `file`;
   3. `python3 pipeline/ai_gen.py gate --out $OUT`: face check (a worn still is cropped below the chin first), colour and
      sharpness checks, a contact sheet qa/ai_stills.jpg (reference | still) the agent LOOKS AT; `reject AS03 ...` drops any
      that morph the bag or look AI;
@@ -47,7 +47,7 @@ if HERE not in sys.path:
     sys.path.insert(0, HERE)
 import novelty  # noqa: E402
 
-IMG = dict(model="gpt_image_2_5", params=dict(quality="medium", resolution="2k"), cost=2.5)   # tested 2026-10-20: keeps the bag; ~2-3 credits a still since Dec 2026 (B059)
+IMG = dict(model="gpt_image_2_6", params=dict(quality="high", resolution="2k"), cost=2)   # owner 2026-12-08 bake-off: GPT Image 2.6 high beat Nano Banana Pro, Seedream 5.5, FLUX 3.1 (bag kept, words exact, real studio look); 2 credits a still
 CLIP_MODELS = {                      # tested 2026-10-20 on the same two stills (cafe push-in, walking on the street)
     "kling3_0": dict(model="kling3_0", params=dict(mode="std", sound="off", duration=3), cost=4.5, trim=3.0),
     "minimax_hailuo": dict(model="minimax_hailuo", params=dict(variant="minimax-2.3", duration=6, resolution="768"),

@@ -8,7 +8,13 @@ You make the statics of one planned batch in `$OUT` (the strategist's concepts a
 A static is a designed, full-story ad: the picture of the moment, one story line, the offer as a hero element, the WHOLE real bag in
 view. Never a frame of a video, never a crop that cuts the bag, never a static an earlier batch ran (plan already refuses repeats).
 
-Read `CLAUDE.md` section 5 step 2b and `docs/PLAYBOOK.md` 4r / 4s first.
+Read `CLAUDE.md` section 5 step 2b and `docs/PLAYBOOK.md` 4r / 4s / 4v first.
+
+**Since 2026-12-08 (owner: "see the hand ... not even real ... these will cost us our client")** every AI still is GPT Image 2.6,
+quality high, 2k (`ai_needed.json` lists it so), the bag and objects only. Read `docs/references/statics/README.md`. Judge each still at
+FULL size against its packshot and the reference it was built on: the bag identical (shape, front seams, side zips, strap, wallet), every
+word spelled right, real light and materials, no person or hand anywhere, nothing melted or plastic. Anything you doubt: reject it (its
+slot falls back to the real / poster static). Posters (`layout: poster`) need no generation: render and look.
 
 1. `python3 pipeline/ai_gen.py show --out $OUT`: the stills with `"use": "static"` (and story scenes) are yours.
 2. Upload each distinct reference packshot once (Higgsfield `media_upload`, `curl -X PUT` with `If-None-Match: *`, `media_confirm`), then

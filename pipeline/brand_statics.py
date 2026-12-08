@@ -2343,6 +2343,13 @@ def l_ad(a, sd):
     return ImageOps.fit(im, (W, H), Image.LANCZOS, centering=(0.5, 0.5)).convert("RGBA")
 
 
+def l_poster(a, sd):
+    """A 2D poster static (owner 2026-12-08: no 3D / AI scenes): the real packshot cut out on a designed flat page, the type and
+    the graphics doing the work. poster_statics.py has the looks."""
+    import poster_statics
+    return poster_statics.render(a, sd)
+
+
 LAYOUTS = {k[2:]: v for k, v in globals().items() if k.startswith("l_")}
 
 MOTION_FPS = 30

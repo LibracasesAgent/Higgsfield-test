@@ -296,6 +296,24 @@ looks like you try to sell 2 bags." and "the 3 bags is a bit odd". P02 is not la
 conversation between two friends ... so people can understand what this thing is saying." Rules (`.claude/agents/strategist.md`):
 the idea in one sentence a 12-year-old gets, plain words, short sentences, no decoding; ONE bag on screen and in the story (never a
 premise of two or more bags, except the 3-Piece Set); what it is and what it fixes within 5 s; novelty in the moment, not the setup.
+The owner, same day: "the story should make sense for a person other than us looking at it": every script and static's words pass a
+cold read (CLAUDE.md section A step 1b) by a fresh agent that sees only the text, before anything is planned or voiced.
+Wouter on B059 P01 ("Joanne checks three things before a bag becomes her mom's gift"): "3 checks is kinda odd". Not launched. No
+checklist dressed as a story (a character checking / testing / counting N things about the bag); the cold read also asks "would a
+real person do or say this? does anything sound staged or like an ad?".
+
+### 4v. Statics: real-looking or nothing (owner, 2026-12-08, on the weekly batches)
+
+Morning: "the statics are fully AI generated and they look really bad ... go to Pinterest ... not 3D, use 2D": built 2D posters
+(`pipeline/poster_statics.py`, layout `poster`: the real packshot cut out on a flat designed page). Then, on a B060/B061 static of a woman
+holding the bag by a shop window: "see the hand. It's like not even real human ... these will cost us our client ... use the best possible
+model you can using Higgsfield ... Take like hundreds of references from Pinterest." The bake-off (same 4 ads, 4 models,
+docs/research/2026-12-static-model-bakeoff.jpg): **GPT Image 2.6 high** kept the bag and the words exactly and looked like a real
+studio shoot; the faults were people / hands, GPT Image 2.5 at medium and invented street scenes. Rules: every AI static on
+gpt_image_2_6 high 2k (ai_gen.IMG), the bag and objects only (no person, hand or face: ideas.check refuses; formats with people are
+retired), one idea from the reference library (`docs/references/statics/`: the playbook, hundreds of numbered Pinterest pins as contact
+sheets, the full pins in Drive `Static References (Pinterest)`), few words set big, every still looked at full size, a poster where one
+is off. Christmas is one line or one prop, never the whole picture.
 
 ## 6. Quality checklist (each item was a real bug once)
 
