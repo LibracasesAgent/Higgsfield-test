@@ -5192,7 +5192,7 @@
   {
    "id": "B062",
    "n": 62,
-   "rev": 1,
+   "rev": 3,
    "date": "2026-12-08",
    "product": "Hobo Bag",
    "theme": "Christmas",
@@ -5202,7 +5202,95 @@
    "projects": 7,
    "hooks": 4,
    "seed": 1,
-   "status": "planned"
+   "status": "uploaded",
+   "folder": "B062r3 – 2026-12-08 – Hobo Bag Christmas – 12 statics",
+   "link": "https://drive.google.com/drive/folders/1pAZISnXSch5Z0KqnDQExbY-NILxL4mIC",
+   "ads": [
+    {
+     "name": "LC_261208_HoboBag_Christmas_B062r3_S01_editorial",
+     "kind": "static",
+     "fp": "s|ad|AS01.png|gift",
+     "label": "GIFT",
+     "flags": []
+    },
+    {
+     "name": "LC_261208_HoboBag_Christmas_B062r3_S02_studio",
+     "kind": "static",
+     "fp": "s|studio|hobo_bag_colour_galaxy_black.jpg|everything mom needs, in one gift",
+     "label": "Everything Mom needs, in one gift",
+     "flags": []
+    },
+    {
+     "name": "LC_261208_HoboBag_Christmas_B062r3_S03_posterletter",
+     "kind": "static",
+     "fp": "s|poster|hobo_bag_colour_galaxy_black.jpg|her gift this christmas",
+     "label": "Her gift this Christmas",
+     "flags": []
+    },
+    {
+     "name": "LC_261208_HoboBag_Christmas_B062r3_S04_giftboxlid",
+     "kind": "static",
+     "fp": "s|ad|AS03.png|the bag she'd never buy herself.",
+     "label": "The bag she'd never buy herself.",
+     "flags": []
+    },
+    {
+     "name": "LC_261208_HoboBag_Christmas_B062r3_S05_studio",
+     "kind": "static",
+     "fp": "s|studio|hobo_bag_colour_burgundy.jpg|keys in the side zip, ready at your door.",
+     "label": "Keys in the side zip, ready at your door.",
+     "flags": []
+    },
+    {
+     "name": "LC_261208_HoboBag_Christmas_B062r3_S06_numerals",
+     "kind": "static",
+     "fp": "s|ad|AS05.png|keys on one side, phone on the other.",
+     "label": "Keys on one side, phone on the other.",
+     "flags": []
+    },
+    {
+     "name": "LC_261208_HoboBag_Christmas_B062r3_S07_postercallout",
+     "kind": "static",
+     "fp": "s|poster|hobo_bag_colour_galaxy_black.jpg|your keys never sink again",
+     "label": "Your keys never sink again",
+     "flags": []
+    },
+    {
+     "name": "LC_261208_HoboBag_Christmas_B062r3_S08_posterposter",
+     "kind": "static",
+     "fp": "s|poster|hobo_bag_colour_blue.jpg|keys at the bottom again?",
+     "label": "Keys at the bottom again?",
+     "flags": []
+    },
+    {
+     "name": "LC_261208_HoboBag_Christmas_B062r3_S09_poster",
+     "kind": "static",
+     "fp": "s|ad|AS06.png|cards go in its hidden back pocket.",
+     "label": "Cards go in its hidden back pocket.",
+     "flags": []
+    },
+    {
+     "name": "LC_261208_HoboBag_Christmas_B062r3_S10_stilllife",
+     "kind": "static",
+     "fp": "s|ad|AS07.png|crowded bus? cards stay hidden.",
+     "label": "Crowded bus? Cards stay hidden.",
+     "flags": []
+    },
+    {
+     "name": "LC_261208_HoboBag_Christmas_B062r3_S11_poster",
+     "kind": "static",
+     "fp": "s|ad|AS08.png|a hidden pocket for your cards.",
+     "label": "A hidden pocket for your cards.",
+     "flags": []
+    },
+    {
+     "name": "LC_261208_HoboBag_Christmas_B062r3_S12_posterbigpct",
+     "kind": "static",
+     "fp": "s|poster|hobo_bag_colour_red.jpg|christmas crowds? cards in the hidden back pocket.",
+     "label": "Christmas crowds? Cards in the hidden back pocket.",
+     "flags": []
+    }
+   ]
   }
  ],
  "next": 63

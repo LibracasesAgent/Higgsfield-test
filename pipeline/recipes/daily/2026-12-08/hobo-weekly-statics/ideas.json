@@ -1,0 +1,1022 @@
+{
+ "product": "Hobo Bag",
+ "theme": "christmas",
+ "date": "2026-12-08",
+ "no_presenter": "owner 2026-12-08: no presenter (presenter paused)",
+ "research": [
+  "Weekly brief 2026-11-30 to 2026-12-06 (0.9 days old): the Hobo Bag winners are 198 (H5 $4.1k ROAS 2.82, H1 $2.3k 2.80, H2 5.66 on $146), ad 14 ($2.4k, 3.01, a CS BOF static), 113-H2 ($1.1k, 2.86), 147-H1 ($1.7k, 2.62), 132-H2 (4.01) and 251-H4 (2.62): every video project is built on one of them (why_new).",
+  "Read the RAW transcripts of 198-H5, 147-H1, 113-H2, 123-H4, 94-H4, C9_V2, pack113H1: one speaker, a warning / overheard-line / confession opening, every feature ends an annoyance, the deal comes last as the payoff. Their Susan claims (handmade, arthritis, closing, last bags) and first person are not ours: the narrator tells a named woman's moment instead.",
+  "Meta Ad Library, libracases.com active ads, read today from the Higgsfield sandbox (Playwright): the long runners are the 'most organized bag' story, the 'I'm 61 ... too flashy' doubt story, 'Your daughter will say it's too young for you. Then she'll borrow it', and the value line 'the bag and the wallet for half the price of just the bag' (P06's close).",
+  "132-H2, 251-H4 and ad 14 have no RAW in the clip bank or Drive (searched): their projects borrow the brief's numbers and the closest watched mechanism, said so in strategy_notes.md.",
+  "PLAYBOOK 4r/4s/4u and the rulebook: one bag per story, plain words, no dates or day-bound premise, US English, no offer or CTA in a hook, every line on a big footage tag (strap 350, home 267, zip 248, side_zip 200, pocket 197, worn 157); places the library lacks (porch at night, the Christmas lights, the wrapped gift) are flagged for AI scene clips.",
+  "Statics: all 12 are new AI formats or story statics in 3 image projects of 4 (gift / keys + side zip / holiday crowd + back pocket); none of the 63 formats Libra ran before.",
+  "2026-12-08 owner: statics are 2D posters (PLAYBOOK 4v, docs/research/2026-12-pinterest-statics.md); looked at the fresh Pinterest sheets in /tmp/run/hobo-weekly-1208-posters/refs (giant SALE / HUSH words behind the bag, M[bag]M, HAVE YOU SEEN THIS BAG? posters, torn paper, handwritten callouts): the 12 statics use all 7 poster looks, each at most twice.",
+  "2026-12-08 owner (model bake-off, docs/references/statics/README.md): statics are about half `ad` on GPT Image 2.6 high, product only (no person or hand), half 2D `poster` on light pages; each idea taken from a numbered pin of /tmp/run/hobo-weekly-1208-statics3/refs or the bake-off sheet."
+ ],
+ "projects": [
+  {
+   "id": "P01",
+   "slug": "porchkeys",
+   "title": "Carol's keys at the front door",
+   "big_idea": "Carol's keys always sink to the bottom of her bag, so she freezes at her own front door; this bag gives the keys their own gold side zip.",
+   "why_new": "Builds on 198-H5 (brief: $4.1k, ROAS 2.82), whose strongest consequence line is 'you're never digging for your keys again'; we make that one promise the whole story, told about one named woman at one cold front door, instead of a list of five claims. No earlier batch told a single key moment as a character story.",
+   "structure": "one_moment",
+   "hooks": [
+    {
+     "text": "Cold front door, cookies in one arm, and your keys are somewhere.",
+     "type": "problem",
+     "label": "COLD DOOR",
+     "show": [
+      "side_zip",
+      "worn"
+     ]
+    },
+    {
+     "text": "Still standing at your front door, feeling around for your keys?",
+     "type": "question",
+     "label": "EVERY NIGHT",
+     "show": [
+      "zip_hand",
+      "home"
+     ]
+    },
+    {
+     "text": "How to get your keys out in the dark, hands full.",
+     "type": "promise",
+     "label": "IN THE DARK",
+     "show": [
+      "worn",
+      "outdoor"
+     ]
+    },
+    {
+     "text": "The mistake that leaves your keys at the bottom of your bag.",
+     "type": "problem",
+     "label": "THE MISTAKE",
+     "show": [
+      "inside",
+      "packing"
+     ]
+    }
+   ],
+   "chapters": [
+    {
+     "kind": "point",
+     "beat": "scene",
+     "text": "Carol is walking home from her sister's house with a tin of Christmas cookies. It's dark, it's cold, and she forgot to leave the porch light on.",
+     "tag": null,
+     "show": [
+      "walking",
+      "outdoor"
+     ]
+    },
+    {
+     "kind": "point",
+     "beat": "friction",
+     "text": "At the front door, the same thing happens every winter. Her keys are somewhere at the bottom of her bag, under her wallet and her gloves. So she stands there in the cold, cookies under one arm, feeling around with frozen fingers.",
+     "tag": null,
+     "show": [
+      "worn",
+      "home"
+     ]
+    },
+    {
+     "kind": "proof",
+     "beat": "move",
+     "proof_shot": true,
+     "text": "So this year her sister gave her a hobo bag with two gold side zips, one on each side. One side is for her keys. The other side is for her phone.",
+     "tag": "GOLD SIDE ZIPS",
+     "highlight": [
+      "side",
+      "zips"
+     ],
+     "show": [
+      "side_zip",
+      "zip_hand"
+     ]
+    },
+    {
+     "kind": "point",
+     "beat": "second_move",
+     "text": "So now, at the door, Carol puts a hand to her hip and pulls the side zip open. The keys are right there, on top, every time. Her phone sits in the zip on the other side.",
+     "tag": null,
+     "show": [
+      "side_zip",
+      "worn"
+     ]
+    },
+    {
+     "kind": "point",
+     "beat": "payoff",
+     "text": "She's inside in a few seconds, and the cookies are still in one piece. She sets the tin on the counter, puts the kettle on, and gets out of her coat.",
+     "tag": null,
+     "show": [
+      "home",
+      "handheld"
+     ]
+    },
+    {
+     "kind": "offer",
+     "beat": "offer",
+     "text": "Right now the Hobo Bag is fifty percent off. A matching pouch wallet comes free, and so does shipping. A good one to give, or to keep for yourself. Tap the link below.",
+     "tag": null,
+     "show": [
+      "worn",
+      "pouch"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "P02",
+   "slug": "savedforwhat",
+   "title": "Maureen's bag stayed in the box",
+   "big_idea": "Maureen thought her nice bag was too good for every day, so it sat in its box; one rainy walk home showed her it's soft, wipes dry and looks good anywhere.",
+   "why_new": "Builds on 147-H1 (brief: $1.7k, ROAS 2.62), which opens on a family member's line that sets up a doubt, and on the Ad Library long runner 'I'm 61 ... too flashy for me'. Ours: the doubt is 'too nice to use', turned by one rainy walk, a single bag, leather as the lead. No earlier batch led a story with the leather or the 'saving it' doubt.",
+   "structure": "saved_for_later",
+   "structure_name": "Saved for later",
+   "shape": "A named woman keeps a good thing for a special day; someone asks what she is saving it for; she uses it once on an ordinary day, something small happens and the bag handles it; now she carries it everywhere; the offer.",
+   "hooks": [
+    {
+     "text": "The mistake of keeping your nicest bag zipped in its box.",
+     "type": "problem",
+     "label": "SAVED FOR LATER",
+     "show": [
+      "strap",
+      "worn"
+     ]
+    },
+    {
+     "text": "Rain on the walk home, and your good bag on your shoulder?",
+     "type": "question",
+     "label": "CAUGHT IN RAIN",
+     "show": [
+      "walking",
+      "street"
+     ]
+    },
+    {
+     "text": "Before you save a good bag, watch rain hit its leather.",
+     "type": "warning",
+     "label": "WATCH THIS",
+     "show": [
+      "worn",
+      "outdoor"
+     ]
+    },
+    {
+     "text": "Watch a little rain wipe right off this soft leather.",
+     "type": "promise",
+     "label": "WIPES RIGHT OFF",
+     "show": [
+      "zip_hand",
+      "leather"
+     ]
+    }
+   ],
+   "chapters": [
+    {
+     "kind": "point",
+     "beat": "keep",
+     "text": "Maureen was given this bag as a gift, and it went straight back in its box. It looked too nice for the grocery store, she said. So it sat on the top shelf of her closet, saved for something special.",
+     "tag": null,
+     "show": [
+      "handheld",
+      "home"
+     ]
+    },
+    {
+     "kind": "point",
+     "beat": "nudge",
+     "text": "Then her daughter asked her a simple question. Mom, what are you saving it for? Maureen didn't have an answer. So the next morning, she put it on her shoulder and took it to the store. Just once, to see.",
+     "tag": null,
+     "show": [
+      "worn",
+      "walking"
+     ]
+    },
+    {
+     "kind": "point",
+     "beat": "ordinary_day",
+     "text": "On the walk home, it started to rain. She had oranges in one arm and no umbrella, and the bag was right there on her shoulder, getting wet.",
+     "tag": null,
+     "show": [
+      "walking",
+      "outdoor"
+     ]
+    },
+    {
+     "kind": "proof",
+     "beat": "handled",
+     "proof_shot": true,
+     "text": "At home she wiped it down with a kitchen towel, and that was it. The leather is soft, but it's water-resistant, so a little rain wipes right off.",
+     "tag": "SOFT LEATHER",
+     "highlight": [
+      "water-resistant"
+     ],
+     "show": [
+      "leather",
+      "zip_hand"
+     ]
+    },
+    {
+     "kind": "point",
+     "beat": "every_day",
+     "text": "Now she takes it everywhere. The store, the bank, lunch with her daughter. The box is still up on the top shelf, empty.",
+     "tag": null,
+     "show": [
+      "worn",
+      "strap"
+     ]
+    },
+    {
+     "kind": "offer",
+     "beat": "offer",
+     "text": "The Hobo Bag is fifty percent off right now, and a matching pouch wallet comes free, with free shipping. Tap the link below.",
+     "tag": null,
+     "show": [
+      "worn",
+      "pouch"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "P03",
+   "slug": "giftadvice",
+   "title": "What to tell a friend who's buying for her mom",
+   "big_idea": "Your friend's mom always digs for her phone, so tell your friend to give her a bag with rooms inside, where nothing sinks to the bottom.",
+   "why_new": "Builds on 198-H1 / 198-H2 (brief: $2.3k at 2.80 and 5.66): a warning opening ('Do not buy ...', 'Before you buy ...') that turns into what you get. Ours keeps the warning but points it at a gift choice, told as advice to a friend, with the compartments as the one promise. No earlier batch used friend_advice on the inside of the bag.",
+   "structure": "friend_advice",
+   "hooks": [
+    {
+     "text": "Don't buy your mom a handbag that's one big empty space inside.",
+     "type": "warning",
+     "label": "DON'T DO THIS",
+     "show": [
+      "inside",
+      "packing"
+     ]
+    },
+    {
+     "text": "Does your mom miss calls because her phone sinks in her bag?",
+     "type": "question",
+     "label": "MISSED CALLS",
+     "show": [
+      "packing",
+      "home"
+     ]
+    },
+    {
+     "text": "How to buy your mom a bag where her phone never sinks.",
+     "type": "promise",
+     "label": "GIFT ADVICE",
+     "show": [
+      "worn",
+      "walking"
+     ]
+    },
+    {
+     "text": "Her phone rings again while she's elbow deep in her bag.",
+     "type": "problem",
+     "label": "ELBOW DEEP",
+     "show": [
+      "zip_hand",
+      "inside"
+     ]
+    }
+   ],
+   "chapters": [
+    {
+     "kind": "point",
+     "beat": "situation",
+     "text": "You're trying to think of a Christmas gift for your mom. She doesn't need a thing, according to her. But every time her phone rings, she's elbow deep in her bag, and it stops ringing before she gets to it.",
+     "tag": null,
+     "show": [
+      "home",
+      "packing"
+     ]
+    },
+    {
+     "kind": "point",
+     "beat": "advice",
+     "text": "The trouble is, everything in there ends up in one pile at the bottom. The phone, the keys, the receipts, all mixed in together.",
+     "tag": null,
+     "show": [
+      "handheld",
+      "inside"
+     ]
+    },
+    {
+     "kind": "proof",
+     "beat": "because",
+     "proof_shot": true,
+     "text": "This hobo has divided compartments inside. The phone goes in one, the wallet in the next. Nothing sinks to the bottom, so when the phone rings, it's right where she left it.",
+     "tag": "SMART COMPARTMENTS",
+     "highlight": [
+      "compartments"
+     ],
+     "show": [
+      "inside",
+      "packing"
+     ]
+    },
+    {
+     "kind": "point",
+     "beat": "and",
+     "text": "And her keys get a gold zip on the side, all to themselves. So she can stop emptying the whole bag out on the kitchen table every time she leaves the house.",
+     "tag": "GOLD SIDE ZIPS",
+     "show": [
+      "side_zip",
+      "worn"
+     ]
+    },
+    {
+     "kind": "point",
+     "beat": "and",
+     "text": "And it's a soft, simple handbag, the kind she'd pick for herself. She can carry it to the store, to lunch, anywhere, and it just looks like a nice bag.",
+     "tag": null,
+     "show": [
+      "worn",
+      "walking"
+     ]
+    },
+    {
+     "kind": "offer",
+     "beat": "offer",
+     "text": "The Hobo Bag is fifty percent off right now, and a matching pouch wallet comes free. So this year, she gets a gift she'll actually use. Tap the link below.",
+     "tag": null,
+     "show": [
+      "worn",
+      "pouch"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "P04",
+   "slug": "coffeetest",
+   "title": "Denise pays with her hands full",
+   "big_idea": "Denise has a hot cider in one hand at a packed cafe counter, and she still pays with the other, because her card is in the hidden pocket on the back of her bag.",
+   "why_new": "Builds on 132-H2 (brief: ROAS 4.01, 'increase'; its RAW is not in the library, so it takes the shape of the creator winners it belongs to: one concrete promise, shown live). One plain moment told about a named woman at a holiday cafe counter instead of travel, the back pocket as the lead. No earlier batch told the back pocket as a hands-full moment at a counter.",
+   "structure": "errand_moment",
+   "hooks": [
+    {
+     "text": "A hot drink in one hand. Can you reach your card?",
+     "type": "question",
+     "label": "ONE HAND",
+     "show": [
+      "pocket",
+      "cafe"
+     ]
+    },
+    {
+     "text": "How to pay at a busy counter without putting your drink down.",
+     "type": "promise",
+     "label": "HANDS FULL",
+     "show": [
+      "worn",
+      "cafe"
+     ]
+    },
+    {
+     "text": "The hidden back pocket sits flat against you in a crowd.",
+     "type": "promise",
+     "label": "FLAT AGAINST YOU",
+     "show": [
+      "walking",
+      "street"
+     ]
+    },
+    {
+     "text": "One hand on your drink, the other one digging for your card.",
+     "type": "problem",
+     "label": "DIGGING AGAIN",
+     "show": [
+      "zip_hand",
+      "cafe"
+     ]
+    }
+   ],
+   "chapters": [
+    {
+     "kind": "point",
+     "beat": "arrive",
+     "text": "Denise stops for a hot cider on her way to work. The cafe is packed, and there's a long line behind her at the counter. She has the cider in one hand and her bag on her shoulder.",
+     "tag": null,
+     "show": [
+      "cafe",
+      "worn"
+     ]
+    },
+    {
+     "kind": "proof",
+     "beat": "snag",
+     "proof_shot": true,
+     "text": "Her card is in the hidden pocket on the back of the bag. It sits flat against her. So she slips one hand back, slides the card out, and pays.",
+     "tag": "HIDDEN BACK POCKET",
+     "highlight": [
+      "hidden",
+      "pocket"
+     ],
+     "show": [
+      "pocket",
+      "worn"
+     ]
+    },
+    {
+     "kind": "point",
+     "beat": "solved",
+     "text": "She pays, says thanks, and steps out of the way. The cider is still in her hand, and she never had to put it down.",
+     "tag": null,
+     "show": [
+      "cafe",
+      "handheld"
+     ]
+    },
+    {
+     "kind": "point",
+     "beat": "carry_on",
+     "text": "Then she walks back out into the crowd, and the card goes right back where it was. Flat against her, on the side nobody behind her can see.",
+     "tag": null,
+     "show": [
+      "walking",
+      "street"
+     ]
+    },
+    {
+     "kind": "point",
+     "beat": "second_thing",
+     "text": "Her phone sits in a gold zip on the side, so she can grab it with one hand too. She never has to open the top of the bag on a busy street.",
+     "tag": "GOLD SIDE ZIPS",
+     "show": [
+      "side_zip",
+      "worn"
+     ]
+    },
+    {
+     "kind": "offer",
+     "beat": "offer",
+     "text": "The Hobo Bag is fifty percent off right now. You get the bag, a free matching pouch wallet and free shipping. Tap the link below.",
+     "tag": null,
+     "show": [
+      "worn",
+      "pouch"
+     ]
+    }
+   ],
+   "structure_name": "An errand, one snag",
+   "shape": "A named woman on an ordinary errand hits one small snag (hands full, a line waiting); the bag quietly solves it; she carries on with her day; a second small thing it does; the offer."
+  },
+  {
+   "id": "P05",
+   "slug": "lightswalk",
+   "title": "Rosa takes the grandkids to see the lights",
+   "big_idea": "Rosa needs both hands for her two grandkids, so she clips the long strap on and her handbag goes across her body.",
+   "why_new": "Builds on 251-H4 (brief: $221, ROAS 2.62, 'keep'; RAW not in the library) and on 198's 'one bag that works three ways' line. Ours is one evening, four small places, the straps as the lead, a grandmother with her hands full. No earlier batch led with the straps in a character story.",
+   "structure": "four_places",
+   "hooks": [
+    {
+     "text": "Two grandkids, one for each hand. Where does her bag go?",
+     "type": "question",
+     "label": "BOTH HANDS",
+     "show": [
+      "walking",
+      "outdoor"
+     ]
+    },
+    {
+     "text": "Watch one long strap turn this handbag into a crossbody.",
+     "type": "promise",
+     "label": "ONE STRAP",
+     "show": [
+      "strap",
+      "handheld"
+     ]
+    },
+    {
+     "text": "If you can hold two little hands, this bag goes hands free.",
+     "type": "promise",
+     "label": "HANDS FREE",
+     "show": [
+      "worn",
+      "outdoor"
+     ]
+    },
+    {
+     "text": "Two little hands to hold, and your bag slides off your shoulder.",
+     "type": "problem",
+     "label": "SLIDING OFF",
+     "show": [
+      "zip_hand",
+      "worn"
+     ]
+    }
+   ],
+   "chapters": [
+    {
+     "kind": "point",
+     "beat": "place_1",
+     "text": "Rosa is taking her two grandkids to see the Christmas lights downtown. In the car, the bag sits on her shoulder like it always does. But once they're out, she'll need both hands.",
+     "tag": null,
+     "show": [
+      "car",
+      "strap"
+     ]
+    },
+    {
+     "kind": "proof",
+     "beat": "place_2",
+     "proof_shot": true,
+     "text": "So before they get out, she clips on the long strap. The bag goes across her body, and now both her hands are free, one small hand in each.",
+     "tag": "3 WAYS TO WEAR",
+     "highlight": [
+      "across"
+     ],
+     "show": [
+      "strap",
+      "worn"
+     ]
+    },
+    {
+     "kind": "point",
+     "beat": "place_3",
+     "text": "On the walk past the lights, the bag stays at her hip, zipped. Her phone is in the gold side zip, so when the kids stop to stare, a photo takes a second.",
+     "tag": null,
+     "show": [
+      "walking",
+      "side_zip"
+     ]
+    },
+    {
+     "kind": "point",
+     "beat": "place_4",
+     "text": "Then hot chocolate at the cafe on the corner. She unclips the long strap, and it's a handbag again, sitting on the chair right next to her.",
+     "tag": null,
+     "show": [
+      "cafe",
+      "handheld"
+     ]
+    },
+    {
+     "kind": "point",
+     "beat": "place_4",
+     "text": "On the way back, she clips the long strap on again. The kids are tired and sticky with chocolate, and both her hands are holding theirs.",
+     "tag": null,
+     "show": [
+      "worn",
+      "strap"
+     ]
+    },
+    {
+     "kind": "offer",
+     "beat": "offer",
+     "text": "The Hobo Bag is fifty percent off right now. Both straps come in the box, and a matching pouch wallet comes free. Tap the link below.",
+     "tag": null,
+     "show": [
+      "worn",
+      "pouch"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "P06",
+   "slug": "dontgetme",
+   "title": "June says she needs nothing",
+   "big_idea": "June always says don't get her anything, so her sister gives her a bag that comes with its own matching wallet, and June uses it right away.",
+   "why_new": "Builds on 113-H2 (brief: $1.1k, ROAS 2.86), the deal ad, and on the Ad Library's value line 'the bag and the wallet for half the price of just the bag': the deal becomes the payoff of a gift story instead of the whole ad. No earlier batch built a gift reveal around the matching wallet or the 'don't get me anything' person.",
+   "structure": "gift_reveal",
+   "hooks": [
+    {
+     "text": "Watch the hardest person on your list unzip this gift.",
+     "type": "promise",
+     "label": "HARD TO PLEASE",
+     "show": [
+      "zip",
+      "handheld"
+     ]
+    },
+    {
+     "text": "Who on your gift list always says she needs nothing at all?",
+     "type": "question",
+     "label": "ON YOUR LIST",
+     "show": [
+      "worn",
+      "home"
+     ]
+    },
+    {
+     "text": "Before you skip her gift, see what comes inside this box.",
+     "type": "warning",
+     "label": "INSIDE THE BOX",
+     "show": [
+      "packing",
+      "pouch"
+     ]
+    },
+    {
+     "text": "The hidden extra in this gift: a matching wallet inside.",
+     "type": "problem",
+     "label": "THE EXTRA",
+     "show": [
+      "zip_hand",
+      "handheld"
+     ]
+    }
+   ],
+   "chapters": [
+    {
+     "kind": "point",
+     "beat": "who",
+     "text": "June is the hardest person on the list to buy for. Every year she tells everyone the same thing. Don't get her anything, she has all she needs.",
+     "tag": null,
+     "show": [
+      "home",
+      "handheld"
+     ]
+    },
+    {
+     "kind": "proof",
+     "beat": "reveal",
+     "proof_shot": true,
+     "text": "So her sister Diane wrapped up a hobo bag anyway. June pulls off the paper, lifts it out of the box, and runs the zip open and back again.",
+     "tag": null,
+     "show": [
+      "zip",
+      "handheld"
+     ]
+    },
+    {
+     "kind": "point",
+     "beat": "reason",
+     "text": "Tucked inside is a little matching pouch wallet in the same color. So her cards and cash have their own spot before she's even put anything in.",
+     "tag": null,
+     "show": [
+      "pouch",
+      "packing"
+     ]
+    },
+    {
+     "kind": "point",
+     "beat": "second_reason",
+     "text": "It's soft and simple, and it goes with her red coat and with her jeans. She puts it on her shoulder right there in the living room, over her sweater.",
+     "tag": null,
+     "show": [
+      "worn",
+      "strap"
+     ]
+    },
+    {
+     "kind": "point",
+     "beat": "second_reason",
+     "text": "A few days later she meets Diane for lunch downtown, and the bag is right there on her shoulder. Nobody had to ask if she liked it.",
+     "tag": null,
+     "show": [
+      "walking",
+      "worn"
+     ]
+    },
+    {
+     "kind": "offer",
+     "beat": "offer",
+     "text": "Right now the Hobo Bag is fifty percent off, and the matching pouch wallet comes free with it, with free shipping too. For the person who says she needs nothing. Tap the link below.",
+     "tag": null,
+     "show": [
+      "pouch",
+      "worn"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "P07",
+   "slug": "zipsshut",
+   "title": "The soft bag that zips all the way",
+   "big_idea": "People think a soft slouchy bag flops open, but this one zips all the way across the top, so in a holiday crowd nothing is on show.",
+   "why_new": "Builds on ad 14 (brief: $2.4k, ROAS 3.01, a BOF static: one clear claim, the bag big, the offer loud; its file is not in the library) and on B017's 'Yes, the zip locks.' (2.46): one plain myth, one movement that proves it. No earlier batch made the top zip the whole video.",
+   "structure": "myth_fact",
+   "hooks": [
+    {
+     "text": "Most soft bags flop open. Watch this one zip across.",
+     "type": "problem",
+     "label": "ZIPS ACROSS",
+     "show": [
+      "zip",
+      "worn"
+     ]
+    },
+    {
+     "text": "Are you walking through the crowd with your arm over your bag?",
+     "type": "question",
+     "label": "ARM OVER IT?",
+     "show": [
+      "worn",
+      "walking"
+     ]
+    },
+    {
+     "text": "Watch one pull zip this soft bag from end to end.",
+     "type": "promise",
+     "label": "ONE PULL",
+     "show": [
+      "zip_hand",
+      "handheld"
+     ]
+    },
+    {
+     "text": "A packed Christmas mall, and your bag is wide open on top?",
+     "type": "question",
+     "label": "WIDE OPEN?",
+     "show": [
+      "walking",
+      "street"
+     ]
+    }
+   ],
+   "chapters": [
+    {
+     "kind": "point",
+     "beat": "myth",
+     "text": "Most soft, slouchy bags don't really zip up. They flop open at the top while you walk, and whatever is inside is on show for everyone around you.",
+     "tag": null,
+     "show": [
+      "worn",
+      "walking"
+     ]
+    },
+    {
+     "kind": "point",
+     "beat": "fact",
+     "text": "This one zips all the way across the top, from one end to the other, in one easy pull.",
+     "tag": null,
+     "show": [
+      "zip",
+      "handheld"
+     ]
+    },
+    {
+     "kind": "proof",
+     "beat": "proof",
+     "proof_shot": true,
+     "text": "Phone, wallet and keys go in. The zip runs across, and the top lies flat and neat, with nothing peeking out.",
+     "tag": null,
+     "show": [
+      "zip_hand",
+      "packing"
+     ]
+    },
+    {
+     "kind": "point",
+     "beat": "second_fact",
+     "text": "So in a packed mall at Christmas, you're not walking with your arm clamped over the top. It stays zipped on its own, right at your side, while you look in the windows and wait in line.",
+     "tag": null,
+     "show": [
+      "walking",
+      "shop"
+     ]
+    },
+    {
+     "kind": "point",
+     "beat": "second_fact",
+     "text": "And it's still a nice-looking handbag, soft, in a rich color. It goes from the mall straight to dinner with friends, and it doesn't look out of place there at all.",
+     "tag": null,
+     "show": [
+      "worn",
+      "outdoor"
+     ]
+    },
+    {
+     "kind": "offer",
+     "beat": "offer",
+     "text": "The Hobo Bag is fifty percent off right now. The matching pouch wallet is free, and shipping is free too. So the next time you're in a crowd, your bag stays zipped. Tap the link below.",
+     "tag": null,
+     "show": [
+      "worn",
+      "pouch"
+     ]
+    }
+   ]
+  }
+ ],
+ "statics": [
+  {
+   "id": "S01",
+   "project": "P06",
+   "image_project": "I1",
+   "story": "gift",
+   "idea": "Image project I1 (variation 1/4): a giant serif word behind the bag on a stone plinth in hard window light (ref: bake-off GPT 2.6 'HERS'; refs sheet_0 #005 STYLE, #016 HUSH).",
+   "layout": "ad",
+   "format": "bigword_editorial",
+   "words": [
+    "GIFT",
+    "A handbag Mom will carry every day.",
+    "50% OFF"
+   ],
+   "scene": {
+    "colour": "Red",
+    "prompt": "The bag standing on a pale travertine plinth in hard afternoon window light with long soft shadows, the matching pouch wallet leaning against it, one small gift box with a red satin ribbon at its base, a warm beige wall behind, nobody in the picture."
+   }
+  },
+  {
+   "id": "S02",
+   "project": "P06",
+   "image_project": "I1",
+   "story": "gift",
+   "idea": "Image project I1 (variation 2/4): a top-down flat lay with handwritten notes and arrows (ref: refs sheet_1 #025 'What's in Her Bag?'; bake-off GPT 2.6 flat lay).",
+   "layout": "ad",
+   "format": "flatlay_notes",
+   "words": [
+    "Everything Mom needs, in one gift",
+    "A zip on each side",
+    "Free matching wallet",
+    "50% OFF"
+   ],
+   "scene": {
+    "colour": "Brown",
+    "prompt": "Top-down flat lay on creamy linen: the bag closed in the middle, the matching pouch wallet beside it, a key ring, a lipstick, a small notebook and one wrapped gift with a red bow around it, soft daylight, handwritten notes with thin arrows, nobody in the picture."
+   }
+  },
+  {
+   "id": "S03",
+   "project": "P06",
+   "image_project": "I1",
+   "story": "gift",
+   "idea": "Image project I1 (variation 3/4): the bag stands in for the O of MOM (ref: refs sheet_1 #038 'M[bag]M deserves the best').",
+   "layout": "poster",
+   "look": "letter",
+   "colour": "Black",
+   "palette": "cream",
+   "headline": "Her gift this Christmas",
+   "word": "MOM",
+   "sub": "The bag + a free matching wallet"
+  },
+  {
+   "id": "S04",
+   "project": "P06",
+   "image_project": "I1",
+   "story": "gift",
+   "idea": "Image project I1 (variation 4/4): the bag sitting in an open gift box on tissue paper, the offer printed big on the lid leaning beside it (ref: refs sheet_1 #026 bold type block beside the bag; README christmas_gift: one prop).",
+   "layout": "ad",
+   "format": "gift_box_lid",
+   "words": [
+    "The bag she'd never buy herself.",
+    "50% OFF"
+   ],
+   "scene": {
+    "colour": "Grey",
+    "prompt": "A large open kraft gift box on a cream table with soft white tissue paper, the bag sitting whole inside it, the matching pouch wallet in front, the box lid leaning against the box with the offer printed big on it, a red ribbon loose on the table, soft daylight, nobody in the picture."
+   },
+   "format_name": "Gift box with printed lid",
+   "people": "none",
+   "art": "A real product photo in soft daylight, straight on at table height: an open kraft gift box with tissue paper, the bag sitting whole and closed inside it, the box lid leaning beside it with the offer printed on it in huge bold black condensed type, the hero of the frame. The story line in an elegant serif across the top on the calm wall. Real paper and leather textures, no people, no hands, never glossy CGI."
+  },
+  {
+   "id": "S05",
+   "project": "P01",
+   "image_project": "I2",
+   "story": "problem_fix",
+   "idea": "Image project I2 (variation 1/4): the bag hung on a hook by a front door in hard morning light, a key ring clipped at its gold side zip (ref: README editorial_photo 'hung on a door in hard window light'; refs sheet_0 #005 window light).",
+   "feature": "GOLD SIDE ZIPS",
+   "layout": "ad",
+   "format": "door_hook_still",
+   "words": [
+    "Keys in the side zip, ready at your door.",
+    "50% OFF"
+   ],
+   "scene": {
+    "colour": "Brown",
+    "prompt": "The bag hanging whole by its strap from a brass hook beside a painted front door, a key ring hanging from its gold side zip pull, hard morning sunlight through a side window making long shadows, a wool scarf on the next hook, nobody in the picture."
+   },
+   "format_name": "Door hook still life",
+   "people": "none",
+   "art": "A real editorial still-life photo by a front door: the bag hanging whole from a brass wall hook, a key ring at its gold side zip, hard morning window light with crisp shadows on a plain painted wall. The story line in a large elegant serif on the calm wall above the hook, the offer as a bold red label below. Real textures, no people, no hands, never CGI."
+  },
+  {
+   "id": "S06",
+   "project": "P01",
+   "image_project": "I2",
+   "story": "problem_fix",
+   "idea": "Image project I2 (variation 2/4): the offer as giant numerals behind the bag (ref: refs sheet_1 #031 '40%' numerals; refs sheet_0 #011 SALE 20% OFF).",
+   "feature": "GOLD SIDE ZIPS",
+   "layout": "ad",
+   "format": "giant_numerals",
+   "words": [
+    "50%",
+    "OFF",
+    "Keys on one side, phone on the other."
+   ],
+   "scene": {
+    "colour": "Grey",
+    "prompt": "The bag standing whole in front of giant cream numerals on a deep pine-green studio wall, soft studio light, a key ring resting at its base, nobody in the picture."
+   }
+  },
+  {
+   "id": "S07",
+   "project": "P01",
+   "image_project": "I2",
+   "story": "problem_fix",
+   "idea": "Image project I2 (variation 3/4): handwritten labels on thin lines to the bag's two side zips (ref: refs sheet_1 #039 and #044 thin-line callouts).",
+   "feature": "GOLD SIDE ZIPS",
+   "layout": "poster",
+   "look": "callout",
+   "colour": "Black",
+   "palette": "cream",
+   "headline": "Your keys never sink again",
+   "points": [
+    {
+     "x": 0.93,
+     "y": 0.55,
+     "text": "keys go here"
+    },
+    {
+     "x": 0.07,
+     "y": 0.55,
+     "text": "phone goes here"
+    }
+   ]
+  },
+  {
+   "id": "S08",
+   "project": "P01",
+   "image_project": "I2",
+   "story": "problem_fix",
+   "idea": "Image project I2 (variation 4/4): a printed street-poster question over the bag (ref: refs sheet_1 #029 and sheet_0 #013 'HAVE YOU SEEN THIS BAG?').",
+   "feature": "GOLD SIDE ZIPS",
+   "layout": "poster",
+   "look": "poster",
+   "colour": "Brown",
+   "palette": "snow",
+   "headline": "Keys at the bottom again?",
+   "sub": "Give them their own zip"
+  },
+  {
+   "id": "S09",
+   "project": "P04",
+   "image_project": "I3",
+   "story": "moment",
+   "idea": "Image project I3 (variation 1/4): one giant SALE word on a solid colour, the bag over it (ref: bake-off GPT 2.6 'SALE'; refs sheet_0 #000 and #003 SALE).",
+   "feature": "HIDDEN BACK POCKET",
+   "layout": "ad",
+   "format": "sale_bigword",
+   "words": [
+    "SALE",
+    "50% OFF",
+    "Cards go in its hidden back pocket."
+   ],
+   "scene": {
+    "colour": "Black",
+    "prompt": "The bag standing whole in front of a giant cream SALE word on a solid deep red studio wall, soft even light, the matching pouch wallet beside it, nobody in the picture."
+   }
+  },
+  {
+   "id": "S10",
+   "project": "P04",
+   "image_project": "I3",
+   "story": "moment",
+   "idea": "Image project I3 (variation 2/4): the bag on its own on an empty city bus seat in cold window light, one plain line (ref: README editorial_photo 'on a car seat'; refs sheet_0 #013 the transit setting).",
+   "feature": "HIDDEN BACK POCKET",
+   "layout": "ad",
+   "format": "editorial_still_life",
+   "words": [
+    "Crowded bus? Cards stay hidden.",
+    "50% OFF"
+   ],
+   "scene": {
+    "colour": "Grey",
+    "prompt": "The bag sitting whole on an empty blue city bus seat, cold winter light through the fogged window behind, the matching pouch wallet beside it, a calm empty area of window above for the words, nobody in the picture or the bus."
+   }
+  },
+  {
+   "id": "S11",
+   "project": "P04",
+   "image_project": "I3",
+   "story": "moment",
+   "idea": "Image project I3 (variation 3/4): a solid-colour poster, huge offer type, one story line (ref: refs sheet_0 #011 bold SALE 20% OFF; sheet_1 #026 MEET YOUR MATCH).",
+   "feature": "HIDDEN BACK POCKET",
+   "layout": "ad",
+   "format": "bold_poster",
+   "words": [
+    "HALF PRICE.",
+    "A hidden pocket for your cards."
+   ],
+   "scene": {
+    "colour": "Brown",
+    "prompt": "The bag standing whole on a flat butter-yellow backdrop under huge bold black type, soft studio shadow, nobody in the picture."
+   }
+  },
+  {
+   "id": "S12",
+   "project": "P04",
+   "image_project": "I3",
+   "story": "moment",
+   "idea": "Image project I3 (variation 4/4): the % in giant numerals on a light page, the bag over it (ref: refs sheet_1 #031 '40%').",
+   "feature": "HIDDEN BACK POCKET",
+   "layout": "poster",
+   "look": "bigpct",
+   "colour": "Red",
+   "palette": "blush",
+   "headline": "Christmas crowds? Cards in the hidden back pocket."
+  }
+ ]
+}

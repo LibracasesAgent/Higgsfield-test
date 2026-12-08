@@ -1,0 +1,175 @@
+{
+ "ads": [
+  {
+   "layout": "ad",
+   "photo": "ai/AS01.png",
+   "format": "bigword_editorial",
+   "words": [
+    "GIFT",
+    "A handbag Mom will carry every day.",
+    "50% OFF"
+   ],
+   "headline": "GIFT",
+   "name": "LC_261208_HoboBag_Christmas_B062r3_S01_editorial",
+   "ai": {
+    "id": "AS01",
+    "scene": "p06_s01_bigword_editorial",
+    "colour": "Red",
+    "format": "bigword_editorial"
+   }
+  },
+  {
+   "layout": "studio",
+   "photo": "site/hobo_bag_colour_galaxy_black.jpg",
+   "headline": "Everything Mom needs, in one gift",
+   "name": "LC_261208_HoboBag_Christmas_B062r3_S02_studio",
+   "pct": 50
+  },
+  {
+   "look": "letter",
+   "headline": "Her gift this Christmas",
+   "sub": "The bag + a free matching wallet",
+   "word": "MOM",
+   "palette": "cream",
+   "layout": "poster",
+   "photo": "site/hobo_bag_colour_galaxy_black.jpg",
+   "name": "LC_261208_HoboBag_Christmas_B062r3_S03_posterletter",
+   "pct": 50
+  },
+  {
+   "layout": "ad",
+   "photo": "ai/AS03.png",
+   "format": "gift_box_lid",
+   "words": [
+    "The bag she'd never buy herself.",
+    "50% OFF"
+   ],
+   "headline": "The bag she'd never buy herself.",
+   "name": "LC_261208_HoboBag_Christmas_B062r3_S04_giftboxlid",
+   "ai": {
+    "id": "AS03",
+    "scene": "p06_s04_gift_box_lid",
+    "colour": "Grey",
+    "format": "gift_box_lid"
+   }
+  },
+  {
+   "layout": "studio",
+   "photo": "site/hobo_bag_colour_burgundy.jpg",
+   "headline": "Keys in the side zip, ready at your door.",
+   "pct": 50,
+   "name": "LC_261208_HoboBag_Christmas_B062r3_S05_studio"
+  },
+  {
+   "layout": "ad",
+   "photo": "ai/AS05.png",
+   "format": "giant_numerals",
+   "words": [
+    "50%",
+    "OFF",
+    "Keys on one side, phone on the other."
+   ],
+   "headline": "Keys on one side, phone on the other.",
+   "name": "LC_261208_HoboBag_Christmas_B062r3_S06_numerals",
+   "ai": {
+    "id": "AS05",
+    "scene": "p01_s06_giant_numerals",
+    "colour": "Grey",
+    "format": "giant_numerals"
+   }
+  },
+  {
+   "look": "callout",
+   "headline": "Your keys never sink again",
+   "points": [
+    {
+     "x": 0.87,
+     "y": 0.55,
+     "text": "keys go here"
+    },
+    {
+     "x": 0.2,
+     "y": 0.55,
+     "text": "phone goes here"
+    }
+   ],
+   "palette": "cream",
+   "layout": "poster",
+   "photo": "site/hobo_bag_colour_galaxy_black.jpg",
+   "name": "LC_261208_HoboBag_Christmas_B062r3_S07_postercallout",
+   "pct": 50
+  },
+  {
+   "look": "poster",
+   "headline": "Keys at the bottom again?",
+   "sub": "Give them their own zip",
+   "palette": "snow",
+   "layout": "poster",
+   "photo": "site/hobo_bag_colour_blue.jpg",
+   "name": "LC_261208_HoboBag_Christmas_B062r3_S08_posterposter",
+   "pct": 50
+  },
+  {
+   "layout": "ad",
+   "photo": "ai/AS06.png",
+   "format": "sale_bigword",
+   "words": [
+    "SALE",
+    "50% OFF",
+    "Cards go in its hidden back pocket."
+   ],
+   "headline": "Cards go in its hidden back pocket.",
+   "name": "LC_261208_HoboBag_Christmas_B062r3_S09_poster",
+   "ai": {
+    "id": "AS06",
+    "scene": "p04_s09_sale_bigword",
+    "colour": "Galaxy Black",
+    "format": "sale_bigword"
+   }
+  },
+  {
+   "layout": "ad",
+   "photo": "ai/AS07.png",
+   "format": "editorial_still_life",
+   "words": [
+    "Crowded bus? Cards stay hidden.",
+    "50% OFF"
+   ],
+   "headline": "Crowded bus? Cards stay hidden.",
+   "name": "LC_261208_HoboBag_Christmas_B062r3_S10_stilllife",
+   "ai": {
+    "id": "AS07",
+    "scene": "p04_s10_editorial_still_life",
+    "colour": "Grey",
+    "format": "editorial_still_life"
+   }
+  },
+  {
+   "layout": "ad",
+   "photo": "ai/AS08.png",
+   "format": "bold_poster",
+   "words": [
+    "HALF PRICE.",
+    "A hidden pocket for your cards."
+   ],
+   "headline": "A hidden pocket for your cards.",
+   "name": "LC_261208_HoboBag_Christmas_B062r3_S11_poster",
+   "ai": {
+    "id": "AS08",
+    "scene": "p04_s11_bold_poster",
+    "colour": "Dark Sienna",
+    "format": "bold_poster"
+   }
+  },
+  {
+   "look": "bigpct",
+   "headline": "Christmas crowds? Cards in the hidden back pocket.",
+   "palette": "blush",
+   "layout": "poster",
+   "photo": "site/hobo_bag_colour_red.jpg",
+   "name": "LC_261208_HoboBag_Christmas_B062r3_S12_posterbigpct",
+   "pct": 50
+  }
+ ],
+ "card_photos": []
+}

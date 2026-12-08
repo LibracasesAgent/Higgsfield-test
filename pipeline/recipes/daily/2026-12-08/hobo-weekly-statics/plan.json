@@ -1,0 +1,92 @@
+{
+ "prefix": "LC_261208_HoboBag_Christmas_B062r3",
+ "rev": 3,
+ "batch_id": {
+  "id": "B062r3",
+  "n": 62,
+  "rev": 3
+ },
+ "created": "2026-12-08",
+ "request": "Weekly batch for the Hobo Bag: 3 image projects (12 statics), product-only AI ads on GPT Image 2.6 + 2D posters (owner 2026-12-08), Christmas gifting season but NO dates anywhere.",
+ "product": "Hobo Bag",
+ "product_key": "hobo bag",
+ "product_source": "built-in",
+ "theme": "christmas",
+ "theme_name": "Christmas",
+ "offer": "50% off + free matching pouch wallet",
+ "statics": [
+  "LC_261208_HoboBag_Christmas_B062r3_S01_editorial",
+  "LC_261208_HoboBag_Christmas_B062r3_S02_studio",
+  "LC_261208_HoboBag_Christmas_B062r3_S03_posterletter",
+  "LC_261208_HoboBag_Christmas_B062r3_S04_giftboxlid",
+  "LC_261208_HoboBag_Christmas_B062r3_S05_studio",
+  "LC_261208_HoboBag_Christmas_B062r3_S06_numerals",
+  "LC_261208_HoboBag_Christmas_B062r3_S07_postercallout",
+  "LC_261208_HoboBag_Christmas_B062r3_S08_posterposter",
+  "LC_261208_HoboBag_Christmas_B062r3_S09_poster",
+  "LC_261208_HoboBag_Christmas_B062r3_S10_stilllife",
+  "LC_261208_HoboBag_Christmas_B062r3_S11_poster",
+  "LC_261208_HoboBag_Christmas_B062r3_S12_posterbigpct"
+ ],
+ "videos": [],
+ "tts_lines": 0,
+ "tts_dupes": {},
+ "est_credits": 0.0,
+ "budget": 1000.0,
+ "colour_images": {
+  "Dark Sienna": "/tmp/run/hobo-weekly-1208-statics3/site/hobo_bag_colour_dark_sienna.jpg",
+  "Galaxy Black": "/tmp/run/hobo-weekly-1208-statics3/site/hobo_bag_colour_galaxy_black.jpg",
+  "Blue": "/tmp/run/hobo-weekly-1208-statics3/site/hobo_bag_colour_blue.jpg",
+  "Grey": "/tmp/run/hobo-weekly-1208-statics3/site/hobo_bag_colour_grey.jpg",
+  "Burgundy": "/tmp/run/hobo-weekly-1208-statics3/site/hobo_bag_colour_burgundy.jpg",
+  "Red": "/tmp/run/hobo-weekly-1208-statics3/site/hobo_bag_colour_red.jpg"
+ },
+ "packshots": [
+  "/tmp/run/hobo-weekly-1208-statics3/site/hobo_bag_colour_dark_sienna.jpg",
+  "/tmp/run/hobo-weekly-1208-statics3/site/hobo_bag_colour_galaxy_black.jpg",
+  "/tmp/run/hobo-weekly-1208-statics3/site/hobo_bag_colour_blue.jpg",
+  "/tmp/run/hobo-weekly-1208-statics3/site/hobo_bag_colour_grey.jpg",
+  "/tmp/run/hobo-weekly-1208-statics3/site/hobo_bag_colour_burgundy.jpg",
+  "/tmp/run/hobo-weekly-1208-statics3/site/hobo_bag_colour_red.jpg"
+ ],
+ "brief": null,
+ "ai": {
+  "stills": 8,
+  "clips": 0,
+  "est_credits": 16,
+  "budget": {
+   "cap": 1000.0,
+   "tts_est": 0.0,
+   "reserve": 8.0
+  },
+  "scenes": [
+   "p01_s05_door_hook_still",
+   "p01_s06_giant_numerals",
+   "p04_s09_sale_bigword",
+   "p04_s10_editorial_still_life",
+   "p04_s11_bold_poster",
+   "p06_s01_bigword_editorial",
+   "p06_s02_flatlay_notes",
+   "p06_s04_gift_box_lid"
+  ],
+  "next": "python3 pipeline/ai_gen.py show --out /tmp/run/hobo-weekly-1208-statics3"
+ },
+ "winners_source": null,
+ "winners_note": null,
+ "winners_used": [],
+ "unmatched_winners": [],
+ "warnings": [
+  "Hobo Bag: reviews [7, 8, 9, 10, 6] left out: reviews.json does not say they are about this bag (Julian 2026-11-19: quotes only from reviews of the bag in the ad)",
+  "ideas: playbook keep_winners: no value static in this batch: a batch of 6+ statics carries the proven winners' layouts (pick your colour ROAS 2.93; set value 2.57) next to the new formats",
+  "ideas: playbook hook_formula: P03 H4: \"Her phone rings again while she's elbow deep in her bag.\" follows none of the rulebook's hook formulas (how to, a question, a number, a warning, a contrast, watch, a moment, at last, the truth about, imagine, if you, who else, hidden, the offer)",
+  "ideas: playbook hook_third_person: P05 H1: 'Two grandkids, one for each hand. Where does her bag go?' talks about 'her' / 'him': the viewer is 'you'",
+  "ideas: playbook hook_concrete: P06 H2: 'Who on your gift list always says she needs nothing at all?' names nothing a picture can show and no number: the opening shot cannot prove it",
+  "ideas: 8 AI statics of 12 (8 designed ads, 0 studio scenes; about 8 credits plus retries)",
+  "Hobo Bag has 12 earlier batch(es) in the novelty log: the statics start 12 step(s) further in their photo / headline cycle (other photos and captions than before)"
+ ],
+ "winner_reviews": false,
+ "seed": 1,
+ "hooks": 1,
+ "pipeline": "catalog",
+ "video_format": "classic"
+}
