@@ -53,10 +53,18 @@ class NoMatch(LookupError):
     pass
 
 
-def get(url):
-    req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
-    with urllib.request.urlopen(req, timeout=60) as r:
-        return r.read()
+def get(url, tries=6):
+    """GET with a backoff: the shop answers 429 / 403 for a while after a burst (2026-12-08: plan failed on a 429)."""
+    import time
+    for i in range(tries):
+        req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
+        try:
+            with urllib.request.urlopen(req, timeout=60) as r:
+                return r.read()
+        except urllib.error.HTTPError as e:
+            if e.code not in (429, 403, 503) or i == tries - 1:
+                raise
+            time.sleep(min(15 * 2 ** i, 120))
 
 
 def handle_from_url(text):
