@@ -5202,7 +5202,97 @@
    "projects": 3,
    "hooks": 4,
    "seed": 1,
-   "status": "planned"
+   "status": "uploaded",
+   "folder": "B061 – 2026-12-08 – Hobo 2.0 Christmas – 12 statics + 3 projects",
+   "link": "https://drive.google.com/drive/folders/1YXJetSs16eW46lcLdORp9D5vYRdmL8Jp",
+   "ads": [
+    {
+     "name": "LC_261208_Hobo20_Christmas_B061_S01_lunchtagchai",
+     "kind": "static",
+     "fp": "s|ad|AS01.png|clipped to her chair, so she stops checking.",
+     "label": "Clipped to her chair, so she stops checking.",
+     "flags": []
+    },
+    {
+     "name": "LC_261208_Hobo20_Christmas_B061_S02_wrappingtabl",
+     "kind": "static",
+     "fp": "s|ad|AS02.png|hobo 2.0 handbag + free pouch wallet",
+     "label": "Hobo 2.0 handbag + free pouch wallet",
+     "flags": []
+    },
+    {
+     "name": "LC_261208_Hobo20_Christmas_B061_S03_twostrapbox",
+     "kind": "static",
+     "fp": "s|ad|AS03.png|two straps: handbag or crossbody.",
+     "label": "Two straps: handbag or crossbody.",
+     "flags": []
+    },
+    {
+     "name": "LC_261208_Hobo20_Christmas_B061_S04_shopstreetcl",
+     "kind": "static",
+     "fp": "s|ad|AS04.png|busy shops? clipped shut, no one unzips it.",
+     "label": "Busy shops? Clipped shut, no one unzips it.",
+     "flags": []
+    },
+    {
+     "name": "LC_261208_Hobo20_Christmas_B061_S05_streetstrap",
+     "kind": "static",
+     "fp": "s|ad|AS05.png|packed street. its crossbody strap is cut-resistant.",
+     "label": "Packed street. Its crossbody strap is cut-resistant.",
+     "flags": []
+    },
+    {
+     "name": "LC_261208_Hobo20_Christmas_B061_S06_cocoalock",
+     "kind": "static",
+     "fp": "s|ad|AS06.png|cocoa in one hand, bag clipped shut.",
+     "label": "Cocoa in one hand, bag clipped shut.",
+     "flags": []
+    },
+    {
+     "name": "LC_261208_Hobo20_Christmas_B061_S07_marketpocket",
+     "kind": "static",
+     "fp": "s|ad|AS07.png|crowded market. cards in a hidden zip pocket.",
+     "label": "Crowded market. Cards in a hidden zip pocket.",
+     "flags": []
+    },
+    {
+     "name": "LC_261208_Hobo20_Christmas_B061_S08_escalatorcro",
+     "kind": "static",
+     "fp": "s|ad|AS08.png|holiday rush? wear it crossbody, hands free.",
+     "label": "Holiday rush? Wear it crossbody, hands free.",
+     "flags": []
+    },
+    {
+     "name": "LC_261208_Hobo20_Christmas_B061_S09_chaircliptag",
+     "kind": "static",
+     "fp": "s|ad|AS09.png|dinner out? its strap clips around your chair.",
+     "label": "Dinner out? Its strap clips around your chair.",
+     "flags": []
+    },
+    {
+     "name": "LC_261208_Hobo20_Christmas_B061_S10_stationpocke",
+     "kind": "static",
+     "fp": "s|ad|AS10.png|ticket in the zip pocket on the back.",
+     "label": "Ticket in the zip pocket on the back.",
+     "flags": []
+    },
+    {
+     "name": "LC_261208_Hobo20_Christmas_B061_S11_platformclip",
+     "kind": "static",
+     "fp": "s|ad|AS11.png|nobody opens it in a crowd.",
+     "label": "Nobody opens it in a crowd.",
+     "flags": [
+      "passed by eye: the face check had 1 hit(s) on this AI still (look at it)"
+     ]
+    },
+    {
+     "name": "LC_261208_Hobo20_Christmas_B061_S12_gatedinnersp",
+     "kind": "static",
+     "fp": "s|ad|AS12.png|crossbody at the gate. handbag at dinner.",
+     "label": "Crossbody at the gate. Handbag at dinner.",
+     "flags": []
+    }
+   ]
   }
  ],
  "next": 62

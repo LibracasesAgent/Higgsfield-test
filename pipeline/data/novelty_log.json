@@ -1098,6 +1098,98 @@
        "structure": "live_test"
       }
      ]
+    },
+    {
+     "clips": [],
+     "date": "2026-12-08",
+     "name": "B061 – 2026-12-08 – Hobo 2.0 Christmas – 12 statics + 3 projects",
+     "statics": [
+      {
+       "caption": "Clipped to her chair, so she stops checking.",
+       "colour": "Beige",
+       "format": "lunch_tag_chair",
+       "layout": "ad",
+       "scene": "p02_s01_lunch_tag_chair"
+      },
+      {
+       "caption": "Hobo 2.0 handbag + free pouch wallet",
+       "colour": "Galaxy Black",
+       "format": "wrapping_table",
+       "layout": "ad",
+       "scene": "p02_s02_wrapping_table"
+      },
+      {
+       "caption": "Two straps: handbag or crossbody.",
+       "colour": "Dark Sienna",
+       "format": "two_strap_box",
+       "layout": "ad",
+       "scene": "p02_s03_two_strap_box"
+      },
+      {
+       "caption": "Busy shops? Clipped shut, no one unzips it.",
+       "colour": "Galaxy Black",
+       "format": "shop_street_clip",
+       "layout": "ad",
+       "scene": "p02_s04_shop_street_clip"
+      },
+      {
+       "caption": "Packed street. Its crossbody strap is cut-resistant.",
+       "colour": "Galaxy Black",
+       "format": "street_strap",
+       "layout": "ad",
+       "scene": "p01_s05_street_strap"
+      },
+      {
+       "caption": "Cocoa in one hand, bag clipped shut.",
+       "colour": "Beige",
+       "format": "cocoa_lock",
+       "layout": "ad",
+       "scene": "p01_s06_cocoa_lock"
+      },
+      {
+       "caption": "Crowded market. Cards in a hidden zip pocket.",
+       "colour": "Dark Sienna",
+       "format": "market_pocket",
+       "layout": "ad",
+       "scene": "p01_s07_market_pocket"
+      },
+      {
+       "caption": "Holiday rush? Wear it crossbody, hands free.",
+       "colour": "Galaxy Black",
+       "format": "escalator_cross",
+       "layout": "ad",
+       "scene": "p01_s08_escalator_cross"
+      },
+      {
+       "caption": "Dinner out? Its strap clips around your chair.",
+       "colour": "Galaxy Black",
+       "format": "chair_clip_tag",
+       "layout": "ad",
+       "scene": "p03_s09_chair_clip_tag"
+      },
+      {
+       "caption": "Ticket in the zip pocket on the back.",
+       "colour": "Beige",
+       "format": "station_pocket",
+       "layout": "ad",
+       "scene": "p03_s10_station_pocket"
+      },
+      {
+       "caption": "Nobody opens it in a crowd.",
+       "colour": "Dark Sienna",
+       "format": "platform_clip",
+       "layout": "ad",
+       "scene": "p03_s11_platform_clip"
+      },
+      {
+       "caption": "Crossbody at the gate. Handbag at dinner.",
+       "colour": "Galaxy Black",
+       "format": "gate_dinner_split",
+       "layout": "ad",
+       "scene": "p03_s12_gate_dinner_split"
+      }
+     ],
+     "videos": []
     }
    ]
   },
