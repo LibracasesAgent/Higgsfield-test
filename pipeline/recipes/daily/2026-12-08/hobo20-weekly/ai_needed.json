@@ -1,0 +1,717 @@
+{
+ "stills": [
+  {
+   "id": "AS01",
+   "use": "static",
+   "scene": "p02_s01_lunch_tag_chair",
+   "kind": "hand",
+   "colour": "Beige",
+   "layout": "ad",
+   "format": "lunch_tag_chair",
+   "tag": "lunchtagchai",
+   "words": [
+    "50% OFF",
+    "Hobo 2.0 for Mom",
+    "Clipped to her chair, so she stops checking."
+   ],
+   "ref": "/tmp/run/hobo20-weekly-1208/site/hobo_2_0_colour_beige.jpg",
+   "aspect": "4:5",
+   "file": "ai/AS01.png",
+   "model": "gpt_image_2_5",
+   "params": {
+    "quality": "medium",
+    "resolution": "2k",
+    "aspect_ratio": "4:5"
+   },
+   "slot": 0,
+   "prompt": "Real candid phone photograph, real light and textures, never glossy CGI; the whole bag large in the frame (at least a third of it), fully visible, zipped closed, never cut off; no face, no logos; every printed word is one of the ad's own words, no blank sign; a candid photo of a busy holiday restaurant at lunch: the bag hangs large on the back of a wooden chair, its strap looped round the chair frame with the gold clip closed in clear view; a big kraft gift tag on its handle carries the offer stamped huge in red; a relaxed hand cropped at the wrist holds a fork on the table; the product line and the story line in clean serif type across the calm top. A busy restaurant at lunch decorated with pine garlands and candles, the closed beige bag hanging large in the foreground on the back of a wooden dining chair, its strap looped around the chair frame and fastened with a gold clip, a big kraft gift tag on its handle, a relaxed hand in a red sweater sleeve holding a fork at the table edge, cropped at the wrist, no face visible. The exact handbag from the reference image, unchanged: same colour (beige), same shape and proportions, same handles or straps, same zipper pulls and hardware, same stitching and finish. Do not redesign it. The handbag is closed and zipped; its inside is never shown. The only words in the image, each exactly once and spelled exactly as written: \"50% OFF\" / \"Hobo 2.0 for Mom\" / \"Clipped to her chair, so she stops checking.\". Set them as clean, legible type, big, sharp and easy to read on a small phone screen (the main line spans most of the picture's width), never over the handbag. No other text anywhere: no logos, no brand names, no labels or writing on the handbag, no watermark. The offer \"50% OFF\" is the boldest, largest wording in the picture, read in under a second, with perfectly drawn numerals and percent sign. The lines \"Hobo 2.0 for Mom\" / \"Clipped to her chair, so she stops checking.\" are the second voice of the ad: smaller than the offer but clearly readable on a phone, never tiny or faint; the picture shows the moment they tell. Only hands and forearms are in the frame: no head, no face. Every photographic part looks like a real photograph: true-to-life light and colour, real textures and materials, small natural imperfections, nothing glossy, plastic or computer-generated. Portrait 4:5 composition, the handbag large and clearly visible.",
+   "est_credits": 2.5
+  },
+  {
+   "id": "AS02",
+   "use": "static",
+   "scene": "p02_s02_wrapping_table",
+   "kind": "object",
+   "colour": "Galaxy Black",
+   "layout": "ad",
+   "format": "wrapping_table",
+   "tag": "wrappingtabl",
+   "words": [
+    "For Mom",
+    "50% OFF",
+    "Hobo 2.0 handbag + free pouch wallet"
+   ],
+   "ref": "/tmp/run/hobo20-weekly-1208/site/hobo_2_0_colour_galaxy_black.jpg",
+   "aspect": "4:5",
+   "file": "ai/AS02.png",
+   "model": "gpt_image_2_5",
+   "params": {
+    "quality": "medium",
+    "resolution": "2k",
+    "aspect_ratio": "4:5"
+   },
+   "slot": 1,
+   "prompt": "Real candid phone photograph, real light and textures, never glossy CGI; the whole bag large in the frame (at least a third of it), fully visible, zipped closed, never cut off; no face, no logos; every printed word is one of the ad's own words, no blank sign; a top-down photo of a real wrapping table: the bag large in the center on unrolled red wrapping paper, the small black pouch wallet beside it; the offer cut from gold paper in huge letters lying on the paper; a kraft tag reads the tag line; the story line in bold type along the bottom. Top-down view of a wooden table covered with unrolled red wrapping paper: the closed black bag lies large in the middle with a small black pouch wallet with a gold zip next to it, scissors, clear tape and a spool of gold ribbon at the edges, a kraft tag tied to the handle, soft daylight. The exact handbag from the reference image, unchanged: same colour (galaxy black), same shape and proportions, same handles or straps, same zipper pulls and hardware, same stitching and finish. Do not redesign it. The handbag is closed and zipped; its inside is never shown. The only words in the image, each exactly once and spelled exactly as written: \"For Mom\" / \"50% OFF\" / \"Hobo 2.0 handbag + free pouch wallet\". Set them as clean, legible type, big, sharp and easy to read on a small phone screen (the main line spans most of the picture's width), never over the handbag. No other text anywhere: no logos, no brand names, no labels or writing on the handbag, no watermark. The offer \"50% OFF\" is the boldest, largest wording in the picture, read in under a second, with perfectly drawn numerals and percent sign. The lines \"For Mom\" / \"Hobo 2.0 handbag + free pouch wallet\" are the second voice of the ad: smaller than the offer but clearly readable on a phone, never tiny or faint; the picture shows the moment they tell. Nobody is in the picture, not even blurred in the background. Every photographic part looks like a real photograph: true-to-life light and colour, real textures and materials, small natural imperfections, nothing glossy, plastic or computer-generated. Portrait 4:5 composition, the handbag large and clearly visible.",
+   "est_credits": 2.5
+  },
+  {
+   "id": "AS03",
+   "use": "static",
+   "scene": "p02_s03_two_strap_box",
+   "kind": "object",
+   "colour": "Dark Sienna",
+   "layout": "ad",
+   "format": "two_strap_box",
+   "tag": "twostrapbox",
+   "words": [
+    "50% OFF",
+    "For Mom: the Hobo 2.0",
+    "Two straps: handbag or crossbody."
+   ],
+   "ref": "/tmp/run/hobo20-weekly-1208/site/hobo_2_0_colour_dark_sienna.jpg",
+   "aspect": "4:5",
+   "file": "ai/AS03.png",
+   "model": "gpt_image_2_5",
+   "params": {
+    "quality": "medium",
+    "resolution": "2k",
+    "aspect_ratio": "4:5"
+   },
+   "slot": 2,
+   "prompt": "Real candid phone photograph, real light and textures, never glossy CGI; the whole bag large in the frame (at least a third of it), fully visible, zipped closed, never cut off; no face, no logos; every printed word is one of the ad's own words, no blank sign; a cozy living-room photo by the Christmas tree: an open gift box with tissue paper, the bag standing large in front of it with its slim handbag strap attached, the wide crossbody strap coiled beside it tied with a red ribbon; the offer printed huge on the box lid leaning against the box; the story line in clean type at the top. A living room by a decorated Christmas tree: an open cardboard gift box with white tissue paper, the closed dark brown bag standing large in front of it with its slim top handle strap, a wide crossbody strap coiled on the floor beside it tied with a red ribbon, the box lid leaning against the box, warm fairy lights, no person in the picture. The exact handbag from the reference image, unchanged: same colour (dark sienna), same shape and proportions, same handles or straps, same zipper pulls and hardware, same stitching and finish. Do not redesign it. The handbag is closed and zipped; its inside is never shown. The only words in the image, each exactly once and spelled exactly as written: \"50% OFF\" / \"For Mom: the Hobo 2.0\" / \"Two straps: handbag or crossbody.\". Set them as clean, legible type, big, sharp and easy to read on a small phone screen (the main line spans most of the picture's width), never over the handbag. No other text anywhere: no logos, no brand names, no labels or writing on the handbag, no watermark. The offer \"50% OFF\" is the boldest, largest wording in the picture, read in under a second, with perfectly drawn numerals and percent sign. The lines \"For Mom: the Hobo 2.0\" / \"Two straps: handbag or crossbody.\" are the second voice of the ad: smaller than the offer but clearly readable on a phone, never tiny or faint; the picture shows the moment they tell. Nobody is in the picture, not even blurred in the background. Every photographic part looks like a real photograph: true-to-life light and colour, real textures and materials, small natural imperfections, nothing glossy, plastic or computer-generated. Portrait 4:5 composition, the handbag large and clearly visible.",
+   "est_credits": 2.5
+  },
+  {
+   "id": "AS04",
+   "use": "static",
+   "scene": "p02_s04_shop_street_clip",
+   "kind": "behind",
+   "colour": "Galaxy Black",
+   "layout": "ad",
+   "format": "shop_street_clip",
+   "tag": "shopstreetcl",
+   "words": [
+    "50% OFF",
+    "Hobo 2.0 for Mom",
+    "Busy shops? Clipped shut, no one unzips it."
+   ],
+   "ref": "/tmp/run/hobo20-weekly-1208/site/hobo_2_0_colour_galaxy_black.jpg",
+   "aspect": "4:5",
+   "file": "ai/AS04.png",
+   "model": "gpt_image_2_5",
+   "params": {
+    "quality": "medium",
+    "resolution": "2k",
+    "aspect_ratio": "4:5"
+   },
+   "slot": 3,
+   "prompt": "Real candid phone photograph, real light and textures, never glossy CGI; the whole bag large in the frame (at least a third of it), fully visible, zipped closed, never cut off; no face, no logos; every printed word is one of the ad's own words, no blank sign; a candid photo on a busy holiday shopping street at a store entrance, close from behind at hip height: shopping bags in one hand, her other hand clips the two gold zipper pulls together on the bag worn crossbody, large in the frame; a big red bauble in the shop window carries the offer in huge gold letters; the story line in clean white type across the top. A busy holiday shopping street at a store entrance with garlands and warm window lights, a woman in a camel coat seen from behind at hip height, paper shopping bags in one hand, her other hand clipping the two gold zipper pulls together on top of the closed black bag worn crossbody large at her hip, a big red bauble hanging in the shop window, shoppers blurred around her, no face visible. The exact handbag from the reference image, unchanged: same colour (galaxy black), same shape and proportions, same handles or straps, same zipper pulls and hardware, same stitching and finish. Do not redesign it. The handbag is closed and zipped; its inside is never shown. The only words in the image, each exactly once and spelled exactly as written: \"50% OFF\" / \"Hobo 2.0 for Mom\" / \"Busy shops? Clipped shut, no one unzips it.\". Set them as clean, legible type, big, sharp and easy to read on a small phone screen (the main line spans most of the picture's width), never over the handbag. No other text anywhere: no logos, no brand names, no labels or writing on the handbag, no watermark. The offer \"50% OFF\" is the boldest, largest wording in the picture, read in under a second, with perfectly drawn numerals and percent sign. The lines \"Hobo 2.0 for Mom\" / \"Busy shops? Clipped shut, no one unzips it.\" are the second voice of the ad: smaller than the offer but clearly readable on a phone, never tiny or faint; the picture shows the moment they tell. The one person in the picture is seen only from behind, turned away from the camera. No face is visible anywhere: nobody looks at the camera, every other person is far away, blurred and facing away. Every photographic part looks like a real photograph: true-to-life light and colour, real textures and materials, small natural imperfections, nothing glossy, plastic or computer-generated. Portrait 4:5 composition, the handbag large and clearly visible.",
+   "est_credits": 2.5
+  },
+  {
+   "id": "AS05",
+   "use": "static",
+   "scene": "p01_s05_street_strap",
+   "kind": "behind",
+   "colour": "Galaxy Black",
+   "layout": "ad",
+   "format": "street_strap",
+   "tag": "streetstrap",
+   "words": [
+    "50% OFF",
+    "Hobo 2.0 handbag",
+    "Packed street. Its crossbody strap is cut-resistant."
+   ],
+   "ref": "/tmp/run/hobo20-weekly-1208/site/hobo_2_0_colour_galaxy_black.jpg",
+   "aspect": "4:5",
+   "file": "ai/AS05.png",
+   "model": "gpt_image_2_5",
+   "params": {
+    "quality": "medium",
+    "resolution": "2k",
+    "aspect_ratio": "4:5"
+   },
+   "slot": 4,
+   "prompt": "Real candid phone photograph, real light and textures, never glossy CGI; the whole bag large in the frame (at least a third of it), fully visible, zipped closed, never cut off; no face, no logos; every printed word is one of the ad's own words, no blank sign; a candid photo on a packed holiday shopping street, close from behind at waist height: the bag worn crossbody large at her hip, its wide strap clearly running across her coat, both her hands in her pockets; a big red store banner hanging above the street carries the offer in huge white letters; the story line in white type across the top. A packed holiday shopping street at dusk with garlands and lit shop windows, a woman in a camel wool coat seen from behind at waist height in the crowd, the closed black bag worn crossbody large at her hip, its wide strap running diagonally across her back, both her hands in her coat pockets, a big red store banner hanging above the street, shoppers close around her and softly blurred, no face visible. The exact handbag from the reference image, unchanged: same colour (galaxy black), same shape and proportions, same handles or straps, same zipper pulls and hardware, same stitching and finish. Do not redesign it. The handbag is closed and zipped; its inside is never shown. The only words in the image, each exactly once and spelled exactly as written: \"50% OFF\" / \"Hobo 2.0 handbag\" / \"Packed street. Its crossbody strap is cut-resistant.\". Set them as clean, legible type, big, sharp and easy to read on a small phone screen (the main line spans most of the picture's width), never over the handbag. No other text anywhere: no logos, no brand names, no labels or writing on the handbag, no watermark. The offer \"50% OFF\" is the boldest, largest wording in the picture, read in under a second, with perfectly drawn numerals and percent sign. The lines \"Hobo 2.0 handbag\" / \"Packed street. Its crossbody strap is cut-resistant.\" are the second voice of the ad: smaller than the offer but clearly readable on a phone, never tiny or faint; the picture shows the moment they tell. The one person in the picture is seen only from behind, turned away from the camera. No face is visible anywhere: nobody looks at the camera, every other person is far away, blurred and facing away. Every photographic part looks like a real photograph: true-to-life light and colour, real textures and materials, small natural imperfections, nothing glossy, plastic or computer-generated. Portrait 4:5 composition, the handbag large and clearly visible.",
+   "est_credits": 2.5
+  },
+  {
+   "id": "AS06",
+   "use": "static",
+   "scene": "p01_s06_cocoa_lock",
+   "kind": "behind",
+   "colour": "Beige",
+   "layout": "ad",
+   "format": "cocoa_lock",
+   "tag": "cocoalock",
+   "words": [
+    "HALF PRICE",
+    "Hobo 2.0 handbag",
+    "Cocoa in one hand, bag clipped shut."
+   ],
+   "ref": "/tmp/run/hobo20-weekly-1208/site/hobo_2_0_colour_beige.jpg",
+   "aspect": "4:5",
+   "file": "ai/AS06.png",
+   "model": "gpt_image_2_5",
+   "params": {
+    "quality": "medium",
+    "resolution": "2k",
+    "aspect_ratio": "4:5"
+   },
+   "slot": 5,
+   "prompt": "Real candid phone photograph, real light and textures, never glossy CGI; the whole bag large in the frame (at least a third of it), fully visible, zipped closed, never cut off; no face, no logos; every printed word is one of the ad's own words, no blank sign; a close photo at a busy holiday market cocoa stand, from behind and to the side at waist height: one hand holds a steaming paper cup, the other hand clips the two gold zipper pulls of the bag together, the bag worn crossbody large at her hip; the offer hand-lettered huge on the striped awning; the story line on a white strip under the awning. A busy holiday market cocoa stand with a red and white striped awning, a woman in a dark green coat seen from behind and the side at waist height, one gloved hand holding a steaming paper cup, the other hand clipping the two gold zipper pulls together on top of the closed beige bag worn crossbody large at her hip, shoppers blurred around her, no face visible. The exact handbag from the reference image, unchanged: same colour (beige), same shape and proportions, same handles or straps, same zipper pulls and hardware, same stitching and finish. Do not redesign it. The handbag is closed and zipped; its inside is never shown. The only words in the image, each exactly once and spelled exactly as written: \"HALF PRICE\" / \"Hobo 2.0 handbag\" / \"Cocoa in one hand, bag clipped shut.\". Set them as clean, legible type, big, sharp and easy to read on a small phone screen (the main line spans most of the picture's width), never over the handbag. No other text anywhere: no logos, no brand names, no labels or writing on the handbag, no watermark. The offer \"HALF PRICE\" is the boldest, largest wording in the picture, read in under a second. The lines \"Hobo 2.0 handbag\" / \"Cocoa in one hand, bag clipped shut.\" are the second voice of the ad: smaller than the offer but clearly readable on a phone, never tiny or faint; the picture shows the moment they tell. The one person in the picture is seen only from behind, turned away from the camera. No face is visible anywhere: nobody looks at the camera, every other person is far away, blurred and facing away. Every photographic part looks like a real photograph: true-to-life light and colour, real textures and materials, small natural imperfections, nothing glossy, plastic or computer-generated. Portrait 4:5 composition, the handbag large and clearly visible.",
+   "est_credits": 2.5
+  },
+  {
+   "id": "AS07",
+   "use": "static",
+   "scene": "p01_s07_market_pocket",
+   "kind": "behind",
+   "colour": "Dark Sienna",
+   "layout": "ad",
+   "format": "market_pocket",
+   "tag": "marketpocket",
+   "words": [
+    "50% OFF",
+    "Hobo 2.0 handbag",
+    "Crowded market. Cards in a hidden zip pocket."
+   ],
+   "ref": "/tmp/run/hobo20-weekly-1208/site/hobo_2_0_colour_dark_sienna.jpg",
+   "aspect": "4:5",
+   "file": "ai/AS07.png",
+   "model": "gpt_image_2_5",
+   "params": {
+    "quality": "medium",
+    "resolution": "2k",
+    "aspect_ratio": "4:5"
+   },
+   "slot": 6,
+   "prompt": "Real candid phone photograph, real light and textures, never glossy CGI; the whole bag large in the frame (at least a third of it), fully visible, zipped closed, never cut off; no face, no logos; every printed word is one of the ad's own words, no blank sign; a close photo in a crowded Christmas market, from behind at waist height: her hand slides a card into the zip pocket on the back of the bag, the bag worn crossbody large against her side, the pocket clearly seen; the offer hand-painted huge on a wooden stall sign; the story line in white type at the top. A crowded Christmas market at night with wooden stalls and warm lights, a woman in a navy coat seen from behind at waist height, her hand sliding a card into the zip pocket on the back of the closed dark brown bag worn crossbody large against her side, a wooden stall sign behind, shoppers softly blurred, no face visible. The exact handbag from the reference image, unchanged: same colour (dark sienna), same shape and proportions, same handles or straps, same zipper pulls and hardware, same stitching and finish. Do not redesign it. The handbag is closed and zipped; its inside is never shown. The only words in the image, each exactly once and spelled exactly as written: \"50% OFF\" / \"Hobo 2.0 handbag\" / \"Crowded market. Cards in a hidden zip pocket.\". Set them as clean, legible type, big, sharp and easy to read on a small phone screen (the main line spans most of the picture's width), never over the handbag. No other text anywhere: no logos, no brand names, no labels or writing on the handbag, no watermark. The offer \"50% OFF\" is the boldest, largest wording in the picture, read in under a second, with perfectly drawn numerals and percent sign. The lines \"Hobo 2.0 handbag\" / \"Crowded market. Cards in a hidden zip pocket.\" are the second voice of the ad: smaller than the offer but clearly readable on a phone, never tiny or faint; the picture shows the moment they tell. The one person in the picture is seen only from behind, turned away from the camera. No face is visible anywhere: nobody looks at the camera, every other person is far away, blurred and facing away. Every photographic part looks like a real photograph: true-to-life light and colour, real textures and materials, small natural imperfections, nothing glossy, plastic or computer-generated. Portrait 4:5 composition, the handbag large and clearly visible.",
+   "est_credits": 2.5
+  },
+  {
+   "id": "AS08",
+   "use": "static",
+   "scene": "p01_s08_escalator_cross",
+   "kind": "behind",
+   "colour": "Galaxy Black",
+   "layout": "ad",
+   "format": "escalator_cross",
+   "tag": "escalatorcro",
+   "words": [
+    "50% OFF",
+    "Hobo 2.0 handbag",
+    "Holiday rush? Wear it crossbody, hands free."
+   ],
+   "ref": "/tmp/run/hobo20-weekly-1208/site/hobo_2_0_colour_galaxy_black.jpg",
+   "aspect": "4:5",
+   "file": "ai/AS08.png",
+   "model": "gpt_image_2_5",
+   "params": {
+    "quality": "medium",
+    "resolution": "2k",
+    "aspect_ratio": "4:5"
+   },
+   "slot": 7,
+   "prompt": "Real candid phone photograph, real light and textures, never glossy CGI; the whole bag large in the frame (at least a third of it), fully visible, zipped closed, never cut off; no face, no logos; every printed word is one of the ad's own words, no blank sign; a photo on a busy mall escalator decorated with garlands, close from behind at waist height: the bag worn crossbody large at her hip on the wide strap, both her hands holding the rail; the offer printed huge on a long red banner hanging above; the story line in white type along the bottom. A busy shopping mall escalator with pine garlands and gold lights, a woman in a cream coat seen from behind at waist height riding up, the closed black bag worn crossbody large at her hip on its wide strap, both her hands on the escalator rail, a long red banner hanging ahead, shoppers blurred below, no face visible. The exact handbag from the reference image, unchanged: same colour (galaxy black), same shape and proportions, same handles or straps, same zipper pulls and hardware, same stitching and finish. Do not redesign it. The handbag is closed and zipped; its inside is never shown. The only words in the image, each exactly once and spelled exactly as written: \"50% OFF\" / \"Hobo 2.0 handbag\" / \"Holiday rush? Wear it crossbody, hands free.\". Set them as clean, legible type, big, sharp and easy to read on a small phone screen (the main line spans most of the picture's width), never over the handbag. No other text anywhere: no logos, no brand names, no labels or writing on the handbag, no watermark. The offer \"50% OFF\" is the boldest, largest wording in the picture, read in under a second, with perfectly drawn numerals and percent sign. The lines \"Hobo 2.0 handbag\" / \"Holiday rush? Wear it crossbody, hands free.\" are the second voice of the ad: smaller than the offer but clearly readable on a phone, never tiny or faint; the picture shows the moment they tell. The one person in the picture is seen only from behind, turned away from the camera. No face is visible anywhere: nobody looks at the camera, every other person is far away, blurred and facing away. Every photographic part looks like a real photograph: true-to-life light and colour, real textures and materials, small natural imperfections, nothing glossy, plastic or computer-generated. Portrait 4:5 composition, the handbag large and clearly visible.",
+   "est_credits": 2.5
+  },
+  {
+   "id": "AS09",
+   "use": "static",
+   "scene": "p03_s09_chair_clip_tag",
+   "kind": "hand",
+   "colour": "Galaxy Black",
+   "layout": "ad",
+   "format": "chair_clip_tag",
+   "tag": "chaircliptag",
+   "words": [
+    "50% OFF",
+    "Hobo 2.0 handbag",
+    "Dinner out? Its strap clips around your chair."
+   ],
+   "ref": "/tmp/run/hobo20-weekly-1208/site/hobo_2_0_colour_galaxy_black.jpg",
+   "aspect": "4:5",
+   "file": "ai/AS09.png",
+   "model": "gpt_image_2_5",
+   "params": {
+    "quality": "medium",
+    "resolution": "2k",
+    "aspect_ratio": "4:5"
+   },
+   "slot": 8,
+   "prompt": "Real candid phone photograph, real light and textures, never glossy CGI; the whole bag large in the frame (at least a third of it), fully visible, zipped closed, never cut off; no face, no logos; every printed word is one of the ad's own words, no blank sign; a holiday restaurant dinner: the bag hangs large on the diner's chair with its strap looped round the chair frame and the gold clip closed in clear view; a big red gift tag tied to the bag's handle carries the offer in huge white letters, nothing on the table carries words; the product line and the story line in bold type on a cream band at the top. A busy holiday restaurant at dinner with candles and pine sprigs, a diner cropped at the shoulders sitting at the table, the closed black bag hanging large on the side of her wooden chair, its strap looped around the chair frame and fastened with a gold clip, a big red gift tag tied to its handle, plates and glasses on the table, warm light. The exact handbag from the reference image, unchanged: same colour (galaxy black), same shape and proportions, same handles or straps, same zipper pulls and hardware, same stitching and finish. Do not redesign it. The handbag is closed and zipped; its inside is never shown. The only words in the image, each exactly once and spelled exactly as written: \"50% OFF\" / \"Hobo 2.0 handbag\" / \"Dinner out? Its strap clips around your chair.\". Set them as clean, legible type, big, sharp and easy to read on a small phone screen (the main line spans most of the picture's width), never over the handbag. No other text anywhere: no logos, no brand names, no labels or writing on the handbag, no watermark. The offer \"50% OFF\" is the boldest, largest wording in the picture, read in under a second, with perfectly drawn numerals and percent sign. The lines \"Hobo 2.0 handbag\" / \"Dinner out? Its strap clips around your chair.\" are the second voice of the ad: smaller than the offer but clearly readable on a phone, never tiny or faint; the picture shows the moment they tell. Only hands and forearms are in the frame: no head, no face. Every photographic part looks like a real photograph: true-to-life light and colour, real textures and materials, small natural imperfections, nothing glossy, plastic or computer-generated. Portrait 4:5 composition, the handbag large and clearly visible.",
+   "est_credits": 2.5
+  },
+  {
+   "id": "AS10",
+   "use": "static",
+   "scene": "p03_s10_station_pocket",
+   "kind": "behind",
+   "colour": "Beige",
+   "layout": "ad",
+   "format": "station_pocket",
+   "tag": "stationpocke",
+   "words": [
+    "50% OFF",
+    "Hobo 2.0 handbag",
+    "Train ticket in the zip pocket on the back."
+   ],
+   "ref": "/tmp/run/hobo20-weekly-1208/site/hobo_2_0_colour_beige.jpg",
+   "aspect": "4:5",
+   "file": "ai/AS10.png",
+   "model": "gpt_image_2_5",
+   "params": {
+    "quality": "medium",
+    "resolution": "2k",
+    "aspect_ratio": "4:5"
+   },
+   "slot": 9,
+   "prompt": "Real candid phone photograph, real light and textures, never glossy CGI; the whole bag large in the frame (at least a third of it), fully visible, zipped closed, never cut off; no face, no logos; every printed word is one of the ad's own words, no blank sign; a candid photo at a packed train station ticket gate at Christmas, close from behind at waist height: the bag worn crossbody large at her hip, still zipped shut, her hand pulling a train ticket out of the zip pocket on the back of the bag; behind her a station gift shop window with the offer lettered huge on the glass; the story line in bold white type across the top. A packed train station at Christmas at the ticket gates, a decorated gift shop window behind, a woman in a dark green coat seen from behind at waist height, the closed beige bag worn crossbody large at her hip, her hand pulling a paper train ticket out of the zip pocket on the back of the bag, travelers softly blurred around her, no face visible. The exact handbag from the reference image, unchanged: same colour (beige), same shape and proportions, same handles or straps, same zipper pulls and hardware, same stitching and finish. Do not redesign it. The handbag is closed and zipped; its inside is never shown. The only words in the image, each exactly once and spelled exactly as written: \"50% OFF\" / \"Hobo 2.0 handbag\" / \"Train ticket in the zip pocket on the back.\". Set them as clean, legible type, big, sharp and easy to read on a small phone screen (the main line spans most of the picture's width), never over the handbag. No other text anywhere: no logos, no brand names, no labels or writing on the handbag, no watermark. The offer \"50% OFF\" is the boldest, largest wording in the picture, read in under a second, with perfectly drawn numerals and percent sign. The lines \"Hobo 2.0 handbag\" / \"Train ticket in the zip pocket on the back.\" are the second voice of the ad: smaller than the offer but clearly readable on a phone, never tiny or faint; the picture shows the moment they tell. The one person in the picture is seen only from behind, turned away from the camera. No face is visible anywhere: nobody looks at the camera, every other person is far away, blurred and facing away. Every photographic part looks like a real photograph: true-to-life light and colour, real textures and materials, small natural imperfections, nothing glossy, plastic or computer-generated. Portrait 4:5 composition, the handbag large and clearly visible.",
+   "est_credits": 2.5
+  },
+  {
+   "id": "AS11",
+   "use": "static",
+   "scene": "p03_s11_platform_clip",
+   "kind": "behind",
+   "colour": "Dark Sienna",
+   "layout": "ad",
+   "format": "platform_clip",
+   "tag": "platformclip",
+   "words": [
+    "50% OFF",
+    "Hobo 2.0",
+    "Clip the zippers together. Nobody opens it in a crowd."
+   ],
+   "ref": "/tmp/run/hobo20-weekly-1208/site/hobo_2_0_colour_dark_sienna.jpg",
+   "aspect": "4:5",
+   "file": "ai/AS11.png",
+   "model": "gpt_image_2_5",
+   "params": {
+    "quality": "medium",
+    "resolution": "2k",
+    "aspect_ratio": "4:5"
+   },
+   "slot": 10,
+   "prompt": "Real candid phone photograph, real light and textures, never glossy CGI; the whole bag large in the frame (at least a third of it), fully visible, zipped closed, never cut off; no face, no logos; every printed word is one of the ad's own words, no blank sign; a candid photo at the bottom of a station escalator at Christmas, close from behind and to the side at hip height: stepping off into the packed platform crowd, her hand clips the two gold zipper pulls together on the bag worn crossbody, large at her hip; a station newsstand sign behind carries the offer in huge red letters; the story line in white type across the top. The bottom of a station escalator opening onto a packed train platform at Christmas, a small station newsstand with a big sign ahead, a woman in a navy coat seen from behind and the side at hip height stepping off the escalator toward the crowd, her hand clipping the two gold zipper pulls together on top of the closed dark brown bag worn crossbody large at her hip, travelers close around her and softly blurred, no face visible. The exact handbag from the reference image, unchanged: same colour (dark sienna), same shape and proportions, same handles or straps, same zipper pulls and hardware, same stitching and finish. Do not redesign it. The handbag is closed and zipped; its inside is never shown. The only words in the image, each exactly once and spelled exactly as written: \"50% OFF\" / \"Hobo 2.0\" / \"Clip the zippers together. Nobody opens it in a crowd.\". Set them as clean, legible type, big, sharp and easy to read on a small phone screen (the main line spans most of the picture's width), never over the handbag. No other text anywhere: no logos, no brand names, no labels or writing on the handbag, no watermark. The offer \"50% OFF\" is the boldest, largest wording in the picture, read in under a second, with perfectly drawn numerals and percent sign. The lines \"Hobo 2.0\" / \"Clip the zippers together. Nobody opens it in a crowd.\" are the second voice of the ad: smaller than the offer but clearly readable on a phone, never tiny or faint; the picture shows the moment they tell. The one person in the picture is seen only from behind, turned away from the camera. No face is visible anywhere: nobody looks at the camera, every other person is far away, blurred and facing away. Every photographic part looks like a real photograph: true-to-life light and colour, real textures and materials, small natural imperfections, nothing glossy, plastic or computer-generated. Portrait 4:5 composition, the handbag large and clearly visible.",
+   "est_credits": 2.5
+  },
+  {
+   "id": "AS12",
+   "use": "static",
+   "scene": "p03_s12_gate_dinner_split",
+   "kind": "hand",
+   "colour": "Galaxy Black",
+   "layout": "ad",
+   "format": "gate_dinner_split",
+   "tag": "gatedinnersp",
+   "words": [
+    "50% OFF",
+    "Hobo 2.0 handbag",
+    "Crossbody at the gate. Handbag at dinner."
+   ],
+   "ref": "/tmp/run/hobo20-weekly-1208/site/hobo_2_0_colour_galaxy_black.jpg",
+   "aspect": "4:5",
+   "file": "ai/AS12.png",
+   "model": "gpt_image_2_5",
+   "params": {
+    "quality": "medium",
+    "resolution": "2k",
+    "aspect_ratio": "4:5"
+   },
+   "slot": 11,
+   "prompt": "Real candid phone photograph, real light and textures, never glossy CGI; the whole bag large in the frame (at least a third of it), fully visible, zipped closed, never cut off; no face, no logos; every printed word is one of the ad's own words, no blank sign; one photo split in two halves by a thin white line: left, at a decorated airport gate, the bag worn crossbody on the wide strap, from behind at the hip; right, the same bag carried by its slim handbag strap into a restaurant, the hand cropped at the wrist; the offer huge in a red circle on the center line; the story line in bold type across the bottom. A split image: on the left, an airport gate with holiday lights, a woman seen from behind at the hip wearing the closed black bag crossbody on its wide strap; on the right, a warm restaurant entrance, the same closed black bag carried by its slim handbag strap in a hand cropped at the wrist; no face visible. The exact handbag from the reference image, unchanged: same colour (galaxy black), same shape and proportions, same handles or straps, same zipper pulls and hardware, same stitching and finish. Do not redesign it. The handbag is closed and zipped; its inside is never shown. The only words in the image, each exactly once and spelled exactly as written: \"50% OFF\" / \"Hobo 2.0 handbag\" / \"Crossbody at the gate. Handbag at dinner.\". Set them as clean, legible type, big, sharp and easy to read on a small phone screen (the main line spans most of the picture's width), never over the handbag. No other text anywhere: no logos, no brand names, no labels or writing on the handbag, no watermark. The offer \"50% OFF\" is the boldest, largest wording in the picture, read in under a second, with perfectly drawn numerals and percent sign. The lines \"Hobo 2.0 handbag\" / \"Crossbody at the gate. Handbag at dinner.\" are the second voice of the ad: smaller than the offer but clearly readable on a phone, never tiny or faint; the picture shows the moment they tell. Only hands and forearms are in the frame: no head, no face. Every photographic part looks like a real photograph: true-to-life light and colour, real textures and materials, small natural imperfections, nothing glossy, plastic or computer-generated. Portrait 4:5 composition, the handbag large and clearly visible.",
+   "est_credits": 2.5
+  },
+  {
+   "id": "AV02",
+   "use": "clip",
+   "scene": "xmas_station_walk",
+   "kind": "worn",
+   "colour": "Beige",
+   "ref": "/tmp/run/hobo20-weekly-1208/site/hobo_2_0_colour_beige.jpg",
+   "aspect": "9:16",
+   "file": "ai/AV02.png",
+   "model": "gpt_image_2_5",
+   "params": {
+    "quality": "medium",
+    "resolution": "2k",
+    "aspect_ratio": "9:16"
+   },
+   "prompt": "Photorealistic candid lifestyle photograph, natural light, shot on a 35mm lens, shallow depth of field, true-to-life colours, fine film grain, no text, no logos, no watermark. The exact handbag from the reference image, unchanged: same colour (beige), same shape and proportions, same handles or straps, same zipper pulls and hardware, same stitching and finish. Do not redesign it. A woman seen from behind on a busy train station platform decorated for Christmas, the handbag on her shoulder, wrapped presents in her arms, warm station lights and a garland softly blurred. The picture contains no face at all: nobody is looking at the camera and no eyes, nose or mouth are visible; the top edge of the frame cuts the person off at shoulder height. Vertical 9:16 composition, the handbag clearly visible, large in the frame, with space around it.",
+   "est_credits": 2.5
+  },
+  {
+   "id": "AV08",
+   "use": "clip",
+   "scene": "xmas_market_walk",
+   "kind": "worn",
+   "colour": "Beige",
+   "ref": "/tmp/run/hobo20-weekly-1208/site/hobo_2_0_colour_beige.jpg",
+   "aspect": "9:16",
+   "file": "ai/AV08.png",
+   "model": "gpt_image_2_5",
+   "params": {
+    "quality": "medium",
+    "resolution": "2k",
+    "aspect_ratio": "9:16"
+   },
+   "prompt": "Photorealistic candid lifestyle photograph, natural light, shot on a 35mm lens, shallow depth of field, true-to-life colours, fine film grain, no text, no logos, no watermark. The exact handbag from the reference image, unchanged: same colour (beige), same shape and proportions, same handles or straps, same zipper pulls and hardware, same stitching and finish. Do not redesign it. A woman seen from behind walking slowly through an evening Christmas market, the handbag worn at her hip, warm string lights and wooden stalls softly blurred around her. The picture contains no face at all: nobody is looking at the camera and no eyes, nose or mouth are visible; the top edge of the frame cuts the person off at shoulder height. Vertical 9:16 composition, the handbag clearly visible, large in the frame, with space around it.",
+   "est_credits": 2.5
+  },
+  {
+   "id": "AV09",
+   "use": "clip",
+   "scene": "xmas_shop_street",
+   "kind": "worn",
+   "colour": "Galaxy Black",
+   "ref": "/tmp/run/hobo20-weekly-1208/site/hobo_2_0_colour_galaxy_black.jpg",
+   "aspect": "9:16",
+   "file": "ai/AV09.png",
+   "model": "gpt_image_2_5",
+   "params": {
+    "quality": "medium",
+    "resolution": "2k",
+    "aspect_ratio": "9:16"
+   },
+   "prompt": "Photorealistic candid lifestyle photograph, natural light, shot on a 35mm lens, shallow depth of field, true-to-life colours, fine film grain, no text, no logos, no watermark. The exact handbag from the reference image, unchanged: same colour (galaxy black), same shape and proportions, same handles or straps, same zipper pulls and hardware, same stitching and finish. Do not redesign it. A woman seen from behind on a festive high street in December, paper shopping bags in her hand, the handbag worn, shop windows with Christmas lights softly blurred. The picture contains no face at all: nobody is looking at the camera and no eyes, nose or mouth are visible; the top edge of the frame cuts the person off at shoulder height. Vertical 9:16 composition, the handbag clearly visible, large in the frame, with space around it.",
+   "est_credits": 2.5
+  },
+  {
+   "id": "AV10",
+   "use": "clip",
+   "scene": "xmas_tree_floor",
+   "kind": "object",
+   "colour": "Dark Sienna",
+   "ref": "/tmp/run/hobo20-weekly-1208/site/hobo_2_0_colour_dark_sienna.jpg",
+   "aspect": "9:16",
+   "file": "ai/AV10.png",
+   "model": "gpt_image_2_5",
+   "params": {
+    "quality": "medium",
+    "resolution": "2k",
+    "aspect_ratio": "9:16"
+   },
+   "prompt": "Photorealistic candid lifestyle photograph, natural light, shot on a 35mm lens, shallow depth of field, true-to-life colours, fine film grain, no text, no logos, no watermark. The exact handbag from the reference image, unchanged: same colour (dark sienna), same shape and proportions, same handles or straps, same zipper pulls and hardware, same stitching and finish. Do not redesign it. The handbag stands closed on a wooden floor under a decorated Christmas tree among a few wrapped presents, warm fairy lights glowing above, soft morning light. No people. Vertical 9:16 composition, the handbag clearly visible, large in the frame, with space around it.",
+   "est_credits": 2.5
+  },
+  {
+   "id": "AV11",
+   "use": "clip",
+   "scene": "xmas_station_walk",
+   "kind": "worn",
+   "colour": "Galaxy Black",
+   "ref": "/tmp/run/hobo20-weekly-1208/site/hobo_2_0_colour_galaxy_black.jpg",
+   "aspect": "9:16",
+   "file": "ai/AV11.png",
+   "model": "gpt_image_2_5",
+   "params": {
+    "quality": "medium",
+    "resolution": "2k",
+    "aspect_ratio": "9:16"
+   },
+   "prompt": "Photorealistic candid lifestyle photograph, natural light, shot on a 35mm lens, shallow depth of field, true-to-life colours, fine film grain, no text, no logos, no watermark. The exact handbag from the reference image, unchanged: same colour (galaxy black), same shape and proportions, same handles or straps, same zipper pulls and hardware, same stitching and finish. Do not redesign it. A woman seen from behind on a busy train station platform decorated for Christmas, the handbag on her shoulder, wrapped presents in her arms, warm station lights and a garland softly blurred. The picture contains no face at all: nobody is looking at the camera and no eyes, nose or mouth are visible; the top edge of the frame cuts the person off at shoulder height. Vertical 9:16 composition, the handbag clearly visible, large in the frame, with space around it.",
+   "est_credits": 2.5
+  },
+  {
+   "id": "AV12",
+   "use": "clip",
+   "scene": "restaurant_chair",
+   "kind": "object",
+   "colour": "Galaxy Black",
+   "ref": "/tmp/run/hobo20-weekly-1208/site/hobo_2_0_colour_galaxy_black.jpg",
+   "aspect": "9:16",
+   "file": "ai/AV12.png",
+   "model": "gpt_image_2_5",
+   "params": {
+    "quality": "medium",
+    "resolution": "2k",
+    "aspect_ratio": "9:16"
+   },
+   "prompt": "Photorealistic candid lifestyle photograph, natural light, shot on a 35mm lens, shallow depth of field, true-to-life colours, fine film grain, no text, no logos, no watermark. The exact handbag from the reference image, unchanged: same colour (galaxy black), same shape and proportions, same handles or straps, same zipper pulls and hardware, same stitching and finish. Do not redesign it. The handbag hanging from the back of a restaurant chair at a candlelit table with wine glasses, warm evening ambience. No people. Vertical 9:16 composition, the handbag clearly visible, large in the frame, with space around it.",
+   "est_credits": 2.5
+  },
+  {
+   "id": "AV13",
+   "use": "clip",
+   "scene": "xmas_party_table",
+   "kind": "object",
+   "colour": "Dark Sienna",
+   "ref": "/tmp/run/hobo20-weekly-1208/site/hobo_2_0_colour_dark_sienna.jpg",
+   "aspect": "9:16",
+   "file": "ai/AV13.png",
+   "model": "gpt_image_2_5",
+   "params": {
+    "quality": "medium",
+    "resolution": "2k",
+    "aspect_ratio": "9:16"
+   },
+   "prompt": "Photorealistic candid lifestyle photograph, natural light, shot on a 35mm lens, shallow depth of field, true-to-life colours, fine film grain, no text, no logos, no watermark. The exact handbag from the reference image, unchanged: same colour (dark sienna), same shape and proportions, same handles or straps, same zipper pulls and hardware, same stitching and finish. Do not redesign it. The handbag rests closed on a chair beside a table set for a Christmas dinner party, candles, crackers and glasses of water softly blurred, warm evening light. No people. Vertical 9:16 composition, the handbag clearly visible, large in the frame, with space around it.",
+   "est_credits": 2.5
+  },
+  {
+   "id": "AV14",
+   "use": "clip",
+   "scene": "train_seat",
+   "kind": "object",
+   "colour": "Beige",
+   "ref": "/tmp/run/hobo20-weekly-1208/site/hobo_2_0_colour_beige.jpg",
+   "aspect": "9:16",
+   "file": "ai/AV14.png",
+   "model": "gpt_image_2_6",
+   "params": {
+    "quality": "high",
+    "resolution": "2k",
+    "aspect_ratio": "9:16"
+   },
+   "prompt": "Photorealistic candid lifestyle photograph, natural light, shot on a 35mm lens, shallow depth of field, true-to-life colours, fine film grain, no text, no logos, no watermark. The exact handbag from the reference image, unchanged: same colour (beige), same shape and proportions, same handles or straps, same zipper pulls and hardware, same stitching and finish. Do not redesign it. The handbag on a train seat beside the window, countryside passing blurred outside, soft daylight. No people. Vertical 9:16 composition, the handbag clearly visible, large in the frame, with space around it.",
+   "est_credits": 2
+  }
+ ],
+ "clips": [
+  {
+   "id": "AC02",
+   "scene": "xmas_station_walk",
+   "kind": "worn",
+   "tags": [
+    "christmas",
+    "station",
+    "train",
+    "platform",
+    "crowd",
+    "travel",
+    "walking",
+    "worn",
+    "shoulder",
+    "presents"
+   ],
+   "start": "AV02",
+   "file": "ai/clips/AC02.mp4",
+   "model": "minimax_hailuo",
+   "params": {
+    "variant": "minimax-2.3",
+    "duration": 6,
+    "resolution": "768",
+    "aspect_ratio": "9:16"
+   },
+   "trim": 3.2,
+   "prompt": "Candid footage, steady camera follows the woman as she walks away from the camera, the handbag sways gently on her shoulder, background softly blurred. The handbag stays exactly the same shape, colour and details, no morphing. The frame stays cut at shoulder height: no face visible.",
+   "est_credits": 6.0
+  },
+  {
+   "id": "AC08",
+   "scene": "xmas_market_walk",
+   "kind": "worn",
+   "tags": [
+    "christmas",
+    "market",
+    "stalls",
+    "walking",
+    "worn",
+    "crossbody",
+    "street",
+    "evening",
+    "shopping",
+    "outdoor"
+   ],
+   "start": "AV08",
+   "file": "ai/clips/AC08.mp4",
+   "model": "minimax_hailuo",
+   "params": {
+    "variant": "minimax-2.3",
+    "duration": 6,
+    "resolution": "768",
+    "aspect_ratio": "9:16"
+   },
+   "trim": 3.2,
+   "prompt": "Candid footage, steady camera follows the woman as she walks away from the camera, the handbag sways gently on her shoulder, background softly blurred. The handbag stays exactly the same shape, colour and details, no morphing. The frame stays cut at shoulder height: no face visible.",
+   "est_credits": 6.0
+  },
+  {
+   "id": "AC09",
+   "scene": "xmas_shop_street",
+   "kind": "worn",
+   "tags": [
+    "christmas",
+    "shopping",
+    "street",
+    "shops",
+    "high street",
+    "walking",
+    "worn",
+    "bags",
+    "crowd",
+    "till",
+    "outdoor"
+   ],
+   "start": "AV09",
+   "file": "ai/clips/AC09.mp4",
+   "model": "minimax_hailuo",
+   "params": {
+    "variant": "minimax-2.3",
+    "duration": 6,
+    "resolution": "768",
+    "aspect_ratio": "9:16"
+   },
+   "trim": 3.2,
+   "prompt": "Candid footage, steady camera follows the woman as she walks away from the camera, the handbag sways gently on her shoulder, background softly blurred. The handbag stays exactly the same shape, colour and details, no morphing. The frame stays cut at shoulder height: no face visible.",
+   "est_credits": 6.0
+  },
+  {
+   "id": "AC10",
+   "scene": "xmas_tree_floor",
+   "kind": "object",
+   "tags": [
+    "christmas",
+    "tree",
+    "gift",
+    "presents",
+    "home",
+    "placed",
+    "under the tree",
+    "morning"
+   ],
+   "start": "AV10",
+   "file": "ai/clips/AC10.mp4",
+   "model": "kling3_0",
+   "params": {
+    "mode": "std",
+    "sound": "off",
+    "duration": 3,
+    "aspect_ratio": "9:16"
+   },
+   "trim": 3.0,
+   "prompt": "Subtle realistic handheld camera, slow gentle push-in toward the handbag, soft natural light shifts a little, small ambient movement in the background. The handbag stays exactly the same shape, colour and details, no morphing. No people.",
+   "est_credits": 4.5
+  },
+  {
+   "id": "AC11",
+   "scene": "xmas_station_walk",
+   "kind": "worn",
+   "tags": [
+    "christmas",
+    "station",
+    "train",
+    "platform",
+    "crowd",
+    "travel",
+    "walking",
+    "worn",
+    "shoulder",
+    "presents"
+   ],
+   "start": "AV11",
+   "file": "ai/clips/AC11.mp4",
+   "model": "minimax_hailuo",
+   "params": {
+    "variant": "minimax-2.3",
+    "duration": 6,
+    "resolution": "768",
+    "aspect_ratio": "9:16"
+   },
+   "trim": 3.2,
+   "prompt": "Candid footage, steady camera follows the woman as she walks away from the camera, the handbag sways gently on her shoulder, background softly blurred. The handbag stays exactly the same shape, colour and details, no morphing. The frame stays cut at shoulder height: no face visible.",
+   "est_credits": 6.0
+  },
+  {
+   "id": "AC12",
+   "scene": "restaurant_chair",
+   "kind": "object",
+   "tags": [
+    "dinner",
+    "restaurant",
+    "night",
+    "evening",
+    "date",
+    "table",
+    "out"
+   ],
+   "start": "AV12",
+   "file": "ai/clips/AC12.mp4",
+   "model": "kling3_0",
+   "params": {
+    "mode": "std",
+    "sound": "off",
+    "duration": 3,
+    "aspect_ratio": "9:16"
+   },
+   "trim": 3.0,
+   "prompt": "Subtle realistic handheld camera, slow gentle push-in toward the handbag, soft natural light shifts a little, small ambient movement in the background. The handbag stays exactly the same shape, colour and details, no morphing. No people.",
+   "est_credits": 4.5
+  },
+  {
+   "id": "AC13",
+   "scene": "xmas_party_table",
+   "kind": "object",
+   "tags": [
+    "christmas",
+    "party",
+    "dinner",
+    "evening",
+    "table",
+    "handbag",
+    "placed",
+    "office party"
+   ],
+   "start": "AV13",
+   "file": "ai/clips/AC13.mp4",
+   "model": "kling3_0",
+   "params": {
+    "mode": "std",
+    "sound": "off",
+    "duration": 3,
+    "aspect_ratio": "9:16"
+   },
+   "trim": 3.0,
+   "prompt": "Subtle realistic handheld camera, slow gentle push-in toward the handbag, soft natural light shifts a little, small ambient movement in the background. The handbag stays exactly the same shape, colour and details, no morphing. No people.",
+   "est_credits": 4.5
+  },
+  {
+   "id": "AC14",
+   "scene": "train_seat",
+   "kind": "object",
+   "tags": [
+    "train",
+    "commute",
+    "travel",
+    "window",
+    "trip",
+    "ride"
+   ],
+   "start": "AV14",
+   "file": "ai/clips/AC14.mp4",
+   "model": "kling3_0",
+   "params": {
+    "mode": "std",
+    "sound": "off",
+    "duration": 3,
+    "aspect_ratio": "9:16"
+   },
+   "trim": 3.0,
+   "prompt": "Subtle realistic handheld camera, slow gentle push-in toward the handbag, soft natural light shifts a little, small ambient movement in the background. The handbag stays exactly the same shape, colour and details, no morphing. No people.",
+   "est_credits": 4.5
+  }
+ ],
+ "est_credits": 71.0,
+ "notes": [
+  "2026-12-08 orchestrator: AV09/AC09 xmas_shop_street, AV10/AC10 xmas_tree_floor, AV11/AC11 xmas_station_walk added from the scene library (library prompts) for lines the footage cannot show (edit-director clip requests 1-3; PLAYBOOK 4r)",
+  "2026-12-08 orchestrator: AV12/AC12 restaurant_chair (library) for P02 c4 \"At the restaurant\" shot mismatch",
+  "2026-12-08 orchestrator: AV13/AC13 xmas_party_table (library) for P02 H4 hook \"Packed restaurant\" shot mismatch",
+  "2026-12-08 orchestrator: AV14/AC14 train_seat (library, object scene) for P03 c6 \"through the gate / on the platform\" after AC11 walking takes kept turning the head"
+ ],
+ "grade_refs": [],
+ "budget": {
+  "cap": 1000.0,
+  "tts_est": 13.5,
+  "reserve": 8.0
+ },
+ "steps": [
+  "1. Upload each distinct `ref` once (media_upload, curl PUT, media_confirm); generate every still with generate_image_batch (model/params/prompt as listed, medias [{value: media_id, role: image_references}], max 12 per call); jobs_wait; download each result to $OUT/<file>.",
+  "2. python3 pipeline/ai_gen.py gate --out $OUT ; LOOK at $OUT/qa/ai_stills.jpg (reference | still): reject any still where the bag's shape, colour, handles or hardware differ from the reference, or that looks AI: python3 pipeline/ai_gen.py reject --out $OUT AS03 ...",
+  "3. For every clip whose start still passed: generate_video_batch (start_image = that still's job id, model/params/prompt as listed); jobs_wait; download to $OUT/<file>. Clips of a rejected still are skipped. If a submission comes back with a preset recommendation instead of a job, send it again with `declined_preset_id` = that preset's id (the project never uses presets).",
+  "3b. Motion stills (AM.. clips, `use: motion`): generate_video_batch with medias [{value: <the still's job id>, role: start_image}, {value: <the same job id>, role: end_image}] (the same still first and last, so the loop has no seam), model/params/prompt as listed.",
+  "4. python3 pipeline/ai_gen.py clips --out $OUT ; LOOK at $OUT/qa/ai_clips.jpg; reject morphing / odd-hand clips with `reject` (a motion still where the bag changes shape, opens, or anything morphs: `reject AM02`). Then render as usual (it applies the result; a motion still whose clip failed ships as the still static alone).",
+  "Report: credits before -> after (balance), how many AI assets passed. Never ship a still or clip you would not believe is real."
+ ]
+}

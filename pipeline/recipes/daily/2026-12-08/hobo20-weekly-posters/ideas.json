@@ -1,0 +1,640 @@
+{
+ "product": "Hobo 2.0",
+ "theme": "christmas",
+ "date": "2026-12-08",
+ "no_presenter": "owner: no presenter in this weekly batch (presenter paused, takes look fake)",
+ "research": [
+  "Weekly brief 30 Nov - 6 Dec 2026 (0.9 days): no Hobo 2.0 winner; Hobo 2.0 ads 170(5) and C120(EBF)_V04 paused (CTR 8.7% / 11.3%, 0 purchases) and the bare '50% off' static C166 paused (CTR 1.5%): the hook gets the click, the body must give the reason. So each project builds on the closest Hobo winner: 198-H5 (2.82, 123 purchases), 147-H1 (2.62, CTR 10.7%), 198-H1 (2.80)",
+  "Transcripts raw198_H5, raw147_H1, raw172_H4 (the Hobo 2.0's own winner, 2.95), raw158_H2, c9_V2, raw94_H4, raw123_H4: warning / overheard / doubt hooks; each feature ends an annoyance with its consequence; 172-H4's 'stopped clutching my purse in crowds' and 'looks nothing like an anti-theft bag'",
+  "docs/research/2026-12-converting-stories.md: narrator-told character stories about a named woman (P01 Carol, P02 Grace and her mom); Susan's claims not used",
+  "PLAYBOOK 4u (simple, one bag), 4r (footage first: AI scene clips for the crowd, the market, the airport, the gift), 4s (no dates, US English, designed statics only)",
+  "Formats: every library format and ~90 invented ones have run on Libra: the 12 statics are 12 new format ids in 3 image ideas x 4 variations (gift / moment / problem_fix, 4 each)",
+  "Statics (owner 2026-12-08, PLAYBOOK 4v): 2D posters of the real packshot from fresh Pinterest refs (refs/sheet_0..4: giant type behind the bag, M[bag]M, handwritten callouts, taped polaroid + sticky note, street poster, split page with ticks, giant %), the cold-read-cleared story lines kept"
+ ],
+ "projects": [
+  {
+   "id": "P01",
+   "slug": "carolscrowd",
+   "title": "Carol keeps one hand on her bag",
+   "structure": "old_habit",
+   "structure_name": "The old habit",
+   "shape": "A named woman's small habit anyone has seen (her hand pressed on her bag in crowds), why she has it, the gift that ends it, the proof on the hands, the moment she notices the habit is gone, the deal.",
+   "big_idea": "Carol always holds her handbag shut in holiday crowds; this bag's zippers lock, so she can finally let go.",
+   "why_new": "Improves ACH-SVIT-198-H5 (this week's biggest Hobo spender, $4,074 at ROAS 2.82, 123 purchases): keeps its proven crowd promise (cold open SAFE IN ANY CROWD) and adds the Hobo 2.0 winner 172-H4's payoff ('I stopped clutching my purse in crowds'), but tells it as a narrator's character story about one habit everybody has seen, with the Hobo 2.0's own proof (the zipper pulls lock together, on real footage) instead of the unconfirmed maker story. No earlier Hobo 2.0 batch told a character story or built a video on a habit.",
+   "hooks": [
+    {
+     "text": "Still holding your handbag shut in every holiday crowd?",
+     "type": "question",
+     "label": "STILL HOLDING IT?",
+     "show": [
+      "side_zip",
+      "worn"
+     ]
+    },
+    {
+     "text": "Watch the two zipper pulls on this handbag clip together.",
+     "type": "promise",
+     "label": "WATCH THE ZIPPER",
+     "show": [
+      "zip_hand",
+      "lock"
+     ]
+    },
+    {
+     "text": "Packed holiday crowd, and one hand never leaves her handbag.",
+     "type": "problem",
+     "label": "HAND ON IT",
+     "show": [
+      "worn",
+      "walking"
+     ]
+    },
+    {
+     "text": "The mistake in a crowd: a handbag with a plain zip.",
+     "type": "problem",
+     "label": "PLAIN ZIP",
+     "show": [
+      "zip",
+      "worn"
+     ]
+    }
+   ],
+   "chapters": [
+    {
+     "kind": "point",
+     "beat": "habit",
+     "text": "Carol walks through every holiday crowd with one hand flat on her handbag, from one end of the block to the other.",
+     "tag": null,
+     "number": null,
+     "show": [
+      "worn",
+      "walking",
+      "outdoor"
+     ]
+    },
+    {
+     "kind": "point",
+     "beat": "why",
+     "text": "Her old bag has a plain zip. In a crowd, anyone squeezing past could pull it open, and she'd never feel it. So her hand stays right there.",
+     "tag": null,
+     "number": null,
+     "show": [
+      "zip",
+      "worn"
+     ]
+    },
+    {
+     "kind": "point",
+     "beat": "gift",
+     "text": "This Christmas, her daughter gives her a new handbag, the Hobo 2.0. It looks like a nice everyday bag. The difference is the zipper.",
+     "tag": null,
+     "number": null,
+     "show": [
+      "handheld",
+      "leather"
+     ]
+    },
+    {
+     "kind": "proof",
+     "beat": "proof",
+     "text": "She zips it shut, and the two zipper pulls clip together. That locks the zipper, so nobody squeezing past can unzip it in a crowd.",
+     "tag": "LOCKABLE ZIPPERS",
+     "number": null,
+     "show": [
+      "lock",
+      "zip_hand",
+      "zip"
+     ],
+     "highlight": [
+      "clip together"
+     ],
+     "proof_shot": true
+    },
+    {
+     "kind": "point",
+     "beat": "second",
+     "text": "Then she wears it on the wide crossbody strap, and that strap is cut-resistant, so it's much harder for anyone to cut it and grab the bag.",
+     "tag": "CUT-RESISTANT STRAP",
+     "number": null,
+     "show": [
+      "strap",
+      "worn"
+     ],
+     "highlight": [
+      "cut-resistant"
+     ]
+    },
+    {
+     "kind": "point",
+     "beat": "payoff",
+     "text": "On the next busy street, she's halfway down the block before she notices. Both of her hands are free. One of them is holding a hot cocoa.",
+     "tag": null,
+     "number": null,
+     "show": [
+      "worn",
+      "walking",
+      "outdoor"
+     ],
+     "highlight": [
+      "hands are free"
+     ]
+    },
+    {
+     "kind": "offer",
+     "beat": "offer",
+     "text": "If someone you love walks through crowds like Carol, give her the Hobo 2.0. It's fifty percent off right now, plus a free pouch wallet for her cards, and free shipping. Tap the link below.",
+     "tag": null,
+     "number": null,
+     "show": [
+      "handheld",
+      "pouch"
+     ],
+     "highlight": [
+      "fifty percent"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "P02",
+   "slug": "momslunch",
+   "title": "Grace's mom stops checking her bag",
+   "structure": "gift_reveal",
+   "big_idea": "Grace's mom keeps turning around to check her handbag at restaurants; this bag has a strap that clips around her chair, so she can stop.",
+   "why_new": "Improves ACH-MAX-147-H1 ($1,676, ROAS 2.62, CTR 10.73%): keeps its family line and the daughter's point of view on Mom, but the reason to buy is a habit she has seen at restaurants, answered by the table strap on real footage (the strap clipped round a chair and a table leg). First Hobo 2.0 video led by the table strap since B015, and the first told as a family character story; one bag throughout.",
+   "hooks": [
+    {
+     "text": "Does your mom keep turning around to check her bag at lunch?",
+     "type": "question",
+     "label": "EYES ON IT",
+     "show": [
+      "side_zip",
+      "cafe"
+     ]
+    },
+    {
+     "text": "Watch this strap clip a handbag to a restaurant chair.",
+     "type": "promise",
+     "label": "WATCH THIS STRAP",
+     "show": [
+      "tie",
+      "placed"
+     ]
+    },
+    {
+     "text": "Before you wrap another scarf for Mom, look at this handbag.",
+     "type": "warning",
+     "label": "BEFORE YOU WRAP",
+     "show": [
+      "handheld",
+      "tie"
+     ]
+    },
+    {
+     "text": "Packed restaurant, and Mom keeps turning around to check her handbag.",
+     "type": "problem",
+     "label": "CHECKING AGAIN",
+     "show": [
+      "worn",
+      "cafe"
+     ]
+    }
+   ],
+   "chapters": [
+    {
+     "kind": "point",
+     "beat": "who",
+     "text": "Grace's mom has a habit at restaurants. She hangs her handbag on the back of her chair, then turns around to check on it. Again and again, the whole meal.",
+     "tag": null,
+     "number": null,
+     "show": [
+      "cafe",
+      "placed",
+      "worn"
+     ]
+    },
+    {
+     "kind": "point",
+     "beat": "who",
+     "text": "Every Christmas, she tells Grace not to buy her anything. This year, Grace doesn't listen, because she knows exactly what her mom needs.",
+     "tag": null,
+     "number": null,
+     "show": [
+      "handheld",
+      "home"
+     ]
+    },
+    {
+     "kind": "point",
+     "beat": "reveal",
+     "text": "She gives her mom the Hobo 2.0. It's a handbag with a little strap that loops around her chair and clips on.",
+     "tag": null,
+     "number": null,
+     "show": [
+      "handheld",
+      "tie"
+     ]
+    },
+    {
+     "kind": "proof",
+     "beat": "reason",
+     "text": "At the restaurant, her mom loops that little strap around her chair and clips it, and the bag stays right where she left it.",
+     "tag": "TABLE SECURITY STRAP",
+     "number": null,
+     "show": [
+      "tie",
+      "placed",
+      "cafe"
+     ],
+     "highlight": [
+      "around her chair"
+     ],
+     "proof_shot": true
+    },
+    {
+     "kind": "point",
+     "beat": "second_reason",
+     "text": "Now she doesn't turn around once. She just eats her lunch and talks with Grace, and the bag stays put.",
+     "tag": null,
+     "number": null,
+     "show": [
+      "cafe",
+      "tie",
+      "worn"
+     ]
+    },
+    {
+     "kind": "point",
+     "beat": "second_reason",
+     "text": "Then on the crowded sidewalk back to the car, she zips it up and the two zipper pulls clip together, so nobody squeezing past can unzip it.",
+     "tag": "LOCKABLE ZIPPERS",
+     "number": null,
+     "show": [
+      "lock",
+      "zip_hand",
+      "worn"
+     ],
+     "highlight": [
+      "clip together"
+     ]
+    },
+    {
+     "kind": "offer",
+     "beat": "offer",
+     "text": "If your mom tells you not to buy her anything, get her the Hobo 2.0 anyway. It's fifty percent off right now, plus a free pouch wallet for her cards, and free shipping. Tap the link below.",
+     "tag": null,
+     "number": null,
+     "show": [
+      "handheld",
+      "pouch"
+     ],
+     "highlight": [
+      "fifty percent"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "P03",
+   "slug": "trainhome",
+   "title": "Megan's train home",
+   "structure": "trip_home",
+   "structure_name": "The trip home",
+   "shape": "One named woman's trip home for the holidays told in order: the packed station and what she carries, the small thing that goes wrong with her old bag, the gift that fixes it, the fix in her hands at the gate, the calm end on the platform, the deal.",
+   "big_idea": "Megan always digs for her train ticket in a packed station; her new handbag keeps it in a hidden zip pocket on the back, so the rest of the bag stays zipped.",
+   "why_new": "Improves ACH-SVIT-198-H1 (keep, ROAS 2.80) and 198-H5's proven promise 'a hidden pocket in the back ... so your cash and cards are safe in any crowd', told as one plain moment (a crowded train station on the way home for the holidays) instead of the unconfirmed maker story. No earlier Hobo 2.0 batch led with the hidden pockets in a character story.",
+   "hooks": [
+    {
+     "text": "Digging for your train ticket in your handbag, line behind you?",
+     "type": "question",
+     "label": "DIGGING AGAIN?",
+     "show": [
+      "packing",
+      "worn"
+     ]
+    },
+    {
+     "text": "Packed station at Christmas, and the ticket is lost in the handbag.",
+     "type": "problem",
+     "label": "PACKED STATION",
+     "show": [
+      "walking",
+      "worn"
+     ]
+    },
+    {
+     "text": "Before your train home, see the zip pocket on this handbag's back.",
+     "type": "warning",
+     "label": "THE BACK POCKET",
+     "show": [
+      "pocket",
+      "handheld"
+     ]
+    },
+    {
+     "text": "How to grab your ticket at a packed gate, bag still zipped.",
+     "type": "promise",
+     "label": "TICKET OUT FAST",
+     "show": [
+      "zip_hand",
+      "pocket"
+     ]
+    }
+   ],
+   "chapters": [
+    {
+     "kind": "point",
+     "beat": "setup",
+     "text": "Megan takes the train home to her parents every Christmas. The station is packed, she has a suitcase in one hand, and her ticket, phone and cards are all in her handbag.",
+     "tag": null,
+     "number": null,
+     "show": [
+      "worn",
+      "walking",
+      "outdoor"
+     ]
+    },
+    {
+     "kind": "point",
+     "beat": "problem",
+     "text": "Her old bag is one big open space. So at the gate she always ends up digging for her ticket, with the bag hanging open in the crowd.",
+     "tag": null,
+     "number": null,
+     "show": [
+      "packing",
+      "worn"
+     ]
+    },
+    {
+     "kind": "point",
+     "beat": "gift",
+     "text": "This year, her sister gives her a new handbag, the Hobo 2.0. Megan finds a zip pocket on the back, right where the bag sits against her.",
+     "tag": null,
+     "number": null,
+     "show": [
+      "handheld",
+      "pocket"
+     ]
+    },
+    {
+     "kind": "proof",
+     "beat": "fix",
+     "text": "So her ticket and cards go in there, and she zips it. At the gate, she reaches for the back pocket, takes the ticket out, and the rest of the bag stays zipped.",
+     "tag": "HIDDEN POCKETS",
+     "number": null,
+     "show": [
+      "pocket",
+      "zip_hand",
+      "packing"
+     ],
+     "highlight": [
+      "zip pocket"
+     ],
+     "proof_shot": true
+    },
+    {
+     "kind": "point",
+     "beat": "fix",
+     "text": "The bag came with two straps, so she wears it on the wide crossbody strap, and her free hand stays on the suitcase.",
+     "tag": null,
+     "number": null,
+     "show": [
+      "strap",
+      "worn"
+     ],
+     "highlight": [
+      "two straps"
+     ]
+    },
+    {
+     "kind": "point",
+     "beat": "payoff",
+     "text": "A minute later she's through the gate and on the platform, before her mom even calls to ask where she is.",
+     "tag": null,
+     "number": null,
+     "show": [
+      "worn",
+      "walking",
+      "strap"
+     ]
+    },
+    {
+     "kind": "offer",
+     "beat": "offer",
+     "text": "If someone you love takes a crowded train home for the holidays, the Hobo 2.0 is fifty percent off right now, plus a free pouch wallet for her cards, and free shipping. Tap the link below.",
+     "tag": null,
+     "number": null,
+     "show": [
+      "handheld",
+      "pouch"
+     ],
+     "highlight": [
+      "fifty percent"
+     ]
+    }
+   ]
+  }
+ ],
+ "statics": [
+  {
+   "id": "S01",
+   "project": "P02",
+   "layout": "poster",
+   "look": "letter",
+   "colour": "Beige",
+   "palette": "cream",
+   "idea": "Image idea A (For Mom: the Hobo 2.0), variation 1: M[bag]M, the bag stands in for the O of MOM; the line gives Mom's reason: she stops turning around to check it at lunch.",
+   "headline": "She stops checking her bag.",
+   "story": "gift",
+   "sub": "At lunch, the Hobo 2.0 clips to her chair.",
+   "feature": "TABLE SECURITY STRAP",
+   "word": "MOM"
+  },
+  {
+   "id": "S02",
+   "project": "P02",
+   "layout": "poster",
+   "look": "split",
+   "colour": "Black",
+   "palette": "cranberry",
+   "idea": "Variation 2: what Mom gets, said plainly: the name vertical in the dark strip, three ticks, the % big.",
+   "headline": "Handbag + free pouch wallet",
+   "story": "value",
+   "ticks": [
+    "Free pouch wallet",
+    "Free shipping",
+    "Two straps included"
+   ]
+  },
+  {
+   "id": "S03",
+   "project": "P02",
+   "layout": "ad",
+   "format": "flatlay_notes",
+   "idea": "Image idea A (For Mom), variation 3, from the bake-off flat lay / pin 025: the gift laid out from above with both straps, handwritten labels on them.",
+   "words": [
+    "For Mom: handbag or crossbody.",
+    "handbag strap",
+    "crossbody strap",
+    "50% OFF"
+   ],
+   "headline": "For Mom: handbag or crossbody.",
+   "story": "gift",
+   "scene": {
+    "colour": "Dark Sienna",
+    "prompt": "Top-down flat lay on warm cream linen in soft daylight: the closed dark brown bag in the center with its slim handbag strap attached, the wide crossbody strap laid out in a loose curve beside it, the small matching pouch wallet, a small wrapped gift with a red ribbon in one corner, nothing else, no person, no hands."
+   }
+  },
+  {
+   "id": "S04",
+   "project": "P02",
+   "layout": "ad",
+   "format": "bigword_editorial",
+   "idea": "Variation 4, from the bake-off HERS ad: the bag on a stone plinth in window light, HERS set giant behind it, the gift line under it.",
+   "words": [
+    "LIBRA CASES",
+    "HERS",
+    "The bag she'd never buy herself.",
+    "50% OFF"
+   ],
+   "headline": "The bag she'd never buy herself.",
+   "story": "gift",
+   "scene": {
+    "colour": "Black",
+    "prompt": "The closed black bag standing on a pale stone plinth against a warm plaster wall, hard window sunlight casting soft shadow stripes across the wall and the bag, the small matching pouch wallet leaning at its side, a calm empty top for the big word, no person, no hands."
+   }
+  },
+  {
+   "id": "S05",
+   "project": "P01",
+   "layout": "poster",
+   "look": "bigword",
+   "colour": "Black",
+   "palette": "snow",
+   "idea": "Image idea B (holiday crowds), variation 1: CROWD set giant behind the bag; the strap you wear across you in a packed street.",
+   "headline": "Packed street. Its crossbody strap is cut-resistant.",
+   "story": "moment",
+   "sub": "The Hobo 2.0 handbag",
+   "feature": "CUT-RESISTANT STRAP",
+   "word": "CROWD"
+  },
+  {
+   "id": "S06",
+   "project": "P01",
+   "layout": "poster",
+   "look": "bigpct",
+   "colour": "Beige",
+   "palette": "red",
+   "idea": "Variation 2: 50% in giant numerals, the bag over it, hands full in the holiday crowd and the zippers that clip shut.",
+   "headline": "Hands full? Zippers clip shut. Nobody opens it.",
+   "story": "moment",
+   "sub": "The Hobo 2.0 handbag",
+   "feature": "LOCKABLE ZIPPERS"
+  },
+  {
+   "id": "S07",
+   "project": "P01",
+   "layout": "ad",
+   "format": "street_poster",
+   "idea": "Image idea B (holiday crowds), variation 3, from pins 029 / 040 'Have you seen this bag?': a printed poster on a city wall, the bag large, the crowd-proof line.",
+   "words": [
+    "CROWD-READY HANDBAG",
+    "ZIPPERS THAT LOCK",
+    "50% OFF"
+   ],
+   "headline": "Crowd-ready handbag. Zippers that lock.",
+   "story": "proof",
+   "scene": {
+    "colour": "Black",
+    "prompt": "A large printed paper poster pasted on a weathered city wall beside a shop with a small evergreen wreath, daylight, pavement at the bottom; the poster shows the closed black bag large on a solid cream background, nobody on the street, no people, no hands."
+   },
+   "feature": "LOCKABLE ZIPPERS"
+  },
+  {
+   "id": "S08",
+   "project": "P01",
+   "layout": "ad",
+   "format": "giant_numerals",
+   "idea": "Variation 4, from pin 031 / 039 giant %: 50% / OFF enormous on cranberry, the bag in front, the two-straps line.",
+   "words": [
+    "50%",
+    "OFF",
+    "Two straps. Wear it crossbody, hands free."
+   ],
+   "headline": "Two straps. Wear it crossbody, hands free.",
+   "story": "ways",
+   "scene": {
+    "colour": "Black",
+    "prompt": "A seamless deep cranberry studio backdrop, the closed black bag standing in front with its wide crossbody strap draped in a loose curve beside it, crisp studio light, a soft shadow on the backdrop, no props, no person, no hands."
+   },
+   "feature": "TWO STRAPS"
+  },
+  {
+   "id": "S09",
+   "project": "P03",
+   "layout": "poster",
+   "look": "poster",
+   "colour": "Black",
+   "palette": "cocoa",
+   "idea": "Image idea C (the trip home), variation 1: a street poster asking about the bag on the floor at dinner, the answer: its strap clips around your chair.",
+   "headline": "Bag on the floor at dinner?",
+   "story": "problem_fix",
+   "sub": "The Hobo 2.0 handbag's strap clips around your chair.",
+   "feature": "TABLE SECURITY STRAP"
+  },
+  {
+   "id": "S10",
+   "project": "P03",
+   "layout": "poster",
+   "look": "paper",
+   "colour": "Beige",
+   "palette": "snow",
+   "idea": "Variation 2: the trip home: the bag in a taped polaroid, the train-ticket line on a sticky note.",
+   "headline": "Train ticket in the back zip pocket.",
+   "story": "problem_fix",
+   "sub": "The Hobo 2.0 handbag",
+   "feature": "HIDDEN POCKETS"
+  },
+  {
+   "id": "S11",
+   "project": "P03",
+   "layout": "ad",
+   "format": "bench_ticket",
+   "idea": "Image idea C (the trip home), variation 3, from pins 032 / 042 editorial still life: the bag on a wooden station bench, a paper train ticket tucked in the zip pocket on its back, nothing else on the bench.",
+   "words": [
+    "Ticket rides in the back pocket.",
+    "50% OFF"
+   ],
+   "headline": "Ticket rides in the back pocket.",
+   "story": "problem_fix",
+   "scene": {
+    "colour": "Beige",
+    "prompt": "The closed beige bag on a dark wooden bench, turned to show the zip pocket on its back, with a paper train ticket tucked half into it, warm hard light from the side, a muted two-tone wall behind, the top corner calm and empty, no person, no hands."
+   },
+   "feature": "HIDDEN POCKETS",
+   "format_name": "Station bench still life",
+   "people": "none",
+   "art": "A real editorial still-life photograph: the bag alone on a dark wooden train-station bench, turned to show one real detail (the zip pocket on its back with a paper ticket tucked in), one warm hard side light with crisp shadows, a muted two-tone wall, composed like a catalogue page, a short serif line and a small offer label in the calm top corner; no person, no hands."
+  },
+  {
+   "id": "S12",
+   "project": "P03",
+   "layout": "ad",
+   "format": "sale_bigword",
+   "idea": "Variation 4, from the bake-off SALE poster: BOTH set giant in cream on pine (one bag, both ways to carry), the bag in front with its crossbody strap, the two-ways line.",
+   "words": [
+    "LIBRA CASES",
+    "BOTH",
+    "50% OFF",
+    "Crossbody on the train. Handbag at dinner."
+   ],
+   "headline": "Crossbody on the train. Handbag at dinner.",
+   "story": "ways",
+   "scene": {
+    "colour": "Black",
+    "prompt": "A flat solid deep pine green background, the closed black bag standing in front lit like a clean studio packshot with a soft floor shadow, its wide crossbody strap draped beside it, no props, no person, no hands."
+   },
+   "feature": "TWO STRAPS"
+  }
+ ]
+}

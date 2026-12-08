@@ -1,0 +1,701 @@
+{
+ "product": "Hobo 2.0",
+ "theme": "christmas",
+ "date": "2026-12-08",
+ "no_presenter": "owner: no presenter in this weekly batch (presenter paused, takes look fake)",
+ "research": [
+  "Weekly brief 30 Nov - 6 Dec 2026 (0.9 days): no Hobo 2.0 winner; Hobo 2.0 ads 170(5) and C120(EBF)_V04 paused (CTR 8.7% / 11.3%, 0 purchases) and the bare '50% off' static C166 paused (CTR 1.5%): the hook gets the click, the body must give the reason. So each project builds on the closest Hobo winner: 198-H5 (2.82, 123 purchases), 147-H1 (2.62, CTR 10.7%), 198-H1 (2.80)",
+  "Transcripts raw198_H5, raw147_H1, raw172_H4 (the Hobo 2.0's own winner, 2.95), raw158_H2, c9_V2, raw94_H4, raw123_H4: warning / overheard / doubt hooks; each feature ends an annoyance with its consequence; 172-H4's 'stopped clutching my purse in crowds' and 'looks nothing like an anti-theft bag'",
+  "docs/research/2026-12-converting-stories.md: narrator-told character stories about a named woman (P01 Carol, P02 Grace and her mom); Susan's claims not used",
+  "PLAYBOOK 4u (simple, one bag), 4r (footage first: AI scene clips for the crowd, the market, the airport, the gift), 4s (no dates, US English, designed statics only)",
+  "Formats: every library format and ~90 invented ones have run on Libra: the 12 statics are 12 new format ids in 3 image ideas x 4 variations (gift / moment / problem_fix, 4 each)"
+ ],
+ "projects": [
+  {
+   "id": "P01",
+   "slug": "carolscrowd",
+   "title": "Carol keeps one hand on her bag",
+   "structure": "old_habit",
+   "structure_name": "The old habit",
+   "shape": "A named woman's small habit anyone has seen (her hand pressed on her bag in crowds), why she has it, the gift that ends it, the proof on the hands, the moment she notices the habit is gone, the deal.",
+   "big_idea": "Carol always holds her handbag shut in holiday crowds; this bag's zippers lock, so she can finally let go.",
+   "why_new": "Improves ACH-SVIT-198-H5 (this week's biggest Hobo spender, $4,074 at ROAS 2.82, 123 purchases): keeps its proven crowd promise (cold open SAFE IN ANY CROWD) and adds the Hobo 2.0 winner 172-H4's payoff ('I stopped clutching my purse in crowds'), but tells it as a narrator's character story about one habit everybody has seen, with the Hobo 2.0's own proof (the zipper pulls lock together, on real footage) instead of the unconfirmed maker story. No earlier Hobo 2.0 batch told a character story or built a video on a habit.",
+   "hooks": [
+    {
+     "text": "Still holding your handbag shut in every holiday crowd?",
+     "type": "question",
+     "label": "STILL HOLDING IT?",
+     "show": [
+      "side_zip",
+      "worn"
+     ]
+    },
+    {
+     "text": "Watch the two zipper pulls on this handbag clip together.",
+     "type": "promise",
+     "label": "WATCH THE ZIPPER",
+     "show": [
+      "zip_hand",
+      "lock"
+     ]
+    },
+    {
+     "text": "Packed holiday crowd, and one hand never leaves her handbag.",
+     "type": "problem",
+     "label": "HAND ON IT",
+     "show": [
+      "worn",
+      "walking"
+     ]
+    },
+    {
+     "text": "Before you join a holiday crowd, see this handbag's zipper clip shut.",
+     "type": "warning",
+     "label": "SEE IT LOCK",
+     "show": [
+      "lock",
+      "worn"
+     ]
+    }
+   ],
+   "chapters": [
+    {
+     "kind": "point",
+     "beat": "habit",
+     "text": "Carol walks through every holiday crowd with one hand flat on her handbag, from one end of the block to the other.",
+     "tag": null,
+     "number": null,
+     "show": [
+      "worn",
+      "walking",
+      "outdoor"
+     ]
+    },
+    {
+     "kind": "point",
+     "beat": "why",
+     "text": "In a packed crowd, anyone squeezing past could pull a zipper open, and she'd never feel it. So her hand stays right there.",
+     "tag": null,
+     "number": null,
+     "show": [
+      "zip",
+      "worn"
+     ]
+    },
+    {
+     "kind": "point",
+     "beat": "gift",
+     "text": "This Christmas, her daughter gives her a new handbag, the Hobo 2.0. It looks like a nice everyday bag. The difference is the zipper.",
+     "tag": null,
+     "number": null,
+     "show": [
+      "handheld",
+      "leather"
+     ]
+    },
+    {
+     "kind": "proof",
+     "beat": "proof",
+     "text": "She zips it shut, and the two zipper pulls clip together. That locks the zipper, so nobody squeezing past can unzip it in a crowd.",
+     "tag": "LOCKABLE ZIPPERS",
+     "number": null,
+     "show": [
+      "lock",
+      "zip_hand",
+      "zip"
+     ],
+     "highlight": [
+      "clip together"
+     ],
+     "proof_shot": true
+    },
+    {
+     "kind": "point",
+     "beat": "second",
+     "text": "Then she wears it on the wide crossbody strap, and that strap is cut-resistant, so it's much harder for anyone to cut it and grab the bag.",
+     "tag": "CUT-RESISTANT STRAP",
+     "number": null,
+     "show": [
+      "strap",
+      "worn"
+     ],
+     "highlight": [
+      "cut-resistant"
+     ]
+    },
+    {
+     "kind": "point",
+     "beat": "payoff",
+     "text": "On the next busy street, she's halfway down the block before she notices. Both of her hands are free. One of them is holding a hot cocoa.",
+     "tag": null,
+     "number": null,
+     "show": [
+      "worn",
+      "walking",
+      "outdoor"
+     ],
+     "highlight": [
+      "hands are free"
+     ]
+    },
+    {
+     "kind": "offer",
+     "beat": "offer",
+     "text": "If someone you love walks through crowds like Carol, give her the Hobo 2.0. It's fifty percent off right now, plus a free pouch wallet for her cards, and free shipping. Tap the link below.",
+     "tag": null,
+     "number": null,
+     "show": [
+      "handheld",
+      "pouch"
+     ],
+     "highlight": [
+      "fifty percent"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "P02",
+   "slug": "momslunch",
+   "title": "Grace's mom stops checking her bag",
+   "structure": "gift_reveal",
+   "big_idea": "Grace's mom keeps turning around to check her handbag at restaurants; this bag has a strap that clips around her chair, so she can stop.",
+   "why_new": "Improves ACH-MAX-147-H1 ($1,676, ROAS 2.62, CTR 10.73%): keeps its family line and the daughter's point of view on Mom, but the reason to buy is a habit she has seen at restaurants, answered by the table strap on real footage (the strap clipped round a chair and a table leg). First Hobo 2.0 video led by the table strap since B015, and the first told as a family character story; one bag throughout.",
+   "hooks": [
+    {
+     "text": "Does your mom keep turning around to check her bag at lunch?",
+     "type": "question",
+     "label": "EYES ON IT",
+     "show": [
+      "side_zip",
+      "cafe"
+     ]
+    },
+    {
+     "text": "Watch this strap clip a handbag to a restaurant chair.",
+     "type": "promise",
+     "label": "WATCH THIS STRAP",
+     "show": [
+      "tie",
+      "placed"
+     ]
+    },
+    {
+     "text": "Before you wrap another scarf for Mom, look at this handbag.",
+     "type": "warning",
+     "label": "BEFORE YOU WRAP",
+     "show": [
+      "handheld",
+      "tie"
+     ]
+    },
+    {
+     "text": "Packed restaurant, and Mom keeps turning around to check her handbag.",
+     "type": "problem",
+     "label": "CHECKING AGAIN",
+     "show": [
+      "worn",
+      "cafe"
+     ]
+    }
+   ],
+   "chapters": [
+    {
+     "kind": "point",
+     "beat": "who",
+     "text": "Grace's mom has a habit at restaurants. She hangs her handbag on the back of her chair, then turns around to check on it. Again and again, the whole meal.",
+     "tag": null,
+     "number": null,
+     "show": [
+      "cafe",
+      "placed",
+      "worn"
+     ]
+    },
+    {
+     "kind": "point",
+     "beat": "who",
+     "text": "Every Christmas, she tells Grace not to buy her anything. This year, Grace doesn't listen, because she knows exactly what her mom needs.",
+     "tag": null,
+     "number": null,
+     "show": [
+      "handheld",
+      "home"
+     ]
+    },
+    {
+     "kind": "point",
+     "beat": "reveal",
+     "text": "She gives her mom the Hobo 2.0. It's a handbag with a little strap that loops around her chair and clips on.",
+     "tag": null,
+     "number": null,
+     "show": [
+      "handheld",
+      "tie"
+     ]
+    },
+    {
+     "kind": "proof",
+     "beat": "reason",
+     "text": "At the restaurant, her mom loops that little strap around her chair and clips it, and the bag stays right where she left it.",
+     "tag": "TABLE SECURITY STRAP",
+     "number": null,
+     "show": [
+      "tie",
+      "placed",
+      "cafe"
+     ],
+     "highlight": [
+      "around her chair"
+     ],
+     "proof_shot": true
+    },
+    {
+     "kind": "point",
+     "beat": "second_reason",
+     "text": "Now she doesn't turn around once. She just eats her lunch and talks with Grace, and the bag stays put.",
+     "tag": null,
+     "number": null,
+     "show": [
+      "cafe",
+      "tie",
+      "worn"
+     ]
+    },
+    {
+     "kind": "point",
+     "beat": "second_reason",
+     "text": "Then on the crowded sidewalk back to the car, she zips it up and the two zipper pulls clip together, so nobody squeezing past can unzip it.",
+     "tag": "LOCKABLE ZIPPERS",
+     "number": null,
+     "show": [
+      "lock",
+      "zip_hand",
+      "worn"
+     ],
+     "highlight": [
+      "clip together"
+     ]
+    },
+    {
+     "kind": "offer",
+     "beat": "offer",
+     "text": "If your mom tells you not to buy her anything, get her the Hobo 2.0 anyway. It's fifty percent off right now, plus a free pouch wallet for her cards, and free shipping. Tap the link below.",
+     "tag": null,
+     "number": null,
+     "show": [
+      "handheld",
+      "pouch"
+     ],
+     "highlight": [
+      "fifty percent"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "P03",
+   "slug": "trainhome",
+   "title": "Megan's train home",
+   "structure": "trip_home",
+   "structure_name": "The trip home",
+   "shape": "One named woman's trip home for the holidays told in order: the packed station and what she carries, the small thing that goes wrong with her old bag, the gift that fixes it, the fix in her hands at the gate, the calm end on the platform, the deal.",
+   "big_idea": "Megan always digs for her train ticket in a packed station; her new handbag keeps it in a hidden zip pocket on the back, so the rest of the bag stays zipped.",
+   "why_new": "Improves ACH-SVIT-198-H1 (keep, ROAS 2.80) and 198-H5's proven promise 'a hidden pocket in the back ... so your cash and cards are safe in any crowd', told as one plain moment (a crowded train station on the way home for the holidays) instead of the unconfirmed maker story. No earlier Hobo 2.0 batch led with the hidden pockets in a character story.",
+   "hooks": [
+    {
+     "text": "Digging for your train ticket in your handbag, line behind you?",
+     "type": "question",
+     "label": "DIGGING AGAIN?",
+     "show": [
+      "packing",
+      "worn"
+     ]
+    },
+    {
+     "text": "Packed station at Christmas, the line waits while you hunt for your ticket.",
+     "type": "problem",
+     "label": "PACKED STATION",
+     "show": [
+      "walking",
+      "worn"
+     ]
+    },
+    {
+     "text": "Before your train home, see the zip pocket on this handbag's back.",
+     "type": "warning",
+     "label": "THE BACK POCKET",
+     "show": [
+      "pocket",
+      "handheld"
+     ]
+    },
+    {
+     "text": "How to grab your ticket at a packed gate, bag still zipped.",
+     "type": "promise",
+     "label": "TICKET OUT FAST",
+     "show": [
+      "zip_hand",
+      "pocket"
+     ]
+    }
+   ],
+   "chapters": [
+    {
+     "kind": "point",
+     "beat": "setup",
+     "text": "Megan takes the train home to her parents every Christmas. The station is packed, she has a suitcase in one hand, and her ticket, phone and cards are all in her handbag.",
+     "tag": null,
+     "number": null,
+     "show": [
+      "worn",
+      "walking",
+      "outdoor"
+     ]
+    },
+    {
+     "kind": "point",
+     "beat": "problem",
+     "text": "At the gate, the whole line always ends up waiting behind her while she hunts for her ticket.",
+     "tag": null,
+     "number": null,
+     "show": [
+      "packing",
+      "worn"
+     ]
+    },
+    {
+     "kind": "point",
+     "beat": "gift",
+     "text": "This year, her sister gives her a new handbag, the Hobo 2.0. Megan finds a zip pocket on the back, right where the bag sits against her.",
+     "tag": null,
+     "number": null,
+     "show": [
+      "handheld",
+      "pocket"
+     ]
+    },
+    {
+     "kind": "proof",
+     "beat": "fix",
+     "text": "So her ticket and cards go in there, and she zips it. At the gate, she reaches for the back pocket, takes the ticket out, and the rest of the bag stays zipped.",
+     "tag": "HIDDEN POCKETS",
+     "number": null,
+     "show": [
+      "pocket",
+      "zip_hand",
+      "packing"
+     ],
+     "highlight": [
+      "zip pocket"
+     ],
+     "proof_shot": true
+    },
+    {
+     "kind": "point",
+     "beat": "fix",
+     "text": "The bag came with two straps, so she wears it on the wide crossbody strap, and her free hand stays on the suitcase.",
+     "tag": null,
+     "number": null,
+     "show": [
+      "strap",
+      "worn"
+     ],
+     "highlight": [
+      "two straps"
+     ]
+    },
+    {
+     "kind": "point",
+     "beat": "payoff",
+     "text": "A minute later she's through the gate and on the platform, before her mom even calls to ask where she is.",
+     "tag": null,
+     "number": null,
+     "show": [
+      "worn",
+      "walking",
+      "strap"
+     ]
+    },
+    {
+     "kind": "offer",
+     "beat": "offer",
+     "text": "If someone you love takes a crowded train home for the holidays, the Hobo 2.0 is fifty percent off right now, plus a free pouch wallet for her cards, and free shipping. Tap the link below.",
+     "tag": null,
+     "number": null,
+     "show": [
+      "handheld",
+      "pouch"
+     ],
+     "highlight": [
+      "fifty percent"
+     ]
+    }
+   ]
+  }
+ ],
+ "statics": [
+  {
+   "id": "S01",
+   "project": "P02",
+   "layout": "ad",
+   "format": "lunch_tag_chair",
+   "format_name": "Mom's lunch, the bag clipped on",
+   "art": "Real candid phone photograph, real light and textures, never glossy CGI; the whole bag large in the frame (at least a third of it), fully visible, zipped closed, never cut off; no face, no logos; every printed word is one of the ad's own words, no blank sign; a candid photo of a busy holiday restaurant at lunch: the bag hangs large on the back of a wooden chair, its strap looped round the chair frame with the gold clip closed in clear view; a big kraft gift tag on its handle carries the offer stamped huge in red; a relaxed hand cropped at the wrist holds a fork on the table; the product line and the story line in clean serif type across the calm top.",
+   "people": "cropped",
+   "idea": "Image idea A (For Mom: the Hobo 2.0), variation 1: Mom at a holiday lunch, her gift clipped to her chair so she stops turning around to check it, the offer on its gift tag.",
+   "words": [
+    "50% OFF",
+    "Hobo 2.0 for Mom",
+    "Clipped to her chair, so she stops checking."
+   ],
+   "headline": "Clipped to her chair, so she stops checking.",
+   "story": "gift",
+   "scene": {
+    "colour": "Beige",
+    "prompt": "A busy restaurant at lunch decorated with pine garlands and candles, the closed beige bag hanging large in the foreground on the back of a wooden dining chair, its strap looped around the chair frame and fastened with a gold clip, a big kraft gift tag on its handle, a relaxed hand in a red sweater sleeve holding a fork at the table edge, cropped at the wrist, no face visible."
+   },
+   "feature": "TABLE SECURITY STRAP"
+  },
+  {
+   "id": "S02",
+   "project": "P02",
+   "layout": "ad",
+   "format": "wrapping_table",
+   "format_name": "Wrapping table from above",
+   "art": "Real candid phone photograph, real light and textures, never glossy CGI; the whole bag large in the frame (at least a third of it), fully visible, zipped closed, never cut off; no face, no logos; every printed word is one of the ad's own words, no blank sign; a top-down photo of a real wrapping table: the bag large in the center on unrolled red wrapping paper, the small black pouch wallet beside it; the offer cut from gold paper in huge letters lying on the paper; a kraft tag reads the tag line; the story line in bold type along the bottom.",
+   "people": "none",
+   "idea": "Variation 2: Mom's gift on the wrapping table, the bag and its free pouch wallet side by side, the offer cut from gold paper.",
+   "words": [
+    "For Mom",
+    "50% OFF",
+    "Hobo 2.0 handbag + free pouch wallet"
+   ],
+   "headline": "Hobo 2.0 handbag + free pouch wallet",
+   "story": "value",
+   "scene": {
+    "colour": "Black",
+    "prompt": "Top-down view of a wooden table covered with unrolled red wrapping paper: the closed black bag lies large in the middle with a small black pouch wallet with a gold zip next to it, scissors, clear tape and a spool of gold ribbon at the edges, a kraft tag tied to the handle, soft daylight."
+   }
+  },
+  {
+   "id": "S03",
+   "project": "P02",
+   "layout": "ad",
+   "format": "two_strap_box",
+   "format_name": "Gift box with both straps",
+   "art": "Real candid phone photograph, real light and textures, never glossy CGI; the whole bag large in the frame (at least a third of it), fully visible, zipped closed, never cut off; no face, no logos; every printed word is one of the ad's own words, no blank sign; a cozy living-room photo by the Christmas tree: an open gift box with tissue paper, the bag standing large in front of it with its slim handbag strap attached, the wide crossbody strap coiled beside it tied with a red ribbon; the offer printed huge on the box lid leaning against the box; the story line in clean type at the top.",
+   "people": "none",
+   "idea": "Variation 3: the gift opened under the tree, both straps that come with the bag laid out, the offer on the box lid.",
+   "words": [
+    "50% OFF",
+    "For Mom: the Hobo 2.0",
+    "Two straps: handbag or crossbody."
+   ],
+   "headline": "Two straps: handbag or crossbody.",
+   "story": "gift",
+   "scene": {
+    "colour": "Dark Sienna",
+    "prompt": "A living room by a decorated Christmas tree: an open cardboard gift box with white tissue paper, the closed dark brown bag standing large in front of it with its slim top handle strap, a wide crossbody strap coiled on the floor beside it tied with a red ribbon, the box lid leaning against the box, warm fairy lights, no person in the picture."
+   }
+  },
+  {
+   "id": "S04",
+   "project": "P02",
+   "layout": "ad",
+   "format": "shop_street_clip",
+   "format_name": "Shopping street, clipping the zipper",
+   "art": "Real candid phone photograph, real light and textures, never glossy CGI; the whole bag large in the frame (at least a third of it), fully visible, zipped closed, never cut off; no face, no logos; every printed word is one of the ad's own words, no blank sign; a candid photo on a busy holiday shopping street at a store entrance, close from behind at hip height: shopping bags in one hand, her other hand clips the two gold zipper pulls together on the bag worn crossbody, large in the frame; a big red bauble in the shop window carries the offer in huge gold letters; the story line in clean white type across the top.",
+   "people": "behind",
+   "idea": "Variation 4: Mom's gift on her busy shopping trip: her hand clips the two zipper pulls together as she walks into a crowded store, the offer on a bauble in the shop window.",
+   "words": [
+    "50% OFF",
+    "Hobo 2.0 for Mom",
+    "Busy shops? Clipped shut, no one unzips it."
+   ],
+   "headline": "Busy shops? Clipped shut, no one unzips it.",
+   "story": "gift",
+   "scene": {
+    "colour": "Black",
+    "prompt": "A busy holiday shopping street at a store entrance with garlands and warm window lights, a woman in a camel coat seen from behind at hip height, paper shopping bags in one hand, her other hand clipping the two gold zipper pulls together on top of the closed black bag worn crossbody large at her hip, a big red bauble hanging in the shop window, shoppers blurred around her, no face visible."
+   },
+   "feature": "LOCKABLE ZIPPERS"
+  },
+  {
+   "id": "S05",
+   "project": "P01",
+   "layout": "ad",
+   "format": "street_strap",
+   "format_name": "Packed street, the strap across her",
+   "art": "Real candid phone photograph, real light and textures, never glossy CGI; the whole bag large in the frame (at least a third of it), fully visible, zipped closed, never cut off; no face, no logos; every printed word is one of the ad's own words, no blank sign; a candid photo on a packed holiday shopping street, close from behind at waist height: the bag worn crossbody large at her hip, its wide strap clearly running across her coat, both her hands in her pockets; a big red store banner hanging above the street carries the offer in huge white letters; the story line in white type across the top.",
+   "people": "behind",
+   "idea": "Image idea B (holiday crowds, the bag worn), variation 1: a packed holiday street where a strap could be grabbed, the wide cut-resistant strap clearly across her coat, the offer on a store banner.",
+   "words": [
+    "50% OFF",
+    "Hobo 2.0 handbag",
+    "Packed street. Its crossbody strap is cut-resistant."
+   ],
+   "headline": "Packed street. Its crossbody strap is cut-resistant.",
+   "story": "moment",
+   "scene": {
+    "colour": "Black",
+    "prompt": "A packed holiday shopping street at dusk with garlands and lit shop windows, a woman in a camel wool coat seen from behind at waist height in the crowd, the closed black bag worn crossbody large at her hip, its wide strap running diagonally across her back, both her hands in her coat pockets, a big red store banner hanging above the street, shoppers close around her and softly blurred, no face visible."
+   },
+   "feature": "CUT-RESISTANT STRAP"
+  },
+  {
+   "id": "S06",
+   "project": "P01",
+   "layout": "ad",
+   "format": "cocoa_lock",
+   "format_name": "Cocoa stand, one hand locks",
+   "art": "Real candid phone photograph, real light and textures, never glossy CGI; the whole bag large in the frame (at least a third of it), fully visible, zipped closed, never cut off; no face, no logos; every printed word is one of the ad's own words, no blank sign; a close photo at a busy holiday market cocoa stand, from behind and to the side at waist height: one hand holds a steaming paper cup, the other hand clips the two gold zipper pulls of the bag together, the bag worn crossbody large at her hip; the offer hand-lettered huge on the striped awning; the story line on a white strip under the awning.",
+   "people": "behind",
+   "idea": "Variation 2: the cocoa queue, a cup in one hand, the other hand locking the two zipper pulls together.",
+   "words": [
+    "HALF PRICE",
+    "Hobo 2.0 handbag",
+    "Cocoa in one hand, bag clipped shut."
+   ],
+   "headline": "Cocoa in one hand, bag clipped shut.",
+   "story": "moment",
+   "scene": {
+    "colour": "Beige",
+    "prompt": "A busy holiday market cocoa stand with a red and white striped awning, a woman in a dark green coat seen from behind and the side at waist height, one gloved hand holding a steaming paper cup, the other hand clipping the two gold zipper pulls together on top of the closed beige bag worn crossbody large at her hip, shoppers blurred around her, no face visible."
+   },
+   "feature": "LOCKABLE ZIPPERS"
+  },
+  {
+   "id": "S07",
+   "project": "P01",
+   "layout": "ad",
+   "format": "market_pocket",
+   "format_name": "Market crowd, the back pocket",
+   "art": "Real candid phone photograph, real light and textures, never glossy CGI; the whole bag large in the frame (at least a third of it), fully visible, zipped closed, never cut off; no face, no logos; every printed word is one of the ad's own words, no blank sign; a close photo in a crowded Christmas market, from behind at waist height: her hand slides a card into the zip pocket on the back of the bag, the bag worn crossbody large against her side, the pocket clearly seen; the offer hand-painted huge on a wooden stall sign; the story line in white type at the top.",
+   "people": "behind",
+   "idea": "Variation 3: a crowded Christmas market, cards going into the pocket on the back of the bag.",
+   "words": [
+    "50% OFF",
+    "Hobo 2.0 handbag",
+    "Crowded market. Cards in a hidden zip pocket."
+   ],
+   "headline": "Crowded market. Cards in a hidden zip pocket.",
+   "story": "moment",
+   "scene": {
+    "colour": "Dark Sienna",
+    "prompt": "A crowded Christmas market at night with wooden stalls and warm lights, a woman in a navy coat seen from behind at waist height, her hand sliding a card into the zip pocket on the back of the closed dark brown bag worn crossbody large against her side, a wooden stall sign behind, shoppers softly blurred, no face visible."
+   },
+   "feature": "HIDDEN POCKETS"
+  },
+  {
+   "id": "S08",
+   "project": "P01",
+   "layout": "ad",
+   "format": "escalator_cross",
+   "format_name": "Mall escalator, worn crossbody",
+   "art": "Real candid phone photograph, real light and textures, never glossy CGI; the whole bag large in the frame (at least a third of it), fully visible, zipped closed, never cut off; no face, no logos; every printed word is one of the ad's own words, no blank sign; a photo on a busy mall escalator decorated with garlands, close from behind at waist height: the bag worn crossbody large at her hip on the wide strap, both her hands holding the rail; the offer printed huge on a long red banner hanging above; the story line in white type along the bottom.",
+   "people": "behind",
+   "idea": "Variation 4: the holiday rush on a mall escalator, the bag worn crossbody, both hands free on the rail.",
+   "words": [
+    "50% OFF",
+    "Hobo 2.0 handbag",
+    "Holiday rush? Wear it crossbody, hands free."
+   ],
+   "headline": "Holiday rush? Wear it crossbody, hands free.",
+   "story": "ways",
+   "scene": {
+    "colour": "Black",
+    "prompt": "A busy shopping mall escalator with pine garlands and gold lights, a woman in a cream coat seen from behind at waist height riding up, the closed black bag worn crossbody large at her hip on its wide strap, both her hands on the escalator rail, a long red banner hanging ahead, shoppers blurred below, no face visible."
+   },
+   "feature": "TWO STRAPS"
+  },
+  {
+   "id": "S09",
+   "project": "P03",
+   "layout": "ad",
+   "format": "chair_clip_tag",
+   "format_name": "Chair clip with a gift tag",
+   "art": "Real candid phone photograph, real light and textures, never glossy CGI; the whole bag large in the frame (at least a third of it), fully visible, zipped closed, never cut off; no face, no logos; every printed word is one of the ad's own words, no blank sign; a holiday restaurant dinner: the bag hangs large on the diner's chair with its strap looped round the chair frame and the gold clip closed in clear view; a big red gift tag tied to the bag's handle carries the offer in huge white letters, nothing on the table carries words; the product line and the story line in bold type on a cream band at the top.",
+   "people": "cropped",
+   "idea": "Image idea C (the trip home: one worry, one fix), variation 1: dinner out on the trip home, the strap clipped round the chair instead of the bag on the floor; the offer on a gift tag on the bag, never on the table.",
+   "words": [
+    "50% OFF",
+    "Hobo 2.0 handbag",
+    "Dinner out? Its strap clips around your chair."
+   ],
+   "headline": "Dinner out? Its strap clips around your chair.",
+   "story": "problem_fix",
+   "scene": {
+    "colour": "Black",
+    "prompt": "A busy holiday restaurant at dinner with candles and pine sprigs, a diner cropped at the shoulders sitting at the table, the closed black bag hanging large on the side of her wooden chair, its strap looped around the chair frame and fastened with a gold clip, a big red gift tag tied to its handle, plates and glasses on the table, warm light."
+   },
+   "feature": "TABLE SECURITY STRAP"
+  },
+  {
+   "id": "S10",
+   "project": "P03",
+   "layout": "ad",
+   "format": "station_pocket",
+   "format_name": "Station line, the back pocket",
+   "art": "Real candid phone photograph, real light and textures, never glossy CGI; the whole bag large in the frame (at least a third of it), fully visible, zipped closed, never cut off; no face, no logos; every printed word is one of the ad's own words, no blank sign; a candid photo at a packed train station ticket gate at Christmas, close from behind at waist height: the bag worn crossbody large at her hip, still zipped shut, her hand pulling a train ticket out of the zip pocket on the back of the bag; behind her a station gift shop window with the offer lettered huge on the glass; the story line in bold white type across the top.",
+   "people": "behind",
+   "idea": "Image idea C (the trip home: one worry, one fix), variation 2: the packed station gate on the way home, her ticket coming out of the zip pocket on the back while the bag stays zipped, the offer on a station shop window.",
+   "words": [
+    "50% OFF",
+    "Hobo 2.0 handbag",
+    "Train ticket in the zip pocket on the back."
+   ],
+   "headline": "Ticket in the zip pocket on the back.",
+   "story": "problem_fix",
+   "scene": {
+    "colour": "Beige",
+    "prompt": "A packed train station at Christmas at the ticket gates, a decorated gift shop window behind, a woman in a dark green coat seen from behind at waist height, the closed beige bag worn crossbody large at her hip, her hand pulling a paper train ticket out of the zip pocket on the back of the bag, travelers softly blurred around her, no face visible."
+   },
+   "feature": "HIDDEN POCKETS"
+  },
+  {
+   "id": "S11",
+   "project": "P03",
+   "layout": "ad",
+   "format": "platform_clip",
+   "format_name": "Packed platform, clipping the zipper",
+   "art": "Real candid phone photograph, real light and textures, never glossy CGI; the whole bag large in the frame (at least a third of it), fully visible, zipped closed, never cut off; no face, no logos; every printed word is one of the ad's own words, no blank sign; a candid photo at the bottom of a station escalator at Christmas, close from behind and to the side at hip height: stepping off into the packed platform crowd, her hand clips the two gold zipper pulls together on the bag worn crossbody, large at her hip; a station newsstand sign behind carries the offer in huge red letters; the story line in white type across the top.",
+   "people": "behind",
+   "idea": "Variation 3: stepping off the escalator into the packed platform on the way home, she clips the two zippers together before the crowd, the offer on a newsstand sign.",
+   "words": [
+    "50% OFF",
+    "Hobo 2.0",
+    "Clip the zippers together. Nobody opens it in a crowd."
+   ],
+   "headline": "Nobody opens it in a crowd.",
+   "story": "problem_fix",
+   "scene": {
+    "colour": "Dark Sienna",
+    "prompt": "The bottom of a station escalator opening onto a packed train platform at Christmas, a small station newsstand with a big sign ahead, a woman in a navy coat seen from behind and the side at hip height stepping off the escalator toward the crowd, her hand clipping the two gold zipper pulls together on top of the closed dark brown bag worn crossbody large at her hip, travelers close around her and softly blurred, no face visible."
+   },
+   "feature": "LOCKABLE ZIPPERS"
+  },
+  {
+   "id": "S12",
+   "project": "P03",
+   "layout": "ad",
+   "format": "gate_dinner_split",
+   "format_name": "Gate and dinner, one bag",
+   "art": "Real candid phone photograph, real light and textures, never glossy CGI; the whole bag large in the frame (at least a third of it), fully visible, zipped closed, never cut off; no face, no logos; every printed word is one of the ad's own words, no blank sign; one photo split in two halves by a thin white line: left, at a decorated airport gate, the bag worn crossbody on the wide strap, from behind at the hip; right, the same bag carried by its slim handbag strap into a restaurant, the hand cropped at the wrist; the offer huge in a red circle on the center line; the story line in bold type across the bottom.",
+   "people": "cropped",
+   "idea": "Variation 4: the same bag on the trip home, crossbody at the gate and by the handbag strap at dinner, the offer on the seam.",
+   "words": [
+    "50% OFF",
+    "Hobo 2.0 handbag",
+    "Crossbody at the gate. Handbag at dinner."
+   ],
+   "headline": "Crossbody at the gate. Handbag at dinner.",
+   "story": "ways",
+   "scene": {
+    "colour": "Black",
+    "prompt": "A split image: on the left, an airport gate with holiday lights, a woman seen from behind at the hip wearing the closed black bag crossbody on its wide strap; on the right, a warm restaurant entrance, the same closed black bag carried by its slim handbag strap in a hand cropped at the wrist; no face visible."
+   },
+   "feature": "TWO STRAPS"
+  }
+ ]
+}

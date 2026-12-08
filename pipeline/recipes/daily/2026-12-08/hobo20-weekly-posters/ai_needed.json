@@ -1,0 +1,185 @@
+{
+ "stills": [
+  {
+   "id": "AS01",
+   "use": "static",
+   "scene": "p02_s03_flatlay_notes",
+   "kind": "object",
+   "colour": "Dark Sienna",
+   "layout": "ad",
+   "format": "flatlay_notes",
+   "tag": "flatlay",
+   "words": [
+    "For Mom: handbag or crossbody.",
+    "handbag strap",
+    "crossbody strap",
+    "50% OFF"
+   ],
+   "ref": "/tmp/run/hobo20-weekly-1208-posters/site/hobo_2_0_colour_dark_sienna.jpg",
+   "aspect": "4:5",
+   "file": "ai/AS01.png",
+   "model": "gpt_image_2_6",
+   "params": {
+    "quality": "high",
+    "resolution": "2k",
+    "aspect_ratio": "4:5"
+   },
+   "slot": 2,
+   "prompt": "A top-down flat lay photograph on warm cream linen in soft daylight: the closed bag in the centre with its matching wallet beside it, a few real everyday items neatly arranged around them (sunglasses, keys, a lipstick, a small notebook, a small wrapped gift); thin black hand-drawn arrows with neat handwritten labels pointing at the bag's real features; an elegant serif headline at the top and a small round red offer sticker. Top-down flat lay on warm cream linen in soft daylight: the closed dark brown bag in the center with its slim handbag strap attached, the wide crossbody strap laid out in a loose curve beside it, the small matching pouch wallet, a small wrapped gift with a red ribbon in one corner, nothing else, no person, no hands. The exact handbag from the reference image, unchanged: same colour (dark sienna), same shape and proportions, same handles or straps, same zipper pulls and hardware, same stitching and finish. Do not redesign it. The handbag is closed and zipped; its inside is never shown. The only words in the image, each exactly once and spelled exactly as written: \"For Mom: handbag or crossbody.\" / \"handbag strap\" / \"crossbody strap\" / \"50% OFF\". Set them as the headline in an elegant serif, the labels in neat handwriting, big, sharp and easy to read on a small phone screen (the main line spans most of the picture's width), never over the handbag. No other text anywhere: no logos, no brand names, no labels or writing on the handbag, no watermark. The offer \"50% OFF\" is the boldest, largest wording in the picture, read in under a second, with perfectly drawn numerals and percent sign. The lines \"For Mom: handbag or crossbody.\" / \"handbag strap\" / \"crossbody strap\" are the second voice of the ad: smaller than the offer but clearly readable on a phone, never tiny or faint; the picture shows the moment they tell. Nobody is in the picture, not even blurred in the background. Every photographic part looks like a real photograph: true-to-life light and colour, real textures and materials, small natural imperfections, nothing glossy, plastic or computer-generated. Portrait 4:5 composition, the handbag large and clearly visible.",
+   "est_credits": 2
+  },
+  {
+   "id": "AS02",
+   "use": "static",
+   "scene": "p02_s04_bigword_editorial",
+   "kind": "object",
+   "colour": "Galaxy Black",
+   "layout": "ad",
+   "format": "bigword_editorial",
+   "tag": "editorial",
+   "words": [
+    "LIBRA CASES",
+    "HERS",
+    "The bag she'd never buy herself.",
+    "50% OFF"
+   ],
+   "ref": "/tmp/run/hobo20-weekly-1208-posters/site/hobo_2_0_colour_galaxy_black.jpg",
+   "aspect": "4:5",
+   "file": "ai/AS02.png",
+   "model": "gpt_image_2_6",
+   "params": {
+    "quality": "high",
+    "resolution": "2k",
+    "aspect_ratio": "4:5"
+   },
+   "slot": 3,
+   "prompt": "A premium magazine-style handbag advertisement shot as a real product photograph: the bag stands on a pale stone block or plinth against a warm plaster wall, hard window sunlight casting long soft shadow stripes across the wall and the bag. Behind the bag ONE very large elegant high-contrast serif word in a deep tone of the backdrop's colour, partly hidden behind the bag. Small spaced capitals LIBRA CASES at the top, the story line in a small refined serif at the bottom with a small rounded offer label under it. The closed black bag standing on a pale stone plinth against a warm plaster wall, hard window sunlight casting soft shadow stripes across the wall and the bag, the small matching pouch wallet leaning at its side, a calm empty top for the big word, no person, no hands. The exact handbag from the reference image, unchanged: same colour (galaxy black), same shape and proportions, same handles or straps, same zipper pulls and hardware, same stitching and finish. Do not redesign it. The handbag is closed and zipped; its inside is never shown. The only words in the image, each exactly once and spelled exactly as written: \"LIBRA CASES\" / \"HERS\" / \"The bag she'd never buy herself.\" / \"50% OFF\". Set them as the big word in a tall high-contrast serif, the line in a refined serif italic, big, sharp and easy to read on a small phone screen (the main line spans most of the picture's width), never over the handbag. No other text anywhere: no logos, no brand names, no labels or writing on the handbag, no watermark. The offer \"50% OFF\" is the boldest, largest wording in the picture, read in under a second, with perfectly drawn numerals and percent sign. The lines \"LIBRA CASES\" / \"HERS\" / \"The bag she'd never buy herself.\" are the second voice of the ad: smaller than the offer but clearly readable on a phone, never tiny or faint; the picture shows the moment they tell. Nobody is in the picture, not even blurred in the background. Every photographic part looks like a real photograph: true-to-life light and colour, real textures and materials, small natural imperfections, nothing glossy, plastic or computer-generated. Portrait 4:5 composition, the handbag large and clearly visible.",
+   "est_credits": 2
+  },
+  {
+   "id": "AS03",
+   "use": "static",
+   "scene": "p01_s07_street_poster",
+   "kind": "object",
+   "colour": "Galaxy Black",
+   "layout": "ad",
+   "format": "street_poster",
+   "tag": "billboard",
+   "words": [
+    "CROWD-READY HANDBAG",
+    "ZIPPERS THAT LOCK",
+    "50% OFF"
+   ],
+   "ref": "/tmp/run/hobo20-weekly-1208-posters/site/hobo_2_0_colour_galaxy_black.jpg",
+   "aspect": "4:5",
+   "file": "ai/AS03.png",
+   "model": "gpt_image_2_6",
+   "params": {
+    "quality": "high",
+    "resolution": "2k",
+    "aspect_ratio": "4:5"
+   },
+   "slot": 6,
+   "prompt": "A real photo of a city street: a large printed paper poster pasted on a wall or in a bus-shelter frame, slightly weathered edges, daylight with real reflections, pavement and street details around it. The poster shows the bag large on a solid color with one short headline. Shot at a slight angle like a passer-by took it. A large printed paper poster pasted on a weathered city wall beside a shop with a small evergreen wreath, daylight, pavement at the bottom; the poster shows the closed black bag large on a solid cream background, nobody on the street, no people, no hands. The exact handbag from the reference image, unchanged: same colour (galaxy black), same shape and proportions, same handles or straps, same zipper pulls and hardware, same stitching and finish. Do not redesign it. The handbag is closed and zipped; its inside is never shown. The only words in the image, each exactly once and spelled exactly as written: \"CROWD-READY HANDBAG\" / \"ZIPPERS THAT LOCK\" / \"50% OFF\". Set them as the poster headline in a heavy sans-serif, big, sharp and easy to read on a small phone screen (the main line spans most of the picture's width), never over the handbag. No other text anywhere: no logos, no brand names, no labels or writing on the handbag, no watermark. The offer \"50% OFF\" is the boldest, largest wording in the picture, read in under a second, with perfectly drawn numerals and percent sign. The lines \"CROWD-READY HANDBAG\" / \"ZIPPERS THAT LOCK\" are the second voice of the ad: smaller than the offer but clearly readable on a phone, never tiny or faint; the picture shows the moment they tell. Nobody is in the picture, not even blurred in the background. Every photographic part looks like a real photograph: true-to-life light and colour, real textures and materials, small natural imperfections, nothing glossy, plastic or computer-generated. Portrait 4:5 composition, the handbag large and clearly visible.",
+   "est_credits": 2
+  },
+  {
+   "id": "AS04",
+   "use": "static",
+   "scene": "p01_s08_giant_numerals",
+   "kind": "object",
+   "colour": "Galaxy Black",
+   "layout": "ad",
+   "format": "giant_numerals",
+   "tag": "numerals",
+   "words": [
+    "50%",
+    "OFF",
+    "Two straps. Wear it crossbody, hands free."
+   ],
+   "ref": "/tmp/run/hobo20-weekly-1208-posters/site/hobo_2_0_colour_galaxy_black.jpg",
+   "aspect": "4:5",
+   "file": "ai/AS04.png",
+   "model": "gpt_image_2_6",
+   "params": {
+    "quality": "high",
+    "resolution": "2k",
+    "aspect_ratio": "4:5"
+   },
+   "slot": 7,
+   "prompt": "A bold studio ad: the offer's numerals set enormous, filling most of the frame edge to edge on a seamless saturated color backdrop, and the bag standing in front of them so it overlaps the numbers and casts a soft shadow on the backdrop, real depth, crisp studio light; one short story line below in clean readable type. The numerals are the loudest thing in the picture after the bag. A seamless deep cranberry studio backdrop, the closed black bag standing in front with its wide crossbody strap draped in a loose curve beside it, crisp studio light, a soft shadow on the backdrop, no props, no person, no hands. The exact handbag from the reference image, unchanged: same colour (galaxy black), same shape and proportions, same handles or straps, same zipper pulls and hardware, same stitching and finish. Do not redesign it. The handbag is closed and zipped; its inside is never shown. The only words in the image, each exactly once and spelled exactly as written: \"50%\" / \"OFF\" / \"Two straps. Wear it crossbody, hands free.\". Set them as the numerals in an extra-bold condensed grotesque, the small line in the same family, light weight, big, sharp and easy to read on a small phone screen (the main line spans most of the picture's width), never over the handbag. No other text anywhere: no logos, no brand names, no labels or writing on the handbag, no watermark. The offer \"50%\" is the boldest, largest wording in the picture, read in under a second, with perfectly drawn numerals and percent sign. The line \"Two straps. Wear it crossbody, hands free.\" is the second voice of the ad: smaller than the offer but clearly readable on a phone, never tiny or faint; the picture shows the moment it tells. Nobody is in the picture, not even blurred in the background. Every photographic part looks like a real photograph: true-to-life light and colour, real textures and materials, small natural imperfections, nothing glossy, plastic or computer-generated. Portrait 4:5 composition, the handbag large and clearly visible.",
+   "est_credits": 2
+  },
+  {
+   "id": "AS05",
+   "use": "static",
+   "scene": "p03_s11_bench_ticket",
+   "kind": "object",
+   "colour": "Beige",
+   "layout": "ad",
+   "format": "bench_ticket",
+   "tag": "benchticket",
+   "words": [
+    "Ticket rides in the back pocket.",
+    "50% OFF"
+   ],
+   "ref": "/tmp/run/hobo20-weekly-1208-posters/site/hobo_2_0_colour_beige.jpg",
+   "aspect": "4:5",
+   "file": "ai/AS05.png",
+   "model": "gpt_image_2_6",
+   "params": {
+    "quality": "high",
+    "resolution": "2k",
+    "aspect_ratio": "4:5"
+   },
+   "slot": 10,
+   "prompt": "A real editorial still-life photograph: the bag alone on a dark wooden train-station bench, turned to show one real detail (the zip pocket on its back with a paper ticket tucked in), one warm hard side light with crisp shadows, a muted two-tone wall, composed like a catalogue page, a short serif line and a small offer label in the calm top corner; no person, no hands. The closed beige bag on a dark wooden bench, turned to show the zip pocket on its back, with a paper train ticket tucked half into it, warm hard light from the side, a muted two-tone wall behind, the top corner calm and empty, no person, no hands. The exact handbag from the reference image, unchanged: same colour (beige), same shape and proportions, same handles or straps, same zipper pulls and hardware, same stitching and finish. Do not redesign it. The handbag is closed and zipped; its inside is never shown. The only words in the image, each exactly once and spelled exactly as written: \"Ticket rides in the back pocket.\" / \"50% OFF\". Set them as clean, legible type, big, sharp and easy to read on a small phone screen (the main line spans most of the picture's width), never over the handbag. No other text anywhere: no logos, no brand names, no labels or writing on the handbag, no watermark. The offer \"50% OFF\" is the boldest, largest wording in the picture, read in under a second, with perfectly drawn numerals and percent sign. The line \"Ticket rides in the back pocket.\" is the second voice of the ad: smaller than the offer but clearly readable on a phone, never tiny or faint; the picture shows the moment it tells. Nobody is in the picture, not even blurred in the background. Every photographic part looks like a real photograph: true-to-life light and colour, real textures and materials, small natural imperfections, nothing glossy, plastic or computer-generated. Portrait 4:5 composition, the handbag large and clearly visible.",
+   "est_credits": 2
+  },
+  {
+   "id": "AS06",
+   "use": "static",
+   "scene": "p03_s12_sale_bigword",
+   "kind": "object",
+   "colour": "Galaxy Black",
+   "layout": "ad",
+   "format": "sale_bigword",
+   "tag": "poster",
+   "words": [
+    "LIBRA CASES",
+    "BOTH",
+    "50% OFF",
+    "Crossbody on the train. Handbag at dinner."
+   ],
+   "ref": "/tmp/run/hobo20-weekly-1208-posters/site/hobo_2_0_colour_galaxy_black.jpg",
+   "aspect": "4:5",
+   "file": "ai/AS06.png",
+   "model": "gpt_image_2_6",
+   "params": {
+    "quality": "high",
+    "resolution": "2k",
+    "aspect_ratio": "4:5"
+   },
+   "slot": 11,
+   "prompt": "A flat graphic sale poster: a solid deep colour background (cranberry, pine, cocoa or butter), ONE giant cream condensed bold word filling the top half, the bag standing in front and overlapping the bottom of the letters, lit like a clean studio packshot with a soft shadow on the floor; the offer in bold cream type at the bottom with one small line under it; small LIBRA CASES at the top. Clean 2D graphic design, crisp typography, no 3D objects or props. A flat solid deep pine green background, the closed black bag standing in front lit like a clean studio packshot with a soft floor shadow, its wide crossbody strap draped beside it, no props, no person, no hands. The exact handbag from the reference image, unchanged: same colour (galaxy black), same shape and proportions, same handles or straps, same zipper pulls and hardware, same stitching and finish. Do not redesign it. The handbag is closed and zipped; its inside is never shown. The only words in the image, each exactly once and spelled exactly as written: \"LIBRA CASES\" / \"BOTH\" / \"50% OFF\" / \"Crossbody on the train. Handbag at dinner.\". Set them as the giant word in a tall condensed bold sans-serif, the line in a clean sans-serif, big, sharp and easy to read on a small phone screen (the main line spans most of the picture's width), never over the handbag. No other text anywhere: no logos, no brand names, no labels or writing on the handbag, no watermark. The offer \"50% OFF\" is the boldest, largest wording in the picture, read in under a second, with perfectly drawn numerals and percent sign. The lines \"LIBRA CASES\" / \"BOTH\" / \"Crossbody on the train. Handbag at dinner.\" are the second voice of the ad: smaller than the offer but clearly readable on a phone, never tiny or faint; the picture shows the moment they tell. Nobody is in the picture, not even blurred in the background. Every photographic part looks like a real photograph: true-to-life light and colour, real textures and materials, small natural imperfections, nothing glossy, plastic or computer-generated. Portrait 4:5 composition, the handbag large and clearly visible.",
+   "est_credits": 2
+  }
+ ],
+ "clips": [],
+ "est_credits": 12,
+ "notes": [],
+ "grade_refs": [],
+ "budget": {
+  "cap": 1000.0,
+  "tts_est": 0.0,
+  "reserve": 8.0
+ },
+ "steps": [
+  "1. Upload each distinct `ref` once (media_upload, curl PUT, media_confirm); generate every still with generate_image_batch (model/params/prompt as listed, medias [{value: media_id, role: image_references}], max 12 per call); jobs_wait; download each result to $OUT/<file>.",
+  "2. python3 pipeline/ai_gen.py gate --out $OUT ; LOOK at $OUT/qa/ai_stills.jpg (reference | still): reject any still where the bag's shape, colour, handles or hardware differ from the reference, or that looks AI: python3 pipeline/ai_gen.py reject --out $OUT AS03 ...",
+  "3. For every clip whose start still passed: generate_video_batch (start_image = that still's job id, model/params/prompt as listed); jobs_wait; download to $OUT/<file>. Clips of a rejected still are skipped. If a submission comes back with a preset recommendation instead of a job, send it again with `declined_preset_id` = that preset's id (the project never uses presets).",
+  "3b. Motion stills (AM.. clips, `use: motion`): generate_video_batch with medias [{value: <the still's job id>, role: start_image}, {value: <the same job id>, role: end_image}] (the same still first and last, so the loop has no seam), model/params/prompt as listed.",
+  "4. python3 pipeline/ai_gen.py clips --out $OUT ; LOOK at $OUT/qa/ai_clips.jpg; reject morphing / odd-hand clips with `reject` (a motion still where the bag changes shape, opens, or anything morphs: `reject AM02`). Then render as usual (it applies the result; a motion still whose clip failed ships as the still static alone).",
+  "Report: credits before -> after (balance), how many AI assets passed. Never ship a still or clip you would not believe is real."
+ ]
+}

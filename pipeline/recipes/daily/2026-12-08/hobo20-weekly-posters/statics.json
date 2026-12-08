@@ -1,0 +1,182 @@
+{
+ "ads": [
+  {
+   "look": "letter",
+   "headline": "She stops checking her bag.",
+   "sub": "At lunch, the Hobo 2.0 clips to her chair.",
+   "word": "MOM",
+   "palette": "cream",
+   "layout": "poster",
+   "photo": "site/hobo_2_0_colour_beige.jpg",
+   "name": "LC_261208_Hobo20_Christmas_B061r2_S01_posterletter",
+   "pct": 50
+  },
+  {
+   "look": "split",
+   "headline": "Handbag + free pouch wallet",
+   "ticks": [
+    "Free pouch wallet",
+    "Free shipping",
+    "Two straps included"
+   ],
+   "palette": "cranberry",
+   "layout": "poster",
+   "photo": "site/hobo_2_0_colour_galaxy_black.jpg",
+   "name": "LC_261208_Hobo20_Christmas_B061r2_S02_postersplit",
+   "pct": 50,
+   "word": "HOBO 2.0"
+  },
+  {
+   "layout": "ad",
+   "photo": "ai/AS01.png",
+   "format": "flatlay_notes",
+   "words": [
+    "For Mom: handbag or crossbody.",
+    "handbag strap",
+    "crossbody strap",
+    "50% OFF"
+   ],
+   "headline": "For Mom: handbag or crossbody.",
+   "name": "LC_261208_Hobo20_Christmas_B061r2_S03_flatlay",
+   "ai": {
+    "id": "AS01",
+    "scene": "p02_s03_flatlay_notes",
+    "colour": "Dark Sienna",
+    "format": "flatlay_notes"
+   }
+  },
+  {
+   "layout": "ad",
+   "photo": "ai/AS02.png",
+   "format": "bigword_editorial",
+   "words": [
+    "LIBRA CASES",
+    "HERS",
+    "The bag she'd never buy herself.",
+    "50% OFF"
+   ],
+   "headline": "The bag she'd never buy herself.",
+   "name": "LC_261208_Hobo20_Christmas_B061r2_S04_editorial",
+   "ai": {
+    "id": "AS02",
+    "scene": "p02_s04_bigword_editorial",
+    "colour": "Galaxy Black",
+    "format": "bigword_editorial"
+   }
+  },
+  {
+   "look": "bigword",
+   "headline": "Packed street. Its crossbody strap is cut-resistant.",
+   "sub": "The Hobo 2.0 handbag",
+   "word": "CROWD",
+   "palette": "snow",
+   "layout": "poster",
+   "photo": "site/hobo_2_0_colour_galaxy_black.jpg",
+   "name": "LC_261208_Hobo20_Christmas_B061r2_S05_posterbigword",
+   "pct": 50
+  },
+  {
+   "look": "bigpct",
+   "headline": "Hands full? Zippers clip shut. Nobody opens it.",
+   "sub": "The Hobo 2.0 handbag",
+   "palette": "red",
+   "layout": "poster",
+   "photo": "site/hobo_2_0_colour_beige.jpg",
+   "name": "LC_261208_Hobo20_Christmas_B061r2_S06_posterbigpct",
+   "pct": 50
+  },
+  {
+   "layout": "ad",
+   "photo": "ai/AS03.png",
+   "format": "street_poster",
+   "words": [
+    "CROWD-READY HANDBAG",
+    "ZIPPERS THAT LOCK",
+    "50% OFF"
+   ],
+   "headline": "Crowd-ready handbag. Zippers that lock.",
+   "name": "LC_261208_Hobo20_Christmas_B061r2_S07_billboard",
+   "ai": {
+    "id": "AS03",
+    "scene": "p01_s07_street_poster",
+    "colour": "Galaxy Black",
+    "format": "street_poster"
+   }
+  },
+  {
+   "layout": "ad",
+   "photo": "ai/AS04.png",
+   "format": "giant_numerals",
+   "words": [
+    "50%",
+    "OFF",
+    "Two straps. Wear it crossbody, hands free."
+   ],
+   "headline": "Two straps. Wear it crossbody, hands free.",
+   "name": "LC_261208_Hobo20_Christmas_B061r2_S08_numerals",
+   "ai": {
+    "id": "AS04",
+    "scene": "p01_s08_giant_numerals",
+    "colour": "Galaxy Black",
+    "format": "giant_numerals"
+   }
+  },
+  {
+   "look": "poster",
+   "headline": "Bag on the floor at dinner?",
+   "sub": "The Hobo 2.0 handbag's strap clips around your chair.",
+   "palette": "cocoa",
+   "layout": "poster",
+   "photo": "site/hobo_2_0_colour_galaxy_black.jpg",
+   "name": "LC_261208_Hobo20_Christmas_B061r2_S09_posterposter",
+   "pct": 50
+  },
+  {
+   "look": "paper",
+   "headline": "Train ticket in the back zip pocket.",
+   "sub": "The Hobo 2.0 handbag",
+   "palette": "snow",
+   "layout": "poster",
+   "photo": "site/hobo_2_0_colour_beige.jpg",
+   "name": "LC_261208_Hobo20_Christmas_B061r2_S10_posterpaper",
+   "pct": 50
+  },
+  {
+   "layout": "ad",
+   "photo": "ai/AS05.png",
+   "format": "bench_ticket",
+   "words": [
+    "Ticket rides in the back pocket.",
+    "50% OFF"
+   ],
+   "headline": "Ticket rides in the back pocket.",
+   "name": "LC_261208_Hobo20_Christmas_B061r2_S11_benchticket",
+   "ai": {
+    "id": "AS05",
+    "scene": "p03_s11_bench_ticket",
+    "colour": "Beige",
+    "format": "bench_ticket"
+   }
+  },
+  {
+   "layout": "ad",
+   "photo": "ai/AS06.png",
+   "format": "sale_bigword",
+   "words": [
+    "LIBRA CASES",
+    "BOTH",
+    "50% OFF",
+    "Crossbody on the train. Handbag at dinner."
+   ],
+   "headline": "Crossbody on the train. Handbag at dinner.",
+   "name": "LC_261208_Hobo20_Christmas_B061r2_S12_poster",
+   "ai": {
+    "id": "AS06",
+    "scene": "p03_s12_sale_bigword",
+    "colour": "Galaxy Black",
+    "format": "sale_bigword"
+   }
+  }
+ ],
+ "card_photos": []
+}

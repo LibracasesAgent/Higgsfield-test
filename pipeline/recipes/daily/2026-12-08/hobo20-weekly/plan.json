@@ -1,0 +1,1512 @@
+{
+ "prefix": "LC_261208_Hobo20_Christmas_B061",
+ "rev": 1,
+ "batch_id": {
+  "id": "B061",
+  "n": 61,
+  "rev": 1
+ },
+ "created": "2026-12-08",
+ "request": "Weekly batch for the Hobo 2.0: 3 video projects and 3 image projects (1 project = 4 variations: 3 video projects = 12 videos, 3 image projects = 12 statics), Christmas gifting season but NO dates anywhere.",
+ "product": "Hobo 2.0",
+ "product_key": "hobo 2.0",
+ "product_source": "built-in",
+ "theme": "christmas",
+ "theme_name": "Christmas",
+ "offer": "50% off + free pouch wallet",
+ "statics": [
+  "LC_261208_Hobo20_Christmas_B061_S01_lunchtagchai",
+  "LC_261208_Hobo20_Christmas_B061_S02_wrappingtabl",
+  "LC_261208_Hobo20_Christmas_B061_S03_twostrapbox",
+  "LC_261208_Hobo20_Christmas_B061_S04_shopstreetcl",
+  "LC_261208_Hobo20_Christmas_B061_S05_streetstrap",
+  "LC_261208_Hobo20_Christmas_B061_S06_cocoalock",
+  "LC_261208_Hobo20_Christmas_B061_S07_marketpocket",
+  "LC_261208_Hobo20_Christmas_B061_S08_escalatorcro",
+  "LC_261208_Hobo20_Christmas_B061_S09_chaircliptag",
+  "LC_261208_Hobo20_Christmas_B061_S10_stationpocke",
+  "LC_261208_Hobo20_Christmas_B061_S11_platformclip",
+  "LC_261208_Hobo20_Christmas_B061_S12_gatedinnersp"
+ ],
+ "videos": [
+  {
+   "name": "LC_261208_Hobo20_Christmas_B061_P01_H1_carolscrowd",
+   "id": "P01H1",
+   "format": "ugc",
+   "engine": "storyboard",
+   "hook": "H1",
+   "ugc": {
+    "script": "U01",
+    "angle": "carolscrowd",
+    "words": 197,
+    "structure": "old_habit",
+    "hook": {
+     "type": "question",
+     "label": "STILL HOLDING IT?",
+     "feature": null
+    },
+    "alt_hooks": [
+     {
+      "text": "Watch the two zipper pulls on this handbag clip together.",
+      "type": "promise",
+      "label": "WATCH THE ZIPPER",
+      "feature": null,
+      "show": [
+       "zip_hand",
+       "lock"
+      ]
+     },
+     {
+      "text": "Packed holiday crowd, and one hand never leaves her handbag.",
+      "type": "problem",
+      "label": "HAND ON IT",
+      "feature": null,
+      "show": [
+       "worn",
+       "walking"
+      ]
+     },
+     {
+      "text": "Before you join a holiday crowd, see this handbag's zipper clip shut.",
+      "type": "warning",
+      "label": "SEE IT LOCK",
+      "feature": null,
+      "show": [
+       "lock",
+       "worn"
+      ]
+     }
+    ],
+    "numbers": [],
+    "alt_shots": {
+     "Watch the two zipper pulls on this handbag clip together.": [
+      [
+       "1juPX-JUyhBssX6HkWEaTlZSS1WdrwQZz",
+       0.2,
+       1.0
+      ],
+      [
+       "1GxB8sUITUM8oVrNzP6l-yCLHyvM55Jxj",
+       16.2,
+       1.0
+      ]
+     ],
+     "Packed holiday crowd, and one hand never leaves her handbag.": [
+      [
+       "1xckKfgWOCLTomMMu9jksmpS5IW_mI78-",
+       1.2,
+       1.0
+      ],
+      [
+       "102anEGqkM2gnS6c0FR615wAqdjCFVxhR",
+       1.0,
+       1.0
+      ]
+     ],
+     "Before you join a holiday crowd, see this handbag's zipper clip shut.": [
+      [
+       "ai/clips/AC09_c.mp4",
+       0.0,
+       1.0
+      ],
+      [
+       "1jj9bUZ0Abd154CbKbjT6OU8I_pBoYg7S",
+       0.3,
+       1.0
+      ]
+     ]
+    }
+   },
+   "est_seconds": 60.7,
+   "project": "P01",
+   "hook_text": "Still holding your handbag shut in every holiday crowd?",
+   "hook_label": "STILL HOLDING IT?",
+   "hook_type": "question",
+   "opening_shot": [
+    "1KrR781UEs1Kq_ZgfUAylQx5lumykwiBB",
+    0.3
+   ]
+  },
+  {
+   "name": "LC_261208_Hobo20_Christmas_B061_P01_H2_carolscrowd",
+   "id": "P01H2",
+   "format": "ugc",
+   "engine": "storyboard",
+   "hook": "H2",
+   "ugc": {
+    "script": "U01",
+    "angle": "carolscrowd",
+    "words": 197,
+    "structure": "old_habit",
+    "hook": {
+     "type": "question",
+     "label": "STILL HOLDING IT?",
+     "feature": null
+    },
+    "alt_hooks": [
+     {
+      "text": "Watch the two zipper pulls on this handbag clip together.",
+      "type": "promise",
+      "label": "WATCH THE ZIPPER",
+      "feature": null,
+      "show": [
+       "zip_hand",
+       "lock"
+      ]
+     },
+     {
+      "text": "Packed holiday crowd, and one hand never leaves her handbag.",
+      "type": "problem",
+      "label": "HAND ON IT",
+      "feature": null,
+      "show": [
+       "worn",
+       "walking"
+      ]
+     },
+     {
+      "text": "Before you join a holiday crowd, see this handbag's zipper clip shut.",
+      "type": "warning",
+      "label": "SEE IT LOCK",
+      "feature": null,
+      "show": [
+       "lock",
+       "worn"
+      ]
+     }
+    ],
+    "numbers": [],
+    "alt_shots": {
+     "Watch the two zipper pulls on this handbag clip together.": [
+      [
+       "1juPX-JUyhBssX6HkWEaTlZSS1WdrwQZz",
+       0.2,
+       1.0
+      ],
+      [
+       "1GxB8sUITUM8oVrNzP6l-yCLHyvM55Jxj",
+       16.2,
+       1.0
+      ]
+     ],
+     "Packed holiday crowd, and one hand never leaves her handbag.": [
+      [
+       "1xckKfgWOCLTomMMu9jksmpS5IW_mI78-",
+       1.2,
+       1.0
+      ],
+      [
+       "102anEGqkM2gnS6c0FR615wAqdjCFVxhR",
+       1.0,
+       1.0
+      ]
+     ],
+     "Before you join a holiday crowd, see this handbag's zipper clip shut.": [
+      [
+       "ai/clips/AC09_c.mp4",
+       0.0,
+       1.0
+      ],
+      [
+       "1jj9bUZ0Abd154CbKbjT6OU8I_pBoYg7S",
+       0.3,
+       1.0
+      ]
+     ]
+    }
+   },
+   "est_seconds": 61.1,
+   "project": "P01",
+   "hook_text": "Watch the two zipper pulls on this handbag clip together.",
+   "hook_label": "WATCH THE ZIPPER",
+   "hook_type": "promise",
+   "opening_shot": [
+    "1juPX-JUyhBssX6HkWEaTlZSS1WdrwQZz",
+    0.2
+   ],
+   "hook_source": "script"
+  },
+  {
+   "name": "LC_261208_Hobo20_Christmas_B061_P01_H3_carolscrowd",
+   "id": "P01H3",
+   "format": "ugc",
+   "engine": "storyboard",
+   "hook": "H3",
+   "ugc": {
+    "script": "U01",
+    "angle": "carolscrowd",
+    "words": 197,
+    "structure": "old_habit",
+    "hook": {
+     "type": "question",
+     "label": "STILL HOLDING IT?",
+     "feature": null
+    },
+    "alt_hooks": [
+     {
+      "text": "Watch the two zipper pulls on this handbag clip together.",
+      "type": "promise",
+      "label": "WATCH THE ZIPPER",
+      "feature": null,
+      "show": [
+       "zip_hand",
+       "lock"
+      ]
+     },
+     {
+      "text": "Packed holiday crowd, and one hand never leaves her handbag.",
+      "type": "problem",
+      "label": "HAND ON IT",
+      "feature": null,
+      "show": [
+       "worn",
+       "walking"
+      ]
+     },
+     {
+      "text": "Before you join a holiday crowd, see this handbag's zipper clip shut.",
+      "type": "warning",
+      "label": "SEE IT LOCK",
+      "feature": null,
+      "show": [
+       "lock",
+       "worn"
+      ]
+     }
+    ],
+    "numbers": [],
+    "alt_shots": {
+     "Watch the two zipper pulls on this handbag clip together.": [
+      [
+       "1juPX-JUyhBssX6HkWEaTlZSS1WdrwQZz",
+       0.2,
+       1.0
+      ],
+      [
+       "1GxB8sUITUM8oVrNzP6l-yCLHyvM55Jxj",
+       16.2,
+       1.0
+      ]
+     ],
+     "Packed holiday crowd, and one hand never leaves her handbag.": [
+      [
+       "1xckKfgWOCLTomMMu9jksmpS5IW_mI78-",
+       1.2,
+       1.0
+      ],
+      [
+       "102anEGqkM2gnS6c0FR615wAqdjCFVxhR",
+       1.0,
+       1.0
+      ]
+     ],
+     "Before you join a holiday crowd, see this handbag's zipper clip shut.": [
+      [
+       "ai/clips/AC09_c.mp4",
+       0.0,
+       1.0
+      ],
+      [
+       "1jj9bUZ0Abd154CbKbjT6OU8I_pBoYg7S",
+       0.3,
+       1.0
+      ]
+     ]
+    }
+   },
+   "est_seconds": 61.1,
+   "project": "P01",
+   "hook_text": "Packed holiday crowd, and one hand never leaves her handbag.",
+   "hook_label": "HAND ON IT",
+   "hook_type": "problem",
+   "opening_shot": [
+    "1xckKfgWOCLTomMMu9jksmpS5IW_mI78-",
+    1.2
+   ],
+   "hook_source": "script"
+  },
+  {
+   "name": "LC_261208_Hobo20_Christmas_B061_P01_H4_carolscrowd",
+   "id": "P01H4",
+   "format": "ugc",
+   "engine": "storyboard",
+   "hook": "H4",
+   "ugc": {
+    "script": "U01",
+    "angle": "carolscrowd",
+    "words": 197,
+    "structure": "old_habit",
+    "hook": {
+     "type": "question",
+     "label": "STILL HOLDING IT?",
+     "feature": null
+    },
+    "alt_hooks": [
+     {
+      "text": "Watch the two zipper pulls on this handbag clip together.",
+      "type": "promise",
+      "label": "WATCH THE ZIPPER",
+      "feature": null,
+      "show": [
+       "zip_hand",
+       "lock"
+      ]
+     },
+     {
+      "text": "Packed holiday crowd, and one hand never leaves her handbag.",
+      "type": "problem",
+      "label": "HAND ON IT",
+      "feature": null,
+      "show": [
+       "worn",
+       "walking"
+      ]
+     },
+     {
+      "text": "Before you join a holiday crowd, see this handbag's zipper clip shut.",
+      "type": "warning",
+      "label": "SEE IT LOCK",
+      "feature": null,
+      "show": [
+       "lock",
+       "worn"
+      ]
+     }
+    ],
+    "numbers": [],
+    "alt_shots": {
+     "Watch the two zipper pulls on this handbag clip together.": [
+      [
+       "1juPX-JUyhBssX6HkWEaTlZSS1WdrwQZz",
+       0.2,
+       1.0
+      ],
+      [
+       "1GxB8sUITUM8oVrNzP6l-yCLHyvM55Jxj",
+       16.2,
+       1.0
+      ]
+     ],
+     "Packed holiday crowd, and one hand never leaves her handbag.": [
+      [
+       "1xckKfgWOCLTomMMu9jksmpS5IW_mI78-",
+       1.2,
+       1.0
+      ],
+      [
+       "102anEGqkM2gnS6c0FR615wAqdjCFVxhR",
+       1.0,
+       1.0
+      ]
+     ],
+     "Before you join a holiday crowd, see this handbag's zipper clip shut.": [
+      [
+       "ai/clips/AC09_c.mp4",
+       0.0,
+       1.0
+      ],
+      [
+       "1jj9bUZ0Abd154CbKbjT6OU8I_pBoYg7S",
+       0.3,
+       1.0
+      ]
+     ]
+    }
+   },
+   "est_seconds": 61.8,
+   "project": "P01",
+   "hook_text": "Before you join a holiday crowd, see this handbag's zipper clip shut.",
+   "hook_label": "SEE IT LOCK",
+   "hook_type": "warning",
+   "opening_shot": [
+    "ai/clips/AC09_c.mp4",
+    0.0
+   ],
+   "hook_source": "script"
+  },
+  {
+   "name": "LC_261208_Hobo20_Christmas_B061_P02_H1_momslunch",
+   "id": "P02H1",
+   "format": "ugc",
+   "engine": "storyboard",
+   "hook": "H1",
+   "ugc": {
+    "script": "U02",
+    "angle": "momslunch",
+    "words": 195,
+    "structure": "gift_reveal",
+    "hook": {
+     "type": "question",
+     "label": "EYES ON IT",
+     "feature": null
+    },
+    "alt_hooks": [
+     {
+      "text": "Watch this strap clip a handbag to a restaurant chair.",
+      "type": "promise",
+      "label": "WATCH THIS STRAP",
+      "feature": null,
+      "show": [
+       "tie",
+       "placed"
+      ]
+     },
+     {
+      "text": "Before you wrap another scarf for Mom, look at this handbag.",
+      "type": "warning",
+      "label": "BEFORE YOU WRAP",
+      "feature": null,
+      "show": [
+       "handheld",
+       "tie"
+      ]
+     },
+     {
+      "text": "Packed restaurant, and Mom keeps turning around to check her handbag.",
+      "type": "problem",
+      "label": "CHECKING AGAIN",
+      "feature": null,
+      "show": [
+       "worn",
+       "cafe"
+      ]
+     }
+    ],
+    "numbers": [],
+    "alt_shots": {
+     "Watch this strap clip a handbag to a restaurant chair.": [
+      [
+       "1PkP56aGjs6ZI2Hr3tRpJz4Qyy8hSN5qT",
+       6.6,
+       1.0
+      ],
+      [
+       "1PkP56aGjs6ZI2Hr3tRpJz4Qyy8hSN5qT",
+       9.5,
+       1.0,
+       {
+        "zoom": [
+         1.3,
+         1.36
+        ],
+        "focus": [
+         0.5,
+         0.55
+        ]
+       }
+      ]
+     ],
+     "Before you wrap another scarf for Mom, look at this handbag.": [
+      [
+       "1-9zQrGLHjuze_qWD0LOSugGqZivp7HPR",
+       0.3,
+       1.0
+      ],
+      [
+       "1EUn2G9e3MybyEgwQsdUaXgsbXu3bQXfa",
+       0.5,
+       1.0
+      ]
+     ],
+     "Packed restaurant, and Mom keeps turning around to check her handbag.": [
+      [
+       "ai/clips/AC13_c.mp4",
+       0.0,
+       1.0
+      ],
+      [
+       "1PkP56aGjs6ZI2Hr3tRpJz4Qyy8hSN5qT",
+       0.3,
+       1.0
+      ]
+     ]
+    }
+   },
+   "est_seconds": 60.1,
+   "project": "P02",
+   "hook_text": "Does your mom keep turning around to check her bag at lunch?",
+   "hook_label": "EYES ON IT",
+   "hook_type": "question",
+   "opening_shot": [
+    "1PkP56aGjs6ZI2Hr3tRpJz4Qyy8hSN5qT",
+    3.6
+   ]
+  },
+  {
+   "name": "LC_261208_Hobo20_Christmas_B061_P02_H2_momslunch",
+   "id": "P02H2",
+   "format": "ugc",
+   "engine": "storyboard",
+   "hook": "H2",
+   "ugc": {
+    "script": "U02",
+    "angle": "momslunch",
+    "words": 195,
+    "structure": "gift_reveal",
+    "hook": {
+     "type": "question",
+     "label": "EYES ON IT",
+     "feature": null
+    },
+    "alt_hooks": [
+     {
+      "text": "Watch this strap clip a handbag to a restaurant chair.",
+      "type": "promise",
+      "label": "WATCH THIS STRAP",
+      "feature": null,
+      "show": [
+       "tie",
+       "placed"
+      ]
+     },
+     {
+      "text": "Before you wrap another scarf for Mom, look at this handbag.",
+      "type": "warning",
+      "label": "BEFORE YOU WRAP",
+      "feature": null,
+      "show": [
+       "handheld",
+       "tie"
+      ]
+     },
+     {
+      "text": "Packed restaurant, and Mom keeps turning around to check her handbag.",
+      "type": "problem",
+      "label": "CHECKING AGAIN",
+      "feature": null,
+      "show": [
+       "worn",
+       "cafe"
+      ]
+     }
+    ],
+    "numbers": [],
+    "alt_shots": {
+     "Watch this strap clip a handbag to a restaurant chair.": [
+      [
+       "1PkP56aGjs6ZI2Hr3tRpJz4Qyy8hSN5qT",
+       6.6,
+       1.0
+      ],
+      [
+       "1PkP56aGjs6ZI2Hr3tRpJz4Qyy8hSN5qT",
+       9.5,
+       1.0,
+       {
+        "zoom": [
+         1.3,
+         1.36
+        ],
+        "focus": [
+         0.5,
+         0.55
+        ]
+       }
+      ]
+     ],
+     "Before you wrap another scarf for Mom, look at this handbag.": [
+      [
+       "1-9zQrGLHjuze_qWD0LOSugGqZivp7HPR",
+       0.3,
+       1.0
+      ],
+      [
+       "1EUn2G9e3MybyEgwQsdUaXgsbXu3bQXfa",
+       0.5,
+       1.0
+      ]
+     ],
+     "Packed restaurant, and Mom keeps turning around to check her handbag.": [
+      [
+       "ai/clips/AC13_c.mp4",
+       0.0,
+       1.0
+      ],
+      [
+       "1PkP56aGjs6ZI2Hr3tRpJz4Qyy8hSN5qT",
+       0.3,
+       1.0
+      ]
+     ]
+    }
+   },
+   "est_seconds": 59.4,
+   "project": "P02",
+   "hook_text": "Watch this strap clip a handbag to a restaurant chair.",
+   "hook_label": "WATCH THIS STRAP",
+   "hook_type": "promise",
+   "opening_shot": [
+    "1PkP56aGjs6ZI2Hr3tRpJz4Qyy8hSN5qT",
+    6.6
+   ],
+   "hook_source": "script"
+  },
+  {
+   "name": "LC_261208_Hobo20_Christmas_B061_P02_H3_momslunch",
+   "id": "P02H3",
+   "format": "ugc",
+   "engine": "storyboard",
+   "hook": "H3",
+   "ugc": {
+    "script": "U02",
+    "angle": "momslunch",
+    "words": 195,
+    "structure": "gift_reveal",
+    "hook": {
+     "type": "question",
+     "label": "EYES ON IT",
+     "feature": null
+    },
+    "alt_hooks": [
+     {
+      "text": "Watch this strap clip a handbag to a restaurant chair.",
+      "type": "promise",
+      "label": "WATCH THIS STRAP",
+      "feature": null,
+      "show": [
+       "tie",
+       "placed"
+      ]
+     },
+     {
+      "text": "Before you wrap another scarf for Mom, look at this handbag.",
+      "type": "warning",
+      "label": "BEFORE YOU WRAP",
+      "feature": null,
+      "show": [
+       "handheld",
+       "tie"
+      ]
+     },
+     {
+      "text": "Packed restaurant, and Mom keeps turning around to check her handbag.",
+      "type": "problem",
+      "label": "CHECKING AGAIN",
+      "feature": null,
+      "show": [
+       "worn",
+       "cafe"
+      ]
+     }
+    ],
+    "numbers": [],
+    "alt_shots": {
+     "Watch this strap clip a handbag to a restaurant chair.": [
+      [
+       "1PkP56aGjs6ZI2Hr3tRpJz4Qyy8hSN5qT",
+       6.6,
+       1.0
+      ],
+      [
+       "1PkP56aGjs6ZI2Hr3tRpJz4Qyy8hSN5qT",
+       9.5,
+       1.0,
+       {
+        "zoom": [
+         1.3,
+         1.36
+        ],
+        "focus": [
+         0.5,
+         0.55
+        ]
+       }
+      ]
+     ],
+     "Before you wrap another scarf for Mom, look at this handbag.": [
+      [
+       "1-9zQrGLHjuze_qWD0LOSugGqZivp7HPR",
+       0.3,
+       1.0
+      ],
+      [
+       "1EUn2G9e3MybyEgwQsdUaXgsbXu3bQXfa",
+       0.5,
+       1.0
+      ]
+     ],
+     "Packed restaurant, and Mom keeps turning around to check her handbag.": [
+      [
+       "ai/clips/AC13_c.mp4",
+       0.0,
+       1.0
+      ],
+      [
+       "1PkP56aGjs6ZI2Hr3tRpJz4Qyy8hSN5qT",
+       0.3,
+       1.0
+      ]
+     ]
+    }
+   },
+   "est_seconds": 59.7,
+   "project": "P02",
+   "hook_text": "Before you wrap another scarf for Mom, look at this handbag.",
+   "hook_label": "BEFORE YOU WRAP",
+   "hook_type": "warning",
+   "opening_shot": [
+    "1-9zQrGLHjuze_qWD0LOSugGqZivp7HPR",
+    0.3
+   ],
+   "hook_source": "script"
+  },
+  {
+   "name": "LC_261208_Hobo20_Christmas_B061_P02_H4_momslunch",
+   "id": "P02H4",
+   "format": "ugc",
+   "engine": "storyboard",
+   "hook": "H4",
+   "ugc": {
+    "script": "U02",
+    "angle": "momslunch",
+    "words": 195,
+    "structure": "gift_reveal",
+    "hook": {
+     "type": "question",
+     "label": "EYES ON IT",
+     "feature": null
+    },
+    "alt_hooks": [
+     {
+      "text": "Watch this strap clip a handbag to a restaurant chair.",
+      "type": "promise",
+      "label": "WATCH THIS STRAP",
+      "feature": null,
+      "show": [
+       "tie",
+       "placed"
+      ]
+     },
+     {
+      "text": "Before you wrap another scarf for Mom, look at this handbag.",
+      "type": "warning",
+      "label": "BEFORE YOU WRAP",
+      "feature": null,
+      "show": [
+       "handheld",
+       "tie"
+      ]
+     },
+     {
+      "text": "Packed restaurant, and Mom keeps turning around to check her handbag.",
+      "type": "problem",
+      "label": "CHECKING AGAIN",
+      "feature": null,
+      "show": [
+       "worn",
+       "cafe"
+      ]
+     }
+    ],
+    "numbers": [],
+    "alt_shots": {
+     "Watch this strap clip a handbag to a restaurant chair.": [
+      [
+       "1PkP56aGjs6ZI2Hr3tRpJz4Qyy8hSN5qT",
+       6.6,
+       1.0
+      ],
+      [
+       "1PkP56aGjs6ZI2Hr3tRpJz4Qyy8hSN5qT",
+       9.5,
+       1.0,
+       {
+        "zoom": [
+         1.3,
+         1.36
+        ],
+        "focus": [
+         0.5,
+         0.55
+        ]
+       }
+      ]
+     ],
+     "Before you wrap another scarf for Mom, look at this handbag.": [
+      [
+       "1-9zQrGLHjuze_qWD0LOSugGqZivp7HPR",
+       0.3,
+       1.0
+      ],
+      [
+       "1EUn2G9e3MybyEgwQsdUaXgsbXu3bQXfa",
+       0.5,
+       1.0
+      ]
+     ],
+     "Packed restaurant, and Mom keeps turning around to check her handbag.": [
+      [
+       "ai/clips/AC13_c.mp4",
+       0.0,
+       1.0
+      ],
+      [
+       "1PkP56aGjs6ZI2Hr3tRpJz4Qyy8hSN5qT",
+       0.3,
+       1.0
+      ]
+     ]
+    }
+   },
+   "est_seconds": 59.7,
+   "project": "P02",
+   "hook_text": "Packed restaurant, and Mom keeps turning around to check her handbag.",
+   "hook_label": "CHECKING AGAIN",
+   "hook_type": "problem",
+   "opening_shot": [
+    "ai/clips/AC13_c.mp4",
+    0.0
+   ],
+   "hook_source": "script"
+  },
+  {
+   "name": "LC_261208_Hobo20_Christmas_B061_P03_H1_trainhome",
+   "id": "P03H1",
+   "format": "ugc",
+   "engine": "storyboard",
+   "hook": "H1",
+   "ugc": {
+    "script": "U03",
+    "angle": "trainhome",
+    "words": 211,
+    "structure": "trip_home",
+    "hook": {
+     "type": "question",
+     "label": "DIGGING AGAIN?",
+     "feature": null
+    },
+    "alt_hooks": [
+     {
+      "text": "Packed station at Christmas, the line waits while you hunt for your ticket.",
+      "type": "problem",
+      "label": "PACKED STATION",
+      "feature": null,
+      "show": [
+       "walking",
+       "worn"
+      ]
+     },
+     {
+      "text": "Before your train home, see the zip pocket on this handbag's back.",
+      "type": "warning",
+      "label": "THE BACK POCKET",
+      "feature": null,
+      "show": [
+       "pocket",
+       "handheld"
+      ]
+     },
+     {
+      "text": "How to grab your ticket at a packed gate, bag still zipped.",
+      "type": "promise",
+      "label": "TICKET OUT FAST",
+      "feature": null,
+      "show": [
+       "zip_hand",
+       "pocket"
+      ]
+     }
+    ],
+    "numbers": [],
+    "alt_shots": {
+     "Packed station at Christmas, the line waits while you hunt for your ticket.": [
+      [
+       "ai/clips/AC08_c.mp4",
+       0.0,
+       1.0
+      ],
+      [
+       "1By6UDK_b53k698DQJcy_d5kLxJFwhmdA",
+       2.5,
+       1.0
+      ]
+     ],
+     "Before your train home, see the zip pocket on this handbag's back.": [
+      [
+       "1V3yUdzGCQMe_CZ07LK_a5JWh90m83wYG",
+       5.62,
+       1.0
+      ],
+      [
+       "1BIyTpW4MOBNJ3dCrNJ24FmqaoI8gTMnz",
+       9.5,
+       1.0
+      ]
+     ],
+     "How to grab your ticket at a packed gate, bag still zipped.": [
+      [
+       "19MHATytTVepRgB8uaSuF6h6ByeNKLBhU",
+       1.8,
+       1.0
+      ],
+      [
+       "1IGWx7rvSoT1FPx1elh5QU06GiMi7CTvO",
+       0.5,
+       1.0
+      ]
+     ]
+    }
+   },
+   "est_seconds": 64.9,
+   "project": "P03",
+   "hook_text": "Digging for your train ticket in your handbag, line behind you?",
+   "hook_label": "DIGGING AGAIN?",
+   "hook_type": "question",
+   "opening_shot": [
+    "1xU8OFFVFjK_V-HnBVHxxGHWx3GfB9spm",
+    3.93
+   ]
+  },
+  {
+   "name": "LC_261208_Hobo20_Christmas_B061_P03_H2_trainhome",
+   "id": "P03H2",
+   "format": "ugc",
+   "engine": "storyboard",
+   "hook": "H2",
+   "ugc": {
+    "script": "U03",
+    "angle": "trainhome",
+    "words": 211,
+    "structure": "trip_home",
+    "hook": {
+     "type": "question",
+     "label": "DIGGING AGAIN?",
+     "feature": null
+    },
+    "alt_hooks": [
+     {
+      "text": "Packed station at Christmas, the line waits while you hunt for your ticket.",
+      "type": "problem",
+      "label": "PACKED STATION",
+      "feature": null,
+      "show": [
+       "walking",
+       "worn"
+      ]
+     },
+     {
+      "text": "Before your train home, see the zip pocket on this handbag's back.",
+      "type": "warning",
+      "label": "THE BACK POCKET",
+      "feature": null,
+      "show": [
+       "pocket",
+       "handheld"
+      ]
+     },
+     {
+      "text": "How to grab your ticket at a packed gate, bag still zipped.",
+      "type": "promise",
+      "label": "TICKET OUT FAST",
+      "feature": null,
+      "show": [
+       "zip_hand",
+       "pocket"
+      ]
+     }
+    ],
+    "numbers": [],
+    "alt_shots": {
+     "Packed station at Christmas, the line waits while you hunt for your ticket.": [
+      [
+       "ai/clips/AC08_c.mp4",
+       0.0,
+       1.0
+      ],
+      [
+       "1By6UDK_b53k698DQJcy_d5kLxJFwhmdA",
+       2.5,
+       1.0
+      ]
+     ],
+     "Before your train home, see the zip pocket on this handbag's back.": [
+      [
+       "1V3yUdzGCQMe_CZ07LK_a5JWh90m83wYG",
+       5.62,
+       1.0
+      ],
+      [
+       "1BIyTpW4MOBNJ3dCrNJ24FmqaoI8gTMnz",
+       9.5,
+       1.0
+      ]
+     ],
+     "How to grab your ticket at a packed gate, bag still zipped.": [
+      [
+       "19MHATytTVepRgB8uaSuF6h6ByeNKLBhU",
+       1.8,
+       1.0
+      ],
+      [
+       "1IGWx7rvSoT1FPx1elh5QU06GiMi7CTvO",
+       0.5,
+       1.0
+      ]
+     ]
+    }
+   },
+   "est_seconds": 65.6,
+   "project": "P03",
+   "hook_text": "Packed station at Christmas, the line waits while you hunt for your ticket.",
+   "hook_label": "PACKED STATION",
+   "hook_type": "problem",
+   "opening_shot": [
+    "ai/clips/AC08_c.mp4",
+    0.0
+   ],
+   "hook_source": "script"
+  },
+  {
+   "name": "LC_261208_Hobo20_Christmas_B061_P03_H3_trainhome",
+   "id": "P03H3",
+   "format": "ugc",
+   "engine": "storyboard",
+   "hook": "H3",
+   "ugc": {
+    "script": "U03",
+    "angle": "trainhome",
+    "words": 211,
+    "structure": "trip_home",
+    "hook": {
+     "type": "question",
+     "label": "DIGGING AGAIN?",
+     "feature": null
+    },
+    "alt_hooks": [
+     {
+      "text": "Packed station at Christmas, the line waits while you hunt for your ticket.",
+      "type": "problem",
+      "label": "PACKED STATION",
+      "feature": null,
+      "show": [
+       "walking",
+       "worn"
+      ]
+     },
+     {
+      "text": "Before your train home, see the zip pocket on this handbag's back.",
+      "type": "warning",
+      "label": "THE BACK POCKET",
+      "feature": null,
+      "show": [
+       "pocket",
+       "handheld"
+      ]
+     },
+     {
+      "text": "How to grab your ticket at a packed gate, bag still zipped.",
+      "type": "promise",
+      "label": "TICKET OUT FAST",
+      "feature": null,
+      "show": [
+       "zip_hand",
+       "pocket"
+      ]
+     }
+    ],
+    "numbers": [],
+    "alt_shots": {
+     "Packed station at Christmas, the line waits while you hunt for your ticket.": [
+      [
+       "ai/clips/AC08_c.mp4",
+       0.0,
+       1.0
+      ],
+      [
+       "1By6UDK_b53k698DQJcy_d5kLxJFwhmdA",
+       2.5,
+       1.0
+      ]
+     ],
+     "Before your train home, see the zip pocket on this handbag's back.": [
+      [
+       "1V3yUdzGCQMe_CZ07LK_a5JWh90m83wYG",
+       5.62,
+       1.0
+      ],
+      [
+       "1BIyTpW4MOBNJ3dCrNJ24FmqaoI8gTMnz",
+       9.5,
+       1.0
+      ]
+     ],
+     "How to grab your ticket at a packed gate, bag still zipped.": [
+      [
+       "19MHATytTVepRgB8uaSuF6h6ByeNKLBhU",
+       1.8,
+       1.0
+      ],
+      [
+       "1IGWx7rvSoT1FPx1elh5QU06GiMi7CTvO",
+       0.5,
+       1.0
+      ]
+     ]
+    }
+   },
+   "est_seconds": 65.3,
+   "project": "P03",
+   "hook_text": "Before your train home, see the zip pocket on this handbag's back.",
+   "hook_label": "THE BACK POCKET",
+   "hook_type": "warning",
+   "opening_shot": [
+    "1V3yUdzGCQMe_CZ07LK_a5JWh90m83wYG",
+    5.62
+   ],
+   "hook_source": "script"
+  },
+  {
+   "name": "LC_261208_Hobo20_Christmas_B061_P03_H4_trainhome",
+   "id": "P03H4",
+   "format": "ugc",
+   "engine": "storyboard",
+   "hook": "H4",
+   "ugc": {
+    "script": "U03",
+    "angle": "trainhome",
+    "words": 211,
+    "structure": "trip_home",
+    "hook": {
+     "type": "question",
+     "label": "DIGGING AGAIN?",
+     "feature": null
+    },
+    "alt_hooks": [
+     {
+      "text": "Packed station at Christmas, the line waits while you hunt for your ticket.",
+      "type": "problem",
+      "label": "PACKED STATION",
+      "feature": null,
+      "show": [
+       "walking",
+       "worn"
+      ]
+     },
+     {
+      "text": "Before your train home, see the zip pocket on this handbag's back.",
+      "type": "warning",
+      "label": "THE BACK POCKET",
+      "feature": null,
+      "show": [
+       "pocket",
+       "handheld"
+      ]
+     },
+     {
+      "text": "How to grab your ticket at a packed gate, bag still zipped.",
+      "type": "promise",
+      "label": "TICKET OUT FAST",
+      "feature": null,
+      "show": [
+       "zip_hand",
+       "pocket"
+      ]
+     }
+    ],
+    "numbers": [],
+    "alt_shots": {
+     "Packed station at Christmas, the line waits while you hunt for your ticket.": [
+      [
+       "ai/clips/AC08_c.mp4",
+       0.0,
+       1.0
+      ],
+      [
+       "1By6UDK_b53k698DQJcy_d5kLxJFwhmdA",
+       2.5,
+       1.0
+      ]
+     ],
+     "Before your train home, see the zip pocket on this handbag's back.": [
+      [
+       "1V3yUdzGCQMe_CZ07LK_a5JWh90m83wYG",
+       5.62,
+       1.0
+      ],
+      [
+       "1BIyTpW4MOBNJ3dCrNJ24FmqaoI8gTMnz",
+       9.5,
+       1.0
+      ]
+     ],
+     "How to grab your ticket at a packed gate, bag still zipped.": [
+      [
+       "19MHATytTVepRgB8uaSuF6h6ByeNKLBhU",
+       1.8,
+       1.0
+      ],
+      [
+       "1IGWx7rvSoT1FPx1elh5QU06GiMi7CTvO",
+       0.5,
+       1.0
+      ]
+     ]
+    }
+   },
+   "est_seconds": 65.3,
+   "project": "P03",
+   "hook_text": "How to grab your ticket at a packed gate, bag still zipped.",
+   "hook_label": "TICKET OUT FAST",
+   "hook_type": "promise",
+   "opening_shot": [
+    "19MHATytTVepRgB8uaSuF6h6ByeNKLBhU",
+    1.8
+   ],
+   "hook_source": "script"
+  }
+ ],
+ "tts_lines": 33,
+ "tts_dupes": {},
+ "est_credits": 42.7,
+ "budget": 1000.0,
+ "colour_images": {
+  "Galaxy Black": "/tmp/run/hobo20-weekly-1208/site/hobo_2_0_colour_galaxy_black.jpg",
+  "Dark Sienna": "/tmp/run/hobo20-weekly-1208/site/hobo_2_0_colour_dark_sienna.jpg",
+  "Beige": "/tmp/run/hobo20-weekly-1208/site/hobo_2_0_colour_beige.jpg"
+ },
+ "packshots": [
+  "/tmp/run/hobo20-weekly-1208/site/hobo_2_0_colour_galaxy_black.jpg",
+  "/tmp/run/hobo20-weekly-1208/site/hobo_2_0_colour_dark_sienna.jpg",
+  "/tmp/run/hobo20-weekly-1208/site/hobo_2_0_colour_beige.jpg"
+ ],
+ "brief": null,
+ "ai": {
+  "stills": 12,
+  "clips": 2,
+  "est_credits": 47.0,
+  "budget": {
+   "cap": 1000.0,
+   "tts_est": 13.5,
+   "reserve": 8.0
+  },
+  "scenes": [
+   "p01_s05_street_strap",
+   "p01_s06_cocoa_lock",
+   "p01_s07_market_pocket",
+   "p01_s08_escalator_cross",
+   "p02_s01_lunch_tag_chair",
+   "p02_s02_wrapping_table",
+   "p02_s03_two_strap_box",
+   "p02_s04_shop_street_clip",
+   "p03_s09_chair_clip_tag",
+   "p03_s10_station_pocket",
+   "p03_s11_platform_clip",
+   "p03_s12_gate_dinner_split",
+   "xmas_market_walk",
+   "xmas_station_walk"
+  ],
+  "next": "python3 pipeline/ai_gen.py show --out /tmp/run/hobo20-weekly-1208"
+ },
+ "winners_source": null,
+ "winners_note": null,
+ "winners_used": [],
+ "unmatched_winners": [],
+ "warnings": [
+  "Hobo 2.0: reviews [7, 8, 6] left out: reviews.json does not say they are about this bag (Julian 2026-11-19: quotes only from reviews of the bag in the ad)",
+  "ideas: playbook keep_winners: no value static in this batch: a batch of 6+ statics carries the proven winners' layouts (pick your colour ROAS 2.93; set value 2.57) next to the new formats",
+  "ideas: playbook hook_third_person: P01 H3: 'Packed holiday crowd, and one hand never leaves her handbag.' talks about 'her' / 'him': the viewer is 'you'",
+  "ideas: S08: feature 'TWO STRAPS' is not one of Hobo 2.0's feature tags (CUT-RESISTANT STRAP, HIDDEN POCKETS, LOCKABLE ZIPPERS, RFID LINING, TABLE SECURITY STRAP): only a fact of the packet",
+  "ideas: S12: feature 'TWO STRAPS' is not one of Hobo 2.0's feature tags (CUT-RESISTANT STRAP, HIDDEN POCKETS, LOCKABLE ZIPPERS, RFID LINING, TABLE SECURITY STRAP): only a fact of the packet",
+  "ideas: 12 AI statics of 12 (12 designed ads, 0 studio scenes; about 12 credits plus retries)",
+  "re-plan: keeps batch number B061 (planned in this --out, not uploaded yet)",
+  "Hobo 2.0 has 4 earlier batch(es) in the novelty log: the statics start 4 step(s) further in their photo / headline cycle (other photos and captions than before)",
+  "AI b-roll (--ai): 8 clips of the real bag (xmas_party_table, xmas_station_walk, xmas_tree_floor, xmas_wrapping_hand, xmas_mantel, xmas_shop_street, xmas_door_hand, xmas_market_walk), ~63.5 credits with their start stills"
+ ],
+ "winner_reviews": false,
+ "seed": 1,
+ "hooks": 4,
+ "pipeline": "catalog",
+ "video_format": "ugc",
+ "ugc_numbers": [],
+ "voice": {
+  "voice_type": "element",
+  "voice_id": "241459b6-b4e8-4a2a-9868-da8bcdcd0558",
+  "speed": 1.0
+ },
+ "projects": [
+  {
+   "id": "P01",
+   "from_id": "V01",
+   "angle": "carolscrowd",
+   "engine": "storyboard",
+   "format": "ugc",
+   "hooks": [
+    {
+     "hook": "H1",
+     "id": "P01H1",
+     "name": "LC_261208_Hobo20_Christmas_B061_P01_H1_carolscrowd",
+     "hook_text": "Still holding your handbag shut in every holiday crowd?",
+     "label": "STILL HOLDING IT?",
+     "type": "question",
+     "shot": [
+      "1KrR781UEs1Kq_ZgfUAylQx5lumykwiBB",
+      0.3
+     ],
+     "est_seconds": 60.7
+    },
+    {
+     "hook": "H2",
+     "id": "P01H2",
+     "name": "LC_261208_Hobo20_Christmas_B061_P01_H2_carolscrowd",
+     "hook_text": "Watch the two zipper pulls on this handbag clip together.",
+     "label": "WATCH THE ZIPPER",
+     "type": "promise",
+     "shot": [
+      "1juPX-JUyhBssX6HkWEaTlZSS1WdrwQZz",
+      0.2
+     ],
+     "est_seconds": 61.1
+    },
+    {
+     "hook": "H3",
+     "id": "P01H3",
+     "name": "LC_261208_Hobo20_Christmas_B061_P01_H3_carolscrowd",
+     "hook_text": "Packed holiday crowd, and one hand never leaves her handbag.",
+     "label": "HAND ON IT",
+     "type": "problem",
+     "shot": [
+      "1xckKfgWOCLTomMMu9jksmpS5IW_mI78-",
+      1.2
+     ],
+     "est_seconds": 61.1
+    },
+    {
+     "hook": "H4",
+     "id": "P01H4",
+     "name": "LC_261208_Hobo20_Christmas_B061_P01_H4_carolscrowd",
+     "hook_text": "Before you join a holiday crowd, see this handbag's zipper clip shut.",
+     "label": "SEE IT LOCK",
+     "type": "warning",
+     "shot": [
+      "ai/clips/AC09_c.mp4",
+      0.0
+     ],
+     "est_seconds": 61.8
+    }
+   ]
+  },
+  {
+   "id": "P02",
+   "from_id": "V02",
+   "angle": "momslunch",
+   "engine": "storyboard",
+   "format": "ugc",
+   "hooks": [
+    {
+     "hook": "H1",
+     "id": "P02H1",
+     "name": "LC_261208_Hobo20_Christmas_B061_P02_H1_momslunch",
+     "hook_text": "Does your mom keep turning around to check her bag at lunch?",
+     "label": "EYES ON IT",
+     "type": "question",
+     "shot": [
+      "1PkP56aGjs6ZI2Hr3tRpJz4Qyy8hSN5qT",
+      3.6
+     ],
+     "est_seconds": 60.1
+    },
+    {
+     "hook": "H2",
+     "id": "P02H2",
+     "name": "LC_261208_Hobo20_Christmas_B061_P02_H2_momslunch",
+     "hook_text": "Watch this strap clip a handbag to a restaurant chair.",
+     "label": "WATCH THIS STRAP",
+     "type": "promise",
+     "shot": [
+      "1PkP56aGjs6ZI2Hr3tRpJz4Qyy8hSN5qT",
+      6.6
+     ],
+     "est_seconds": 59.4
+    },
+    {
+     "hook": "H3",
+     "id": "P02H3",
+     "name": "LC_261208_Hobo20_Christmas_B061_P02_H3_momslunch",
+     "hook_text": "Before you wrap another scarf for Mom, look at this handbag.",
+     "label": "BEFORE YOU WRAP",
+     "type": "warning",
+     "shot": [
+      "1-9zQrGLHjuze_qWD0LOSugGqZivp7HPR",
+      0.3
+     ],
+     "est_seconds": 59.7
+    },
+    {
+     "hook": "H4",
+     "id": "P02H4",
+     "name": "LC_261208_Hobo20_Christmas_B061_P02_H4_momslunch",
+     "hook_text": "Packed restaurant, and Mom keeps turning around to check her handbag.",
+     "label": "CHECKING AGAIN",
+     "type": "problem",
+     "shot": [
+      "ai/clips/AC13_c.mp4",
+      0.0
+     ],
+     "est_seconds": 59.7
+    }
+   ]
+  },
+  {
+   "id": "P03",
+   "from_id": "V03",
+   "angle": "trainhome",
+   "engine": "storyboard",
+   "format": "ugc",
+   "hooks": [
+    {
+     "hook": "H1",
+     "id": "P03H1",
+     "name": "LC_261208_Hobo20_Christmas_B061_P03_H1_trainhome",
+     "hook_text": "Digging for your train ticket in your handbag, line behind you?",
+     "label": "DIGGING AGAIN?",
+     "type": "question",
+     "shot": [
+      "1xU8OFFVFjK_V-HnBVHxxGHWx3GfB9spm",
+      3.93
+     ],
+     "est_seconds": 64.9
+    },
+    {
+     "hook": "H2",
+     "id": "P03H2",
+     "name": "LC_261208_Hobo20_Christmas_B061_P03_H2_trainhome",
+     "hook_text": "Packed station at Christmas, the line waits while you hunt for your ticket.",
+     "label": "PACKED STATION",
+     "type": "problem",
+     "shot": [
+      "ai/clips/AC08_c.mp4",
+      0.0
+     ],
+     "est_seconds": 65.6
+    },
+    {
+     "hook": "H3",
+     "id": "P03H3",
+     "name": "LC_261208_Hobo20_Christmas_B061_P03_H3_trainhome",
+     "hook_text": "Before your train home, see the zip pocket on this handbag's back.",
+     "label": "THE BACK POCKET",
+     "type": "warning",
+     "shot": [
+      "1V3yUdzGCQMe_CZ07LK_a5JWh90m83wYG",
+      5.62
+     ],
+     "est_seconds": 65.3
+    },
+    {
+     "hook": "H4",
+     "id": "P03H4",
+     "name": "LC_261208_Hobo20_Christmas_B061_P03_H4_trainhome",
+     "hook_text": "How to grab your ticket at a packed gate, bag still zipped.",
+     "label": "TICKET OUT FAST",
+     "type": "promise",
+     "shot": [
+      "19MHATytTVepRgB8uaSuF6h6ByeNKLBhU",
+      1.8
+     ],
+     "est_seconds": 65.3
+    }
+   ]
+  }
+ ],
+ "hooks_seed": 1
+}

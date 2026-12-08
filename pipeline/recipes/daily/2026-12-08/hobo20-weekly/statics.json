@@ -1,0 +1,222 @@
+{
+ "ads": [
+  {
+   "layout": "ad",
+   "photo": "ai/AS01.png",
+   "format": "lunch_tag_chair",
+   "words": [
+    "50% OFF",
+    "Hobo 2.0 for Mom",
+    "Clipped to her chair, so she stops checking."
+   ],
+   "headline": "Clipped to her chair, so she stops checking.",
+   "name": "LC_261208_Hobo20_Christmas_B061_S01_lunchtagchai",
+   "ai": {
+    "id": "AS01",
+    "scene": "p02_s01_lunch_tag_chair",
+    "colour": "Beige",
+    "format": "lunch_tag_chair",
+    "eye_ok": true
+   }
+  },
+  {
+   "layout": "ad",
+   "photo": "ai/AS02.png",
+   "format": "wrapping_table",
+   "words": [
+    "For Mom",
+    "50% OFF",
+    "Hobo 2.0 handbag + free pouch wallet"
+   ],
+   "headline": "Hobo 2.0 handbag + free pouch wallet",
+   "name": "LC_261208_Hobo20_Christmas_B061_S02_wrappingtabl",
+   "ai": {
+    "id": "AS02",
+    "scene": "p02_s02_wrapping_table",
+    "colour": "Galaxy Black",
+    "format": "wrapping_table"
+   }
+  },
+  {
+   "layout": "ad",
+   "photo": "ai/AS03.png",
+   "format": "two_strap_box",
+   "words": [
+    "50% OFF",
+    "For Mom: the Hobo 2.0",
+    "Two straps: handbag or crossbody."
+   ],
+   "headline": "Two straps: handbag or crossbody.",
+   "name": "LC_261208_Hobo20_Christmas_B061_S03_twostrapbox",
+   "ai": {
+    "id": "AS03",
+    "scene": "p02_s03_two_strap_box",
+    "colour": "Dark Sienna",
+    "format": "two_strap_box"
+   }
+  },
+  {
+   "layout": "ad",
+   "photo": "ai/AS04.png",
+   "format": "shop_street_clip",
+   "words": [
+    "50% OFF",
+    "Hobo 2.0 for Mom",
+    "Busy shops? Clipped shut, no one unzips it."
+   ],
+   "headline": "Busy shops? Clipped shut, no one unzips it.",
+   "name": "LC_261208_Hobo20_Christmas_B061_S04_shopstreetcl",
+   "ai": {
+    "id": "AS04",
+    "scene": "p02_s04_shop_street_clip",
+    "colour": "Galaxy Black",
+    "format": "shop_street_clip"
+   }
+  },
+  {
+   "layout": "ad",
+   "photo": "ai/AS05.png",
+   "format": "street_strap",
+   "words": [
+    "50% OFF",
+    "Hobo 2.0 handbag",
+    "Packed street. Its crossbody strap is cut-resistant."
+   ],
+   "headline": "Packed street. Its crossbody strap is cut-resistant.",
+   "name": "LC_261208_Hobo20_Christmas_B061_S05_streetstrap",
+   "ai": {
+    "id": "AS05",
+    "scene": "p01_s05_street_strap",
+    "colour": "Galaxy Black",
+    "format": "street_strap"
+   }
+  },
+  {
+   "layout": "ad",
+   "photo": "ai/AS06.png",
+   "format": "cocoa_lock",
+   "words": [
+    "HALF PRICE",
+    "Hobo 2.0 handbag",
+    "Cocoa in one hand, bag clipped shut."
+   ],
+   "headline": "Cocoa in one hand, bag clipped shut.",
+   "name": "LC_261208_Hobo20_Christmas_B061_S06_cocoalock",
+   "ai": {
+    "id": "AS06",
+    "scene": "p01_s06_cocoa_lock",
+    "colour": "Beige",
+    "format": "cocoa_lock"
+   }
+  },
+  {
+   "layout": "ad",
+   "photo": "ai/AS07.png",
+   "format": "market_pocket",
+   "words": [
+    "50% OFF",
+    "Hobo 2.0 handbag",
+    "Crowded market. Cards in a hidden zip pocket."
+   ],
+   "headline": "Crowded market. Cards in a hidden zip pocket.",
+   "name": "LC_261208_Hobo20_Christmas_B061_S07_marketpocket",
+   "ai": {
+    "id": "AS07",
+    "scene": "p01_s07_market_pocket",
+    "colour": "Dark Sienna",
+    "format": "market_pocket"
+   }
+  },
+  {
+   "layout": "ad",
+   "photo": "ai/AS08.png",
+   "format": "escalator_cross",
+   "words": [
+    "50% OFF",
+    "Hobo 2.0 handbag",
+    "Holiday rush? Wear it crossbody, hands free."
+   ],
+   "headline": "Holiday rush? Wear it crossbody, hands free.",
+   "name": "LC_261208_Hobo20_Christmas_B061_S08_escalatorcro",
+   "ai": {
+    "id": "AS08",
+    "scene": "p01_s08_escalator_cross",
+    "colour": "Galaxy Black",
+    "format": "escalator_cross"
+   }
+  },
+  {
+   "layout": "ad",
+   "photo": "ai/AS09.png",
+   "format": "chair_clip_tag",
+   "words": [
+    "50% OFF",
+    "Hobo 2.0 handbag",
+    "Dinner out? Its strap clips around your chair."
+   ],
+   "headline": "Dinner out? Its strap clips around your chair.",
+   "name": "LC_261208_Hobo20_Christmas_B061_S09_chaircliptag",
+   "ai": {
+    "id": "AS09",
+    "scene": "p03_s09_chair_clip_tag",
+    "colour": "Galaxy Black",
+    "format": "chair_clip_tag"
+   }
+  },
+  {
+   "layout": "ad",
+   "photo": "ai/AS10.png",
+   "format": "station_pocket",
+   "words": [
+    "50% OFF",
+    "Hobo 2.0 handbag",
+    "Train ticket in the zip pocket on the back."
+   ],
+   "headline": "Ticket in the zip pocket on the back.",
+   "name": "LC_261208_Hobo20_Christmas_B061_S10_stationpocke",
+   "ai": {
+    "id": "AS10",
+    "scene": "p03_s10_station_pocket",
+    "colour": "Beige",
+    "format": "station_pocket"
+   }
+  },
+  {
+   "layout": "ad",
+   "photo": "ai/AS11.png",
+   "format": "platform_clip",
+   "words": [
+    "50% OFF",
+    "Hobo 2.0",
+    "Clip the zippers together. Nobody opens it in a crowd."
+   ],
+   "headline": "Nobody opens it in a crowd.",
+   "name": "LC_261208_Hobo20_Christmas_B061_S11_platformclip",
+   "ai": {
+    "id": "AS11",
+    "scene": "p03_s11_platform_clip",
+    "colour": "Dark Sienna",
+    "format": "platform_clip"
+   }
+  },
+  {
+   "layout": "ad",
+   "photo": "ai/AS12.png",
+   "format": "gate_dinner_split",
+   "words": [
+    "50% OFF",
+    "Hobo 2.0 handbag",
+    "Crossbody at the gate. Handbag at dinner."
+   ],
+   "headline": "Crossbody at the gate. Handbag at dinner.",
+   "name": "LC_261208_Hobo20_Christmas_B061_S12_gatedinnersp",
+   "ai": {
+    "id": "AS12",
+    "scene": "p03_s12_gate_dinner_split",
+    "colour": "Galaxy Black",
+    "format": "gate_dinner_split"
+   }
+  }
+ ],
+ "card_photos": []
+}

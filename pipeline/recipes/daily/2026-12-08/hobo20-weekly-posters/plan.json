@@ -1,0 +1,84 @@
+{
+ "prefix": "LC_261208_Hobo20_Christmas_B061r2",
+ "rev": 2,
+ "batch_id": {
+  "id": "B061r2",
+  "n": 61,
+  "rev": 2
+ },
+ "created": "2026-12-08",
+ "request": "Weekly batch for the Hobo 2.0: 3 image projects (12 statics), Christmas gifting season but NO dates anywhere. Statics remade (owner 2026-12-08): product-only GPT Image 2.6 ads + 2D posters.",
+ "product": "Hobo 2.0",
+ "product_key": "hobo 2.0",
+ "product_source": "built-in",
+ "theme": "christmas",
+ "theme_name": "Christmas",
+ "offer": "50% off + free pouch wallet",
+ "statics": [
+  "LC_261208_Hobo20_Christmas_B061r2_S01_posterletter",
+  "LC_261208_Hobo20_Christmas_B061r2_S02_postersplit",
+  "LC_261208_Hobo20_Christmas_B061r2_S03_flatlay",
+  "LC_261208_Hobo20_Christmas_B061r2_S04_editorial",
+  "LC_261208_Hobo20_Christmas_B061r2_S05_posterbigword",
+  "LC_261208_Hobo20_Christmas_B061r2_S06_posterbigpct",
+  "LC_261208_Hobo20_Christmas_B061r2_S07_billboard",
+  "LC_261208_Hobo20_Christmas_B061r2_S08_numerals",
+  "LC_261208_Hobo20_Christmas_B061r2_S09_posterposter",
+  "LC_261208_Hobo20_Christmas_B061r2_S10_posterpaper",
+  "LC_261208_Hobo20_Christmas_B061r2_S11_benchticket",
+  "LC_261208_Hobo20_Christmas_B061r2_S12_poster"
+ ],
+ "videos": [],
+ "tts_lines": 0,
+ "tts_dupes": {},
+ "est_credits": 0.0,
+ "budget": 1000.0,
+ "colour_images": {
+  "Galaxy Black": "/tmp/run/hobo20-weekly-1208-posters/site/hobo_2_0_colour_galaxy_black.jpg",
+  "Dark Sienna": "/tmp/run/hobo20-weekly-1208-posters/site/hobo_2_0_colour_dark_sienna.jpg",
+  "Beige": "/tmp/run/hobo20-weekly-1208-posters/site/hobo_2_0_colour_beige.jpg"
+ },
+ "packshots": [
+  "/tmp/run/hobo20-weekly-1208-posters/site/hobo_2_0_colour_galaxy_black.jpg",
+  "/tmp/run/hobo20-weekly-1208-posters/site/hobo_2_0_colour_dark_sienna.jpg",
+  "/tmp/run/hobo20-weekly-1208-posters/site/hobo_2_0_colour_beige.jpg"
+ ],
+ "brief": null,
+ "ai": {
+  "stills": 6,
+  "clips": 0,
+  "est_credits": 12,
+  "budget": {
+   "cap": 1000.0,
+   "tts_est": 0.0,
+   "reserve": 8.0
+  },
+  "scenes": [
+   "p01_s07_street_poster",
+   "p01_s08_giant_numerals",
+   "p02_s03_flatlay_notes",
+   "p02_s04_bigword_editorial",
+   "p03_s11_bench_ticket",
+   "p03_s12_sale_bigword"
+  ],
+  "next": "python3 pipeline/ai_gen.py show --out /tmp/run/hobo20-weekly-1208-posters"
+ },
+ "winners_source": null,
+ "winners_note": null,
+ "winners_used": [],
+ "unmatched_winners": [],
+ "warnings": [
+  "Hobo 2.0: reviews [7, 8, 6] left out: reviews.json does not say they are about this bag (Julian 2026-11-19: quotes only from reviews of the bag in the ad)",
+  "ideas: playbook keep_winners: no value static in this batch: a batch of 6+ statics carries the proven winners' layouts (pick your colour ROAS 2.93; set value 2.57) next to the new formats",
+  "ideas: playbook hook_third_person: P01 H3: 'Packed holiday crowd, and one hand never leaves her handbag.' talks about 'her' / 'him': the viewer is 'you'",
+  "ideas: S08: feature 'TWO STRAPS' is not one of Hobo 2.0's feature tags (CUT-RESISTANT STRAP, HIDDEN POCKETS, LOCKABLE ZIPPERS, RFID LINING, TABLE SECURITY STRAP): only a fact of the packet",
+  "ideas: S12: feature 'TWO STRAPS' is not one of Hobo 2.0's feature tags (CUT-RESISTANT STRAP, HIDDEN POCKETS, LOCKABLE ZIPPERS, RFID LINING, TABLE SECURITY STRAP): only a fact of the packet",
+  "ideas: 6 AI statics of 12 (6 designed ads, 0 studio scenes; about 6 credits plus retries)",
+  "Hobo 2.0 has 5 earlier batch(es) in the novelty log: the statics start 5 step(s) further in their photo / headline cycle (other photos and captions than before)"
+ ],
+ "winner_reviews": false,
+ "seed": 1,
+ "hooks": 1,
+ "pipeline": "catalog",
+ "video_format": "classic"
+}

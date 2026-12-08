@@ -1,0 +1,386 @@
+{
+ "mode": "ugc",
+ "voice_speed": 1.0,
+ "blocks": [
+  {
+   "vo": "V02_hook.mp3",
+   "broll": [
+    [
+     "1PkP56aGjs6ZI2Hr3tRpJz4Qyy8hSN5qT",
+     3.6,
+     1.0,
+     {
+      "at": 0
+     }
+    ]
+   ],
+   "spare": [
+    [
+     "1rPHuXrIPMpEdfpE4SBCUw-kmiugOHU8V",
+     2.0,
+     1.0
+    ]
+   ]
+  },
+  {
+   "vo": "V02_c1.mp3",
+   "broll": [
+    [
+     "1rPHuXrIPMpEdfpE4SBCUw-kmiugOHU8V",
+     0.3,
+     1.0,
+     {
+      "at": 0
+     }
+    ],
+    [
+     "1I9WcHLd5KaIANP9QzC69YCO4pKa7vhmH",
+     2.0,
+     1.0,
+     {
+      "at": 7
+     }
+    ],
+    [
+     "1k5t-OSFD1AOBHVK1C9LD14pOsK_M8u3A",
+     0.8,
+     1.0,
+     {
+      "at": 17
+     }
+    ]
+   ],
+   "spare": [
+    [
+     "1I9WcHLd5KaIANP9QzC69YCO4pKa7vhmH",
+     5.6,
+     1.0
+    ]
+   ],
+   "pace": "slow"
+  },
+  {
+   "vo": "V02_c2.mp3",
+   "broll": [
+    [
+     "1FFnl2Gi3bfeQMOyhEvvh1BuvE_DQA61K",
+     0.5,
+     1.0,
+     {
+      "at": 0
+     }
+    ],
+    [
+     "1q4iylS5UTrzCRPCxYtV8h2GO8i_RAJd_",
+     5.23,
+     1.0,
+     {
+      "at": 10
+     }
+    ],
+    [
+     "154I_wJBJBSRmvQRZ7o90FkUnhdh2YgoN",
+     1.0,
+     1.0,
+     {
+      "at": 15
+     }
+    ]
+   ],
+   "spare": [
+    [
+     "1-9zQrGLHjuze_qWD0LOSugGqZivp7HPR",
+     2.5,
+     1.0
+    ]
+   ],
+   "pace": "slow"
+  },
+  {
+   "vo": "V02_c3.mp3",
+   "broll": [
+    [
+     "ai/clips/AC10_c.mp4",
+     0.0,
+     1.0,
+     {
+      "caption_pos": "top",
+      "at": 0
+     }
+    ],
+    [
+     "1TKLbTtGCIdOSyM1eE4YR6Xis6SklYKDT",
+     0.5,
+     1.0,
+     {
+      "at": 7
+     }
+    ],
+    [
+     "1vC03P1A_eTO8tavCEUVV_vTR6MtYeIVX",
+     24.3,
+     1.0,
+     {
+      "at": 14
+     }
+    ]
+   ],
+   "spare": [
+    [
+     "1BIyTpW4MOBNJ3dCrNJ24FmqaoI8gTMnz",
+     5.0,
+     1.0,
+     {
+      "at": 0
+     }
+    ],
+    [
+     "1vC03P1A_eTO8tavCEUVV_vTR6MtYeIVX",
+     15.2,
+     1.0
+    ]
+   ]
+  },
+  {
+   "vo": "V02_c4.mp3",
+   "broll": [
+    [
+     "ai/clips/AC12_c.mp4",
+     0.0,
+     1.0,
+     {
+      "at": 0
+     }
+    ],
+    [
+     "1k5t-OSFD1AOBHVK1C9LD14pOsK_M8u3A",
+     15.6,
+     1.0,
+     {
+      "at": 5
+     }
+    ],
+    [
+     "1oWnYbZ3oxsUjlNVJBCq6up4u877bO_YF",
+     0.5,
+     1.0,
+     {
+      "at": 15
+     }
+    ]
+   ],
+   "spare": [
+    [
+     "1PkP56aGjs6ZI2Hr3tRpJz4Qyy8hSN5qT",
+     0.3,
+     1.0,
+     {
+      "at": 0
+     }
+    ],
+    [
+     "1oWnYbZ3oxsUjlNVJBCq6up4u877bO_YF",
+     2.8,
+     1.0
+    ]
+   ],
+   "proof": true
+  },
+  {
+   "vo": "V02_c5.mp3",
+   "broll": [
+    [
+     "11tqk2IZR6czbE_Rol_zpxOSGyApOQDmy",
+     0.3,
+     1.0,
+     {
+      "at": 0
+     }
+    ],
+    [
+     "1kI-6j376x_OJEMyqMJqLb8jsE82zHutI",
+     15.0,
+     1.0,
+     {
+      "at": 15
+     }
+    ]
+   ],
+   "spare": [
+    [
+     "1TKLbTtGCIdOSyM1eE4YR6Xis6SklYKDT",
+     4.3,
+     1.0
+    ]
+   ]
+  },
+  {
+   "vo": "V02_c6.mp3",
+   "broll": [
+    [
+     "ai/clips/AC09_c.mp4",
+     0.0,
+     1.0,
+     {
+      "at": 0
+     }
+    ],
+    [
+     "11poF1pVppESMbpDqGtIrZTpBoR9ut1pK",
+     0.0,
+     1.0,
+     {
+      "at": 9
+     }
+    ],
+    [
+     "1oxUdLpppTglKB5vHrLfaT0hsFWr7G5LG",
+     0.0,
+     1.0,
+     {
+      "at": 20
+     }
+    ]
+   ],
+   "spare": [
+    [
+     "17d0r1M1O-b-lX-Udll54t89HJyjgqCKl",
+     0.3,
+     1.0,
+     {
+      "at": 0
+     }
+    ],
+    [
+     "1juPX-JUyhBssX6HkWEaTlZSS1WdrwQZz",
+     0.2,
+     1.0
+    ]
+   ]
+  },
+  {
+   "vo": "V02_c7.mp3",
+   "broll": [
+    [
+     "1uXgrPZLbk7r6YAhgTcw7-6twlZDfSRsO",
+     0.3,
+     1.0,
+     {
+      "at": 0
+     }
+    ],
+    [
+     "1q92559Q2tuT8XdkFxrNeoJ9r-S_8bymJ",
+     1.0,
+     1.0,
+     {
+      "at": 10
+     }
+    ],
+    [
+     "1T2xv_vzw4SUZpcq9_rzhmS7GNeWXIEg6",
+     0.45,
+     1.0,
+     {
+      "at": 16
+     }
+    ],
+    [
+     "1Hqw6w4u05Kp8CjuNu4Hvt37q_f2egxfJ",
+     0.73,
+     1.0,
+     {
+      "at": 22
+     }
+    ],
+    [
+     "site/hobo_2_0_13.jpg",
+     0,
+     1.0,
+     {
+      "zoom": [
+       1.0,
+       1.06
+      ],
+      "fit": "auto",
+      "fit_y": 0.3,
+      "at": 30
+     }
+    ]
+   ],
+   "spare": [
+    [
+     "19E8Mg91i8vmBe6AvTp8hY1PFpdLRjtiC",
+     0.88,
+     1.0
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "label",
+   "text": "EYES ON IT",
+   "block": 0,
+   "at": 0.1,
+   "dur": 1.8
+  },
+  {
+   "type": "tag",
+   "text": "TABLE SECURITY STRAP",
+   "block": 4,
+   "at": 0.15,
+   "dur": 2.6
+  },
+  {
+   "type": "tag",
+   "text": "LOCKABLE ZIPPERS",
+   "block": 6,
+   "at": 0.15,
+   "dur": 2.6
+  }
+ ],
+ "end_title": "Hobo 2.0",
+ "offer": {
+  "block": 7,
+  "word": "50",
+  "title": "50% OFF",
+  "sub": "+ FREE WALLET FOR HER"
+ },
+ "end_photo": "site/hobo_2_0_colour_beige.jpg",
+ "end_offer": "50% OFF",
+ "keywords": [
+  "50%",
+  "free",
+  "pouch",
+  "wallet",
+  "hidden",
+  "pocket",
+  "leather",
+  "gift",
+  "christmas",
+  "around her chair",
+  "clip together",
+  "fifty percent"
+ ],
+ "spare_broll": [
+  [
+   "1c9QcJMIyC4PI56UK2oXvmrVQEuRc5nx8",
+   2.0,
+   1.0
+  ],
+  [
+   "102anEGqkM2gnS6c0FR615wAqdjCFVxhR",
+   1.0,
+   1.0
+  ],
+  [
+   "1ETdwChKeZM9UwyYdxaAAu3Hz__0p-1QK",
+   1.0,
+   1.0
+  ]
+ ],
+ "music": {
+  "seed": 2
+ }
+}
