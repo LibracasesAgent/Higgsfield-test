@@ -5202,9 +5202,9 @@
    "projects": 3,
    "hooks": 4,
    "seed": 1,
-   "status": "planned",
-   "folder": "B061 – 2026-12-08 – Hobo 2.0 Christmas – 12 statics + 3 projects",
-   "link": "https://drive.google.com/drive/folders/1YXJetSs16eW46lcLdORp9D5vYRdmL8Jp",
+   "status": "uploaded",
+   "folder": "B061r2 – 2026-12-08 – Hobo 2.0 Christmas – 12 statics",
+   "link": "https://drive.google.com/drive/folders/1K02ighQHi_bLTrDtMECsOEj3PPdG0fL_",
    "ads": [
     {
      "name": "LC_261208_Hobo20_Christmas_B061_S01_lunchtagchai",
@@ -5290,6 +5290,90 @@
      "kind": "static",
      "fp": "s|ad|AS12.png|crossbody at the gate. handbag at dinner.",
      "label": "Crossbody at the gate. Handbag at dinner.",
+     "flags": []
+    },
+    {
+     "name": "LC_261208_Hobo20_Christmas_B061r2_S01_posterletter",
+     "kind": "static",
+     "fp": "s|poster|hobo_2_0_colour_beige.jpg|she stops checking her bag.",
+     "label": "She stops checking her bag.",
+     "flags": []
+    },
+    {
+     "name": "LC_261208_Hobo20_Christmas_B061r2_S02_postersplit",
+     "kind": "static",
+     "fp": "s|poster|hobo_2_0_colour_galaxy_black.jpg|handbag + free pouch wallet",
+     "label": "Handbag + free pouch wallet",
+     "flags": []
+    },
+    {
+     "name": "LC_261208_Hobo20_Christmas_B061r2_S03_flatlay",
+     "kind": "static",
+     "fp": "s|ad|AS01.png|for mom: handbag or crossbody.",
+     "label": "For Mom: handbag or crossbody.",
+     "flags": []
+    },
+    {
+     "name": "LC_261208_Hobo20_Christmas_B061r2_S04_editorial",
+     "kind": "static",
+     "fp": "s|ad|AS02.png|the bag she'd never buy herself.",
+     "label": "The bag she'd never buy herself.",
+     "flags": []
+    },
+    {
+     "name": "LC_261208_Hobo20_Christmas_B061r2_S05_posterbigword",
+     "kind": "static",
+     "fp": "s|poster|hobo_2_0_colour_galaxy_black.jpg|packed street. its crossbody strap is cut-resistant.",
+     "label": "Packed street. Its crossbody strap is cut-resistant.",
+     "flags": []
+    },
+    {
+     "name": "LC_261208_Hobo20_Christmas_B061r2_S06_posterbigpct",
+     "kind": "static",
+     "fp": "s|poster|hobo_2_0_colour_beige.jpg|hands full? zippers clip shut. nobody opens it.",
+     "label": "Hands full? Zippers clip shut. Nobody opens it.",
+     "flags": []
+    },
+    {
+     "name": "LC_261208_Hobo20_Christmas_B061r2_S07_billboard",
+     "kind": "static",
+     "fp": "s|ad|AS03.png|crowd-ready handbag. zippers that lock.",
+     "label": "Crowd-ready handbag. Zippers that lock.",
+     "flags": []
+    },
+    {
+     "name": "LC_261208_Hobo20_Christmas_B061r2_S08_numerals",
+     "kind": "static",
+     "fp": "s|ad|AS04.png|two straps. wear it crossbody, hands free.",
+     "label": "Two straps. Wear it crossbody, hands free.",
+     "flags": []
+    },
+    {
+     "name": "LC_261208_Hobo20_Christmas_B061r2_S09_posterposter",
+     "kind": "static",
+     "fp": "s|poster|hobo_2_0_colour_galaxy_black.jpg|bag on the floor at dinner?",
+     "label": "Bag on the floor at dinner?",
+     "flags": []
+    },
+    {
+     "name": "LC_261208_Hobo20_Christmas_B061r2_S10_posterpaper",
+     "kind": "static",
+     "fp": "s|poster|hobo_2_0_colour_beige.jpg|train ticket in the back zip pocket.",
+     "label": "Train ticket in the back zip pocket.",
+     "flags": []
+    },
+    {
+     "name": "LC_261208_Hobo20_Christmas_B061r2_S11_benchticket",
+     "kind": "static",
+     "fp": "s|ad|AS05.png|ticket rides in the back pocket.",
+     "label": "Ticket rides in the back pocket.",
+     "flags": []
+    },
+    {
+     "name": "LC_261208_Hobo20_Christmas_B061r2_S12_poster",
+     "kind": "static",
+     "fp": "s|ad|AS06.png|crossbody on the train. handbag at dinner.",
+     "label": "Crossbody on the train. Handbag at dinner.",
      "flags": []
     }
    ]
