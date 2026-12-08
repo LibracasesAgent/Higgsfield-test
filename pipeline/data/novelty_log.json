@@ -1214,6 +1214,51 @@
       },
       {
        "clip_id": "1gZfF4xLpeMe1Uo8kKtX4yD9ic532r9JK"
+      },
+      {
+       "clip_id": "1fUhovMajs9q_WS55_Hn1HMjL7zqKyFE2"
+      },
+      {
+       "clip_id": "1xN6lY9N7k_y44j37nGaZkRpfUn4zs8i4"
+      },
+      {
+       "clip_id": "1EUn2G9e3MybyEgwQsdUaXgsbXu3bQXfa"
+      },
+      {
+       "clip_id": "1M38-LkFDDMV8AIgzC2Swo67wl8wCDbOs"
+      },
+      {
+       "clip_id": "1mmd-HenqC1c0zdn1oDv07ZatDcmTHJzw"
+      },
+      {
+       "clip_id": "1fKQ6MF6lWMUQnekaOP-KLVdEFaLAHH06"
+      },
+      {
+       "clip_id": "1xU8OFFVFjK_V-HnBVHxxGHWx3GfB9spm"
+      },
+      {
+       "clip_id": "1XJbrYzp-jZl33yYkGVRoA8MHqGAKQdkW"
+      },
+      {
+       "clip_id": "11tqk2IZR6czbE_Rol_zpxOSGyApOQDmy"
+      },
+      {
+       "clip_id": "1D5FDs81T0LPfQ53SinLRqVH2JaM91Vdz"
+      },
+      {
+       "clip_id": "1GxB8sUITUM8oVrNzP6l-yCLHyvM55Jxj"
+      },
+      {
+       "clip_id": "1TKLbTtGCIdOSyM1eE4YR6Xis6SklYKDT"
+      },
+      {
+       "clip_id": "1vC03P1A_eTO8tavCEUVV_vTR6MtYeIVX"
+      },
+      {
+       "clip_id": "1kI-6j376x_OJEMyqMJqLb8jsE82zHutI"
+      },
+      {
+       "clip_id": "16pRpwsOoSf3PPoL0SJPACOZWAl-5whCx"
       }
      ],
      "date": "2026-12-08",
@@ -1320,6 +1365,43 @@
        "hook_type": "question",
        "script": "U02",
        "structure": "myth_fact"
+      },
+      {
+       "angle": "susanhonest",
+       "chapters": [
+        "I've made bags for three decades. So before you spend a dollar, here's what I promise you about this one.",
+        "At a cafe, a little strap loops around your chair. Your bag stays right where you left it, and you can sit back with your coffee.",
+        "And when you set it down, it stays shut. The two zips on top clip together and lock, so nobody opens it while you're looking at your phone.",
+        "And there's no loud logo anywhere on it. Just a soft bag you carry by hand or across your body. You shouldn't have to wear a brand's name to look put together.",
+        "I'm telling you all this first because these are my last bags. When they're gone, my workshop is done for good.",
+        "So if you're the one who always keeps an eye on her bag, this one lets you relax. It makes a lovely Christmas gift, too.",
+        "Right now it's 50% off, with a free pouch wallet and free shipping. Tap the link below."
+       ],
+       "hook": "Before you click buy, let me be completely honest with you.",
+       "hook_type": "warning",
+       "script": "U01",
+       "structure": "honest_maker"
+      },
+      {
+       "angle": "susanhonest",
+       "hook": "I'm Susan. After three decades, these are the last bags I'll make.",
+       "hook_type": "warning",
+       "script": "U01",
+       "structure": "honest_maker"
+      },
+      {
+       "angle": "susanhonest",
+       "hook": "At a busy cafe, do you keep your bag on your lap?",
+       "hook_type": "warning",
+       "script": "U01",
+       "structure": "honest_maker"
+      },
+      {
+       "angle": "susanhonest",
+       "hook": "Don't buy this bag yet, not until you hear what I promise.",
+       "hook_type": "warning",
+       "script": "U01",
+       "structure": "honest_maker"
       }
      ]
     }

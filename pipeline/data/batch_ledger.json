@@ -5230,7 +5230,7 @@
     {
      "name": "LC_261208_Hobo20_Christmas_B065_S04_hook",
      "kind": "static",
-     "fp": "s|story|AS04.png|bag on the floor under the table?",
+     "fp": "s|story|AS04_story.png|bag on the floor under the table?",
      "label": "Bag on the floor under the table?",
      "flags": []
     },
@@ -5251,7 +5251,7 @@
     {
      "name": "LC_261208_Hobo20_Christmas_B065_S08_hook",
      "kind": "static",
-     "fp": "s|story|AS07.png|packed christmas market? this bag locks shut.",
+     "fp": "s|story|AS07_story.png|packed christmas market? this bag locks shut.",
      "label": "Packed Christmas market? This bag locks shut.",
      "flags": []
     },
@@ -5314,6 +5314,42 @@
      "flags": [
       "scorecard: speech 83% (target >= 85%); pause 0.82s (target <= 0.8 s)",
       "footage unverified: 5 shot(s) under a feature line come from unlabelled sources: look at qa/P02H4.jpg"
+     ]
+    },
+    {
+     "name": "LC_261208_Hobo20_Christmas_B065_P01_H1_susanhonest",
+     "kind": "video",
+     "fp": "v|before you click buy, let me be completely honest with you.|",
+     "label": "Before you click buy, let me be completely honest with you.",
+     "flags": [
+      "scorecard: 182 wpm (target 185 to 215); pause 0.81s (target <= 0.8 s)"
+     ]
+    },
+    {
+     "name": "LC_261208_Hobo20_Christmas_B065_P01_H2_susanhonest",
+     "kind": "video",
+     "fp": "v|i'm susan. after three decades, these are the last bags i'll make.|",
+     "label": "I'm Susan. After three decades, these are the last bags I'll make.",
+     "flags": [
+      "scorecard: 182 wpm (target 185 to 215); pause 0.81s (target <= 0.8 s)"
+     ]
+    },
+    {
+     "name": "LC_261208_Hobo20_Christmas_B065_P01_H3_susanhonest",
+     "kind": "video",
+     "fp": "v|at a busy cafe, do you keep your bag on your lap?|",
+     "label": "At a busy cafe, do you keep your bag on your lap?",
+     "flags": [
+      "scorecard: 182 wpm (target 185 to 215); pause 0.81s (target <= 0.8 s); first word 0.48s (target <= 0.35 s); 2 repeated shots (target <= 0)"
+     ]
+    },
+    {
+     "name": "LC_261208_Hobo20_Christmas_B065_P01_H4_susanhonest",
+     "kind": "video",
+     "fp": "v|don't buy this bag yet, not until you hear what i promise.|",
+     "label": "Don't buy this bag yet, not until you hear what I promise.",
+     "flags": [
+      "scorecard: 183 wpm (target 185 to 215); pause 0.81s (target <= 0.8 s); 2 repeated shots (target <= 0)"
      ]
     }
    ]
