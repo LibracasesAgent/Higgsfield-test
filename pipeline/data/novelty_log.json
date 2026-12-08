@@ -1098,6 +1098,76 @@
        "structure": "live_test"
       }
      ]
+    },
+    {
+     "clips": [],
+     "date": "2026-12-08",
+     "name": "B065 – 2026-12-08 – Hobo 2.0 Christmas – 12 statics + 3 projects",
+     "statics": [
+      {
+       "caption": "Sit back. Your bag stays put.",
+       "colour": "Galaxy Black",
+       "format": "cafe_chair_still",
+       "layout": "ad",
+       "scene": "p01_s01_cafe_chair_still"
+      },
+      {
+       "caption": "Your bag stays on your chair.",
+       "colour": "Dark Sienna",
+       "format": "terrace_chair_high",
+       "layout": "ad",
+       "scene": "p01_s02_terrace_chair_high"
+      },
+      {
+       "caption": "Your coffee. Your bag, right on your chair.",
+       "colour": "Beige",
+       "layout": "concept",
+       "scene": "p01_s03"
+      },
+      {
+       "caption": "Bag on the floor under the table?",
+       "colour": "Dark Sienna",
+       "layout": "story",
+       "scene": "p01_s04"
+      },
+      {
+       "caption": "Busy Christmas streets? This bag's zips lock.",
+       "colour": "Dark Sienna",
+       "format": "frost_window_hook",
+       "layout": "ad",
+       "scene": "p02_s06_frost_window_hook"
+      },
+      {
+       "caption": "Soft bag. Zips that lock.",
+       "layout": "poster",
+       "photo": "hobo_2_0_colour_galaxy_black.jpg"
+      },
+      {
+       "caption": "Packed Christmas market? This bag locks shut.",
+       "colour": "Beige",
+       "layout": "story",
+       "scene": "p02_s08"
+      },
+      {
+       "caption": "A place for her keys.",
+       "layout": "poster",
+       "photo": "hobo_2_0_colour_beige.jpg"
+      },
+      {
+       "caption": "The gift Mom will use every day.",
+       "colour": "Galaxy Black",
+       "format": "gift_box_nest",
+       "layout": "ad",
+       "scene": "p03_s11_gift_box_nest"
+      },
+      {
+       "caption": "Her keys finally have a home.",
+       "colour": "Beige",
+       "layout": "concept",
+       "scene": "p03_s12"
+      }
+     ],
+     "videos": []
     }
    ]
   },
