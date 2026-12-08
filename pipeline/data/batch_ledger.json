@@ -5289,6 +5289,42 @@
      "fp": "s|poster|hobo_bag_colour_dark_sienna.jpg|a side zip just for keys.",
      "label": "A side zip just for keys.",
      "flags": []
+    },
+    {
+     "name": "LC_261208_HoboBag_Christmas_B067_P01_H1_lastbags",
+     "kind": "video",
+     "fp": "v|three decades of making bags, and these are the last ones.|",
+     "label": "Three decades of making bags, and these are the last ones.",
+     "flags": [
+      "scorecard: speech 82% (target >= 85%); pause 0.83s (target <= 0.8 s); 3 repeated shots (target <= 0)"
+     ]
+    },
+    {
+     "name": "LC_261208_HoboBag_Christmas_B067_P01_H2_lastbags",
+     "kind": "video",
+     "fp": "v|before you buy another handbag, hear why my workshop is ending.|",
+     "label": "Before you buy another handbag, hear why my workshop is ending.",
+     "flags": [
+      "scorecard: speech 83% (target >= 85%); pause 0.83s (target <= 0.8 s); 3 repeated shots (target <= 0)"
+     ]
+    },
+    {
+     "name": "LC_261208_HoboBag_Christmas_B067_P01_H3_lastbags",
+     "kind": "video",
+     "fp": "v|most bags fall apart in months. these were made to be carried.|",
+     "label": "Most bags fall apart in months. These were made to be carried.",
+     "flags": [
+      "scorecard: speech 83% (target >= 85%); pause 0.83s (target <= 0.8 s); 3 repeated shots (target <= 0)"
+     ]
+    },
+    {
+     "name": "LC_261208_HoboBag_Christmas_B067_P01_H4_lastbags",
+     "kind": "video",
+     "fp": "v|if you've wanted a hobo bag stitched by hand, these are the last ones.|",
+     "label": "If you've wanted a hobo bag stitched by hand, these are the last ones.",
+     "flags": [
+      "scorecard: speech 83% (target >= 85%); pause 0.83s (target <= 0.8 s); 3 repeated shots (target <= 0)"
+     ]
     }
    ]
   }
