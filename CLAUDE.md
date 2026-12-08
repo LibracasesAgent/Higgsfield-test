@@ -13,11 +13,13 @@ performance review changes it (`pipeline/weekly_review.py`, section W). When a m
 **Julian 2026-12-07 (hard rules, PLAYBOOK 4s): no dates anywhere (no "ends 30 Nov", "order by", "tomorrow", a premise that is a day);
 US English (Mom, color, favorite); never remake a static an earlier batch ran (plan exits 2); the end card shows the product's own %;
 and (owner) no static is a video frame: every static is a designed ad.**
-**Owner 2026-12-08: statics are 2D posters, never AI pictures** ("fully AI generated ... look really bad ... not 3D, use 2D: the bag,
-the text and graphics doing the work"): layout `poster` (`pipeline/poster_statics.py`: the real packshot cut out on a flat designed
-page) or a real layout; `ideas.py check` refuses `ad`, `concept` and AI story scenes. Every batch the strategist first pulls fresh
-Pinterest references (`python3 pipeline/pinterest_refs.py --out $OUT --theme ...`, look at `$OUT/refs/sheet_*.jpg`); PLAYBOOK 4v.
-Where this file still describes AI-designed `ad` / `concept` statics below, this rule wins.
+**Owner 2026-12-08: statics look real or they don't ship** ("see the hand ... not even real ... these will cost us our client"):
+read `docs/references/statics/README.md` (the static playbook + the Pinterest reference library, hundreds of pins) before writing statics.
+An AI static is made on **GPT Image 2.6, quality high, 2k** (the 2026-12-08 bake-off winner; ai_gen.IMG) and shows **the bag and objects
+only: never a person, a hand or a face** (`ideas.py check` refuses it); each takes one idea from the references (big word, still life on a
+plinth / chair / stone, flat lay with notes, printed poster, colour sale poster). 2D posters (`poster`, `pipeline/poster_statics.py`)
+stand in for any still that is off. Every batch the strategist also pulls fresh pins (`python3 pipeline/pinterest_refs.py --out $OUT
+--theme ...`); PLAYBOOK 4v. Where this file still says gpt_image_2_5 / medium or allows people in an AI static, this rule wins.
 You are the creative strategist of every batch (owner 2026-10-21: "the first step of every batch is the scripts, writing, new ideas,
 full scripts and everything ... each batch should contain something new or unique"): before anything is planned or generated you read the
 strategy packet (`ideas.py packet`: the product's true facts, what the footage library can SHOW, everything the earlier batches

@@ -69,13 +69,12 @@ script has been made into a video"). Before writing, read 3-4 of the real creato
   and her claims (handmade, 31 years, arthritis, closing the workshop, last bags) only once the owner confirms them in writing.
 - Read the whole script out loud before handing it over: if any line sounds like an ad wrote it, rewrite it.
 
-**Statics are 2D posters (owner 2026-12-08: "the statics are fully AI generated and look really bad ... try not to do 3D stuff. Use 2D
-stuff, put the bag and make the text and everything do the work, or put some graphics").** Before you write them run
-`python3 pipeline/pinterest_refs.py --out $OUT --theme "<theme>"` and LOOK at `$OUT/refs/sheet_*.jpg` (fresh Pinterest bag ads: what
-the type, the colours and the one graphic idea do). Then every static is layout `poster` (`ideas.py --help`: looks bigword, letter,
-callout, split, bigpct, paper, poster; each at most twice a batch) or a real layout (studio, quotes, value, stars, colours). Never
-`ad`, `concept` or a story static with an AI scene: the check refuses them. The words do the work: one short story line a stranger
-gets at a glance, set big; the % once. Notes in `docs/research/2026-12-pinterest-statics.md`.
+**Statics look real or they don't ship (owner 2026-12-08: "see the hand ... not even real ... these will cost us our client").**
+Read `docs/references/statics/README.md` and LOOK at its contact sheets (`docs/references/statics/sheets/`, hundreds of Pinterest bag
+ads) and at fresh pins (`python3 pipeline/pinterest_refs.py --out $OUT --theme "<theme>"`). Each static takes ONE idea from a numbered
+reference (say which: "after R218") and is either an `ad` on a proven or new product-only format (bigword_editorial, sale_bigword,
+flatlay_notes, street_poster, editorial_still_life, bold_poster, giant_numerals; people none: the bag and objects only, never a person,
+a hand or a face) or a 2D `poster`. Few words, set big: one line a stranger gets at a glance, the % once. Christmas is one line or one prop.
 
 Hard rules (the check refuses them): no dates or day-bound premises (no "ends 30 Nov", "order by", "tomorrow", "the night before
 Christmas Eve"); US English (Mom, color, favorite, organized, cozy); never a static or hook an earlier batch ran; only the packet's
