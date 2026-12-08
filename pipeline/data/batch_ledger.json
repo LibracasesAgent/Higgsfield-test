@@ -5188,7 +5188,22 @@
      "flags": []
     }
    ]
+  },
+  {
+   "id": "B065",
+   "n": 65,
+   "rev": 1,
+   "date": "2026-12-08",
+   "product": "Hobo 2.0",
+   "theme": "Christmas",
+   "pipeline": "catalog",
+   "request": "Weekly batch Hobo 2.0: 3 video projects + 3 image projects, Christmas, remade on the story system",
+   "statics": 12,
+   "projects": 3,
+   "hooks": 4,
+   "seed": 1,
+   "status": "planned"
   }
  ],
- "next": 60
+ "next": 66
 }
