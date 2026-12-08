@@ -5188,7 +5188,22 @@
      "flags": []
     }
    ]
+  },
+  {
+   "id": "B067",
+   "n": 67,
+   "rev": 1,
+   "date": "2026-12-08",
+   "product": "Hobo Bag",
+   "theme": "Christmas",
+   "pipeline": "catalog",
+   "request": "Weekly batch Hobo Bag: 7 video projects + 3 image projects, Christmas, remade on the story system",
+   "statics": 12,
+   "projects": 7,
+   "hooks": 4,
+   "seed": 1,
+   "status": "planned"
   }
  ],
- "next": 60
+ "next": 68
 }
