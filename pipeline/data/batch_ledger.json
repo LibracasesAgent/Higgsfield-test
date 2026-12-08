@@ -5275,6 +5275,46 @@
      "fp": "s|concept|AS10.png|her keys finally have a home.",
      "label": "Her keys finally have a home.",
      "flags": []
+    },
+    {
+     "name": "LC_261208_Hobo20_Christmas_B065_P02_H1_letgo",
+     "kind": "video",
+     "fp": "v|still walking through crowds with one hand on your bag?|",
+     "label": "Still walking through crowds with one hand on your bag?",
+     "flags": [
+      "scorecard: speech 84% (target >= 85%); pause 0.82s (target <= 0.8 s)",
+      "footage unverified: 5 shot(s) under a feature line come from unlabelled sources: look at qa/P02H1.jpg"
+     ]
+    },
+    {
+     "name": "LC_261208_Hobo20_Christmas_B065_P02_H2_letgo",
+     "kind": "video",
+     "fp": "v|warning: one crowd in this bag, and you'll regret waiting.|",
+     "label": "Warning: one crowd in this bag, and you'll regret waiting.",
+     "flags": [
+      "scorecard: speech 83% (target >= 85%); pause 0.82s (target <= 0.8 s)",
+      "footage unverified: 5 shot(s) under a feature line come from unlabelled sources: look at qa/P02H2.jpg"
+     ]
+    },
+    {
+     "name": "LC_261208_Hobo20_Christmas_B065_P02_H3_letgo",
+     "kind": "video",
+     "fp": "v|packed christmas market, and one hand stuck on your bag.|",
+     "label": "Packed Christmas market, and one hand stuck on your bag.",
+     "flags": [
+      "scorecard: speech 83% (target >= 85%); pause 0.82s (target <= 0.8 s)",
+      "footage unverified: 5 shot(s) under a feature line come from unlabelled sources: look at qa/P02H3.jpg"
+     ]
+    },
+    {
+     "name": "LC_261208_Hobo20_Christmas_B065_P02_H4_letgo",
+     "kind": "video",
+     "fp": "v|watch this bag lock shut before the crowd gets close.|",
+     "label": "Watch this bag lock shut before the crowd gets close.",
+     "flags": [
+      "scorecard: speech 83% (target >= 85%); pause 0.82s (target <= 0.8 s)",
+      "footage unverified: 5 shot(s) under a feature line come from unlabelled sources: look at qa/P02H4.jpg"
+     ]
     }
    ]
   }
