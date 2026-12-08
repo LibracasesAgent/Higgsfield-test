@@ -296,6 +296,8 @@ looks like you try to sell 2 bags." and "the 3 bags is a bit odd". P02 is not la
 conversation between two friends ... so people can understand what this thing is saying." Rules (`.claude/agents/strategist.md`):
 the idea in one sentence a 12-year-old gets, plain words, short sentences, no decoding; ONE bag on screen and in the story (never a
 premise of two or more bags, except the 3-Piece Set); what it is and what it fixes within 5 s; novelty in the moment, not the setup.
+The owner, same day: "the story should make sense for a person other than us looking at it": every script and static's words pass a
+cold read (CLAUDE.md section A step 1b) by a fresh agent that sees only the text, before anything is planned or voiced.
 
 ## 6. Quality checklist (each item was a real bug once)
 

@@ -176,6 +176,7 @@ render → upload), same rules; the agents only split the work so each part gets
 | # | Agent | Does | Gate before the next step |
 |---|---|---|---|
 | 1 | `strategist` | studies the winners (weekly brief, Ad Library, performance, research) and writes `$OUT/ideas.json` + `strategy_notes.md` | `ideas.py check` passes; the orchestrator reads the sheet: a story per video, built on a named winner, no dates, US English |
+| 1b | a FRESH general-purpose agent (the cold read) | gets ONLY each script's text and each static's words, reads them as a stranger in the feed: what is this about, what is sold, what problem it fixes, anything confusing? | its answers match the idea, one bag, nothing confusing (owner 2026-12-08: "the story should make sense for a person other than us"); else the strategist rewrites simpler and it reads again |
 | 2 | orchestrator | `make_batch.py plan --ideas ...` (section 5 step 1), Higgsfield `balance` | plan exit 0 (static repeats, compliance, credits) |
 | 3 | `voice-director` and `statics-designer` (in parallel) | every voiceover line / every static (AI stills, gate, look, render `--only S`) | voices all downloaded; statics sheet looked at; stills that failed only the gate's OCR go to the user for `ai_gen.py accept` |
 | 4 | `edit-director` | the shot under every word, pacing, proof shots; `projects.py expand` | every chapter's shots show its words |
