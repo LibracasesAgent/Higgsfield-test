@@ -163,6 +163,8 @@ those, and a count not named is 0 ("6 statics" = 6 statics and no videos). "N vi
 **Weekly plan (Wouter 2026-12-07, `rulebook.json batch.weekly`; 1 project = 4 variations):** Hobo Bag 7 video projects + 3 image
 projects a week, Hobo 2.0 3 + 3, Vintage Bag 3 + 3. A video project = one body x 4 hooks (as always); an image project = one static idea
 in 4 variations = 4 statics (`--statics 4` per image project). "The weekly batches" = one batch per bag with those numbers.
+**The weekly batches run without the credit cap** (owner 2026-12-08: "remove the credit cap"): plan them with `--budget 1000
+--ai-cap 1000`, make 3 candidates of every AI static and keep the best (owner: "do the 3-candidate ones"), and report the credits used.
 
 ## A. The agent team (owner 2026-12-07: every batch from now on)
 
