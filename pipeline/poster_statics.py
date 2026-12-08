@@ -342,7 +342,8 @@ def letter(a, bag, W, H):
         f2, l2 = block(d, a["sub"], SANS, 30, W - 240, 2)
         y = draw_lines(d, l2, f2, tone(ink, 0.35), W / 2, y + 18, align="center")
     if offer(a):
-        pill(c, d, W / 2, H - 170, offer(a), acc, bg, 46)  # page colour on the accent pill: contrast on light and dark pages (B060r3)
+        ps_ = int(a.get("pill_size") or 46)   # (QA 2026-12-08 B067 S08: a larger offer pill where the page is mostly empty)
+        pill(c, d, W / 2, H - 170 - 1.55 * (ps_ - 46), offer(a), acc, bg, ps_)  # page colour on the accent pill: contrast on light and dark pages (B060r3)
     return c
 
 
