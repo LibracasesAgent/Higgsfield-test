@@ -184,8 +184,8 @@ PROOF_TAGS = {"zip", "zip_hand", "side_zip", "snap", "lock", "pocket", "packing"
 PEOPLE_TAGS = {"worn", "walking"}                    # the bag on a person
 STILL_TAGS = {"hero", "placed", "colours"}           # the bag just sitting there: never a hook's opening picture
 NO_OFFER_HOOK_FROM = "2026-11-24"
-POSTER_FROM = "2026-12-08"      # owner 2026-12-08 ("fully AI generated ... look really bad ... not 3D, use 2D"): sheets from this day
-#                                 make their statics `poster` (the real packshot cut out on a designed flat page), never an AI picture
+POSTER_FROM = "2026-12-08"      # owner 2026-12-08 ("fully AI generated ... look really bad", "see the hand ... not even real"): sheets
+#                                 from this day: no AI static with a person or a hand; ads on GPT Image 2.6 high, product-only; posters 2D
 POSTER_LOOKS = ("bigword", "letter", "callout", "split", "bigpct", "paper", "poster")
 POSTER_PALETTES = ("pine", "cranberry", "cream", "blush", "butter", "cocoa", "sage", "snow", "red")
 DESIGNED_STATICS_FROM = "2026-12-07"   # sheets from this day: no video-frame statics (native, a story without its own scene)   # sheets from this day: no hook opens on the offer or asks to buy (owner 2026-11-24)
@@ -953,10 +953,15 @@ def check(sheet, pr, n_projects=None, n_statics=None, exclude=None, day=None):
         elif s.get("layout") == "story" and not s.get("scene"):
             P.append(f"{sid}: a story static needs its own `scene` (the moment of its hook, made in Higgsfield): without one its photo "
                      f"would be a video frame (owner 2026-12-07)")
-        if (sheet.get("date") or day or datetime.date.today().isoformat()) >= POSTER_FROM and \
-                (s.get("layout") in ("ad", "concept") or (s.get("layout") == "story" and s.get("scene"))):
-            P.append(f"{sid}: layout {s['layout']!r} is an AI picture: statics are 2D posters now (owner 2026-12-08: 'fully AI generated "
-                     f"... look really bad'): layout poster (the real bag cut out, type and graphics doing the work) or a real layout")
+        if (sheet.get("date") or day or datetime.date.today().isoformat()) >= POSTER_FROM:
+            # owner 2026-12-08 on B060/B061 ('see the hand ... not even real ... these will cost us our client'): an AI static shows the
+            # bag and objects only, never a person, a hand or a body part; the bake-off's product-only ads looked real (PLAYBOOK 4v)
+            who = (ad_format(s, lib).get("people") if s.get("layout") == "ad" else
+                   ("none" if (s.get("scene") or {}).get("kind", "object") == "object" else (s.get("scene") or {}).get("kind"))
+                   if s.get("layout") == "concept" or (s.get("layout") == "story" and s.get("scene")) else "none")
+            if who != "none":
+                P.append(f"{sid}: an AI static with a person or a hand ({who}): never again (owner 2026-12-08: 'see the hand ... not even "
+                         f"real human'): the bag and objects only (people none, scene kind object), or a poster")
         if s.get("layout") == "poster":
             poster_problems(s, sid, P, W, items)
         if s.get("layout") not in LAYOUTS:

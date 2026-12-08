@@ -69,15 +69,49 @@ def cutout(im):
     a = np.asarray(im, dtype=np.int16)
     lum = 0.299 * a[..., 0] + 0.587 * a[..., 1] + 0.114 * a[..., 2]
     chroma = a.max(axis=2) - a.min(axis=2)
-    white = ((lum > 228) & (chroma < 20)).astype(np.uint8)
+    # GrabCut seeded from the studio backdrop: the pure white touching the edge is surely backdrop, the light colourless floor and
+    # contact shadow around it probably backdrop, dark or coloured pixels surely bag; then every enclosed pure-white pocket (inside the
+    # strap loop, the gaps between strap and body) is backdrop too (QA 2026-12-08 on B062r2: white floor slivers on dark pages)
+    H, W = lum.shape
+    white = ((lum > 232) & (chroma < 16)).astype(np.uint8)
+    light = ((lum > 178) & (chroma < 24)).astype(np.uint8)
+    edge_of = lambda m: (lambda n_lab: np.isin(n_lab[1], [i for i in range(1, n_lab[0]) if  # noqa: E731
+                         n_lab[2][i][0] == 0 or n_lab[2][i][1] == 0 or n_lab[2][i][0] + n_lab[2][i][2] >= W or
+                         n_lab[2][i][1] + n_lab[2][i][3] >= H]))(cv2.connectedComponentsWithStats(m, connectivity=4)[:3])
+    sure_bg, prob_bg = edge_of(white), edge_of(light)
+    gc = np.full((H, W), cv2.GC_PR_FGD, np.uint8)
+    gc[prob_bg] = cv2.GC_PR_BGD
+    gc[sure_bg] = cv2.GC_BGD
+    gc[(lum < 150) | (chroma > 40)] = cv2.GC_FGD
+    k = min(1.0, 900 / max(H, W))
+    small = cv2.resize(np.asarray(im)[:, :, ::-1].copy(), (int(W * k), int(H * k)), interpolation=cv2.INTER_AREA)
+    gcs = cv2.resize(gc, (small.shape[1], small.shape[0]), interpolation=cv2.INTER_NEAREST)
+    try:
+        cv2.grabCut(small, gcs, None, np.zeros((1, 65), np.float64), np.zeros((1, 65), np.float64), 4, cv2.GC_INIT_WITH_MASK)
+        fg = cv2.resize(((gcs == cv2.GC_FGD) | (gcs == cv2.GC_PR_FGD)).astype(np.uint8), (W, H), interpolation=cv2.INTER_LINEAR) > 0
+    except cv2.error:
+        fg = ~prob_bg
+    fg &= ~sure_bg
     n, lab, st, _ = cv2.connectedComponentsWithStats(white, connectivity=4)
-    H, W = white.shape
-    bg = np.zeros_like(white, dtype=bool)
     for i in range(1, n):
-        x, y, w, h, area = st[i]
-        edge = x == 0 or y == 0 or x + w >= W or y + h >= H
-        if edge or area > 0.0015 * W * H:
-            bg |= lab == i
+        if st[i][4] > max(120, 0.00004 * W * H):
+            fg &= lab != i
+    body = float(np.median(lum[fg])) if fg.any() else 120.0   # (relative to the bag: a black bag's floor is a darker grey)
+    lightish = (lum > max(150.0, min(165.0, body + 45))) & (chroma < 26)   # peel the grey floor left in the gaps under the bag: light colourless pixels
+    for _ in range(4):                              # that touch the backdrop go with it, a few pixels at a time
+        near = cv2.dilate((~fg).astype(np.uint8), np.ones((5, 5), np.uint8)) > 0
+        peel = fg & near & lightish
+        if not peel.any():
+            break
+        fg &= ~peel
+    n, lab, st, _ = cv2.connectedComponentsWithStats((~fg).astype(np.uint8), connectivity=4)   # holes inside the bag stay see-through
+    for i in range(1, n):                           # only where the backdrop really shows (a gap between strap and body is white);
+        x, y, w, h, area = st[i]                    # a hole on the leather (GrabCut or the peel misjudged a highlight) is filled back
+        if x == 0 or y == 0 or x + w >= W or y + h >= H:
+            continue
+        if float(np.mean(lum[lab == i])) < 215:
+            fg |= lab == i
+    bg = ~fg
     alpha = np.where(bg, 0, 255).astype(np.uint8)
     alpha = cv2.morphologyEx(alpha, cv2.MORPH_OPEN, np.ones((3, 3), np.uint8))
     alpha = cv2.erode(alpha, np.ones((2, 2), np.uint8))
@@ -259,12 +293,16 @@ def bigword(a, bag, W, H):
     word_bottom = y0 + bb[3] - bb[1]
     fh, ls = block(d, a.get("headline", ""), DIDONE, 62, W - 160, 2)
     hh = len(ls) * int(sum(fh.getmetrics()) * 1.08)
-    bottom = H - 90 - hh - 40
+    f2, l2 = block(d, a.get("sub", ""), SANS, 30, W - 220, 2) if a.get("sub") else (None, [])
+    sh_ = len(l2) * int(sum(f2.getmetrics()) * 1.2) + 14 if l2 else 0
+    bottom = H - 80 - hh - sh_ - 40
     top = y0 + 0.40 * (word_bottom - y0)
     box = place(c, bag, W / 2, bottom, W - 220, bottom - top)
-    draw_lines(d, ls, fh, ink, W / 2, H - 90 - hh, align="center")
-    if offer(a):
-        sticker(c, box[2] - 40, box[1] + 0.30 * (box[3] - box[1]), 112, offer(a), acc, bg, angle=-12)
+    y = draw_lines(d, ls, fh, ink, W / 2, H - 80 - hh - sh_, align="center")
+    if l2:                                          # (QA 2026-12-08: the sub was dropped)
+        draw_lines(d, l2, f2, tone(ink, -0.15) if sum(ink) > 380 else tone(ink, 0.3), W / 2, y + 14, align="center", lh=1.2)
+    if offer(a):                                    # (beside the strap at the bag's upper corner: never on its handle rings)
+        sticker(c, min(box[2] + 10, W - 130), box[1] + 0.12 * (box[3] - box[1]), 106, offer(a), acc, bg, angle=-12)
     return c
 
 
@@ -353,14 +391,6 @@ def split(a, bag, W, H):
     sx = int(W * 0.64)
     d.rectangle([sx, 0, W, H], fill=dark)
     name = (a.get("word") or "HOBO BAG").upper()
-    fv = BEBAS(min(400, int((W - sx) * 1.15)))
-    while tw(d, name, fv) > H - 120:
-        fv = BEBAS(int(fv.size * 0.94))
-    bb = fv.getbbox(name)
-    txt = Image.new("RGBA", (bb[2] - bb[0] + 4, bb[3] - bb[1] + 4), (0, 0, 0, 0))
-    ImageDraw.Draw(txt).text((2 - bb[0], 2 - bb[1]), name, font=fv, fill=tone(dark, 0.18) + (255,))
-    txt = txt.rotate(90, expand=True)
-    c.alpha_composite(txt, (sx + (W - sx - txt.width) // 2, (H - txt.height) // 2))
     d = ImageDraw.Draw(c)
     brand(d, W, 52, ink, x=60, align="left")
     fh, ls = block(d, a.get("headline", "").upper(), ANTON, 96, sx - 110, 3)
@@ -375,7 +405,18 @@ def split(a, bag, W, H):
         tl = lines_of(d, t, ft, sx * 0.48)
         draw_lines(d, tl[:2], ft, ink, 112, ty - 1, lh=1.15)
         ty += 36 + 26 * max(1, len(tl[:2]))
-    box = place(c, bag, sx + 10, H - 120, W * 0.72, H - 120 - max(ty + 10, H * 0.30))
+    btop = max(ty + 10, H * 0.42)                   # (QA 2026-12-08: the bag hid half the vertical name: the name stands above it)
+    bw_, bh_ = fit_h(bag, W * 0.72, H - 120 - btop).size
+    fv = BEBAS(min(400, int((W - sx) * 1.15)))
+    while tw(d, name, fv) > (H - 120 - bh_) - 70 and fv.size > 60:
+        fv = BEBAS(int(fv.size * 0.94))
+    bb = fv.getbbox(name)
+    txt = Image.new("RGBA", (bb[2] - bb[0] + 4, bb[3] - bb[1] + 4), (0, 0, 0, 0))
+    ImageDraw.Draw(txt).text((2 - bb[0], 2 - bb[1]), name, font=fv, fill=tone(dark, 0.18) + (255,))
+    txt = txt.rotate(90, expand=True)
+    c.alpha_composite(txt, (sx + (W - sx - txt.width) // 2, 40))
+    d = ImageDraw.Draw(c)
+    box = place(c, bag, sx + 10, H - 120, W * 0.72, H - 120 - btop)
     if offer(a):
         o = offer(a)
         fo = ANTON(150)
@@ -423,7 +464,7 @@ def paper(a, bag, W, H):
     d = ImageDraw.Draw(c)
     rnd = random.Random(a.get("name", "x"))
     # the polaroid
-    pw, ph = int(W * 0.62), int(W * 0.72)
+    pw, ph = int(W * 0.56), int(W * 0.66)
     pol = Image.new("RGBA", (pw, ph), (252, 251, 248, 255))
     inner = Image.new("RGBA", (pw - 60, pw - 60), tuple(a.get("photo_bg") or tone(acc, 0.82)) + (255,))
     b = fit_h(bag, inner.width - 50, inner.height - 50)
@@ -432,7 +473,7 @@ def paper(a, bag, W, H):
     pol = pol.rotate(-4, expand=True, resample=Image.BICUBIC)
     sh = Image.new("RGBA", pol.size, (0, 0, 0, 0))
     sh.putalpha(pol.getchannel("A").point(lambda v: 70 if v else 0).filter(ImageFilter.GaussianBlur(14)))
-    px, py = int(W * 0.30 - pw / 2 + 60), 170
+    px, py = 40, 170
     c.alpha_composite(sh, (px + 14, py + 18))
     c.alpha_composite(pol, (px, py))
     # (the polaroid is not noted as the photo: the sticky note sits on its corner on purpose, like a pinned scrapbook)
@@ -442,7 +483,7 @@ def paper(a, bag, W, H):
         tape = tape.rotate(ang, expand=True)
         c.alpha_composite(tape, (int(tx - tape.width / 2), int(ty - tape.height / 2)))
     # the sticky note with the line in handwriting
-    nw = int(W * 0.44)
+    nw = int(W * 0.36)
     note_ = Image.new("RGBA", (nw, nw), (255, 236, 140, 255))
     nd = ImageDraw.Draw(note_)
     fh, ls = block(nd, a.get("headline", ""), HAND, 78, nw - 60, 4, 40)
@@ -452,7 +493,8 @@ def paper(a, bag, W, H):
         nd.text(((nw - nd.textlength(ln, font=fh)) / 2, yy), ln, font=fh, fill=(40, 34, 30))
         yy += lh
     note_ = note_.rotate(5, expand=True, resample=Image.BICUBIC)
-    nx, ny = W - note_.width - 50, int(H * 0.50)
+    nx = max(px + pol.width - 60, W - note_.width - 30)   # (QA 2026-12-08: beside the polaroid, never over the bag)
+    ny = py + pol.height - int(note_.height * 0.62)
     sh2 = Image.new("RGBA", note_.size, (0, 0, 0, 0))
     sh2.putalpha(note_.getchannel("A").point(lambda v: 60 if v else 0).filter(ImageFilter.GaussianBlur(12)))
     c.alpha_composite(sh2, (nx + 10, ny + 14))
@@ -499,7 +541,7 @@ def poster(a, bag, W, H):
         if bs.TRACK[0]:
             bs.note("text", d.textbbox(xy, sub, font=f2), label=sub)
     if offer(a):
-        sticker(c, box[2] - 10, box[1] + 0.35 * (box[3] - box[1]), 104, offer(a), acc, (255, 255, 255), angle=12)
+        sticker(c, min(box[2] + 10, W - 120), box[1] + 0.12 * (box[3] - box[1]), 100, offer(a), acc, (255, 255, 255), angle=12)
     brand(d, W, H - 64, ink)
     return c
 

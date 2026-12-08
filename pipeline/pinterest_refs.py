@@ -74,10 +74,11 @@ def main():
     ap.add_argument("--theme", default="")
     ap.add_argument("--q", action="append", default=[])
     ap.add_argument("--max", type=int, default=120)
+    ap.add_argument("--no-base", action="store_true", help="only the --q queries (not the default bag-ad searches)")
     a = ap.parse_args()
     dest = os.path.join(a.out, "refs")
     os.makedirs(os.path.join(dest, "img"), exist_ok=True)
-    qs = BASE + ([f"{a.theme} handbag sale poster", f"{a.theme} bag ad design"] if a.theme else []) + a.q
+    qs = ([] if a.no_base else BASE) + ([f"{a.theme} handbag sale poster", f"{a.theme} bag ad design"] if a.theme else []) + a.q
     urls, log = [], {}
     for q in qs:
         try:

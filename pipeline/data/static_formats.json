@@ -13,6 +13,55 @@
  ],
  "formats": [
   {
+   "id": "bigword_editorial",
+   "tag": "editorial",
+   "name": "Editorial big word (Pinterest + bake-off 2026-12-08)",
+   "people": "none",
+   "words": 12,
+   "art": "A premium magazine-style handbag advertisement shot as a real product photograph: the bag stands on a pale stone block or plinth against a warm plaster wall, hard window sunlight casting long soft shadow stripes across the wall and the bag. Behind the bag ONE very large elegant high-contrast serif word in a deep tone of the backdrop's colour, partly hidden behind the bag. Small spaced capitals LIBRA CASES at the top, the story line in a small refined serif at the bottom with a small rounded offer label under it.",
+   "words_hint": "ONE big word of 3-6 letters (HERS, YOURS, MOM, GIFT) + the story line of 4-8 words + the offer label",
+   "type": "the big word in a tall high-contrast serif, the line in a refined serif italic",
+   "example": [
+    "HERS",
+    "The bag she'd never buy herself.",
+    "50% OFF"
+   ],
+   "bakeoff": "2026-12-08: GPT Image 2.6 high, product only, looked like a real studio ad"
+  },
+  {
+   "id": "sale_bigword",
+   "tag": "poster",
+   "name": "Big type sale poster (Pinterest + bake-off 2026-12-08)",
+   "people": "none",
+   "words": 12,
+   "art": "A flat graphic sale poster: a solid deep colour background (cranberry, pine, cocoa or butter), ONE giant cream condensed bold word filling the top half, the bag standing in front and overlapping the bottom of the letters, lit like a clean studio packshot with a soft shadow on the floor; the offer in bold cream type at the bottom with one small line under it; small LIBRA CASES at the top. Clean 2D graphic design, crisp typography, no 3D objects or props.",
+   "words_hint": "ONE giant word (SALE, GIFT, HERS) + the offer + one short line",
+   "type": "the giant word in a tall condensed bold sans-serif, the line in a clean sans-serif",
+   "example": [
+    "SALE",
+    "50% OFF",
+    "The everyday bag, made for gifting."
+   ],
+   "bakeoff": "2026-12-08: GPT Image 2.6 high, product only, looked like a real studio ad"
+  },
+  {
+   "id": "flatlay_notes",
+   "tag": "flatlay",
+   "name": "Flat lay with handwritten notes (Pinterest + bake-off 2026-12-08)",
+   "people": "none",
+   "words": 16,
+   "art": "A top-down flat lay photograph on warm cream linen in soft daylight: the closed bag in the centre with its matching wallet beside it, a few real everyday items neatly arranged around them (sunglasses, keys, a lipstick, a small notebook, a small wrapped gift); thin black hand-drawn arrows with neat handwritten labels pointing at the bag's real features; an elegant serif headline at the top and a small round red offer sticker.",
+   "words_hint": "a serif headline question or line + 2 handwritten labels of 2-4 words naming real features + the offer",
+   "type": "the headline in an elegant serif, the labels in neat handwriting",
+   "example": [
+    "What's in her bag?",
+    "A zip on each side",
+    "Matching wallet included",
+    "50% OFF"
+   ],
+   "bakeoff": "2026-12-08: GPT Image 2.6 high, product only, looked like a real studio ad"
+  },
+  {
    "id": "magazine_cover",
    "tag": "magazine",
    "name": "Fashion magazine cover",
@@ -75,7 +124,8 @@
    "people_note": "She is seen only from behind, walking away from the camera, her head turned forward, the bag on her shoulder towards the camera; nobody else faces the camera.",
    "example": [
     "POV: your bag stays zipped in the crowd"
-   ]
+   ],
+   "retired": "2026-12-08: no person or hand in an AI static (owner: 'see the hand ... not even real')"
   },
   {
    "id": "flat_lay",
@@ -159,7 +209,8 @@
    "words": 8,
    "art": "A top-down photo of hands lifting the bag out of a plain gift box with tissue paper, on a real table in soft daylight, only the hands and forearms in frame (natural hands, relaxed fingers, no rings or nail art), a short serif line in the empty table area.",
    "words_hint": "one short headline (no 'free' anything)",
-   "type": "an elegant serif"
+   "type": "an elegant serif",
+   "retired": "2026-12-08: no person or hand in an AI static (owner: 'see the hand ... not even real')"
   },
   {
    "id": "travel_carry",
@@ -170,7 +221,8 @@
    "art": "A candid travel photo: a woman seen from behind walking through a bright airport or train station with a small carry-on, the bag on her shoulder, large windows, real people blurred far away and facing away, natural daylight, documentary phone-photo look, one short caption in plain white sans-serif in the empty upper area.",
    "words_hint": "one short caption",
    "type": "a plain white sans-serif with a soft shadow",
-   "people_note": "She is seen only from behind; every other person is far away, blurred and facing away."
+   "people_note": "She is seen only from behind; every other person is far away, blurred and facing away.",
+   "retired": "2026-12-08: no person or hand in an AI static (owner: 'see the hand ... not even real')"
   },
   {
    "id": "colour_block",
@@ -359,7 +411,8 @@
     "Keys at the bottom again?",
     "Two gold side zips.",
     "50% OFF"
-   ]
+   ],
+   "retired": "2026-12-08: no person or hand in an AI static (owner: 'see the hand ... not even real')"
   },
   {
    "id": "pov_sticker",
@@ -376,7 +429,8 @@
    "example": [
     "Packed train. Cards on your side.",
     "50% OFF"
-   ]
+   ],
+   "retired": "2026-12-08: no person or hand in an AI static (owner: 'see the hand ... not even real')"
   },
   {
    "id": "note_card",
@@ -428,7 +482,8 @@
     "Morning · Desk · Dinner",
     "One bag, all day.",
     "50% OFF"
-   ]
+   ],
+   "retired": "2026-12-08: no person or hand in an AI static (owner: 'see the hand ... not even real')"
   }
  ],
  "stories": [

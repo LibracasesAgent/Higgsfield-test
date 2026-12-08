@@ -48,11 +48,7 @@ Pins (736 px): 026 https://i.pinimg.com/736x/47/61/84/47618464f3a4719b2a81e25b55
 118 https://i.pinimg.com/736x/1f/1c/b6/1f1cb64972184f393b50f2f768f7b792.jpg ·
 130 https://i.pinimg.com/736x/b4/50/6a/b4506ad21ad316a3f5e67d1ba4c27643.jpg
 
-## Rules (sheets from 2026-12-08)
+## Rules
 
-- Every static is `poster` or a real layout (studio, quotes, value, stars, colours ...). No `ad`, no `concept`, no AI story scene:
-  `ideas.py check` refuses them. 0 credits for statics.
-- Each look at most twice a batch; the words still follow every static rule (offer once, a story line, US English, no dates, no
-  price figures, only true claims).
-- Before writing the statics: `python3 pipeline/pinterest_refs.py --out $OUT --theme <theme>` and look at `$OUT/refs/sheet_*.jpg`.
-  When the pins show a strong 2D idea none of the looks has, say so in the reply (a new look is a code change for a person).
+Superseded the same day by `docs/references/statics/README.md` (the static playbook): AI statics are back on GPT Image 2.6 high with
+the bag and objects only (no people, no hands), the posters here are the 2D option and the fallback for any still that is off.

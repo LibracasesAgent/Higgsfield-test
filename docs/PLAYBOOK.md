@@ -302,15 +302,18 @@ Wouter on B059 P01 ("Joanne checks three things before a bag becomes her mom's g
 checklist dressed as a story (a character checking / testing / counting N things about the bag); the cold read also asks "would a
 real person do or say this? does anything sound staged or like an ad?".
 
-### 4v. Statics are 2D posters, not AI pictures (owner, 2026-12-08, on the weekly batches)
+### 4v. Statics: real-looking or nothing (owner, 2026-12-08, on the weekly batches)
 
-"The statics are fully AI generated and they look really bad ... go to Pinterest, check for bags ... use them as references ... try
-not to do 3D stuff. Use 2D stuff, put the bag and make the text and everything do the work, or put some graphics ... you can just check
-into Pinterest for references [every time]." From that day every static is layout `poster` (pipeline/poster_statics.py: the real
-packshot cut out on a flat designed page; looks bigword, letter, callout, split, bigpct, paper, poster) or a real layout; `ideas.py
-check` refuses `ad`, `concept` and AI story scenes. Each batch the strategist pulls fresh references (`pipeline/pinterest_refs.py
---out $OUT --theme ...`, contact sheets in `$OUT/refs/`) before writing the statics. Notes and the pins the looks came from:
-docs/research/2026-12-pinterest-statics.md. Statics cost 0 credits now.
+Morning: "the statics are fully AI generated and they look really bad ... go to Pinterest ... not 3D, use 2D": built 2D posters
+(`pipeline/poster_statics.py`, layout `poster`: the real packshot cut out on a flat designed page). Then, on a B060/B061 static of a woman
+holding the bag by a shop window: "see the hand. It's like not even real human ... these will cost us our client ... use the best possible
+model you can using Higgsfield ... Take like hundreds of references from Pinterest." The bake-off (same 4 ads, 4 models,
+docs/research/2026-12-static-model-bakeoff.jpg): **GPT Image 2.6 high** kept the bag and the words exactly and looked like a real
+studio shoot; the faults were people / hands, GPT Image 2.5 at medium and invented street scenes. Rules: every AI static on
+gpt_image_2_6 high 2k (ai_gen.IMG), the bag and objects only (no person, hand or face: ideas.check refuses; formats with people are
+retired), one idea from the reference library (`docs/references/statics/`: the playbook, hundreds of numbered Pinterest pins as contact
+sheets, the full pins in Drive `Static References (Pinterest)`), few words set big, every still looked at full size, a poster where one
+is off. Christmas is one line or one prop, never the whole picture.
 
 ## 6. Quality checklist (each item was a real bug once)
 
