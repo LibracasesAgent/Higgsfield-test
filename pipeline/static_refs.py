@@ -72,6 +72,10 @@ def cmd_build(a):
     from PIL import Image
     old = json.load(open(os.path.join(LIB, "index.json"))) if os.path.isfile(os.path.join(LIB, "index.json")) else {"refs": []}
     seen = {r["md5"]: r for r in old["refs"]}
+    for p in glob.glob(os.path.join(a.work, "*", "refs", "img", "*.jpg")):     # (a pin of an earlier build: its file again, for
+        h = hashlib.md5(open(p, "rb").read()).hexdigest()                     #  the sheets and the Drive upload)
+        if h in seen and not os.path.isfile(seen[h].get("file") or ""):
+            seen[h]["file"] = p
     n = max([int(r["id"][1:]) for r in old["refs"]] or [0])
     new = []
     for d in sorted(glob.glob(os.path.join(a.work, "*", "refs"))):
