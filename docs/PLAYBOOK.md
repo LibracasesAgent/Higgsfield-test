@@ -298,6 +298,9 @@ the idea in one sentence a 12-year-old gets, plain words, short sentences, no de
 premise of two or more bags, except the 3-Piece Set); what it is and what it fixes within 5 s; novelty in the moment, not the setup.
 The owner, same day: "the story should make sense for a person other than us looking at it": every script and static's words pass a
 cold read (CLAUDE.md section A step 1b) by a fresh agent that sees only the text, before anything is planned or voiced.
+Wouter on B059 P01 ("Joanne checks three things before a bag becomes her mom's gift"): "3 checks is kinda odd". Not launched. No
+checklist dressed as a story (a character checking / testing / counting N things about the bag); the cold read also asks "would a
+real person do or say this? does anything sound staged or like an ad?".
 
 ## 6. Quality checklist (each item was a real bug once)
 

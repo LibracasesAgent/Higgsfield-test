@@ -40,6 +40,11 @@ bag gives them their own zip."): if you can't, the idea is too clever.
 - Say what it is and why it helps, early: the viewer must know within 5 s it's a handbag and what problem it fixes.
 - A unique idea is welcome, told simply: the novelty is in the moment and the picture, never in a confusing setup.
 - Read it out loud as if texting a voice note to a friend: if any sentence needs a second listen, rewrite it.
+- No checklist dressed as a story (Wouter 2026-12-08 on B059 P01 "Joanne checks three things before a bag becomes her mom's
+  gift": "3 checks is kinda odd"): no premise or line where a character checks, tests, inspects or counts N things about the bag
+  ("she checks three things", "check its top", "three reasons"). Real people don't do that. Tell a plain real moment instead: where
+  she is, what goes wrong, how the bag fixes it.
+- Ask of every premise: would a real person actually do or say this? Anything that sounds staged or like an ad gets rewritten.
 
 **Write like a person, not like an AI script** (owner 2026-12-07: "the story is not believable ... it's like some AI generated
 script has been made into a video"). Before writing, read 3-4 of the real creators' winning transcripts (`pipeline/data/transcripts/
