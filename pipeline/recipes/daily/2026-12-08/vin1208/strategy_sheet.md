@@ -26,7 +26,7 @@
 | 2 | The first reason is the look. It's a simple shape with a soft flap and one gold snap, nothing loud. A bag like that doesn't date. You won't look at it years from now and cringe. | hero, leather | 1.  |
 | 3 | The second reason is the strap. It adjusts. Short, and you carry it as a handbag to lunch. Long, and it goes crossbody when your hands are full of shopping. | strap, worn | 2. ADJUSTABLE STRAP |
 | 4 | The third reason is the size. It's small on the outside. But open the flap and your phone, your wallet and your keys each get their own spot. Nothing sinks to the bottom. | inside, packing | 3. ROOM FOR EVERYTHING |
-| 5 | So why am I telling you this now? After all these years, my hands can't keep up anymore. This is the end of my workshop, and these are the last vintage bags I'll make. | hero, leather |  |
+| 5 | So why am I telling you this now? After all these years, it's time for me to stop. This is the end of my workshop, and these are the last vintage bags I'll make. | hero, leather |  |
 | 6 | So if you want one bag that goes with everything and still looks right years from now, this is the one. Wear it to Christmas dinner, then every day after. | worn, walking |  |
 | 7 | For my goodbye sale, every vintage bag is fifty percent off, with free shipping. When they're gone, there won't be more. Tap the link below. | worn, snap |  |
 
@@ -59,7 +59,7 @@ _225 words, about 73 s._
 | 2 | First, the inside. It's split into spots, so your phone, your wallet and your keys each have their own place. You won't be digging for your keys at the door again. | inside, packing | ROOM FOR EVERYTHING |
 | 3 | Second, how you wear it. The strap adjusts. Carry it short as a handbag, or let it out and wear it crossbody when you need both hands. | strap, worn | ADJUSTABLE STRAP |
 | 4 | And every seam is stitched by these hands, not a machine. That's why it keeps its shape, even when it's full. | leather, handheld |  |
-| 5 | I'm telling you all this first because I'd rather you buy it knowing exactly why it's worth it. My hands are giving out, and this is the end of my workshop. These are the last bags I'll ever make. | hero, leather |  |
+| 5 | I'm telling you all this first because I'd rather you buy it knowing exactly why it's worth it. I'm ready to stop now, and this is the end of my workshop. These are the last bags I'll ever make. | hero, leather |  |
 | 6 | So if you've wanted one good bag you can carry every day, to work, to the store, to Christmas at your mom's, this is the one I'd want you to have. | worn, walking |  |
 | 7 | Now that you know what you're getting, every one is fifty percent off, with free shipping. Tap the link below. | worn, snap |  |
 

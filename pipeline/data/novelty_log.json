@@ -7971,6 +7971,38 @@
        "hook_type": "problem",
        "script": "U03",
        "structure": "doubt_turn"
+      },
+      {
+       "angle": "susanreasons",
+       "chapters": [
+        "I'm Susan. I've made bags by hand for decades. And this vintage bag is the one women keep choosing over designer bags. There are three reasons why.",
+        "The first reason is the look. It's a simple shape with a soft flap and one gold snap, nothing loud. A bag like that doesn't date. You won't look at it years from now and cringe.",
+        "The second reason is the strap. It adjusts. Short, and you carry it as a handbag to lunch. Long, and it goes crossbody when your hands are full of shopping.",
+        "The third reason is the size. It's small on the outside. But open the flap and your phone, your wallet and your keys each get their own spot. Nothing sinks to the bottom.",
+        "So why am I telling you this now? After all these years, it's time for me to stop. This is the end of my workshop, and these are the last vintage bags I'll make.",
+        "So if you want one bag that goes with everything and still looks right years from now, this is the one. Wear it to Christmas dinner, then every day after.",
+        "For my goodbye sale, every vintage bag is fifty percent off, with free shipping. When they're gone, there won't be more. Tap the link below."
+       ],
+       "hook": "H1",
+       "hook_type": "promise",
+       "script": "U01",
+       "structure": "maker_reasons"
+      },
+      {
+       "angle": "susanhonest",
+       "chapters": [
+        "Before you click buy, let me be honest with you. I'm Susan, and I've made bags by hand for decades. Don't buy this one until you know what you're getting.",
+        "First, the inside. It's split into spots, so your phone, your wallet and your keys each have their own place. You won't be digging for your keys at the door again.",
+        "Second, how you wear it. The strap adjusts. Carry it short as a handbag, or let it out and wear it crossbody when you need both hands.",
+        "And every seam is stitched by these hands, not a machine. That's why it keeps its shape, even when it's full.",
+        "I'm telling you all this first because I'd rather you buy it knowing exactly why it's worth it. I'm ready to stop now, and this is the end of my workshop. These are the last bags I'll ever make.",
+        "So if you've wanted one good bag you can carry every day, to work, to the store, to Christmas at your mom's, this is the one I'd want you to have.",
+        "Now that you know what you're getting, every one is fifty percent off, with free shipping. Tap the link below."
+       ],
+       "hook": "Don't buy one of my bags until you hear this.",
+       "hook_type": "warning",
+       "script": "U02",
+       "structure": "honest_promise"
       }
      ]
     }

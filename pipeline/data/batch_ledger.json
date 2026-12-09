@@ -5282,7 +5282,7 @@
      "fp": "v||",
      "label": "",
      "flags": [
-      "scorecard: speech 82% (target >= 85%); pause 0.83s (target <= 0.8 s); 1 repeated shots (target <= 0)"
+      "scorecard: speech 83% (target >= 85%); pause 0.83s (target <= 0.8 s); 1 repeated shots (target <= 0)"
      ]
     },
     {
@@ -5318,7 +5318,7 @@
      "fp": "v|don't buy one of my bags until you hear this.|",
      "label": "Don't buy one of my bags until you hear this.",
      "flags": [
-      "scorecard: speech 81% (target >= 85%); 1 repeated shots (target <= 0)",
+      "scorecard: speech 82% (target >= 85%); 1 repeated shots (target <= 0)",
       "footage unverified: 1 shot(s) under a feature line come from unlabelled sources: look at qa/P02H1.jpg"
      ]
     },
@@ -5338,7 +5338,7 @@
      "fp": "v|how to know a handbag is worth it before you buy.|",
      "label": "How to know a handbag is worth it before you buy.",
      "flags": [
-      "scorecard: speech 81% (target >= 85%); 1 repeated shots (target <= 0)",
+      "scorecard: speech 82% (target >= 85%); 1 repeated shots (target <= 0)",
       "footage unverified: 1 shot(s) under a feature line come from unlabelled sources: look at qa/P02H3.jpg"
      ]
     },
