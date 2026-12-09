@@ -1,0 +1,648 @@
+{
+ "product": "Hobo 2.0",
+ "theme": "christmas",
+ "date": "2026-12-08",
+ "no_presenter": "owner 2026-12-08: no presenter (paused, the takes look fake)",
+ "research": [
+  "Weekly brief 30 Nov - 6 Dec: raw198 (Susan, 'Before you click buy, let me be completely honest') is the biggest Hobo spender ($4.1k at 2.82 + $2.3k at 2.80, H2 5.66); the two Hobo 2.0 ads in the brief (170, C120) were paused at 0 ROAS, so this batch rebuilds the Hobo 2.0 on proven stories, not new inventions.",
+  "Full transcripts read: raw198_H5, raw172_H4, raw121_H2, raw123_H4, raw147_H1, raw158_H2, c9_V2, raw139_H4: P01 remakes raw198_H5 (Susan), P02 raw172_H4 (the safe-bag turn, which already names the Hobo 2.0's zips, lining and strap), P03 raw121_H2 (the grandma whose daughter gave her the bag: a ready-made Christmas gift story).",
+  "docs/STORY_SYSTEM.md + PLAYBOOK 4r-4v: one plain story per video, the why-it-fits-you beat before the offer, a picture for every phrase, no checklist premise ('three reasons' told as one story instead), no invented people, no dates, US English.",
+  "docs/research/2026-12-converting-stories.md: confession / warning / doubt hooks, annoyance -> feature -> consequence, the identity turn ('you shouldn't have to wear a brand's name'), spoken rhythm.",
+  "Statics: docs/references/statics (editorial_photo, typography_poster, christmas_gift sheets) and the 4 design-principle statics the owner liked: soft warm rooms, one cue, lots of empty space, small spaced LIBRA CASES, one serif line, a small rounded 50% OFF label; product only, no people or hands; Christmas as one prop or one line."
+ ],
+ "projects": [
+  {
+   "id": "P01",
+   "slug": "susanhonest",
+   "speaker": "susan",
+   "winner": "raw198_H5",
+   "winner_story": "Susan, the maker, speaks first person: 'Before you click buy, let me be completely honest' - 31 years of making bags, here is exactly what you get (features as promises), no loud logo, then why she is telling you now (closing the workshop, the last bags), then 50% off + the matching wallet last.",
+   "title": "Susan, before you click buy",
+   "big_idea": "Before you buy, Susan promises you three things about this bag (it locks shut, it stays on your cafe chair, no loud logo), because these are her last bags.",
+   "why_new": "Remakes the account's biggest spender (raw198_H5) for the Hobo 2.0, which never had a Susan ad: her honest promise list becomes one calm walk through a day out (cards, zips, the cafe chair), the 'no loud logo' turn kept, the closing reason kept, Christmas as one gift line.",
+   "structure": "honest_maker",
+   "structure_name": "The maker's honest word",
+   "shape": "The maker warns you before you buy, says who she is, promises what you get one thing at a time as it happens in a day out, turns to who you are, gives the honest reason for the price, then the offer.",
+   "hooks": [
+    {
+     "text": "Before you click buy, let me be completely honest with you.",
+     "type": "warning",
+     "label": "BE HONEST FIRST",
+     "show": [
+      "worn",
+      "leather"
+     ]
+    },
+    {
+     "text": "I'm Susan. After three decades, these are the last bags I'll make.",
+     "type": "promise",
+     "label": "SUSAN'S LAST BAGS",
+     "show": [
+      "strap",
+      "leather"
+     ]
+    },
+    {
+     "text": "At a busy cafe, do you keep your bag on your lap?",
+     "type": "question",
+     "label": "ON YOUR LAP?",
+     "show": [
+      "tie",
+      "cafe"
+     ]
+    },
+    {
+     "text": "Don't buy this bag yet, not until you hear what I promise.",
+     "type": "warning",
+     "label": "DON'T BUY YET",
+     "show": [
+      "zip_hand",
+      "lock"
+     ]
+    }
+   ],
+   "chapters": [
+    {
+     "kind": "point",
+     "beat": "who",
+     "text": "I've made bags for three decades. So before you spend a dollar, here's what I promise you about this one.",
+     "tag": null,
+     "show": [
+      "leather",
+      "zip"
+     ]
+    },
+    {
+     "kind": "point",
+     "beat": "promise",
+     "text": "At a cafe, a little strap loops around your chair. Your bag stays right where you left it, and you can sit back with your coffee.",
+     "tag": "TABLE SECURITY STRAP",
+     "show": [
+      "tie",
+      "cafe",
+      "placed"
+     ]
+    },
+    {
+     "kind": "proof",
+     "beat": "promise",
+     "proof_shot": true,
+     "text": "And when you set it down, it stays shut. The two zips on top clip together and lock, so nobody opens it while you're looking at your phone.",
+     "tag": "LOCKABLE ZIPPERS",
+     "show": [
+      "zip_hand",
+      "lock",
+      "zip"
+     ]
+    },
+    {
+     "kind": "point",
+     "beat": "turn",
+     "text": "And there's no loud logo anywhere on it. Just a soft bag you carry by hand or across your body. You shouldn't have to wear a brand's name to look put together.",
+     "tag": null,
+     "show": [
+      "worn",
+      "strap",
+      "leather"
+     ]
+    },
+    {
+     "kind": "point",
+     "beat": "reason",
+     "text": "I'm telling you all this first because these are my last bags. When they're gone, my workshop is done for good.",
+     "tag": null,
+     "show": [
+      "leather",
+      "home"
+     ]
+    },
+    {
+     "kind": "point",
+     "beat": "you",
+     "text": "So if you're the one who always keeps an eye on her bag, this one lets you relax. It makes a lovely Christmas gift, too.",
+     "tag": null,
+     "show": [
+      "worn",
+      "cafe"
+     ]
+    },
+    {
+     "kind": "offer",
+     "beat": "offer",
+     "text": "Right now it's 50% off, with a free pouch wallet and free shipping. Tap the link below.",
+     "tag": null,
+     "show": [
+      "hero"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "P02",
+   "slug": "letgo",
+   "winner": "raw172_H4",
+   "winner_story": "A customer confesses 'I genuinely regret buying this bag' and turns it: the zips lock, the lining blocks card scanners, the strap can't be cut, so she stopped clutching her purse in crowds; it holds a lot; and it looks nothing like a tactical anti-theft bag; the 50% + free pouch wallet closes it.",
+   "title": "The hand on your bag",
+   "big_idea": "In a crowd you keep one hand on your bag; this one keeps itself shut, so you can let go.",
+   "why_new": "Remakes raw172_H4 (the only winner written about the Hobo 2.0's own zips and strap) in 'you' form: its 'stopped clutching my purse in crowds' promise becomes the whole story, told as one belief turned around instead of three numbered reasons, with the 'doesn't look like an anti-theft bag' turn kept and the Christmas market as the one crowd.",
+   "structure": "myth_fact",
+   "hooks": [
+    {
+     "text": "Still walking through crowds with one hand on your bag?",
+     "type": "question",
+     "label": "HAND ON BAG",
+     "show": [
+      "worn",
+      "crowd"
+     ]
+    },
+    {
+     "text": "Warning: one crowd in this bag, and you'll regret waiting.",
+     "type": "warning",
+     "label": "FAIR WARNING",
+     "show": [
+      "strap",
+      "worn"
+     ]
+    },
+    {
+     "text": "Packed Christmas market, and one hand stuck on your bag.",
+     "type": "problem",
+     "label": "PACKED MARKET",
+     "show": [
+      "crowd",
+      "walking"
+     ]
+    },
+    {
+     "text": "Watch this bag lock shut before the crowd gets close.",
+     "type": "promise",
+     "label": "LOCKS SHUT",
+     "show": [
+      "zip_hand",
+      "lock"
+     ]
+    }
+   ],
+   "chapters": [
+    {
+     "kind": "point",
+     "beat": "myth",
+     "text": "In a crowd, you hold your bag tight against you. You do it without even thinking.",
+     "tag": null,
+     "show": [
+      "worn",
+      "crowd",
+      "walking"
+     ]
+    },
+    {
+     "kind": "point",
+     "beat": "myth",
+     "text": "On the train, in the line, at the Christmas market, one hand stays on that bag the whole time.",
+     "tag": null,
+     "show": [
+      "crowd",
+      "street",
+      "worn"
+     ]
+    },
+    {
+     "kind": "proof",
+     "beat": "fact",
+     "proof_shot": true,
+     "text": "But this bag keeps itself shut. The two zips on top clip together and lock, so nobody behind you opens it.",
+     "tag": "LOCKABLE ZIPPERS",
+     "show": [
+      "zip_hand",
+      "lock",
+      "zip"
+     ]
+    },
+    {
+     "kind": "point",
+     "beat": "fact",
+     "text": "Your phone goes in the side zip, right by your hand. You get it out without opening the whole bag.",
+     "tag": null,
+     "show": [
+      "side_zip",
+      "zip_hand"
+     ]
+    },
+    {
+     "kind": "proof",
+     "beat": "proof",
+     "proof_shot": true,
+     "text": "The wide strap goes across your body, and it's cut-resistant. So the bag stays with you.",
+     "tag": "CUT-RESISTANT STRAP",
+     "show": [
+      "strap",
+      "worn"
+     ]
+    },
+    {
+     "kind": "point",
+     "beat": "second_fact",
+     "text": "And it doesn't look like a security bag at all. No plastic clips, no bulky buckles. Just a soft, slouchy hobo you'd want to wear anyway.",
+     "tag": null,
+     "show": [
+      "worn",
+      "leather",
+      "side_zip"
+     ]
+    },
+    {
+     "kind": "point",
+     "beat": "second_fact",
+     "text": "So if you're tired of walking with one hand on your bag, this is the one that gives you that hand back. Your only regret? Not getting it sooner.",
+     "tag": null,
+     "show": [
+      "walking",
+      "worn",
+      "cafe"
+     ]
+    },
+    {
+     "kind": "offer",
+     "beat": "offer",
+     "text": "It's 50% off right now, and it comes with a free pouch wallet and free shipping. Tap the link below.",
+     "tag": null,
+     "show": [
+      "hero"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "P03",
+   "slug": "momgift",
+   "winner": "raw121_H2",
+   "winner_story": "The grandma who loves this bag explains: she used to check her purse three times before leaving, afraid to lose her keys or wallet; her daughter sent her the bag; compartments give everything its own spot and the hidden back pocket sits flat against her body, so she stops worrying in a crowd; the link and the sale close it.",
+   "title": "Mom stops checking",
+   "big_idea": "Your mom checks for her keys every time she leaves the house; this Christmas, give her a bag where everything has its own place.",
+   "why_new": "Remakes raw121_H2, whose turn is already a gift ('then your mom sent me this'): told by the narrator to the one giving it, her habit of checking her bag is the moment, the pockets and the back zip are the fix, Christmas is the giving. No earlier Hobo 2.0 batch told a gift as one person's real habit.",
+   "structure": "gift_reveal",
+   "hooks": [
+    {
+     "text": "Does your mom check for her keys every time she goes out?",
+     "type": "question",
+     "label": "MOM'S KEYS",
+     "show": [
+      "packing",
+      "home"
+     ]
+    },
+    {
+     "text": "This Christmas, give Mom a bag with a pocket for her keys.",
+     "type": "promise",
+     "label": "GIFT FOR MOM",
+     "show": [
+      "pocket",
+      "packing"
+     ]
+    },
+    {
+     "text": "Mom's keys always sink to the bottom of her bag.",
+     "type": "problem",
+     "label": "AT THE BOTTOM",
+     "show": [
+      "side_zip",
+      "inside"
+     ]
+    },
+    {
+     "text": "Before you wrap another scarf for Mom, look at this bag's pockets.",
+     "type": "warning",
+     "label": "BEFORE YOU WRAP",
+     "show": [
+      "zip_hand",
+      "pocket"
+     ]
+    }
+   ],
+   "chapters": [
+    {
+     "kind": "point",
+     "beat": "who",
+     "text": "Your mom is the one who checks her bag before she leaves the house. Keys, wallet, glasses, every time she goes out.",
+     "tag": null,
+     "show": [
+      "packing",
+      "home",
+      "inside"
+     ]
+    },
+    {
+     "kind": "point",
+     "beat": "who",
+     "text": "And when you're out together, her cards and cash are somewhere at the bottom of her bag too.",
+     "tag": null,
+     "show": [
+      "worn",
+      "inside"
+     ]
+    },
+    {
+     "kind": "point",
+     "beat": "reveal",
+     "text": "So this Christmas, give her a bag where all of those things have their own place.",
+     "tag": null,
+     "show": [
+      "packing",
+      "pocket",
+      "home"
+     ]
+    },
+    {
+     "kind": "proof",
+     "beat": "reason",
+     "proof_shot": true,
+     "text": "Her keys go in one pocket, her wallet in another, her glasses in a third. Nothing sinks to the bottom, so she stops digging.",
+     "tag": "HIDDEN POCKETS",
+     "show": [
+      "pocket",
+      "packing",
+      "inside"
+     ]
+    },
+    {
+     "kind": "point",
+     "beat": "second_reason",
+     "text": "There's a zip pocket at the back that sits flat against her body. Her cards and cash go there, right where she can reach them.",
+     "tag": null,
+     "show": [
+      "zip_hand",
+      "pocket",
+      "worn"
+     ]
+    },
+    {
+     "kind": "point",
+     "beat": "second_reason",
+     "text": "It comes with two straps, so she can carry it by hand or wear it across her body and keep both hands free.",
+     "tag": null,
+     "show": [
+      "strap",
+      "worn"
+     ]
+    },
+    {
+     "kind": "point",
+     "beat": "second_reason",
+     "text": "So if your mom is the one who worries about her things, this is a gift she'll use every day. Her keys finally have a home.",
+     "tag": null,
+     "show": [
+      "worn",
+      "walking"
+     ]
+    },
+    {
+     "kind": "offer",
+     "beat": "offer",
+     "text": "It's 50% off right now, with a free pouch wallet and free shipping. Tap the link below.",
+     "tag": null,
+     "show": [
+      "hero"
+     ]
+    }
+   ]
+  }
+ ],
+ "statics": [
+  {
+   "id": "S01",
+   "project": "P01",
+   "layout": "ad",
+   "story": "moment",
+   "feature": "TABLE SECURITY STRAP",
+   "idea": "Image project A (Susan's cafe promise), variation 1, after R218 (bag on a chair with a coat): the bag hangs from a cafe chair, its small strap looped round the chair back, a latte on the table; the line says the moment.",
+   "format": "cafe_chair_still",
+   "format_name": "Cafe chair still life",
+   "people": "none",
+   "art": "A calm, real editorial photograph in a quiet warm cafe corner: a bentwood cafe chair, the bag hanging from its back with a thin strap looped round the chair rail, a small marble table beside it with one latte; soft morning window light, warm plaster wall, lots of empty space above. Small spaced capitals LIBRA CASES at the top, ONE line in a refined serif italic under it, a small rounded deep-red label with the offer near the bottom. Soft shapes, one cue, nothing else.",
+   "words": [
+    "LIBRA CASES",
+    "Sit back. Your bag stays put.",
+    "50% OFF"
+   ],
+   "headline": "Sit back. Your bag stays put.",
+   "scene": {
+    "colour": "Black",
+    "prompt": "Side view of a quiet cafe corner in soft morning light: the bag hangs from the back of a dark bentwood cafe chair, a thin strap looped round the chair back, a latte on a small white marble table, a tiny sprig of pine beside the cup, warm plaster wall, the upper half calm and empty."
+   }
+  },
+  {
+   "id": "S02",
+   "project": "P01",
+   "layout": "ad",
+   "story": "moment",
+   "feature": "TABLE SECURITY STRAP",
+   "idea": "Image project A, variation 2, after R071 (a giant serif word behind the bag): STAY set huge behind the bag on a cafe chair, the line under it.",
+   "format": "terrace_chair_high",
+   "words": [
+    "LIBRA CASES",
+    "Your bag stays on your chair.",
+    "50% OFF"
+   ],
+   "headline": "Your bag stays on your chair.",
+   "scene": {
+    "colour": "Brown",
+    "prompt": "High angle from above on a sunny cafe terrace: the bag hangs from the back of a green wire bistro chair, a thin strap looped round the chair rail, an espresso cup on a round metal table edge, a small red ribbon on the chair, crisp shade stripes on pale stone paving, no people."
+   },
+   "format_name": "Terrace chair from above",
+   "people": "none",
+   "art": "A real photograph shot from a high angle looking down at a sunny cafe terrace: a green wire bistro chair, the bag hanging from its back with a thin strap looped round the chair rail, a round metal table edge with one espresso cup, crisp midday shade stripes on pale stone paving, lots of calm empty stone. Small spaced capitals LIBRA CASES at the top, one line in a refined serif under it, a small rounded deep-red offer label. One cue, no people."
+  },
+  {
+   "id": "S03",
+   "project": "P01",
+   "layout": "concept",
+   "story": "moment",
+   "feature": "TABLE SECURITY STRAP",
+   "idea": "Image project A, variation 3, after R227 (bag on a stool with fabric, warm light): the bag on a cafe chair by a window, a steaming latte on the table, the words in a calm footer; a motion still with the steam.",
+   "headline": "Your coffee. Your bag, right on your chair.",
+   "kicker": "LIBRA CASES",
+   "pill": true,
+   "where": "bottom",
+   "tone": "light",
+   "motion": "steam curls up slowly from the latte and soft window light flickers across the table",
+   "scene": {
+    "kind": "object",
+    "colour": "Beige",
+    "prompt": "A low-sun cafe window seat seen straight on: the bag sits on a rattan chair, a thin strap looped round the chair back, a latte with soft steam on a small round marble table, a small wrapped gift with a red ribbon by the cup, golden late-afternoon light through the window, the bottom third a calm empty wooden floor."
+   }
+  },
+  {
+   "id": "S04",
+   "project": "P01",
+   "layout": "story",
+   "look": "hook",
+   "story": "problem_fix",
+   "feature": "TABLE SECURITY STRAP",
+   "idea": "Image project A, variation 4, after R225 (bag on a wooden plinth, warm drapery): the problem said as a question, the strap round the chair as the answer, Sarah M.'s review as proof.",
+   "hook": "Bag on the floor under the table?",
+   "highlight": [
+    "floor"
+   ],
+   "sub": "Hang it on your chair, right by you.",
+   "scene": {
+    "kind": "object",
+    "colour": "Brown",
+    "prompt": "Evening in a cozy cafe, lamp light: the bag hangs from a deep green velvet upholstered chair, a thin strap looped round the chair back, a cup of tea on a dark walnut table, warm amber light and soft shadows, the top third a calm dark wall and a bottom corner calm floor."
+   }
+  },
+  {
+   "id": "S05",
+   "project": "P02",
+   "layout": "ad",
+   "story": "proof",
+   "feature": "LOCKABLE ZIPPERS",
+   "idea": "Image project B (raw172's turn: a soft bag that locks), variation 1, after R064 (bag on a stone block): the bag on a pale stone plinth in hard window light, the closed top zip in view, the line says the turn.",
+   "format": "editorial_still_life",
+   "words": [
+    "Looks soft. Locks shut.",
+    "50% OFF"
+   ],
+   "headline": "Looks soft. Locks shut.",
+   "scene": {
+    "colour": "Black",
+    "prompt": "The bag stands on a rough pale travertine block, its top zip closed, hard warm window light making long soft shadows on a sand-colored wall, one small sprig of pine on the stone, lots of calm empty space above."
+   }
+  },
+  {
+   "id": "S06",
+   "project": "P02",
+   "layout": "ad",
+   "story": "problem_fix",
+   "feature": "LOCKABLE ZIPPERS",
+   "idea": "Image project B, variation 2, after R042 (bag hung on a brass hook against deep green): the bag on a brass hook by a frosted shop window, Christmas street lights as soft bokeh outside, no people.",
+   "format": "frost_window_hook",
+   "format_name": "Frosted window hook",
+   "people": "none",
+   "art": "A real photograph inside a quiet boutique at dusk: the bag hangs from a single brass wall hook beside a frosted window, warm Christmas street lights outside blurred into soft round bokeh, deep green painted wall, calm and empty. Small spaced capitals LIBRA CASES at the top, one line in a refined serif under it, a small rounded deep-red offer label below. One cue, lots of empty space, no people anywhere.",
+   "words": [
+    "LIBRA CASES",
+    "Busy Christmas streets? This bag's zips lock.",
+    "50% OFF"
+   ],
+   "headline": "Busy Christmas streets? This bag's zips lock.",
+   "scene": {
+    "colour": "Brown",
+    "prompt": "The bag hangs from a brass wall hook beside a frosted shop window at dusk, its top zip closed, warm Christmas street lights outside blurred into round bokeh, deep green wall, no people."
+   }
+  },
+  {
+   "id": "S07",
+   "project": "P02",
+   "layout": "poster",
+   "look": "callout",
+   "story": "proof",
+   "feature": "LOCKABLE ZIPPERS",
+   "idea": "Image project B, variation 3, after R027 (a product with handwritten callouts): the real packshot on a flat pine page, two handwritten notes on the parts you can see.",
+   "headline": "Soft bag. Zips that lock.",
+   "colour": "Black",
+   "palette": "pine",
+   "points": [
+    {
+     "x": 0.5,
+     "y": 0.18,
+     "text": "Top zips that lock"
+    },
+    {
+     "x": 0.3,
+     "y": 0.6,
+     "text": "Lining blocks card scanners"
+    }
+   ]
+  },
+  {
+   "id": "S08",
+   "project": "P02",
+   "layout": "story",
+   "look": "hook",
+   "story": "problem_fix",
+   "feature": "LOCKABLE ZIPPERS",
+   "idea": "Image project B, variation 4, after R107 (a bag in warm Christmas light): the crowd problem said as a question, the locking zips as the answer, Sarah M.'s review (lockable zippers) as proof.",
+   "hook": "Packed Christmas market? This bag locks shut.",
+   "highlight": [
+    "locks",
+    "shut"
+   ],
+   "sub": "Two top zips clip together.",
+   "scene": {
+    "kind": "object",
+    "colour": "Beige",
+    "prompt": "The bag sits on a wooden bench at a Christmas market stall at dusk, its top zip closed, warm string lights blurred into soft bokeh behind, a pine garland on the stall edge, no people, the top third calm dark sky and a bottom corner calm wood."
+   }
+  },
+  {
+   "id": "S09",
+   "project": "P03",
+   "layout": "ad",
+   "story": "gift",
+   "idea": "Image project C (the gift for Mom, raw121), variation 1, after R168 (a bag with a satin ribbon): the bag on an armchair with a ribbon and a handwritten kraft tag 'For Mom'.",
+   "format": "gift_moment",
+   "words": [
+    "For Mom",
+    "Her keys get their own pocket.",
+    "50% OFF"
+   ],
+   "headline": "Her keys get their own pocket.",
+   "scene": {
+    "colour": "Brown",
+    "prompt": "A real living room in soft daylight: the bag sits on a cream armchair with a knitted throw, a red satin ribbon around its handle and a brown kraft tag on string, a cup of tea on the side table, a small Christmas tree softly blurred in the far corner."
+   }
+  },
+  {
+   "id": "S10",
+   "project": "P03",
+   "layout": "poster",
+   "look": "letter",
+   "story": "gift",
+   "idea": "Image project C, variation 2, after R030 (M[bag]M): the real packshot stands in for the O of MOM, one line and Merry Christmas under it.",
+   "word": "MOM",
+   "headline": "A place for her keys.",
+   "sub": "Merry Christmas, Mom.",
+   "colour": "Beige",
+   "palette": "cream"
+  },
+  {
+   "id": "S11",
+   "project": "P03",
+   "layout": "ad",
+   "story": "gift",
+   "idea": "Image project C, variation 3, after R118 (a bag with a big red ribbon on a warm backdrop): the bag nested in an open gift box in tissue paper, a loose satin ribbon.",
+   "format": "gift_box_nest",
+   "format_name": "Gift box nest",
+   "people": "none",
+   "art": "A soft, real still-life photograph from a three-quarter high angle: the bag sits upright in a large open cream gift box lined with crumpled white tissue paper, the lid leaning beside it, a loose deep-red satin ribbon trailing across a linen tablecloth, warm window light, a pale warm backdrop with lots of empty space. Small spaced capitals LIBRA CASES at the top, one line in a refined serif italic, a small rounded deep-red offer label. Soft shapes, one cue, no people.",
+   "words": [
+    "LIBRA CASES",
+    "The gift Mom will use every day.",
+    "50% OFF"
+   ],
+   "headline": "The gift Mom will use every day.",
+   "scene": {
+    "colour": "Black",
+    "prompt": "The bag sits upright in a large open cream gift box with crumpled white tissue paper, the lid leaning beside it, a loose deep-red satin ribbon on a linen tablecloth, warm window light, pale warm wall with calm empty space above."
+   }
+  },
+  {
+   "id": "S12",
+   "project": "P03",
+   "layout": "concept",
+   "story": "gift",
+   "idea": "Image project C, variation 4, after R220 (a bag hung on a door): the bag hung on a hallway hook by the front door, a wrapped present on the bench below; her bag ready to go.",
+   "headline": "Her keys finally have a home.",
+   "kicker": "FOR MOM",
+   "pill": true,
+   "where": "bottom",
+   "tone": "light",
+   "scene": {
+    "kind": "object",
+    "colour": "Beige",
+    "prompt": "A calm hallway by a white front door: the bag hangs from a brass wall hook, a small wooden bench below with one wrapped present tied with red ribbon, soft daylight from a side window, a little eucalyptus in a vase, the bottom third a calm empty pale floor."
+   }
+  }
+ ]
+}

@@ -5351,6 +5351,49 @@
      "flags": [
       "scorecard: 183 wpm (target 185 to 215); pause 0.81s (target <= 0.8 s); 2 repeated shots (target <= 0)"
      ]
+    },
+    {
+     "name": "LC_261208_Hobo20_Christmas_B065_P03_H1_momgift",
+     "kind": "video",
+     "fp": "v|does your mom check for her keys every time she goes out?|",
+     "label": "Does your mom check for her keys every time she goes out?",
+     "flags": [
+      "length 54.4s (want 55-85s)",
+      "scorecard: pause 0.88s (target <= 0.8 s); 2 repeated shots (target <= 0)",
+      "footage unverified: 1 shot(s) under a feature line come from unlabelled sources: look at qa/P03H1.jpg"
+     ]
+    },
+    {
+     "name": "LC_261208_Hobo20_Christmas_B065_P03_H2_momgift",
+     "kind": "video",
+     "fp": "v|this christmas, give mom a bag with a pocket for her keys.|",
+     "label": "This Christmas, give Mom a bag with a pocket for her keys.",
+     "flags": [
+      "scorecard: pause 0.88s (target <= 0.8 s); 2 repeated shots (target <= 0)",
+      "footage unverified: 1 shot(s) under a feature line come from unlabelled sources: look at qa/P03H2.jpg"
+     ]
+    },
+    {
+     "name": "LC_261208_Hobo20_Christmas_B065_P03_H3_momgift",
+     "kind": "video",
+     "fp": "v|mom's keys always sink to the bottom of her bag.|",
+     "label": "Mom's keys always sink to the bottom of her bag.",
+     "flags": [
+      "length 54.5s (want 55-85s)",
+      "scorecard: pause 0.88s (target <= 0.8 s); 2 repeated shots (target <= 0)",
+      "footage unverified: 1 shot(s) under a feature line come from unlabelled sources: look at qa/P03H3.jpg"
+     ]
+    },
+    {
+     "name": "LC_261208_Hobo20_Christmas_B065_P03_H4_momgift",
+     "kind": "video",
+     "fp": "v|before you wrap another scarf for mom, look at this bag's pockets.|",
+     "label": "Before you wrap another scarf for Mom, look at this bag's pockets.",
+     "flags": [
+      "length 54.6s (want 55-85s)",
+      "scorecard: pause 0.88s (target <= 0.8 s); 2 repeated shots (target <= 0)",
+      "footage unverified: 2 shot(s) under a feature line come from unlabelled sources: look at qa/P03H4.jpg"
+     ]
     }
    ]
   }

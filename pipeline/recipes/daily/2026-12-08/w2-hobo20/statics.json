@@ -1,0 +1,205 @@
+{
+ "ads": [
+  {
+   "layout": "ad",
+   "photo": "ai/AS01.png",
+   "format": "cafe_chair_still",
+   "words": [
+    "LIBRA CASES",
+    "Sit back. Your bag stays put.",
+    "50% OFF"
+   ],
+   "headline": "Sit back. Your bag stays put.",
+   "name": "LC_261208_Hobo20_Christmas_B065_S01_cafechairsti",
+   "ai": {
+    "id": "AS01",
+    "scene": "p01_s01_cafe_chair_still",
+    "colour": "Galaxy Black",
+    "format": "cafe_chair_still"
+   }
+  },
+  {
+   "layout": "ad",
+   "photo": "ai/AS02.png",
+   "format": "terrace_chair_high",
+   "words": [
+    "LIBRA CASES",
+    "Your bag stays on your chair.",
+    "50% OFF"
+   ],
+   "headline": "Your bag stays on your chair.",
+   "name": "LC_261208_Hobo20_Christmas_B065_S02_terracechair",
+   "ai": {
+    "id": "AS02",
+    "scene": "p01_s02_terrace_chair_high",
+    "colour": "Dark Sienna",
+    "format": "terrace_chair_high"
+   }
+  },
+  {
+   "layout": "concept",
+   "photo": "ai/AS03.png",
+   "kicker": "LIBRA CASES",
+   "headline": "Your coffee. Your bag, right on your chair.",
+   "where": "bottom",
+   "tone": "light",
+   "pct": 50,
+   "name": "LC_261208_Hobo20_Christmas_B065_S03_concept",
+   "ai": {
+    "id": "AS03",
+    "scene": "p01_s03",
+    "colour": "Beige"
+   },
+   "motion": {
+    "id": "AM01",
+    "file": "ai/clips/AM01_c.mp4",
+    "seconds": 5.0
+   }
+  },
+  {
+   "look": "hook",
+   "hook": "Bag on the floor under the table?",
+   "sub": "Hang it on your chair, right by you.",
+   "highlight": [
+    "floor"
+   ],
+   "layout": "story",
+   "photo": "ai/AS04_story.png",
+   "headline": "Bag on the floor under the table?",
+   "name": "LC_261208_Hobo20_Christmas_B065_S04_hook",
+   "us": "Hobo 2.0",
+   "pct": 50,
+   "gift": "free pouch wallet",
+   "ai": {
+    "id": "AS04",
+    "scene": "p01_s04",
+    "colour": "Dark Sienna"
+   }
+  },
+  {
+   "layout": "studio",
+   "photo": "site/hobo_2_0_colour_beige.jpg",
+   "headline": "Looks soft. Locks shut.",
+   "pct": 50,
+   "name": "LC_261208_Hobo20_Christmas_B065_S05_studio"
+  },
+  {
+   "layout": "ad",
+   "photo": "ai/AS06.png",
+   "format": "frost_window_hook",
+   "words": [
+    "LIBRA CASES",
+    "Busy Christmas streets? This bag's zips lock.",
+    "50% OFF"
+   ],
+   "headline": "Busy Christmas streets? This bag's zips lock.",
+   "name": "LC_261208_Hobo20_Christmas_B065_S06_frostwindowh",
+   "ai": {
+    "id": "AS06",
+    "scene": "p02_s06_frost_window_hook",
+    "colour": "Dark Sienna",
+    "format": "frost_window_hook"
+   }
+  },
+  {
+   "look": "callout",
+   "headline": "Soft bag. Zips that lock.",
+   "points": [
+    {
+     "x": 0.67,
+     "y": 0.5,
+     "text": "Top zips that lock",
+     "side": "right"
+    },
+    {
+     "x": 0.42,
+     "y": 0.6,
+     "text": "Lining blocks card scanners",
+     "side": "left"
+    }
+   ],
+   "palette": "pine",
+   "layout": "poster",
+   "photo": "site/hobo_2_0_colour_galaxy_black.jpg",
+   "name": "LC_261208_Hobo20_Christmas_B065_S07_postercallout",
+   "pct": 50,
+   "margin": 200,
+   "pill_size": 60
+  },
+  {
+   "look": "hook",
+   "hook": "Packed Christmas market? This bag locks shut.",
+   "sub": "Two top zips clip together.",
+   "highlight": [
+    "locks",
+    "shut"
+   ],
+   "layout": "story",
+   "photo": "ai/AS07_story.png",
+   "headline": "Packed Christmas market? This bag locks shut.",
+   "name": "LC_261208_Hobo20_Christmas_B065_S08_hook",
+   "us": "Hobo 2.0",
+   "pct": 50,
+   "gift": "free pouch wallet",
+   "ai": {
+    "id": "AS07",
+    "scene": "p02_s08",
+    "colour": "Beige"
+   }
+  },
+  {
+   "layout": "hero",
+   "photo": "site/hobo_2_0_colour_galaxy_black.jpg",
+   "headline": "Meet the Hobo 2.0.",
+   "sub": "Cut-resistant strap, table security strap and a free pouch wallet.",
+   "cta": "Shop the gift",
+   "name": "LC_261208_Hobo20_Christmas_B065_S09_hero",
+   "pct": 50
+  },
+  {
+   "look": "letter",
+   "headline": "A place for her keys.",
+   "sub": "Merry Christmas, Mom.",
+   "word": "MOM",
+   "palette": "cream",
+   "layout": "poster",
+   "photo": "site/hobo_2_0_colour_beige.jpg",
+   "name": "LC_261208_Hobo20_Christmas_B065_S10_posterletter",
+   "pct": 50
+  },
+  {
+   "layout": "ad",
+   "photo": "ai/AS09.png",
+   "format": "gift_box_nest",
+   "words": [
+    "LIBRA CASES",
+    "The gift Mom will use every day.",
+    "50% OFF"
+   ],
+   "headline": "The gift Mom will use every day.",
+   "name": "LC_261208_Hobo20_Christmas_B065_S11_giftboxnest",
+   "ai": {
+    "id": "AS09",
+    "scene": "p03_s11_gift_box_nest",
+    "colour": "Galaxy Black",
+    "format": "gift_box_nest"
+   }
+  },
+  {
+   "layout": "concept",
+   "photo": "ai/AS10.png",
+   "kicker": "FOR MOM",
+   "headline": "Her keys finally have a home.",
+   "where": "bottom",
+   "tone": "light",
+   "pct": 50,
+   "name": "LC_261208_Hobo20_Christmas_B065_S12_concept",
+   "ai": {
+    "id": "AS10",
+    "scene": "p03_s12",
+    "colour": "Beige"
+   }
+  }
+ ],
+ "card_photos": []
+}

@@ -1,0 +1,22 @@
+{
+  "pass": false,
+  "round": 2,
+  "scope": "P01 H1-H4 (susanhonest), P03 H1-H4 (momgift) re-renders only",
+  "files": {
+    "LC_261208_Hobo20_Christmas_B065_P01_H1_susanhonest.mp4": {"ok": true, "problems": [], "soft": ["scorecard 182 wpm, pause 0.81 s", "length 59.5 s ok", "offer pill reads '+ FREE WALLET FOR HER' in a video that talks to the buyer herself (copy nit)"]},
+    "LC_261208_Hobo20_Christmas_B065_P01_H2_susanhonest.mp4": {"ok": true, "problems": [], "soft": ["scorecard 182 wpm, pause 0.81 s", "same 'FOR HER' pill"]},
+    "LC_261208_Hobo20_Christmas_B065_P01_H3_susanhonest.mp4": {"ok": true, "problems": [], "soft": ["scorecard 182 wpm, pause 0.81 s, first word 0.48 s, 2 repeated shots", "same 'FOR HER' pill"]},
+    "LC_261208_Hobo20_Christmas_B065_P01_H4_susanhonest.mp4": {"ok": true, "problems": [], "soft": ["whisper on the render hears 'what I promised' at ~3.5 s; the source take P01H4_hook.mp3 reads 'promise' with two models and the caption says 'promise': listen once", "scorecard 183 wpm, 2 repeated shots", "same 'FOR HER' pill"]},
+    "LC_261208_Hobo20_Christmas_B065_P03_H1_momgift.mp4": {"ok": false, "problems": ["face: 38.17-38.5 s, start of the 'or wear it across her body' shot (src 1-R2UFCpKUZMrIeo7eHYDevhGQTdVklhB, start 0.39): the woman's side profile (eye, nose, cheek) shows under her raised arm while she lifts the strap over her head; YuNet 0.87 at 38.25 s. Fix: in _before_hooks body spec set that segment's start to >= 0.9 (P01 uses the same clip from 1.44 with no face), projects.py expand, render --only P03"], "soft": ["length 54.4 s (under the 55 s target, above the floor)", "scorecard pause 0.88 s, 2 repeated shots (clip 11-xAy used at 19.4 s and 45.9 s; 1l_Gy at 5.1 s and 8.4 s)", "hook 0-1.6 s 'check for her keys' shows a hand in an open bag, no keys visible"]},
+    "LC_261208_Hobo20_Christmas_B065_P03_H2_momgift.mp4": {"ok": false, "problems": ["face: 38.83-39.2 s, same shot and fix as P03 H1 (profile visible at 38.96 s)"], "soft": ["length 55.1 s", "1.4-3.7 s 'a pocket for her keys' shows a hand at the side zip, no keys visible", "scorecard pause 0.88 s, 2 repeated shots"]},
+    "LC_261208_Hobo20_Christmas_B065_P03_H3_momgift.mp4": {"ok": false, "problems": ["face: 38.3-38.65 s, same shot and fix as P03 H1 (profile visible at 38.43 s)"], "soft": ["length 54.5 s (under the 55 s target)", "scorecard pause 0.88 s, 2 repeated shots"]},
+    "LC_261208_Hobo20_Christmas_B065_P03_H4_momgift.mp4": {"ok": false, "problems": ["face: 38.33-38.7 s, same shot and fix as P03 H1 (profile visible at 38.46 s)"], "soft": ["length 54.6 s (under the 55 s target)", "scorecard pause 0.88 s, 2 repeated shots"]}
+  },
+  "checks": {
+    "decode": "all 8 decode clean (ffmpeg -xerror)",
+    "shotmatch_coverage": "100% on all 8 (all 'planned' via shows_line; verified by eye: a frame at every phrase's middle)",
+    "transcript": "faster-whisper small.en on each render matches ideas.json word for word (only P01H4 'promised' above)",
+    "compliance": "make_batch.py check ok, 0 problems",
+    "confirmed": "P03 'her glasses in a third' shows sunglasses going into the bag (22.9-24.9 s H1); 'Her keys go in one pocket' shows keys going into the side zip pocket (19.4-21.5 s H1); ~9 s (8.4-10.2 s H1) is the woman walking out the door from behind, no face"
+  }
+}

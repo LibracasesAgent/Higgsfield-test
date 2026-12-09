@@ -1259,6 +1259,66 @@
       },
       {
        "clip_id": "16pRpwsOoSf3PPoL0SJPACOZWAl-5whCx"
+      },
+      {
+       "clip_id": "1rTljXS3QBebptAP6GxvST3ithqFmc6IY"
+      },
+      {
+       "clip_id": "1IGWx7rvSoT1FPx1elh5QU06GiMi7CTvO"
+      },
+      {
+       "clip_id": "1CjZGYrcaE63PlI4z57Yhrsh_RUIa-MI9"
+      },
+      {
+       "clip_id": "1zDY-z9U8C-gSgGlSIZg0Fn1F6Hy4C-7F"
+      },
+      {
+       "clip_id": "1l_GYJnpNEqrS2BuutK1A_35vU4byegSH"
+      },
+      {
+       "clip_id": "1aQBAjT5py7LopNasEMJwnwEBgq3mF2v6"
+      },
+      {
+       "clip_id": "1nxzzSt-G9vABq76AoPtjSqnHNSP2xxBS"
+      },
+      {
+       "clip_id": "1k5t-OSFD1AOBHVK1C9LD14pOsK_M8u3A"
+      },
+      {
+       "clip_id": "1GouRFx6AQgG2dzusg8wJ3MrpwTYca4nB"
+      },
+      {
+       "clip_id": "1jTIeoA6Tte-0rWhdM7OlJbHxyDTePJZ_"
+      },
+      {
+       "clip_id": "1Zku6GaREJUsKigHYFHaWIWh_HZqB2D-7"
+      },
+      {
+       "clip_id": "1RUnAvISNlqtfTs_HSwZUH7qVgNMVmDQa"
+      },
+      {
+       "clip_id": "1NJ4uEdRS_owjCYxscjp6Zfo7oPLusOTs"
+      },
+      {
+       "clip_id": "1_pbWyiMT0R3Ixq7vjTyfbjH_e2wFnKA5"
+      },
+      {
+       "clip_id": "1uEnMRxZCnNftENEVcNP321hWTE0N2gzF"
+      },
+      {
+       "clip_id": "1pdpSqMiZBQJ0AwJTqO-HPTHyGAUXr_3y"
+      },
+      {
+       "clip_id": "1ekqw02DJjLI-s4z_gW2sAlGxVdwmGHR-"
+      },
+      {
+       "clip_id": "1AorMRbtE4vjQHX6bNrCpR_h5r2SbR-7L"
+      },
+      {
+       "clip_id": "1jr6qIQWOvP2B1d5YEkNN3BYCc1A5MB2I"
+      },
+      {
+       "clip_id": "1_asIntjy-vOHagR2ipCx9e-NuhCBSTDl"
       }
      ],
      "date": "2026-12-08",
@@ -1402,6 +1462,44 @@
        "hook_type": "warning",
        "script": "U01",
        "structure": "honest_maker"
+      },
+      {
+       "angle": "momgift",
+       "chapters": [
+        "Your mom is the one who checks her bag before she leaves the house. Keys, wallet, glasses, every time she goes out.",
+        "And when you're out together, her cards and cash are somewhere at the bottom of her bag too.",
+        "So this Christmas, give her a bag where all of those things have their own place.",
+        "Her keys go in one pocket, her wallet in another, her glasses in a third. Nothing sinks to the bottom, so she stops digging.",
+        "There's a zip pocket at the back that sits flat against her body. Her cards and cash go there, right where she can reach them.",
+        "It comes with two straps, so she can carry it by hand or wear it across her body and keep both hands free.",
+        "So if your mom is the one who worries about her things, this is a gift she'll use every day. Her keys finally have a home.",
+        "It's 50% off right now, with a free pouch wallet and free shipping. Tap the link below."
+       ],
+       "hook": "Does your mom check for her keys every time she goes out?",
+       "hook_type": "question",
+       "script": "U03",
+       "structure": "gift_reveal"
+      },
+      {
+       "angle": "momgift",
+       "hook": "This Christmas, give Mom a bag with a pocket for her keys.",
+       "hook_type": "question",
+       "script": "U03",
+       "structure": "gift_reveal"
+      },
+      {
+       "angle": "momgift",
+       "hook": "Mom's keys always sink to the bottom of her bag.",
+       "hook_type": "question",
+       "script": "U03",
+       "structure": "gift_reveal"
+      },
+      {
+       "angle": "momgift",
+       "hook": "Before you wrap another scarf for Mom, look at this bag's pockets.",
+       "hook_type": "question",
+       "script": "U03",
+       "structure": "gift_reveal"
       }
      ]
     }
