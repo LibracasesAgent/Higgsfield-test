@@ -5395,6 +5395,104 @@
       "scorecard: speech 78% (target >= 85%); 1 repeated shots (target <= 0)",
       "footage unverified: 1 shot(s) under a feature line come from unlabelled sources: look at qa/P03H4.jpg"
      ]
+    },
+    {
+     "name": "LC_261208_HoboBag_Christmas_B067_P03_H1_wroteme",
+     "kind": "video",
+     "fp": "v|after three decades, i finally said yes.|",
+     "label": "After three decades, I finally said yes.",
+     "flags": [
+      "scorecard: speech 78% (target >= 85%); 1 repeated shots (target <= 0)",
+      "footage unverified: 1 shot(s) under a feature line come from unlabelled sources: look at qa/P03H1.jpg"
+     ]
+    },
+    {
+     "name": "LC_261208_HoboBag_Christmas_B067_P05_H1_tooflashy",
+     "kind": "video",
+     "fp": "v|ever skipped a bag because it looked a bit too flashy for you?|",
+     "label": "Ever skipped a bag because it looked a bit too flashy for you?",
+     "flags": [
+      "scorecard: speech 84% (target >= 85%); pause 0.82s (target <= 0.8 s); 1 repeated shots (target <= 0)"
+     ]
+    },
+    {
+     "name": "LC_261208_HoboBag_Christmas_B067_P05_H2_tooflashy",
+     "kind": "video",
+     "fp": "v|if you skip bags that look too dressy, look at this one.|",
+     "label": "If you skip bags that look too dressy, look at this one.",
+     "flags": [
+      "scorecard: speech 84% (target >= 85%); pause 0.82s (target <= 0.8 s); 1 repeated shots (target <= 0)"
+     ]
+    },
+    {
+     "name": "LC_261208_HoboBag_Christmas_B067_P05_H3_tooflashy",
+     "kind": "video",
+     "fp": "v|most bags sag on a chair. this one holds its shape.|",
+     "label": "Most bags sag on a chair. This one holds its shape.",
+     "flags": [
+      "scorecard: 183 wpm (target 185 to 215); speech 83% (target >= 85%); pause 0.82s (target <= 0.8 s); 1 repeated shots (target <= 0)"
+     ]
+    },
+    {
+     "name": "LC_261208_HoboBag_Christmas_B067_P05_H4_tooflashy",
+     "kind": "video",
+     "fp": "v|look closer: this bag is not as flashy as you think.|",
+     "label": "Look closer: this bag is not as flashy as you think.",
+     "flags": [
+      "scorecard: speech 83% (target >= 85%); pause 0.82s (target <= 0.8 s); 1 repeated shots (target <= 0)"
+     ]
+    },
+    {
+     "name": "LC_261208_HoboBag_Christmas_B067_P06_H2_grandma",
+     "kind": "video",
+     "fp": "v|what would stop your grandma from worrying about her keys?|",
+     "label": "What would stop your grandma from worrying about her keys?",
+     "flags": [
+      "scorecard: speech 76% (target >= 85%); pause 1.14s (target <= 0.8 s); 1 repeated shots (target <= 0)",
+      "footage unverified: 2 shot(s) under a feature line come from unlabelled sources: look at qa/P06H2.jpg"
+     ]
+    },
+    {
+     "name": "LC_261208_HoboBag_Christmas_B067_P06_H3_grandma",
+     "kind": "video",
+     "fp": "v|give your grandma a bag where her keys and cards each have a spot.|",
+     "label": "Give your grandma a bag where her keys and cards each have a spot.",
+     "flags": [
+      "scorecard: speech 76% (target >= 85%); pause 1.14s (target <= 0.8 s); 1 repeated shots (target <= 0)",
+      "footage unverified: 2 shot(s) under a feature line come from unlabelled sources: look at qa/P06H3.jpg"
+     ]
+    },
+    {
+     "name": "LC_261208_HoboBag_Christmas_B067_P06_H4_grandma",
+     "kind": "video",
+     "fp": "v|before you buy your grandma another scarf, look at this bag.|",
+     "label": "Before you buy your grandma another scarf, look at this bag.",
+     "flags": [
+      "scorecard: 182 wpm (target 185 to 215); speech 77% (target >= 85%); pause 1.14s (target <= 0.8 s); 1 repeated shots (target <= 0)",
+      "footage unverified: 2 shot(s) under a feature line come from unlabelled sources: look at qa/P06H4.jpg"
+     ]
+    },
+    {
+     "name": "LC_261208_HoboBag_Christmas_B067_P07_H1_regret",
+     "kind": "video",
+     "fp": "v|warning: you'll regret one thing about this bag.|",
+     "label": "Warning: you'll regret one thing about this bag.",
+     "flags": [
+      "length 53.1s (want 55-85s)",
+      "scorecard: speech 80% (target >= 85%); pause 1.22s (target <= 0.8 s)",
+      "footage unverified: 3 shot(s) under a feature line come from unlabelled sources: look at qa/P07H1.jpg"
+     ]
+    },
+    {
+     "name": "LC_261208_HoboBag_Christmas_B067_P07_H2_regret",
+     "kind": "video",
+     "fp": "v|do you hold your bag tight every time a crowd gets close?|",
+     "label": "Do you hold your bag tight every time a crowd gets close?",
+     "flags": [
+      "length 53.3s (want 55-85s)",
+      "scorecard: speech 80% (target >= 85%); pause 1.18s (target <= 0.8 s)",
+      "footage unverified: 3 shot(s) under a feature line come from unlabelled sources: look at qa/P07H2.jpg"
+     ]
     }
    ]
   }
