@@ -1,0 +1,1185 @@
+{
+ "product": "Hobo Bag",
+ "theme": "christmas",
+ "date": "2026-12-08",
+ "no_presenter": "presenter paused, owner 2026-12-08 (no presenter projects in this batch)",
+ "research": [
+  "docs/STORY_SYSTEM.md: every project remakes one named winner, ends on why the bag fits you, a picture for every phrase",
+  "Weekly brief 2026-11-30 to 2026-12-06: 198-H5 keep ($4.1k, ROAS 2.82, 123 orders), 198-H1 keep, 147-H1 keep (CTR 10.7%), 198-H2 increase (ROAS 5.66): Susan's honest-maker story is what sells now, so 4 of 7 projects are Susan remakes",
+  "Full winner transcripts (raw123_H4, raw198_H5, raw147_H1, raw86_2, c9_V2, raw121_H2, raw172_H4): kept speaker, premise, promise and offer position; cut arthritis / doctor / robbed / 'ages beautifully' / two-year warranty / RFID-lock claims (compliance, rulebook)",
+  "docs/research/2026-12-converting-stories.md: confession / warning / overheard hooks, lived specifics, annoyance -> feature -> consequence, identity turn, deal as the payoff",
+  "Packet footage: pocket 197, side_zip 200, inside 111, strap 350, worn 157, walking 51: every proof line built on those; Susan's workshop is AI b-roll of objects only",
+  "Statics: docs/references/statics (editorial_photo R220, R227, R240, R242, R244, R253, R064; christmas_gift R118, R120, R168) and the design-principles sheet: one cue, soft shapes, empty space, small LIBRA CASES, one serif line, a small 50% OFF label"
+ ],
+ "projects": [
+  {
+   "id": "P01",
+   "slug": "lastbags",
+   "speaker": "susan",
+   "winner": "raw123_H4",
+   "winner_story": "Susan, in first person: after 31 years of making these bags by hand she is closing her workshop; rather than leave the last bags in boxes she wants real women to carry them; nothing about the quality changed (hidden back pocket, divided compartments, a strap worn three ways); for women tired of bags that fall apart; the offer (50% off + the matching wallet) and 'no next batch' come last.",
+   "title": "Susan's last bags",
+   "big_idea": "Susan is closing her workshop after 31 years and would rather her last bags get carried than sit in boxes.",
+   "why_new": "Remakes raw123_H4 (205 orders) with the news in the first 3 s instead of the discount, the boxes as the open loop, each quality point told as what it does for you over footage that shows it, one Christmas line, and the offer moved to the very end.",
+   "structure": "maker_goodbye",
+   "structure_name": "The maker's goodbye",
+   "shape": "The maker says who she is and the news, why the last bags go out instead of into boxes, what every one of them still has (told as what it does for you), who it is for, then the offer as the end of her story.",
+   "hooks": [
+    {
+     "text": "Three decades of making bags, and these are the last ones.",
+     "type": "promise",
+     "label": "THE LAST BAGS",
+     "show": [
+      "packing",
+      "leather"
+     ],
+     "broll_note": "AI b-roll: the bag being wrapped in tissue on the workbench, no hands in close-up"
+    },
+    {
+     "text": "Before you buy another handbag, hear why my workshop is ending.",
+     "type": "warning",
+     "label": "MEET SUSAN",
+     "show": [
+      "walking",
+      "street"
+     ]
+    },
+    {
+     "text": "Most bags fall apart in months. These were made to be carried.",
+     "type": "problem",
+     "label": "BUILT TO USE",
+     "show": [
+      "zip_hand",
+      "zip"
+     ]
+    },
+    {
+     "text": "If you've wanted a hobo bag stitched by hand, these are the last ones.",
+     "type": "promise",
+     "label": "THE LAST ONES",
+     "show": [
+      "worn",
+      "home"
+     ]
+    }
+   ],
+   "chapters": [
+    {
+     "kind": "point",
+     "text": "I'm Susan. I've made these hobo bags by hand for three decades. And now my workshop is coming to an end.",
+     "tag": null,
+     "show": [
+      "leather",
+      "home"
+     ],
+     "beat": "news",
+     "broll_note": "AI b-roll (no library footage): Susan's workshop as objects only, an old wooden workbench, leather offcuts, a spool of waxed thread, an awl, warm window light; never her face or hands"
+    },
+    {
+     "kind": "point",
+     "text": "I could leave my last hobo bags in boxes, collecting dust. I'd rather see them carried by real women who'll actually use them.",
+     "tag": null,
+     "show": [
+      "worn",
+      "walking"
+     ],
+     "beat": "reason"
+    },
+    {
+     "kind": "proof",
+     "text": "They're made exactly the way I've always made them. There's still a hidden pocket on the back. It sits flat against you, so your cards stay put in a crowd.",
+     "tag": "HIDDEN BACK POCKET",
+     "show": [
+      "pocket",
+      "zip_hand"
+     ],
+     "beat": "made",
+     "proof_shot": true,
+     "highlight": [
+      "hidden pocket"
+     ]
+    },
+    {
+     "kind": "point",
+     "text": "Inside each one, there are divided compartments. Your keys, your phone and your wallet each get their own spot. Nothing sinks to the bottom.",
+     "tag": "SMART COMPARTMENTS",
+     "show": [
+      "inside",
+      "packing"
+     ],
+     "beat": "made",
+     "highlight": [
+      "compartments"
+     ]
+    },
+    {
+     "kind": "point",
+     "text": "And each one comes with two straps. On your shoulder for work, or crossbody when you need both hands free.",
+     "tag": "3 WAYS TO WEAR",
+     "show": [
+      "strap",
+      "worn"
+     ],
+     "beat": "made",
+     "highlight": [
+      "two straps"
+     ]
+    },
+    {
+     "kind": "point",
+     "text": "So if you're tired of bags that fall apart, this is the bag I'd want you carrying. And if you need a Christmas gift for your mom or your sister, one of these makes a lovely gift.",
+     "tag": null,
+     "show": [
+      "worn",
+      "walking"
+     ],
+     "beat": "you",
+     "broll_note": "the second sentence may use an AI b-roll of a lit Christmas street, the bag on a shoulder seen from behind"
+    },
+    {
+     "kind": "offer",
+     "text": "The only thing that's different is the price. Every last bag is fifty percent off, with a matching wallet free. When they're gone, there's no next batch. Thank you for three decades. Tap the link below.",
+     "tag": null,
+     "show": [
+      "pouch",
+      "handheld"
+     ],
+     "beat": "offer"
+    }
+   ]
+  },
+  {
+   "id": "P02",
+   "slug": "honestfirst",
+   "speaker": "susan",
+   "winner": "raw198_H5",
+   "winner_story": "Susan, in first person, warns 'before you click buy, let me be honest: don't buy it yet' and first promises what you get (leather that doesn't crack or peel, seams stitched by her own hands, a hidden back pocket flush against you, divided compartments, no loud logo) because she'd rather you buy knowing why; then the workshop closing, the last bags, the 50% off + wallet at the end.",
+   "title": "Don't buy it yet",
+   "big_idea": "Susan tells you not to buy her bag until you know exactly what you're getting, then shows you, one thing at a time.",
+   "why_new": "Remakes this week's top spender raw198_H5 ($4.1k, ROAS 2.82): a cleaner 3-s warning, three promises instead of five (soft leather with hand-stitched seams as one proof, the back pocket, the compartments), the 'don't buy it yet' loop closed with 'now you know exactly what you're getting', one Christmas line.",
+   "structure": "honest_first",
+   "structure_name": "Honest before you buy",
+   "shape": "The maker warns you not to buy yet, then keeps her promise one honest point at a time (what it is made of, how it is made, what it keeps safe), says who it suits, and only then the news and the offer.",
+   "hooks": [
+    {
+     "text": "Before you buy one of my bags, let me be completely honest.",
+     "type": "warning",
+     "label": "BE HONEST",
+     "show": [
+      "zip_hand",
+      "leather"
+     ]
+    },
+    {
+     "text": "Ever had a bag's seams come loose within a month?",
+     "type": "question",
+     "label": "LOOSE SEAMS?",
+     "show": [
+      "zip",
+      "leather"
+     ]
+    },
+    {
+     "text": "The real reason my bags hold up when they're packed full.",
+     "type": "promise",
+     "label": "PACKED FULL",
+     "show": [
+      "packing",
+      "inside"
+     ]
+    },
+    {
+     "text": "Most bags leave your cards right on top. These keep them flat against you.",
+     "type": "problem",
+     "label": "FLAT AGAINST YOU",
+     "show": [
+      "pocket",
+      "walking"
+     ]
+    }
+   ],
+   "chapters": [
+    {
+     "kind": "point",
+     "text": "I'm Susan. I've made this hobo bag for three decades, and I mean it: don't buy it yet. Not until you know exactly what you're getting.",
+     "tag": null,
+     "show": [
+      "handheld",
+      "leather"
+     ],
+     "beat": "warning",
+     "broll_note": "AI b-roll (no library footage): Susan's workshop as objects only, an old wooden workbench, leather offcuts, a spool of waxed thread, an awl, warm window light; never her face or hands"
+    },
+    {
+     "kind": "proof",
+     "text": "It's soft leather, and every seam is stitched by hand, not by a machine. That's why the seams hold, even when it's packed full.",
+     "tag": "SOFT LEATHER",
+     "show": [
+      "packing",
+      "zip"
+     ],
+     "beat": "promise",
+     "proof_shot": true,
+     "highlight": [
+      "stitched by hand"
+     ]
+    },
+    {
+     "kind": "point",
+     "text": "There's a hidden pocket on the back, flat against your body. Your cash and cards stay there, where you can feel them, even in a busy crowd.",
+     "tag": "HIDDEN BACK POCKET",
+     "show": [
+      "pocket",
+      "walking"
+     ],
+     "beat": "promise",
+     "highlight": [
+      "hidden pocket"
+     ]
+    },
+    {
+     "kind": "point",
+     "text": "Inside, divided compartments. Your keys in one, your phone in another, so you're never digging for your keys again.",
+     "tag": "SMART COMPARTMENTS",
+     "show": [
+      "inside",
+      "packing"
+     ],
+     "beat": "promise",
+     "highlight": [
+      "compartments"
+     ]
+    },
+    {
+     "kind": "point",
+     "text": "I'm telling you all this first because I'd rather you buy it knowing why it's worth it. Whether it's for you, or wrapped for someone at Christmas.",
+     "tag": null,
+     "show": [
+      "worn",
+      "walking"
+     ],
+     "beat": "you"
+    },
+    {
+     "kind": "offer",
+     "text": "Now you know exactly what you're getting. After three decades, I'm closing my workshop, and these are the last bags I'll make. Right now they're fifty percent off, with a matching wallet free. Tap the link below.",
+     "tag": null,
+     "show": [
+      "pouch",
+      "handheld"
+     ],
+     "beat": "offer"
+    }
+   ]
+  },
+  {
+   "id": "P03",
+   "slug": "wroteme",
+   "speaker": "susan",
+   "winner": "raw147_H1",
+   "winner_story": "Opens on an overheard line, 'I love your mom's bags, but can you ask her to lower the price?', then 'she did, but I want to be honest about why': Susan has hand-made them for 30 years, six hours a bag, is closing the workshop and would rather they end up with women who carry them; then the proof (hidden back pocket, divided compartments, leather) and the 50% + matching wallet at the end. Here Susan tells it herself.",
+   "title": "She asked, I said yes",
+   "big_idea": "A woman told Susan she loves her bags but can't afford one, and this time Susan said yes, and explains why.",
+   "why_new": "Remakes raw147_H1 (183 orders, CTR 10.7% this week) with Susan telling her own story instead of her child, the overheard line kept as the hook, compartments as the lead proof shot, and one Christmas line before the offer.",
+   "structure": "honest_answer",
+   "structure_name": "The honest answer",
+   "shape": "Someone's words to the maker open it, she says yes and promises the honest reason, who she is and how she works, why she is letting the bags go, what they do for you, then the offer.",
+   "hooks": [
+    {
+     "text": "After three decades, I finally said yes.",
+     "type": "problem",
+     "label": "FINALLY YES",
+     "show": [
+      "leather",
+      "home"
+     ],
+     "broll_note": "AI b-roll: BR22 (the workbench at night, the real bag under the lamp) then BR21 (the letter she answered beside the real bag)"
+    },
+    {
+     "text": "Can a bag stitched by hand ever be easy to afford?",
+     "type": "question",
+     "label": "EASY TO AFFORD?",
+     "show": [
+      "zip_hand",
+      "leather"
+     ]
+    },
+    {
+     "text": "The real reason these hobo bags are going out now.",
+     "type": "promise",
+     "label": "THE REAL REASON",
+     "show": [
+      "walking",
+      "street"
+     ]
+    },
+    {
+     "text": "Six hours a bag, every seam by hand. Now I'm letting them go.",
+     "type": "promise",
+     "label": "SIX HOURS EACH",
+     "show": [
+      "zip",
+      "leather"
+     ]
+    }
+   ],
+   "chapters": [
+    {
+     "kind": "point",
+     "text": "A woman wrote to me the other day. Your bags are lovely, she wrote, but can you make them easier to afford? This time, I said yes. And here's why now.",
+     "tag": null,
+     "show": [
+      "worn",
+      "walking"
+     ],
+     "beat": "overheard"
+    },
+    {
+     "kind": "point",
+     "text": "I'm Susan. For three decades I've made every bag myself. Six hours a bag, every seam by hand.",
+     "tag": null,
+     "show": [
+      "leather",
+      "home"
+     ],
+     "beat": "who",
+     "broll_note": "AI b-roll (no library footage): Susan's workshop as objects only, an old wooden workbench, leather offcuts, a spool of waxed thread, an awl, warm window light; never her face or hands"
+    },
+    {
+     "kind": "point",
+     "text": "Now my workshop is coming to an end for good. And I don't want my last bags sitting in boxes after everything I put into them.",
+     "tag": null,
+     "show": [
+      "placed",
+      "home"
+     ],
+     "beat": "why",
+     "broll_note": "AI b-roll: a workshop shelf with a few wrapped bags and a closed box, no people"
+    },
+    {
+     "kind": "point",
+     "text": "I'd rather they end up with women who'll actually carry them. To work, to the shops, out to dinner, and home again.",
+     "tag": null,
+     "show": [
+      "worn",
+      "walking"
+     ],
+     "beat": "why"
+    },
+    {
+     "kind": "proof",
+     "text": "And they're not just pretty. Inside there are divided compartments, so you're never digging for your keys. And the leather is soft to the touch.",
+     "tag": "SMART COMPARTMENTS",
+     "show": [
+      "inside",
+      "packing"
+     ],
+     "beat": "proof",
+     "proof_shot": true,
+     "highlight": [
+      "compartments"
+     ]
+    },
+    {
+     "kind": "point",
+     "text": "So if you've wanted one for a while, or you want to give one this Christmas, this is the time.",
+     "tag": null,
+     "show": [
+      "worn",
+      "outdoor"
+     ],
+     "beat": "you"
+    },
+    {
+     "kind": "offer",
+     "text": "They're fifty percent off now, with a matching wallet free. When the workshop closes, it closes. Tap the link below.",
+     "tag": null,
+     "show": [
+      "pouch",
+      "handheld"
+     ],
+     "beat": "offer"
+    }
+   ]
+  },
+  {
+   "id": "P04",
+   "slug": "firstbag",
+   "speaker": "susan",
+   "winner": "raw86_2",
+   "winner_story": "The maker's child remembers growing up in the workshop to the sound of the stitching; at 20 her mom made her first hobo bag and at 36 she still carries it; now the workshop closes after 31 years, the last bags at 50% off with a free matching wallet (quality leather, hidden back pocket, compartments, adjustable strap). Here Susan tells the same memory herself, without the doctor and the pain lines.",
+   "title": "The first bag I made her",
+   "big_idea": "Susan made her girl's first hobo bag when she turned twenty, and she still carries it today.",
+   "why_new": "Remakes raw86_2 as Susan's own memory (the client's approved speaker) with the health lines cut, one concrete proof (the same bag sixteen years on), the two straps as the lead shown on a person, and a Christmas line for gift buyers.",
+   "structure": "workshop_memory",
+   "structure_name": "A memory from the workshop",
+   "shape": "The maker remembers one person who grew up beside her work, the first bag she made for her, that bag years later, what she built into it, the workshop closing, who it is for now, then the offer.",
+   "hooks": [
+    {
+     "text": "The first hobo bag I ever made was for my own daughter.",
+     "type": "promise",
+     "label": "HER FIRST BAG",
+     "show": [
+      "zip_hand",
+      "leather"
+     ],
+     "broll_note": "AI b-roll (no library footage): Susan's workshop as objects only, an old wooden workbench, leather offcuts, a spool of waxed thread, an awl, warm window light; never her face or hands"
+    },
+    {
+     "text": "Years from now, will you still carry the handbag you have today?",
+     "type": "question",
+     "label": "YEARS LATER",
+     "show": [
+      "worn",
+      "walking"
+     ]
+    },
+    {
+     "text": "Look at the hobo bag I made her. She still carries it.",
+     "type": "superlative",
+     "label": "STILL CARRIED",
+     "show": [
+      "walking",
+      "street"
+     ]
+    },
+    {
+     "text": "Two straps, because I wanted her to wear it any way she liked.",
+     "type": "promise",
+     "label": "TWO STRAPS",
+     "show": [
+      "strap",
+      "worn"
+     ]
+    }
+   ],
+   "chapters": [
+    {
+     "kind": "point",
+     "text": "My little girl grew up in my workshop. At night, she fell asleep to the sound of my stitching.",
+     "tag": null,
+     "show": [
+      "leather",
+      "home"
+     ],
+     "beat": "memory",
+     "broll_note": "AI b-roll (no library footage): Susan's workshop as objects only, an old wooden workbench, leather offcuts, a spool of waxed thread, an awl, warm window light; never her face or hands; a desk lamp and a school notebook on the bench"
+    },
+    {
+     "kind": "point",
+     "text": "She used to ask me why I didn't just buy a machine. Because a machine doesn't care how a bag feels on your shoulder, I'd tell her. I do.",
+     "tag": null,
+     "show": [
+      "strap",
+      "worn"
+     ],
+     "beat": "memory",
+     "broll_note": "the shoulder phrase: library footage of the bag on a shoulder, strap close"
+    },
+    {
+     "kind": "proof",
+     "text": "When she was grown, I made her a hobo bag of her own. I gave it two straps, so she could wear it on her shoulder or crossbody.",
+     "tag": "TWO STRAPS",
+     "show": [
+      "strap",
+      "worn"
+     ],
+     "beat": "first_bag",
+     "proof_shot": true,
+     "highlight": [
+      "two straps"
+     ]
+    },
+    {
+     "kind": "point",
+     "text": "I made it the way I'd want my own. A hidden pocket on the back, flat against her, for her cards and cash.",
+     "tag": "HIDDEN BACK POCKET",
+     "show": [
+      "pocket",
+      "zip_hand"
+     ],
+     "beat": "built_in",
+     "highlight": [
+      "hidden pocket"
+     ]
+    },
+    {
+     "kind": "point",
+     "text": "Years later, she still carries that same bag, every day, to work and back.",
+     "tag": null,
+     "show": [
+      "worn",
+      "walking"
+     ],
+     "beat": "years_later"
+    },
+    {
+     "kind": "point",
+     "text": "But my hands can't keep up anymore. After three decades, my workshop is coming to an end, and these are the last bags I'll make.",
+     "tag": null,
+     "show": [
+      "leather",
+      "home"
+     ],
+     "beat": "closing",
+     "broll_note": "AI b-roll: the empty workbench at dusk, tools hung up, no people"
+    },
+    {
+     "kind": "point",
+     "text": "If you want a bag you'll still be carrying years from now, or one to give a daughter this Christmas, this is it.",
+     "tag": null,
+     "show": [
+      "worn",
+      "outdoor"
+     ],
+     "beat": "you"
+    },
+    {
+     "kind": "offer",
+     "text": "Every last one is fifty percent off now, with a matching wallet free. Tap the link below.",
+     "tag": null,
+     "show": [
+      "pouch",
+      "handheld"
+     ],
+     "beat": "offer"
+    }
+   ]
+  },
+  {
+   "id": "P05",
+   "slug": "tooflashy",
+   "speaker": "narrator",
+   "winner": "c9_V2",
+   "winner_story": "A customer confesses she almost didn't buy it because she thought it was too flashy, then is happy to be wrong: thick, sturdy, holds its shape instead of sagging; the divided sections keep the phone from getting scratched and a large wallet and the essentials where you can see them; 'just a very well-made, solid piece'; the 50% off at the end. Retold by the narrator in 'you' form (no age, no invented 'I bought').",
+   "title": "Too flashy for you?",
+   "big_idea": "You think this bag is too flashy for you, until you hold it and see it's just well made.",
+   "why_new": "Remakes c9_V2 (CTR 4.7-9%) without the age line or the false two-year warranty and flash-sale close: the same doubt as the hook, the 'holds its shape' and 'phone away from your keys' proofs shown in the footage, an identity turn, one Christmas line.",
+   "structure": "doubt_turn",
+   "structure_name": "The doubt, then the turn",
+   "shape": "The viewer's own doubt said out loud, the moment it is tested in the hand, what she finds inside, how it looks on her after all, who it suits, then the offer.",
+   "hooks": [
+    {
+     "text": "Ever skipped a bag because it looked a bit too flashy for you?",
+     "type": "question",
+     "label": "TOO FLASHY?",
+     "show": [
+      "worn",
+      "street"
+     ]
+    },
+    {
+     "text": "If you skip bags that look too dressy, look at this one.",
+     "type": "problem",
+     "label": "HOLD IT FIRST",
+     "show": [
+      "strap",
+      "handheld"
+     ]
+    },
+    {
+     "text": "Most bags sag on a chair. This one holds its shape.",
+     "type": "promise",
+     "label": "HOLDS ITS SHAPE",
+     "show": [
+      "zip_hand",
+      "inside"
+     ]
+    },
+    {
+     "text": "Look closer: this bag is not as flashy as you think.",
+     "type": "warning",
+     "label": "LOOK CLOSER",
+     "show": [
+      "side_zip",
+      "zip"
+     ]
+    }
+   ],
+   "chapters": [
+    {
+     "kind": "point",
+     "text": "You see this bag in your feed and you think, too much. Too dressy. Not really you. So you almost scroll right past it.",
+     "tag": null,
+     "show": [
+      "worn",
+      "street"
+     ],
+     "beat": "doubt"
+    },
+    {
+     "kind": "point",
+     "text": "Up close, it's thick and sturdy, and it holds its shape. It doesn't sag on the chair like most bags do.",
+     "tag": null,
+     "show": [
+      "handheld",
+      "cafe"
+     ],
+     "beat": "test"
+    },
+    {
+     "kind": "proof",
+     "text": "Inside, it's split into sections. Your phone gets its own spot, away from your keys, so the screen doesn't get scratched.",
+     "tag": null,
+     "show": [
+      "inside",
+      "packing"
+     ],
+     "beat": "inside",
+     "proof_shot": true,
+     "highlight": [
+      "its own spot"
+     ]
+    },
+    {
+     "kind": "point",
+     "text": "A big wallet fits, with room to spare. So do the little things that usually end up lost at the bottom. You open it and you see everything at once.",
+     "tag": null,
+     "show": [
+      "packing",
+      "inside"
+     ],
+     "beat": "inside"
+    },
+    {
+     "kind": "point",
+     "text": "And on your shoulder, it isn't flashy at all. It just looks well made, and it works with jeans or with a dress.",
+     "tag": null,
+     "show": [
+      "worn",
+      "walking"
+     ],
+     "beat": "turn"
+    },
+    {
+     "kind": "point",
+     "text": "So if you've been putting off a good bag for yourself, stop waiting. It's quiet enough for every day, and nice enough for Christmas dinner.",
+     "tag": null,
+     "show": [
+      "worn",
+      "outdoor"
+     ],
+     "beat": "you"
+    },
+    {
+     "kind": "offer",
+     "text": "It's fifty percent off right now, and it comes with a matching wallet. Tap the link below.",
+     "tag": null,
+     "show": [
+      "pouch",
+      "handheld"
+     ],
+     "beat": "offer"
+    }
+   ]
+  },
+  {
+   "id": "P06",
+   "slug": "grandma",
+   "speaker": "narrator",
+   "winner": "raw121_H2",
+   "winner_story": "A grandma says this is the only bag that doesn't make her feel she'll lose something: she used to check her purse before leaving the house, scared to lose her keys or wallet; her daughter sent her this bag; everything has its own spot and the hidden back pocket sits flush so nobody can reach her cash and ID; and it looks good. Retold by the narrator in 'you' form as the gift for your grandma (no health words, no invented 'I').",
+   "title": "Grandma at the door",
+   "big_idea": "Your grandma always stops at the door to find her keys; give her the bag where they're always in the same zip.",
+   "why_new": "Remakes raw121_H2 as a gift story told to the grandchild (the Christmas touch is the winner's own gift beat), with the keys in the side zip as the proof shot the library shows best, the back pocket second, and no anxiety or medicine lines.",
+   "structure": "gift_for_her",
+   "structure_name": "The gift that ends her habit",
+   "shape": "Her small daily habit and the worry under it, the bag as the gift that gives each thing its place (the keys first, then the cash), how it looks on her, the gift moment, then the offer.",
+   "hooks": [
+    {
+     "text": "Your grandma stops at the front door to make sure her keys are there.",
+     "type": "problem",
+     "label": "KEYS AGAIN?",
+     "show": [
+      "side_zip",
+      "worn"
+     ]
+    },
+    {
+     "text": "What would stop your grandma from worrying about her keys?",
+     "type": "question",
+     "label": "FOR GRANDMA",
+     "show": [
+      "zip_hand",
+      "side_zip"
+     ]
+    },
+    {
+     "text": "Give your grandma a bag where her keys and cards each have a spot.",
+     "type": "promise",
+     "label": "A SPOT EACH",
+     "show": [
+      "pocket",
+      "zip"
+     ]
+    },
+    {
+     "text": "Before you buy your grandma another scarf, look at this bag.",
+     "type": "warning",
+     "label": "NOT A SCARF",
+     "show": [
+      "walking",
+      "street"
+     ]
+    }
+   ],
+   "chapters": [
+    {
+     "kind": "point",
+     "text": "Your grandma has a habit. Before she leaves the house, she stops at the door and goes through her purse for her keys. Every time.",
+     "tag": null,
+     "show": [
+      "home",
+      "handheld"
+     ],
+     "beat": "habit",
+     "broll_note": "real or AI b-roll: a bag held at a front door from behind, no face"
+    },
+    {
+     "kind": "point",
+     "text": "She likes to know where everything is. Her keys, her wallet, the cash she keeps just in case. Her old purse is one big open space, so it all ends up at the bottom.",
+     "tag": null,
+     "show": [
+      "packing",
+      "home"
+     ],
+     "beat": "worry"
+    },
+    {
+     "kind": "proof",
+     "text": "So give her a bag where everything has its own place. Her keys go in the gold zip on the side. One pull, and they're in her hand.",
+     "tag": "GOLD SIDE ZIPS",
+     "show": [
+      "side_zip",
+      "zip_hand"
+     ],
+     "beat": "the_gift",
+     "proof_shot": true,
+     "highlight": [
+      "gold zip"
+     ]
+    },
+    {
+     "kind": "point",
+     "text": "Her cash and ID go in the hidden pocket on the back. It sits flat against her, where she can feel it.",
+     "tag": "HIDDEN BACK POCKET",
+     "show": [
+      "pocket",
+      "walking"
+     ],
+     "beat": "the_gift",
+     "highlight": [
+      "hidden pocket"
+     ]
+    },
+    {
+     "kind": "point",
+     "text": "And it looks good on her. Soft, in a warm color. She'll take it everywhere, to lunch, to the shops, to see you.",
+     "tag": null,
+     "show": [
+      "worn",
+      "walking"
+     ],
+     "beat": "looks"
+    },
+    {
+     "kind": "point",
+     "text": "So this Christmas, skip the scarf. Wrap the bag that keeps her keys in the same place, every time.",
+     "tag": null,
+     "show": [
+      "handheld",
+      "home"
+     ],
+     "beat": "giving",
+     "broll_note": "AI b-roll: the bag beside a wrapped gift box with a red ribbon on a table, no people"
+    },
+    {
+     "kind": "offer",
+     "text": "It's fifty percent off right now, and a matching wallet comes with it. Tap the link below.",
+     "tag": null,
+     "show": [
+      "pouch",
+      "handheld"
+     ],
+     "beat": "offer"
+    }
+   ]
+  },
+  {
+   "id": "P07",
+   "slug": "regret",
+   "speaker": "narrator",
+   "winner": "raw172_H4",
+   "winner_story": "A customer says she genuinely regrets buying this bag, then turns it: nobody told her how safe it makes you feel (she stopped clutching her purse in crowds), she thought a secure bag meant a tiny one but it holds her whole life, and it looks nothing like a tactical anti-theft bag; her biggest regret is not buying it sooner; 50% off + free pouch wallet at the end. Retold by the narrator in 'you' form, with only the Hobo Bag's true features (no lock, RFID or cut-proof strap).",
+   "title": "The only regret",
+   "big_idea": "In a crowd you keep a hand on your bag the whole time; with this one you let go, and your only regret is waiting so long.",
+   "why_new": "Remakes raw172_H4 for the Hobo Bag with only its true features (the Hobo 2.0 claims removed), the crowd moment shown from behind on a walking woman, the 'doesn't look tactical' turn kept, a Christmas-crowd line, and the regret closing the loop in the offer.",
+   "structure": "regret_turn",
+   "structure_name": "The regret, turned",
+   "shape": "A warning that sounds bad, the everyday moment it is about (a hand on your bag in a crowd), what changes, what you expected and what you got, how it looks, who it is for, then the regret paid off with the offer.",
+   "hooks": [
+    {
+     "text": "Warning: you'll regret one thing about this bag.",
+     "type": "warning",
+     "label": "ONE REGRET",
+     "show": [
+      "walking",
+      "street"
+     ]
+    },
+    {
+     "text": "Do you hold your bag tight every time a crowd gets close?",
+     "type": "question",
+     "label": "HAND ON BAG?",
+     "show": [
+      "worn",
+      "street"
+     ]
+    },
+    {
+     "text": "Most bags with hidden pockets look bulky. This one just looks nice.",
+     "type": "promise",
+     "label": "NOT BULKY",
+     "show": [
+      "zip_hand",
+      "pocket"
+     ]
+    },
+    {
+     "text": "Crowded street, and your hand never leaves your bag's strap.",
+     "type": "problem",
+     "label": "LET GO",
+     "show": [
+      "strap",
+      "walking"
+     ]
+    }
+   ],
+   "chapters": [
+    {
+     "kind": "point",
+     "text": "In a busy crowd, your hand stays on your bag the whole time. In the shops, in line at the cafe, on a packed sidewalk. You don't even notice you're doing it.",
+     "tag": null,
+     "show": [
+      "worn",
+      "street"
+     ],
+     "beat": "moment"
+    },
+    {
+     "kind": "proof",
+     "text": "With this bag, your cards go in a flat pocket that sits against your body, where you can feel it.",
+     "tag": null,
+     "show": [
+      "pocket",
+      "walking"
+     ],
+     "beat": "change",
+     "proof_shot": true,
+     "highlight": [
+      "flat pocket"
+     ]
+    },
+    {
+     "kind": "point",
+     "text": "And after a day or two, you hold on a little less. You just walk, and you look in the shop windows instead of at your bag.",
+     "tag": null,
+     "show": [
+      "walking",
+      "street"
+     ],
+     "beat": "change"
+    },
+    {
+     "kind": "point",
+     "text": "You'd think a bag like that would be small and tight. It isn't. Your phone, your keys, even a big wallet all fit, each in its own spot.",
+     "tag": null,
+     "show": [
+      "inside",
+      "packing"
+     ],
+     "beat": "expected"
+    },
+    {
+     "kind": "point",
+     "text": "And it doesn't look bulky. No clips, no chains. It just looks like a nice, soft hobo bag.",
+     "tag": null,
+     "show": [
+      "worn",
+      "outdoor"
+     ],
+     "beat": "looks"
+    },
+    {
+     "kind": "point",
+     "text": "So if you're out in the Christmas crowds a lot, this is the bag that lets you stop holding on and enjoy the day.",
+     "tag": null,
+     "show": [
+      "walking",
+      "shop"
+     ],
+     "beat": "you",
+     "broll_note": "AI b-roll if needed: a lit Christmas shopping street, the bag on a shoulder seen from behind"
+    },
+    {
+     "kind": "offer",
+     "text": "The only thing you'll regret is waiting this long. It's fifty percent off now, with a matching wallet. Tap the link below.",
+     "tag": null,
+     "show": [
+      "pouch",
+      "handheld"
+     ],
+     "beat": "offer"
+    }
+   ]
+  }
+ ],
+ "statics": [
+  {
+   "id": "S01",
+   "project": "P01",
+   "image_project": "IP1 Susan's last bags",
+   "layout": "ad",
+   "format": "workbench_still",
+   "idea": "The bag stands on Susan's old wooden workbench among her tools: the last of the workshop. (after R240, R227)",
+   "words": [
+    "LIBRA CASES",
+    "The workshop is closing. The last bags.",
+    "50% OFF"
+   ],
+   "headline": "The workshop is closing. The last bags.",
+   "story": "value",
+   "scene": {
+    "colour": "Brown",
+    "prompt": "The bag stands upright on an old worn wooden workbench, a few leather offcuts, a spool of waxed thread and a brass-handled awl beside it, warm late-afternoon window light from the left, a plain plaster wall behind with lots of calm empty space above the bag for the words."
+   },
+   "format_name": "Workbench still life",
+   "art": "The real bag as the hero on a maker's wooden workbench with two or three craft objects (thread, awl, leather offcuts), photographed like an editorial still life, the bag large and centred low, in the Libra design-principles look (owner-approved 2026-12-08 test): warm cream / sand tones, soft shapes, one cue only, lots of calm empty space, small widely spaced LIBRA CASES at the top, ONE line in an elegant serif (italic), a small rounded deep-red 50% OFF label; realistic studio photograph with soft window light, never glossy CGI, the bag closed, no people, no hands",
+   "people": "none"
+  },
+  {
+   "id": "S02",
+   "project": "P01",
+   "image_project": "IP1 Susan's last bags",
+   "layout": "ad",
+   "format": "bigword_editorial",
+   "idea": "SOFT set giant behind the bag, one line about the soft leather and the hand-stitched seams. (after R064, R253)",
+   "words": [
+    "LIBRA CASES",
+    "SOFT",
+    "Every seam stitched by hand.",
+    "50% OFF"
+   ],
+   "headline": "Every seam stitched by hand.",
+   "story": "proof",
+   "scene": {
+    "colour": "Black",
+    "prompt": "The bag on a low rough travertine block in a warm sand-colored studio, the huge word SOFT set tone-on-tone on the wall behind it, a folded piece of tan leather and a spool of thread on the block, soft window light, calm empty space."
+   },
+   "feature": "SOFT LEATHER"
+  },
+  {
+   "id": "S03",
+   "project": "P01",
+   "image_project": "IP1 Susan's last bags",
+   "layout": "ad",
+   "format": "swing_tag",
+   "idea": "A kraft swing tag tied with waxed thread to the strap carries the offer; the matching wallet sits beside the bag. (after R168, R058)",
+   "words": [
+    "LIBRA CASES",
+    "50% OFF",
+    "The last bags, with a matching wallet."
+   ],
+   "headline": "The last bags, with a matching wallet.",
+   "story": "value",
+   "scene": {
+    "colour": "Burgundy",
+    "prompt": "The bag and its matching pouch wallet on a folded cream linen cloth on a wooden bench, a brown kraft-paper swing tag tied to the strap with waxed thread printed 50% OFF, a spool of thread nearby, soft warm daylight, lots of empty cream wall above."
+   }
+  },
+  {
+   "id": "S04",
+   "project": "P01",
+   "image_project": "IP1 Susan's last bags",
+   "layout": "ad",
+   "format": "maker_shelf",
+   "idea": "One bag on a bare workshop shelf with rolled leather and hung tools: three decades, and these are the last. (after R216, R240)",
+   "words": [
+    "LIBRA CASES",
+    "Three decades of bags. These are the last.",
+    "50% OFF"
+   ],
+   "headline": "Three decades of bags. These are the last.",
+   "story": "value",
+   "scene": {
+    "colour": "Grey",
+    "prompt": "A single bag sits on a plain wooden workshop shelf, two rolls of tan leather and a few workshop tools hanging on pegs on the wall beside it, warm side light, the rest of the wall bare and calm for the words."
+   },
+   "format_name": "Maker's shelf",
+   "art": "One real bag alone on a quiet workshop shelf with rolled leather and hung workshop tools, a calm documentary still life, the bag large in the lower half, in the Libra design-principles look (owner-approved 2026-12-08 test): warm cream / sand tones, soft shapes, one cue only, lots of calm empty space, small widely spaced LIBRA CASES at the top, ONE line in an elegant serif (italic), a small rounded deep-red 50% OFF label; realistic studio photograph with soft window light, never glossy CGI, the bag closed, no people, no hands",
+   "people": "none"
+  },
+  {
+   "id": "S05",
+   "project": "P06",
+   "image_project": "IP2 The gift for her",
+   "layout": "ad",
+   "format": "ribbon_hang",
+   "idea": "The bag hangs from a deep-red satin ribbon on a cream wall, the gift for the woman who carries everything. (after R168, R118)",
+   "words": [
+    "LIBRA CASES",
+    "For the one who carries everyone's things.",
+    "50% OFF"
+   ],
+   "headline": "For the one who carries everyone's things.",
+   "story": "gift",
+   "scene": {
+    "colour": "Red",
+    "prompt": "The bag hangs by its handle from a long deep-red satin ribbon tied in a bow against a warm cream wall, a small sprig of pine on the floor below, soft daylight, lots of empty cream space around it."
+   },
+   "format_name": "Ribbon hang",
+   "art": "The real bag suspended from a satin ribbon bow against a plain warm wall, the only Christmas cue the ribbon (and at most one sprig of pine), centred, airy and minimal, in the Libra design-principles look (owner-approved 2026-12-08 test): warm cream / sand tones, soft shapes, one cue only, lots of calm empty space, small widely spaced LIBRA CASES at the top, ONE line in an elegant serif (italic), a small rounded deep-red 50% OFF label; realistic studio photograph with soft window light, never glossy CGI, the bag closed, no people, no hands",
+   "people": "none"
+  },
+  {
+   "id": "S06",
+   "project": "P06",
+   "image_project": "IP2 The gift for her",
+   "layout": "poster",
+   "look": "bigword",
+   "story": "gift",
+   "palette": "cranberry",
+   "idea": "The word GIFT set giant behind the cut-out packshot, one line saying she'll take it everywhere (after R039, typography_poster).",
+   "word": "GIFT",
+   "headline": "The gift she'll take everywhere.",
+   "colour": "Brown"
+  },
+  {
+   "id": "S07",
+   "project": "P06",
+   "image_project": "IP2 The gift for her",
+   "layout": "ad",
+   "format": "gift_tag",
+   "idea": "A For Grandma gift tag on the bag on a calm plinth, her keys clipped by the side zip: her keys finally in one place. (after R120, R227, design principles)",
+   "words": [
+    "For Grandma",
+    "Her keys, finally in one place.",
+    "50% OFF"
+   ],
+   "headline": "Her keys, finally in one place.",
+   "story": "gift",
+   "scene": {
+    "colour": "Blue",
+    "prompt": "The bag stands on a low pale plaster plinth against a warm cream wall, the kraft tag reading For Grandma tied to its handle with a thin red ribbon, a small ring of house keys clipped to the gold pull of the zip on the bag's side so the keys hang neatly against the side of the bag, soft window light from the left, lots of calm empty wall above the bag for the words."
+   },
+   "format_name": "Gift tag on a plinth",
+   "art": "The real bag alone on a low pale plaster plinth with a small brown kraft-paper gift tag tied to its handle with a thin deep-red ribbon (the only Christmas cue), the tag hand-lettered in large, neat, clearly legible dark-ink handwriting, in the Libra design-principles look (owner-approved 2026-12-08 test): warm cream / sand tones, soft shapes, one cue only, lots of calm empty space, ONE line in an elegant serif (italic), a small rounded deep-red 50% OFF label; realistic studio photograph with soft window light, never glossy CGI, the bag closed, no people, no hands",
+   "people": "none"
+  },
+  {
+   "id": "S08",
+   "project": "P06",
+   "image_project": "IP2 The gift for her",
+   "layout": "poster",
+   "look": "letter",
+   "story": "value",
+   "palette": "blush",
+   "idea": "M[bag]M: the bag stands in for the O of MOM, the line says the matching wallet comes with it (after R168, design principles).",
+   "word": "MOM",
+   "headline": "For Mom, with a matching wallet.",
+   "colour": "Burgundy"
+  },
+  {
+   "id": "S09",
+   "project": "P05",
+   "image_project": "IP3 Everything in its place",
+   "layout": "ad",
+   "format": "door_hook",
+   "idea": "The bag hangs on a brass hook by the front door, keys at hand: no digging at the door. (after R220)",
+   "words": [
+    "LIBRA CASES",
+    "Keys on the side, ready at the door.",
+    "50% OFF"
+   ],
+   "headline": "Keys on the side, ready at the door.",
+   "story": "problem_fix",
+   "scene": {
+    "colour": "Brown",
+    "prompt": "The bag hangs by its strap from a brass hook on a cream paneled front door, a set of house keys on a small ceramic dish on a narrow wooden console below, a small vase of eucalyptus, soft morning light, lots of calm space on the door above."
+   },
+   "feature": "GOLD SIDE ZIPS",
+   "format_name": "By the door",
+   "art": "The real bag hung on a brass hook on a paneled front door with one everyday cue (keys on a dish), a quiet morning still life, the bag large on the right, in the Libra design-principles look (owner-approved 2026-12-08 test): warm cream / sand tones, soft shapes, one cue only, lots of calm empty space, small widely spaced LIBRA CASES at the top, ONE line in an elegant serif (italic), a small rounded deep-red 50% OFF label; realistic studio photograph with soft window light, never glossy CGI, the bag closed, no people, no hands",
+   "people": "none"
+  },
+  {
+   "id": "S10",
+   "project": "P05",
+   "image_project": "IP3 Everything in its place",
+   "layout": "ad",
+   "format": "flatlay_notes",
+   "idea": "A top-down flat lay of the closed bag with phone, keys and the wallet beside it, two handwritten notes. (after R244)",
+   "words": [
+    "No more digging at the bottom.",
+    "A zip on each side",
+    "Matching wallet included",
+    "50% OFF"
+   ],
+   "headline": "No more digging at the bottom.",
+   "story": "problem_fix",
+   "scene": {
+    "colour": "Black",
+    "prompt": "Top-down flat lay on warm linen: the closed bag in the middle, its matching pouch wallet, a phone, a set of keys and a lipstick laid neatly beside it, never inside, soft even daylight, generous empty margins. The handwritten label A zip on each side sits above the bag with two thin hand-drawn arrows: one ends on the bag's left outer side edge and one on its right outer side edge, both at mid-height where the side zips run down the sides, never at the top opening or the top zip. The label Matching wallet included has one arrow to the wallet."
+   },
+   "feature": "GOLD SIDE ZIPS"
+  },
+  {
+   "id": "S11",
+   "project": "P05",
+   "image_project": "IP3 Everything in its place",
+   "layout": "ad",
+   "format": "arch_niche",
+   "idea": "The bag in a plaster arch niche with a coffee cup and keys beside it: phone, keys, cards, each in its place. (after R242)",
+   "words": [
+    "LIBRA CASES",
+    "Phone, keys, cards. Each has its place.",
+    "50% OFF"
+   ],
+   "headline": "Phone, keys, cards. Each has its place.",
+   "story": "problem_fix",
+   "scene": {
+    "colour": "Grey",
+    "prompt": "The bag stands in a smooth plaster arch niche in a warm sand wall, a small white coffee cup and a set of keys on the ledge beside it, soft window light with a gentle shadow, calm empty wall above the arch."
+   },
+   "feature": "SMART COMPARTMENTS",
+   "format_name": "Arch niche",
+   "art": "The real bag framed by a soft plaster arch niche (one soft shape as the only graphic cue), one or two everyday objects on the ledge, warm minimal editorial still, in the Libra design-principles look (owner-approved 2026-12-08 test): warm cream / sand tones, soft shapes, one cue only, lots of calm empty space, small widely spaced LIBRA CASES at the top, ONE line in an elegant serif (italic), a small rounded deep-red 50% OFF label; realistic studio photograph with soft window light, never glossy CGI, the bag closed, no people, no hands",
+   "people": "none"
+  },
+  {
+   "id": "S12",
+   "project": "P05",
+   "image_project": "IP3 Everything in its place",
+   "layout": "poster",
+   "look": "callout",
+   "story": "problem_fix",
+   "feature": "GOLD SIDE ZIPS",
+   "palette": "sage",
+   "colour": "Brown",
+   "idea": "A calm callout poster: the packshot with two handwritten labels on thin lines, the side zip and the wallet (after R030 flatlay_callout).",
+   "headline": "A side zip just for keys.",
+   "points": [
+    {
+     "x": 0.88,
+     "y": 0.45,
+     "text": "a zip on each side"
+    },
+    {
+     "x": 0.25,
+     "y": 0.8,
+     "text": "matching wallet included"
+    }
+   ]
+  }
+ ]
+}

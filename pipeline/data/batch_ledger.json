@@ -5493,6 +5493,57 @@
       "scorecard: speech 80% (target >= 85%); pause 1.18s (target <= 0.8 s)",
       "footage unverified: 3 shot(s) under a feature line come from unlabelled sources: look at qa/P07H2.jpg"
      ]
+    },
+    {
+     "name": "LC_261208_HoboBag_Christmas_B067_P04_H1_firstbag",
+     "kind": "video",
+     "fp": "v|the first hobo bag i ever made was for my own daughter.|",
+     "label": "The first hobo bag I ever made was for my own daughter.",
+     "flags": [
+      "length 52.5s (want 55-85s)",
+      "scorecard: 216 wpm (target 185 to 215); speech 84% (target >= 85%); pause 0.81s (target <= 0.8 s); 4 repeated shots (target <= 0)"
+     ]
+    },
+    {
+     "name": "LC_261208_HoboBag_Christmas_B067_P04_H3_firstbag",
+     "kind": "video",
+     "fp": "v|look at the hobo bag i made her. she still carries it.|",
+     "label": "Look at the hobo bag I made her. She still carries it.",
+     "flags": [
+      "length 52.6s (want 55-85s)",
+      "scorecard: 216 wpm (target 185 to 215); speech 83% (target >= 85%); pause 0.81s (target <= 0.8 s); 4 repeated shots (target <= 0)"
+     ]
+    },
+    {
+     "name": "LC_261208_HoboBag_Christmas_B067_P04_H4_firstbag",
+     "kind": "video",
+     "fp": "v|two straps, because i wanted her to wear it any way she liked.|",
+     "label": "Two straps, because I wanted her to wear it any way she liked.",
+     "flags": [
+      "length 52.4s (want 55-85s)",
+      "scorecard: 218 wpm (target 185 to 215); speech 84% (target >= 85%); pause 0.81s (target <= 0.8 s); 3 repeated shots (target <= 0)"
+     ]
+    },
+    {
+     "name": "LC_261208_HoboBag_Christmas_B067_P06_H1_grandma",
+     "kind": "video",
+     "fp": "v|your grandma stops at the front door to make sure her keys are there.|",
+     "label": "Your grandma stops at the front door to make sure her keys are there.",
+     "flags": [
+      "scorecard: speech 77% (target >= 85%); pause 1.14s (target <= 0.8 s); 2 repeated shots (target <= 0)",
+      "footage unverified: 2 shot(s) under a feature line come from unlabelled sources: look at qa/P06H1.jpg"
+     ]
+    },
+    {
+     "name": "LC_261208_HoboBag_Christmas_B067_P07_H4_regret",
+     "kind": "video",
+     "fp": "v|crowded street, and your hand never leaves your bag's strap.|",
+     "label": "Crowded street, and your hand never leaves your bag's strap.",
+     "flags": [
+      "length 54.1s (want 55-85s)",
+      "scorecard: speech 80% (target >= 85%); pause 1.14s (target <= 0.8 s)",
+      "footage unverified: 4 shot(s) under a feature line come from unlabelled sources: look at qa/P07H4.jpg"
+     ]
     }
    ]
   }

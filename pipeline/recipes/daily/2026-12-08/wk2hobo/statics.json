@@ -1,0 +1,200 @@
+{
+ "ads": [
+  {
+   "layout": "ad",
+   "photo": "ai/AS01.png",
+   "format": "workbench_still",
+   "words": [
+    "LIBRA CASES",
+    "The workshop is closing. The last bags.",
+    "50% OFF"
+   ],
+   "headline": "The workshop is closing. The last bags.",
+   "name": "LC_261208_HoboBag_Christmas_B067_S01_workbenchsti",
+   "ai": {
+    "id": "AS01",
+    "scene": "p01_s01_workbench_still",
+    "colour": "Dark Sienna",
+    "format": "workbench_still"
+   }
+  },
+  {
+   "layout": "ad",
+   "photo": "ai/AS02.png",
+   "format": "bigword_editorial",
+   "words": [
+    "LIBRA CASES",
+    "SOFT",
+    "Every seam stitched by hand.",
+    "50% OFF"
+   ],
+   "headline": "Every seam stitched by hand.",
+   "name": "LC_261208_HoboBag_Christmas_B067_S02_editorial",
+   "ai": {
+    "id": "AS02",
+    "scene": "p01_s02_bigword_editorial",
+    "colour": "Galaxy Black",
+    "format": "bigword_editorial"
+   }
+  },
+  {
+   "layout": "studio",
+   "photo": "site/hobo_bag_colour_blue.jpg",
+   "headline": "The last bags, with a matching wallet.",
+   "pct": 50,
+   "name": "LC_261208_HoboBag_Christmas_B067_S03_studio"
+  },
+  {
+   "layout": "ad",
+   "photo": "ai/AS04.png",
+   "format": "maker_shelf",
+   "words": [
+    "LIBRA CASES",
+    "Three decades of bags. These are the last.",
+    "50% OFF"
+   ],
+   "headline": "Three decades of bags. These are the last.",
+   "name": "LC_261208_HoboBag_Christmas_B067_S04_makershelf",
+   "ai": {
+    "id": "AS04",
+    "scene": "p01_s04_maker_shelf",
+    "colour": "Grey",
+    "format": "maker_shelf"
+   }
+  },
+  {
+   "layout": "ad",
+   "photo": "ai/AS05.png",
+   "format": "ribbon_hang",
+   "words": [
+    "LIBRA CASES",
+    "For the one who carries everyone's things.",
+    "50% OFF"
+   ],
+   "headline": "For the one who carries everyone's things.",
+   "name": "LC_261208_HoboBag_Christmas_B067_S05_ribbonhang",
+   "ai": {
+    "id": "AS05",
+    "scene": "p06_s05_ribbon_hang",
+    "colour": "Red",
+    "format": "ribbon_hang"
+   }
+  },
+  {
+   "look": "bigword",
+   "headline": "The gift she'll take everywhere.",
+   "word": "GIFT",
+   "palette": "cranberry",
+   "layout": "poster",
+   "photo": "site/clean/hobo_bag_colour_dark_sienna.jpg",
+   "name": "LC_261208_HoboBag_Christmas_B067_S06_posterbigword",
+   "pct": 50
+  },
+  {
+   "layout": "ad",
+   "photo": "ai/AS06.png",
+   "format": "gift_tag",
+   "words": [
+    "For Grandma",
+    "Her keys, finally in one place.",
+    "50% OFF"
+   ],
+   "headline": "Her keys, finally in one place.",
+   "name": "LC_261208_HoboBag_Christmas_B067_S07_gifttag",
+   "ai": {
+    "id": "AS06",
+    "scene": "p06_s07_gift_moment",
+    "colour": "Blue",
+    "format": "gift_tag"
+   }
+  },
+  {
+   "look": "letter",
+   "headline": "For Mom, with a matching wallet.",
+   "word": "MOM",
+   "palette": "blush",
+   "layout": "poster",
+   "photo": "site/hobo_bag_colour_burgundy.jpg",
+   "name": "LC_261208_HoboBag_Christmas_B067_S08_posterletter",
+   "pct": 50,
+   "pill_size": 72
+  },
+  {
+   "layout": "ad",
+   "photo": "ai/AS07.png",
+   "format": "door_hook",
+   "words": [
+    "LIBRA CASES",
+    "Keys on the side, ready at the door.",
+    "50% OFF"
+   ],
+   "headline": "Keys on the side, ready at the door.",
+   "name": "LC_261208_HoboBag_Christmas_B067_S09_doorhook",
+   "ai": {
+    "id": "AS07",
+    "scene": "p05_s09_door_hook",
+    "colour": "Dark Sienna",
+    "format": "door_hook"
+   }
+  },
+  {
+   "layout": "ad",
+   "photo": "ai/AS08.png",
+   "format": "flatlay_notes",
+   "words": [
+    "No more digging at the bottom.",
+    "A zip on each side",
+    "Matching wallet included",
+    "50% OFF"
+   ],
+   "headline": "No more digging at the bottom.",
+   "name": "LC_261208_HoboBag_Christmas_B067_S10_flatlay",
+   "ai": {
+    "id": "AS08",
+    "scene": "p05_s10_flatlay_notes",
+    "colour": "Galaxy Black",
+    "format": "flatlay_notes"
+   }
+  },
+  {
+   "layout": "ad",
+   "photo": "ai/AS09.png",
+   "format": "arch_niche",
+   "words": [
+    "LIBRA CASES",
+    "Phone, keys, cards. Each has its place.",
+    "50% OFF"
+   ],
+   "headline": "Phone, keys, cards. Each has its place.",
+   "name": "LC_261208_HoboBag_Christmas_B067_S11_archniche",
+   "ai": {
+    "id": "AS09",
+    "scene": "p05_s11_arch_niche",
+    "colour": "Grey",
+    "format": "arch_niche"
+   }
+  },
+  {
+   "look": "callout",
+   "headline": "A side zip just for keys.",
+   "points": [
+    {
+     "x": 0.88,
+     "y": 0.45,
+     "text": "a zip on each side"
+    },
+    {
+     "x": 0.25,
+     "y": 0.8,
+     "text": "matching wallet included"
+    }
+   ],
+   "palette": "sage",
+   "layout": "poster",
+   "photo": "site/hobo_bag_colour_dark_sienna.jpg",
+   "name": "LC_261208_HoboBag_Christmas_B067_S12_postercallout",
+   "pct": 50
+  }
+ ],
+ "card_photos": []
+}

@@ -1,0 +1,926 @@
+[
+ {
+  "model": "seed_audio",
+  "params": {
+   "format": "mp3",
+   "sample_rate": 44100,
+   "speech_rate": 15
+  },
+  "file": "V01_hook.mp3",
+  "text": "Three decades of making bags, and these are the last ones.",
+  "voice_type": "preset",
+  "voice_id": "fa64fba4-ad02-405e-99d0-1f085d87c706"
+ },
+ {
+  "model": "seed_audio",
+  "params": {
+   "format": "mp3",
+   "sample_rate": 44100,
+   "speech_rate": 15
+  },
+  "file": "V01_c1.mp3",
+  "text": "I'm Susan. I've made these hobo bags by hand for three decades. And now my workshop is coming to an end.",
+  "voice_type": "preset",
+  "voice_id": "fa64fba4-ad02-405e-99d0-1f085d87c706"
+ },
+ {
+  "model": "seed_audio",
+  "params": {
+   "format": "mp3",
+   "sample_rate": 44100,
+   "speech_rate": 15
+  },
+  "file": "V01_c2.mp3",
+  "text": "I could leave my last hobo bags in boxes, collecting dust. I'd rather see them carried by real women who'll actually use them.",
+  "voice_type": "preset",
+  "voice_id": "fa64fba4-ad02-405e-99d0-1f085d87c706"
+ },
+ {
+  "model": "seed_audio",
+  "params": {
+   "format": "mp3",
+   "sample_rate": 44100,
+   "speech_rate": 15
+  },
+  "file": "V01_c3.mp3",
+  "text": "They're made exactly the way I've always made them. There's still a hidden pocket on the back. It sits flat against you, so your cards stay put in a crowd.",
+  "voice_type": "preset",
+  "voice_id": "fa64fba4-ad02-405e-99d0-1f085d87c706"
+ },
+ {
+  "model": "seed_audio",
+  "params": {
+   "format": "mp3",
+   "sample_rate": 44100,
+   "speech_rate": 15
+  },
+  "file": "V01_c4.mp3",
+  "text": "Inside each one, there are divided compartments. Your keys, your phone and your wallet each get their own spot. Nothing sinks to the bottom.",
+  "voice_type": "preset",
+  "voice_id": "fa64fba4-ad02-405e-99d0-1f085d87c706"
+ },
+ {
+  "model": "seed_audio",
+  "params": {
+   "format": "mp3",
+   "sample_rate": 44100,
+   "speech_rate": 15
+  },
+  "file": "V01_c5.mp3",
+  "text": "And each one comes with two straps. On your shoulder for work, or crossbody when you need both hands free.",
+  "voice_type": "preset",
+  "voice_id": "fa64fba4-ad02-405e-99d0-1f085d87c706"
+ },
+ {
+  "model": "seed_audio",
+  "params": {
+   "format": "mp3",
+   "sample_rate": 44100,
+   "speech_rate": 15
+  },
+  "file": "V01_c6.mp3",
+  "text": "So if you're tired of bags that fall apart, this is the bag I'd want you carrying. And if you need a Christmas gift for your mom or your sister, one of these makes a lovely gift.",
+  "voice_type": "preset",
+  "voice_id": "fa64fba4-ad02-405e-99d0-1f085d87c706"
+ },
+ {
+  "model": "seed_audio",
+  "params": {
+   "format": "mp3",
+   "sample_rate": 44100,
+   "speech_rate": 15
+  },
+  "file": "V01_c7.mp3",
+  "text": "The only thing that's different is the price. Every last bag is fifty percent off, with a matching wallet free. When they're gone, there's no next batch. Thank you for three decades. Tap the link below.",
+  "voice_type": "preset",
+  "voice_id": "fa64fba4-ad02-405e-99d0-1f085d87c706"
+ },
+ {
+  "model": "seed_audio",
+  "params": {
+   "format": "mp3",
+   "sample_rate": 44100,
+   "speech_rate": 15
+  },
+  "file": "V02_hook.mp3",
+  "text": "Before you buy one of my bags, let me be completely honest.",
+  "voice_type": "preset",
+  "voice_id": "fa64fba4-ad02-405e-99d0-1f085d87c706"
+ },
+ {
+  "model": "seed_audio",
+  "params": {
+   "format": "mp3",
+   "sample_rate": 44100,
+   "speech_rate": 15
+  },
+  "file": "V02_c1.mp3",
+  "text": "I'm Susan. I've made this hobo bag for three decades, and I mean it: don't buy it yet. Not until you know exactly what you're getting.",
+  "voice_type": "preset",
+  "voice_id": "fa64fba4-ad02-405e-99d0-1f085d87c706"
+ },
+ {
+  "model": "seed_audio",
+  "params": {
+   "format": "mp3",
+   "sample_rate": 44100,
+   "speech_rate": 15
+  },
+  "file": "V02_c2.mp3",
+  "text": "It's soft leather, and every seam is stitched by hand, not by a machine. That's why the seams hold, even when it's packed full.",
+  "voice_type": "preset",
+  "voice_id": "fa64fba4-ad02-405e-99d0-1f085d87c706"
+ },
+ {
+  "model": "seed_audio",
+  "params": {
+   "format": "mp3",
+   "sample_rate": 44100,
+   "speech_rate": 15
+  },
+  "file": "V02_c3.mp3",
+  "text": "There's a hidden pocket on the back, flat against your body. Your cash and cards stay there, where you can feel them, even in a busy crowd.",
+  "voice_type": "preset",
+  "voice_id": "fa64fba4-ad02-405e-99d0-1f085d87c706"
+ },
+ {
+  "model": "seed_audio",
+  "params": {
+   "format": "mp3",
+   "sample_rate": 44100,
+   "speech_rate": 15
+  },
+  "file": "V02_c4.mp3",
+  "text": "Inside, divided compartments. Your keys in one, your phone in another, so you're never digging for your keys again.",
+  "voice_type": "preset",
+  "voice_id": "fa64fba4-ad02-405e-99d0-1f085d87c706"
+ },
+ {
+  "model": "seed_audio",
+  "params": {
+   "format": "mp3",
+   "sample_rate": 44100,
+   "speech_rate": 15
+  },
+  "file": "V02_c5.mp3",
+  "text": "I'm telling you all this first because I'd rather you buy it knowing why it's worth it. Whether it's for you, or wrapped for someone at Christmas.",
+  "voice_type": "preset",
+  "voice_id": "fa64fba4-ad02-405e-99d0-1f085d87c706"
+ },
+ {
+  "model": "seed_audio",
+  "params": {
+   "format": "mp3",
+   "sample_rate": 44100,
+   "speech_rate": 15
+  },
+  "file": "V02_c6.mp3",
+  "text": "Now you know exactly what you're getting. After three decades, I'm closing my workshop, and these are the last bags I'll make. Right now they're fifty percent off, with a matching wallet free. Tap the link below.",
+  "voice_type": "preset",
+  "voice_id": "fa64fba4-ad02-405e-99d0-1f085d87c706"
+ },
+ {
+  "model": "seed_audio",
+  "params": {
+   "format": "mp3",
+   "sample_rate": 44100,
+   "speech_rate": 15
+  },
+  "file": "V03_hook.mp3",
+  "text": "After three decades, I finally said yes.",
+  "voice_type": "preset",
+  "voice_id": "fa64fba4-ad02-405e-99d0-1f085d87c706"
+ },
+ {
+  "model": "seed_audio",
+  "params": {
+   "format": "mp3",
+   "sample_rate": 44100,
+   "speech_rate": 15
+  },
+  "file": "V03_c1.mp3",
+  "text": "A woman wrote to me the other day. Your bags are lovely, she wrote, but can you make them easier to afford? This time, I said yes. And here's why now.",
+  "voice_type": "preset",
+  "voice_id": "fa64fba4-ad02-405e-99d0-1f085d87c706"
+ },
+ {
+  "model": "seed_audio",
+  "params": {
+   "format": "mp3",
+   "sample_rate": 44100,
+   "speech_rate": 15
+  },
+  "file": "V03_c2.mp3",
+  "text": "I'm Susan. For three decades I've made every bag myself. Six hours a bag, every seam by hand.",
+  "voice_type": "preset",
+  "voice_id": "fa64fba4-ad02-405e-99d0-1f085d87c706"
+ },
+ {
+  "model": "seed_audio",
+  "params": {
+   "format": "mp3",
+   "sample_rate": 44100,
+   "speech_rate": 15
+  },
+  "file": "V03_c3.mp3",
+  "text": "Now my workshop is coming to an end for good. And I don't want my last bags sitting in boxes after everything I put into them.",
+  "voice_type": "preset",
+  "voice_id": "fa64fba4-ad02-405e-99d0-1f085d87c706"
+ },
+ {
+  "model": "seed_audio",
+  "params": {
+   "format": "mp3",
+   "sample_rate": 44100,
+   "speech_rate": 15
+  },
+  "file": "V03_c4.mp3",
+  "text": "I'd rather they end up with women who'll actually carry them. To work, to the shops, out to dinner, and home again.",
+  "voice_type": "preset",
+  "voice_id": "fa64fba4-ad02-405e-99d0-1f085d87c706"
+ },
+ {
+  "model": "seed_audio",
+  "params": {
+   "format": "mp3",
+   "sample_rate": 44100,
+   "speech_rate": 15
+  },
+  "file": "V03_c5.mp3",
+  "text": "And they're not just pretty. Inside there are divided compartments, so you're never digging for your keys. And the leather is soft to the touch.",
+  "voice_type": "preset",
+  "voice_id": "fa64fba4-ad02-405e-99d0-1f085d87c706"
+ },
+ {
+  "model": "seed_audio",
+  "params": {
+   "format": "mp3",
+   "sample_rate": 44100,
+   "speech_rate": 15
+  },
+  "file": "V03_c6.mp3",
+  "text": "So if you've wanted one for a while, or you want to give one this Christmas, this is the time.",
+  "voice_type": "preset",
+  "voice_id": "fa64fba4-ad02-405e-99d0-1f085d87c706"
+ },
+ {
+  "model": "seed_audio",
+  "params": {
+   "format": "mp3",
+   "sample_rate": 44100,
+   "speech_rate": 15
+  },
+  "file": "V03_c7.mp3",
+  "text": "They're fifty percent off now, with a matching wallet free. When the workshop closes, it closes. Tap the link below.",
+  "voice_type": "preset",
+  "voice_id": "fa64fba4-ad02-405e-99d0-1f085d87c706"
+ },
+ {
+  "model": "seed_audio",
+  "params": {
+   "format": "mp3",
+   "sample_rate": 44100,
+   "speech_rate": 15
+  },
+  "file": "V04_hook.mp3",
+  "text": "The first hobo bag I ever made was for my own daughter.",
+  "voice_type": "preset",
+  "voice_id": "fa64fba4-ad02-405e-99d0-1f085d87c706"
+ },
+ {
+  "model": "seed_audio",
+  "params": {
+   "format": "mp3",
+   "sample_rate": 44100,
+   "speech_rate": 15
+  },
+  "file": "V04_c1.mp3",
+  "text": "My little girl grew up in my workshop. At night, she fell asleep to the sound of my stitching.",
+  "voice_type": "preset",
+  "voice_id": "fa64fba4-ad02-405e-99d0-1f085d87c706"
+ },
+ {
+  "model": "seed_audio",
+  "params": {
+   "format": "mp3",
+   "sample_rate": 44100,
+   "speech_rate": 15
+  },
+  "file": "V04_c2.mp3",
+  "text": "She used to ask me why I didn't just buy a machine. Because a machine doesn't care how a bag feels on your shoulder, I'd tell her. I do.",
+  "voice_type": "preset",
+  "voice_id": "fa64fba4-ad02-405e-99d0-1f085d87c706"
+ },
+ {
+  "model": "seed_audio",
+  "params": {
+   "format": "mp3",
+   "sample_rate": 44100,
+   "speech_rate": 15
+  },
+  "file": "V04_c3.mp3",
+  "text": "When she was grown, I made her a hobo bag of her own. I gave it two straps, so she could wear it on her shoulder or crossbody.",
+  "voice_type": "preset",
+  "voice_id": "fa64fba4-ad02-405e-99d0-1f085d87c706"
+ },
+ {
+  "model": "seed_audio",
+  "params": {
+   "format": "mp3",
+   "sample_rate": 44100,
+   "speech_rate": 15
+  },
+  "file": "V04_c4.mp3",
+  "text": "I made it the way I'd want my own. A hidden pocket on the back, flat against her, for her cards and cash.",
+  "voice_type": "preset",
+  "voice_id": "fa64fba4-ad02-405e-99d0-1f085d87c706"
+ },
+ {
+  "model": "seed_audio",
+  "params": {
+   "format": "mp3",
+   "sample_rate": 44100,
+   "speech_rate": 15
+  },
+  "file": "V04_c5.mp3",
+  "text": "Years later, she still carries that same bag, every day, to work and back.",
+  "voice_type": "preset",
+  "voice_id": "fa64fba4-ad02-405e-99d0-1f085d87c706"
+ },
+ {
+  "model": "seed_audio",
+  "params": {
+   "format": "mp3",
+   "sample_rate": 44100,
+   "speech_rate": 15
+  },
+  "file": "V04_c6.mp3",
+  "text": "But my hands can't keep up anymore. After three decades, my workshop is coming to an end, and these are the last bags I'll make.",
+  "voice_type": "preset",
+  "voice_id": "fa64fba4-ad02-405e-99d0-1f085d87c706"
+ },
+ {
+  "model": "seed_audio",
+  "params": {
+   "format": "mp3",
+   "sample_rate": 44100,
+   "speech_rate": 15
+  },
+  "file": "V04_c7.mp3",
+  "text": "If you want a bag you'll still be carrying years from now, or one to give a daughter this Christmas, this is it.",
+  "voice_type": "preset",
+  "voice_id": "fa64fba4-ad02-405e-99d0-1f085d87c706"
+ },
+ {
+  "model": "seed_audio",
+  "params": {
+   "format": "mp3",
+   "sample_rate": 44100,
+   "speech_rate": 15
+  },
+  "file": "V04_c8.mp3",
+  "text": "Every last one is fifty percent off now, with a matching wallet free. Tap the link below.",
+  "voice_type": "preset",
+  "voice_id": "fa64fba4-ad02-405e-99d0-1f085d87c706"
+ },
+ {
+  "model": "seed_audio",
+  "params": {
+   "format": "mp3",
+   "sample_rate": 44100,
+   "speech_rate": 15
+  },
+  "file": "V05_hook.mp3",
+  "text": "Ever skipped a bag because it looked a bit too flashy for you?",
+  "voice_type": "element",
+  "voice_id": "241459b6-b4e8-4a2a-9868-da8bcdcd0558"
+ },
+ {
+  "model": "seed_audio",
+  "params": {
+   "format": "mp3",
+   "sample_rate": 44100,
+   "speech_rate": 15
+  },
+  "file": "V05_c1.mp3",
+  "text": "You see this bag in your feed and you think, too much. Too dressy. Not really you. So you almost scroll right past it.",
+  "voice_type": "element",
+  "voice_id": "241459b6-b4e8-4a2a-9868-da8bcdcd0558"
+ },
+ {
+  "model": "seed_audio",
+  "params": {
+   "format": "mp3",
+   "sample_rate": 44100,
+   "speech_rate": 15
+  },
+  "file": "V05_c2.mp3",
+  "text": "Up close, it's thick and sturdy, and it holds its shape. It doesn't sag on the chair like most bags do.",
+  "voice_type": "element",
+  "voice_id": "241459b6-b4e8-4a2a-9868-da8bcdcd0558"
+ },
+ {
+  "model": "seed_audio",
+  "params": {
+   "format": "mp3",
+   "sample_rate": 44100,
+   "speech_rate": 15
+  },
+  "file": "V05_c3.mp3",
+  "text": "Inside, it's split into sections. Your phone gets its own spot, away from your keys, so the screen doesn't get scratched.",
+  "voice_type": "element",
+  "voice_id": "241459b6-b4e8-4a2a-9868-da8bcdcd0558"
+ },
+ {
+  "model": "seed_audio",
+  "params": {
+   "format": "mp3",
+   "sample_rate": 44100,
+   "speech_rate": 15
+  },
+  "file": "V05_c4.mp3",
+  "text": "A big wallet fits, with room to spare. So do the little things that usually end up lost at the bottom. You open it and you see everything at once.",
+  "voice_type": "element",
+  "voice_id": "241459b6-b4e8-4a2a-9868-da8bcdcd0558"
+ },
+ {
+  "model": "seed_audio",
+  "params": {
+   "format": "mp3",
+   "sample_rate": 44100,
+   "speech_rate": 15
+  },
+  "file": "V05_c5.mp3",
+  "text": "And on your shoulder, it isn't flashy at all. It just looks well made, and it works with jeans or with a dress.",
+  "voice_type": "element",
+  "voice_id": "241459b6-b4e8-4a2a-9868-da8bcdcd0558"
+ },
+ {
+  "model": "seed_audio",
+  "params": {
+   "format": "mp3",
+   "sample_rate": 44100,
+   "speech_rate": 15
+  },
+  "file": "V05_c6.mp3",
+  "text": "So if you've been putting off a good bag for yourself, stop waiting. It's quiet enough for every day, and nice enough for Christmas dinner.",
+  "voice_type": "element",
+  "voice_id": "241459b6-b4e8-4a2a-9868-da8bcdcd0558"
+ },
+ {
+  "model": "seed_audio",
+  "params": {
+   "format": "mp3",
+   "sample_rate": 44100,
+   "speech_rate": 15
+  },
+  "file": "V05_c7.mp3",
+  "text": "It's fifty percent off right now, and it comes with a matching wallet. Tap the link below.",
+  "voice_type": "element",
+  "voice_id": "241459b6-b4e8-4a2a-9868-da8bcdcd0558"
+ },
+ {
+  "model": "seed_audio",
+  "params": {
+   "format": "mp3",
+   "sample_rate": 44100,
+   "speech_rate": 15
+  },
+  "file": "V06_hook.mp3",
+  "text": "Your grandma stops at the front door to make sure her keys are there.",
+  "voice_type": "element",
+  "voice_id": "241459b6-b4e8-4a2a-9868-da8bcdcd0558"
+ },
+ {
+  "model": "seed_audio",
+  "params": {
+   "format": "mp3",
+   "sample_rate": 44100,
+   "speech_rate": 15
+  },
+  "file": "V06_c1.mp3",
+  "text": "Your grandma has a habit. Before she leaves the house, she stops at the door and goes through her purse for her keys. Every time.",
+  "voice_type": "element",
+  "voice_id": "241459b6-b4e8-4a2a-9868-da8bcdcd0558"
+ },
+ {
+  "model": "seed_audio",
+  "params": {
+   "format": "mp3",
+   "sample_rate": 44100,
+   "speech_rate": 15
+  },
+  "file": "V06_c2.mp3",
+  "text": "She likes to know where everything is. Her keys, her wallet, the cash she keeps just in case. Her old purse is one big open space, so it all ends up at the bottom.",
+  "voice_type": "element",
+  "voice_id": "241459b6-b4e8-4a2a-9868-da8bcdcd0558"
+ },
+ {
+  "model": "seed_audio",
+  "params": {
+   "format": "mp3",
+   "sample_rate": 44100,
+   "speech_rate": 15
+  },
+  "file": "V06_c3.mp3",
+  "text": "So give her a bag where everything has its own place. Her keys go in the gold zip on the side. One pull, and they're in her hand.",
+  "voice_type": "element",
+  "voice_id": "241459b6-b4e8-4a2a-9868-da8bcdcd0558"
+ },
+ {
+  "model": "seed_audio",
+  "params": {
+   "format": "mp3",
+   "sample_rate": 44100,
+   "speech_rate": 15
+  },
+  "file": "V06_c4.mp3",
+  "text": "Her cash and ID go in the hidden pocket on the back. It sits flat against her, where she can feel it.",
+  "voice_type": "element",
+  "voice_id": "241459b6-b4e8-4a2a-9868-da8bcdcd0558"
+ },
+ {
+  "model": "seed_audio",
+  "params": {
+   "format": "mp3",
+   "sample_rate": 44100,
+   "speech_rate": 15
+  },
+  "file": "V06_c5.mp3",
+  "text": "And it looks good on her. Soft, in a warm color. She'll take it everywhere, to lunch, to the shops, to see you.",
+  "voice_type": "element",
+  "voice_id": "241459b6-b4e8-4a2a-9868-da8bcdcd0558"
+ },
+ {
+  "model": "seed_audio",
+  "params": {
+   "format": "mp3",
+   "sample_rate": 44100,
+   "speech_rate": 15
+  },
+  "file": "V06_c6.mp3",
+  "text": "So this Christmas, skip the scarf. Wrap the bag that keeps her keys in the same place, every time.",
+  "voice_type": "element",
+  "voice_id": "241459b6-b4e8-4a2a-9868-da8bcdcd0558"
+ },
+ {
+  "model": "seed_audio",
+  "params": {
+   "format": "mp3",
+   "sample_rate": 44100,
+   "speech_rate": 15
+  },
+  "file": "V06_c7.mp3",
+  "text": "It's fifty percent off right now, and a matching wallet comes with it. Tap the link below.",
+  "voice_type": "element",
+  "voice_id": "241459b6-b4e8-4a2a-9868-da8bcdcd0558"
+ },
+ {
+  "model": "seed_audio",
+  "params": {
+   "format": "mp3",
+   "sample_rate": 44100,
+   "speech_rate": 15
+  },
+  "file": "V07_hook.mp3",
+  "text": "Warning: you'll regret one thing about this bag.",
+  "voice_type": "element",
+  "voice_id": "241459b6-b4e8-4a2a-9868-da8bcdcd0558"
+ },
+ {
+  "model": "seed_audio",
+  "params": {
+   "format": "mp3",
+   "sample_rate": 44100,
+   "speech_rate": 15
+  },
+  "file": "V07_c1.mp3",
+  "text": "In a busy crowd, your hand stays on your bag the whole time. In the shops, in line at the cafe, on a packed sidewalk. You don't even notice you're doing it.",
+  "voice_type": "element",
+  "voice_id": "241459b6-b4e8-4a2a-9868-da8bcdcd0558"
+ },
+ {
+  "model": "seed_audio",
+  "params": {
+   "format": "mp3",
+   "sample_rate": 44100,
+   "speech_rate": 15
+  },
+  "file": "V07_c2.mp3",
+  "text": "With this bag, your cards go in a flat pocket that sits against your body, where you can feel it.",
+  "voice_type": "element",
+  "voice_id": "241459b6-b4e8-4a2a-9868-da8bcdcd0558"
+ },
+ {
+  "model": "seed_audio",
+  "params": {
+   "format": "mp3",
+   "sample_rate": 44100,
+   "speech_rate": 15
+  },
+  "file": "V07_c3.mp3",
+  "text": "And after a day or two, you hold on a little less. You just walk, and you look in the shop windows instead of at your bag.",
+  "voice_type": "element",
+  "voice_id": "241459b6-b4e8-4a2a-9868-da8bcdcd0558"
+ },
+ {
+  "model": "seed_audio",
+  "params": {
+   "format": "mp3",
+   "sample_rate": 44100,
+   "speech_rate": 15
+  },
+  "file": "V07_c4.mp3",
+  "text": "You'd think a bag like that would be small and tight. It isn't. Your phone, your keys, even a big wallet all fit, each in its own spot.",
+  "voice_type": "element",
+  "voice_id": "241459b6-b4e8-4a2a-9868-da8bcdcd0558"
+ },
+ {
+  "model": "seed_audio",
+  "params": {
+   "format": "mp3",
+   "sample_rate": 44100,
+   "speech_rate": 15
+  },
+  "file": "V07_c5.mp3",
+  "text": "And it doesn't look bulky. No clips, no chains. It just looks like a nice, soft hobo bag.",
+  "voice_type": "element",
+  "voice_id": "241459b6-b4e8-4a2a-9868-da8bcdcd0558"
+ },
+ {
+  "model": "seed_audio",
+  "params": {
+   "format": "mp3",
+   "sample_rate": 44100,
+   "speech_rate": 15
+  },
+  "file": "V07_c6.mp3",
+  "text": "So if you're out in the Christmas crowds a lot, this is the bag that lets you stop holding on and enjoy the day.",
+  "voice_type": "element",
+  "voice_id": "241459b6-b4e8-4a2a-9868-da8bcdcd0558"
+ },
+ {
+  "model": "seed_audio",
+  "params": {
+   "format": "mp3",
+   "sample_rate": 44100,
+   "speech_rate": 15
+  },
+  "file": "V07_c7.mp3",
+  "text": "The only thing you'll regret is waiting this long. It's fifty percent off now, with a matching wallet. Tap the link below.",
+  "voice_type": "element",
+  "voice_id": "241459b6-b4e8-4a2a-9868-da8bcdcd0558"
+ },
+ {
+  "model": "seed_audio",
+  "params": {
+   "format": "mp3",
+   "sample_rate": 44100,
+   "speech_rate": 15
+  },
+  "file": "P01H2_hook.mp3",
+  "text": "Before you buy another handbag, hear why my workshop is ending.",
+  "voice_type": "preset",
+  "voice_id": "fa64fba4-ad02-405e-99d0-1f085d87c706"
+ },
+ {
+  "model": "seed_audio",
+  "params": {
+   "format": "mp3",
+   "sample_rate": 44100,
+   "speech_rate": 15
+  },
+  "file": "P01H3_hook.mp3",
+  "text": "Most bags fall apart in months. These were made to be carried.",
+  "voice_type": "preset",
+  "voice_id": "fa64fba4-ad02-405e-99d0-1f085d87c706"
+ },
+ {
+  "model": "seed_audio",
+  "params": {
+   "format": "mp3",
+   "sample_rate": 44100,
+   "speech_rate": 15
+  },
+  "file": "P01H4_hook.mp3",
+  "text": "If you've wanted a hobo bag stitched by hand, these are the last ones.",
+  "voice_type": "preset",
+  "voice_id": "fa64fba4-ad02-405e-99d0-1f085d87c706"
+ },
+ {
+  "model": "seed_audio",
+  "params": {
+   "format": "mp3",
+   "sample_rate": 44100,
+   "speech_rate": 15
+  },
+  "file": "P02H2_hook.mp3",
+  "text": "Ever had a bag's seams come loose within a month?",
+  "voice_type": "preset",
+  "voice_id": "fa64fba4-ad02-405e-99d0-1f085d87c706"
+ },
+ {
+  "model": "seed_audio",
+  "params": {
+   "format": "mp3",
+   "sample_rate": 44100,
+   "speech_rate": 15
+  },
+  "file": "P02H3_hook.mp3",
+  "text": "The real reason my bags hold up when they're packed full.",
+  "voice_type": "preset",
+  "voice_id": "fa64fba4-ad02-405e-99d0-1f085d87c706"
+ },
+ {
+  "model": "seed_audio",
+  "params": {
+   "format": "mp3",
+   "sample_rate": 44100,
+   "speech_rate": 15
+  },
+  "file": "P02H4_hook.mp3",
+  "text": "Most bags leave your cards right on top. These keep them flat against you.",
+  "voice_type": "preset",
+  "voice_id": "fa64fba4-ad02-405e-99d0-1f085d87c706"
+ },
+ {
+  "model": "seed_audio",
+  "params": {
+   "format": "mp3",
+   "sample_rate": 44100,
+   "speech_rate": 15
+  },
+  "file": "P03H2_hook.mp3",
+  "text": "Can a bag stitched by hand ever be easy to afford?",
+  "voice_type": "preset",
+  "voice_id": "fa64fba4-ad02-405e-99d0-1f085d87c706"
+ },
+ {
+  "model": "seed_audio",
+  "params": {
+   "format": "mp3",
+   "sample_rate": 44100,
+   "speech_rate": 15
+  },
+  "file": "P03H3_hook.mp3",
+  "text": "The real reason these hobo bags are going out now.",
+  "voice_type": "preset",
+  "voice_id": "fa64fba4-ad02-405e-99d0-1f085d87c706"
+ },
+ {
+  "model": "seed_audio",
+  "params": {
+   "format": "mp3",
+   "sample_rate": 44100,
+   "speech_rate": 15
+  },
+  "file": "P03H4_hook.mp3",
+  "text": "Six hours a bag, every seam by hand. Now I'm letting them go.",
+  "voice_type": "preset",
+  "voice_id": "fa64fba4-ad02-405e-99d0-1f085d87c706"
+ },
+ {
+  "model": "seed_audio",
+  "params": {
+   "format": "mp3",
+   "sample_rate": 44100,
+   "speech_rate": 15
+  },
+  "file": "P04H2_hook.mp3",
+  "text": "Years from now, will you still carry the handbag you have today?",
+  "voice_type": "preset",
+  "voice_id": "fa64fba4-ad02-405e-99d0-1f085d87c706"
+ },
+ {
+  "model": "seed_audio",
+  "params": {
+   "format": "mp3",
+   "sample_rate": 44100,
+   "speech_rate": 15
+  },
+  "file": "P04H3_hook.mp3",
+  "text": "Look at the hobo bag I made her. She still carries it.",
+  "voice_type": "preset",
+  "voice_id": "fa64fba4-ad02-405e-99d0-1f085d87c706"
+ },
+ {
+  "model": "seed_audio",
+  "params": {
+   "format": "mp3",
+   "sample_rate": 44100,
+   "speech_rate": 15
+  },
+  "file": "P04H4_hook.mp3",
+  "text": "Two straps, because I wanted her to wear it any way she liked.",
+  "voice_type": "preset",
+  "voice_id": "fa64fba4-ad02-405e-99d0-1f085d87c706"
+ },
+ {
+  "model": "seed_audio",
+  "params": {
+   "format": "mp3",
+   "sample_rate": 44100,
+   "speech_rate": 15
+  },
+  "file": "P05H2_hook.mp3",
+  "text": "If you skip bags that look too dressy, look at this one.",
+  "voice_type": "element",
+  "voice_id": "241459b6-b4e8-4a2a-9868-da8bcdcd0558"
+ },
+ {
+  "model": "seed_audio",
+  "params": {
+   "format": "mp3",
+   "sample_rate": 44100,
+   "speech_rate": 15
+  },
+  "file": "P05H3_hook.mp3",
+  "text": "Most bags sag on a chair. This one holds its shape.",
+  "voice_type": "element",
+  "voice_id": "241459b6-b4e8-4a2a-9868-da8bcdcd0558"
+ },
+ {
+  "model": "seed_audio",
+  "params": {
+   "format": "mp3",
+   "sample_rate": 44100,
+   "speech_rate": 15
+  },
+  "file": "P05H4_hook.mp3",
+  "text": "Look closer: this bag is not as flashy as you think.",
+  "voice_type": "element",
+  "voice_id": "241459b6-b4e8-4a2a-9868-da8bcdcd0558"
+ },
+ {
+  "model": "seed_audio",
+  "params": {
+   "format": "mp3",
+   "sample_rate": 44100,
+   "speech_rate": 15
+  },
+  "file": "P06H2_hook.mp3",
+  "text": "What would stop your grandma from worrying about her keys?",
+  "voice_type": "element",
+  "voice_id": "241459b6-b4e8-4a2a-9868-da8bcdcd0558"
+ },
+ {
+  "model": "seed_audio",
+  "params": {
+   "format": "mp3",
+   "sample_rate": 44100,
+   "speech_rate": 15
+  },
+  "file": "P06H3_hook.mp3",
+  "text": "Give your grandma a bag where her keys and cards each have a spot.",
+  "voice_type": "element",
+  "voice_id": "241459b6-b4e8-4a2a-9868-da8bcdcd0558"
+ },
+ {
+  "model": "seed_audio",
+  "params": {
+   "format": "mp3",
+   "sample_rate": 44100,
+   "speech_rate": 15
+  },
+  "file": "P06H4_hook.mp3",
+  "text": "Before you buy your grandma another scarf, look at this bag.",
+  "voice_type": "element",
+  "voice_id": "241459b6-b4e8-4a2a-9868-da8bcdcd0558"
+ },
+ {
+  "model": "seed_audio",
+  "params": {
+   "format": "mp3",
+   "sample_rate": 44100,
+   "speech_rate": 15
+  },
+  "file": "P07H2_hook.mp3",
+  "text": "Do you hold your bag tight every time a crowd gets close?",
+  "voice_type": "element",
+  "voice_id": "241459b6-b4e8-4a2a-9868-da8bcdcd0558"
+ },
+ {
+  "model": "seed_audio",
+  "params": {
+   "format": "mp3",
+   "sample_rate": 44100,
+   "speech_rate": 15
+  },
+  "file": "P07H3_hook.mp3",
+  "text": "Most bags with hidden pockets look bulky. This one just looks nice.",
+  "voice_type": "element",
+  "voice_id": "241459b6-b4e8-4a2a-9868-da8bcdcd0558"
+ },
+ {
+  "model": "seed_audio",
+  "params": {
+   "format": "mp3",
+   "sample_rate": 44100,
+   "speech_rate": 15
+  },
+  "file": "P07H4_hook.mp3",
+  "text": "Crowded street, and your hand never leaves your bag's strap.",
+  "voice_type": "element",
+  "voice_id": "241459b6-b4e8-4a2a-9868-da8bcdcd0558"
+ }
+]

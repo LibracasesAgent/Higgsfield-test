@@ -1,0 +1,3674 @@
+{
+ "prefix": "LC_261208_HoboBag_Christmas_B067",
+ "rev": 1,
+ "batch_id": {
+  "id": "B067",
+  "n": 67,
+  "rev": 1
+ },
+ "created": "2026-12-08",
+ "request": "Weekly batch Hobo Bag: 7 video projects + 3 image projects, Christmas, remade on the story system",
+ "product": "Hobo Bag",
+ "product_key": "hobo bag",
+ "product_source": "built-in",
+ "theme": "christmas",
+ "theme_name": "Christmas",
+ "offer": "50% off + free matching pouch wallet",
+ "statics": [
+  "LC_261208_HoboBag_Christmas_B067_S01_workbenchsti",
+  "LC_261208_HoboBag_Christmas_B067_S02_editorial",
+  "LC_261208_HoboBag_Christmas_B067_S03_studio",
+  "LC_261208_HoboBag_Christmas_B067_S04_makershelf",
+  "LC_261208_HoboBag_Christmas_B067_S05_ribbonhang",
+  "LC_261208_HoboBag_Christmas_B067_S06_posterbigword",
+  "LC_261208_HoboBag_Christmas_B067_S07_gifttag",
+  "LC_261208_HoboBag_Christmas_B067_S08_posterletter",
+  "LC_261208_HoboBag_Christmas_B067_S09_doorhook",
+  "LC_261208_HoboBag_Christmas_B067_S10_flatlay",
+  "LC_261208_HoboBag_Christmas_B067_S11_archniche",
+  "LC_261208_HoboBag_Christmas_B067_S12_postercallout"
+ ],
+ "videos": [
+  {
+   "name": "LC_261208_HoboBag_Christmas_B067_P01_H1_lastbags",
+   "id": "P01H1",
+   "format": "ugc",
+   "engine": "storyboard",
+   "hook": "H1",
+   "ugc": {
+    "script": "U01",
+    "angle": "lastbags",
+    "words": 202,
+    "structure": "maker_goodbye",
+    "hook": {
+     "type": "promise",
+     "label": "THE LAST BAGS",
+     "feature": null
+    },
+    "alt_hooks": [
+     {
+      "text": "Before you buy another handbag, hear why my workshop is ending.",
+      "type": "warning",
+      "label": "MEET SUSAN",
+      "feature": null,
+      "show": [
+       "walking",
+       "street"
+      ]
+     },
+     {
+      "text": "Most bags fall apart in months. These were made to be carried.",
+      "type": "problem",
+      "label": "BUILT TO USE",
+      "feature": null,
+      "show": [
+       "zip_hand",
+       "zip"
+      ]
+     },
+     {
+      "text": "If you've wanted a hobo bag stitched by hand, these are the last ones.",
+      "type": "promise",
+      "label": "THE LAST ONES",
+      "feature": null,
+      "show": [
+       "worn",
+       "home"
+      ]
+     }
+    ],
+    "numbers": [],
+    "alt_shots": {
+     "Before you buy another handbag, hear why my workshop is ending.": [
+      [
+       "broll/BR12.mp4",
+       0,
+       1.0,
+       {
+        "shows_line": "Before you buy another handbag,"
+       }
+      ],
+      [
+       "broll/BR01.mp4",
+       0,
+       1.0,
+       {
+        "shows_line": "hear why my workshop is ending."
+       }
+      ]
+     ],
+     "Most bags fall apart in months. These were made to be carried.": [
+      [
+       "11rZbUhOxUhSjXCmd_42eF4-AjdS2Rs4Z",
+       2.0,
+       1.0,
+       {
+        "shows_line": "Most bags fall apart in months."
+       }
+      ],
+      [
+       "1n7DqtmIasEkSdk0PXJqhYF9MJSL7RTiI",
+       0.2,
+       1.0,
+       {
+        "shows_line": "These were made to be carried."
+       }
+      ]
+     ],
+     "If you've wanted a hobo bag stitched by hand, these are the last ones.": [
+      [
+       "1GQ2ZD0p_Gjpu6vmjXYAxMCOEJqfX1IL-",
+       14.8,
+       1.0,
+       {
+        "shows_line": "If you've wanted a hobo bag stitched by hand,"
+       }
+      ],
+      [
+       "broll/BR02.mp4",
+       0,
+       1.0,
+       {
+        "shows_line": "these are the last ones."
+       }
+      ]
+     ]
+    }
+   },
+   "est_seconds": 62.2,
+   "project": "P01",
+   "hook_text": "Three decades of making bags, and these are the last ones.",
+   "hook_label": "THE LAST BAGS",
+   "hook_type": "promise",
+   "opening_shot": [
+    "broll/BR01.mp4",
+    0
+   ]
+  },
+  {
+   "name": "LC_261208_HoboBag_Christmas_B067_P01_H2_lastbags",
+   "id": "P01H2",
+   "format": "ugc",
+   "engine": "storyboard",
+   "hook": "H2",
+   "ugc": {
+    "script": "U01",
+    "angle": "lastbags",
+    "words": 202,
+    "structure": "maker_goodbye",
+    "hook": {
+     "type": "promise",
+     "label": "THE LAST BAGS",
+     "feature": null
+    },
+    "alt_hooks": [
+     {
+      "text": "Before you buy another handbag, hear why my workshop is ending.",
+      "type": "warning",
+      "label": "MEET SUSAN",
+      "feature": null,
+      "show": [
+       "walking",
+       "street"
+      ]
+     },
+     {
+      "text": "Most bags fall apart in months. These were made to be carried.",
+      "type": "problem",
+      "label": "BUILT TO USE",
+      "feature": null,
+      "show": [
+       "zip_hand",
+       "zip"
+      ]
+     },
+     {
+      "text": "If you've wanted a hobo bag stitched by hand, these are the last ones.",
+      "type": "promise",
+      "label": "THE LAST ONES",
+      "feature": null,
+      "show": [
+       "worn",
+       "home"
+      ]
+     }
+    ],
+    "numbers": [],
+    "alt_shots": {
+     "Before you buy another handbag, hear why my workshop is ending.": [
+      [
+       "broll/BR12.mp4",
+       0,
+       1.0,
+       {
+        "shows_line": "Before you buy another handbag,"
+       }
+      ],
+      [
+       "broll/BR01.mp4",
+       0,
+       1.0,
+       {
+        "shows_line": "hear why my workshop is ending."
+       }
+      ]
+     ],
+     "Most bags fall apart in months. These were made to be carried.": [
+      [
+       "11rZbUhOxUhSjXCmd_42eF4-AjdS2Rs4Z",
+       2.0,
+       1.0,
+       {
+        "shows_line": "Most bags fall apart in months."
+       }
+      ],
+      [
+       "1n7DqtmIasEkSdk0PXJqhYF9MJSL7RTiI",
+       0.2,
+       1.0,
+       {
+        "shows_line": "These were made to be carried."
+       }
+      ]
+     ],
+     "If you've wanted a hobo bag stitched by hand, these are the last ones.": [
+      [
+       "1GQ2ZD0p_Gjpu6vmjXYAxMCOEJqfX1IL-",
+       14.8,
+       1.0,
+       {
+        "shows_line": "If you've wanted a hobo bag stitched by hand,"
+       }
+      ],
+      [
+       "broll/BR02.mp4",
+       0,
+       1.0,
+       {
+        "shows_line": "these are the last ones."
+       }
+      ]
+     ]
+    }
+   },
+   "est_seconds": 62.2,
+   "project": "P01",
+   "hook_text": "Before you buy another handbag, hear why my workshop is ending.",
+   "hook_label": "MEET SUSAN",
+   "hook_type": "warning",
+   "opening_shot": [
+    "broll/BR12.mp4",
+    0
+   ],
+   "hook_source": "script"
+  },
+  {
+   "name": "LC_261208_HoboBag_Christmas_B067_P01_H3_lastbags",
+   "id": "P01H3",
+   "format": "ugc",
+   "engine": "storyboard",
+   "hook": "H3",
+   "ugc": {
+    "script": "U01",
+    "angle": "lastbags",
+    "words": 202,
+    "structure": "maker_goodbye",
+    "hook": {
+     "type": "promise",
+     "label": "THE LAST BAGS",
+     "feature": null
+    },
+    "alt_hooks": [
+     {
+      "text": "Before you buy another handbag, hear why my workshop is ending.",
+      "type": "warning",
+      "label": "MEET SUSAN",
+      "feature": null,
+      "show": [
+       "walking",
+       "street"
+      ]
+     },
+     {
+      "text": "Most bags fall apart in months. These were made to be carried.",
+      "type": "problem",
+      "label": "BUILT TO USE",
+      "feature": null,
+      "show": [
+       "zip_hand",
+       "zip"
+      ]
+     },
+     {
+      "text": "If you've wanted a hobo bag stitched by hand, these are the last ones.",
+      "type": "promise",
+      "label": "THE LAST ONES",
+      "feature": null,
+      "show": [
+       "worn",
+       "home"
+      ]
+     }
+    ],
+    "numbers": [],
+    "alt_shots": {
+     "Before you buy another handbag, hear why my workshop is ending.": [
+      [
+       "broll/BR12.mp4",
+       0,
+       1.0,
+       {
+        "shows_line": "Before you buy another handbag,"
+       }
+      ],
+      [
+       "broll/BR01.mp4",
+       0,
+       1.0,
+       {
+        "shows_line": "hear why my workshop is ending."
+       }
+      ]
+     ],
+     "Most bags fall apart in months. These were made to be carried.": [
+      [
+       "11rZbUhOxUhSjXCmd_42eF4-AjdS2Rs4Z",
+       2.0,
+       1.0,
+       {
+        "shows_line": "Most bags fall apart in months."
+       }
+      ],
+      [
+       "1n7DqtmIasEkSdk0PXJqhYF9MJSL7RTiI",
+       0.2,
+       1.0,
+       {
+        "shows_line": "These were made to be carried."
+       }
+      ]
+     ],
+     "If you've wanted a hobo bag stitched by hand, these are the last ones.": [
+      [
+       "1GQ2ZD0p_Gjpu6vmjXYAxMCOEJqfX1IL-",
+       14.8,
+       1.0,
+       {
+        "shows_line": "If you've wanted a hobo bag stitched by hand,"
+       }
+      ],
+      [
+       "broll/BR02.mp4",
+       0,
+       1.0,
+       {
+        "shows_line": "these are the last ones."
+       }
+      ]
+     ]
+    }
+   },
+   "est_seconds": 62.6,
+   "project": "P01",
+   "hook_text": "Most bags fall apart in months. These were made to be carried.",
+   "hook_label": "BUILT TO USE",
+   "hook_type": "problem",
+   "opening_shot": [
+    "11rZbUhOxUhSjXCmd_42eF4-AjdS2Rs4Z",
+    2.0
+   ],
+   "hook_source": "script"
+  },
+  {
+   "name": "LC_261208_HoboBag_Christmas_B067_P01_H4_lastbags",
+   "id": "P01H4",
+   "format": "ugc",
+   "engine": "storyboard",
+   "hook": "H4",
+   "ugc": {
+    "script": "U01",
+    "angle": "lastbags",
+    "words": 202,
+    "structure": "maker_goodbye",
+    "hook": {
+     "type": "promise",
+     "label": "THE LAST BAGS",
+     "feature": null
+    },
+    "alt_hooks": [
+     {
+      "text": "Before you buy another handbag, hear why my workshop is ending.",
+      "type": "warning",
+      "label": "MEET SUSAN",
+      "feature": null,
+      "show": [
+       "walking",
+       "street"
+      ]
+     },
+     {
+      "text": "Most bags fall apart in months. These were made to be carried.",
+      "type": "problem",
+      "label": "BUILT TO USE",
+      "feature": null,
+      "show": [
+       "zip_hand",
+       "zip"
+      ]
+     },
+     {
+      "text": "If you've wanted a hobo bag stitched by hand, these are the last ones.",
+      "type": "promise",
+      "label": "THE LAST ONES",
+      "feature": null,
+      "show": [
+       "worn",
+       "home"
+      ]
+     }
+    ],
+    "numbers": [],
+    "alt_shots": {
+     "Before you buy another handbag, hear why my workshop is ending.": [
+      [
+       "broll/BR12.mp4",
+       0,
+       1.0,
+       {
+        "shows_line": "Before you buy another handbag,"
+       }
+      ],
+      [
+       "broll/BR01.mp4",
+       0,
+       1.0,
+       {
+        "shows_line": "hear why my workshop is ending."
+       }
+      ]
+     ],
+     "Most bags fall apart in months. These were made to be carried.": [
+      [
+       "11rZbUhOxUhSjXCmd_42eF4-AjdS2Rs4Z",
+       2.0,
+       1.0,
+       {
+        "shows_line": "Most bags fall apart in months."
+       }
+      ],
+      [
+       "1n7DqtmIasEkSdk0PXJqhYF9MJSL7RTiI",
+       0.2,
+       1.0,
+       {
+        "shows_line": "These were made to be carried."
+       }
+      ]
+     ],
+     "If you've wanted a hobo bag stitched by hand, these are the last ones.": [
+      [
+       "1GQ2ZD0p_Gjpu6vmjXYAxMCOEJqfX1IL-",
+       14.8,
+       1.0,
+       {
+        "shows_line": "If you've wanted a hobo bag stitched by hand,"
+       }
+      ],
+      [
+       "broll/BR02.mp4",
+       0,
+       1.0,
+       {
+        "shows_line": "these are the last ones."
+       }
+      ]
+     ]
+    }
+   },
+   "est_seconds": 63.3,
+   "project": "P01",
+   "hook_text": "If you've wanted a hobo bag stitched by hand, these are the last ones.",
+   "hook_label": "THE LAST ONES",
+   "hook_type": "promise",
+   "opening_shot": [
+    "1GQ2ZD0p_Gjpu6vmjXYAxMCOEJqfX1IL-",
+    14.8
+   ],
+   "hook_source": "script"
+  },
+  {
+   "name": "LC_261208_HoboBag_Christmas_B067_P02_H1_honestfirst",
+   "id": "P02H1",
+   "format": "ugc",
+   "engine": "storyboard",
+   "hook": "H1",
+   "ugc": {
+    "script": "U02",
+    "angle": "honestfirst",
+    "words": 172,
+    "structure": "honest_first",
+    "hook": {
+     "type": "warning",
+     "label": "BE HONEST",
+     "feature": null
+    },
+    "alt_hooks": [
+     {
+      "text": "Ever had a bag's seams come loose within a month?",
+      "type": "question",
+      "label": "LOOSE SEAMS?",
+      "feature": null,
+      "show": [
+       "zip",
+       "leather"
+      ]
+     },
+     {
+      "text": "The real reason my bags hold up when they're packed full.",
+      "type": "promise",
+      "label": "PACKED FULL",
+      "feature": null,
+      "show": [
+       "packing",
+       "inside"
+      ]
+     },
+     {
+      "text": "Most bags leave your cards right on top. These keep them flat against you.",
+      "type": "problem",
+      "label": "FLAT AGAINST YOU",
+      "feature": null,
+      "show": [
+       "pocket",
+       "walking"
+      ]
+     }
+    ],
+    "numbers": [],
+    "alt_shots": {
+     "Ever had a bag's seams come loose within a month?": [
+      [
+       "1AZt4Xmc2UCLCeOIUsDndJfEIpG1NKKUY",
+       0.3,
+       1.0,
+       {
+        "shows_line": "Ever had a bag's seams come loose within a month?"
+       }
+      ]
+     ],
+     "The real reason my bags hold up when they're packed full.": [
+      [
+       "1CcakagPN5oiWEneKORpvJblnPYnQvWHI",
+       9.0,
+       1.0,
+       {
+        "shows_line": "The real reason my bags hold up"
+       }
+      ],
+      [
+       "1C9xk64VLWK7Z2IDYf2RzvYUZZX5v-JL1",
+       1.6,
+       1.0,
+       {
+        "shows_line": "when they're packed full."
+       }
+      ]
+     ],
+     "Most bags leave your cards right on top. These keep them flat against you.": [
+      [
+       "1TIc3blFRxaHvZyWpOCe6nGyPxXb88wL2",
+       2.3,
+       1.0,
+       {
+        "shows_line": "Most bags leave your cards right on top."
+       }
+      ],
+      [
+       "18wOkQ9ToI66y133XanUgEZT0I4Q25Ea1",
+       5.4,
+       1.0,
+       {
+        "shows_line": "These keep them flat against you."
+       }
+      ]
+     ]
+    }
+   },
+   "est_seconds": 53.1,
+   "project": "P02",
+   "hook_text": "Before you buy one of my bags, let me be completely honest.",
+   "hook_label": "BE HONEST",
+   "hook_type": "warning",
+   "opening_shot": [
+    "1_usQ_ZJKJqd5EAu5KR1jM-pIjyQf1tWu",
+    0.3
+   ],
+   "thin_script": true
+  },
+  {
+   "name": "LC_261208_HoboBag_Christmas_B067_P02_H2_honestfirst",
+   "id": "P02H2",
+   "format": "ugc",
+   "engine": "storyboard",
+   "hook": "H2",
+   "ugc": {
+    "script": "U02",
+    "angle": "honestfirst",
+    "words": 172,
+    "structure": "honest_first",
+    "hook": {
+     "type": "warning",
+     "label": "BE HONEST",
+     "feature": null
+    },
+    "alt_hooks": [
+     {
+      "text": "Ever had a bag's seams come loose within a month?",
+      "type": "question",
+      "label": "LOOSE SEAMS?",
+      "feature": null,
+      "show": [
+       "zip",
+       "leather"
+      ]
+     },
+     {
+      "text": "The real reason my bags hold up when they're packed full.",
+      "type": "promise",
+      "label": "PACKED FULL",
+      "feature": null,
+      "show": [
+       "packing",
+       "inside"
+      ]
+     },
+     {
+      "text": "Most bags leave your cards right on top. These keep them flat against you.",
+      "type": "problem",
+      "label": "FLAT AGAINST YOU",
+      "feature": null,
+      "show": [
+       "pocket",
+       "walking"
+      ]
+     }
+    ],
+    "numbers": [],
+    "alt_shots": {
+     "Ever had a bag's seams come loose within a month?": [
+      [
+       "1AZt4Xmc2UCLCeOIUsDndJfEIpG1NKKUY",
+       0.3,
+       1.0,
+       {
+        "shows_line": "Ever had a bag's seams come loose within a month?"
+       }
+      ]
+     ],
+     "The real reason my bags hold up when they're packed full.": [
+      [
+       "1CcakagPN5oiWEneKORpvJblnPYnQvWHI",
+       9.0,
+       1.0,
+       {
+        "shows_line": "The real reason my bags hold up"
+       }
+      ],
+      [
+       "1C9xk64VLWK7Z2IDYf2RzvYUZZX5v-JL1",
+       1.6,
+       1.0,
+       {
+        "shows_line": "when they're packed full."
+       }
+      ]
+     ],
+     "Most bags leave your cards right on top. These keep them flat against you.": [
+      [
+       "1TIc3blFRxaHvZyWpOCe6nGyPxXb88wL2",
+       2.3,
+       1.0,
+       {
+        "shows_line": "Most bags leave your cards right on top."
+       }
+      ],
+      [
+       "18wOkQ9ToI66y133XanUgEZT0I4Q25Ea1",
+       5.4,
+       1.0,
+       {
+        "shows_line": "These keep them flat against you."
+       }
+      ]
+     ]
+    }
+   },
+   "est_seconds": 52.4,
+   "project": "P02",
+   "hook_text": "Ever had a bag's seams come loose within a month?",
+   "hook_label": "LOOSE SEAMS?",
+   "hook_type": "question",
+   "opening_shot": [
+    "1AZt4Xmc2UCLCeOIUsDndJfEIpG1NKKUY",
+    0.3
+   ],
+   "hook_source": "script",
+   "thin_script": true
+  },
+  {
+   "name": "LC_261208_HoboBag_Christmas_B067_P02_H3_honestfirst",
+   "id": "P02H3",
+   "format": "ugc",
+   "engine": "storyboard",
+   "hook": "H3",
+   "ugc": {
+    "script": "U02",
+    "angle": "honestfirst",
+    "words": 172,
+    "structure": "honest_first",
+    "hook": {
+     "type": "warning",
+     "label": "BE HONEST",
+     "feature": null
+    },
+    "alt_hooks": [
+     {
+      "text": "Ever had a bag's seams come loose within a month?",
+      "type": "question",
+      "label": "LOOSE SEAMS?",
+      "feature": null,
+      "show": [
+       "zip",
+       "leather"
+      ]
+     },
+     {
+      "text": "The real reason my bags hold up when they're packed full.",
+      "type": "promise",
+      "label": "PACKED FULL",
+      "feature": null,
+      "show": [
+       "packing",
+       "inside"
+      ]
+     },
+     {
+      "text": "Most bags leave your cards right on top. These keep them flat against you.",
+      "type": "problem",
+      "label": "FLAT AGAINST YOU",
+      "feature": null,
+      "show": [
+       "pocket",
+       "walking"
+      ]
+     }
+    ],
+    "numbers": [],
+    "alt_shots": {
+     "Ever had a bag's seams come loose within a month?": [
+      [
+       "1AZt4Xmc2UCLCeOIUsDndJfEIpG1NKKUY",
+       0.3,
+       1.0,
+       {
+        "shows_line": "Ever had a bag's seams come loose within a month?"
+       }
+      ]
+     ],
+     "The real reason my bags hold up when they're packed full.": [
+      [
+       "1CcakagPN5oiWEneKORpvJblnPYnQvWHI",
+       9.0,
+       1.0,
+       {
+        "shows_line": "The real reason my bags hold up"
+       }
+      ],
+      [
+       "1C9xk64VLWK7Z2IDYf2RzvYUZZX5v-JL1",
+       1.6,
+       1.0,
+       {
+        "shows_line": "when they're packed full."
+       }
+      ]
+     ],
+     "Most bags leave your cards right on top. These keep them flat against you.": [
+      [
+       "1TIc3blFRxaHvZyWpOCe6nGyPxXb88wL2",
+       2.3,
+       1.0,
+       {
+        "shows_line": "Most bags leave your cards right on top."
+       }
+      ],
+      [
+       "18wOkQ9ToI66y133XanUgEZT0I4Q25Ea1",
+       5.4,
+       1.0,
+       {
+        "shows_line": "These keep them flat against you."
+       }
+      ]
+     ]
+    }
+   },
+   "est_seconds": 52.7,
+   "project": "P02",
+   "hook_text": "The real reason my bags hold up when they're packed full.",
+   "hook_label": "PACKED FULL",
+   "hook_type": "promise",
+   "opening_shot": [
+    "1CcakagPN5oiWEneKORpvJblnPYnQvWHI",
+    9.0
+   ],
+   "hook_source": "script",
+   "thin_script": true
+  },
+  {
+   "name": "LC_261208_HoboBag_Christmas_B067_P02_H4_honestfirst",
+   "id": "P02H4",
+   "format": "ugc",
+   "engine": "storyboard",
+   "hook": "H4",
+   "ugc": {
+    "script": "U02",
+    "angle": "honestfirst",
+    "words": 172,
+    "structure": "honest_first",
+    "hook": {
+     "type": "warning",
+     "label": "BE HONEST",
+     "feature": null
+    },
+    "alt_hooks": [
+     {
+      "text": "Ever had a bag's seams come loose within a month?",
+      "type": "question",
+      "label": "LOOSE SEAMS?",
+      "feature": null,
+      "show": [
+       "zip",
+       "leather"
+      ]
+     },
+     {
+      "text": "The real reason my bags hold up when they're packed full.",
+      "type": "promise",
+      "label": "PACKED FULL",
+      "feature": null,
+      "show": [
+       "packing",
+       "inside"
+      ]
+     },
+     {
+      "text": "Most bags leave your cards right on top. These keep them flat against you.",
+      "type": "problem",
+      "label": "FLAT AGAINST YOU",
+      "feature": null,
+      "show": [
+       "pocket",
+       "walking"
+      ]
+     }
+    ],
+    "numbers": [],
+    "alt_shots": {
+     "Ever had a bag's seams come loose within a month?": [
+      [
+       "1AZt4Xmc2UCLCeOIUsDndJfEIpG1NKKUY",
+       0.3,
+       1.0,
+       {
+        "shows_line": "Ever had a bag's seams come loose within a month?"
+       }
+      ]
+     ],
+     "The real reason my bags hold up when they're packed full.": [
+      [
+       "1CcakagPN5oiWEneKORpvJblnPYnQvWHI",
+       9.0,
+       1.0,
+       {
+        "shows_line": "The real reason my bags hold up"
+       }
+      ],
+      [
+       "1C9xk64VLWK7Z2IDYf2RzvYUZZX5v-JL1",
+       1.6,
+       1.0,
+       {
+        "shows_line": "when they're packed full."
+       }
+      ]
+     ],
+     "Most bags leave your cards right on top. These keep them flat against you.": [
+      [
+       "1TIc3blFRxaHvZyWpOCe6nGyPxXb88wL2",
+       2.3,
+       1.0,
+       {
+        "shows_line": "Most bags leave your cards right on top."
+       }
+      ],
+      [
+       "18wOkQ9ToI66y133XanUgEZT0I4Q25Ea1",
+       5.4,
+       1.0,
+       {
+        "shows_line": "These keep them flat against you."
+       }
+      ]
+     ]
+    }
+   },
+   "est_seconds": 53.8,
+   "project": "P02",
+   "hook_text": "Most bags leave your cards right on top. These keep them flat against you.",
+   "hook_label": "FLAT AGAINST YOU",
+   "hook_type": "problem",
+   "opening_shot": [
+    "1TIc3blFRxaHvZyWpOCe6nGyPxXb88wL2",
+    2.3
+   ],
+   "hook_source": "script",
+   "thin_script": true
+  },
+  {
+   "name": "LC_261208_HoboBag_Christmas_B067_P03_H1_wroteme",
+   "id": "P03H1",
+   "format": "ugc",
+   "engine": "storyboard",
+   "hook": "H1",
+   "ugc": {
+    "script": "U03",
+    "angle": "wroteme",
+    "words": 174,
+    "structure": "honest_answer",
+    "hook": {
+     "type": "problem",
+     "label": "FINALLY YES",
+     "feature": null
+    },
+    "alt_hooks": [
+     {
+      "text": "Can a bag stitched by hand ever be easy to afford?",
+      "type": "question",
+      "label": "EASY TO AFFORD?",
+      "feature": null,
+      "show": [
+       "zip_hand",
+       "leather"
+      ]
+     },
+     {
+      "text": "The real reason these hobo bags are going out now.",
+      "type": "promise",
+      "label": "THE REAL REASON",
+      "feature": null,
+      "show": [
+       "walking",
+       "street"
+      ]
+     },
+     {
+      "text": "Six hours a bag, every seam by hand. Now I'm letting them go.",
+      "type": "promise",
+      "label": "SIX HOURS EACH",
+      "feature": null,
+      "show": [
+       "zip",
+       "leather"
+      ]
+     }
+    ],
+    "numbers": [],
+    "alt_shots": {
+     "Can a bag stitched by hand ever be easy to afford?": [
+      [
+       "1AZt4Xmc2UCLCeOIUsDndJfEIpG1NKKUY",
+       0.3,
+       1.0,
+       {
+        "shows_line": "Can a bag stitched by hand ever be easy to afford?"
+       }
+      ]
+     ],
+     "The real reason these hobo bags are going out now.": [
+      [
+       "broll/BR10.mp4",
+       0,
+       1.0,
+       {
+        "shows_line": "The real reason these hobo bags are going out now."
+       }
+      ]
+     ],
+     "Six hours a bag, every seam by hand. Now I'm letting them go.": [
+      [
+       "1GQ2ZD0p_Gjpu6vmjXYAxMCOEJqfX1IL-",
+       21.6,
+       1.0,
+       {
+        "shows_line": "Six hours a bag, every seam by hand."
+       }
+      ],
+      [
+       "1n7DqtmIasEkSdk0PXJqhYF9MJSL7RTiI",
+       0.2,
+       1.0,
+       {
+        "shows_line": "Now I'm letting them go."
+       }
+      ]
+     ]
+    }
+   },
+   "est_seconds": 53.8,
+   "project": "P03",
+   "hook_text": "After three decades, I finally said yes.",
+   "hook_label": "FINALLY YES",
+   "hook_type": "problem",
+   "opening_shot": [
+    "broll/BR22.mp4",
+    0
+   ],
+   "thin_script": true
+  },
+  {
+   "name": "LC_261208_HoboBag_Christmas_B067_P03_H2_wroteme",
+   "id": "P03H2",
+   "format": "ugc",
+   "engine": "storyboard",
+   "hook": "H2",
+   "ugc": {
+    "script": "U03",
+    "angle": "wroteme",
+    "words": 174,
+    "structure": "honest_answer",
+    "hook": {
+     "type": "problem",
+     "label": "FINALLY YES",
+     "feature": null
+    },
+    "alt_hooks": [
+     {
+      "text": "Can a bag stitched by hand ever be easy to afford?",
+      "type": "question",
+      "label": "EASY TO AFFORD?",
+      "feature": null,
+      "show": [
+       "zip_hand",
+       "leather"
+      ]
+     },
+     {
+      "text": "The real reason these hobo bags are going out now.",
+      "type": "promise",
+      "label": "THE REAL REASON",
+      "feature": null,
+      "show": [
+       "walking",
+       "street"
+      ]
+     },
+     {
+      "text": "Six hours a bag, every seam by hand. Now I'm letting them go.",
+      "type": "promise",
+      "label": "SIX HOURS EACH",
+      "feature": null,
+      "show": [
+       "zip",
+       "leather"
+      ]
+     }
+    ],
+    "numbers": [],
+    "alt_shots": {
+     "Can a bag stitched by hand ever be easy to afford?": [
+      [
+       "1AZt4Xmc2UCLCeOIUsDndJfEIpG1NKKUY",
+       0.3,
+       1.0,
+       {
+        "shows_line": "Can a bag stitched by hand ever be easy to afford?"
+       }
+      ]
+     ],
+     "The real reason these hobo bags are going out now.": [
+      [
+       "broll/BR10.mp4",
+       0,
+       1.0,
+       {
+        "shows_line": "The real reason these hobo bags are going out now."
+       }
+      ]
+     ],
+     "Six hours a bag, every seam by hand. Now I'm letting them go.": [
+      [
+       "1GQ2ZD0p_Gjpu6vmjXYAxMCOEJqfX1IL-",
+       21.6,
+       1.0,
+       {
+        "shows_line": "Six hours a bag, every seam by hand."
+       }
+      ],
+      [
+       "1n7DqtmIasEkSdk0PXJqhYF9MJSL7RTiI",
+       0.2,
+       1.0,
+       {
+        "shows_line": "Now I'm letting them go."
+       }
+      ]
+     ]
+    }
+   },
+   "est_seconds": 55.3,
+   "project": "P03",
+   "hook_text": "Can a bag stitched by hand ever be easy to afford?",
+   "hook_label": "EASY TO AFFORD?",
+   "hook_type": "question",
+   "opening_shot": [
+    "1AZt4Xmc2UCLCeOIUsDndJfEIpG1NKKUY",
+    0.3
+   ],
+   "hook_source": "script"
+  },
+  {
+   "name": "LC_261208_HoboBag_Christmas_B067_P03_H3_wroteme",
+   "id": "P03H3",
+   "format": "ugc",
+   "engine": "storyboard",
+   "hook": "H3",
+   "ugc": {
+    "script": "U03",
+    "angle": "wroteme",
+    "words": 174,
+    "structure": "honest_answer",
+    "hook": {
+     "type": "problem",
+     "label": "FINALLY YES",
+     "feature": null
+    },
+    "alt_hooks": [
+     {
+      "text": "Can a bag stitched by hand ever be easy to afford?",
+      "type": "question",
+      "label": "EASY TO AFFORD?",
+      "feature": null,
+      "show": [
+       "zip_hand",
+       "leather"
+      ]
+     },
+     {
+      "text": "The real reason these hobo bags are going out now.",
+      "type": "promise",
+      "label": "THE REAL REASON",
+      "feature": null,
+      "show": [
+       "walking",
+       "street"
+      ]
+     },
+     {
+      "text": "Six hours a bag, every seam by hand. Now I'm letting them go.",
+      "type": "promise",
+      "label": "SIX HOURS EACH",
+      "feature": null,
+      "show": [
+       "zip",
+       "leather"
+      ]
+     }
+    ],
+    "numbers": [],
+    "alt_shots": {
+     "Can a bag stitched by hand ever be easy to afford?": [
+      [
+       "1AZt4Xmc2UCLCeOIUsDndJfEIpG1NKKUY",
+       0.3,
+       1.0,
+       {
+        "shows_line": "Can a bag stitched by hand ever be easy to afford?"
+       }
+      ]
+     ],
+     "The real reason these hobo bags are going out now.": [
+      [
+       "broll/BR10.mp4",
+       0,
+       1.0,
+       {
+        "shows_line": "The real reason these hobo bags are going out now."
+       }
+      ]
+     ],
+     "Six hours a bag, every seam by hand. Now I'm letting them go.": [
+      [
+       "1GQ2ZD0p_Gjpu6vmjXYAxMCOEJqfX1IL-",
+       21.6,
+       1.0,
+       {
+        "shows_line": "Six hours a bag, every seam by hand."
+       }
+      ],
+      [
+       "1n7DqtmIasEkSdk0PXJqhYF9MJSL7RTiI",
+       0.2,
+       1.0,
+       {
+        "shows_line": "Now I'm letting them go."
+       }
+      ]
+     ]
+    }
+   },
+   "est_seconds": 54.9,
+   "project": "P03",
+   "hook_text": "The real reason these hobo bags are going out now.",
+   "hook_label": "THE REAL REASON",
+   "hook_type": "promise",
+   "opening_shot": [
+    "broll/BR10.mp4",
+    0
+   ],
+   "hook_source": "script",
+   "thin_script": true
+  },
+  {
+   "name": "LC_261208_HoboBag_Christmas_B067_P03_H4_wroteme",
+   "id": "P03H4",
+   "format": "ugc",
+   "engine": "storyboard",
+   "hook": "H4",
+   "ugc": {
+    "script": "U03",
+    "angle": "wroteme",
+    "words": 174,
+    "structure": "honest_answer",
+    "hook": {
+     "type": "problem",
+     "label": "FINALLY YES",
+     "feature": null
+    },
+    "alt_hooks": [
+     {
+      "text": "Can a bag stitched by hand ever be easy to afford?",
+      "type": "question",
+      "label": "EASY TO AFFORD?",
+      "feature": null,
+      "show": [
+       "zip_hand",
+       "leather"
+      ]
+     },
+     {
+      "text": "The real reason these hobo bags are going out now.",
+      "type": "promise",
+      "label": "THE REAL REASON",
+      "feature": null,
+      "show": [
+       "walking",
+       "street"
+      ]
+     },
+     {
+      "text": "Six hours a bag, every seam by hand. Now I'm letting them go.",
+      "type": "promise",
+      "label": "SIX HOURS EACH",
+      "feature": null,
+      "show": [
+       "zip",
+       "leather"
+      ]
+     }
+    ],
+    "numbers": [],
+    "alt_shots": {
+     "Can a bag stitched by hand ever be easy to afford?": [
+      [
+       "1AZt4Xmc2UCLCeOIUsDndJfEIpG1NKKUY",
+       0.3,
+       1.0,
+       {
+        "shows_line": "Can a bag stitched by hand ever be easy to afford?"
+       }
+      ]
+     ],
+     "The real reason these hobo bags are going out now.": [
+      [
+       "broll/BR10.mp4",
+       0,
+       1.0,
+       {
+        "shows_line": "The real reason these hobo bags are going out now."
+       }
+      ]
+     ],
+     "Six hours a bag, every seam by hand. Now I'm letting them go.": [
+      [
+       "1GQ2ZD0p_Gjpu6vmjXYAxMCOEJqfX1IL-",
+       21.6,
+       1.0,
+       {
+        "shows_line": "Six hours a bag, every seam by hand."
+       }
+      ],
+      [
+       "1n7DqtmIasEkSdk0PXJqhYF9MJSL7RTiI",
+       0.2,
+       1.0,
+       {
+        "shows_line": "Now I'm letting them go."
+       }
+      ]
+     ]
+    }
+   },
+   "est_seconds": 56.0,
+   "project": "P03",
+   "hook_text": "Six hours a bag, every seam by hand. Now I'm letting them go.",
+   "hook_label": "SIX HOURS EACH",
+   "hook_type": "promise",
+   "opening_shot": [
+    "1GQ2ZD0p_Gjpu6vmjXYAxMCOEJqfX1IL-",
+    21.6
+   ],
+   "hook_source": "script"
+  },
+  {
+   "name": "LC_261208_HoboBag_Christmas_B067_P04_H1_firstbag",
+   "id": "P04H1",
+   "format": "ugc",
+   "engine": "storyboard",
+   "hook": "H1",
+   "ugc": {
+    "script": "U04",
+    "angle": "firstbag",
+    "words": 189,
+    "structure": "workshop_memory",
+    "hook": {
+     "type": "promise",
+     "label": "HER FIRST BAG",
+     "feature": null
+    },
+    "alt_hooks": [
+     {
+      "text": "Years from now, will you still carry the handbag you have today?",
+      "type": "question",
+      "label": "YEARS LATER",
+      "feature": null,
+      "show": [
+       "worn",
+       "walking"
+      ]
+     },
+     {
+      "text": "Look at the hobo bag I made her. She still carries it.",
+      "type": "superlative",
+      "label": "STILL CARRIED",
+      "feature": null,
+      "show": [
+       "walking",
+       "street"
+      ]
+     },
+     {
+      "text": "Two straps, because I wanted her to wear it any way she liked.",
+      "type": "promise",
+      "label": "TWO STRAPS",
+      "feature": null,
+      "show": [
+       "strap",
+       "worn"
+      ]
+     }
+    ],
+    "numbers": [],
+    "alt_shots": {
+     "Years from now, will you still carry the handbag you have today?": [
+      [
+       "1rW8joq7MZKj_AKkX4IJJzjfgqlnMg8ph",
+       8.7,
+       1.0,
+       {
+        "shows_line": "Years from now, will you still carry the handbag you have today?"
+       }
+      ]
+     ],
+     "Look at the hobo bag I made her. She still carries it.": [
+      [
+       "117P6aO1ank_vR6tSzwyFXsBI_ZpDAHtq",
+       7.0,
+       1.0,
+       {
+        "shows_line": "Look at the hobo bag I made her."
+       }
+      ],
+      [
+       "1JHZhA2ED91gbFlyzXLo7xEHKvjFPGphi",
+       0.3,
+       1.0,
+       {
+        "shows_line": "She still carries it."
+       }
+      ]
+     ],
+     "Two straps, because I wanted her to wear it any way she liked.": [
+      [
+       "1QbWqvZzyX_c_trds63Ldp8V5U3TGu70A",
+       0.3,
+       1.0,
+       {
+        "shows_line": "Two straps,"
+       }
+      ],
+      [
+       "1SFyH5GX8_D2KC-VwVyqsKBOUi39tLaHi",
+       4.2,
+       1.0,
+       {
+        "shows_line": "because I wanted her to wear it any way she liked."
+       }
+      ]
+     ]
+    }
+   },
+   "est_seconds": 58.5,
+   "project": "P04",
+   "hook_text": "The first hobo bag I ever made was for my own daughter.",
+   "hook_label": "HER FIRST BAG",
+   "hook_type": "promise",
+   "opening_shot": [
+    "1w_YUX_1q2U8qOkxfWZHWEn2P-xlJRwZe",
+    2.0
+   ]
+  },
+  {
+   "name": "LC_261208_HoboBag_Christmas_B067_P04_H2_firstbag",
+   "id": "P04H2",
+   "format": "ugc",
+   "engine": "storyboard",
+   "hook": "H2",
+   "ugc": {
+    "script": "U04",
+    "angle": "firstbag",
+    "words": 189,
+    "structure": "workshop_memory",
+    "hook": {
+     "type": "promise",
+     "label": "HER FIRST BAG",
+     "feature": null
+    },
+    "alt_hooks": [
+     {
+      "text": "Years from now, will you still carry the handbag you have today?",
+      "type": "question",
+      "label": "YEARS LATER",
+      "feature": null,
+      "show": [
+       "worn",
+       "walking"
+      ]
+     },
+     {
+      "text": "Look at the hobo bag I made her. She still carries it.",
+      "type": "superlative",
+      "label": "STILL CARRIED",
+      "feature": null,
+      "show": [
+       "walking",
+       "street"
+      ]
+     },
+     {
+      "text": "Two straps, because I wanted her to wear it any way she liked.",
+      "type": "promise",
+      "label": "TWO STRAPS",
+      "feature": null,
+      "show": [
+       "strap",
+       "worn"
+      ]
+     }
+    ],
+    "numbers": [],
+    "alt_shots": {
+     "Years from now, will you still carry the handbag you have today?": [
+      [
+       "1rW8joq7MZKj_AKkX4IJJzjfgqlnMg8ph",
+       8.7,
+       1.0,
+       {
+        "shows_line": "Years from now, will you still carry the handbag you have today?"
+       }
+      ]
+     ],
+     "Look at the hobo bag I made her. She still carries it.": [
+      [
+       "117P6aO1ank_vR6tSzwyFXsBI_ZpDAHtq",
+       7.0,
+       1.0,
+       {
+        "shows_line": "Look at the hobo bag I made her."
+       }
+      ],
+      [
+       "1JHZhA2ED91gbFlyzXLo7xEHKvjFPGphi",
+       0.3,
+       1.0,
+       {
+        "shows_line": "She still carries it."
+       }
+      ]
+     ],
+     "Two straps, because I wanted her to wear it any way she liked.": [
+      [
+       "1QbWqvZzyX_c_trds63Ldp8V5U3TGu70A",
+       0.3,
+       1.0,
+       {
+        "shows_line": "Two straps,"
+       }
+      ],
+      [
+       "1SFyH5GX8_D2KC-VwVyqsKBOUi39tLaHi",
+       4.2,
+       1.0,
+       {
+        "shows_line": "because I wanted her to wear it any way she liked."
+       }
+      ]
+     ]
+    }
+   },
+   "est_seconds": 58.5,
+   "project": "P04",
+   "hook_text": "Years from now, will you still carry the handbag you have today?",
+   "hook_label": "YEARS LATER",
+   "hook_type": "question",
+   "opening_shot": [
+    "1rW8joq7MZKj_AKkX4IJJzjfgqlnMg8ph",
+    8.7
+   ],
+   "hook_source": "script"
+  },
+  {
+   "name": "LC_261208_HoboBag_Christmas_B067_P04_H3_firstbag",
+   "id": "P04H3",
+   "format": "ugc",
+   "engine": "storyboard",
+   "hook": "H3",
+   "ugc": {
+    "script": "U04",
+    "angle": "firstbag",
+    "words": 189,
+    "structure": "workshop_memory",
+    "hook": {
+     "type": "promise",
+     "label": "HER FIRST BAG",
+     "feature": null
+    },
+    "alt_hooks": [
+     {
+      "text": "Years from now, will you still carry the handbag you have today?",
+      "type": "question",
+      "label": "YEARS LATER",
+      "feature": null,
+      "show": [
+       "worn",
+       "walking"
+      ]
+     },
+     {
+      "text": "Look at the hobo bag I made her. She still carries it.",
+      "type": "superlative",
+      "label": "STILL CARRIED",
+      "feature": null,
+      "show": [
+       "walking",
+       "street"
+      ]
+     },
+     {
+      "text": "Two straps, because I wanted her to wear it any way she liked.",
+      "type": "promise",
+      "label": "TWO STRAPS",
+      "feature": null,
+      "show": [
+       "strap",
+       "worn"
+      ]
+     }
+    ],
+    "numbers": [],
+    "alt_shots": {
+     "Years from now, will you still carry the handbag you have today?": [
+      [
+       "1rW8joq7MZKj_AKkX4IJJzjfgqlnMg8ph",
+       8.7,
+       1.0,
+       {
+        "shows_line": "Years from now, will you still carry the handbag you have today?"
+       }
+      ]
+     ],
+     "Look at the hobo bag I made her. She still carries it.": [
+      [
+       "117P6aO1ank_vR6tSzwyFXsBI_ZpDAHtq",
+       7.0,
+       1.0,
+       {
+        "shows_line": "Look at the hobo bag I made her."
+       }
+      ],
+      [
+       "1JHZhA2ED91gbFlyzXLo7xEHKvjFPGphi",
+       0.3,
+       1.0,
+       {
+        "shows_line": "She still carries it."
+       }
+      ]
+     ],
+     "Two straps, because I wanted her to wear it any way she liked.": [
+      [
+       "1QbWqvZzyX_c_trds63Ldp8V5U3TGu70A",
+       0.3,
+       1.0,
+       {
+        "shows_line": "Two straps,"
+       }
+      ],
+      [
+       "1SFyH5GX8_D2KC-VwVyqsKBOUi39tLaHi",
+       4.2,
+       1.0,
+       {
+        "shows_line": "because I wanted her to wear it any way she liked."
+       }
+      ]
+     ]
+    }
+   },
+   "est_seconds": 58.5,
+   "project": "P04",
+   "hook_text": "Look at the hobo bag I made her. She still carries it.",
+   "hook_label": "STILL CARRIED",
+   "hook_type": "superlative",
+   "opening_shot": [
+    "117P6aO1ank_vR6tSzwyFXsBI_ZpDAHtq",
+    7.0
+   ],
+   "hook_source": "script"
+  },
+  {
+   "name": "LC_261208_HoboBag_Christmas_B067_P04_H4_firstbag",
+   "id": "P04H4",
+   "format": "ugc",
+   "engine": "storyboard",
+   "hook": "H4",
+   "ugc": {
+    "script": "U04",
+    "angle": "firstbag",
+    "words": 189,
+    "structure": "workshop_memory",
+    "hook": {
+     "type": "promise",
+     "label": "HER FIRST BAG",
+     "feature": null
+    },
+    "alt_hooks": [
+     {
+      "text": "Years from now, will you still carry the handbag you have today?",
+      "type": "question",
+      "label": "YEARS LATER",
+      "feature": null,
+      "show": [
+       "worn",
+       "walking"
+      ]
+     },
+     {
+      "text": "Look at the hobo bag I made her. She still carries it.",
+      "type": "superlative",
+      "label": "STILL CARRIED",
+      "feature": null,
+      "show": [
+       "walking",
+       "street"
+      ]
+     },
+     {
+      "text": "Two straps, because I wanted her to wear it any way she liked.",
+      "type": "promise",
+      "label": "TWO STRAPS",
+      "feature": null,
+      "show": [
+       "strap",
+       "worn"
+      ]
+     }
+    ],
+    "numbers": [],
+    "alt_shots": {
+     "Years from now, will you still carry the handbag you have today?": [
+      [
+       "1rW8joq7MZKj_AKkX4IJJzjfgqlnMg8ph",
+       8.7,
+       1.0,
+       {
+        "shows_line": "Years from now, will you still carry the handbag you have today?"
+       }
+      ]
+     ],
+     "Look at the hobo bag I made her. She still carries it.": [
+      [
+       "117P6aO1ank_vR6tSzwyFXsBI_ZpDAHtq",
+       7.0,
+       1.0,
+       {
+        "shows_line": "Look at the hobo bag I made her."
+       }
+      ],
+      [
+       "1JHZhA2ED91gbFlyzXLo7xEHKvjFPGphi",
+       0.3,
+       1.0,
+       {
+        "shows_line": "She still carries it."
+       }
+      ]
+     ],
+     "Two straps, because I wanted her to wear it any way she liked.": [
+      [
+       "1QbWqvZzyX_c_trds63Ldp8V5U3TGu70A",
+       0.3,
+       1.0,
+       {
+        "shows_line": "Two straps,"
+       }
+      ],
+      [
+       "1SFyH5GX8_D2KC-VwVyqsKBOUi39tLaHi",
+       4.2,
+       1.0,
+       {
+        "shows_line": "because I wanted her to wear it any way she liked."
+       }
+      ]
+     ]
+    }
+   },
+   "est_seconds": 58.9,
+   "project": "P04",
+   "hook_text": "Two straps, because I wanted her to wear it any way she liked.",
+   "hook_label": "TWO STRAPS",
+   "hook_type": "promise",
+   "opening_shot": [
+    "1QbWqvZzyX_c_trds63Ldp8V5U3TGu70A",
+    0.3
+   ],
+   "hook_source": "script"
+  },
+  {
+   "name": "LC_261208_HoboBag_Christmas_B067_P05_H1_tooflashy",
+   "id": "P05H1",
+   "format": "ugc",
+   "engine": "storyboard",
+   "hook": "H1",
+   "ugc": {
+    "script": "U05",
+    "angle": "tooflashy",
+    "words": 174,
+    "structure": "doubt_turn",
+    "hook": {
+     "type": "question",
+     "label": "TOO FLASHY?",
+     "feature": null
+    },
+    "alt_hooks": [
+     {
+      "text": "If you skip bags that look too dressy, look at this one.",
+      "type": "problem",
+      "label": "HOLD IT FIRST",
+      "feature": null,
+      "show": [
+       "strap",
+       "handheld"
+      ]
+     },
+     {
+      "text": "Most bags sag on a chair. This one holds its shape.",
+      "type": "promise",
+      "label": "HOLDS ITS SHAPE",
+      "feature": null,
+      "show": [
+       "zip_hand",
+       "inside"
+      ]
+     },
+     {
+      "text": "Look closer: this bag is not as flashy as you think.",
+      "type": "warning",
+      "label": "LOOK CLOSER",
+      "feature": null,
+      "show": [
+       "side_zip",
+       "zip"
+      ]
+     }
+    ],
+    "numbers": [],
+    "alt_shots": {
+     "If you skip bags that look too dressy, look at this one.": [
+      [
+       "1Q3J8Lo7avARRwK7W60m0q6rD4pe60kip",
+       6.5,
+       1.0,
+       {
+        "shows_line": "If you skip bags that look too dressy,"
+       }
+      ],
+      [
+       "10c2_gZUqck6flJfON5zOlmQDhXXWBqNT",
+       0.3,
+       1.0,
+       {
+        "shows_line": "look at this one."
+       }
+      ]
+     ],
+     "Most bags sag on a chair. This one holds its shape.": [
+      [
+       "1Dn5muvqCqBWNV_-hqC8F6OWlzbGJIBoc",
+       25.0,
+       1.0,
+       {
+        "shows_line": "Most bags sag on a chair."
+       }
+      ],
+      [
+       "1BxylYV2IgKjlh5g12SqzDnMrRfn2YVay",
+       0.6,
+       1.0,
+       {
+        "shows_line": "This one holds its shape."
+       }
+      ]
+     ],
+     "Look closer: this bag is not as flashy as you think.": [
+      [
+       "1hskk8rPdp8G_F6ZSmzanMuDVG5NxdTkA",
+       8.8,
+       1.0,
+       {
+        "shows_line": "Look closer:"
+       }
+      ],
+      [
+       "1SFyH5GX8_D2KC-VwVyqsKBOUi39tLaHi",
+       4.2,
+       1.0,
+       {
+        "shows_line": "this bag is not as flashy as you think."
+       }
+      ]
+     ]
+    }
+   },
+   "est_seconds": 53.8,
+   "project": "P05",
+   "hook_text": "Ever skipped a bag because it looked a bit too flashy for you?",
+   "hook_label": "TOO FLASHY?",
+   "hook_type": "question",
+   "opening_shot": [
+    "1TQniUwb0moRuqoiip6okFOIW33_UUXYy",
+    9.8
+   ],
+   "thin_script": true
+  },
+  {
+   "name": "LC_261208_HoboBag_Christmas_B067_P05_H2_tooflashy",
+   "id": "P05H2",
+   "format": "ugc",
+   "engine": "storyboard",
+   "hook": "H2",
+   "ugc": {
+    "script": "U05",
+    "angle": "tooflashy",
+    "words": 174,
+    "structure": "doubt_turn",
+    "hook": {
+     "type": "question",
+     "label": "TOO FLASHY?",
+     "feature": null
+    },
+    "alt_hooks": [
+     {
+      "text": "If you skip bags that look too dressy, look at this one.",
+      "type": "problem",
+      "label": "HOLD IT FIRST",
+      "feature": null,
+      "show": [
+       "strap",
+       "handheld"
+      ]
+     },
+     {
+      "text": "Most bags sag on a chair. This one holds its shape.",
+      "type": "promise",
+      "label": "HOLDS ITS SHAPE",
+      "feature": null,
+      "show": [
+       "zip_hand",
+       "inside"
+      ]
+     },
+     {
+      "text": "Look closer: this bag is not as flashy as you think.",
+      "type": "warning",
+      "label": "LOOK CLOSER",
+      "feature": null,
+      "show": [
+       "side_zip",
+       "zip"
+      ]
+     }
+    ],
+    "numbers": [],
+    "alt_shots": {
+     "If you skip bags that look too dressy, look at this one.": [
+      [
+       "1Q3J8Lo7avARRwK7W60m0q6rD4pe60kip",
+       6.5,
+       1.0,
+       {
+        "shows_line": "If you skip bags that look too dressy,"
+       }
+      ],
+      [
+       "10c2_gZUqck6flJfON5zOlmQDhXXWBqNT",
+       0.3,
+       1.0,
+       {
+        "shows_line": "look at this one."
+       }
+      ]
+     ],
+     "Most bags sag on a chair. This one holds its shape.": [
+      [
+       "1Dn5muvqCqBWNV_-hqC8F6OWlzbGJIBoc",
+       25.0,
+       1.0,
+       {
+        "shows_line": "Most bags sag on a chair."
+       }
+      ],
+      [
+       "1BxylYV2IgKjlh5g12SqzDnMrRfn2YVay",
+       0.6,
+       1.0,
+       {
+        "shows_line": "This one holds its shape."
+       }
+      ]
+     ],
+     "Look closer: this bag is not as flashy as you think.": [
+      [
+       "1hskk8rPdp8G_F6ZSmzanMuDVG5NxdTkA",
+       8.8,
+       1.0,
+       {
+        "shows_line": "Look closer:"
+       }
+      ],
+      [
+       "1SFyH5GX8_D2KC-VwVyqsKBOUi39tLaHi",
+       4.2,
+       1.0,
+       {
+        "shows_line": "this bag is not as flashy as you think."
+       }
+      ]
+     ]
+    }
+   },
+   "est_seconds": 53.4,
+   "project": "P05",
+   "hook_text": "If you skip bags that look too dressy, look at this one.",
+   "hook_label": "HOLD IT FIRST",
+   "hook_type": "problem",
+   "opening_shot": [
+    "1Q3J8Lo7avARRwK7W60m0q6rD4pe60kip",
+    6.5
+   ],
+   "hook_source": "script",
+   "thin_script": true
+  },
+  {
+   "name": "LC_261208_HoboBag_Christmas_B067_P05_H3_tooflashy",
+   "id": "P05H3",
+   "format": "ugc",
+   "engine": "storyboard",
+   "hook": "H3",
+   "ugc": {
+    "script": "U05",
+    "angle": "tooflashy",
+    "words": 174,
+    "structure": "doubt_turn",
+    "hook": {
+     "type": "question",
+     "label": "TOO FLASHY?",
+     "feature": null
+    },
+    "alt_hooks": [
+     {
+      "text": "If you skip bags that look too dressy, look at this one.",
+      "type": "problem",
+      "label": "HOLD IT FIRST",
+      "feature": null,
+      "show": [
+       "strap",
+       "handheld"
+      ]
+     },
+     {
+      "text": "Most bags sag on a chair. This one holds its shape.",
+      "type": "promise",
+      "label": "HOLDS ITS SHAPE",
+      "feature": null,
+      "show": [
+       "zip_hand",
+       "inside"
+      ]
+     },
+     {
+      "text": "Look closer: this bag is not as flashy as you think.",
+      "type": "warning",
+      "label": "LOOK CLOSER",
+      "feature": null,
+      "show": [
+       "side_zip",
+       "zip"
+      ]
+     }
+    ],
+    "numbers": [],
+    "alt_shots": {
+     "If you skip bags that look too dressy, look at this one.": [
+      [
+       "1Q3J8Lo7avARRwK7W60m0q6rD4pe60kip",
+       6.5,
+       1.0,
+       {
+        "shows_line": "If you skip bags that look too dressy,"
+       }
+      ],
+      [
+       "10c2_gZUqck6flJfON5zOlmQDhXXWBqNT",
+       0.3,
+       1.0,
+       {
+        "shows_line": "look at this one."
+       }
+      ]
+     ],
+     "Most bags sag on a chair. This one holds its shape.": [
+      [
+       "1Dn5muvqCqBWNV_-hqC8F6OWlzbGJIBoc",
+       25.0,
+       1.0,
+       {
+        "shows_line": "Most bags sag on a chair."
+       }
+      ],
+      [
+       "1BxylYV2IgKjlh5g12SqzDnMrRfn2YVay",
+       0.6,
+       1.0,
+       {
+        "shows_line": "This one holds its shape."
+       }
+      ]
+     ],
+     "Look closer: this bag is not as flashy as you think.": [
+      [
+       "1hskk8rPdp8G_F6ZSmzanMuDVG5NxdTkA",
+       8.8,
+       1.0,
+       {
+        "shows_line": "Look closer:"
+       }
+      ],
+      [
+       "1SFyH5GX8_D2KC-VwVyqsKBOUi39tLaHi",
+       4.2,
+       1.0,
+       {
+        "shows_line": "this bag is not as flashy as you think."
+       }
+      ]
+     ]
+    }
+   },
+   "est_seconds": 53.1,
+   "project": "P05",
+   "hook_text": "Most bags sag on a chair. This one holds its shape.",
+   "hook_label": "HOLDS ITS SHAPE",
+   "hook_type": "promise",
+   "opening_shot": [
+    "1Dn5muvqCqBWNV_-hqC8F6OWlzbGJIBoc",
+    25.0
+   ],
+   "hook_source": "script",
+   "thin_script": true
+  },
+  {
+   "name": "LC_261208_HoboBag_Christmas_B067_P05_H4_tooflashy",
+   "id": "P05H4",
+   "format": "ugc",
+   "engine": "storyboard",
+   "hook": "H4",
+   "ugc": {
+    "script": "U05",
+    "angle": "tooflashy",
+    "words": 174,
+    "structure": "doubt_turn",
+    "hook": {
+     "type": "question",
+     "label": "TOO FLASHY?",
+     "feature": null
+    },
+    "alt_hooks": [
+     {
+      "text": "If you skip bags that look too dressy, look at this one.",
+      "type": "problem",
+      "label": "HOLD IT FIRST",
+      "feature": null,
+      "show": [
+       "strap",
+       "handheld"
+      ]
+     },
+     {
+      "text": "Most bags sag on a chair. This one holds its shape.",
+      "type": "promise",
+      "label": "HOLDS ITS SHAPE",
+      "feature": null,
+      "show": [
+       "zip_hand",
+       "inside"
+      ]
+     },
+     {
+      "text": "Look closer: this bag is not as flashy as you think.",
+      "type": "warning",
+      "label": "LOOK CLOSER",
+      "feature": null,
+      "show": [
+       "side_zip",
+       "zip"
+      ]
+     }
+    ],
+    "numbers": [],
+    "alt_shots": {
+     "If you skip bags that look too dressy, look at this one.": [
+      [
+       "1Q3J8Lo7avARRwK7W60m0q6rD4pe60kip",
+       6.5,
+       1.0,
+       {
+        "shows_line": "If you skip bags that look too dressy,"
+       }
+      ],
+      [
+       "10c2_gZUqck6flJfON5zOlmQDhXXWBqNT",
+       0.3,
+       1.0,
+       {
+        "shows_line": "look at this one."
+       }
+      ]
+     ],
+     "Most bags sag on a chair. This one holds its shape.": [
+      [
+       "1Dn5muvqCqBWNV_-hqC8F6OWlzbGJIBoc",
+       25.0,
+       1.0,
+       {
+        "shows_line": "Most bags sag on a chair."
+       }
+      ],
+      [
+       "1BxylYV2IgKjlh5g12SqzDnMrRfn2YVay",
+       0.6,
+       1.0,
+       {
+        "shows_line": "This one holds its shape."
+       }
+      ]
+     ],
+     "Look closer: this bag is not as flashy as you think.": [
+      [
+       "1hskk8rPdp8G_F6ZSmzanMuDVG5NxdTkA",
+       8.8,
+       1.0,
+       {
+        "shows_line": "Look closer:"
+       }
+      ],
+      [
+       "1SFyH5GX8_D2KC-VwVyqsKBOUi39tLaHi",
+       4.2,
+       1.0,
+       {
+        "shows_line": "this bag is not as flashy as you think."
+       }
+      ]
+     ]
+    }
+   },
+   "est_seconds": 53.1,
+   "project": "P05",
+   "hook_text": "Look closer: this bag is not as flashy as you think.",
+   "hook_label": "LOOK CLOSER",
+   "hook_type": "warning",
+   "opening_shot": [
+    "1hskk8rPdp8G_F6ZSmzanMuDVG5NxdTkA",
+    8.8
+   ],
+   "hook_source": "script",
+   "thin_script": true
+  },
+  {
+   "name": "LC_261208_HoboBag_Christmas_B067_P06_H1_grandma",
+   "id": "P06H1",
+   "format": "ugc",
+   "engine": "storyboard",
+   "hook": "H1",
+   "ugc": {
+    "script": "U06",
+    "angle": "grandma",
+    "words": 182,
+    "structure": "gift_for_her",
+    "hook": {
+     "type": "problem",
+     "label": "KEYS AGAIN?",
+     "feature": null
+    },
+    "alt_hooks": [
+     {
+      "text": "What would stop your grandma from worrying about her keys?",
+      "type": "question",
+      "label": "FOR GRANDMA",
+      "feature": null,
+      "show": [
+       "zip_hand",
+       "side_zip"
+      ]
+     },
+     {
+      "text": "Give your grandma a bag where her keys and cards each have a spot.",
+      "type": "promise",
+      "label": "A SPOT EACH",
+      "feature": null,
+      "show": [
+       "pocket",
+       "zip"
+      ]
+     },
+     {
+      "text": "Before you buy your grandma another scarf, look at this bag.",
+      "type": "warning",
+      "label": "NOT A SCARF",
+      "feature": null,
+      "show": [
+       "walking",
+       "street"
+      ]
+     }
+    ],
+    "numbers": [],
+    "alt_shots": {
+     "What would stop your grandma from worrying about her keys?": [
+      [
+       "1cDI6dnwlwz-ARmQQ3PfOahefAEy2JYbx",
+       0.3,
+       1.0,
+       {
+        "shows_line": "What would stop your grandma from worrying about her keys?"
+       }
+      ]
+     ],
+     "Give your grandma a bag where her keys and cards each have a spot.": [
+      [
+       "117P6aO1ank_vR6tSzwyFXsBI_ZpDAHtq",
+       2.0,
+       1.0,
+       {
+        "shows_line": "Give your grandma a bag"
+       }
+      ],
+      [
+       "1gRdQChxJOyp5_CFVQk2w3fF4M9SHYxOD",
+       4.6,
+       1.0,
+       {
+        "shows_line": "where her keys and cards each have a spot."
+       }
+      ]
+     ],
+     "Before you buy your grandma another scarf, look at this bag.": [
+      [
+       "broll/BR30.mp4",
+       0,
+       1.0,
+       {
+        "shows_line": "Before you buy your grandma another scarf,"
+       }
+      ],
+      [
+       "117P6aO1ank_vR6tSzwyFXsBI_ZpDAHtq",
+       17.0,
+       1.0,
+       {
+        "shows_line": "look at this bag."
+       }
+      ]
+     ]
+    }
+   },
+   "est_seconds": 56.2,
+   "project": "P06",
+   "hook_text": "Your grandma stops at the front door to make sure her keys are there.",
+   "hook_label": "KEYS AGAIN?",
+   "hook_type": "problem",
+   "opening_shot": [
+    "1gz_F3Jbj8HOxdkymnCZ3Ij0aXIg6QMPw",
+    0.0
+   ]
+  },
+  {
+   "name": "LC_261208_HoboBag_Christmas_B067_P06_H2_grandma",
+   "id": "P06H2",
+   "format": "ugc",
+   "engine": "storyboard",
+   "hook": "H2",
+   "ugc": {
+    "script": "U06",
+    "angle": "grandma",
+    "words": 182,
+    "structure": "gift_for_her",
+    "hook": {
+     "type": "problem",
+     "label": "KEYS AGAIN?",
+     "feature": null
+    },
+    "alt_hooks": [
+     {
+      "text": "What would stop your grandma from worrying about her keys?",
+      "type": "question",
+      "label": "FOR GRANDMA",
+      "feature": null,
+      "show": [
+       "zip_hand",
+       "side_zip"
+      ]
+     },
+     {
+      "text": "Give your grandma a bag where her keys and cards each have a spot.",
+      "type": "promise",
+      "label": "A SPOT EACH",
+      "feature": null,
+      "show": [
+       "pocket",
+       "zip"
+      ]
+     },
+     {
+      "text": "Before you buy your grandma another scarf, look at this bag.",
+      "type": "warning",
+      "label": "NOT A SCARF",
+      "feature": null,
+      "show": [
+       "walking",
+       "street"
+      ]
+     }
+    ],
+    "numbers": [],
+    "alt_shots": {
+     "What would stop your grandma from worrying about her keys?": [
+      [
+       "1cDI6dnwlwz-ARmQQ3PfOahefAEy2JYbx",
+       0.3,
+       1.0,
+       {
+        "shows_line": "What would stop your grandma from worrying about her keys?"
+       }
+      ]
+     ],
+     "Give your grandma a bag where her keys and cards each have a spot.": [
+      [
+       "117P6aO1ank_vR6tSzwyFXsBI_ZpDAHtq",
+       2.0,
+       1.0,
+       {
+        "shows_line": "Give your grandma a bag"
+       }
+      ],
+      [
+       "1gRdQChxJOyp5_CFVQk2w3fF4M9SHYxOD",
+       4.6,
+       1.0,
+       {
+        "shows_line": "where her keys and cards each have a spot."
+       }
+      ]
+     ],
+     "Before you buy your grandma another scarf, look at this bag.": [
+      [
+       "broll/BR30.mp4",
+       0,
+       1.0,
+       {
+        "shows_line": "Before you buy your grandma another scarf,"
+       }
+      ],
+      [
+       "117P6aO1ank_vR6tSzwyFXsBI_ZpDAHtq",
+       17.0,
+       1.0,
+       {
+        "shows_line": "look at this bag."
+       }
+      ]
+     ]
+    }
+   },
+   "est_seconds": 54.7,
+   "project": "P06",
+   "hook_text": "What would stop your grandma from worrying about her keys?",
+   "hook_label": "FOR GRANDMA",
+   "hook_type": "question",
+   "opening_shot": [
+    "1cDI6dnwlwz-ARmQQ3PfOahefAEy2JYbx",
+    0.3
+   ],
+   "hook_source": "script",
+   "thin_script": true
+  },
+  {
+   "name": "LC_261208_HoboBag_Christmas_B067_P06_H3_grandma",
+   "id": "P06H3",
+   "format": "ugc",
+   "engine": "storyboard",
+   "hook": "H3",
+   "ugc": {
+    "script": "U06",
+    "angle": "grandma",
+    "words": 182,
+    "structure": "gift_for_her",
+    "hook": {
+     "type": "problem",
+     "label": "KEYS AGAIN?",
+     "feature": null
+    },
+    "alt_hooks": [
+     {
+      "text": "What would stop your grandma from worrying about her keys?",
+      "type": "question",
+      "label": "FOR GRANDMA",
+      "feature": null,
+      "show": [
+       "zip_hand",
+       "side_zip"
+      ]
+     },
+     {
+      "text": "Give your grandma a bag where her keys and cards each have a spot.",
+      "type": "promise",
+      "label": "A SPOT EACH",
+      "feature": null,
+      "show": [
+       "pocket",
+       "zip"
+      ]
+     },
+     {
+      "text": "Before you buy your grandma another scarf, look at this bag.",
+      "type": "warning",
+      "label": "NOT A SCARF",
+      "feature": null,
+      "show": [
+       "walking",
+       "street"
+      ]
+     }
+    ],
+    "numbers": [],
+    "alt_shots": {
+     "What would stop your grandma from worrying about her keys?": [
+      [
+       "1cDI6dnwlwz-ARmQQ3PfOahefAEy2JYbx",
+       0.3,
+       1.0,
+       {
+        "shows_line": "What would stop your grandma from worrying about her keys?"
+       }
+      ]
+     ],
+     "Give your grandma a bag where her keys and cards each have a spot.": [
+      [
+       "117P6aO1ank_vR6tSzwyFXsBI_ZpDAHtq",
+       2.0,
+       1.0,
+       {
+        "shows_line": "Give your grandma a bag"
+       }
+      ],
+      [
+       "1gRdQChxJOyp5_CFVQk2w3fF4M9SHYxOD",
+       4.6,
+       1.0,
+       {
+        "shows_line": "where her keys and cards each have a spot."
+       }
+      ]
+     ],
+     "Before you buy your grandma another scarf, look at this bag.": [
+      [
+       "broll/BR30.mp4",
+       0,
+       1.0,
+       {
+        "shows_line": "Before you buy your grandma another scarf,"
+       }
+      ],
+      [
+       "117P6aO1ank_vR6tSzwyFXsBI_ZpDAHtq",
+       17.0,
+       1.0,
+       {
+        "shows_line": "look at this bag."
+       }
+      ]
+     ]
+    }
+   },
+   "est_seconds": 56.2,
+   "project": "P06",
+   "hook_text": "Give your grandma a bag where her keys and cards each have a spot.",
+   "hook_label": "A SPOT EACH",
+   "hook_type": "promise",
+   "opening_shot": [
+    "117P6aO1ank_vR6tSzwyFXsBI_ZpDAHtq",
+    2.0
+   ],
+   "hook_source": "script"
+  },
+  {
+   "name": "LC_261208_HoboBag_Christmas_B067_P06_H4_grandma",
+   "id": "P06H4",
+   "format": "ugc",
+   "engine": "storyboard",
+   "hook": "H4",
+   "ugc": {
+    "script": "U06",
+    "angle": "grandma",
+    "words": 182,
+    "structure": "gift_for_her",
+    "hook": {
+     "type": "problem",
+     "label": "KEYS AGAIN?",
+     "feature": null
+    },
+    "alt_hooks": [
+     {
+      "text": "What would stop your grandma from worrying about her keys?",
+      "type": "question",
+      "label": "FOR GRANDMA",
+      "feature": null,
+      "show": [
+       "zip_hand",
+       "side_zip"
+      ]
+     },
+     {
+      "text": "Give your grandma a bag where her keys and cards each have a spot.",
+      "type": "promise",
+      "label": "A SPOT EACH",
+      "feature": null,
+      "show": [
+       "pocket",
+       "zip"
+      ]
+     },
+     {
+      "text": "Before you buy your grandma another scarf, look at this bag.",
+      "type": "warning",
+      "label": "NOT A SCARF",
+      "feature": null,
+      "show": [
+       "walking",
+       "street"
+      ]
+     }
+    ],
+    "numbers": [],
+    "alt_shots": {
+     "What would stop your grandma from worrying about her keys?": [
+      [
+       "1cDI6dnwlwz-ARmQQ3PfOahefAEy2JYbx",
+       0.3,
+       1.0,
+       {
+        "shows_line": "What would stop your grandma from worrying about her keys?"
+       }
+      ]
+     ],
+     "Give your grandma a bag where her keys and cards each have a spot.": [
+      [
+       "117P6aO1ank_vR6tSzwyFXsBI_ZpDAHtq",
+       2.0,
+       1.0,
+       {
+        "shows_line": "Give your grandma a bag"
+       }
+      ],
+      [
+       "1gRdQChxJOyp5_CFVQk2w3fF4M9SHYxOD",
+       4.6,
+       1.0,
+       {
+        "shows_line": "where her keys and cards each have a spot."
+       }
+      ]
+     ],
+     "Before you buy your grandma another scarf, look at this bag.": [
+      [
+       "broll/BR30.mp4",
+       0,
+       1.0,
+       {
+        "shows_line": "Before you buy your grandma another scarf,"
+       }
+      ],
+      [
+       "117P6aO1ank_vR6tSzwyFXsBI_ZpDAHtq",
+       17.0,
+       1.0,
+       {
+        "shows_line": "look at this bag."
+       }
+      ]
+     ]
+    }
+   },
+   "est_seconds": 55.1,
+   "project": "P06",
+   "hook_text": "Before you buy your grandma another scarf, look at this bag.",
+   "hook_label": "NOT A SCARF",
+   "hook_type": "warning",
+   "opening_shot": [
+    "broll/BR30.mp4",
+    0
+   ],
+   "hook_source": "script"
+  },
+  {
+   "name": "LC_261208_HoboBag_Christmas_B067_P07_H1_regret",
+   "id": "P07H1",
+   "format": "ugc",
+   "engine": "storyboard",
+   "hook": "H1",
+   "ugc": {
+    "script": "U07",
+    "angle": "regret",
+    "words": 179,
+    "structure": "regret_turn",
+    "hook": {
+     "type": "warning",
+     "label": "ONE REGRET",
+     "feature": null
+    },
+    "alt_hooks": [
+     {
+      "text": "Do you hold your bag tight every time a crowd gets close?",
+      "type": "question",
+      "label": "HAND ON BAG?",
+      "feature": null,
+      "show": [
+       "worn",
+       "street"
+      ]
+     },
+     {
+      "text": "Most bags with hidden pockets look bulky. This one just looks nice.",
+      "type": "promise",
+      "label": "NOT BULKY",
+      "feature": null,
+      "show": [
+       "zip_hand",
+       "pocket"
+      ]
+     },
+     {
+      "text": "Crowded street, and your hand never leaves your bag's strap.",
+      "type": "problem",
+      "label": "LET GO",
+      "feature": null,
+      "show": [
+       "strap",
+       "walking"
+      ]
+     }
+    ],
+    "numbers": [],
+    "alt_shots": {
+     "Do you hold your bag tight every time a crowd gets close?": [
+      [
+       "1YbYGRFkUKLETA74_QwQot7tA-JlrXxHU",
+       2.7,
+       1.0,
+       {
+        "shows_line": "Do you hold your bag tight every time a crowd gets close?"
+       }
+      ]
+     ],
+     "Most bags with hidden pockets look bulky. This one just looks nice.": [
+      [
+       "1IZyntRG7-VHd01spVJms3AQObclRPzUn",
+       3.2,
+       1.0,
+       {}
+      ],
+      [
+       "15AFGw3XpH8pQ7HL4epI2uzoFrT-8c69s",
+       12.0,
+       1.0,
+       {
+        "shows_line": "This one just looks nice."
+       }
+      ]
+     ],
+     "Crowded street, and your hand never leaves your bag's strap.": [
+      [
+       "broll/BR32.mp4",
+       0,
+       1.0,
+       {
+        "shows_line": "Crowded street,"
+       }
+      ],
+      [
+       "1HnsDPkkZX-lOWpGopf_hxxNmC_sMXx6g",
+       1.4,
+       1.0,
+       {
+        "zoom": [
+         1.3,
+         1.3
+        ],
+        "focus": [
+         0.5,
+         0.55
+        ],
+        "shows_line": "and your hand never leaves your bag's strap."
+       }
+      ]
+     ]
+    }
+   },
+   "est_seconds": 55.3,
+   "project": "P07",
+   "hook_text": "Warning: you'll regret one thing about this bag.",
+   "hook_label": "ONE REGRET",
+   "hook_type": "warning",
+   "opening_shot": [
+    "1n7DqtmIasEkSdk0PXJqhYF9MJSL7RTiI",
+    0.2
+   ]
+  },
+  {
+   "name": "LC_261208_HoboBag_Christmas_B067_P07_H2_regret",
+   "id": "P07H2",
+   "format": "ugc",
+   "engine": "storyboard",
+   "hook": "H2",
+   "ugc": {
+    "script": "U07",
+    "angle": "regret",
+    "words": 179,
+    "structure": "regret_turn",
+    "hook": {
+     "type": "warning",
+     "label": "ONE REGRET",
+     "feature": null
+    },
+    "alt_hooks": [
+     {
+      "text": "Do you hold your bag tight every time a crowd gets close?",
+      "type": "question",
+      "label": "HAND ON BAG?",
+      "feature": null,
+      "show": [
+       "worn",
+       "street"
+      ]
+     },
+     {
+      "text": "Most bags with hidden pockets look bulky. This one just looks nice.",
+      "type": "promise",
+      "label": "NOT BULKY",
+      "feature": null,
+      "show": [
+       "zip_hand",
+       "pocket"
+      ]
+     },
+     {
+      "text": "Crowded street, and your hand never leaves your bag's strap.",
+      "type": "problem",
+      "label": "LET GO",
+      "feature": null,
+      "show": [
+       "strap",
+       "walking"
+      ]
+     }
+    ],
+    "numbers": [],
+    "alt_shots": {
+     "Do you hold your bag tight every time a crowd gets close?": [
+      [
+       "1YbYGRFkUKLETA74_QwQot7tA-JlrXxHU",
+       2.7,
+       1.0,
+       {
+        "shows_line": "Do you hold your bag tight every time a crowd gets close?"
+       }
+      ]
+     ],
+     "Most bags with hidden pockets look bulky. This one just looks nice.": [
+      [
+       "1IZyntRG7-VHd01spVJms3AQObclRPzUn",
+       3.2,
+       1.0,
+       {}
+      ],
+      [
+       "15AFGw3XpH8pQ7HL4epI2uzoFrT-8c69s",
+       12.0,
+       1.0,
+       {
+        "shows_line": "This one just looks nice."
+       }
+      ]
+     ],
+     "Crowded street, and your hand never leaves your bag's strap.": [
+      [
+       "broll/BR32.mp4",
+       0,
+       1.0,
+       {
+        "shows_line": "Crowded street,"
+       }
+      ],
+      [
+       "1HnsDPkkZX-lOWpGopf_hxxNmC_sMXx6g",
+       1.4,
+       1.0,
+       {
+        "zoom": [
+         1.3,
+         1.3
+        ],
+        "focus": [
+         0.5,
+         0.55
+        ],
+        "shows_line": "and your hand never leaves your bag's strap."
+       }
+      ]
+     ]
+    }
+   },
+   "est_seconds": 56.8,
+   "project": "P07",
+   "hook_text": "Do you hold your bag tight every time a crowd gets close?",
+   "hook_label": "HAND ON BAG?",
+   "hook_type": "question",
+   "opening_shot": [
+    "1YbYGRFkUKLETA74_QwQot7tA-JlrXxHU",
+    2.7
+   ],
+   "hook_source": "script"
+  },
+  {
+   "name": "LC_261208_HoboBag_Christmas_B067_P07_H3_regret",
+   "id": "P07H3",
+   "format": "ugc",
+   "engine": "storyboard",
+   "hook": "H3",
+   "ugc": {
+    "script": "U07",
+    "angle": "regret",
+    "words": 179,
+    "structure": "regret_turn",
+    "hook": {
+     "type": "warning",
+     "label": "ONE REGRET",
+     "feature": null
+    },
+    "alt_hooks": [
+     {
+      "text": "Do you hold your bag tight every time a crowd gets close?",
+      "type": "question",
+      "label": "HAND ON BAG?",
+      "feature": null,
+      "show": [
+       "worn",
+       "street"
+      ]
+     },
+     {
+      "text": "Most bags with hidden pockets look bulky. This one just looks nice.",
+      "type": "promise",
+      "label": "NOT BULKY",
+      "feature": null,
+      "show": [
+       "zip_hand",
+       "pocket"
+      ]
+     },
+     {
+      "text": "Crowded street, and your hand never leaves your bag's strap.",
+      "type": "problem",
+      "label": "LET GO",
+      "feature": null,
+      "show": [
+       "strap",
+       "walking"
+      ]
+     }
+    ],
+    "numbers": [],
+    "alt_shots": {
+     "Do you hold your bag tight every time a crowd gets close?": [
+      [
+       "1YbYGRFkUKLETA74_QwQot7tA-JlrXxHU",
+       2.7,
+       1.0,
+       {
+        "shows_line": "Do you hold your bag tight every time a crowd gets close?"
+       }
+      ]
+     ],
+     "Most bags with hidden pockets look bulky. This one just looks nice.": [
+      [
+       "1IZyntRG7-VHd01spVJms3AQObclRPzUn",
+       3.2,
+       1.0,
+       {}
+      ],
+      [
+       "15AFGw3XpH8pQ7HL4epI2uzoFrT-8c69s",
+       12.0,
+       1.0,
+       {
+        "shows_line": "This one just looks nice."
+       }
+      ]
+     ],
+     "Crowded street, and your hand never leaves your bag's strap.": [
+      [
+       "broll/BR32.mp4",
+       0,
+       1.0,
+       {
+        "shows_line": "Crowded street,"
+       }
+      ],
+      [
+       "1HnsDPkkZX-lOWpGopf_hxxNmC_sMXx6g",
+       1.4,
+       1.0,
+       {
+        "zoom": [
+         1.3,
+         1.3
+        ],
+        "focus": [
+         0.5,
+         0.55
+        ],
+        "shows_line": "and your hand never leaves your bag's strap."
+       }
+      ]
+     ]
+    }
+   },
+   "est_seconds": 56.8,
+   "project": "P07",
+   "hook_text": "Most bags with hidden pockets look bulky. This one just looks nice.",
+   "hook_label": "NOT BULKY",
+   "hook_type": "promise",
+   "opening_shot": [
+    "1IZyntRG7-VHd01spVJms3AQObclRPzUn",
+    3.2
+   ],
+   "hook_source": "script"
+  },
+  {
+   "name": "LC_261208_HoboBag_Christmas_B067_P07_H4_regret",
+   "id": "P07H4",
+   "format": "ugc",
+   "engine": "storyboard",
+   "hook": "H4",
+   "ugc": {
+    "script": "U07",
+    "angle": "regret",
+    "words": 179,
+    "structure": "regret_turn",
+    "hook": {
+     "type": "warning",
+     "label": "ONE REGRET",
+     "feature": null
+    },
+    "alt_hooks": [
+     {
+      "text": "Do you hold your bag tight every time a crowd gets close?",
+      "type": "question",
+      "label": "HAND ON BAG?",
+      "feature": null,
+      "show": [
+       "worn",
+       "street"
+      ]
+     },
+     {
+      "text": "Most bags with hidden pockets look bulky. This one just looks nice.",
+      "type": "promise",
+      "label": "NOT BULKY",
+      "feature": null,
+      "show": [
+       "zip_hand",
+       "pocket"
+      ]
+     },
+     {
+      "text": "Crowded street, and your hand never leaves your bag's strap.",
+      "type": "problem",
+      "label": "LET GO",
+      "feature": null,
+      "show": [
+       "strap",
+       "walking"
+      ]
+     }
+    ],
+    "numbers": [],
+    "alt_shots": {
+     "Do you hold your bag tight every time a crowd gets close?": [
+      [
+       "1YbYGRFkUKLETA74_QwQot7tA-JlrXxHU",
+       2.7,
+       1.0,
+       {
+        "shows_line": "Do you hold your bag tight every time a crowd gets close?"
+       }
+      ]
+     ],
+     "Most bags with hidden pockets look bulky. This one just looks nice.": [
+      [
+       "1IZyntRG7-VHd01spVJms3AQObclRPzUn",
+       3.2,
+       1.0,
+       {}
+      ],
+      [
+       "15AFGw3XpH8pQ7HL4epI2uzoFrT-8c69s",
+       12.0,
+       1.0,
+       {
+        "shows_line": "This one just looks nice."
+       }
+      ]
+     ],
+     "Crowded street, and your hand never leaves your bag's strap.": [
+      [
+       "broll/BR32.mp4",
+       0,
+       1.0,
+       {
+        "shows_line": "Crowded street,"
+       }
+      ],
+      [
+       "1HnsDPkkZX-lOWpGopf_hxxNmC_sMXx6g",
+       1.4,
+       1.0,
+       {
+        "zoom": [
+         1.3,
+         1.3
+        ],
+        "focus": [
+         0.5,
+         0.55
+        ],
+        "shows_line": "and your hand never leaves your bag's strap."
+       }
+      ]
+     ]
+    }
+   },
+   "est_seconds": 56.0,
+   "project": "P07",
+   "hook_text": "Crowded street, and your hand never leaves your bag's strap.",
+   "hook_label": "LET GO",
+   "hook_type": "problem",
+   "opening_shot": [
+    "broll/BR32.mp4",
+    0
+   ],
+   "hook_source": "script"
+  }
+ ],
+ "tts_lines": 77,
+ "tts_dupes": {},
+ "est_credits": 99.7,
+ "budget": 1000.0,
+ "colour_images": {
+  "Dark Sienna": "/tmp/run/wk2hobo/site/hobo_bag_colour_dark_sienna.jpg",
+  "Galaxy Black": "/tmp/run/wk2hobo/site/hobo_bag_colour_galaxy_black.jpg",
+  "Blue": "/tmp/run/wk2hobo/site/hobo_bag_colour_blue.jpg",
+  "Grey": "/tmp/run/wk2hobo/site/hobo_bag_colour_grey.jpg",
+  "Burgundy": "/tmp/run/wk2hobo/site/hobo_bag_colour_burgundy.jpg",
+  "Red": "/tmp/run/wk2hobo/site/hobo_bag_colour_red.jpg"
+ },
+ "packshots": [
+  "/tmp/run/wk2hobo/site/hobo_bag_colour_dark_sienna.jpg",
+  "/tmp/run/wk2hobo/site/hobo_bag_colour_galaxy_black.jpg",
+  "/tmp/run/wk2hobo/site/hobo_bag_colour_blue.jpg",
+  "/tmp/run/wk2hobo/site/hobo_bag_colour_grey.jpg",
+  "/tmp/run/wk2hobo/site/hobo_bag_colour_burgundy.jpg",
+  "/tmp/run/wk2hobo/site/hobo_bag_colour_red.jpg"
+ ],
+ "brief": null,
+ "ai": {
+  "stills": 9,
+  "clips": 0,
+  "est_credits": 18,
+  "budget": {
+   "cap": 1000.0,
+   "tts_est": 31.5,
+   "reserve": 8.0
+  },
+  "scenes": [
+   "p01_s01_workbench_still",
+   "p01_s02_bigword_editorial",
+   "p01_s03_swing_tag",
+   "p01_s04_maker_shelf",
+   "p05_s09_door_hook",
+   "p05_s10_flatlay_notes",
+   "p05_s11_arch_niche",
+   "p06_s05_ribbon_hang",
+   "p06_s07_gift_moment"
+  ],
+  "next": "python3 pipeline/ai_gen.py show --out /tmp/run/wk2hobo"
+ },
+ "winners_source": null,
+ "winners_note": null,
+ "winners_used": [],
+ "unmatched_winners": [],
+ "warnings": [
+  "Hobo Bag: reviews [7, 8, 9, 10, 6] left out: reviews.json does not say they are about this bag (Julian 2026-11-19: quotes only from reviews of the bag in the ad)",
+  "ideas: playbook keep_winners: no value static in this batch: a batch of 6+ statics carries the proven winners' layouts (pick your colour ROAS 2.93; set value 2.57) next to the new formats",
+  "ideas: playbook hook_concrete: P01 H2: 'Before you buy another handbag, hear why my workshop is ending.' names nothing a picture can show and no number: the opening shot cannot prove it",
+  "ideas: playbook hook_concrete: P01 H3: 'Most bags fall apart in months. These were made to be carried.' names nothing a picture can show and no number: the opening shot cannot prove it",
+  "ideas: playbook hook_3s: P01 H4: 14 words: about 4.2 s spoken; the hook should land inside the first 3 s (about 12 words)",
+  "ideas: playbook hook_concrete: P02 H1: 'Before you buy one of my bags, let me be completely honest.' names nothing a picture can show and no number: the opening shot cannot prove it",
+  "ideas: playbook hook_concrete: P02 H2: \"Ever had a bag's seams come loose within a month?\" names nothing a picture can show and no number: the opening shot cannot prove it",
+  "ideas: playbook hook_3s: P02 H4: 14 words: about 4.2 s spoken; the hook should land inside the first 3 s (about 12 words)",
+  "ideas: playbook hook_concrete: P03 H1: 'After three decades, I finally said yes.' names nothing a picture can show and no number: the opening shot cannot prove it",
+  "ideas: playbook hook_concrete: P03 H3: 'The real reason these hobo bags are going out now.' names nothing a picture can show and no number: the opening shot cannot prove it",
+  "ideas: playbook hook_3s: P03 H4: 13 words: about 3.9 s spoken; the hook should land inside the first 3 s (about 12 words)",
+  "ideas: playbook hook_formula: P04 H1: 'The first hobo bag I ever made was for my own daughter.' follows none of the rulebook's hook formulas (how to, a question, a number, a warning, a contrast, watch, a moment, at last, the truth about, imagine, if you, who else, hidden, the offer)",
+  "ideas: playbook hook_concrete: P04 H3: 'Look at the hobo bag I made her. She still carries it.' names nothing a picture can show and no number: the opening shot cannot prove it",
+  "ideas: playbook hook_third_person: P04 H3: 'Look at the hobo bag I made her. She still carries it.' talks about 'her' / 'him': the viewer is 'you'",
+  "ideas: playbook hook_3s: P04 H4: 13 words: about 3.9 s spoken; the hook should land inside the first 3 s (about 12 words)",
+  "ideas: playbook hook_third_person: P04 H4: 'Two straps, because I wanted her to wear it any way she liked.' talks about 'her' / 'him': the viewer is 'you'",
+  "ideas: playbook hook_3s: P05 H1: 13 words: about 3.9 s spoken; the hook should land inside the first 3 s (about 12 words)",
+  "ideas: playbook hook_concrete: P05 H1: 'Ever skipped a bag because it looked a bit too flashy for you?' names nothing a picture can show and no number: the opening shot cannot prove it",
+  "ideas: playbook hook_concrete: P05 H2: 'If you skip bags that look too dressy, look at this one.' names nothing a picture can show and no number: the opening shot cannot prove it",
+  "ideas: playbook hook_concrete: P05 H4: 'Look closer: this bag is not as flashy as you think.' names nothing a picture can show and no number: the opening shot cannot prove it",
+  "ideas: playbook hook_3s: P06 H1: 14 words: about 4.2 s spoken; the hook should land inside the first 3 s (about 12 words)",
+  "ideas: playbook hook_third_person: P06 H1: 'Your grandma stops at the front door to make sure her keys are there.' talks about 'her' / 'him': the viewer is 'you'",
+  "ideas: playbook hook_third_person: P06 H2: 'What would stop your grandma from worrying about her keys?' talks about 'her' / 'him': the viewer is 'you'",
+  "ideas: playbook hook_3s: P06 H3: 14 words: about 4.2 s spoken; the hook should land inside the first 3 s (about 12 words)",
+  "ideas: playbook hook_formula: P06 H3: 'Give your grandma a bag where her keys and cards each have a spot.' follows none of the rulebook's hook formulas (how to, a question, a number, a warning, a contrast, watch, a moment, at last, the truth about, imagine, if you, who else, hidden, the offer)",
+  "ideas: playbook hook_third_person: P06 H3: 'Give your grandma a bag where her keys and cards each have a spot.' talks about 'her' / 'him': the viewer is 'you'",
+  "ideas: playbook hook_concrete: P06 H4: 'Before you buy your grandma another scarf, look at this bag.' names nothing a picture can show and no number: the opening shot cannot prove it",
+  "ideas: playbook hook_concrete: P07 H1: \"Warning: you'll regret one thing about this bag.\" names nothing a picture can show and no number: the opening shot cannot prove it",
+  "ideas: 9 AI statics of 12 (9 designed ads, 0 studio scenes; about 9 credits plus retries)",
+  "another batch of Hobo Bag is being made right now (B066, not in Drive yet): its hooks and statics are not in the novelty log yet, so the two batches may share some; say so in the reply",
+  "Hobo Bag has 12 earlier batch(es) in the novelty log: the statics start 12 step(s) further in their photo / headline cycle (other photos and captions than before)",
+  "P01: hook types repeat (promise, warning, problem, promise)",
+  "P02 (H1, H2, H3, H4) thin script: about 52-54 s (the ugc format runs 55-80 s; Hobo Bag has few feature lines, reviews or colours to talk about: it runs as it is; more feature lines or reviews in its notes make it longer)",
+  "P03 (H1, H3) thin script: about 54-55 s (the ugc format runs 55-80 s; Hobo Bag has few feature lines, reviews or colours to talk about: it runs as it is; more feature lines or reviews in its notes make it longer)",
+  "P03: hook types repeat (problem, question, promise, promise)",
+  "P04: hook types repeat (promise, question, superlative, promise)",
+  "P05 (H1, H2, H3, H4) thin script: about 53-54 s (the ugc format runs 55-80 s; Hobo Bag has few feature lines, reviews or colours to talk about: it runs as it is; more feature lines or reviews in its notes make it longer)",
+  "P06 (H2) thin script: about 55 s (the ugc format runs 55-80 s; Hobo Bag has few feature lines, reviews or colours to talk about: it runs as it is; more feature lines or reviews in its notes make it longer)",
+  "P01H2, P01H3, P01H4, P02H2, P02H3, P02H4, P03H2, P03H3, P03H4, P04H2, P04H3, P04H4, P05H2, P05H3, P05H4, P06H2, P06H3, P06H4, P07H2, P07H3, P07H4: edited by hand after the last expand; the new versions are built from _before_hooks/ without those edits (copies in _before_hooks/edited/). Body fixes go into _before_hooks/<Vnn spec>.json (then expand again), hook fixes into the P..H.. spec after the last expand"
+ ],
+ "winner_reviews": false,
+ "seed": 1,
+ "hooks": 4,
+ "pipeline": "catalog",
+ "video_format": "ugc",
+ "ugc_numbers": [],
+ "voice": {
+  "voice_type": "element",
+  "voice_id": "241459b6-b4e8-4a2a-9868-da8bcdcd0558",
+  "speed": 1.0
+ },
+ "projects": [
+  {
+   "id": "P01",
+   "from_id": "V01",
+   "angle": "lastbags",
+   "engine": "storyboard",
+   "format": "ugc",
+   "hooks": [
+    {
+     "hook": "H1",
+     "id": "P01H1",
+     "name": "LC_261208_HoboBag_Christmas_B067_P01_H1_lastbags",
+     "hook_text": "Three decades of making bags, and these are the last ones.",
+     "label": "THE LAST BAGS",
+     "type": "promise",
+     "shot": [
+      "broll/BR01.mp4",
+      0
+     ],
+     "est_seconds": 62.2
+    },
+    {
+     "hook": "H2",
+     "id": "P01H2",
+     "name": "LC_261208_HoboBag_Christmas_B067_P01_H2_lastbags",
+     "hook_text": "Before you buy another handbag, hear why my workshop is ending.",
+     "label": "MEET SUSAN",
+     "type": "warning",
+     "shot": [
+      "broll/BR12.mp4",
+      0
+     ],
+     "est_seconds": 62.2
+    },
+    {
+     "hook": "H3",
+     "id": "P01H3",
+     "name": "LC_261208_HoboBag_Christmas_B067_P01_H3_lastbags",
+     "hook_text": "Most bags fall apart in months. These were made to be carried.",
+     "label": "BUILT TO USE",
+     "type": "problem",
+     "shot": [
+      "11rZbUhOxUhSjXCmd_42eF4-AjdS2Rs4Z",
+      2.0
+     ],
+     "est_seconds": 62.6
+    },
+    {
+     "hook": "H4",
+     "id": "P01H4",
+     "name": "LC_261208_HoboBag_Christmas_B067_P01_H4_lastbags",
+     "hook_text": "If you've wanted a hobo bag stitched by hand, these are the last ones.",
+     "label": "THE LAST ONES",
+     "type": "promise",
+     "shot": [
+      "1GQ2ZD0p_Gjpu6vmjXYAxMCOEJqfX1IL-",
+      14.8
+     ],
+     "est_seconds": 63.3
+    }
+   ]
+  },
+  {
+   "id": "P02",
+   "from_id": "V02",
+   "angle": "honestfirst",
+   "engine": "storyboard",
+   "format": "ugc",
+   "hooks": [
+    {
+     "hook": "H1",
+     "id": "P02H1",
+     "name": "LC_261208_HoboBag_Christmas_B067_P02_H1_honestfirst",
+     "hook_text": "Before you buy one of my bags, let me be completely honest.",
+     "label": "BE HONEST",
+     "type": "warning",
+     "shot": [
+      "1_usQ_ZJKJqd5EAu5KR1jM-pIjyQf1tWu",
+      0.3
+     ],
+     "est_seconds": 53.1
+    },
+    {
+     "hook": "H2",
+     "id": "P02H2",
+     "name": "LC_261208_HoboBag_Christmas_B067_P02_H2_honestfirst",
+     "hook_text": "Ever had a bag's seams come loose within a month?",
+     "label": "LOOSE SEAMS?",
+     "type": "question",
+     "shot": [
+      "1AZt4Xmc2UCLCeOIUsDndJfEIpG1NKKUY",
+      0.3
+     ],
+     "est_seconds": 52.4
+    },
+    {
+     "hook": "H3",
+     "id": "P02H3",
+     "name": "LC_261208_HoboBag_Christmas_B067_P02_H3_honestfirst",
+     "hook_text": "The real reason my bags hold up when they're packed full.",
+     "label": "PACKED FULL",
+     "type": "promise",
+     "shot": [
+      "1CcakagPN5oiWEneKORpvJblnPYnQvWHI",
+      9.0
+     ],
+     "est_seconds": 52.7
+    },
+    {
+     "hook": "H4",
+     "id": "P02H4",
+     "name": "LC_261208_HoboBag_Christmas_B067_P02_H4_honestfirst",
+     "hook_text": "Most bags leave your cards right on top. These keep them flat against you.",
+     "label": "FLAT AGAINST YOU",
+     "type": "problem",
+     "shot": [
+      "1TIc3blFRxaHvZyWpOCe6nGyPxXb88wL2",
+      2.3
+     ],
+     "est_seconds": 53.8
+    }
+   ]
+  },
+  {
+   "id": "P03",
+   "from_id": "V03",
+   "angle": "wroteme",
+   "engine": "storyboard",
+   "format": "ugc",
+   "hooks": [
+    {
+     "hook": "H1",
+     "id": "P03H1",
+     "name": "LC_261208_HoboBag_Christmas_B067_P03_H1_wroteme",
+     "hook_text": "After three decades, I finally said yes.",
+     "label": "FINALLY YES",
+     "type": "problem",
+     "shot": [
+      "broll/BR22.mp4",
+      0
+     ],
+     "est_seconds": 53.8
+    },
+    {
+     "hook": "H2",
+     "id": "P03H2",
+     "name": "LC_261208_HoboBag_Christmas_B067_P03_H2_wroteme",
+     "hook_text": "Can a bag stitched by hand ever be easy to afford?",
+     "label": "EASY TO AFFORD?",
+     "type": "question",
+     "shot": [
+      "1AZt4Xmc2UCLCeOIUsDndJfEIpG1NKKUY",
+      0.3
+     ],
+     "est_seconds": 55.3
+    },
+    {
+     "hook": "H3",
+     "id": "P03H3",
+     "name": "LC_261208_HoboBag_Christmas_B067_P03_H3_wroteme",
+     "hook_text": "The real reason these hobo bags are going out now.",
+     "label": "THE REAL REASON",
+     "type": "promise",
+     "shot": [
+      "broll/BR10.mp4",
+      0
+     ],
+     "est_seconds": 54.9
+    },
+    {
+     "hook": "H4",
+     "id": "P03H4",
+     "name": "LC_261208_HoboBag_Christmas_B067_P03_H4_wroteme",
+     "hook_text": "Six hours a bag, every seam by hand. Now I'm letting them go.",
+     "label": "SIX HOURS EACH",
+     "type": "promise",
+     "shot": [
+      "1GQ2ZD0p_Gjpu6vmjXYAxMCOEJqfX1IL-",
+      21.6
+     ],
+     "est_seconds": 56.0
+    }
+   ]
+  },
+  {
+   "id": "P04",
+   "from_id": "V04",
+   "angle": "firstbag",
+   "engine": "storyboard",
+   "format": "ugc",
+   "hooks": [
+    {
+     "hook": "H1",
+     "id": "P04H1",
+     "name": "LC_261208_HoboBag_Christmas_B067_P04_H1_firstbag",
+     "hook_text": "The first hobo bag I ever made was for my own daughter.",
+     "label": "HER FIRST BAG",
+     "type": "promise",
+     "shot": [
+      "1w_YUX_1q2U8qOkxfWZHWEn2P-xlJRwZe",
+      2.0
+     ],
+     "est_seconds": 58.5
+    },
+    {
+     "hook": "H2",
+     "id": "P04H2",
+     "name": "LC_261208_HoboBag_Christmas_B067_P04_H2_firstbag",
+     "hook_text": "Years from now, will you still carry the handbag you have today?",
+     "label": "YEARS LATER",
+     "type": "question",
+     "shot": [
+      "1rW8joq7MZKj_AKkX4IJJzjfgqlnMg8ph",
+      8.7
+     ],
+     "est_seconds": 58.5
+    },
+    {
+     "hook": "H3",
+     "id": "P04H3",
+     "name": "LC_261208_HoboBag_Christmas_B067_P04_H3_firstbag",
+     "hook_text": "Look at the hobo bag I made her. She still carries it.",
+     "label": "STILL CARRIED",
+     "type": "superlative",
+     "shot": [
+      "117P6aO1ank_vR6tSzwyFXsBI_ZpDAHtq",
+      7.0
+     ],
+     "est_seconds": 58.5
+    },
+    {
+     "hook": "H4",
+     "id": "P04H4",
+     "name": "LC_261208_HoboBag_Christmas_B067_P04_H4_firstbag",
+     "hook_text": "Two straps, because I wanted her to wear it any way she liked.",
+     "label": "TWO STRAPS",
+     "type": "promise",
+     "shot": [
+      "1QbWqvZzyX_c_trds63Ldp8V5U3TGu70A",
+      0.3
+     ],
+     "est_seconds": 58.9
+    }
+   ]
+  },
+  {
+   "id": "P05",
+   "from_id": "V05",
+   "angle": "tooflashy",
+   "engine": "storyboard",
+   "format": "ugc",
+   "hooks": [
+    {
+     "hook": "H1",
+     "id": "P05H1",
+     "name": "LC_261208_HoboBag_Christmas_B067_P05_H1_tooflashy",
+     "hook_text": "Ever skipped a bag because it looked a bit too flashy for you?",
+     "label": "TOO FLASHY?",
+     "type": "question",
+     "shot": [
+      "1TQniUwb0moRuqoiip6okFOIW33_UUXYy",
+      9.8
+     ],
+     "est_seconds": 53.8
+    },
+    {
+     "hook": "H2",
+     "id": "P05H2",
+     "name": "LC_261208_HoboBag_Christmas_B067_P05_H2_tooflashy",
+     "hook_text": "If you skip bags that look too dressy, look at this one.",
+     "label": "HOLD IT FIRST",
+     "type": "problem",
+     "shot": [
+      "1Q3J8Lo7avARRwK7W60m0q6rD4pe60kip",
+      6.5
+     ],
+     "est_seconds": 53.4
+    },
+    {
+     "hook": "H3",
+     "id": "P05H3",
+     "name": "LC_261208_HoboBag_Christmas_B067_P05_H3_tooflashy",
+     "hook_text": "Most bags sag on a chair. This one holds its shape.",
+     "label": "HOLDS ITS SHAPE",
+     "type": "promise",
+     "shot": [
+      "1Dn5muvqCqBWNV_-hqC8F6OWlzbGJIBoc",
+      25.0
+     ],
+     "est_seconds": 53.1
+    },
+    {
+     "hook": "H4",
+     "id": "P05H4",
+     "name": "LC_261208_HoboBag_Christmas_B067_P05_H4_tooflashy",
+     "hook_text": "Look closer: this bag is not as flashy as you think.",
+     "label": "LOOK CLOSER",
+     "type": "warning",
+     "shot": [
+      "1hskk8rPdp8G_F6ZSmzanMuDVG5NxdTkA",
+      8.8
+     ],
+     "est_seconds": 53.1
+    }
+   ]
+  },
+  {
+   "id": "P06",
+   "from_id": "V06",
+   "angle": "grandma",
+   "engine": "storyboard",
+   "format": "ugc",
+   "hooks": [
+    {
+     "hook": "H1",
+     "id": "P06H1",
+     "name": "LC_261208_HoboBag_Christmas_B067_P06_H1_grandma",
+     "hook_text": "Your grandma stops at the front door to make sure her keys are there.",
+     "label": "KEYS AGAIN?",
+     "type": "problem",
+     "shot": [
+      "1gz_F3Jbj8HOxdkymnCZ3Ij0aXIg6QMPw",
+      0.0
+     ],
+     "est_seconds": 56.2
+    },
+    {
+     "hook": "H2",
+     "id": "P06H2",
+     "name": "LC_261208_HoboBag_Christmas_B067_P06_H2_grandma",
+     "hook_text": "What would stop your grandma from worrying about her keys?",
+     "label": "FOR GRANDMA",
+     "type": "question",
+     "shot": [
+      "1cDI6dnwlwz-ARmQQ3PfOahefAEy2JYbx",
+      0.3
+     ],
+     "est_seconds": 54.7
+    },
+    {
+     "hook": "H3",
+     "id": "P06H3",
+     "name": "LC_261208_HoboBag_Christmas_B067_P06_H3_grandma",
+     "hook_text": "Give your grandma a bag where her keys and cards each have a spot.",
+     "label": "A SPOT EACH",
+     "type": "promise",
+     "shot": [
+      "117P6aO1ank_vR6tSzwyFXsBI_ZpDAHtq",
+      2.0
+     ],
+     "est_seconds": 56.2
+    },
+    {
+     "hook": "H4",
+     "id": "P06H4",
+     "name": "LC_261208_HoboBag_Christmas_B067_P06_H4_grandma",
+     "hook_text": "Before you buy your grandma another scarf, look at this bag.",
+     "label": "NOT A SCARF",
+     "type": "warning",
+     "shot": [
+      "broll/BR30.mp4",
+      0
+     ],
+     "est_seconds": 55.1
+    }
+   ]
+  },
+  {
+   "id": "P07",
+   "from_id": "V07",
+   "angle": "regret",
+   "engine": "storyboard",
+   "format": "ugc",
+   "hooks": [
+    {
+     "hook": "H1",
+     "id": "P07H1",
+     "name": "LC_261208_HoboBag_Christmas_B067_P07_H1_regret",
+     "hook_text": "Warning: you'll regret one thing about this bag.",
+     "label": "ONE REGRET",
+     "type": "warning",
+     "shot": [
+      "1n7DqtmIasEkSdk0PXJqhYF9MJSL7RTiI",
+      0.2
+     ],
+     "est_seconds": 55.3
+    },
+    {
+     "hook": "H2",
+     "id": "P07H2",
+     "name": "LC_261208_HoboBag_Christmas_B067_P07_H2_regret",
+     "hook_text": "Do you hold your bag tight every time a crowd gets close?",
+     "label": "HAND ON BAG?",
+     "type": "question",
+     "shot": [
+      "1YbYGRFkUKLETA74_QwQot7tA-JlrXxHU",
+      2.7
+     ],
+     "est_seconds": 56.8
+    },
+    {
+     "hook": "H3",
+     "id": "P07H3",
+     "name": "LC_261208_HoboBag_Christmas_B067_P07_H3_regret",
+     "hook_text": "Most bags with hidden pockets look bulky. This one just looks nice.",
+     "label": "NOT BULKY",
+     "type": "promise",
+     "shot": [
+      "1IZyntRG7-VHd01spVJms3AQObclRPzUn",
+      3.2
+     ],
+     "est_seconds": 56.8
+    },
+    {
+     "hook": "H4",
+     "id": "P07H4",
+     "name": "LC_261208_HoboBag_Christmas_B067_P07_H4_regret",
+     "hook_text": "Crowded street, and your hand never leaves your bag's strap.",
+     "label": "LET GO",
+     "type": "problem",
+     "shot": [
+      "broll/BR32.mp4",
+      0
+     ],
+     "est_seconds": 56.0
+    }
+   ]
+  }
+ ],
+ "hooks_seed": 1
+}
