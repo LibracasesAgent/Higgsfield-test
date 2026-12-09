@@ -108,7 +108,7 @@ _174 words, about 56 s._
 | 3 | When she was grown, I made her a hobo bag of her own. I gave it two straps, so she could wear it on her shoulder or crossbody. | strap, worn | TWO STRAPS |
 | 4 | I made it the way I'd want my own. A hidden pocket on the back, flat against her, for her cards and cash. | pocket, zip_hand | HIDDEN BACK POCKET |
 | 5 | Years later, she still carries that same bag, every day, to work and back. | worn, walking |  |
-| 6 | But my hands can't keep up anymore. After three decades, my workshop is coming to an end, and these are the last bags I'll make. | leather, home |  |
+| 6 | After three decades, it's time for me to stop. My workshop is coming to an end, and these are the last bags I'll make. | leather, home |  |
 | 7 | If you want a bag you'll still be carrying years from now, or one to give a daughter this Christmas, this is it. | worn, outdoor |  |
 | 8 | Every last one is fifty percent off now, with a matching wallet free. Tap the link below. | pouch, handheld |  |
 

@@ -4703,6 +4703,44 @@
        "hook_type": "warning",
        "script": "U07",
        "structure": "regret_turn"
+      },
+      {
+       "angle": "wroteme",
+       "hook": "Can a bag stitched by hand ever be easy to afford?",
+       "hook_type": "problem",
+       "script": "U03",
+       "structure": "honest_answer"
+      },
+      {
+       "angle": "firstbag",
+       "chapters": [
+        "My little girl grew up in my workshop. At night, she fell asleep to the sound of my stitching.",
+        "She used to ask me why I didn't just buy a machine. Because a machine doesn't care how a bag feels on your shoulder, I'd tell her. I do.",
+        "When she was grown, I made her a hobo bag of her own. I gave it two straps, so she could wear it on her shoulder or crossbody.",
+        "I made it the way I'd want my own. A hidden pocket on the back, flat against her, for her cards and cash.",
+        "Years later, she still carries that same bag, every day, to work and back.",
+        "After three decades, it's time for me to stop. My workshop is coming to an end, and these are the last bags I'll make.",
+        "If you want a bag you'll still be carrying years from now, or one to give a daughter this Christmas, this is it.",
+        "Every last one is fifty percent off now, with a matching wallet free. Tap the link below."
+       ],
+       "hook": "The first hobo bag I ever made was for my own daughter.",
+       "hook_type": "promise",
+       "script": "U04",
+       "structure": "workshop_memory"
+      },
+      {
+       "angle": "firstbag",
+       "hook": "Years from now, will you still carry the handbag you have today?",
+       "hook_type": "promise",
+       "script": "U04",
+       "structure": "workshop_memory"
+      },
+      {
+       "angle": "regret",
+       "hook": "Crowded street, and your hand never leaves your bag's strap.",
+       "hook_type": "warning",
+       "script": "U07",
+       "structure": "regret_turn"
       }
      ]
     }

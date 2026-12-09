@@ -5372,6 +5372,7 @@
      "fp": "v|can a bag stitched by hand ever be easy to afford?|",
      "label": "Can a bag stitched by hand ever be easy to afford?",
      "flags": [
+      "length 50.9s (want 55-85s)",
       "scorecard: speech 79% (target >= 85%); 1 repeated shots (target <= 0)",
       "footage unverified: 1 shot(s) under a feature line come from unlabelled sources: look at qa/P03H2.jpg"
      ]
@@ -5392,6 +5393,7 @@
      "fp": "v|six hours a bag, every seam by hand. now i'm letting them go.|",
      "label": "Six hours a bag, every seam by hand. Now I'm letting them go.",
      "flags": [
+      "length 52.8s (want 55-85s)",
       "scorecard: speech 78% (target >= 85%); 1 repeated shots (target <= 0)",
       "footage unverified: 1 shot(s) under a feature line come from unlabelled sources: look at qa/P03H4.jpg"
      ]
@@ -5500,8 +5502,8 @@
      "fp": "v|the first hobo bag i ever made was for my own daughter.|",
      "label": "The first hobo bag I ever made was for my own daughter.",
      "flags": [
-      "length 52.5s (want 55-85s)",
-      "scorecard: 216 wpm (target 185 to 215); speech 84% (target >= 85%); pause 0.81s (target <= 0.8 s); 4 repeated shots (target <= 0)"
+      "length 51.4s (want 55-85s)",
+      "scorecard: 219 wpm (target 185 to 215); speech 83% (target >= 85%); pause 0.81s (target <= 0.8 s); 3 repeated shots (target <= 0)"
      ]
     },
     {
@@ -5510,8 +5512,8 @@
      "fp": "v|look at the hobo bag i made her. she still carries it.|",
      "label": "Look at the hobo bag I made her. She still carries it.",
      "flags": [
-      "length 52.6s (want 55-85s)",
-      "scorecard: 216 wpm (target 185 to 215); speech 83% (target >= 85%); pause 0.81s (target <= 0.8 s); 4 repeated shots (target <= 0)"
+      "length 51.5s (want 55-85s)",
+      "scorecard: 219 wpm (target 185 to 215); speech 83% (target >= 85%); pause 0.81s (target <= 0.8 s); 3 repeated shots (target <= 0)"
      ]
     },
     {
@@ -5520,8 +5522,8 @@
      "fp": "v|two straps, because i wanted her to wear it any way she liked.|",
      "label": "Two straps, because I wanted her to wear it any way she liked.",
      "flags": [
-      "length 52.4s (want 55-85s)",
-      "scorecard: 218 wpm (target 185 to 215); speech 84% (target >= 85%); pause 0.81s (target <= 0.8 s); 3 repeated shots (target <= 0)"
+      "length 51.3s (want 55-85s)",
+      "scorecard: 221 wpm (target 185 to 215); speech 83% (target >= 85%); pause 0.81s (target <= 0.8 s); 2 repeated shots (target <= 0)"
      ]
     },
     {
@@ -5543,6 +5545,16 @@
       "length 54.1s (want 55-85s)",
       "scorecard: speech 80% (target >= 85%); pause 1.14s (target <= 0.8 s)",
       "footage unverified: 4 shot(s) under a feature line come from unlabelled sources: look at qa/P07H4.jpg"
+     ]
+    },
+    {
+     "name": "LC_261208_HoboBag_Christmas_B067_P04_H2_firstbag",
+     "kind": "video",
+     "fp": "v|years from now, will you still carry the handbag you have today?|",
+     "label": "Years from now, will you still carry the handbag you have today?",
+     "flags": [
+      "length 51.3s (want 55-85s)",
+      "scorecard: 220 wpm (target 185 to 215); speech 83% (target >= 85%); pause 0.81s (target <= 0.8 s); 3 repeated shots (target <= 0)"
      ]
     }
    ]

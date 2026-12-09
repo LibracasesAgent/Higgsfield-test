@@ -251,21 +251,21 @@
    "vo": "V04_c6.mp3",
    "broll": [
     [
-     "broll/BR12.mp4",
-     0,
-     1.0,
-     {
-      "at": 0,
-      "shows_line": "But my hands can't keep up anymore."
-     }
-    ],
-    [
      "broll/BR03.mp4",
      0,
      1.0,
      {
-      "at": 7,
+      "at": 0,
       "shows_line": "After three decades,"
+     }
+    ],
+    [
+     "broll/BR12.mp4",
+     0,
+     1.0,
+     {
+      "at": 3,
+      "shows_line": "it's time for me to stop."
      }
     ],
     [
@@ -273,8 +273,8 @@
      0,
      1.0,
      {
-      "at": 10,
-      "shows_line": "my workshop is coming to an end,"
+      "at": 9,
+      "shows_line": "My workshop is coming to an end,"
      }
     ],
     [
@@ -282,7 +282,7 @@
      0,
      1.0,
      {
-      "at": 17,
+      "at": 16,
       "shows_line": "and these are the last bags I'll make."
      }
     ]
