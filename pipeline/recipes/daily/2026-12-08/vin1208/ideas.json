@@ -1,0 +1,734 @@
+{
+ "product": "Vintage Bag",
+ "theme": "christmas",
+ "date": "2026-12-08",
+ "no_presenter": "no presenter (orchestrator: --presenter-cap 0; presenter paused since 2026-11-24)",
+ "research": [
+  "STORY_SYSTEM.md + owner 2026-12-08: every project remakes one named winner; read the full transcripts raw33_H5, raw198_H5, raw123_H4, raw147_H1, raw94_H4, raw158_H2, raw86_2, c9_V2, raw121_H2, raw139_H4, raw172_H4, vin_becky_testimony.",
+  "Weekly brief 2026-11-30..12-06: ACH-SVIT-198-H5 is the top-spending keep ($4,074, ROAS 2.82), 198-H2 increase (5.66), 147-H1 keep: P02 remakes 198-H5.",
+  "Ad Library / converting-stories research: raw33_H5 (Susan 'three reasons', Vintage) has run 203 days: P01 remakes it; c9_V2 (Vintage, 'too flashy') ROAS 2.84 / CTR 7.2%: P03.",
+  "Compliance: the bags are vegan leather (no grade, no patina, no 'better with age'), no health words (no arthritis), the Vintage Bag has no gift and no hidden pocket: those winner lines are dropped, nothing added.",
+  "Statics: docs/references/statics sheets (editorial_photo R064/R218/R220/R221/R223/R225/R227/R229, christmas_gift R107/R110/R168) and the owner's design-principles sheet: one warm room, one prop, empty space, small LIBRA CASES, one serif italic line, small dark-red 50% OFF pill; 3 image projects x 4 (one line each, 4 colors x 4 compositions)."
+ ],
+ "projects": [
+  {
+   "id": "P01",
+   "slug": "susanreasons",
+   "speaker": "susan",
+   "winner": "raw33_H5",
+   "winner_story": "Susan, the maker, in first person: 'three reasons why women have been choosing my vintage bag over designer bags for 30 years': a timeless look, the leather, the compact size that holds what you need and three ways to wear it; then her hands can't go on, she closes the workshop, goodbye sale 50% off, last chance. The offer sits only at the end.",
+   "title": "Susan's three reasons for her vintage bag",
+   "big_idea": "Susan, who has made bags for thirty years, tells you the three reasons women pick her vintage bag over designer bags, then why these are her last ones.",
+   "why_new": "Remakes the Vintage Bag's own long runner raw33_H5 (203 days in the Ad Library, ROAS 2.85) instead of a made-up character: same speaker, premise and offer place; the leather/patina reason (not allowed: vegan leather) becomes the strap, every reason is told as a small moment of her day with a shot that shows it, and one Christmas touch in the turn to you.",
+   "structure": "maker_reasons",
+   "structure_name": "The maker's reasons",
+   "shape": "The maker introduces herself and the promise, gives her reasons one by one as small real moments, says why she is stopping, turns it to why the bag fits you, then the offer.",
+   "hooks": [
+    {
+     "text": "Three reasons women pick this vintage bag over designer bags.",
+     "type": "promise",
+     "label": "3 REASONS",
+     "show": [
+      "worn",
+      "hero"
+     ],
+     "shot": "The bag worn crossbody on a woman walking away (from behind), then Susan's workbench (AI, objects only)."
+    },
+    {
+     "text": "Before you spend designer money on a bag, look at this one.",
+     "type": "warning",
+     "label": "HEAR ME OUT",
+     "show": [
+      "snap",
+      "hero"
+     ],
+     "shot": "Close-up: the flap comes down and the gold clasp snaps shut."
+    },
+    {
+     "text": "Still buying trendy bags that look dated a year later?",
+     "type": "question",
+     "label": "STILL BUYING TRENDS?",
+     "show": [
+      "walking",
+      "worn"
+     ],
+     "shot": "A woman from behind walking down a street with the bag on her shoulder."
+    },
+    {
+     "text": "For the woman who wants one bag that goes with everything.",
+     "type": "promise",
+     "label": "ONE BAG",
+     "show": [
+      "strap",
+      "hero"
+     ],
+     "shot": "The strap being clipped onto the bag on a table, then the bag lifted by it."
+    }
+   ],
+   "chapters": [
+    {
+     "kind": "point",
+     "text": "I'm Susan. I've made bags by hand for decades. And this vintage bag is the one women keep choosing over designer bags. There are three reasons why.",
+     "tag": null,
+     "number": null,
+     "show": [
+      "leather",
+      "hero"
+     ],
+     "beat": "who",
+     "shot": "AI b-roll, objects only (never Susan's face or hands): a worn wooden workbench, leather offcuts, a spool of thread, an awl, warm window light; cut to the Vintage Bag standing closed on that bench."
+    },
+    {
+     "kind": "point",
+     "text": "The first reason is the look. It's a simple shape with a soft flap and one gold snap, nothing loud. A bag like that doesn't date. You won't look at it years from now and cringe.",
+     "tag": null,
+     "number": 1,
+     "show": [
+      "hero",
+      "leather"
+     ],
+     "beat": "reason_one",
+     "shot": "Slow push-in on the closed bag: the flap, the brass snap, the plain front; then the bag on a woman's shoulder from behind in a street."
+    },
+    {
+     "kind": "point",
+     "text": "The second reason is the strap. It adjusts. Short, and you carry it as a handbag to lunch. Long, and it goes crossbody when your hands are full of shopping.",
+     "tag": "ADJUSTABLE STRAP",
+     "number": 2,
+     "show": [
+      "strap",
+      "worn"
+     ],
+     "beat": "reason_two",
+     "shot": "Proof: the strap buckle being let out, the clip hooked to the ring; then the bag worn crossbody from behind, a shopping bag in the other hand.",
+     "proof_shot": true
+    },
+    {
+     "kind": "point",
+     "text": "The third reason is the size. It's small on the outside. But open the flap and your phone, your wallet and your keys each get their own spot. Nothing sinks to the bottom.",
+     "tag": "ROOM FOR EVERYTHING",
+     "number": 3,
+     "show": [
+      "inside",
+      "packing"
+     ],
+     "beat": "reason_three",
+     "shot": "Top view: the flap lifted, phone, wallet and keys going into their own sections."
+    },
+    {
+     "kind": "point",
+     "text": "So why am I telling you this now? After all these years, my hands can't keep up anymore. This is the end of my workshop, and these are the last vintage bags I'll make.",
+     "tag": null,
+     "number": null,
+     "show": [
+      "hero",
+      "leather"
+     ],
+     "beat": "closing",
+     "shot": "AI b-roll, objects only (never Susan's face or hands): the workbench at dusk, tools laid down in a row, the lamp switched off; the last few bags on a wooden shelf."
+    },
+    {
+     "kind": "point",
+     "text": "So if you want one bag that goes with everything and still looks right years from now, this is the one. Wear it to Christmas dinner, then every day after.",
+     "tag": null,
+     "number": null,
+     "show": [
+      "worn",
+      "walking"
+     ],
+     "beat": "fits_you",
+     "shot": "The bag worn crossbody, a woman from behind walking up to a lit front door with a wreath (AI b-roll, from behind), then a plain daytime street."
+    },
+    {
+     "kind": "offer",
+     "text": "For my goodbye sale, every vintage bag is fifty percent off, with free shipping. When they're gone, there won't be more. Tap the link below.",
+     "tag": null,
+     "number": null,
+     "show": [
+      "worn",
+      "snap"
+     ],
+     "beat": "offer",
+     "shot": "The bag in all four colors, then the end card."
+    }
+   ]
+  },
+  {
+   "id": "P02",
+   "slug": "susanhonest",
+   "speaker": "susan",
+   "winner": "raw198_H5",
+   "winner_story": "Susan in first person warns 'Before you click buy, let me be completely honest with you': she has hand-made the bag for 31 years and lists what she promises (quality, every seam by her own hands, the hidden pocket, divided compartments, no loud logo), says she tells you first so you buy knowing why, then her hands are giving out, the workshop closes, these are the last bags, 50% off with the wallet. The offer sits only at the end.",
+   "title": "Susan, honest before you buy",
+   "big_idea": "Before you buy, Susan tells you honestly what you get with her vintage bag, and why it's half price now.",
+   "why_new": "Remakes this week's top-spending winner 198-H5 (brief: keep, $4,074 at ROAS 2.82) for the Vintage Bag for the first time: same warning opening and honest-promise order, only the promises the Vintage Bag really keeps (its own spots inside, the strap, the stitching), the wallet and the pocket left out, one Christmas line in the turn to you.",
+   "structure": "honest_promise",
+   "structure_name": "Honest before you buy",
+   "shape": "The maker warns you not to buy yet, promises what you really get one thing at a time, explains why she is telling you now, turns it to your everyday, then the offer.",
+   "hooks": [
+    {
+     "text": "Don't buy one of my bags until you hear this.",
+     "type": "warning",
+     "label": "HEAR THIS FIRST",
+     "show": [
+      "snap",
+      "hero"
+     ],
+     "shot": "Close-up: the gold clasp snapping shut on the closed bag."
+    },
+    {
+     "text": "Why would a bag maker tell you not to buy yet?",
+     "type": "question",
+     "label": "DON'T BUY YET",
+     "show": [
+      "inside",
+      "packing"
+     ],
+     "shot": "Top view: the flap lifted, the bag's sections inside."
+    },
+    {
+     "text": "How to know a handbag is worth it before you buy.",
+     "type": "promise",
+     "label": "WORTH IT?",
+     "show": [
+      "worn",
+      "walking"
+     ],
+     "shot": "The bag worn crossbody, a woman from behind on a street."
+    },
+    {
+     "text": "Most bags look fine online and disappoint at your door.",
+     "type": "problem",
+     "label": "BEFORE YOU BUY",
+     "show": [
+      "strap",
+      "handheld"
+     ],
+     "shot": "The strap clip hooked onto the ring, the bag lifted by its strap."
+    }
+   ],
+   "chapters": [
+    {
+     "kind": "point",
+     "text": "Before you click buy, let me be honest with you. I'm Susan, and I've made bags by hand for decades. Don't buy this one until you know what you're getting.",
+     "tag": null,
+     "number": null,
+     "show": [
+      "hero",
+      "leather"
+     ],
+     "beat": "warning",
+     "shot": "AI b-roll, objects only (never Susan's face or hands): Susan's workbench with thread, an awl and leather offcuts in warm light; cut to the closed Vintage Bag on the bench."
+    },
+    {
+     "kind": "point",
+     "text": "First, the inside. It's split into spots, so your phone, your wallet and your keys each have their own place. You won't be digging for your keys at the door again.",
+     "tag": "ROOM FOR EVERYTHING",
+     "number": null,
+     "show": [
+      "inside",
+      "packing"
+     ],
+     "beat": "promise_one",
+     "shot": "Proof: hands lift the flap, the phone slides into its own section, keys into theirs; then keys pulled straight out at a front door.",
+     "proof_shot": true
+    },
+    {
+     "kind": "point",
+     "text": "Second, how you wear it. The strap adjusts. Carry it short as a handbag, or let it out and wear it crossbody when you need both hands.",
+     "tag": "ADJUSTABLE STRAP",
+     "number": null,
+     "show": [
+      "strap",
+      "worn"
+     ],
+     "beat": "promise_two",
+     "shot": "The strap let out at the buckle; the bag worn crossbody from behind, both hands free."
+    },
+    {
+     "kind": "point",
+     "text": "And every seam is stitched by these hands, not a machine. That's why it keeps its shape, even when it's full.",
+     "tag": null,
+     "number": null,
+     "show": [
+      "leather",
+      "handheld"
+     ],
+     "beat": "promise_three",
+     "shot": "Close-up of the bag's stitched seam and edge; AI b-roll, objects only (never Susan's face or hands): a needle and waxed thread on the workbench."
+    },
+    {
+     "kind": "point",
+     "text": "I'm telling you all this first because I'd rather you buy it knowing exactly why it's worth it. My hands are giving out, and this is the end of my workshop. These are the last bags I'll ever make.",
+     "tag": null,
+     "number": null,
+     "show": [
+      "hero",
+      "leather"
+     ],
+     "beat": "why_now",
+     "shot": "AI b-roll, objects only (never Susan's face or hands): the workshop at dusk, the bench cleared, tools in a box, a few finished bags on a shelf."
+    },
+    {
+     "kind": "point",
+     "text": "So if you've wanted one good bag you can carry every day, to work, to the store, to Christmas at your mom's, this is the one I'd want you to have.",
+     "tag": null,
+     "number": null,
+     "show": [
+      "worn",
+      "walking"
+     ],
+     "beat": "fits_you",
+     "shot": "The bag on a woman from behind: a street, a shop door, then a lit doorway with a wreath (AI b-roll, from behind)."
+    },
+    {
+     "kind": "offer",
+     "text": "Now that you know what you're getting, every one is fifty percent off, with free shipping. Tap the link below.",
+     "tag": null,
+     "number": null,
+     "show": [
+      "worn",
+      "snap"
+     ],
+     "beat": "offer",
+     "shot": "The bag in its four colors, then the end card."
+    }
+   ]
+  },
+  {
+   "id": "P03",
+   "slug": "tooflashy",
+   "speaker": "narrator",
+   "winner": "c9_V2",
+   "winner_story": "A customer's honest turn: 'I almost didn't buy this because I'm 44, and I thought it was too flashy. I've never been so happy to be wrong': the quality for the price, leather that holds its shape, divided sections that keep the phone from scratches and everything where you can see it; then 50% off. The offer sits at the end.",
+   "title": "Too flashy? Look again",
+   "big_idea": "You might think this bag is too flashy for you; up close it's simple, easy and made for your everyday.",
+   "why_new": "Remakes the Vintage winner c9_V2 (ROAS 2.84, CTR 7.2%) told by the narrator in 'you' form (no invented customer, no age): the same doubt-then-turn, the proof moved to what the footage shows best (the one-hand snap held with its sound), and a turn about who she is before the offer; one Christmas-party line.",
+   "structure": "doubt_turn",
+   "structure_name": "The doubt, then the turn",
+   "shape": "Say the viewer's doubt out loud, show her the bag up close moment by moment until the doubt goes, turn it to who she is, then the offer.",
+   "hooks": [
+    {
+     "text": "Think this bag is too flashy? Watch it snap shut.",
+     "type": "problem",
+     "label": "TOO FLASHY?",
+     "show": [
+      "snap",
+      "hero"
+     ],
+     "shot": "Close-up: one hand brings the flap down and snaps the gold clasp shut."
+    },
+    {
+     "text": "Before you skip this bag as too flashy, see it crossbody.",
+     "type": "warning",
+     "label": "DON'T SKIP IT",
+     "show": [
+      "worn",
+      "walking"
+     ],
+     "shot": "The bag worn crossbody, a woman from behind on a street."
+    },
+    {
+     "text": "Watch the strap turn this flashy bag into an everyday crossbody.",
+     "type": "promise",
+     "label": "WATCH THIS",
+     "show": [
+      "strap",
+      "worn"
+     ],
+     "shot": "The strap let out at the buckle, then the bag worn crossbody from behind."
+    },
+    {
+     "text": "Worried this bag is a bit much for your everyday?",
+     "type": "question",
+     "label": "A BIT MUCH?",
+     "show": [
+      "walking",
+      "worn"
+     ],
+     "shot": "A woman from behind walking through a doorway with the bag on her shoulder."
+    }
+   ],
+   "chapters": [
+    {
+     "kind": "point",
+     "text": "Maybe you see this bag and think it's too flashy for you. The flap, the gold clasp, the vintage look. It feels like a lot.",
+     "tag": null,
+     "number": null,
+     "show": [
+      "hero",
+      "leather"
+     ],
+     "beat": "doubt",
+     "shot": "Slow push-in on the closed bag (Red): the flap, the gold clasp, the color."
+    },
+    {
+     "kind": "point",
+     "text": "Then you see it up close. One snap with one hand and it's shut. No fiddling with a zip while you hold your coffee.",
+     "tag": "ONE-HAND CLASP",
+     "number": null,
+     "show": [
+      "snap",
+      "handheld"
+     ],
+     "beat": "closer_look",
+     "shot": "Proof: one hand brings the flap down, the snap clicks shut (clip sound), the other hand holds a coffee cup.",
+     "proof_shot": true
+    },
+    {
+     "kind": "point",
+     "text": "It's soft to the touch, but it keeps its shape. It doesn't sag when you set it down on a table.",
+     "tag": null,
+     "number": null,
+     "show": [
+      "leather",
+      "placed"
+     ],
+     "beat": "shape",
+     "shot": "The bag set down on a wooden table, standing upright, close-up of its soft surface."
+    },
+    {
+     "kind": "point",
+     "text": "Open the flap and it's split inside. Your phone sits on its own, so your keys can't scratch it. Your wallet stays where you can see it.",
+     "tag": "ROOM FOR EVERYTHING",
+     "number": null,
+     "show": [
+      "inside",
+      "packing"
+     ],
+     "beat": "inside",
+     "shot": "Top view: the flap lifted, the phone in its own section, keys and wallet in theirs."
+    },
+    {
+     "kind": "point",
+     "text": "Let the strap out and wear it crossbody over your winter coat. Or keep it short and carry it as a handbag.",
+     "tag": null,
+     "number": null,
+     "show": [
+      "worn",
+      "strap"
+     ],
+     "beat": "wear",
+     "shot": "The bag worn crossbody over a coat, from behind on a street; then carried short by hand."
+    },
+    {
+     "kind": "point",
+     "text": "So no, it's not too much. It's a bag with a little character, for a woman who knows what she likes. Wear it to the Christmas party, then every ordinary day after.",
+     "tag": null,
+     "number": null,
+     "show": [
+      "worn",
+      "walking"
+     ],
+     "beat": "turn",
+     "shot": "A woman from behind walking into a warmly lit Christmas party doorway with the bag crossbody (AI b-roll, from behind), then an everyday street."
+    },
+    {
+     "kind": "offer",
+     "text": "Right now the Vintage Bag is fifty percent off, with free shipping. Tap the link below.",
+     "tag": null,
+     "number": null,
+     "show": [
+      "worn",
+      "snap"
+     ],
+     "beat": "offer",
+     "shot": "The bag in its four colors, then the end card."
+    }
+   ]
+  }
+ ],
+ "statics": [
+  {
+   "id": "S01",
+   "project": "P01",
+   "image_project": "I1",
+   "layout": "ad",
+   "format": "vin_workbench",
+   "format_name": "Bag on a maker's workbench",
+   "art": "Warm editorial product photo in a real room, shot like a quiet campaign still: soft warm window light, gentle shadows, one prop only, lots of calm empty space around the bag. One Libra Cases type look: 'LIBRA CASES' small, in widely spaced serif capitals at the top; the story line in ONE elegant serif italic line, dark brown or deep red; the offer '50% OFF' on a rounded dark-red pill label with cream letters, the boldest element, set below the bag. No person, no hand, no face anywhere. Composition after R227: Bag on a maker's workbench.",
+   "people": "none",
+   "reference": "R227",
+   "words": [
+    "LIBRA CASES",
+    "One snap, and it's shut.",
+    "50% OFF"
+   ],
+   "headline": "One snap, and it's shut (Red)",
+   "story": "proof",
+   "idea": "I1: one moment, one line ('One snap, and it's shut.'), the offer; variation Red, bag on a maker's workbench (after R227).",
+   "scene": {
+    "colour": "Red",
+    "prompt": "The bag stands closed on a worn wooden workbench under a window, its flap down and the gold clasp shut and catching the light; beside it a few leather offcuts and one spool of thread. Calm empty wall above for the words."
+   },
+   "feature": "ONE-HAND CLASP"
+  },
+  {
+   "id": "S02",
+   "project": "P01",
+   "image_project": "I1",
+   "layout": "ad",
+   "format": "vin_bookstack",
+   "format_name": "Bag on a stack of old books",
+   "art": "Warm editorial product photo in a real room, shot like a quiet campaign still: soft warm window light, gentle shadows, one prop only, lots of calm empty space around the bag. One Libra Cases type look: 'LIBRA CASES' small, in widely spaced serif capitals at the top; the story line in ONE elegant serif italic line, dark brown or deep red; the offer '50% OFF' on a rounded dark-red pill label with cream letters, the boldest element, set below the bag. No person, no hand, no face anywhere. Composition after R223: Bag on a stack of old books.",
+   "people": "none",
+   "reference": "R223",
+   "words": [
+    "LIBRA CASES",
+    "One snap, and it's shut.",
+    "50% OFF"
+   ],
+   "headline": "One snap, and it's shut (Black)",
+   "story": "proof",
+   "idea": "I1: one moment, one line ('One snap, and it's shut.'), the offer; variation Black, bag on a stack of old books (after R223).",
+   "scene": {
+    "colour": "Black",
+    "prompt": "The bag sits closed on a short stack of old cloth-bound books on a wooden table, the gold clasp shut and facing the camera, warm side light from a window. Plain warm wall, lots of empty space above."
+   },
+   "feature": "ONE-HAND CLASP"
+  },
+  {
+   "id": "S03",
+   "project": "P01",
+   "image_project": "I1",
+   "layout": "ad",
+   "format": "vin_stone_plinth",
+   "format_name": "Bag on a rough stone block",
+   "art": "Warm editorial product photo in a real room, shot like a quiet campaign still: soft warm window light, gentle shadows, one prop only, lots of calm empty space around the bag. One Libra Cases type look: 'LIBRA CASES' small, in widely spaced serif capitals at the top; the story line in ONE elegant serif italic line, dark brown or deep red; the offer '50% OFF' on a rounded dark-red pill label with cream letters, the boldest element, set below the bag. No person, no hand, no face anywhere. Composition after R064: Bag on a rough stone block.",
+   "people": "none",
+   "reference": "R064",
+   "words": [
+    "LIBRA CASES",
+    "One snap, and it's shut.",
+    "50% OFF"
+   ],
+   "headline": "One snap, and it's shut (Chocolate)",
+   "story": "proof",
+   "idea": "I1: one moment, one line ('One snap, and it's shut.'), the offer; variation Chocolate, bag on a rough stone block (after R064).",
+   "scene": {
+    "colour": "Chocolate",
+    "prompt": "The bag stands closed on a rough pale stone block in hard late-afternoon window light, a soft shadow on a warm beige wall, the gold clasp shut and lit. Nothing else in the frame; wide empty space above and below."
+   },
+   "feature": "ONE-HAND CLASP"
+  },
+  {
+   "id": "S04",
+   "project": "P01",
+   "image_project": "I1",
+   "layout": "ad",
+   "format": "vin_wall_hook",
+   "format_name": "Bag hung on a brass wall hook",
+   "art": "Warm editorial product photo in a real room, shot like a quiet campaign still: soft warm window light, gentle shadows, one prop only, lots of calm empty space around the bag. One Libra Cases type look: 'LIBRA CASES' small, in widely spaced serif capitals at the top; the story line in ONE elegant serif italic line, dark brown or deep red; the offer '50% OFF' on a rounded dark-red pill label with cream letters, the boldest element, set below the bag. No person, no hand, no face anywhere. Composition after R220: Bag hung on a brass wall hook.",
+   "people": "none",
+   "reference": "R220",
+   "words": [
+    "LIBRA CASES",
+    "One snap, and it's shut.",
+    "50% OFF"
+   ],
+   "headline": "One snap, and it's shut (Ginger)",
+   "story": "proof",
+   "idea": "I1: one moment, one line ('One snap, and it's shut.'), the offer; variation Ginger Brown, bag hung on a brass wall hook (after R220).",
+   "scene": {
+    "colour": "Ginger Brown",
+    "prompt": "The bag hangs closed by its strap from a round brass hook on a paneled cream wall, the flap down and the gold clasp shut, warm window light falling across it, one small sprig of pine on the floor below. Calm empty wall above."
+   },
+   "feature": "ONE-HAND CLASP",
+   "christmas_touch": "one small pine sprig"
+  },
+  {
+   "id": "S05",
+   "project": "P02",
+   "image_project": "I2",
+   "layout": "ad",
+   "format": "vin_throw_gift",
+   "format_name": "Bag on a linen throw beside a wrapped gift",
+   "art": "Warm editorial product photo in a real room, shot like a quiet campaign still: soft warm window light, gentle shadows, one prop only, lots of calm empty space around the bag. One Libra Cases type look: 'LIBRA CASES' small, in widely spaced serif capitals at the top; the story line in ONE elegant serif italic line, dark brown or deep red; the offer '50% OFF' on a rounded dark-red pill label with cream letters, the boldest element, set below the bag. No person, no hand, no face anywhere. Composition after R110: Bag on a linen throw beside a wrapped gift.",
+   "people": "none",
+   "reference": "R110",
+   "words": [
+    "LIBRA CASES",
+    "The gift she'll reach for every day.",
+    "50% OFF"
+   ],
+   "headline": "The gift she'll reach for every day (Red)",
+   "story": "gift",
+   "idea": "I2: one moment, one line ('The gift she'll reach for every day.'), the offer; variation Red, bag on a linen throw beside a wrapped gift (after R110).",
+   "scene": {
+    "colour": "Red",
+    "prompt": "The bag sits closed on a soft cream linen throw on a bed, beside one small kraft-paper box tied with a dark-red ribbon and a pine sprig, warm morning window light. Calm empty space above."
+   },
+   "christmas_touch": "the wrapped box"
+  },
+  {
+   "id": "S06",
+   "project": "P02",
+   "image_project": "I2",
+   "layout": "ad",
+   "format": "vin_lamp_table",
+   "format_name": "Bag on a side table by lamplight",
+   "art": "Warm editorial product photo in a real room, shot like a quiet campaign still: soft warm window light, gentle shadows, one prop only, lots of calm empty space around the bag. One Libra Cases type look: 'LIBRA CASES' small, in widely spaced serif capitals at the top; the story line in ONE elegant serif italic line, dark brown or deep red; the offer '50% OFF' on a rounded dark-red pill label with cream letters, the boldest element, set below the bag. No person, no hand, no face anywhere. Composition after R107: Bag on a side table by lamplight.",
+   "people": "none",
+   "reference": "R107",
+   "words": [
+    "LIBRA CASES",
+    "The gift she'll reach for every day.",
+    "50% OFF"
+   ],
+   "headline": "The gift she'll reach for every day (Black)",
+   "story": "gift",
+   "idea": "I2: one moment, one line ('The gift she'll reach for every day.'), the offer; variation Black, bag on a side table by lamplight (after R107).",
+   "scene": {
+    "colour": "Black",
+    "prompt": "The bag stands closed on a small wooden side table in a cozy living room at dusk, lit by a warm table lamp, one wrapped gift with a red ribbon at its side. Soft dark warm wall behind, empty space above."
+   },
+   "christmas_touch": "the wrapped gift"
+  },
+  {
+   "id": "S07",
+   "project": "P02",
+   "image_project": "I2",
+   "layout": "ad",
+   "format": "vin_ribbon_hang",
+   "format_name": "Bag hanging from a satin bow",
+   "art": "Warm editorial product photo in a real room, shot like a quiet campaign still: soft warm window light, gentle shadows, one prop only, lots of calm empty space around the bag. One Libra Cases type look: 'LIBRA CASES' small, in widely spaced serif capitals at the top; the story line in ONE elegant serif italic line, dark brown or deep red; the offer '50% OFF' on a rounded dark-red pill label with cream letters, the boldest element, set below the bag. No person, no hand, no face anywhere. Composition after R168: Bag hanging from a satin bow.",
+   "people": "none",
+   "reference": "R168",
+   "words": [
+    "LIBRA CASES",
+    "The gift she'll reach for every day.",
+    "50% OFF"
+   ],
+   "headline": "The gift she'll reach for every day (Chocolate)",
+   "story": "gift",
+   "idea": "I2: one moment, one line ('The gift she'll reach for every day.'), the offer; variation Chocolate, bag hanging from a satin bow (after R168).",
+   "scene": {
+    "colour": "Chocolate",
+    "prompt": "The bag hangs closed in mid-air from a big dark-red satin ribbon tied in a bow, against a plain warm cream wall, soft studio-like window light, a gentle shadow. Lots of empty space around it."
+   },
+   "christmas_touch": "the red bow"
+  },
+  {
+   "id": "S08",
+   "project": "P02",
+   "image_project": "I2",
+   "layout": "ad",
+   "format": "vin_armchair_gift",
+   "format_name": "Bag on an armchair with a present",
+   "art": "Warm editorial product photo in a real room, shot like a quiet campaign still: soft warm window light, gentle shadows, one prop only, lots of calm empty space around the bag. One Libra Cases type look: 'LIBRA CASES' small, in widely spaced serif capitals at the top; the story line in ONE elegant serif italic line, dark brown or deep red; the offer '50% OFF' on a rounded dark-red pill label with cream letters, the boldest element, set below the bag. No person, no hand, no face anywhere. Composition after R218: Bag on an armchair with a present.",
+   "people": "none",
+   "reference": "R218",
+   "words": [
+    "LIBRA CASES",
+    "The gift she'll reach for every day.",
+    "50% OFF"
+   ],
+   "headline": "The gift she'll reach for every day (Ginger)",
+   "story": "gift",
+   "idea": "I2: one moment, one line ('The gift she'll reach for every day.'), the offer; variation Ginger Brown, bag on an armchair with a present (after R218).",
+   "scene": {
+    "colour": "Ginger Brown",
+    "prompt": "The bag sits closed on the seat of a simple wooden armchair with a cream cushion, a small present wrapped in plain paper with a red ribbon leaning at its side, warm window light. Empty warm wall above."
+   },
+   "christmas_touch": "the small present"
+  },
+  {
+   "id": "S09",
+   "project": "P03",
+   "image_project": "I3",
+   "layout": "ad",
+   "format": "vin_console_keys",
+   "format_name": "Bag on an entry console, keys beside",
+   "art": "Warm editorial product photo in a real room, shot like a quiet campaign still: soft warm window light, gentle shadows, one prop only, lots of calm empty space around the bag. One Libra Cases type look: 'LIBRA CASES' small, in widely spaced serif capitals at the top; the story line in ONE elegant serif italic line, dark brown or deep red; the offer '50% OFF' on a rounded dark-red pill label with cream letters, the boldest element, set below the bag. No person, no hand, no face anywhere. Composition after R225: Bag on an entry console, keys beside.",
+   "people": "none",
+   "reference": "R225",
+   "words": [
+    "LIBRA CASES",
+    "Everything has its own spot.",
+    "50% OFF"
+   ],
+   "headline": "Everything has its own spot (Ginger)",
+   "story": "problem_fix",
+   "idea": "I3: one moment, one line ('Everything has its own spot.'), the offer; variation Ginger Brown, bag on an entry console, keys beside (after R225).",
+   "scene": {
+    "colour": "Ginger Brown",
+    "prompt": "The bag stands closed on a wooden entry console by the front door, a ring of brass keys lying neatly in front of it, a small ceramic dish, warm morning light. Calm empty wall above."
+   },
+   "feature": "ROOM FOR EVERYTHING"
+  },
+  {
+   "id": "S10",
+   "project": "P03",
+   "image_project": "I3",
+   "layout": "ad",
+   "format": "vin_carseat_keys",
+   "format_name": "Bag on a car passenger seat, keys beside",
+   "art": "Warm editorial product photo in a real room, shot like a quiet campaign still: soft warm window light, gentle shadows, one prop only, lots of calm empty space around the bag. One Libra Cases type look: 'LIBRA CASES' small, in widely spaced serif capitals at the top; the story line in ONE elegant serif italic line, dark brown or deep red; the offer '50% OFF' on a rounded dark-red pill label with cream letters, the boldest element, set below the bag. No person, no hand, no face anywhere. Composition after R221: Bag on a car passenger seat, keys beside.",
+   "people": "none",
+   "reference": "R221",
+   "words": [
+    "LIBRA CASES",
+    "Everything has its own spot.",
+    "50% OFF"
+   ],
+   "headline": "Everything has its own spot (Black)",
+   "story": "problem_fix",
+   "idea": "I3: one moment, one line ('Everything has its own spot.'), the offer; variation Black, bag on a car passenger seat, keys beside (after R221).",
+   "scene": {
+    "colour": "Black",
+    "prompt": "The bag sits closed on the tan leather passenger seat of a parked car, a set of car keys resting beside it, soft daylight through the window. The seat back and window give calm space above."
+   },
+   "feature": "ROOM FOR EVERYTHING"
+  },
+  {
+   "id": "S11",
+   "project": "P03",
+   "image_project": "I3",
+   "layout": "ad",
+   "format": "vin_cafe_keys",
+   "format_name": "Bag on a cafe table with keys and a cup",
+   "art": "Warm editorial product photo in a real room, shot like a quiet campaign still: soft warm window light, gentle shadows, one prop only, lots of calm empty space around the bag. One Libra Cases type look: 'LIBRA CASES' small, in widely spaced serif capitals at the top; the story line in ONE elegant serif italic line, dark brown or deep red; the offer '50% OFF' on a rounded dark-red pill label with cream letters, the boldest element, set below the bag. No person, no hand, no face anywhere. Composition after R229: Bag on a cafe table with keys and a cup.",
+   "people": "none",
+   "reference": "R229",
+   "words": [
+    "LIBRA CASES",
+    "Everything has its own spot.",
+    "50% OFF"
+   ],
+   "headline": "Everything has its own spot (Red)",
+   "story": "problem_fix",
+   "idea": "I3: one moment, one line ('Everything has its own spot.'), the offer; variation Red, bag on a cafe table with keys and a cup (after R229).",
+   "scene": {
+    "colour": "Red",
+    "prompt": "The bag stands closed on a small round wooden cafe table, a white coffee cup and a ring of keys beside it, warm light from a big window, one tiny pine sprig on the table. Calm empty space above."
+   },
+   "feature": "ROOM FOR EVERYTHING",
+   "christmas_touch": "one tiny pine sprig"
+  },
+  {
+   "id": "S12",
+   "project": "P03",
+   "image_project": "I3",
+   "layout": "ad",
+   "format": "vin_door_hook",
+   "format_name": "Bag on a hook by the front door, keys on the next hook",
+   "art": "Warm editorial product photo in a real room, shot like a quiet campaign still: soft warm window light, gentle shadows, one prop only, lots of calm empty space around the bag. One Libra Cases type look: 'LIBRA CASES' small, in widely spaced serif capitals at the top; the story line in ONE elegant serif italic line, dark brown or deep red; the offer '50% OFF' on a rounded dark-red pill label with cream letters, the boldest element, set below the bag. No person, no hand, no face anywhere. Composition after R220: Bag on a hook by the front door, keys on the next hook.",
+   "people": "none",
+   "reference": "R220",
+   "words": [
+    "LIBRA CASES",
+    "Everything has its own spot.",
+    "50% OFF"
+   ],
+   "headline": "Everything has its own spot (Chocolate)",
+   "story": "problem_fix",
+   "idea": "I3: one moment, one line ('Everything has its own spot.'), the offer; variation Chocolate, bag on a hook by the front door, keys on the next hook (after R220).",
+   "scene": {
+    "colour": "Chocolate",
+    "prompt": "The bag hangs closed from a wooden peg by a front door, a key ring hanging from the next peg, a small wreath on the door behind, soft warm light. Calm empty wall above."
+   },
+   "feature": "ROOM FOR EVERYTHING",
+   "christmas_touch": "a small wreath"
+  }
+ ]
+}

@@ -5275,6 +5275,123 @@
      "fp": "s|ad|AS12.png|everything has its own spot (chocolate)",
      "label": "Everything has its own spot (Chocolate)",
      "flags": []
+    },
+    {
+     "name": "LC_261208_VintageBag_Christmas_B064_P01_H1_susanreasons",
+     "kind": "video",
+     "fp": "v||",
+     "label": "",
+     "flags": [
+      "scorecard: speech 82% (target >= 85%); pause 0.83s (target <= 0.8 s); 1 repeated shots (target <= 0)"
+     ]
+    },
+    {
+     "name": "LC_261208_VintageBag_Christmas_B064_P01_H2_susanreasons",
+     "kind": "video",
+     "fp": "v|before you spend designer money on a bag, look at this one.|",
+     "label": "Before you spend designer money on a bag, look at this one.",
+     "flags": [
+      "scorecard: speech 82% (target >= 85%); pause 0.83s (target <= 0.8 s); 1 repeated shots (target <= 0)"
+     ]
+    },
+    {
+     "name": "LC_261208_VintageBag_Christmas_B064_P01_H3_susanreasons",
+     "kind": "video",
+     "fp": "v|still buying trendy bags that look dated a year later?|",
+     "label": "Still buying trendy bags that look dated a year later?",
+     "flags": [
+      "scorecard: speech 82% (target >= 85%); pause 0.83s (target <= 0.8 s); 1 repeated shots (target <= 0)"
+     ]
+    },
+    {
+     "name": "LC_261208_VintageBag_Christmas_B064_P01_H4_susanreasons",
+     "kind": "video",
+     "fp": "v|for the woman who wants one bag that goes with everything.|",
+     "label": "For the woman who wants one bag that goes with everything.",
+     "flags": [
+      "scorecard: speech 82% (target >= 85%); pause 0.83s (target <= 0.8 s); 1 repeated shots (target <= 0)"
+     ]
+    },
+    {
+     "name": "LC_261208_VintageBag_Christmas_B064_P02_H1_susanhonest",
+     "kind": "video",
+     "fp": "v|don't buy one of my bags until you hear this.|",
+     "label": "Don't buy one of my bags until you hear this.",
+     "flags": [
+      "scorecard: speech 81% (target >= 85%); 1 repeated shots (target <= 0)",
+      "footage unverified: 1 shot(s) under a feature line come from unlabelled sources: look at qa/P02H1.jpg"
+     ]
+    },
+    {
+     "name": "LC_261208_VintageBag_Christmas_B064_P02_H2_susanhonest",
+     "kind": "video",
+     "fp": "v|why would a bag maker tell you not to buy yet?|",
+     "label": "Why would a bag maker tell you not to buy yet?",
+     "flags": [
+      "scorecard: speech 82% (target >= 85%); 1 repeated shots (target <= 0)",
+      "footage unverified: 1 shot(s) under a feature line come from unlabelled sources: look at qa/P02H2.jpg"
+     ]
+    },
+    {
+     "name": "LC_261208_VintageBag_Christmas_B064_P02_H3_susanhonest",
+     "kind": "video",
+     "fp": "v|how to know a handbag is worth it before you buy.|",
+     "label": "How to know a handbag is worth it before you buy.",
+     "flags": [
+      "scorecard: speech 81% (target >= 85%); 1 repeated shots (target <= 0)",
+      "footage unverified: 1 shot(s) under a feature line come from unlabelled sources: look at qa/P02H3.jpg"
+     ]
+    },
+    {
+     "name": "LC_261208_VintageBag_Christmas_B064_P02_H4_susanhonest",
+     "kind": "video",
+     "fp": "v|most bags look fine online and disappoint at your door.|",
+     "label": "Most bags look fine online and disappoint at your door.",
+     "flags": [
+      "scorecard: speech 82% (target >= 85%); 1 repeated shots (target <= 0)",
+      "footage unverified: 1 shot(s) under a feature line come from unlabelled sources: look at qa/P02H4.jpg"
+     ]
+    },
+    {
+     "name": "LC_261208_VintageBag_Christmas_B064_P03_H1_tooflashy",
+     "kind": "video",
+     "fp": "v|think this bag is too flashy? watch it close with one hand.|",
+     "label": "Think this bag is too flashy? Watch it close with one hand.",
+     "flags": [
+      "length 51.6s (want 55-85s)",
+      "scorecard: speech 77% (target >= 85%); 1 repeated shots (target <= 0)",
+      "footage unverified: 1 shot(s) under a feature line come from unlabelled sources: look at qa/P03H1.jpg"
+     ]
+    },
+    {
+     "name": "LC_261208_VintageBag_Christmas_B064_P03_H2_tooflashy",
+     "kind": "video",
+     "fp": "v|before you skip this bag as too flashy, see it crossbody.|",
+     "label": "Before you skip this bag as too flashy, see it crossbody.",
+     "flags": [
+      "scorecard: speech 77% (target >= 85%); 1 repeated shots (target <= 0)",
+      "footage unverified: 1 shot(s) under a feature line come from unlabelled sources: look at qa/P03H2.jpg"
+     ]
+    },
+    {
+     "name": "LC_261208_VintageBag_Christmas_B064_P03_H3_tooflashy",
+     "kind": "video",
+     "fp": "v|watch the strap turn this flashy bag into an everyday crossbody.|",
+     "label": "Watch the strap turn this flashy bag into an everyday crossbody.",
+     "flags": [
+      "scorecard: speech 78% (target >= 85%); 1 repeated shots (target <= 0)",
+      "footage unverified: 1 shot(s) under a feature line come from unlabelled sources: look at qa/P03H3.jpg"
+     ]
+    },
+    {
+     "name": "LC_261208_VintageBag_Christmas_B064_P03_H4_tooflashy",
+     "kind": "video",
+     "fp": "v|worried this bag is a bit much for your everyday?|",
+     "label": "Worried this bag is a bit much for your everyday?",
+     "flags": [
+      "scorecard: speech 78% (target >= 85%); 1 repeated shots (target <= 0)",
+      "footage unverified: 1 shot(s) under a feature line come from unlabelled sources: look at qa/P03H4.jpg"
+     ]
     }
    ]
   }
