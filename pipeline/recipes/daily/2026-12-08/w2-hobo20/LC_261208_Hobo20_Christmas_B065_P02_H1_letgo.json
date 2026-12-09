@@ -132,12 +132,22 @@
    "vo": "V02_c3.mp3",
    "broll": [
     [
+     "1juPX-JUyhBssX6HkWEaTlZSS1WdrwQZz",
+     0.43,
+     1.0,
+     {
+      "at": 0,
+      "shows_line": "But this bag keeps itself shut."
+     }
+    ],
+    [
      "1d-NfhyXONZdjfr9UBSKd99VUPx9mK7HB",
      26.34,
      1.0,
      {
-      "at": 0,
-      "shows_line": "But this bag keeps itself shut. The two zips on top clip together and lock,"
+      "at": 6,
+      "shows_line": "The two zips on top clip together and lock,",
+      "natural": true
      }
     ],
     [
@@ -187,7 +197,16 @@
      1.0,
      {
       "at": 7,
-      "shows_line": "right by your hand. You get it out without opening the whole bag."
+      "shows_line": "right by your hand."
+     }
+    ],
+    [
+     "1bB8OfvwRbPoQQ28PSlfHXd_r_a0j_o7K",
+     0.83,
+     1.0,
+     {
+      "at": 11,
+      "shows_line": "You get it out without opening the whole bag."
      }
     ]
    ],
@@ -222,16 +241,13 @@
      }
     ],
     [
-     "1LjAWEgVKoyk8HQT1E76DkNhbKitLJLPJ",
-     0.1,
+     "10j9-dvCZTDz7C9i8bYCyk7IS0aN3FKCs",
+     3.5,
      1.0,
      {
       "at": 7,
       "shows_line": "and it's cut-resistant.",
-      "focus": [
-       0.42,
-       0.55
-      ]
+      "natural": true
      }
     ],
     [
@@ -445,7 +461,7 @@
   "block": 8,
   "word": "50",
   "title": "50% OFF",
-  "sub": "+ FREE WALLET FOR HER"
+  "sub": "+ FREE POUCH WALLET"
  },
  "end_photo": "site/hobo_2_0_colour_beige.jpg",
  "end_offer": "50% OFF",
