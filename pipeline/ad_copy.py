@@ -601,7 +601,10 @@ def write(out, seed=1):
         order = [f.upper() for f in s.get("features") or s.get("ticks") or []] or None     # the static's own tags first
         rn = s.get("review_n") or next((r if isinstance(r, int) else r.get("n") for r in s.get("reviews") or []
                                         if isinstance(r, int) or (isinstance(r, dict) and r.get("n"))), None)   # stars
+        n_prob = len(w.problems)
         c = copy_set(main, w, sid, angle, k, tag_order=order, review_n=rn)
+        if own.get(sid):              # a template line the sheet's own copy replaces is no problem (B075: a British 'organised')
+            w.problems[n_prob:] = [x for x in w.problems[n_prob:] if x.get("field") not in own[sid]]
         for f_, t_ in (own.get(sid) or {}).items():
             why = w.why_not(t_, f_, main)
             if why:

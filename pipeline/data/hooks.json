@@ -100,7 +100,7 @@
    {"text": "A soft, slouchy silhouette with a relaxed, unstructured shape.", "type": "feature", "labels": ["SOFT + SLOUCHY"], "feature": "SOFT + SLOUCHY"},
    {"text": "Anti-theft zips on a bag this relaxed? Look closer.", "type": "curiosity", "labels": ["LOOK CLOSER", "ANTI-THEFT ZIPS"], "feature": "ANTI-THEFT ZIPS"},
    {"text": "Be honest: do you like your bag soft and slouchy?", "type": "question", "labels": ["BE HONEST"]},
-   {"text": "Everything sinking to the bottom of your bag? Thoughtful pockets fix that.", "type": "problem", "labels": ["SOUND FAMILIAR?", "STAY ORGANISED"], "feature": "STAYS ORGANISED"},
+   {"text": "Everything sinking to the bottom of your bag? Thoughtful pockets fix that.", "type": "problem", "labels": ["SOUND FAMILIAR?", "STAY ORGANISED"], "feature": "STAYS ORGANIZED"},
    {"text": "A big, open bag with your valuables on show? Not with these anti-theft zips.", "type": "problem", "labels": ["ANTI-THEFT ZIPS", "BEEN THERE?"], "feature": "ANTI-THEFT ZIPS"},
    {"text": "The Slouchy Set is {off_sp} right now.", "type": "offer", "labels": ["{P} OFF"]},
    {"text": "One gift, three matching pieces.", "type": "gift", "labels": ["3-IN-1 GIFT", "GIFT IDEA"], "feature": "3-PIECE SET"},

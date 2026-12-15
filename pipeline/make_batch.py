@@ -362,7 +362,7 @@ PRODUCTS = {
             ("Effortlessly stylish, with a soft, slouchy silhouette.", "SOFT + SLOUCHY", [["slouchy_set", "brown_lifestyle", 11.3]]),
             ("Three pieces in every set: the bag, a crossbody, and a pouch.", "3-PIECE SET",
              [["slouchy_set", "flatlay", 1.0], ["slouchy_set", "all3_crossbody", 4.0]]),
-            ("Thoughtful pockets keep everything beautifully organised.", "STAYS ORGANISED", [["slouchy_set", "coffee_run", 11.8]]),
+            ("Thoughtful pockets keep everything beautifully organized.", "STAYS ORGANIZED", [["slouchy_set", "coffee_run", 11.8]]),
             ("Secure anti-theft zips and thoughtful pockets keep your valuables safe.", "ANTI-THEFT ZIPS",
              [["slouchy_set", "all3_crossbody", 0.5], ["slouchy_set", "flatlay", 3.5]]),
             ("A relaxed, timeless shape that goes with any outfit.", "TIMELESS LOOK",
