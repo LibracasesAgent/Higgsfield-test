@@ -724,6 +724,14 @@ def image_project_problems(stats, P, W):
             P.append(f"{g}: no \"copy\" block (primary_text_1, primary_text_2, headline_1, headline_2, description) on the project's "
                      f"first static: the 4 designs share copy that tells THEIR story (B068 QA 2026-12-15: the template copy ran a gift "
                      f"line over the keys picture)")
+        for s in ss:                      # the copy block meets Meta's limits here, not first at plan (B072: an emoji in primary_text_1)
+            c = s.get("copy") if isinstance(s.get("copy"), dict) else {}
+            for f, lim in (("primary_text_1", 125), ("headline_1", 40), ("headline_2", 40), ("description", 30)):
+                t = str(c.get(f) or "")
+                if len(t) > lim:
+                    P.append(f"{s.get('id')}: copy {f} is {len(t)} characters (max {lim})")
+                if re.search(r"[\U0001F300-\U0001FAFF\u2600-\u27BF]", t):
+                    P.append(f"{s.get('id')}: copy {f} has an emoji (only primary_text_2 may carry 1-2)")
         if not any(s.get("image_title") for s in ss):
             W.append(f"{g}: no image_title (the project's name in Drive and the tracker: 'I01 – <title>')")
         for key in ("story", "feature"):
