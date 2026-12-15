@@ -2017,8 +2017,10 @@ def plan(a):
         alias_ = {"brown": ["dark_sienna", "sienna", "coffee", "cognac", "tan", "camel", "chocolate"], "navy": ["blue"],
                   "gray": ["grey"], "grey": ["gray"], "wine": ["burgundy"], "burgundy": ["wine", "maroon"],
                   "black": ["galaxy_black"]}   # (B068 2026-12-15: the sheet's "Brown" found no file and fell back to the blue bag)
-        pick_ = []
-        for w_ in [want_] + alias_.get(want_, []) if want_ else []:
+        norm_ = lambda t_: re.sub(r"[^a-z]+", "_", str(t_).lower()).strip("_")   # noqa: E731
+        pick_ = [f_ for n_, f_ in s_colours if want_ and f_ in packs_ and norm_(n_) in [want_] + alias_.get(want_, [])]
+        #        (the product's own colour -> photo map first: a new product's files are 'silhouette_09.jpg', no colour in the name)
+        for w_ in ([want_] + alias_.get(want_, []) if want_ and not pick_ else []):
             pick_ = [f_ for f_ in packs_ if w_ in os.path.basename(f_).lower()]
             if pick_:
                 break
