@@ -191,12 +191,26 @@ def lines_of(d, text, f, max_w):
     return best[1] if best else greedy
 
 
+def lone_word(ls):
+    """A line that is one short word inside a longer text ('Just' alone on B071 S10's sticky note, 2026-12-15)."""
+    return len(" ".join(ls).split()) > 3 and any(len(ln.split()) == 1 and len(ln.strip(".,?!:;")) <= 5 for ln in ls)
+
+
 def block(d, text, maker, size, max_w, max_lines=3, lo=26):
-    """The largest font (from size down) that sets text in at most max_lines lines of max_w."""
+    """The largest font (from size down) that sets text in at most max_lines lines of max_w; a set with one short word alone on
+    a line tries up to 20% smaller for one without."""
     while size > lo:
         f = maker(size)
         ls = lines_of(d, text, f, max_w)
         if len(ls) <= max_lines and all(tw(d, ln, f) <= max_w for ln in ls):
+            if lone_word(ls):
+                s2 = size - 2
+                while s2 >= max(lo, int(size * 0.8)):
+                    f2 = maker(s2)
+                    l2 = lines_of(d, text, f2, max_w)
+                    if len(l2) <= max_lines and all(tw(d, ln, f2) <= max_w for ln in l2) and not lone_word(l2):
+                        return f2, l2
+                    s2 -= 2
             return f, ls
         size -= 2
     f = maker(lo)
@@ -561,9 +575,34 @@ def poster(a, bag, W, H):
         if bs.TRACK[0]:
             bs.note("text", d.textbbox(xy, sub, font=f2), label=sub)
     if offer(a):
-        sticker(c, min(box[2] + 10, W - 135), box[1] + 0.2 * (box[3] - box[1]), 128, offer(a), acc, (255, 255, 255), angle=12)
+        cx, cy = clear_spot(bag, box, 128, W, top=y + 4, bottom=H - 105 - (f2.size * 1.2 if f2 else 0))
+        sticker(c, cx, cy, 128, offer(a), acc, (255, 255, 255), angle=12)
     brand(d, W, H - 64, ink)
     return c
+
+
+def clear_spot(bag, box, r, W, top, bottom):
+    """Where a sticker of radius r covers the least of the placed bag: beside its top right corner (the default), its top left,
+    or a little higher or lower (B071 S12 2026-12-15: the top right corner sat on the hobo's handle and D-ring)."""
+    x0, y0, x1, y1 = box
+    m = np.asarray(fit_h(bag, x1 - x0, y1 - y0).getchannel("A")) > 60
+    h = y1 - y0
+    lo_x, hi_x = r + 12, W - r - 12
+    cands = []
+    for fy in (0.2, 0.05, 0.35, 0.5):
+        cands.append((min(x1 + 10, W - 135), y0 + fy * h))
+        cands.append((max(x0 - 10, 135), y0 + fy * h))
+    best = None
+    yy, xx = np.mgrid[0:m.shape[0], 0:m.shape[1]]
+    for i, (cx, cy) in enumerate(cands):
+        cx = min(max(cx, lo_x), hi_x)
+        cy = min(max(cy, top + r), bottom - r)
+        inside = ((xx + x0 - cx) ** 2 + (yy + y0 - cy) ** 2) <= (0.92 * r) ** 2
+        cover = int((inside & m).sum())
+        key = (cover > 0.02 * math.pi * r * r, cover, i)
+        if best is None or key < best[0]:
+            best = (key, (cx, cy))
+    return best[1]
 
 
 LOOKS = {"bigword": bigword, "letter": letter, "callout": callout, "split": split, "bigpct": bigpct, "paper": paper, "poster": poster}
