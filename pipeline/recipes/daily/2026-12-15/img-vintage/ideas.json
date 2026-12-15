@@ -1,0 +1,334 @@
+{
+ "product": "Vintage Bag",
+ "theme": "christmas",
+ "date": "2026-12-15",
+ "request": "Image ads only, all bags after the Hobo Bag test B068 (owner 2026-12-15: 'these are not bad, do for all remaining'): 4 image projects x 4 variations. Ideas from Pinterest, each project unique, the 4 variations of a project are the same story in clearly different designs.",
+ "research": [
+  "The Vintage Bag's own winners: MAX-33-H5 (Susan, 'three reasons women choose my vintage bag over designer bags', 203 days in the Ad Library, $4,501 at ROAS 3.57 in the 30-day check) makes two promises in plain words: a classic look that won't date ('you won't be embarrassed by this bag in 10 years like you will be with trendy ones') and a small bag that still holds the essentials ('the divided compartments fit your phone, wallet, keys'). I01 and I03 take one each.",
+  "C9_V2 (Vintage, ROAS 2.84, CPA $22.6) and the 68-day Ad Library ad of the 61-year-old customer both open on the same doubt said out loud: 'too flashy for me'. I02 takes that doubt (said as 'too dressy for every day?', no age) and answers it with the packet's strap fact. The real-customer clip vin_becky_testimony ('it opens up and all of my stuff fits in it ... it clasps and it buttons ... carry it as a handbag or put it over and carry it across') backs I01, I02 and I04 in a customer's own words.",
+  "Weekly brief 30 Nov - 6 Dec (stale, 8.2 days): the 'Slouchy Vintage' group is the Vintage Bag (make_batch PRODUCT_KEYS): ACH-YURA-231-H1 ROAS 3.41 (27 purchases, increase) and ACH-ANT-BRUNO-288-H4 2.87 (keep). No transcript of either is in the repo, so the story mechanics come from 33-H5 and C9_V2.",
+  "Our statics that sold (performance.json, Oct 6 - Nov 4): simple, one idea + the offer: S09 pick your colour (2.93, 76 purchases), B017 S04 'Yes, the zip locks.' (a doubt answered in one line, 2.46). Question / doubt openings beat offer openings (52% / 2.45 vs 43% / 1.39). Julian 2026-11-05: 'I like gifting angle for Christmas.' Vintage statics B029 / B050 got too little spend to judge.",
+  "What the Vintage Bag already ran (novelty log, 52 static captions B029-B064): the one-snap clasp about 10 times ('One snap. Shut.', 'Shuts with one hand.', 'Snap. Sip. Go.'), phone / wallet / keys 'each in its spot' 7 times, handbag-or-crossbody 5 times, a gift for Mum 8 times; never the classic-not-a-trend promise, never the 'it looks small' doubt, never the 'too dressy' doubt. New words for every line here; the one-hand clasp returns as proof: the fastened snap in plain view, in a bike-basket moment and three designs built around the snap.",
+  "Ad Library: a fresh read from the Higgsfield sandbox was blocked last session; docs/research/2026-12-converting-stories.md (read 2026-12-07) is the source: features land as the end of an annoyance with its consequence, the doubt said out loud, plain spoken words.",
+  "Design: docs/references/statics (README + typography / editorial / flatlay sheets), the B068 contact sheet the owner approved, and 390 fresh pins from 22 searches of my own ($OUT/refs/sheet_0-10.jpg, $OUT/extra/refs/sheet_0-6.jpg). Each of the 16 designs follows its own pin: $OUT/refs/chosen.jpg. None of B068's 8 pins or 4 own formats is reused; none of the Vintage Bag's 33 earlier ad formats is reused.",
+  "Packshots: the site's four colours (Ginger Brown, Black, Chocolate, Red) are the only references; every project shows all four. The Vintage Bag has no gift (50% off + free shipping only) and no reviews in reviews.json, so no static promises a wallet and no story / quotes layout is used.",
+  "Cold read 2026-12-15 (coordinator): I04 coffee premise did not land (no hand can be shown, coffee put down, not a felt problem): rebuilt as proof / ONE-HAND CLASP, the fastened snap visible in a moment where a shut bag matters (a bike basket) and in three designs that put the snap at the center; I03 lines made distinct; I01 / I02 lines simplified; the product name in at least one ad per project; each project's copy keeps to its own story."
+ ],
+ "projects": [],
+ "statics": [
+  {
+   "id": "S01",
+   "image_project": "I01",
+   "image_title": "Small bag: your phone, wallet and keys fit",
+   "ref_pin": "/tmp/run/img-vintage/refs/img/009.jpg",
+   "layout": "ad",
+   "format": "flat_lay",
+   "words": [
+    "It looks small.",
+    "Phone, wallet and keys fit.",
+    "50% OFF"
+   ],
+   "headline": "Phone, wallet and keys fit.",
+   "story": "problem_fix",
+   "feature": "ROOM FOR EVERYTHING",
+   "idea": "A 'what fits' flat lay after pin 009 (a bag in the middle of a linen bed, the day's things laid around it): the closed red bag with a phone, a slim wallet and the house keys in a neat row under it, so the eye counts the three things while the line says the doubt and its answer.",
+   "scene": {
+    "colour": "Red",
+    "prompt": "Seen from directly above on a softly crumpled warm-white linen sheet in daylight: the closed red bag lies in the middle with its strap curving beside it; below it, in a neat row, a smartphone in a plain beige case lying on its back, a slim tan leather wallet and a ring of three brass house keys; a small sprig of dried eucalyptus at one edge; gentle natural shadows; the top band of the sheet calm and clear for the headline, a calm strip at the bottom for the offer."
+   },
+   "copy": {
+    "primary_text_1": "It looks small. But your phone, wallet and keys all fit.\nThe Vintage Bag is 50% off.",
+    "primary_text_2": "The Vintage Bag looks small.\nBut there's room for your phone, wallet and keys.\nIt's 50% off right now. Free shipping on every order.",
+    "headline_1": "Your Phone, Wallet and Keys Fit",
+    "headline_2": "The Vintage Bag, 50% Off",
+    "description": "Free shipping"
+   }
+  },
+  {
+   "id": "S02",
+   "image_project": "I01",
+   "image_title": "Small bag: your phone, wallet and keys fit",
+   "ref_pin": "/tmp/run/img-vintage/refs/img/087.jpg",
+   "layout": "poster",
+   "look": "bigword",
+   "story": "problem_fix",
+   "feature": "ROOM FOR EVERYTHING",
+   "palette": "sage",
+   "colour": "Black",
+   "idea": "A big-word poster after pin 087 (GLOW: giant letters set behind the product, one small line): SMALL set giant tone on tone on sage, the black bag over it, and one line that turns the word around: it holds your phone, wallet and keys.",
+   "word": "SMALL",
+   "headline": "Holds your phone, wallet and keys."
+  },
+  {
+   "id": "S03",
+   "image_project": "I01",
+   "image_title": "Small bag: your phone, wallet and keys fit",
+   "ref_pin": "/tmp/run/img-vintage/refs/img/237.jpg",
+   "layout": "poster",
+   "look": "letter",
+   "story": "problem_fix",
+   "feature": "ROOM FOR EVERYTHING",
+   "palette": "cream",
+   "colour": "Ginger Brown",
+   "idea": "A type poster after pin 237 (TRENDY: the bag set into the letters of a giant word): ROOM with the small ginger bag standing in for its O, and the line says it in full right under it, so ROOM can only mean room in the bag.",
+   "word": "ROOM",
+   "headline": "Room for phone, wallet, keys.",
+   "sub": "The Vintage Bag only looks small."
+  },
+  {
+   "id": "S04",
+   "image_project": "I01",
+   "image_title": "Small bag: your phone, wallet and keys fit",
+   "ref_pin": "/tmp/run/img-vintage/refs/img/x017.jpg",
+   "layout": "poster",
+   "headline": "Small bag.",
+   "story": "problem_fix",
+   "feature": "ROOM FOR EVERYTHING",
+   "idea": "2D poster (split) in place of the AI 'label_tape' ad, same story and words. A label-maker still life after pin x017 (a label maker and its tape on a sunny desk): the line itself is punched out on two strips of black label tape stuck on the wall above the chocolate bag (SMALL BAG. / PHONE, WALLET, KEYS FIT.), the way people label what goes where.",
+   "look": "split",
+   "sub": "Phone, wallet, keys fit.",
+   "word": "Vintage Bag",
+   "ticks": [
+    "Your phone",
+    "Your wallet",
+    "Your keys"
+   ]
+  },
+  {
+   "id": "S05",
+   "image_project": "I02",
+   "image_title": "Dressy bag, everyday crossbody",
+   "ref_pin": "/tmp/run/img-vintage/refs/img/228.jpg",
+   "layout": "poster",
+   "look": "poster",
+   "story": "ways",
+   "feature": "ADJUSTABLE STRAP",
+   "palette": "butter",
+   "colour": "Red",
+   "idea": "A printed street poster after pin 228 ('DO YOU NEED A NEW HANDBAG?': a bold condensed question on yellow): the doubt the Vintage winners say out loud ('too flashy for me'), asked in big black caps over the red bag, and the answer in one bold line: wear it crossbody.",
+   "headline": "Too dressy for every day?",
+   "sub": "Wear it crossbody.",
+   "copy": {
+    "primary_text_1": "Think it's too dressy for every day? Make the strap long and wear it crossbody.\nThe Vintage Bag is 50% off.",
+    "primary_text_2": "The strap on the Vintage Bag adjusts.\nShort, it's a handbag for dinner.\nLong, it's a crossbody for every day.\nIt's 50% off right now. Free shipping on every order.",
+    "headline_1": "Dressy Bag, Everyday Crossbody",
+    "headline_2": "50% Off the Vintage Bag",
+    "description": "Handbag or crossbody"
+   }
+  },
+  {
+   "id": "S06",
+   "image_project": "I02",
+   "image_title": "Dressy bag, everyday crossbody",
+   "ref_pin": "/tmp/run/img-vintage/refs/img/238.jpg",
+   "layout": "poster",
+   "look": "callout",
+   "story": "ways",
+   "feature": "ADJUSTABLE STRAP",
+   "palette": "blush",
+   "colour": "Chocolate",
+   "idea": "A callout poster after pin 238 ('Your everyday luxury companion ... for a walk, for restaurant, to work': handwritten labels around a small bag): the chocolate bag big, the product name under a serif line that answers the dressy doubt, and two handwritten labels on thin lines to the strap: Long strap: crossbody. Short strap: handbag.",
+   "headline": "Dressy, and made for every day.",
+   "points": [
+    {
+     "x": 0.06,
+     "y": 0.75,
+     "text": "Adjustable strap"
+    },
+    {
+     "x": 0.8,
+     "y": 0.12,
+     "text": "Handbag or crossbody"
+    }
+   ],
+   "sub": "The Vintage Bag"
+  },
+  {
+   "id": "S07",
+   "image_project": "I02",
+   "image_title": "Dressy bag, everyday crossbody",
+   "ref_pin": "/tmp/run/img-vintage/refs/img/x042.jpg",
+   "layout": "poster",
+   "headline": "Not just for nights out.",
+   "story": "ways",
+   "feature": "ADJUSTABLE STRAP",
+   "idea": "2D poster (letter) in place of the AI 'chair_colorset' ad, same story and words. A chair still life after pin x042 (an orange bag on a bentwood chair, cobalt wall, green floor): the black bag waits on an everyday kitchen chair with its strap let out long to the floor; the line turns the dressy doubt around: not just for nights out, make the strap long and wear it crossbody.",
+   "look": "letter",
+   "sub": "Make the strap long. Wear it crossbody.",
+   "word": "NOT"
+  },
+  {
+   "id": "S08",
+   "image_project": "I02",
+   "image_title": "Dressy bag, everyday crossbody",
+   "ref_pin": "/tmp/run/img-vintage/refs/img/x063.jpg",
+   "layout": "ad",
+   "format": "clothes_rail",
+   "format_name": "Clothes rail at home",
+   "people": "none",
+   "art": "A real, candid interior photograph of a bright bedroom corner: a simple black metal clothes rail with everyday clothes on wooden hangers (a denim jacket, a striped tee, a cream knit, a white shirt), white sneakers on the oak floor below, warm sunlight falling through blinds in soft stripes on the white wall, real fabric and leather texture; the bag hangs large and in sharp focus from the end of the rail by its long strap; the two lines set large in a clean black serif on the calm white wall beside the rail, the offer on a solid terracotta round label under them; nobody in the room.",
+   "words": [
+    "Handbag for dinner.",
+    "Crossbody every day.",
+    "50% OFF"
+   ],
+   "headline": "Handbag for dinner. Crossbody every day.",
+   "story": "ways",
+   "feature": "ADJUSTABLE STRAP",
+   "idea": "A clothes-rail corner after pin x063 (a black rail of everyday clothes in striped sunlight, a bag hanging from it): the ginger bag hangs among a denim jacket and a striped tee, the everyday wardrobe it goes with; the two lines say the two ways the strap gives it.",
+   "scene": {
+    "colour": "Ginger Brown",
+    "prompt": "The closed ginger brown bag hangs by its long strap from the right end of a black metal clothes rail in a sunny bedroom, beside a denim jacket and a striped tee on wooden hangers, white sneakers on the oak floor below; soft striped sunlight on the white wall; the left part of the wall calm and clear for the words."
+   }
+  },
+  {
+   "id": "S09",
+   "image_project": "I03",
+   "image_title": "A gift that won't go out of style",
+   "ref_pin": "/tmp/run/img-vintage/refs/img/121.jpg",
+   "layout": "ad",
+   "format": "museum_plinth",
+   "format_name": "Museum display",
+   "people": "none",
+   "art": "A real photograph inside a quiet, empty contemporary gallery: white walls, a pale polished concrete floor, one soft overhead spotlight; the bag displayed alone on a tall white plinth like a museum piece, with real shadows; an oversized museum wall label (a white card mounted on the wall beside the plinth) carries the words in crisp black type, large enough to read on a phone: the small brand line on top, the main line large under it; the offer on a large solid red round dot sticker on the wall beside the label; nobody in the gallery.",
+   "words": [
+    "LIBRA CASES",
+    "The Vintage Bag. Never out of style.",
+    "50% OFF"
+   ],
+   "headline": "The Vintage Bag. Never out of style.",
+   "story": "gift",
+   "idea": "A museum display after pin 121 (one object alone on a white plinth, its museum label beside it): the red bag shown like a classic in a gallery, a slim green ribbon on its strap (the one Christmas touch: the bag is the gift), and the wall label names it and says why it lasts as a gift: The Vintage Bag. Never out of style.",
+   "scene": {
+    "colour": "Red",
+    "prompt": "The closed red bag stands on top of a tall white plinth in the middle of an empty white gallery, a slim dark-green satin ribbon tied in a small bow on its strap; soft spotlight from above, a gentle shadow on the plinth; on the wall to the left of the plinth a large white museum label card at eye level; the floor and the far wall calm and empty."
+   },
+   "copy": {
+    "primary_text_1": "Shopping for her? Skip the trend and give her a classic.\nThe Vintage Bag is 50% off.",
+    "primary_text_2": "The Vintage Bag has a classic, vintage-style shape.\nIt's the kind of bag that won't go out of style.\nGive her a bag she'll carry every day.\nIt's 50% off right now. Free shipping on every order. 🎁",
+    "headline_1": "A Gift That Won't Go Out of Style",
+    "headline_2": "The Vintage Bag, 50% Off",
+    "description": "Free shipping"
+   }
+  },
+  {
+   "id": "S10",
+   "image_project": "I03",
+   "image_title": "A gift that won't go out of style",
+   "ref_pin": "/tmp/run/img-vintage/refs/img/070.jpg",
+   "layout": "ad",
+   "format": "retro_print_photo",
+   "format_name": "1960s print-ad photo",
+   "people": "none",
+   "art": "A real color photograph styled like a 1960s magazine print advertisement: a flat pale-turquoise studio backdrop, the bag as the hero in the middle, two simple modern props beside it (a folded cream silk scarf and a small unlabeled glass perfume bottle), warm, slightly faded film colors and fine grain like an old printed page; a big rounded retro serif headline in deep brown across the top, the offer inside a red-and-cream retro starburst in a lower corner, the brand line small at the bottom; no other copy, nobody in the picture.",
+   "words": [
+    "Give her a classic, not a trend.",
+    "50% OFF",
+    "LIBRA CASES"
+   ],
+   "headline": "Give her a classic, not a trend.",
+   "story": "gift",
+   "idea": "A 1960s print-ad photo after pin 070 (a frame purse as the hero of an old magazine page, a big serif headline): the vintage bag in the look of the era it comes from, a folded silk scarf and a small perfume bottle beside it, a slim red ribbon on its strap; the headline is what a friend would tell you: give her a classic, not a trend.",
+   "scene": {
+    "colour": "Chocolate",
+    "prompt": "The closed chocolate bag stands in the center on a pale turquoise seamless backdrop, a slim red satin ribbon tied in a small bow on its strap; a folded cream silk scarf lies in front of it and a small unlabeled glass perfume bottle stands beside it; soft even studio light, a gentle shadow; the top third of the backdrop calm and clear for the headline."
+   }
+  },
+  {
+   "id": "S11",
+   "image_project": "I03",
+   "image_title": "A gift that won't go out of style",
+   "ref_pin": "/tmp/run/img-vintage/refs/img/240.jpg",
+   "layout": "poster",
+   "look": "bigword",
+   "story": "gift",
+   "palette": "cranberry",
+   "colour": "Black",
+   "idea": "A big-word poster after pin 240 (STYLE set giant behind a bag, one calm serif line): GIFT set giant tone on tone on cranberry, the black bag over it, and one plain line: wrap a bag she'll keep.",
+   "word": "GIFT",
+   "headline": "Wrap a bag she'll keep."
+  },
+  {
+   "id": "S12",
+   "image_project": "I03",
+   "image_title": "A gift that won't go out of style",
+   "ref_pin": "/tmp/run/img-vintage/refs/img/105.jpg",
+   "layout": "poster",
+   "look": "paper",
+   "story": "gift",
+   "palette": "pine",
+   "colour": "Ginger Brown",
+   "idea": "A scrapbook page after pin 105 (polaroids and a handwritten note on a desk): the ginger bag in a taped polaroid, a yellow sticky note in handwriting like a real gift-list note (her everyday bag, gift-wrapped), a torn strip with the 50%.",
+   "headline": "Her everyday bag, under the tree."
+  },
+  {
+   "id": "S13",
+   "image_project": "I04",
+   "image_title": "Snaps shut with one hand",
+   "ref_pin": "/tmp/run/img-vintage/refs/img/y012.jpg",
+   "layout": "poster",
+   "headline": "Bumpy ride?",
+   "story": "proof",
+   "feature": "ONE-HAND CLASP",
+   "idea": "2D poster (poster) in place of the AI 'bike_basket' ad, same story and words. A bike-basket street photo after pin y012 (a bag alone in the front basket of a parked bike on a city street): the ginger bag in the basket with its tab snapped down and the brass snap in plain view, the one moment where a shut bag matters without anyone in the picture; the line asks the worry and the picture answers it.",
+   "copy": {
+    "primary_text_1": "Bumpy ride home? The Vintage Bag snaps shut with one hand.\nThe Vintage Bag is 50% off.",
+    "primary_text_2": "One press on the clasp and the Vintage Bag is shut.\nIt takes just one hand.\nIt's 50% off right now. Free shipping on every order.",
+    "headline_1": "It Snaps Shut With One Hand",
+    "headline_2": "50% Off + Free Shipping",
+    "description": "Free shipping"
+   },
+   "look": "poster",
+   "sub": "It's snapped shut."
+  },
+  {
+   "id": "S14",
+   "image_project": "I04",
+   "image_title": "Snaps shut with one hand",
+   "ref_pin": "/tmp/run/img-vintage/refs/img/162.jpg",
+   "layout": "poster",
+   "look": "bigpct",
+   "story": "proof",
+   "feature": "ONE-HAND CLASP",
+   "palette": "cocoa",
+   "colour": "Black",
+   "idea": "A giant-numeral sale poster after pin 162 ('50 %' filling a red page, one plain line under it): 50% in giant cream numerals on a coffee-brown page, the real black packshot over them with its snap tab on the front, and one line with the product name and the fact.",
+   "headline": "The Vintage Bag snaps shut one-handed."
+  },
+  {
+   "id": "S15",
+   "image_project": "I04",
+   "image_title": "Snaps shut with one hand",
+   "ref_pin": "/tmp/run/img-vintage/refs/img/082.jpg",
+   "layout": "ad",
+   "format": "circle_poster",
+   "format_name": "Bold circle poster studio",
+   "people": "none",
+   "art": "A real studio photograph composed like a bold minimal product poster: a warm cream seamless backdrop with one large flat cobalt-blue painted circle behind the bag, the bag standing front-on in the middle of the circle so its fastened tab and brass snap are the center of the picture, crisp studio light with a short real shadow; the line set big in a heavy black condensed sans at the top, left-aligned, the offer in a solid black rounded label at the bottom; nothing else, nobody.",
+   "words": [
+    "Snaps shut. Stays shut.",
+    "50% OFF"
+   ],
+   "headline": "Snaps shut. Stays shut.",
+   "story": "proof",
+   "feature": "ONE-HAND CLASP",
+   "idea": "A bold circle poster after pin 082 (ICED COFFEE: the product in front of a big flat circle, heavy condensed type): the red bag front-on in the middle of a cobalt circle, the fastened brass snap dead center, and four words that say what it does.",
+   "scene": {
+    "colour": "Red",
+    "prompt": "The closed red bag stands front-on on a cream tabletop in front of a large flat cobalt-blue circle painted on the cream wall, its front tab snapped down over the brass snap in the exact center of the picture, the strap arching above; soft studio light from the left, a short shadow; the top third calm and clear for the line."
+   }
+  },
+  {
+   "id": "S16",
+   "image_project": "I04",
+   "image_title": "Snaps shut with one hand",
+   "ref_pin": "/tmp/run/img-vintage/refs/img/x093.jpg",
+   "layout": "poster",
+   "headline": "Snaps shut with one hand.",
+   "story": "proof",
+   "feature": "ONE-HAND CLASP",
+   "idea": "2D poster (paper) in place of the AI 'sunbeam_snap' ad, same story and words. A sunbeam still life after pin x093 (a bag in one hard beam of sun, the clasp catching the light): the chocolate bag alone on a terracotta set, the beam lands on the fastened snap so the eye goes straight to it, and the line is the packet's fact word for word.",
+   "look": "paper"
+  }
+ ]
+}

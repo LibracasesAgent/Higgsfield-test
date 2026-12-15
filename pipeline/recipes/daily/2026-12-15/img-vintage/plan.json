@@ -1,0 +1,91 @@
+{
+ "prefix": "LC_261215_VintageBag_Christmas_B073",
+ "rev": 1,
+ "batch_id": {
+  "id": "B073",
+  "n": 73,
+  "rev": 1
+ },
+ "created": "2026-12-15",
+ "request": "Image ads only, all bags after the Hobo Bag test B068: Vintage Bag, 4 image projects x 4 designs.",
+ "product": "Vintage Bag",
+ "product_key": "vintage",
+ "product_source": "built-in",
+ "theme": "christmas",
+ "theme_name": "Christmas",
+ "offer": "50% off",
+ "statics": [
+  "LC_261215_VintageBag_Christmas_B073_S01_flatlay",
+  "LC_261215_VintageBag_Christmas_B073_S02_posterbigword",
+  "LC_261215_VintageBag_Christmas_B073_S03_posterletter",
+  "LC_261215_VintageBag_Christmas_B073_S04_postersplit",
+  "LC_261215_VintageBag_Christmas_B073_S05_posterposter",
+  "LC_261215_VintageBag_Christmas_B073_S06_postercallout",
+  "LC_261215_VintageBag_Christmas_B073_S07_posterletter",
+  "LC_261215_VintageBag_Christmas_B073_S08_clothesrail",
+  "LC_261215_VintageBag_Christmas_B073_S09_museumplinth",
+  "LC_261215_VintageBag_Christmas_B073_S10_retroprintph",
+  "LC_261215_VintageBag_Christmas_B073_S11_posterbigword",
+  "LC_261215_VintageBag_Christmas_B073_S12_posterpaper",
+  "LC_261215_VintageBag_Christmas_B073_S13_posterposter",
+  "LC_261215_VintageBag_Christmas_B073_S14_posterbigpct",
+  "LC_261215_VintageBag_Christmas_B073_S15_circleposter",
+  "LC_261215_VintageBag_Christmas_B073_S16_posterpaper"
+ ],
+ "videos": [],
+ "tts_lines": 0,
+ "tts_dupes": {},
+ "est_credits": 0.0,
+ "budget": 1000.0,
+ "colour_images": {
+  "Ginger Brown": "/tmp/run/img-vintage/site/vintage_colour_ginger_brown.jpg",
+  "Black": "/tmp/run/img-vintage/site/vintage_colour_black.jpg",
+  "Chocolate": "/tmp/run/img-vintage/site/vintage_colour_chocolate.jpg",
+  "Red": "/tmp/run/img-vintage/site/vintage_colour_red.jpg"
+ },
+ "packshots": [
+  "/tmp/run/img-vintage/site/vintage_colour_ginger_brown.jpg",
+  "/tmp/run/img-vintage/site/vintage_colour_black.jpg",
+  "/tmp/run/img-vintage/site/vintage_colour_chocolate.jpg",
+  "/tmp/run/img-vintage/site/vintage_colour_red.jpg"
+ ],
+ "brief": null,
+ "ai": {
+  "stills": 9,
+  "clips": 0,
+  "est_credits": 18,
+  "budget": {
+   "cap": 1000.0,
+   "tts_est": 0.0,
+   "reserve": 8.0
+  },
+  "scenes": [
+   "p00_s01_flat_lay",
+   "p00_s04_label_tape",
+   "p00_s07_chair_colorset",
+   "p00_s08_clothes_rail",
+   "p00_s09_museum_plinth",
+   "p00_s10_retro_print_photo",
+   "p00_s13_bike_basket",
+   "p00_s15_circle_poster",
+   "p00_s16_sunbeam_snap"
+  ],
+  "next": "python3 pipeline/ai_gen.py show --out /tmp/run/img-vintage"
+ },
+ "winners_source": null,
+ "winners_note": null,
+ "winners_used": [],
+ "unmatched_winners": [],
+ "warnings": [
+  "Vintage Bag: reviews [6, 7, 9] left out: reviews.json does not say they are about this bag (Julian 2026-11-19: quotes only from reviews of the bag in the ad)",
+  "ideas: playbook keep_winners: no value static in this batch: a batch of 6+ statics carries the proven winners' layouts (pick your colour ROAS 2.93; set value 2.57) next to the new formats",
+  "ideas: 9 AI statics of 16 (9 designed ads, 0 studio scenes; about 9 credits plus retries)",
+  "re-plan: keeps batch number B073 (planned in this --out, not uploaded yet)",
+  "Vintage Bag has 13 earlier batch(es) in the novelty log: the statics start 13 step(s) further in their photo / headline cycle (other photos and captions than before)"
+ ],
+ "winner_reviews": false,
+ "seed": 1,
+ "hooks": 1,
+ "pipeline": "catalog",
+ "video_format": "classic"
+}

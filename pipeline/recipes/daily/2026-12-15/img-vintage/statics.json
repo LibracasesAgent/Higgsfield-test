@@ -1,0 +1,225 @@
+{
+ "ads": [
+  {
+   "layout": "ad",
+   "photo": "ai/AS01.png",
+   "format": "flat_lay",
+   "words": [
+    "It looks small.",
+    "Phone, wallet and keys fit.",
+    "50% OFF"
+   ],
+   "headline": "Phone, wallet and keys fit.",
+   "name": "LC_261215_VintageBag_Christmas_B073_S01_flatlay",
+   "ai": {
+    "id": "AS01",
+    "scene": "p00_s01_flat_lay",
+    "colour": "Red",
+    "format": "flat_lay"
+   }
+  },
+  {
+   "look": "bigword",
+   "headline": "Holds your phone, wallet and keys.",
+   "word": "SMALL",
+   "palette": "sage",
+   "layout": "poster",
+   "photo": "site_clean/vintage_colour_black.jpg",
+   "name": "LC_261215_VintageBag_Christmas_B073_S02_posterbigword",
+   "pct": 50
+  },
+  {
+   "look": "letter",
+   "headline": "Room for phone, wallet, keys.",
+   "sub": "The Vintage Bag only looks small.",
+   "word": "ROOM",
+   "palette": "cream",
+   "layout": "poster",
+   "photo": "site/vintage_colour_ginger_brown.jpg",
+   "name": "LC_261215_VintageBag_Christmas_B073_S03_posterletter",
+   "pct": 50,
+   "pill_size": 84
+  },
+  {
+   "look": "split",
+   "layout": "poster",
+   "headline": "Small bag.",
+   "sub": "Phone, wallet, keys fit.",
+   "word": "Vintage Bag",
+   "palette": "snow",
+   "photo": "site_clean/vintage_colour_chocolate.jpg",
+   "pct": 50,
+   "name": "LC_261215_VintageBag_Christmas_B073_S04_postersplit",
+   "ticks": [
+    "Your phone",
+    "Your wallet",
+    "Your keys"
+   ]
+  },
+  {
+   "look": "poster",
+   "headline": "Too dressy for every day?",
+   "sub": "Wear it crossbody.",
+   "palette": "butter",
+   "layout": "poster",
+   "photo": "site_clean/vintage_colour_red.jpg",
+   "name": "LC_261215_VintageBag_Christmas_B073_S05_posterposter",
+   "pct": 50
+  },
+  {
+   "look": "callout",
+   "headline": "Dressy, and made for every day.",
+   "sub": "The Vintage Bag",
+   "points": [
+    {
+     "x": 0.06,
+     "y": 0.75,
+     "text": "Adjustable strap"
+    },
+    {
+     "x": 0.8,
+     "y": 0.12,
+     "text": "Handbag or crossbody"
+    }
+   ],
+   "palette": "blush",
+   "layout": "poster",
+   "photo": "site_clean/vintage_colour_chocolate.jpg",
+   "name": "LC_261215_VintageBag_Christmas_B073_S06_postercallout",
+   "pct": 50,
+   "margin": 215,
+   "pill_size": 68
+  },
+  {
+   "look": "letter",
+   "layout": "poster",
+   "word": "NOT",
+   "headline": "Not just for nights out.",
+   "sub": "Make the strap long. Wear it crossbody.",
+   "palette": "red",
+   "photo": "site_clean/vintage_colour_black.jpg",
+   "pct": 50,
+   "pill_size": 64,
+   "name": "LC_261215_VintageBag_Christmas_B073_S07_posterletter"
+  },
+  {
+   "layout": "ad",
+   "photo": "ai/AS04.png",
+   "format": "clothes_rail",
+   "words": [
+    "Handbag for dinner.",
+    "Crossbody every day.",
+    "50% OFF"
+   ],
+   "headline": "Handbag for dinner. Crossbody every day.",
+   "name": "LC_261215_VintageBag_Christmas_B073_S08_clothesrail",
+   "ai": {
+    "id": "AS04",
+    "scene": "p00_s08_clothes_rail",
+    "colour": "Ginger Brown",
+    "format": "clothes_rail"
+   }
+  },
+  {
+   "layout": "ad",
+   "photo": "ai/AS05.png",
+   "format": "museum_plinth",
+   "words": [
+    "LIBRA CASES",
+    "The Vintage Bag. Never out of style.",
+    "50% OFF"
+   ],
+   "headline": "The Vintage Bag. Never out of style.",
+   "name": "LC_261215_VintageBag_Christmas_B073_S09_museumplinth",
+   "ai": {
+    "id": "AS05",
+    "scene": "p00_s09_museum_plinth",
+    "colour": "Red",
+    "format": "museum_plinth"
+   }
+  },
+  {
+   "layout": "ad",
+   "photo": "ai/AS06.png",
+   "format": "retro_print_photo",
+   "words": [
+    "Give her a classic, not a trend.",
+    "50% OFF",
+    "LIBRA CASES"
+   ],
+   "headline": "Give her a classic, not a trend.",
+   "name": "LC_261215_VintageBag_Christmas_B073_S10_retroprintph",
+   "ai": {
+    "id": "AS06",
+    "scene": "p00_s10_retro_print_photo",
+    "colour": "Chocolate",
+    "format": "retro_print_photo"
+   }
+  },
+  {
+   "look": "bigword",
+   "headline": "Wrap a bag she'll keep.",
+   "word": "GIFT",
+   "palette": "cranberry",
+   "layout": "poster",
+   "photo": "site_clean/vintage_colour_black.jpg",
+   "name": "LC_261215_VintageBag_Christmas_B073_S11_posterbigword",
+   "pct": 50
+  },
+  {
+   "look": "paper",
+   "headline": "Her everyday bag, under the tree.",
+   "palette": "pine",
+   "layout": "poster",
+   "photo": "site/vintage_colour_ginger_brown.jpg",
+   "name": "LC_261215_VintageBag_Christmas_B073_S12_posterpaper",
+   "pct": 50
+  },
+  {
+   "look": "poster",
+   "layout": "poster",
+   "headline": "Bumpy ride?",
+   "sub": "It's snapped shut.",
+   "palette": "sage",
+   "photo": "site/vintage_colour_ginger_brown.jpg",
+   "pct": 50,
+   "name": "LC_261215_VintageBag_Christmas_B073_S13_posterposter"
+  },
+  {
+   "look": "bigpct",
+   "headline": "The Vintage Bag snaps shut one-handed.",
+   "palette": "butter",
+   "layout": "poster",
+   "photo": "site_clean/vintage_colour_black.jpg",
+   "name": "LC_261215_VintageBag_Christmas_B073_S14_posterbigpct",
+   "pct": 50
+  },
+  {
+   "layout": "ad",
+   "photo": "ai/AS08.png",
+   "format": "circle_poster",
+   "words": [
+    "Snaps shut. Stays shut.",
+    "50% OFF"
+   ],
+   "headline": "Snaps shut. Stays shut.",
+   "name": "LC_261215_VintageBag_Christmas_B073_S15_circleposter",
+   "ai": {
+    "id": "AS08",
+    "scene": "p00_s15_circle_poster",
+    "colour": "Red",
+    "format": "circle_poster"
+   }
+  },
+  {
+   "look": "paper",
+   "layout": "poster",
+   "headline": "Snaps shut with one hand.",
+   "palette": "blush",
+   "photo": "site_clean/vintage_colour_chocolate.jpg",
+   "pct": 50,
+   "name": "LC_261215_VintageBag_Christmas_B073_S16_posterpaper"
+  }
+ ],
+ "card_photos": []
+}

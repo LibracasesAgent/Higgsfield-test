@@ -1,0 +1,186 @@
+{
+ "prefix": "LC_261215_SilhouetteBag_Christmas_B070",
+ "rev": 1,
+ "batch_id": {
+  "id": "B070",
+  "n": 70,
+  "rev": 1
+ },
+ "created": "2026-12-15",
+ "request": "Image ads only, all bags after the Hobo Bag test B068: Silhouette Bag, 4 image projects x 4 designs.",
+ "product": "Silhouette Bag",
+ "product_key": "silhouette bag",
+ "product_source": "/home/user/Higgsfield-test/pipeline/data/products/silhouette-bag.json",
+ "theme": "christmas",
+ "theme_name": "Christmas",
+ "offer": "50% off",
+ "statics": [
+  "LC_261215_SilhouetteBag_Christmas_B070_S01_knollinggrid",
+  "LC_261215_SilhouetteBag_Christmas_B070_S02_posterposter",
+  "LC_261215_SilhouetteBag_Christmas_B070_S03_posterbigword",
+  "LC_261215_SilhouetteBag_Christmas_B070_S04_hallconsole",
+  "LC_261215_SilhouetteBag_Christmas_B070_S05_garmentrail",
+  "LC_261215_SilhouetteBag_Christmas_B070_S06_deskdusk",
+  "LC_261215_SilhouetteBag_Christmas_B070_S07_posterposter",
+  "LC_261215_SilhouetteBag_Christmas_B070_S08_posterpaper",
+  "LC_261215_SilhouetteBag_Christmas_B070_S09_postersplit",
+  "LC_261215_SilhouetteBag_Christmas_B070_S10_compare",
+  "LC_261215_SilhouetteBag_Christmas_B070_S11_posterbigpct",
+  "LC_261215_SilhouetteBag_Christmas_B070_S12_postercallout",
+  "LC_261215_SilhouetteBag_Christmas_B070_S13_posterpaper",
+  "LC_261215_SilhouetteBag_Christmas_B070_S14_ribbondresse",
+  "LC_261215_SilhouetteBag_Christmas_B070_S15_posterbigword",
+  "LC_261215_SilhouetteBag_Christmas_B070_S16_swingtag"
+ ],
+ "videos": [],
+ "tts_lines": 0,
+ "tts_dupes": {},
+ "est_credits": 0.0,
+ "budget": 1000.0,
+ "colour_images": {
+  "Coffee": "/tmp/run/img-silhouette/photos/00_silhouette_01.jpg",
+  "Black": "/tmp/run/img-silhouette/photos/04_silhouette_09.jpg",
+  "Beige": "/tmp/run/img-silhouette/photos/01_silhouette_10.jpg",
+  "Wine Red": "/tmp/run/img-silhouette/photos/03_silhouette_11.jpg",
+  "Apricot": "/tmp/run/img-silhouette/photos/02_silhouette_12.jpg"
+ },
+ "packshots": [
+  "/tmp/run/img-silhouette/photos/00_silhouette_01.jpg",
+  "/tmp/run/img-silhouette/photos/01_silhouette_10.jpg",
+  "/tmp/run/img-silhouette/photos/02_silhouette_12.jpg",
+  "/tmp/run/img-silhouette/photos/03_silhouette_11.jpg",
+  "/tmp/run/img-silhouette/photos/04_silhouette_09.jpg"
+ ],
+ "brief": null,
+ "ai": {
+  "stills": 10,
+  "clips": 0,
+  "est_credits": 20,
+  "budget": {
+   "cap": 1000.0,
+   "tts_est": 0.0,
+   "reserve": 8.0
+  },
+  "scenes": [
+   "p00_s01_knolling_grid",
+   "p00_s04_hall_console",
+   "p00_s05_garment_rail",
+   "p00_s06_desk_dusk",
+   "p00_s07_dinner_banquette",
+   "p00_s09_macro_detail",
+   "p00_s10_split_compare",
+   "p00_s13_gallery_wall",
+   "p00_s14_ribbon_dresser",
+   "p00_s16_swing_tag"
+  ],
+  "next": "python3 pipeline/ai_gen.py show --out /tmp/run/img-silhouette"
+ },
+ "winners_source": null,
+ "winners_note": null,
+ "winners_used": [],
+ "unmatched_winners": [],
+ "warnings": [
+  "this product already has 1 batch(es): --seed 2 so the statics and hooks differ (redos of this batch: the same flags with --seed 3 --only P02, or --seed 2 --hook-seed 3 --only P02H3)",
+  "ideas: playbook keep_winners: no value static in this batch: a batch of 6+ statics carries the proven winners' layouts (pick your colour ROAS 2.93; set value 2.57) next to the new formats",
+  "ideas: 10 AI statics of 16 (10 designed ads, 0 studio scenes; about 10 credits plus retries)",
+  "colour swatches: packshots matched to the notes' colours by shade: Coffee = P0, Black = P4, Beige = P1, Wine Red = P3, Apricot = P2 (check the colours static / swatches)"
+ ],
+ "winner_reviews": false,
+ "seed": 2,
+ "hooks": 1,
+ "pipeline": "new-product",
+ "video_format": "classic",
+ "intake": {
+  "folder": "Silhouette Bag",
+  "drive_link": "https://drive.google.com/drive/folders/1v7R_rj_faupeQN70uqHe17WEr0Qh7Ljw",
+  "product_file": "pipeline/data/products/silhouette-bag.json",
+  "key": "silhouette bag",
+  "status": "ready",
+  "created": false,
+  "changed": false,
+  "intake": "reused (the folder is unchanged)",
+  "made_by": "the intake, automatically (auto)",
+  "site": "not read (Drive folder only)",
+  "read": {
+   "photos": 12,
+   "photo_kinds": {
+    "packshot": [
+     "P0",
+     "P1",
+     "P2",
+     "P3",
+     "P4"
+    ],
+    "other": [
+     "P5"
+    ],
+    "worn": [
+     "P6",
+     "P7",
+     "P10"
+    ],
+    "detail": [
+     "P8",
+     "P9",
+     "P11"
+    ]
+   },
+   "faces": [
+    "P11"
+   ],
+   "clips": [
+    "silhouette_site_video.mp4 33 s 1080x1080"
+   ],
+   "notes": [
+    "notes.txt"
+   ]
+  },
+  "offer": {
+   "text": "50% off",
+   "price": "59.95",
+   "compare_at": "119.95",
+   "price_source": "notes",
+   "evidence": [
+    "notes price 59.95 vs compare-at 119.95 = 50% off: \"Price: $59.95 (was $119.95) = 50% off. No free gift is mentioned on the product page.\"",
+    "notes say: \"Price: $59.95 (was $119.95) = 50% off.\""
+   ]
+  },
+  "colours": [
+   "Coffee",
+   "Black",
+   "Beige",
+   "Wine Red",
+   "Apricot"
+  ],
+  "features": [
+   "DAY TO NIGHT: Sleek, under-arm bag for nights out, office days and everything in between.",
+   "LUXE FEEL: Smooth, structured feel that looks luxe and softens beautifully with wear.",
+   "SLEEK SHAPE: Elongated silhouette that fits what you need without bulging or warping the shape.",
+   "ROOM FOR EVERYTHING: Room for your phone, wallet, keys and touch-up essentials.",
+   "EASY STRAPS: Slim shoulder straps: on the shoulder or in hand.",
+   "ZIP CLOSURE: Dual zipper closure keeps everything secure and easy to access.",
+   "CLEAN FINISH: Clean stitching and a glossy finish: a quiet-luxury look with blazers and slip dresses."
+  ],
+  "problems": [],
+  "warnings": [
+   "1 photo(s) show faces: never use them in statics"
+  ],
+  "tests": 1,
+  "summary": [
+   "Silhouette Bag: pipeline/data/products/silhouette-bag.json reused (ready, auto; folder unchanged since 2026-10-20; ads made 1x, last 2026-10-20)"
+  ]
+ },
+ "photo_files": {
+  "P0": "photos/00_silhouette_01.jpg",
+  "P1": "photos/01_silhouette_10.jpg",
+  "P2": "photos/02_silhouette_12.jpg",
+  "P3": "photos/03_silhouette_11.jpg",
+  "P4": "photos/04_silhouette_09.jpg",
+  "P5": "photos/05_silhouette_03.jpg",
+  "P6": "photos/06_silhouette_08.jpg",
+  "P7": "photos/07_silhouette_07.jpg",
+  "P8": "photos/08_silhouette_05.jpg",
+  "P9": "photos/09_silhouette_04.jpg",
+  "P10": "photos/10_silhouette_02.jpg"
+ }
+}

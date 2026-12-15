@@ -1,0 +1,145 @@
+{
+ "pass": false,
+ "batch": "B073",
+ "product": "Vintage Bag",
+ "files": {
+  "LC_261215_VintageBag_Christmas_B073_S01_flatlay.png": {
+   "ok": true,
+   "problems": [
+    "note: words exact (It looks small. / Phone, wallet and keys fit. / 50% OFF); real red bag (frame, tab + brass snap, two side swivel clasps, one strap), closed, whole; no person; real linen flat-lay look",
+    "note: the phone has an iPhone-style dual camera (no logo, no name): acceptable"
+   ]
+  },
+  "LC_261215_VintageBag_Christmas_B073_S02_posterbigword.png": {
+   "ok": true,
+   "problems": [
+    "note: real black packshot, words exact (SMALL / Holds your phone, wallet and keys. / 50% OFF sticker / LIBRA CASES), sticker clear of the bag",
+    "note: same template, sage palette and dark-green starburst as S13 (I04): the two read as siblings across projects"
+   ]
+  },
+  "LC_261215_VintageBag_Christmas_B073_S03_posterletter.png": {
+   "ok": true,
+   "problems": [
+    "note: R[bag]OM reads as ROOM with the line under it; words exact; letters clear of the strap",
+    "note: empty band y 76-460 (28% of the height) between LIBRA CASES and the word; bag only ~52% of the width",
+    "note: 'Room for phone, wallet, keys.' is almost word for word the Vintage native static of 2026-10-27 ('Room for phone, wallet and keys.'): another design, the ledger fingerprint passes"
+   ]
+  },
+  "LC_261215_VintageBag_Christmas_B073_S04_postersplit.png": {
+   "ok": true,
+   "problems": [
+    "note: poster stand-in, words SMALL BAG. / Phone, wallet, keys fit. / 50% OFF + the product name VINTAGE BAG and LIBRA CASES (no other words); real chocolate packshot, whole"
+   ]
+  },
+  "LC_261215_VintageBag_Christmas_B073_S05_posterposter.png": {
+   "ok": true,
+   "problems": [
+    "note: words exact (TOO DRESSY FOR EVERY DAY? / WEAR IT CROSSBODY. / 50% OFF / LIBRA CASES); real red packshot; claim true (one adjustable strap)"
+   ]
+  },
+  "LC_261215_VintageBag_Christmas_B073_S06_postercallout.png": {
+   "ok": true,
+   "problems": [
+    "note: words exact incl. the new callouts 'Adjustable strap' / 'Handbag or crossbody'; real chocolate packshot",
+    "note: the 50% OFF pill is the smallest offer in the batch (pill_size 58, ~50 px type): the offer is meant to be a hero element: 80+ would match S03",
+    "note: the 'Adjustable strap' dot sits on the frame's top-left corner, not on the strap; 255 px empty band above the bag"
+   ]
+  },
+  "LC_261215_VintageBag_Christmas_B073_S07_posterletter.png": {
+   "ok": true,
+   "problems": [
+    "note: N[bag]T + 'Not just for nights out.' / 'Make the strap long. Wear it crossbody.' / 50% OFF: words as the brief says; real black packshot; letters clear of the strap",
+    "note: empty band y 76-414 (25%) above the word row; the letter trick repeats S03's in another project"
+   ]
+  },
+  "LC_261215_VintageBag_Christmas_B073_S08_clothesrail.png": {
+   "ok": true,
+   "problems": [
+    "note: words exact; real ginger bag (frame, tab + snap, clasps, strap with a slider), closed, whole, hanging believably; no person; real interior photo look"
+   ]
+  },
+  "LC_261215_VintageBag_Christmas_B073_S09_museumplinth.png": {
+   "ok": true,
+   "problems": [
+    "note: words exact (LIBRA CASES / The Vintage Bag. Never out of style. / 50% OFF); real red bag, ribbon on the strap; empty gallery, no person",
+    "note: 'Never out of style' rests on the site's 'Timeless on the outside': opinion, fine"
+   ]
+  },
+  "LC_261215_VintageBag_Christmas_B073_S10_retroprintph.png": {
+   "ok": true,
+   "problems": [
+    "note: words exact (Give her a classic, not a trend. / 50% OFF / LIBRA CASES); real chocolate bag, closed; no face (the face detector's hit at x689 y681 is the perfume bottle)",
+    "note: the perfume bottle stands in front of the bag's lower-right corner (~150x120 px of the body hidden); the scarf and perfume next to 'Give her ...' could read as a gift set (the Vintage Bag has no gift)"
+   ]
+  },
+  "LC_261215_VintageBag_Christmas_B073_S11_posterbigword.png": {
+   "ok": true,
+   "problems": [
+    "note: words exact (GIFT / Wrap a bag she'll keep. / 50% OFF / LIBRA CASES); real black packshot; sticker clear of the clasp",
+    "note: same bigword template and the same black packshot as S02 (I01)"
+   ]
+  },
+  "LC_261215_VintageBag_Christmas_B073_S12_posterpaper.png": {
+   "ok": true,
+   "problems": [
+    "note: new line 'Her everyday bag, under the tree.' reads right on the sticky note; 50% OFF strip; real ginger packshot in the polaroid"
+   ]
+  },
+  "LC_261215_VintageBag_Christmas_B073_S13_posterposter.png": {
+   "ok": false,
+   "problems": [
+    "BLOCKING layout: one-line headline 'BUMPY RIDE?' (y 110-227) leaves an empty band of 391 px (y 227-618, 29% of the height) above the bag, which sits in the lower half (y ~720-1110): the biggest hole in the batch, against 'the bag big and in the centre, no empty space' (rulebook statics.art). Fix: render the poster again with the headline on two lines at S05's size ('BUMPY' / 'RIDE?'), or the bag larger and moved up so no empty band is over ~15% (S05, the same template, has 197 px). Keep the sheet's words.",
+    "secondary: the line names a moment (a ride) that the stand-in packshot no longer shows (the bike-basket picture is gone); with the layout fixed it still reads ('the bag stays shut'), so no word change is required"
+   ]
+  },
+  "LC_261215_VintageBag_Christmas_B073_S14_posterbigpct.png": {
+   "ok": true,
+   "problems": [
+    "note: words exact (50% OFF / The Vintage Bag snaps shut one-handed. / LIBRA CASES); real black packshot",
+    "note: the bag sits ~70 px left of center (empty zone on the right) and the black bag on cocoa brown has low contrast; readable on a phone"
+   ]
+  },
+  "LC_261215_VintageBag_Christmas_B073_S15_circleposter.png": {
+   "ok": true,
+   "problems": [
+    "note: words exact (Snaps shut. Stays shut. / 50% OFF); real red bag with its one strap shortened to handbag length (no second strap), closed, whole; real studio look",
+    "note: 'Stays shut.' goes one step past the fact ('a clasp that snaps shut with one hand'); compliance passes"
+   ]
+  },
+  "LC_261215_VintageBag_Christmas_B073_S16_posterpaper.png": {
+   "ok": true,
+   "problems": [
+    "note: 'Snaps shut with one hand.' + 50% OFF; real chocolate packshot",
+    "note: the note's handwriting is small (cap height ~35 px, smaller than S12's) and the polaroid/sticky-note template repeats S12 (I03)"
+   ]
+  },
+  "ad_copy.csv": {
+   "ok": true,
+   "problems": [
+    "note: 16 rows, one shared copy per image project, every row fits its picture's story; facts true (50% off, free shipping, one adjustable strap: handbag or crossbody); no price figures, no dates, US English; limits OK (primary text 1 <= 79, headlines <= 33, descriptions <= 20, 1 emoji in I03 only, no em dashes); make_batch.py check: ok, 0 problems",
+    "note: primary_text_1 never carries the offer (I01 and I03 also leave out the product name); the offer is in primary_text_2 and headline_2"
+   ]
+  },
+  "strategy_sheet.md": {
+   "ok": false,
+   "problems": [
+    "STALE (goes to Drive with the batch; ideas.json goes into the committed specs): it still describes S04 (label-maker), S07 (bentwood chair), S13 (bike basket) and S16 (sunbeam) as AI photo ads that no longer exist, S06 with the old callouts ('Long strap: crossbody' / 'Short strap: handbag') and S12 as 'Her everyday bag, gift-wrapped.'. ideas.json still has S04/S07/S13/S16 as layout 'ad' with scene prompts. Fix: in ideas.json set S04/S07/S13/S16 to layout 'poster' with the look/headline/sub/word statics.json rendered, then regenerate strategy_sheet.md/.csv (re-plan into the same --out keeps B073, or ideas.sheet_md / ideas.sheet_csv)"
+   ]
+  }
+ },
+ "batch_notes": [
+  "compliance (make_batch.py check): ok, 166 lines, 0 problems; ideas.py check: 0 problems, 2 warnings (no value/colours static: keep_winners; 9 AI statics)",
+  "repeats: make_batch.batch_repeats(..., 73) = [] (13 earlier Vintage batches); no static repeats an earlier one",
+  "story repeat: I04 ('Snaps shut with one hand', 4 designs) retells B064's image project of 2026-12-08 ('One snap, and it's shut', S01-S04) one week later; new words and designs, but the team may read it as a rerun",
+  "within each project the 4 designs are clearly different and each project shows all four colors; across projects 4 poster templates appear twice (bigword S02/S11, letter S03/S07, poster S05/S13, paper S12/S16)",
+  "no person, hand or face in any static (looked at full size + OpenCV face detector); every bag is the real Vintage Bag; every static shows 50% OFF; no gift claimed; no dates; US English",
+  "qa/report.json still lists the 4 old fallbacks (S04_studio, S07_hero, S13_hero, S16_hero); upload takes only plan.json's names, so harmless"
+ ],
+ "resolved_before_upload": [
+  "S13 poster: the bag centred in its band (no 29% empty band)",
+  "strategy sheet + ideas.json rebuilt for the S04/S07/S13/S16 posters, S06's single-strap labels and S12's line",
+  "S06 offer pill bigger and inside the page, strap dot on the strap; S14 black bag on butter (was low contrast on cocoa)",
+  "S04 split: bag kept on the page, three ticks, the 50% big in the free band",
+  "primary text 1 of every project now carries the offer (RULEBOOK 8)"
+ ]
+}
