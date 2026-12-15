@@ -2014,8 +2014,15 @@ def plan(a):
         if not packs_:
             return None
         want_ = re.sub(r"[^a-z]+", "_", str(x_.get("colour") or "").lower()).strip("_")
-        pick_ = [f_ for f_ in packs_ if want_ and want_ in os.path.basename(f_).lower()] or \
-            [packs_[(i_ + sseed) % len(packs_)]]
+        alias_ = {"brown": ["dark_sienna", "sienna", "coffee", "cognac", "tan", "camel", "chocolate"], "navy": ["blue"],
+                  "gray": ["grey"], "grey": ["gray"], "wine": ["burgundy"], "burgundy": ["wine", "maroon"],
+                  "black": ["galaxy_black"]}   # (B068 2026-12-15: the sheet's "Brown" found no file and fell back to the blue bag)
+        pick_ = []
+        for w_ in [want_] + alias_.get(want_, []) if want_ else []:
+            pick_ = [f_ for f_ in packs_ if w_ in os.path.basename(f_).lower()]
+            if pick_:
+                break
+        pick_ = pick_ or [packs_[(i_ + sseed) % len(packs_)]]
         d_ = {k_: x_[k_] for k_ in ("look", "headline", "sub", "word", "points", "ticks", "palette", "bg", "accent", "ink")
               if x_.get(k_)}
         d_.update(layout="poster", photo=rel(pick_[0]),

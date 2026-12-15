@@ -163,15 +163,32 @@ def fit_one(d, t, maker, size, max_w, lo=24):
 
 
 def lines_of(d, text, f, max_w):
+    """The words in as few lines of max_w as fit, then the breaks moved so the lines balance and, where it fits, fall at the end
+    of a sentence (B068 S07 2026-12-15: a greedy wrap left 'her.' alone on the last line)."""
+    words = text.split()
     out, cur = [], ""
-    for wd in text.split():
+    for wd in words:
         nxt = (cur + " " + wd).strip()
         if cur and tw(d, nxt, f) > max_w:
             out.append(cur)
             cur = wd
         else:
             cur = nxt
-    return out + ([cur] if cur else [])
+    greedy = out + ([cur] if cur else [])
+    n = len(greedy)
+    if n < 2 or len(words) > 18:
+        return greedy
+    import itertools
+    best = None
+    for cuts in itertools.combinations(range(1, len(words)), n - 1):
+        ls = [" ".join(words[a:b]) for a, b in zip((0,) + cuts, cuts + (len(words),))]
+        ws = [tw(d, ln, f) for ln in ls]
+        if max(ws) > max_w:
+            continue
+        cost = (max(ws) - min(ws)) - sum(0.35 * max_w for c in cuts if words[c - 1][-1] in ".?!:;")
+        if best is None or cost < best[0]:
+            best = (cost, ls)
+    return best[1] if best else greedy
 
 
 def block(d, text, maker, size, max_w, max_lines=3, lo=26):
