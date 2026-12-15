@@ -64,4 +64,4 @@ Made by `pipeline/ledger.py` at every upload; one row per batch. A batch id is i
 | B072 | 2026-12-15 | Hobo 2.0 | Christmas | planned | 16 statics + 0 projects |  | Image ads only, all bags after the Hobo Bag test B068: Hobo 2.0, 4 image projects x 4 designs. |  |
 | B073 | 2026-12-15 | Vintage Bag | Christmas | planned | 16 statics + 0 projects |  | Image ads only, all bags after the Hobo Bag test B068: Vintage Bag, 4 image projects x 4 designs. |  |
 | B074 | 2026-12-15 | Hobo Bag | Christmas | planned | 16 statics + 0 projects |  | Image ads only, all bags after the Hobo Bag test B068: Hobo Bag, its remaining 4 image projects x 4 designs. |  |
-| B075 | 2026-12-15 | Slouchy Soft 3-Piece Set | Christmas | planned | 16 statics + 0 projects |  | Image ads only, all bags after the Hobo Bag test B068: Slouchy Soft 3-Piece Set, 4 image projects x 4 designs. |  |
+| B075 | 2026-12-15 | Slouchy Soft 3-Piece Set | Christmas | uploaded | 16 statics + 0 projects | 16 ads | B075 – 2026-12-15 – Slouchy Soft 3-Piece Set Christmas – 16 statics | https://drive.google.com/drive/folders/15QuEK-tSa5YOlh_ZoZYHZCa_es4__3Ph |

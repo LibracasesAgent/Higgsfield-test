@@ -1,0 +1,376 @@
+{
+ "product": "Slouchy Soft 3-Piece Set",
+ "theme": "christmas",
+ "date": "2026-12-15",
+ "request": "Image ads only, all bags after the Hobo Bag test B068 (owner 2026-12-15: 'these are not bad, do for all remaining'): 4 image projects x 4 variations. Ideas from Pinterest, each project unique, the 4 variations of a project are the same story in clearly different designs.",
+ "research": [
+  "Packet facts only: the set is the bag, a crossbody and a pouch; soft slouchy silhouette; thoughtful pockets keep everything organized; secure anti-theft zips; a relaxed, timeless shape that goes with any outfit; 60% off, no gift, free shipping. The site's description still says 'Ends Tonight: 50% Off' (stale banner copy); the packet and the site prices (69.95 vs 174.88) say 60%: 60% is used.",
+  "No Slouchy winner exists yet (B035, 2 statics + 3 projects in Nov, no spend recorded). The set's money is in the Hobo Bag 3-Piece Set: brief 30 Nov - 6 Dec statics '5' (ROAS 3.35, 94 conv), '2' (4.68), DEC08_1 (3.20); S07_set3_value 2.57 / 70 purchases; the 458/386/306-day set statics in the Ad Library ('Carry Elegance, Save 60%'). I01 remakes that value static for this set.",
+  "Winner transcripts raw139_H4 ('My old bag was one big black hole ... never digging for my keys again', close: 'tired of a messy bag, worrying about pickpockets'), raw198_H5 ('you shouldn't have to advertise for a brand to look put together'), c9_V2 (the doubt said out loud): I04 takes the black-hole friction, I03 the pickpocket worry with the doubt said out loud, I02 the identity / style worry from the gift-giver's side.",
+  "performance.json: B017 'Yes, the zip locks.' (2.46 / 21 purchases; statics 2.91) is the proof-line model for I03; question hooks 52% / 2.45 vs offer hooks 43% / 1.39; Julian 2026-11-05: 'I like gifting angle for Christmas' (I02, the one gift project).",
+  "Packshots (site, checked with brand_statics.studio_white): only Brown (1200 px) is a clean white studio packshot at full size; Pink and White pass but are 450 px, and the White bag frays when cut out (white on white); Black, Blue, Green and Apricot sit on a grey backdrop and fail. So the 2D posters use Brown (4) and Pink once, small, in the paper look's polaroid; every other color is an AI ad from its own packshot (11 AI ads).",
+  "Pinterest: 266 pins from 14 searches + 76 from 5 follow-up searches ($OUT/refs*/refs/sheet_*.jpg): plinth galleries, museum labels, clothes rails, outfit flat lays, satin ribbon, zip macros, stone-plinth still lifes, knolling, vintage print ads, Swiss / risograph posters, color-block sale posters, window light, label-maker tape, boutique windows, entryway consoles, note cards, spotlight studio shots. 16 chosen, none of B068's 8 (checked by file hash): $OUT/refs/chosen.jpg.",
+  "B068 (Hobo, approved) lessons kept: one story per project in 4 different designs, plain lines that read one way ('This one zips shut', never 'Not in this bag'), the bag itself is the gift (a bow on its handle, no wrapped box), LIBRA CASES never LIBRA alone, no prices on a receipt, no sad lines, only the packet's exact facts; no howto_print / magazine_cover / gift_receipt / bookstack / armchair (B068's designs) and no 'digging' street poster (B068 S04)."
+ ],
+ "projects": [],
+ "statics": [
+  {
+   "id": "S01",
+   "image_project": "I01",
+   "image_title": "Three bags in one set",
+   "ref_pin": "/tmp/run/img-slouchy/refs/refs/img/040.jpg",
+   "layout": "ad",
+   "format": "museum_exhibit",
+   "format_name": "Museum exhibit label",
+   "people": "none",
+   "art": "A real photograph inside a quiet white-walled art gallery, shot straight on at eye level: the set displayed as the only exhibit on a plain white plinth, soft gallery spotlights from the ceiling with real soft shadows, a pale polished concrete floor; on the wall to the right of the plinth hangs one large cream museum label card, big enough to read on a phone, with the maker line in small spaced capitals, the headline in a large black serif and the small line in a clean sans-serif; under the card a solid red rectangular placard carries the offer in bold white capitals; no other artworks, no museum name, nobody in the room.",
+   "words": [
+    "LIBRA CASES",
+    "Three bags in one set.",
+    "Bag, crossbody and pouch",
+    "60% OFF"
+   ],
+   "headline": "Three bags in one set.",
+   "story": "value",
+   "idea": "A museum exhibit after pin 040 (a large gallery wall label beside the work): the green set shown as the only exhibit on a white plinth, and the wall label tells the whole value story the way a museum names a work: three bags in one set, the bag, the crossbody and the pouch, with the 60% OFF on a red placard under it.",
+   "scene": {
+    "colour": "Green",
+    "prompt": "The green bag stands closed on a plain white gallery plinth with its matching crossbody leaning against it and its pouch lying in front, all three fully in the frame; a large cream label card hangs on the white wall to the right at the height of the bag, a red placard under it; soft ceiling spotlights, gentle shadows on the wall, a calm empty gallery with a pale concrete floor; nothing else on the walls; no one in the room."
+   },
+   "copy": {
+    "primary_text_1": "One set, three bags: a big soft bag, a crossbody and a pouch.\nNow 60% off.",
+    "primary_text_2": "The big bag for your day, the crossbody for quick errands, the pouch for the small things.\nA soft, slouchy shape that goes with any outfit.\nAnti-theft zips and thoughtful pockets.\nThe whole set is 60% off its full price, with free shipping.",
+    "headline_1": "3 Bags in 1 Set, Now 60% Off",
+    "headline_2": "Bag, Crossbody and Pouch",
+    "description": "Free shipping on every order"
+   }
+  },
+  {
+   "id": "S02",
+   "image_project": "I01",
+   "image_title": "Three bags in one set",
+   "ref_pin": "/tmp/run/img-slouchy/refs/refs/img/199.jpg",
+   "layout": "poster",
+   "look": "callout",
+   "story": "value",
+   "palette": "sage",
+   "colour": "Brown",
+   "idea": "A Swiss split poster after pin 199 (HELVETICA set vertical down one side, bold caps, a strict grid): SLOUCHY SET (the product's name, never an adjective) runs vertical in the dark green strip, the headline in bold caps, the three pieces ticked off one by one, the real brown set across the split and 60% set big.",
+   "headline": "Three bags, one set.",
+   "points": [
+    {
+     "x": 0.78,
+     "y": 0.45,
+     "text": "The big soft bag"
+    },
+    {
+     "x": 0.17,
+     "y": 0.62,
+     "text": "The crossbody"
+    },
+    {
+     "x": 0.44,
+     "y": 0.9,
+     "text": "The pouch"
+    }
+   ]
+  },
+  {
+   "id": "S03",
+   "image_project": "I01",
+   "image_title": "Three bags in one set",
+   "ref_pin": "/tmp/run/img-slouchy/refs/refs/img/000.jpg",
+   "layout": "ad",
+   "format": "set_lineup",
+   "words": [
+    "60% OFF",
+    "Big bag, crossbody, pouch: one set."
+   ],
+   "headline": "Big bag, crossbody, pouch: one set.",
+   "story": "value",
+   "idea": "A set lineup after pin 000 (three bags lined up small to big on a curved peach sweep): the black bag, crossbody and pouch in a row on a terracotta curve, the 60% OFF very large above them and one line under the row that says what the set is.",
+   "scene": {
+    "colour": "Black",
+    "prompt": "The black bag, its matching crossbody and its pouch stand closed in a row from largest to smallest on a smooth curved terracotta-orange seamless backdrop, each piece fully in the frame with a little space between them, warm soft light from the left with crisp natural shadows on the curve; the top third of the backdrop calm and empty for the offer, a calm band under the row for the line."
+   }
+  },
+  {
+   "id": "S04",
+   "image_project": "I01",
+   "image_title": "Three bags in one set",
+   "ref_pin": "/tmp/run/img-slouchy/refs/refs/img/248.jpg",
+   "layout": "poster",
+   "look": "bigword",
+   "story": "value",
+   "palette": "red",
+   "colour": "Brown",
+   "idea": "A giant-offer poster after pin 248 (60% OFF set so big it fills the page, the subject over it): 60% in huge cream numerals on a saturated red page, the real brown set (all three pieces) standing over them, and one serif line under it that names the three pieces you get in one set.",
+   "headline": "Big bag + crossbody + pouch in one set.",
+   "word": "SET"
+  },
+  {
+   "id": "S05",
+   "image_project": "I02",
+   "image_title": "The gift that goes with any outfit",
+   "ref_pin": "/tmp/run/img-slouchy/refs/refs/img/060.jpg",
+   "layout": "ad",
+   "format": "wardrobe_rail",
+   "format_name": "Wardrobe rail still life",
+   "people": "none",
+   "art": "A real interior photograph of a bright bedroom corner shot straight on: a simple brass clothes rail against a warm white wall holding three very different outfits on wooden hangers (a camel wool coat, a denim jacket over a white shirt, a black knit dress), the bag hanging from the rail among them, a slim red satin bow tied on its handle as the one gift touch; soft window daylight, real fabric textures and natural shadows, a slight film warmth; the words set large in a clean black serif on the calm wall above the rail, the offer in a solid deep-red rounded label; nobody in the room.",
+   "words": [
+    "Not sure of her style?",
+    "This set matches any outfit.",
+    "60% OFF"
+   ],
+   "headline": "Not sure of her style?",
+   "story": "gift",
+   "idea": "A wardrobe rail after pin 060 (bags hanging on a rail between knits): the apricot bag hangs among three very different outfits with a red bow on its handle, its crossbody and pouch on the bench below, so the picture itself answers the gift-giver's worry: whatever she wears, the set matches it.",
+   "scene": {
+    "colour": "Apricot",
+    "prompt": "The apricot bag hangs by its handle from a brass clothes rail between a camel wool coat, a denim jacket over a white shirt and a black knit dress on wooden hangers, a slim red satin ribbon tied in a small bow on its handle; its matching crossbody and pouch sit on a low oak bench under the rail; a warm white wall, soft daylight from a window on the left; the wall above the rail calm and clear for the words; no one in the room."
+   },
+   "copy": {
+    "primary_text_1": "Buying a bag for her and not sure of her style? This one goes with any outfit.\nThe 3-piece set is 60% off.",
+    "primary_text_2": "A relaxed, timeless shape with a soft, slouchy look that goes with any outfit.\nIt comes as a set: the bag, a crossbody and a pouch.\nPick the color that suits her.\nThe set is 60% off its full price, with free shipping.",
+    "headline_1": "The Gift That Goes With Any Outfit",
+    "headline_2": "3-Piece Set, Now 60% Off",
+    "description": "Bag, crossbody and pouch"
+   }
+  },
+  {
+   "id": "S06",
+   "image_project": "I02",
+   "image_title": "The gift that goes with any outfit",
+   "ref_pin": "/tmp/run/img-slouchy/refs/refs/img/104.jpg",
+   "layout": "ad",
+   "format": "ribbon_banner",
+   "words": [
+    "60% OFF",
+    "Gift for her? Easy to wear with anything."
+   ],
+   "headline": "Gift for her? Easy to wear with anything.",
+   "story": "gift",
+   "idea": "A satin ribbon still life after pin 104 (a long satin ribbon curling loose across the frame): a deep-burgundy satin ribbon printed with 60% OFF runs behind the blue set and curls onto the linen; the ribbon makes the set itself the gift, the line says who it is for and why it is a safe pick.",
+   "scene": {
+    "colour": "Blue",
+    "prompt": "The blue bag stands closed on a warm oatmeal linen cloth against a soft cream backdrop, its matching crossbody and pouch beside it; a wide deep-burgundy satin ribbon runs across the frame behind the base of the bag and drapes onto the linen in soft folds, one loose end curling in the foreground; soft directional daylight from the left with a real sheen on the satin; the top of the frame calm for the line."
+   }
+  },
+  {
+   "id": "S07",
+   "image_project": "I02",
+   "image_title": "The gift that goes with any outfit",
+   "ref_pin": "/tmp/run/img-slouchy/refs2/refs/img/020.jpg",
+   "layout": "ad",
+   "format": "window_display",
+   "words": [
+    "The gift that fits her style.",
+    "60% OFF"
+   ],
+   "headline": "The gift that fits her style.",
+   "story": "gift",
+   "idea": "A boutique window at dusk after pin 020 (one bag on a pale stand in a warm-lit window): the black set on its stand with a red velvet bow on the bag's handle, knits and a scarf on the shelf behind, the line and the 60% OFF in gold sign-writing on the glass: shopping for her, the gift that fits whatever her style is.",
+   "scene": {
+    "colour": "Black",
+    "prompt": "Seen through the glass of a small boutique window at dusk: the black bag stands closed on a round pale-wood display stand in the middle of the window, a slim red velvet bow tied on its handle, its matching crossbody and pouch on the lower step of the stand; warm light from the shop, a folded camel scarf and a stack of knit sweaters on a shelf behind; soft street reflections on the glass; the lettering in gold sign-writing on the glass above the stand; no one in the shop or on the street."
+   }
+  },
+  {
+   "id": "S08",
+   "image_project": "I02",
+   "image_title": "The gift that goes with any outfit",
+   "ref_pin": "/tmp/run/img-slouchy/refs3/refs/img/007.jpg",
+   "layout": "ad",
+   "format": "note_card",
+   "words": [
+    "A gift that goes with any outfit.",
+    "60% OFF"
+   ],
+   "headline": "A gift that goes with any outfit.",
+   "story": "gift",
+   "idea": "A handwritten note after pin 007 (a cream letter on a walnut table with a sprig of greenery): the pink bag with a cream ribbon on its handle, a large note card in the foreground written in big pen strokes (a gift that goes with any outfit) and the 60% OFF on a red paper tag tied to the handle.",
+   "scene": {
+    "colour": "Pink",
+    "prompt": "The pink bag stands closed on a warm walnut table in soft window light, a slim cream satin ribbon tied in a bow on its handle and a red paper tag tied to the handle with string, its matching crossbody and pouch beside it; in the foreground, large and close to the camera, a cream note card leans against the pouch facing the camera squarely; a sprig of eucalyptus lies on the table; lived-in, natural colors, no mirror."
+   }
+  },
+  {
+   "id": "S09",
+   "image_project": "I03",
+   "image_title": "A soft bag that zips shut",
+   "ref_pin": "/tmp/run/img-slouchy/refs/refs/img/174.jpg",
+   "layout": "poster",
+   "look": "bigword",
+   "story": "proof",
+   "feature": "ANTI-THEFT ZIPS",
+   "palette": "pine",
+   "colour": "Brown",
+   "idea": "A giant-word poster after pin 174 (NICE set huge over one plain object): ZIP set giant tone on tone on deep pine green, the real brown set over it, the serif line answers the doubt about soft bags (this one zips shut on top) and the small line names the set. The gold 60% sticker by the handle.",
+   "word": "ZIP",
+   "headline": "A soft bag that zips shut on top.",
+   "copy": {
+    "primary_text_1": "Love a soft, slouchy bag but want your things kept safe? This one zips shut.\nThe 3-piece set is 60% off.",
+    "primary_text_2": "Secure anti-theft zips and thoughtful pockets keep your valuables safe.\nThe relaxed, slouchy shape still goes with any outfit.\nIt comes as a set: the bag, a crossbody and a pouch.\nThe set is 60% off its full price, with free shipping.",
+    "headline_1": "A Soft Bag That Zips Shut",
+    "headline_2": "Anti-Theft Zips, Now 60% Off",
+    "description": "Bag, crossbody and pouch"
+   },
+   "sub": "Comes as a set: bag, crossbody, pouch."
+  },
+  {
+   "id": "S10",
+   "image_project": "I03",
+   "image_title": "A soft bag that zips shut",
+   "ref_pin": "/tmp/run/img-slouchy/refs/refs/img/176.jpg",
+   "layout": "poster",
+   "look": "poster",
+   "story": "proof",
+   "feature": "ANTI-THEFT ZIPS",
+   "palette": "butter",
+   "colour": "Brown",
+   "idea": "A printed street poster after pin 176 (a huge heavy-type question with the objects set under it): the doubt everyone has about soft bags asked in bold black caps on butter yellow, the real brown set under it, the answer in one bold line and the 60% sticker.",
+   "headline": "Soft bags flop open, right?",
+   "sub": "This one zips shut."
+  },
+  {
+   "id": "S11",
+   "image_project": "I03",
+   "image_title": "A soft bag that zips shut",
+   "ref_pin": "/tmp/run/img-slouchy/refs3/refs/img/022.jpg",
+   "layout": "ad",
+   "format": "spotlight_still",
+   "format_name": "Spotlight still life",
+   "people": "none",
+   "art": "A dramatic but real studio photograph: a dark charcoal-green room, one narrow beam of warm light falling diagonally from the upper left onto the bag, which stands on a low rough grey stone block, the light catching its zipped top and the hanging tassels of its zip pulls, deep soft shadows all around, a faint haze in the beam, true textures; the story line in a large, widely spaced cream serif in the dark upper area with the short set line in smaller cream type under it, the offer in a solid cream rounded label with dark type; nobody in the room.",
+   "words": [
+    "Soft and slouchy. Zips keep valuables safe.",
+    "+ crossbody + pouch",
+    "60% OFF"
+   ],
+   "headline": "Soft and slouchy. Zips keep valuables safe.",
+   "story": "proof",
+   "feature": "ANTI-THEFT ZIPS",
+   "idea": "A spotlight still life after pin 022 (a hobo bag alone in one beam of light on dark green): the white set on a stone block, the beam lighting exactly the bag's zipped top and zip tassels, the proof shown the way a jeweler lights a stone; the line says it plainly: soft and slouchy, and the zips keep your valuables safe; a small line adds the crossbody and the pouch.",
+   "scene": {
+    "colour": "White",
+    "prompt": "The cream white bag stands closed on a low rough grey stone block in a dark charcoal-green room, its matching crossbody and pouch resting against the foot of the block; a single narrow beam of warm light from the upper left falls across the bag and lights its zipped top and the tassels on its zip pulls; the rest of the room in deep soft shadow; the upper third dark and calm for the words; no one in the room."
+   }
+  },
+  {
+   "id": "S12",
+   "image_project": "I03",
+   "image_title": "A soft bag that zips shut",
+   "ref_pin": "/tmp/run/img-slouchy/refs/refs/img/264.jpg",
+   "layout": "ad",
+   "format": "cafe_chair_still",
+   "format_name": "Cafe chair still life",
+   "people": "none",
+   "art": "A candid real photograph in a quiet cafe corner in the morning: a dark bentwood cafe chair pulled up to a small round white marble table by a large window, the bag hanging by its handle from the back of the chair, zipped shut, warm low sunlight making long soft shadows, real wood, marble and fabric textures, a slight film warmth; the story line in a large clean black serif across the calm pale wall at the top with the short set line in smaller type under it, the offer in a solid round red label; nobody in the cafe.",
+   "words": [
+    "Hang it on a chair. It stays shut.",
+    "+ crossbody + pouch",
+    "60% OFF"
+   ],
+   "headline": "Hang it on a chair. It stays shut.",
+   "story": "proof",
+   "feature": "ANTI-THEFT ZIPS",
+   "idea": "A cafe chair still life after pin 264 (a bag on a bentwood stool in low window light): the green bag hung on the back of the chair while you have your coffee, the moment everyone worries about a soft bag, and it stays zipped shut; the crossbody and the pouch on the table show the set.",
+   "scene": {
+    "colour": "Green",
+    "prompt": "The green bag hangs by its handle from the back of a dark bentwood cafe chair pulled up to a small round white marble table, its top zipped shut, its matching crossbody and pouch lying on the table beside a cappuccino in a white cup; a big window on the left lets in warm low morning sun and long soft shadows; a pale plaster wall behind; the upper third of the wall calm and clear for the words; no one in the cafe."
+   }
+  },
+  {
+   "id": "S13",
+   "image_project": "I04",
+   "image_title": "Slouchy outside, organized inside",
+   "ref_pin": "/tmp/run/img-slouchy/refs/refs/img/167.jpg",
+   "layout": "poster",
+   "look": "paper",
+   "story": "problem_fix",
+   "feature": "STAYS ORGANIZED",
+   "palette": "cream",
+   "colour": "Pink",
+   "idea": "A scrapbook page after pin 167 (a moodboard with the bag, notes and handwriting): the real pink set in a taped polaroid, the friction and what fixes it on a yellow sticky note in handwriting (love big bags? pockets inside, plus a pouch), the 60% OFF on a torn red paper strip.",
+   "headline": "Love big bags? Pockets inside, plus a pouch.",
+   "copy": {
+    "primary_text_1": "Love big bags but hate digging through them? This one stays organized.\nThe 3-piece set is 60% off.",
+    "primary_text_2": "Thoughtful pockets inside keep your things in order.\nThe set is the bag, a crossbody and a pouch for the small things.\nSoft and slouchy, and it goes with any outfit.\nThe set is 60% off its full price, with free shipping.",
+    "headline_1": "Slouchy Outside, Organized Inside",
+    "headline_2": "The 3-Piece Set, Now 60% Off",
+    "description": "Free shipping on every order"
+   }
+  },
+  {
+   "id": "S14",
+   "image_project": "I04",
+   "image_title": "Slouchy outside, organized inside",
+   "ref_pin": "/tmp/run/img-slouchy/refs2/refs/img/014.jpg",
+   "layout": "ad",
+   "format": "label_tape",
+   "format_name": "Label-maker tape",
+   "people": "none",
+   "art": "A real photograph of a tidy, bright white desk against a pale wall, shot straight on: the bag stands on the desk, and above it on the wall are stuck strips of glossy black embossed label-maker tape with raised white capital letters, the story line split over two strips at its full stop, and a separate glossy red strip carries the offer; the strips are large, straight and sharp enough to read on a phone, with a real plastic sheen and soft shadows; a small potted plant at the desk's edge; nobody in the room, no brand names on anything.",
+   "words": [
+    "SLOUCHY OUTSIDE. ORGANIZED INSIDE.",
+    "60% OFF"
+   ],
+   "headline": "Slouchy outside. Organized inside.",
+   "story": "problem_fix",
+   "feature": "STAYS ORGANIZED",
+   "idea": "Label-maker tape after pin 014 (embossed tape strips in color): the tool people use to get organized carries the line, stuck on the wall over the apricot set: slouchy outside, organized inside; the 60% OFF on a red strip of the same tape.",
+   "scene": {
+    "colour": "Apricot",
+    "prompt": "The apricot bag stands closed on a clean white desk against a pale warm-white wall, its matching crossbody and pouch lying neatly beside it; above the bag, stuck straight on the wall, two long strips of black embossed label tape and one red strip below them; a small potted plant at the left edge, soft daylight from the right with gentle shadows; no one in the room."
+   }
+  },
+  {
+   "id": "S15",
+   "image_project": "I04",
+   "image_title": "Slouchy outside, organized inside",
+   "ref_pin": "/tmp/run/img-slouchy/refs2/refs/img/040.jpg",
+   "layout": "ad",
+   "format": "entry_console",
+   "format_name": "Entryway console still life",
+   "people": "none",
+   "art": "A real interior photograph of a calm entryway by the front door, shot straight on: a slim oak console table against a warm white wall, the bag standing on it with its pouch beside it and a small ceramic dish holding a ring of keys, two woven baskets on the shelf below, a vase of olive branches at one end, soft morning daylight and natural shadows, a tidy lived-in home; the words in a large clean black serif on the calm wall above the console, the offer in a solid deep-green rounded label; no mirror, nobody in the hall.",
+   "words": [
+    "Love big bags, hate the digging?",
+    "This one stays organized.",
+    "60% OFF"
+   ],
+   "headline": "Love big bags, hate the digging?",
+   "story": "problem_fix",
+   "feature": "STAYS ORGANIZED",
+   "idea": "An entryway console after pin 040 (a styled console with labelled baskets by the door): the brown set ready on the console by the front door, keys in a dish, everything tidy: the out-the-door moment where a big bag usually means digging, said as the friction and its answer.",
+   "scene": {
+    "colour": "Brown",
+    "prompt": "The brown bag stands closed on a slim oak console table against a warm white wall in a calm entryway, its matching pouch lying beside it next to a small white ceramic dish holding a ring of house keys, two woven baskets on the low shelf, a tall vase of olive branches at the left end; soft morning daylight from a door on the right; the wall above the console calm and clear for the words; no mirror, no one in the hall."
+   }
+  },
+  {
+   "id": "S16",
+   "image_project": "I04",
+   "image_title": "Slouchy outside, organized inside",
+   "ref_pin": "/tmp/run/img-slouchy/refs/refs/img/165.jpg",
+   "layout": "ad",
+   "format": "knolling_grid",
+   "format_name": "Knolling grid",
+   "people": "none",
+   "art": "A real top-down photograph in the knolling style: everything laid flat at right angles in a tidy grid on a pale warm-grey linen, soft even daylight from above with gentle real shadows and true textures; the closed bag large in the upper half, its matching crossbody and pouch below it, and small everyday things in neat straight rows beside them; the words in a large clean black serif in the calm band at the bottom, the offer in a solid deep-blue rectangular label; nobody in the picture, no brand names on anything.",
+   "words": [
+    "The small things finally have a place.",
+    "60% OFF"
+   ],
+   "headline": "The small things finally have a place.",
+   "story": "problem_fix",
+   "feature": "STAYS ORGANIZED",
+   "idea": "A knolling grid after pin 165 (everyday things laid out at right angles on linen): the blue set at the top and the small things a big bag usually swallows (keys, lipstick, card holder, notebook, lotion, a pen) in tidy rows beside the pouch: the picture of organized, the line says the fix.",
+   "scene": {
+    "colour": "Blue",
+    "prompt": "Seen from directly above on a pale warm-grey linen: the blue bag lies flat and closed in the upper half, its crossbody and pouch side by side below it, and in tidy straight rows to their right a ring of house keys, a lipstick, a slim card holder, a small notebook, a small tube of lotion and a pen, all evenly spaced at right angles; soft even daylight; the bottom fifth of the linen calm and clear for the words."
+   }
+  }
+ ]
+}
