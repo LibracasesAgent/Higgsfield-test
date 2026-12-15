@@ -324,7 +324,7 @@ def bigword(a, bag, W, H):
     word_bottom = y0 + bb[3] - bb[1]
     fh, ls = block(d, a.get("headline", ""), DIDONE, 62, W - 160, 2)
     hh = len(ls) * int(sum(fh.getmetrics()) * 1.08)
-    f2, l2 = block(d, a.get("sub", ""), SANS, 30, W - 220, 2) if a.get("sub") else (None, [])
+    f2, l2 = block(d, a.get("sub", ""), SANS, 40, W - 220, 2) if a.get("sub") else (None, [])   # (B071 QA: 30 read as 9 pt on a phone)
     sh_ = len(l2) * int(sum(f2.getmetrics()) * 1.2) + 14 if l2 else 0
     bottom = H - 80 - hh - sh_ - 40
     top = y0 + 0.40 * (word_bottom - y0)
@@ -495,17 +495,21 @@ def paper(a, bag, W, H):
     c = page(W, H, bg, grain=7)
     d = ImageDraw.Draw(c)
     rnd = random.Random(a.get("name", "x"))
-    # the polaroid
-    pw, ph = int(W * 0.56), int(W * 0.66)
+    # the polaroid (B071 QA 2026-12-15: at 56% of the width the set filled 12% of the page and the top right stood empty: now 72%,
+    # the bag filling its photo; 66% leaves the right edge for the note, clear of the bag)
+    pw, ph = int(W * 0.64), int(W * 0.76)
     pol = Image.new("RGBA", (pw, ph), (252, 251, 248, 255))
     inner = Image.new("RGBA", (pw - 60, pw - 60), tuple(a.get("photo_bg") or tone(acc, 0.82)) + (255,))
-    b = fit_h(bag, inner.width - 50, inner.height - 50)
-    inner.alpha_composite(b, ((inner.width - b.width) // 2, (inner.height - b.height) // 2 + 10))
+    b = fit_h(bag, inner.width - 36, inner.height - 36)
+    inner.alpha_composite(b, ((inner.width - b.width) // 2, (inner.height - b.height) // 2 + 6))
     pol.alpha_composite(inner, (30, 30))
+    bm = Image.new("L", (pw, ph), 0)                # where the bag sits, rotated with the polaroid (the note must not cover it)
+    bm.paste(b.getchannel("A"), (30 + (inner.width - b.width) // 2, 30 + (inner.height - b.height) // 2 + 6))
     pol = pol.rotate(-4, expand=True, resample=Image.BICUBIC)
+    bm = bm.rotate(-4, expand=True)
     sh = Image.new("RGBA", pol.size, (0, 0, 0, 0))
     sh.putalpha(pol.getchannel("A").point(lambda v: 70 if v else 0).filter(ImageFilter.GaussianBlur(14)))
-    px, py = 40, 170
+    px, py = 34, 140
     c.alpha_composite(sh, (px + 14, py + 18))
     c.alpha_composite(pol, (px, py))
     # (the polaroid is not noted as the photo: the sticky note sits on its corner on purpose, like a pinned scrapbook)
@@ -515,18 +519,52 @@ def paper(a, bag, W, H):
         tape = tape.rotate(ang, expand=True)
         c.alpha_composite(tape, (int(tx - tape.width / 2), int(ty - tape.height / 2)))
     # the sticky note with the line in handwriting
-    nw = int(W * 0.36)
+    nw = int(W * 0.31)
     note_ = Image.new("RGBA", (nw, nw), (255, 236, 140, 255))
     nd = ImageDraw.Draw(note_)
-    fh, ls = block(nd, a.get("headline", ""), HAND, 78, nw - 60, 4, 40)
+    # (B071 S10 2026-12-15: the words must fit the note's height too, and a short question keeps its own line: 'Coffee run?')
+    text_ = a.get("headline", "")
+    ends = [i for i, wd in enumerate(text_.split()[:-1]) if wd[-1] in ".?!"]
+    pick = None
+    for sz in range(78, 38, -2):
+        f_ = HAND(sz)
+        l_ = lines_of(nd, text_, f_, nw - 56)
+        lh_ = int(sum(f_.getmetrics()) * 0.95)
+        if len(l_) > 4 or any(tw(nd, ln, f_) > nw - 56 for ln in l_) or lh_ * len(l_) > nw - 60:
+            continue
+        cut_ok = not ends or any(ln.split()[-1][-1] in ".?!" for ln in l_[:-1])
+        if pick is None:
+            pick = (f_, l_)
+        if cut_ok and not lone_word(l_):
+            pick = (f_, l_)
+            break
+    fh, ls = pick or block(nd, text_, HAND, 78, nw - 56, 4, 36)
     lh = int(sum(fh.getmetrics()) * 0.95)
     yy = (nw - lh * len(ls)) / 2
     for ln in ls:
         nd.text(((nw - nd.textlength(ln, font=fh)) / 2, yy), ln, font=fh, fill=(40, 34, 30))
         yy += lh
     note_ = note_.rotate(5, expand=True, resample=Image.BICUBIC)
-    nx = max(px + pol.width - 60, W - note_.width - 30)   # (QA 2026-12-08: beside the polaroid, never over the bag)
-    ny = py + pol.height - int(note_.height * 0.62)
+    # (QA 2026-12-08: beside the polaroid, never over the bag; B071 2026-12-15: with the bigger polaroid the note is set where it
+    # covers none of the bag, on the page, pinned over the polaroid's lower right corner and above the offer strip)
+    page_bag = np.zeros((H, W), bool)
+    mb = np.asarray(bm) > 60
+    hh_, ww_ = min(mb.shape[0], H - py), min(mb.shape[1], W - px)
+    page_bag[py:py + hh_, px:px + ww_] = mb[:hh_, :ww_]
+    import cv2
+    page_bag = cv2.dilate(page_bag.astype(np.uint8), np.ones((25, 25), np.uint8)) > 0   # a margin around the bag
+    na = np.asarray(note_.getchannel("A")) > 0
+    strip_top = H - int(int(H * 0.15) + 0.035 * (W + 40)) - 60 if offer(a) else H - 40   # (the strip is drawn after the note)
+    target = py + pol.height - int(note_.height * 0.62)
+    best = None
+    for nx_ in (W - note_.width - 18, W - note_.width - 40, W - note_.width - 64):
+        for ny_ in range(int(py + pol.height * 0.35), int(strip_top - note_.height - 6), 8):
+            hh2, ww2 = min(na.shape[0], H - ny_), min(na.shape[1], W - nx_)
+            cover = int((page_bag[ny_:ny_ + hh2, nx_:nx_ + ww2] & na[:hh2, :ww2]).sum())
+            key = (cover > 0, cover, abs(ny_ - target) + (nx_ - (W - note_.width - 18)))
+            if best is None or key < best[0]:
+                best = (key, nx_, ny_)
+    nx, ny = (best[1], best[2]) if best else (W - note_.width - 30, target)
     sh2 = Image.new("RGBA", note_.size, (0, 0, 0, 0))
     sh2.putalpha(note_.getchannel("A").point(lambda v: 60 if v else 0).filter(ImageFilter.GaussianBlur(12)))
     c.alpha_composite(sh2, (nx + 10, ny + 14))
