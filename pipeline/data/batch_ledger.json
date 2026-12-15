@@ -6046,7 +6046,22 @@
      "flags": []
     }
    ]
+  },
+  {
+   "id": "B070",
+   "n": 70,
+   "rev": 1,
+   "date": "2026-12-15",
+   "product": "Silhouette Bag",
+   "theme": "Christmas",
+   "pipeline": "new-product",
+   "request": "Image ads only, all bags after the Hobo Bag test B068: Silhouette Bag, 4 image projects x 4 designs.",
+   "statics": 16,
+   "projects": 0,
+   "hooks": 4,
+   "seed": 2,
+   "status": "planned"
   }
  ],
- "next": 69
+ "next": 71
 }
