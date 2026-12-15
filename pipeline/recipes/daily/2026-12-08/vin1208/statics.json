@@ -1,0 +1,181 @@
+{
+ "ads": [
+  {
+   "layout": "ad",
+   "photo": "ai/AS01.png",
+   "format": "vin_workbench",
+   "words": [
+    "LIBRA CASES",
+    "One snap, and it's shut.",
+    "50% OFF"
+   ],
+   "headline": "One snap, and it's shut (Red)",
+   "name": "LC_261208_VintageBag_Christmas_B064_S01_vinworkbench",
+   "ai": {
+    "id": "AS01",
+    "scene": "p01_s01_vin_workbench",
+    "colour": "Red",
+    "format": "vin_workbench"
+   }
+  },
+  {
+   "layout": "studio",
+   "photo": "site/vintage_colour_black.jpg",
+   "headline": "One snap, and it's shut.",
+   "name": "LC_261208_VintageBag_Christmas_B064_S02_studio",
+   "pct": 50
+  },
+  {
+   "layout": "ad",
+   "photo": "ai/AS03.png",
+   "format": "vin_stone_plinth",
+   "words": [
+    "LIBRA CASES",
+    "One snap, and it's shut.",
+    "50% OFF"
+   ],
+   "headline": "One snap, and it's shut (Chocolate)",
+   "name": "LC_261208_VintageBag_Christmas_B064_S03_vinstoneplin",
+   "ai": {
+    "id": "AS03",
+    "scene": "p01_s03_vin_stone_plinth",
+    "colour": "Chocolate",
+    "format": "vin_stone_plinth"
+   }
+  },
+  {
+   "layout": "ad",
+   "photo": "ai/AS04.png",
+   "format": "vin_wall_hook",
+   "words": [
+    "LIBRA CASES",
+    "One snap, and it's shut.",
+    "50% OFF"
+   ],
+   "headline": "One snap, and it's shut (Ginger)",
+   "name": "LC_261208_VintageBag_Christmas_B064_S04_vinwallhook",
+   "ai": {
+    "id": "AS04",
+    "scene": "p01_s04_vin_wall_hook",
+    "colour": "Ginger Brown",
+    "format": "vin_wall_hook"
+   }
+  },
+  {
+   "layout": "ad",
+   "photo": "ai/AS05.png",
+   "format": "vin_throw_gift",
+   "words": [
+    "LIBRA CASES",
+    "The gift she'll reach for every day.",
+    "50% OFF"
+   ],
+   "headline": "The gift she'll reach for every day (Red)",
+   "name": "LC_261208_VintageBag_Christmas_B064_S05_vinthrowgift",
+   "ai": {
+    "id": "AS05",
+    "scene": "p02_s05_vin_throw_gift",
+    "colour": "Red",
+    "format": "vin_throw_gift"
+   }
+  },
+  {
+   "layout": "studio",
+   "photo": "site/vintage_colour_chocolate.jpg",
+   "headline": "The gift she'll reach for every day.",
+   "name": "LC_261208_VintageBag_Christmas_B064_S06_studio",
+   "pct": 50
+  },
+  {
+   "layout": "hero",
+   "photo": "site/vintage_colour_chocolate.jpg",
+   "headline": "The gift she'll use every day.",
+   "sub": "One-hand clasp, room for everything.",
+   "cta": "Shop the gift",
+   "name": "LC_261208_VintageBag_Christmas_B064_S07_hero",
+   "pct": 50
+  },
+  {
+   "layout": "hero",
+   "photo": "site/vintage_colour_red.jpg",
+   "headline": "Meet the Vintage Bag.",
+   "sub": "Room for everything, adjustable strap.",
+   "cta": "Shop the gift",
+   "name": "LC_261208_VintageBag_Christmas_B064_S08_hero",
+   "pct": 50
+  },
+  {
+   "layout": "ad",
+   "photo": "ai/AS09.png",
+   "format": "vin_console_keys",
+   "words": [
+    "LIBRA CASES",
+    "Everything has its own spot.",
+    "50% OFF"
+   ],
+   "headline": "Everything has its own spot (Ginger)",
+   "name": "LC_261208_VintageBag_Christmas_B064_S09_vinconsoleke",
+   "ai": {
+    "id": "AS09",
+    "scene": "p03_s09_vin_console_keys",
+    "colour": "Ginger Brown",
+    "format": "vin_console_keys"
+   }
+  },
+  {
+   "layout": "ad",
+   "photo": "ai/AS10.png",
+   "format": "vin_carseat_keys",
+   "words": [
+    "LIBRA CASES",
+    "Everything has its own spot.",
+    "50% OFF"
+   ],
+   "headline": "Everything has its own spot (Black)",
+   "name": "LC_261208_VintageBag_Christmas_B064_S10_vincarseatke",
+   "ai": {
+    "id": "AS10",
+    "scene": "p03_s10_vin_carseat_keys",
+    "colour": "Black",
+    "format": "vin_carseat_keys"
+   }
+  },
+  {
+   "layout": "ad",
+   "photo": "ai/AS11.png",
+   "format": "vin_cafe_keys",
+   "words": [
+    "LIBRA CASES",
+    "Everything has its own spot.",
+    "50% OFF"
+   ],
+   "headline": "Everything has its own spot (Red)",
+   "name": "LC_261208_VintageBag_Christmas_B064_S11_vincafekeys",
+   "ai": {
+    "id": "AS11",
+    "scene": "p03_s11_vin_cafe_keys",
+    "colour": "Red",
+    "format": "vin_cafe_keys"
+   }
+  },
+  {
+   "layout": "ad",
+   "photo": "ai/AS12.png",
+   "format": "vin_door_hook",
+   "words": [
+    "LIBRA CASES",
+    "Everything has its own spot.",
+    "50% OFF"
+   ],
+   "headline": "Everything has its own spot (Chocolate)",
+   "name": "LC_261208_VintageBag_Christmas_B064_S12_vindoorhook",
+   "ai": {
+    "id": "AS12",
+    "scene": "p03_s12_vin_door_hook",
+    "colour": "Chocolate",
+    "format": "vin_door_hook"
+   }
+  }
+ ],
+ "card_photos": []
+}

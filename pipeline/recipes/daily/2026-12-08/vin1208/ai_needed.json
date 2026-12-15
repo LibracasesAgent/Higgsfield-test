@@ -1,0 +1,345 @@
+{
+ "stills": [
+  {
+   "id": "AS01",
+   "use": "static",
+   "scene": "p01_s01_vin_workbench",
+   "kind": "object",
+   "colour": "Red",
+   "layout": "ad",
+   "format": "vin_workbench",
+   "tag": "vinworkbench",
+   "words": [
+    "LIBRA CASES",
+    "One snap, and it's shut.",
+    "50% OFF"
+   ],
+   "ref": "/tmp/run/vin1208/site/vintage_colour_red.jpg",
+   "aspect": "4:5",
+   "file": "ai/AS01.png",
+   "model": "gpt_image_2_6",
+   "params": {
+    "quality": "high",
+    "resolution": "2k",
+    "aspect_ratio": "4:5"
+   },
+   "slot": 0,
+   "prompt": "Warm editorial product photo in a real room, shot like a quiet campaign still: soft warm window light, gentle shadows, one prop only, lots of calm empty space around the bag. One Libra Cases type look: 'LIBRA CASES' small, in widely spaced serif capitals at the top; the story line in ONE elegant serif italic line, dark brown or deep red; the offer '50% OFF' on a rounded dark-red pill label with cream letters, the boldest element, set below the bag. No person, no hand, no face anywhere. Composition after R227: Bag on a maker's workbench. The bag stands closed on a worn wooden workbench under a window, its flap down and the gold clasp shut and catching the light; beside it a few leather offcuts and one spool of thread. Calm empty wall above for the words. The exact handbag from the reference image, unchanged: same colour (red), same shape and proportions, same handles or straps, same zipper pulls and hardware, same stitching and finish. Do not redesign it. The handbag is closed and zipped; its inside is never shown. The only words in the image, each exactly once and spelled exactly as written: \"LIBRA CASES\" / \"One snap, and it's shut.\" / \"50% OFF\". Set them as clean, legible type, big, sharp and easy to read on a small phone screen (the main line spans most of the picture's width), never over the handbag. No other text anywhere: no logos, no brand names, no labels or writing on the handbag, no watermark. The offer \"50% OFF\" is the boldest, largest wording in the picture, read in under a second, with perfectly drawn numerals and percent sign. The lines \"LIBRA CASES\" / \"One snap, and it's shut.\" are the second voice of the ad: smaller than the offer but clearly readable on a phone, never tiny or faint; the picture shows the moment they tell. Nobody is in the picture, not even blurred in the background. Every photographic part looks like a real photograph: true-to-life light and colour, real textures and materials, small natural imperfections, nothing glossy, plastic or computer-generated. Portrait 4:5 composition, the handbag large and clearly visible.",
+   "est_credits": 2
+  },
+  {
+   "id": "AS02",
+   "use": "static",
+   "scene": "p01_s02_vin_bookstack",
+   "kind": "object",
+   "colour": "Black",
+   "layout": "ad",
+   "format": "vin_bookstack",
+   "tag": "vinbookstack",
+   "words": [
+    "LIBRA CASES",
+    "One snap, and it's shut.",
+    "50% OFF"
+   ],
+   "ref": "/tmp/run/vin1208/site/vintage_colour_black.jpg",
+   "aspect": "4:5",
+   "file": "ai/AS02.png",
+   "model": "gpt_image_2_6",
+   "params": {
+    "quality": "high",
+    "resolution": "2k",
+    "aspect_ratio": "4:5"
+   },
+   "slot": 1,
+   "prompt": "Warm editorial product photo in a real room, shot like a quiet campaign still: soft warm window light, gentle shadows, one prop only, lots of calm empty space around the bag. One Libra Cases type look: 'LIBRA CASES' small, in widely spaced serif capitals at the top; the story line in ONE elegant serif italic line, dark brown or deep red; the offer '50% OFF' on a rounded dark-red pill label with cream letters, the boldest element, set below the bag. No person, no hand, no face anywhere. Composition after R223: Bag on a stack of old books. The bag sits closed on a short stack of old cloth-bound books on a wooden table, the gold clasp shut and facing the camera, warm side light from a window. Plain warm wall, lots of empty space above. The exact handbag from the reference image, unchanged: same colour (black), same shape and proportions, same handles or straps, same zipper pulls and hardware, same stitching and finish. Do not redesign it. The handbag is closed and zipped; its inside is never shown. The only words in the image, each exactly once and spelled exactly as written: \"LIBRA CASES\" / \"One snap, and it's shut.\" / \"50% OFF\". Set them as clean, legible type, big, sharp and easy to read on a small phone screen (the main line spans most of the picture's width), never over the handbag. No other text anywhere: no logos, no brand names, no labels or writing on the handbag, no watermark. The offer \"50% OFF\" is the boldest, largest wording in the picture, read in under a second, with perfectly drawn numerals and percent sign. The lines \"LIBRA CASES\" / \"One snap, and it's shut.\" are the second voice of the ad: smaller than the offer but clearly readable on a phone, never tiny or faint; the picture shows the moment they tell. Nobody is in the picture, not even blurred in the background. Every photographic part looks like a real photograph: true-to-life light and colour, real textures and materials, small natural imperfections, nothing glossy, plastic or computer-generated. Portrait 4:5 composition, the handbag large and clearly visible.",
+   "est_credits": 2
+  },
+  {
+   "id": "AS03",
+   "use": "static",
+   "scene": "p01_s03_vin_stone_plinth",
+   "kind": "object",
+   "colour": "Chocolate",
+   "layout": "ad",
+   "format": "vin_stone_plinth",
+   "tag": "vinstoneplin",
+   "words": [
+    "LIBRA CASES",
+    "One snap, and it's shut.",
+    "50% OFF"
+   ],
+   "ref": "/tmp/run/vin1208/site/vintage_colour_chocolate.jpg",
+   "aspect": "4:5",
+   "file": "ai/AS03.png",
+   "model": "gpt_image_2_6",
+   "params": {
+    "quality": "high",
+    "resolution": "2k",
+    "aspect_ratio": "4:5"
+   },
+   "slot": 2,
+   "prompt": "Warm editorial product photo in a real room, shot like a quiet campaign still: soft warm window light, gentle shadows, one prop only, lots of calm empty space around the bag. One Libra Cases type look: 'LIBRA CASES' small, in widely spaced serif capitals at the top; the story line in ONE elegant serif italic line, dark brown or deep red; the offer '50% OFF' on a rounded dark-red pill label with cream letters, the boldest element, set below the bag. No person, no hand, no face anywhere. Composition after R064: Bag on a rough stone block. The bag stands closed on a rough pale stone block in hard late-afternoon window light, a soft shadow on a warm beige wall, the gold clasp shut and lit. Nothing else in the frame; wide empty space above and below. The exact handbag from the reference image, unchanged: same colour (chocolate), same shape and proportions, same handles or straps, same zipper pulls and hardware, same stitching and finish. Do not redesign it. The handbag is closed and zipped; its inside is never shown. The only words in the image, each exactly once and spelled exactly as written: \"LIBRA CASES\" / \"One snap, and it's shut.\" / \"50% OFF\". Set them as clean, legible type, big, sharp and easy to read on a small phone screen (the main line spans most of the picture's width), never over the handbag. No other text anywhere: no logos, no brand names, no labels or writing on the handbag, no watermark. The offer \"50% OFF\" is the boldest, largest wording in the picture, read in under a second, with perfectly drawn numerals and percent sign. The lines \"LIBRA CASES\" / \"One snap, and it's shut.\" are the second voice of the ad: smaller than the offer but clearly readable on a phone, never tiny or faint; the picture shows the moment they tell. Nobody is in the picture, not even blurred in the background. Every photographic part looks like a real photograph: true-to-life light and colour, real textures and materials, small natural imperfections, nothing glossy, plastic or computer-generated. Portrait 4:5 composition, the handbag large and clearly visible.",
+   "est_credits": 2
+  },
+  {
+   "id": "AS04",
+   "use": "static",
+   "scene": "p01_s04_vin_wall_hook",
+   "kind": "object",
+   "colour": "Ginger Brown",
+   "layout": "ad",
+   "format": "vin_wall_hook",
+   "tag": "vinwallhook",
+   "words": [
+    "LIBRA CASES",
+    "One snap, and it's shut.",
+    "50% OFF"
+   ],
+   "ref": "/tmp/run/vin1208/site/vintage_colour_ginger_brown.jpg",
+   "aspect": "4:5",
+   "file": "ai/AS04.png",
+   "model": "gpt_image_2_6",
+   "params": {
+    "quality": "high",
+    "resolution": "2k",
+    "aspect_ratio": "4:5"
+   },
+   "slot": 3,
+   "prompt": "Warm editorial product photo in a real room, shot like a quiet campaign still: soft warm window light, gentle shadows, one prop only, lots of calm empty space around the bag. One Libra Cases type look: 'LIBRA CASES' small, in widely spaced serif capitals at the top; the story line in ONE elegant serif italic line, dark brown or deep red; the offer '50% OFF' on a rounded dark-red pill label with cream letters, the boldest element, set below the bag. No person, no hand, no face anywhere. Composition after R220: Bag hung on a brass wall hook. The bag hangs closed by its strap from a round brass hook on a paneled cream wall, the flap down and the gold clasp shut, warm window light falling across it, one small sprig of pine on the floor below. Calm empty wall above. The exact handbag from the reference image, unchanged: same colour (ginger brown), same shape and proportions, same handles or straps, same zipper pulls and hardware, same stitching and finish. Do not redesign it. The handbag is closed and zipped; its inside is never shown. The only words in the image, each exactly once and spelled exactly as written: \"LIBRA CASES\" / \"One snap, and it's shut.\" / \"50% OFF\". Set them as clean, legible type, big, sharp and easy to read on a small phone screen (the main line spans most of the picture's width), never over the handbag. No other text anywhere: no logos, no brand names, no labels or writing on the handbag, no watermark. The offer \"50% OFF\" is the boldest, largest wording in the picture, read in under a second, with perfectly drawn numerals and percent sign. The lines \"LIBRA CASES\" / \"One snap, and it's shut.\" are the second voice of the ad: smaller than the offer but clearly readable on a phone, never tiny or faint; the picture shows the moment they tell. Nobody is in the picture, not even blurred in the background. Every photographic part looks like a real photograph: true-to-life light and colour, real textures and materials, small natural imperfections, nothing glossy, plastic or computer-generated. Portrait 4:5 composition, the handbag large and clearly visible.",
+   "est_credits": 2
+  },
+  {
+   "id": "AS05",
+   "use": "static",
+   "scene": "p02_s05_vin_throw_gift",
+   "kind": "object",
+   "colour": "Red",
+   "layout": "ad",
+   "format": "vin_throw_gift",
+   "tag": "vinthrowgift",
+   "words": [
+    "LIBRA CASES",
+    "The gift she'll reach for every day.",
+    "50% OFF"
+   ],
+   "ref": "/tmp/run/vin1208/site/vintage_colour_red.jpg",
+   "aspect": "4:5",
+   "file": "ai/AS05.png",
+   "model": "gpt_image_2_6",
+   "params": {
+    "quality": "high",
+    "resolution": "2k",
+    "aspect_ratio": "4:5"
+   },
+   "slot": 4,
+   "prompt": "Warm editorial product photo in a real room, shot like a quiet campaign still: soft warm window light, gentle shadows, one prop only, lots of calm empty space around the bag. One Libra Cases type look: 'LIBRA CASES' small, in widely spaced serif capitals at the top; the story line in ONE elegant serif italic line, dark brown or deep red; the offer '50% OFF' on a rounded dark-red pill label with cream letters, the boldest element, set below the bag. No person, no hand, no face anywhere. Composition after R110: Bag on a linen throw beside a wrapped gift. The bag sits closed on a soft cream linen throw on a bed, beside one small kraft-paper box tied with a dark-red ribbon and a pine sprig, warm morning window light. Calm empty space above. The exact handbag from the reference image, unchanged: same colour (red), same shape and proportions, same handles or straps, same zipper pulls and hardware, same stitching and finish. Do not redesign it. The handbag is closed and zipped; its inside is never shown. The only words in the image, each exactly once and spelled exactly as written: \"LIBRA CASES\" / \"The gift she'll reach for every day.\" / \"50% OFF\". Set them as clean, legible type, big, sharp and easy to read on a small phone screen (the main line spans most of the picture's width), never over the handbag. No other text anywhere: no logos, no brand names, no labels or writing on the handbag, no watermark. The offer \"50% OFF\" is the boldest, largest wording in the picture, read in under a second, with perfectly drawn numerals and percent sign. The lines \"LIBRA CASES\" / \"The gift she'll reach for every day.\" are the second voice of the ad: smaller than the offer but clearly readable on a phone, never tiny or faint; the picture shows the moment they tell. Nobody is in the picture, not even blurred in the background. Every photographic part looks like a real photograph: true-to-life light and colour, real textures and materials, small natural imperfections, nothing glossy, plastic or computer-generated. Portrait 4:5 composition, the handbag large and clearly visible.",
+   "est_credits": 2
+  },
+  {
+   "id": "AS06",
+   "use": "static",
+   "scene": "p02_s06_vin_lamp_table",
+   "kind": "object",
+   "colour": "Black",
+   "layout": "ad",
+   "format": "vin_lamp_table",
+   "tag": "vinlamptable",
+   "words": [
+    "LIBRA CASES",
+    "The gift she'll reach for every day.",
+    "50% OFF"
+   ],
+   "ref": "/tmp/run/vin1208/site/vintage_colour_black.jpg",
+   "aspect": "4:5",
+   "file": "ai/AS06.png",
+   "model": "gpt_image_2_6",
+   "params": {
+    "quality": "high",
+    "resolution": "2k",
+    "aspect_ratio": "4:5"
+   },
+   "slot": 5,
+   "prompt": "Warm editorial product photo in a real room, shot like a quiet campaign still: soft warm window light, gentle shadows, one prop only, lots of calm empty space around the bag. One Libra Cases type look: 'LIBRA CASES' small, in widely spaced serif capitals at the top; the story line in ONE elegant serif italic line, dark brown or deep red; the offer '50% OFF' on a rounded dark-red pill label with cream letters, the boldest element, set below the bag. No person, no hand, no face anywhere. Composition after R107: Bag on a side table by lamplight. The bag stands closed on a small wooden side table in a cozy living room at dusk, lit by a warm table lamp, one wrapped gift with a red ribbon at its side. Soft dark warm wall behind, empty space above. The exact handbag from the reference image, unchanged: same colour (black), same shape and proportions, same handles or straps, same zipper pulls and hardware, same stitching and finish. Do not redesign it. The handbag is closed and zipped; its inside is never shown. The only words in the image, each exactly once and spelled exactly as written: \"LIBRA CASES\" / \"The gift she'll reach for every day.\" / \"50% OFF\". Set them as clean, legible type, big, sharp and easy to read on a small phone screen (the main line spans most of the picture's width), never over the handbag. No other text anywhere: no logos, no brand names, no labels or writing on the handbag, no watermark. The offer \"50% OFF\" is the boldest, largest wording in the picture, read in under a second, with perfectly drawn numerals and percent sign. The lines \"LIBRA CASES\" / \"The gift she'll reach for every day.\" are the second voice of the ad: smaller than the offer but clearly readable on a phone, never tiny or faint; the picture shows the moment they tell. Nobody is in the picture, not even blurred in the background. Every photographic part looks like a real photograph: true-to-life light and colour, real textures and materials, small natural imperfections, nothing glossy, plastic or computer-generated. Portrait 4:5 composition, the handbag large and clearly visible.",
+   "est_credits": 2
+  },
+  {
+   "id": "AS07",
+   "use": "static",
+   "scene": "p02_s07_vin_ribbon_hang",
+   "kind": "object",
+   "colour": "Chocolate",
+   "layout": "ad",
+   "format": "vin_ribbon_hang",
+   "tag": "vinribbonhan",
+   "words": [
+    "LIBRA CASES",
+    "The gift she'll reach for every day.",
+    "50% OFF"
+   ],
+   "ref": "/tmp/run/vin1208/site/vintage_colour_chocolate.jpg",
+   "aspect": "4:5",
+   "file": "ai/AS07.png",
+   "model": "gpt_image_2_6",
+   "params": {
+    "quality": "high",
+    "resolution": "2k",
+    "aspect_ratio": "4:5"
+   },
+   "slot": 6,
+   "prompt": "Warm editorial product photo in a real room, shot like a quiet campaign still: soft warm window light, gentle shadows, one prop only, lots of calm empty space around the bag. One Libra Cases type look: 'LIBRA CASES' small, in widely spaced serif capitals at the top; the story line in ONE elegant serif italic line, dark brown or deep red; the offer '50% OFF' on a rounded dark-red pill label with cream letters, the boldest element, set below the bag. No person, no hand, no face anywhere. Composition after R168: Bag hanging from a satin bow. The bag hangs closed in mid-air from a big dark-red satin ribbon tied in a bow, against a plain warm cream wall, soft studio-like window light, a gentle shadow. Lots of empty space around it. The exact handbag from the reference image, unchanged: same colour (chocolate), same shape and proportions, same handles or straps, same zipper pulls and hardware, same stitching and finish. Do not redesign it. The handbag is closed and zipped; its inside is never shown. The only words in the image, each exactly once and spelled exactly as written: \"LIBRA CASES\" / \"The gift she'll reach for every day.\" / \"50% OFF\". Set them as clean, legible type, big, sharp and easy to read on a small phone screen (the main line spans most of the picture's width), never over the handbag. No other text anywhere: no logos, no brand names, no labels or writing on the handbag, no watermark. The offer \"50% OFF\" is the boldest, largest wording in the picture, read in under a second, with perfectly drawn numerals and percent sign. The lines \"LIBRA CASES\" / \"The gift she'll reach for every day.\" are the second voice of the ad: smaller than the offer but clearly readable on a phone, never tiny or faint; the picture shows the moment they tell. Nobody is in the picture, not even blurred in the background. Every photographic part looks like a real photograph: true-to-life light and colour, real textures and materials, small natural imperfections, nothing glossy, plastic or computer-generated. Portrait 4:5 composition, the handbag large and clearly visible.",
+   "est_credits": 2
+  },
+  {
+   "id": "AS08",
+   "use": "static",
+   "scene": "p02_s08_vin_armchair_gift",
+   "kind": "object",
+   "colour": "Ginger Brown",
+   "layout": "ad",
+   "format": "vin_armchair_gift",
+   "tag": "vinarmchairg",
+   "words": [
+    "LIBRA CASES",
+    "The gift she'll reach for every day.",
+    "50% OFF"
+   ],
+   "ref": "/tmp/run/vin1208/site/vintage_colour_ginger_brown.jpg",
+   "aspect": "4:5",
+   "file": "ai/AS08.png",
+   "model": "gpt_image_2_6",
+   "params": {
+    "quality": "high",
+    "resolution": "2k",
+    "aspect_ratio": "4:5"
+   },
+   "slot": 7,
+   "prompt": "Warm editorial product photo in a real room, shot like a quiet campaign still: soft warm window light, gentle shadows, one prop only, lots of calm empty space around the bag. One Libra Cases type look: 'LIBRA CASES' small, in widely spaced serif capitals at the top; the story line in ONE elegant serif italic line, dark brown or deep red; the offer '50% OFF' on a rounded dark-red pill label with cream letters, the boldest element, set below the bag. No person, no hand, no face anywhere. Composition after R218: Bag on an armchair with a present. The bag sits closed on the seat of a simple wooden armchair with a cream cushion, a small present wrapped in plain paper with a red ribbon leaning at its side, warm window light. Empty warm wall above. The exact handbag from the reference image, unchanged: same colour (ginger brown), same shape and proportions, same handles or straps, same zipper pulls and hardware, same stitching and finish. Do not redesign it. The handbag is closed and zipped; its inside is never shown. The only words in the image, each exactly once and spelled exactly as written: \"LIBRA CASES\" / \"The gift she'll reach for every day.\" / \"50% OFF\". Set them as clean, legible type, big, sharp and easy to read on a small phone screen (the main line spans most of the picture's width), never over the handbag. No other text anywhere: no logos, no brand names, no labels or writing on the handbag, no watermark. The offer \"50% OFF\" is the boldest, largest wording in the picture, read in under a second, with perfectly drawn numerals and percent sign. The lines \"LIBRA CASES\" / \"The gift she'll reach for every day.\" are the second voice of the ad: smaller than the offer but clearly readable on a phone, never tiny or faint; the picture shows the moment they tell. Nobody is in the picture, not even blurred in the background. Every photographic part looks like a real photograph: true-to-life light and colour, real textures and materials, small natural imperfections, nothing glossy, plastic or computer-generated. Portrait 4:5 composition, the handbag large and clearly visible.",
+   "est_credits": 2
+  },
+  {
+   "id": "AS09",
+   "use": "static",
+   "scene": "p03_s09_vin_console_keys",
+   "kind": "object",
+   "colour": "Ginger Brown",
+   "layout": "ad",
+   "format": "vin_console_keys",
+   "tag": "vinconsoleke",
+   "words": [
+    "LIBRA CASES",
+    "Everything has its own spot.",
+    "50% OFF"
+   ],
+   "ref": "/tmp/run/vin1208/site/vintage_colour_ginger_brown.jpg",
+   "aspect": "4:5",
+   "file": "ai/AS09.png",
+   "model": "gpt_image_2_6",
+   "params": {
+    "quality": "high",
+    "resolution": "2k",
+    "aspect_ratio": "4:5"
+   },
+   "slot": 8,
+   "prompt": "Warm editorial product photo in a real room, shot like a quiet campaign still: soft warm window light, gentle shadows, one prop only, lots of calm empty space around the bag. One Libra Cases type look: 'LIBRA CASES' small, in widely spaced serif capitals at the top; the story line in ONE elegant serif italic line, dark brown or deep red; the offer '50% OFF' on a rounded dark-red pill label with cream letters, the boldest element, set below the bag. No person, no hand, no face anywhere. Composition after R225: Bag on an entry console, keys beside. The bag stands closed on a wooden entry console by the front door, a ring of brass keys lying neatly in front of it, a small ceramic dish, warm morning light. Calm empty wall above. The exact handbag from the reference image, unchanged: same colour (ginger brown), same shape and proportions, same handles or straps, same zipper pulls and hardware, same stitching and finish. Do not redesign it. The handbag is closed and zipped; its inside is never shown. The only words in the image, each exactly once and spelled exactly as written: \"LIBRA CASES\" / \"Everything has its own spot.\" / \"50% OFF\". Set them as clean, legible type, big, sharp and easy to read on a small phone screen (the main line spans most of the picture's width), never over the handbag. No other text anywhere: no logos, no brand names, no labels or writing on the handbag, no watermark. The offer \"50% OFF\" is the boldest, largest wording in the picture, read in under a second, with perfectly drawn numerals and percent sign. The lines \"LIBRA CASES\" / \"Everything has its own spot.\" are the second voice of the ad: smaller than the offer but clearly readable on a phone, never tiny or faint; the picture shows the moment they tell. Nobody is in the picture, not even blurred in the background. Every photographic part looks like a real photograph: true-to-life light and colour, real textures and materials, small natural imperfections, nothing glossy, plastic or computer-generated. Portrait 4:5 composition, the handbag large and clearly visible.",
+   "est_credits": 2
+  },
+  {
+   "id": "AS10",
+   "use": "static",
+   "scene": "p03_s10_vin_carseat_keys",
+   "kind": "object",
+   "colour": "Black",
+   "layout": "ad",
+   "format": "vin_carseat_keys",
+   "tag": "vincarseatke",
+   "words": [
+    "LIBRA CASES",
+    "Everything has its own spot.",
+    "50% OFF"
+   ],
+   "ref": "/tmp/run/vin1208/site/vintage_colour_black.jpg",
+   "aspect": "4:5",
+   "file": "ai/AS10.png",
+   "model": "gpt_image_2_6",
+   "params": {
+    "quality": "high",
+    "resolution": "2k",
+    "aspect_ratio": "4:5"
+   },
+   "slot": 9,
+   "prompt": "Warm editorial product photo in a real room, shot like a quiet campaign still: soft warm window light, gentle shadows, one prop only, lots of calm empty space around the bag. One Libra Cases type look: 'LIBRA CASES' small, in widely spaced serif capitals at the top; the story line in ONE elegant serif italic line, dark brown or deep red; the offer '50% OFF' on a rounded dark-red pill label with cream letters, the boldest element, set below the bag. No person, no hand, no face anywhere. Composition after R221: Bag on a car passenger seat, keys beside. The bag sits closed on the tan leather passenger seat of a parked car, a set of car keys resting beside it, soft daylight through the window. The seat back and window give calm space above. The exact handbag from the reference image, unchanged: same colour (black), same shape and proportions, same handles or straps, same zipper pulls and hardware, same stitching and finish. Do not redesign it. The handbag is closed and zipped; its inside is never shown. The only words in the image, each exactly once and spelled exactly as written: \"LIBRA CASES\" / \"Everything has its own spot.\" / \"50% OFF\". Set them as clean, legible type, big, sharp and easy to read on a small phone screen (the main line spans most of the picture's width), never over the handbag. No other text anywhere: no logos, no brand names, no labels or writing on the handbag, no watermark. The offer \"50% OFF\" is the boldest, largest wording in the picture, read in under a second, with perfectly drawn numerals and percent sign. The lines \"LIBRA CASES\" / \"Everything has its own spot.\" are the second voice of the ad: smaller than the offer but clearly readable on a phone, never tiny or faint; the picture shows the moment they tell. Nobody is in the picture, not even blurred in the background. Every photographic part looks like a real photograph: true-to-life light and colour, real textures and materials, small natural imperfections, nothing glossy, plastic or computer-generated. Portrait 4:5 composition, the handbag large and clearly visible.",
+   "est_credits": 2
+  },
+  {
+   "id": "AS11",
+   "use": "static",
+   "scene": "p03_s11_vin_cafe_keys",
+   "kind": "object",
+   "colour": "Red",
+   "layout": "ad",
+   "format": "vin_cafe_keys",
+   "tag": "vincafekeys",
+   "words": [
+    "LIBRA CASES",
+    "Everything has its own spot.",
+    "50% OFF"
+   ],
+   "ref": "/tmp/run/vin1208/site/vintage_colour_red.jpg",
+   "aspect": "4:5",
+   "file": "ai/AS11.png",
+   "model": "gpt_image_2_6",
+   "params": {
+    "quality": "high",
+    "resolution": "2k",
+    "aspect_ratio": "4:5"
+   },
+   "slot": 10,
+   "prompt": "Warm editorial product photo in a real room, shot like a quiet campaign still: soft warm window light, gentle shadows, one prop only, lots of calm empty space around the bag. One Libra Cases type look: 'LIBRA CASES' small, in widely spaced serif capitals at the top; the story line in ONE elegant serif italic line, dark brown or deep red; the offer '50% OFF' on a rounded dark-red pill label with cream letters, the boldest element, set below the bag. No person, no hand, no face anywhere. Composition after R229: Bag on a cafe table with keys and a cup. The bag stands closed on a small round wooden cafe table, a white coffee cup and a ring of keys beside it, warm light from a big window, one tiny pine sprig on the table. Calm empty space above. The exact handbag from the reference image, unchanged: same colour (red), same shape and proportions, same handles or straps, same zipper pulls and hardware, same stitching and finish. Do not redesign it. The handbag is closed and zipped; its inside is never shown. The only words in the image, each exactly once and spelled exactly as written: \"LIBRA CASES\" / \"Everything has its own spot.\" / \"50% OFF\". Set them as clean, legible type, big, sharp and easy to read on a small phone screen (the main line spans most of the picture's width), never over the handbag. No other text anywhere: no logos, no brand names, no labels or writing on the handbag, no watermark. The offer \"50% OFF\" is the boldest, largest wording in the picture, read in under a second, with perfectly drawn numerals and percent sign. The lines \"LIBRA CASES\" / \"Everything has its own spot.\" are the second voice of the ad: smaller than the offer but clearly readable on a phone, never tiny or faint; the picture shows the moment they tell. Nobody is in the picture, not even blurred in the background. Every photographic part looks like a real photograph: true-to-life light and colour, real textures and materials, small natural imperfections, nothing glossy, plastic or computer-generated. Portrait 4:5 composition, the handbag large and clearly visible.",
+   "est_credits": 2
+  },
+  {
+   "id": "AS12",
+   "use": "static",
+   "scene": "p03_s12_vin_door_hook",
+   "kind": "object",
+   "colour": "Chocolate",
+   "layout": "ad",
+   "format": "vin_door_hook",
+   "tag": "vindoorhook",
+   "words": [
+    "LIBRA CASES",
+    "Everything has its own spot.",
+    "50% OFF"
+   ],
+   "ref": "/tmp/run/vin1208/site/vintage_colour_chocolate.jpg",
+   "aspect": "4:5",
+   "file": "ai/AS12.png",
+   "model": "gpt_image_2_6",
+   "params": {
+    "quality": "high",
+    "resolution": "2k",
+    "aspect_ratio": "4:5"
+   },
+   "slot": 11,
+   "prompt": "Warm editorial product photo in a real room, shot like a quiet campaign still: soft warm window light, gentle shadows, one prop only, lots of calm empty space around the bag. One Libra Cases type look: 'LIBRA CASES' small, in widely spaced serif capitals at the top; the story line in ONE elegant serif italic line, dark brown or deep red; the offer '50% OFF' on a rounded dark-red pill label with cream letters, the boldest element, set below the bag. No person, no hand, no face anywhere. Composition after R220: Bag on a hook by the front door, keys on the next hook. The bag hangs closed from a wooden peg by a front door, a key ring hanging from the next peg, a small wreath on the door behind, soft warm light. Calm empty wall above. The exact handbag from the reference image, unchanged: same colour (chocolate), same shape and proportions, same handles or straps, same zipper pulls and hardware, same stitching and finish. Do not redesign it. The handbag is closed and zipped; its inside is never shown. The only words in the image, each exactly once and spelled exactly as written: \"LIBRA CASES\" / \"Everything has its own spot.\" / \"50% OFF\". Set them as clean, legible type, big, sharp and easy to read on a small phone screen (the main line spans most of the picture's width), never over the handbag. No other text anywhere: no logos, no brand names, no labels or writing on the handbag, no watermark. The offer \"50% OFF\" is the boldest, largest wording in the picture, read in under a second, with perfectly drawn numerals and percent sign. The lines \"LIBRA CASES\" / \"Everything has its own spot.\" are the second voice of the ad: smaller than the offer but clearly readable on a phone, never tiny or faint; the picture shows the moment they tell. Nobody is in the picture, not even blurred in the background. Every photographic part looks like a real photograph: true-to-life light and colour, real textures and materials, small natural imperfections, nothing glossy, plastic or computer-generated. Portrait 4:5 composition, the handbag large and clearly visible.",
+   "est_credits": 2
+  }
+ ],
+ "clips": [],
+ "est_credits": 24,
+ "notes": [],
+ "grade_refs": [],
+ "budget": {
+  "cap": 1000.0,
+  "tts_est": 13.5,
+  "reserve": 8.0
+ },
+ "steps": [
+  "1. Upload each distinct `ref` once (media_upload, curl PUT, media_confirm); generate every still with generate_image_batch (model/params/prompt as listed, medias [{value: media_id, role: image_references}], max 12 per call); jobs_wait; download each result to $OUT/<file>.",
+  "2. python3 pipeline/ai_gen.py gate --out $OUT ; LOOK at $OUT/qa/ai_stills.jpg (reference | still): reject any still where the bag's shape, colour, handles or hardware differ from the reference, or that looks AI: python3 pipeline/ai_gen.py reject --out $OUT AS03 ...",
+  "3. For every clip whose start still passed: generate_video_batch (start_image = that still's job id, model/params/prompt as listed); jobs_wait; download to $OUT/<file>. Clips of a rejected still are skipped. If a submission comes back with a preset recommendation instead of a job, send it again with `declined_preset_id` = that preset's id (the project never uses presets).",
+  "3b. Motion stills (AM.. clips, `use: motion`): generate_video_batch with medias [{value: <the still's job id>, role: start_image}, {value: <the same job id>, role: end_image}] (the same still first and last, so the loop has no seam), model/params/prompt as listed.",
+  "4. python3 pipeline/ai_gen.py clips --out $OUT ; LOOK at $OUT/qa/ai_clips.jpg; reject morphing / odd-hand clips with `reject` (a motion still where the bag changes shape, opens, or anything morphs: `reject AM02`). Then render as usual (it applies the result; a motion still whose clip failed ships as the still static alone).",
+  "Report: credits before -> after (balance), how many AI assets passed. Never ship a still or clip you would not believe is real."
+ ]
+}

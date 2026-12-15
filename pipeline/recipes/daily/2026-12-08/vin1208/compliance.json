@@ -1,0 +1,48 @@
+{
+ "ok": true,
+ "product": "Vintage Bag",
+ "offer": "50% off",
+ "checked": 296,
+ "problems": [],
+ "allowed": [
+  {
+   "where": "voiceover V01_hook.mp3",
+   "text": "Three reasons women pick this vintage bag over designer bags.",
+   "category": "numbers",
+   "term": "Three",
+   "why": "the count of the chapters the video shows ('Four things ...'), not a stat"
+  },
+  {
+   "where": "voiceover V01_c1.mp3",
+   "text": "I'm Susan. I've made bags by hand for decades. And this vintage bag is the one women keep choosing over designer bags. There are three reasons why.",
+   "category": "numbers",
+   "term": "three",
+   "why": "the count of the chapters the video shows ('Four things ...'), not a stat"
+  },
+  {
+   "where": "P01H1 label",
+   "text": "3 REASONS",
+   "category": "numbers",
+   "term": "3",
+   "why": "the count of the chapters the video shows ('Four things ...'), not a stat"
+  }
+ ],
+ "raw_story": [],
+ "raw_cuts": [],
+ "playbook_warnings": [
+  "LC_261208_VintageBag_Christmas_B064_S01_vinworkbench primary_text_2: hype_soft: 'perfect': Halbert's hype words date the copy and Meta's ranking reads them as low quality; show the thing instead",
+  "LC_261208_VintageBag_Christmas_B064_S07_hero primary_text_1: hype_soft: 'perfect': Halbert's hype words date the copy and Meta's ranking reads them as low quality; show the thing instead",
+  "LC_261208_VintageBag_Christmas_B064_P01_H2_susanreasons hook_first_line: hook_concrete: 'Before you spend designer money on a bag, look at this one.' names nothing a picture can show and no number: the opening shot cannot prove it",
+  "LC_261208_VintageBag_Christmas_B064_P01_H3_susanreasons hook_first_line: hook_concrete: 'Still buying trendy bags that look dated a year later?' names nothing a picture can show and no number: the opening shot cannot prove it",
+  "LC_261208_VintageBag_Christmas_B064_P02_H1_susanhonest primary_text_2: hype_soft: 'perfect': Halbert's hype words date the copy and Meta's ranking reads them as low quality; show the thing instead",
+  "LC_261208_VintageBag_Christmas_B064_P02_H1_susanhonest hook_first_line: hook_concrete: \"Don't buy one of my bags until you hear this.\" names nothing a picture can show and no number: the opening shot cannot prove it",
+  "LC_261208_VintageBag_Christmas_B064_P02_H2_susanhonest primary_text_2: hype_soft: 'perfect': Halbert's hype words date the copy and Meta's ranking reads them as low quality; show the thing instead",
+  "LC_261208_VintageBag_Christmas_B064_P02_H2_susanhonest hook_first_line: hook_concrete: 'Why would a bag maker tell you not to buy yet?' names nothing a picture can show and no number: the opening shot cannot prove it",
+  "LC_261208_VintageBag_Christmas_B064_P02_H3_susanhonest primary_text_2: hype_soft: 'perfect': Halbert's hype words date the copy and Meta's ranking reads them as low quality; show the thing instead",
+  "LC_261208_VintageBag_Christmas_B064_P02_H3_susanhonest hook_first_line: hook_concrete: 'How to know a handbag is worth it before you buy.' names nothing a picture can show and no number: the opening shot cannot prove it",
+  "LC_261208_VintageBag_Christmas_B064_P02_H4_susanhonest primary_text_2: hype_soft: 'perfect': Halbert's hype words date the copy and Meta's ranking reads them as low quality; show the thing instead",
+  "LC_261208_VintageBag_Christmas_B064_P03_H1_tooflashy hook_first_line: hook_formula: 'Think this bag is too flashy? Watch it snap shut.' follows none of the rulebook's hook formulas (how to, a question, a number, a warning, a contrast, watch, a moment, at last, the truth about, imagine, if you, who else, hidden, the offer)",
+  "LC_261208_VintageBag_Christmas_B064_P03_H4_tooflashy hook_first_line: hook_concrete: 'Worried this bag is a bit much for your everyday?' names nothing a picture can show and no number: the opening shot cannot prove it"
+ ],
+ "report": "/tmp/run/vin1208/compliance.json"
+}
