@@ -553,6 +553,30 @@ def winner_product(out, x, spec, main, cache):
     return cache[name]
 
 
+COPY_FIELDS = ("primary_text_1", "primary_text_2", "headline_1", "headline_2", "description")
+
+
+def sheet_copy(out):
+    """{static id: {field: text}} from $OUT/ideas.json: a static's own "copy" block, else its image project's (the first static of
+    the project that has one: the 4 designs of one story share their copy, so the test is the design). The template lines rotate
+    stories and ran a gift line over a keys picture (B068 QA, 2026-12-15): a sheet's copy tells the picture's own story."""
+    try:
+        sheet = json.load(open(os.path.join(out, "ideas.json")))
+    except (OSError, ValueError):
+        return {}
+    stats = sheet.get("statics") or []
+    group = {}
+    for x in stats:
+        if x.get("image_project") and isinstance(x.get("copy"), dict):
+            group.setdefault(x["image_project"], x["copy"])
+    res = {}
+    for x in stats:
+        c = x.get("copy") if isinstance(x.get("copy"), dict) else group.get(x.get("image_project"))
+        if c:
+            res[x["id"]] = {f: str(c[f]).strip() for f in COPY_FIELDS if c.get(f)}
+    return res
+
+
 def write(out, seed=1):
     out = os.path.abspath(out)
     p = json.load(open(os.path.join(out, "plan.json")))
@@ -567,6 +591,7 @@ def write(out, seed=1):
         w.notes.append(f"theme {p['theme_name']!r} is not built in: the copy uses the evergreen lines; refine it with the "
                        f"theme's words (true claims only) and re-run compliance.py")
     rows, js_statics, js_projects = [], [], []
+    own = sheet_copy(out)             # the strategist's own copy per static / image project (B068 QA 2026-12-15)
     for k, name in enumerate(p.get("statics") or []):
         s = statics.get(name, {})
         sid = mb.static_id(name)
@@ -577,6 +602,11 @@ def write(out, seed=1):
         rn = s.get("review_n") or next((r if isinstance(r, int) else r.get("n") for r in s.get("reviews") or []
                                         if isinstance(r, int) or (isinstance(r, dict) and r.get("n"))), None)   # stars
         c = copy_set(main, w, sid, angle, k, tag_order=order, review_n=rn)
+        for f_, t_ in (own.get(sid) or {}).items():
+            why = w.why_not(t_, f_, main)
+            if why:
+                w.problems.append(dict(where=sid, field=f_, why=f"the sheet's copy {t_!r}: {'; '.join(why)}"))
+            c[f_] = t_
         rows.append(dict(ad_name=name, placement_group=sid, hook_first_line="", **c))
         js_statics.append(dict(id=sid, ad_name=name, angle=angle, **c))
     wcache = {}

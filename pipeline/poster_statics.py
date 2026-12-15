@@ -547,19 +547,21 @@ def poster(a, bag, W, H):
     bg, acc, ink = colours(a, "snow")
     c = page(W, H, bg, grain=6)
     d = ImageDraw.Draw(c)
-    fh, ls = block(d, (a.get("headline") or "").upper(), ANTON, 150, W - 140, 2, 60)
-    y = draw_lines(d, ls, fh, ink, W / 2, 90, align="center", lh=1.0)
+    # (B068 QA 2026-12-15: the bag filled 37% of the page and the sticker was the batch's smallest offer: Julian wants the bag big
+    # and the offer big; a slightly smaller headline and tighter gaps give the bag the page)
+    fh, ls = block(d, (a.get("headline") or "").upper(), ANTON, 132, W - 120, 2, 60)
+    y = draw_lines(d, ls, fh, ink, W / 2, 70, align="center", lh=0.98)
     sub = (a.get("sub") or "").upper()
-    f2 = fit_one(d, sub, ANTON, 92, W - 160) if sub else None
-    bottom = H - 120 - (f2.size * 1.25 if f2 else 0) - 30
-    box = place(c, bag, W / 2, bottom, W - 300, bottom - y - 30)
+    f2 = fit_one(d, sub, ANTON, 84, W - 160) if sub else None
+    bottom = H - 105 - (f2.size * 1.2 if f2 else 0) - 14
+    box = place(c, bag, W / 2, bottom, W - 220, bottom - y - 12)
     if f2:
-        xy = ((W - tw(d, sub, f2)) / 2, H - 120 - f2.size * 1.1)
+        xy = ((W - tw(d, sub, f2)) / 2, H - 105 - f2.size * 1.05)
         d.text(xy, sub, font=f2, fill=ink)
         if bs.TRACK[0]:
             bs.note("text", d.textbbox(xy, sub, font=f2), label=sub)
     if offer(a):
-        sticker(c, min(box[2] + 10, W - 120), box[1] + 0.12 * (box[3] - box[1]), 100, offer(a), acc, (255, 255, 255), angle=12)
+        sticker(c, min(box[2] + 10, W - 135), box[1] + 0.2 * (box[3] - box[1]), 128, offer(a), acc, (255, 255, 255), angle=12)
     brand(d, W, H - 64, ink)
     return c
 

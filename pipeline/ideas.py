@@ -57,7 +57,9 @@ experience, no health / medical claims):
 }
 IMAGE PROJECTS (Wouter 2026-12-07: 1 project = 4 variations; owner 2026-12-15): a statics-only batch groups its statics in fours:
     "image_project": "I01", "image_title": "keys in the side zip" (Drive: Statics/I01 – <title>/), "ref_pin": "<the Pinterest pin
-    this design follows: docs/references/statics/... or $OUT/refs/...>". One project = ONE story (same story, feature and idea) in 4
+    this design follows: docs/references/statics/... or $OUT/refs/...>", and on the project's first static "copy": {"primary_text_1":
+    "<= 125 chars, the story's hook", "primary_text_2": "3-5 lines: the fix, 1-2 facts, the offer", "headline_1": "<= 40",
+    "headline_2": "<= 40", "description": "<= 30"} (the Meta copy of all 4 tells the pictures' story). One project = ONE story (same story, feature and idea) in 4
     DIFFERENT designs (a different layout / look / format each, each from its own pin); the projects of a batch tell different stories.
 POSTER statics (layout "poster", owner 2026-12-08: "the statics are fully AI generated and look really bad ... not 3D, use 2D: put the
 bag and make the text and everything do the work, or put some graphics"; sheets from that day: EVERY static is a poster or a real
@@ -718,6 +720,10 @@ def image_project_problems(stats, P, W):
             P.append(f"{g}: image_project ids are I01, I02 ...")
         if len(ss) != 4:
             P.append(f"{g}: {len(ss)} statics: an image project is one idea in 4 variations (Wouter 2026-12-07)")
+        if not any(isinstance(s.get("copy"), dict) and s["copy"].get("primary_text_1") for s in ss):
+            P.append(f"{g}: no \"copy\" block (primary_text_1, primary_text_2, headline_1, headline_2, description) on the project's "
+                     f"first static: the 4 designs share copy that tells THEIR story (B068 QA 2026-12-15: the template copy ran a gift "
+                     f"line over the keys picture)")
         if not any(s.get("image_title") for s in ss):
             W.append(f"{g}: no image_title (the project's name in Drive and the tracker: 'I01 – <title>')")
         for key in ("story", "feature"):

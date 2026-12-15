@@ -131,7 +131,8 @@ def test_image_projects():
     """owner 2026-12-15: an image project = one story in 4 different designs, each from its own Pinterest pin; projects unique."""
     import ideas as I
     def st(i, g, look, pin, story="moment", feat="SIDE ZIP"):
-        return dict(id=f"S{i:02d}", image_project=g, image_title="t", layout="poster", look=look, ref_pin=pin, story=story, feature=feat)
+        return dict(id=f"S{i:02d}", image_project=g, image_title="t", layout="poster", look=look, ref_pin=pin, story=story, feature=feat,
+                    copy=dict(primary_text_1="x"))
     good = [st(1, "I01", "bigword", "a"), st(2, "I01", "letter", "b"), st(3, "I01", "callout", "c"), st(4, "I01", "split", "d"),
             st(5, "I02", "bigword", "e", "gift", ""), st(6, "I02", "paper", "f", "gift", ""), st(7, "I02", "poster", "g", "gift", ""),
             st(8, "I02", "bigpct", "h", "gift", "")]
