@@ -4240,6 +4240,23 @@ def project_folder(x):
     return f"{x['id']} – {x['angle']}"
 
 
+def image_projects(out):
+    """{static id: 'I01 – <title>'}: an IMAGE PROJECT (Wouter 2026-12-07: 1 project = 4 variations) is one static idea in 4 designs;
+    the sheet's statics carry "image_project": "I01" (+ "image_title"), and upload files them in Statics/<I01 – title>/ so the media
+    buyer launches each idea as one ad set of 4 (owner 2026-12-15)."""
+    try:
+        sheet = json.load(open(os.path.join(out, "ideas.json")))
+    except (OSError, ValueError):
+        return {}
+    titles = {}
+    for s in sheet.get("statics") or []:
+        g = s.get("image_project")
+        if g:
+            titles.setdefault(g, re.sub(r"[/\\]", "-", (s.get("image_title") or "").strip())[:40])
+    return {s["id"]: f"{s['image_project']} – {titles[s['image_project']]}".rstrip(" –")
+            for s in sheet.get("statics") or [] if s.get("image_project")}
+
+
 OUT_FOLDERS = {"winners": ("outputs_winners_folder", "Winners"),            # pipeline -> (optional config.json drive key,
                "new-product": ("outputs_new_products_folder", "New Products")}  # else this folder in Outputs)
 
@@ -4401,8 +4418,15 @@ def upload(a):
             "video": run("mkdir", "Videos", "--parent", folder).splitlines()[-1]}
     sub, there = {}, {}
 
+    iproj = image_projects(out)       # an image project's 4 statics: Statics/<I01 – title>
+
     def dest_of(n, kind):             # a project's versions: Videos/<P01 – angle>, found or made once per upload
         x = vproj.get(n) if kind == "video" else None
+        if kind == "static" and iproj.get(static_id(n)):
+            g = iproj[static_id(n)]
+            if g not in sub:
+                sub[g] = run("mkdir", g, "--parent", dest["static"]).splitlines()[-1]
+            return sub[g]
         if not x:
             return dest[kind]
         if x["id"] not in sub:
@@ -4464,7 +4488,9 @@ def upload(a):
 
         def sent_before(n, kind):     # an ad of an earlier upload (--only): its file is in its Drive folder (read only)
             x = vproj.get(n) if kind == "video" else None
-            d = sub.get(x["id"]) or (in_drive(dest["video"]).get(project_folder(x)) or {}).get("id") if x else dest[kind]
+            g = iproj.get(static_id(n)) if kind == "static" else None
+            d = (sub.get(x["id"]) or (in_drive(dest["video"]).get(project_folder(x)) or {}).get("id") if x else
+                 (sub.get(g) or (in_drive(dest["static"]).get(g) or {}).get("id")) if g else dest[kind])
             return bool(d) and any(f.startswith(n) for f in in_drive(d))
         sent = {n for n, _, _ in uploaded} | {n for n, kind in [(n, "static") for n in p["statics"]] +
                                               [(v["name"], "video") for v in p["videos"]]

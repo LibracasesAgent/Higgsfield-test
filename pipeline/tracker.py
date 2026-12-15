@@ -244,6 +244,9 @@ def rows_of(bid, meta, files, folders, script, labels):
         motion = kind == "Video" and n.endswith("_motion")
         if motion:
             what = re.sub(r"\s*motion$", "", what) + " · motion video"
+        ip = re.search(r"Statics/(I\d+) – [^/]*/", f["path"])     # an image project's static: 'B068 S01 · I01 · posterbigword'
+        if ip and sm:
+            what = f"{ip.group(1)} · {what}"
         out[f"{bid}|{n}"] = dict(base, Project=(f"{bid} {sm.group(1)} · {what}" if sm else f"{bid} · {n}") + fixed_mark([f]),
                                  Link=hlink(f["link"], "Open fixed" if f.get("upd") else "Open"),
                                  Script=labels.get(n) or labels.get(re.sub(r"_motion$", "", n)) or "")

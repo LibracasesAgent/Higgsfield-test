@@ -55,6 +55,10 @@ experience, no health / medical claims):
     "scene": {"colour": "Burgundy", "ref": "optional site photo (a back view)", "prompt": "what the picture shows: setting, props, light"}
  }]
 }
+IMAGE PROJECTS (Wouter 2026-12-07: 1 project = 4 variations; owner 2026-12-15): a statics-only batch groups its statics in fours:
+    "image_project": "I01", "image_title": "keys in the side zip" (Drive: Statics/I01 – <title>/), "ref_pin": "<the Pinterest pin
+    this design follows: docs/references/statics/... or $OUT/refs/...>". One project = ONE story (same story, feature and idea) in 4
+    DIFFERENT designs (a different layout / look / format each, each from its own pin); the projects of a batch tell different stories.
 POSTER statics (layout "poster", owner 2026-12-08: "the statics are fully AI generated and look really bad ... not 3D, use 2D: put the
 bag and make the text and everything do the work, or put some graphics"; sheets from that day: EVERY static is a poster or a real
 layout, never ad / concept / an AI story scene). The real white-backdrop packshot, cut out, on a flat designed page (poster_statics.py;
@@ -668,7 +672,16 @@ def static_story_problems(stats, pr, P, W):
     bare = [s.get("id") or "?" for s in stats if s.get("layout") in NO_STORY]
     if len(bare) > 1:
         P.append(f"statics: {', '.join(bare)} show the offer / the colours alone, no story: at most one a batch")
+    groups = {}                       # image projects (owner 2026-12-15): 4 designs of ONE story count as one story in the mix
+    for s in stats:
+        if s.get("image_project"):
+            groups.setdefault(s["image_project"], s)
+    if groups:
+        kinds = [g.get("story") for g in groups.values() if g.get("story") in kinds_lib]
+        stats = list(groups.values())
     need = 3 if len(stats) >= 6 else 2 if len(stats) >= 3 else 1
+    if groups:
+        need = min(3, len(stats))
     if kinds and len(set(kinds)) < need:
         P.append(f"statics: {len(set(kinds))} story type(s) ({', '.join(sorted(set(kinds)))}): at least {need} in a batch of {len(stats)} "
                  f"(a moment, a problem and its fix, proof, the gift, the value, the ways to wear)")
@@ -682,6 +695,57 @@ def static_story_problems(stats, pr, P, W):
     for f in sorted(set(feats)):
         if feats.count(f) > cap:
             P.append(f"statics: {feats.count(f)} statics tell the {f} story, at most {cap}: spread the stories over the features")
+
+
+def image_project_problems(stats, P, W):
+    """IMAGE PROJECTS (Wouter 2026-12-07: 1 project = 4 variations; owner 2026-12-15: "make them unique to each other. The four
+    variations ... should feel like variations, but in the design sense, it should be different"): a statics-only batch groups its
+    statics as "image_project": "I01" (+ "image_title"); one project = ONE story (same story type, feature, idea) in 4 designs, each
+    following its own Pinterest reference ("ref_pin": the pin's file under docs/references/statics/ or $OUT/refs/); the projects of a
+    batch tell different stories."""
+    groups = {}
+    for s in stats:
+        if s.get("image_project"):
+            groups.setdefault(s["image_project"], []).append(s)
+    if not groups:
+        return
+    loose = [s.get("id") or "?" for s in stats if not s.get("image_project")]
+    if loose:
+        P.append(f"statics: {', '.join(loose)} belong to no image project: in an image-project batch every static has \"image_project\"")
+    pins = {}
+    for g, ss in sorted(groups.items()):
+        if not re.fullmatch(r"I\d{2}", g):
+            P.append(f"{g}: image_project ids are I01, I02 ...")
+        if len(ss) != 4:
+            P.append(f"{g}: {len(ss)} statics: an image project is one idea in 4 variations (Wouter 2026-12-07)")
+        if not any(s.get("image_title") for s in ss):
+            W.append(f"{g}: no image_title (the project's name in Drive and the tracker: 'I01 – <title>')")
+        for key in ("story", "feature"):
+            vals = {str(s.get(key) or "").upper() for s in ss}
+            if len(vals) > 1:
+                P.append(f"{g}: its variations differ in {key} ({', '.join(sorted(v or '-' for v in vals))}): one project = ONE "
+                         f"story in 4 designs; a different story is another image project")
+        designs = [(s.get("layout"), s.get("look") or s.get("format")) for s in ss]
+        for d in sorted(set(designs), key=str):
+            if designs.count(d) > 1:
+                P.append(f"{g}: {designs.count(d)} variations share the design {d[0]}/{d[1]}: each variation is a different design "
+                         f"(owner 2026-12-15: 'in the design sense, it should be different')")
+        for s in ss:
+            pin = s.get("ref_pin")
+            if not pin:
+                P.append(f"{s.get('id')}: ref_pin: the Pinterest reference this design follows (owner 2026-12-15: ideas from Pinterest)")
+            else:
+                pins.setdefault(pin, []).append(s.get("id"))
+    for pin, ids in pins.items():
+        if len(ids) > 1:
+            P.append(f"statics: {', '.join(ids)} follow the same Pinterest reference {pin}: one reference per design")
+    seen = {}
+    for g, ss in sorted(groups.items()):
+        k = (str(ss[0].get("story")), str(ss[0].get("feature") or "").upper())
+        if k in seen:
+            P.append(f"{g}: tells the same story as {seen[k]} ({k[0]}{' / ' + k[1] if k[1] else ''}): the image projects of a batch are "
+                     f"unique to each other (owner 2026-12-15)")
+        seen.setdefault(k, g)
 
 
 def story_static_problems(s, sid, pr, P, W, items):
@@ -1011,6 +1075,7 @@ def check(sheet, pr, n_projects=None, n_statics=None, exclude=None, day=None):
             P.append(f"{sid}: pill is true or false (the offer's % pill); a custom text goes in badge")
     if stats and (sheet.get("date") or day or datetime.date.today().isoformat()) >= STATIC_STORY_FROM:
         static_story_problems(stats, pr, P, W)
+        image_project_problems(stats, P, W)
     ads = [s for s in stats if s.get("layout") == "ad"]
     if ads:                 # every batch new formats (owner 2026-10-26): once a batch, not the last batch's, some of the strategist's own
         fm = [s.get("format") for s in ads]

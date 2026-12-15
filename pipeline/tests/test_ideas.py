@@ -127,6 +127,36 @@ def test_concept_layout_puts_the_words_in_a_footer_never_on_the_photo():
         assert bs.render(bare, d).size == (1080, 1350)                                   # no words: the photo alone
 
 
+def test_image_projects():
+    """owner 2026-12-15: an image project = one story in 4 different designs, each from its own Pinterest pin; projects unique."""
+    import ideas as I
+    def st(i, g, look, pin, story="moment", feat="SIDE ZIP"):
+        return dict(id=f"S{i:02d}", image_project=g, image_title="t", layout="poster", look=look, ref_pin=pin, story=story, feature=feat)
+    good = [st(1, "I01", "bigword", "a"), st(2, "I01", "letter", "b"), st(3, "I01", "callout", "c"), st(4, "I01", "split", "d"),
+            st(5, "I02", "bigword", "e", "gift", ""), st(6, "I02", "paper", "f", "gift", ""), st(7, "I02", "poster", "g", "gift", ""),
+            st(8, "I02", "bigpct", "h", "gift", "")]
+    P, W = [], []
+    I.image_project_problems(good, P, W)
+    assert P == [], P
+    bad = [dict(x) for x in good]
+    bad[1]["look"] = "bigword"                 # two variations with one design
+    bad[5]["ref_pin"] = "a"                    # one pin twice
+    bad[6]["story"] = "value"                  # a variation with another story
+    P = []
+    I.image_project_problems(bad, P, [])
+    txt = " | ".join(P)
+    assert "share the design" in txt and "same Pinterest reference" in txt and "differ in story" in txt, P
+    same = [dict(x) for x in good]
+    for x in same[4:]:
+        x.update(story="moment", feature="SIDE ZIP")
+    P = []
+    I.image_project_problems(same, P, [])
+    assert any("same story as I01" in x for x in P), P
+    P = []
+    I.image_project_problems(good[:7], P, [])
+    assert any("3 statics" in x for x in P), P
+
+
 if __name__ == "__main__":
     fails = 0
     tests = [(k, v) for k, v in sorted(globals().items()) if k.startswith("test_") and callable(v)]
