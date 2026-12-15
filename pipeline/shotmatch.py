@@ -14,7 +14,7 @@ import sys
 
 # what a phrase asks for: tag -> (words that ask for it, weight). Specific features weigh most (a line about the clasp needs the clasp).
 WANT = {
-    "snap": (r"snaps?|clasps?|clicks?|magnet\w*|buckles?|fasten\w*|one[- ]hand|closures?|clos(?:e|es|ing)", 5),
+    "snap": (r"snaps?|clasps?|clicks?(?!\s+(?:buy|the link|here|below))|magnet\w*|buckles?|fasten\w*|one[- ]hand|closures?|clos(?:e|es|ing)", 5),
     "side_zip": (r"side zips?|gold (?:side )?zips?|zips? on (?:each|both|either) side|each side", 5),
     "zip": (r"zips?|zippers?|zipped|unzip\w*", 3),
     "zip_hand": (r"opens?|pull\w*|slides?|unzip\w*|open and close", 2),
@@ -109,6 +109,8 @@ def wants(text, feature=None, show=()):
     (a strategist's own cue: ['snap', 'hand']) at CHAPTER_SHARE of their weight. A phrase with 'open' or 'close' only counts them with a
     zip / snap word nearby (a bag 'opens' everywhere)."""
     text = re.sub(r"\bblack friday\b|\bcyber monday\b", " ", text or "", flags=re.I)   # ('Black Friday' is no colour)
+    text = re.sub(r"\bno (?:\w+ )?(?:clips?|buckles?|clasps?|snaps?|magnets?)\b", " ", text, flags=re.I)   # ('no plastic clips, no
+    #                                                     bulky buckles' names what the bag does NOT have: no clasp shot, B065 P02)
     w = {t: WANT[t][1] for t, rx in _RE.items() if rx.search(text)}
     if not ({"zip", "side_zip", "snap", "pocket"} & set(w)):
         w.pop("zip_hand", None)

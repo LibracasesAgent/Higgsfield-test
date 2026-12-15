@@ -1,0 +1,1479 @@
+{
+ "prefix": "LC_261208_Hobo20_Christmas_B065",
+ "rev": 1,
+ "batch_id": {
+  "id": "B065",
+  "n": 65,
+  "rev": 1
+ },
+ "created": "2026-12-08",
+ "request": "Weekly batch Hobo 2.0: 3 video projects + 3 image projects, Christmas, remade on the story system",
+ "product": "Hobo 2.0",
+ "product_key": "hobo 2.0",
+ "product_source": "built-in",
+ "theme": "christmas",
+ "theme_name": "Christmas",
+ "offer": "50% off + free pouch wallet",
+ "statics": [
+  "LC_261208_Hobo20_Christmas_B065_S01_cafechairsti",
+  "LC_261208_Hobo20_Christmas_B065_S02_terracechair",
+  "LC_261208_Hobo20_Christmas_B065_S03_concept",
+  "LC_261208_Hobo20_Christmas_B065_S04_hook",
+  "LC_261208_Hobo20_Christmas_B065_S05_studio",
+  "LC_261208_Hobo20_Christmas_B065_S06_frostwindowh",
+  "LC_261208_Hobo20_Christmas_B065_S07_postercallout",
+  "LC_261208_Hobo20_Christmas_B065_S08_hook",
+  "LC_261208_Hobo20_Christmas_B065_S09_hero",
+  "LC_261208_Hobo20_Christmas_B065_S10_posterletter",
+  "LC_261208_Hobo20_Christmas_B065_S11_giftboxnest",
+  "LC_261208_Hobo20_Christmas_B065_S12_concept"
+ ],
+ "videos": [
+  {
+   "name": "LC_261208_Hobo20_Christmas_B065_P01_H1_susanhonest",
+   "id": "P01H1",
+   "format": "ugc",
+   "engine": "storyboard",
+   "hook": "H1",
+   "ugc": {
+    "script": "U01",
+    "angle": "susanhonest",
+    "words": 180,
+    "structure": "honest_maker",
+    "hook": {
+     "type": "warning",
+     "label": "BE HONEST FIRST",
+     "feature": null
+    },
+    "alt_hooks": [
+     {
+      "text": "I'm Susan. After three decades, these are the last bags I'll make.",
+      "type": "promise",
+      "label": "SUSAN'S LAST BAGS",
+      "feature": null,
+      "show": [
+       "strap",
+       "leather"
+      ]
+     },
+     {
+      "text": "At a busy cafe, do you keep your bag on your lap?",
+      "type": "question",
+      "label": "ON YOUR LAP?",
+      "feature": null,
+      "show": [
+       "tie",
+       "cafe"
+      ]
+     },
+     {
+      "text": "Don't buy this bag yet, not until you hear what I promise.",
+      "type": "warning",
+      "label": "DON'T BUY YET",
+      "feature": null,
+      "show": [
+       "zip_hand",
+       "lock"
+      ]
+     }
+    ],
+    "numbers": [],
+    "alt_shots": {
+     "I'm Susan. After three decades, these are the last bags I'll make.": [
+      [
+       "1dyAIstYitFS0YKZ9X5p7spKw_fIiddi4",
+       3.77,
+       1.0
+      ],
+      [
+       "16pRpwsOoSf3PPoL0SJPACOZWAl-5whCx",
+       1.11,
+       1.0
+      ]
+     ],
+     "At a busy cafe, do you keep your bag on your lap?": [
+      [
+       "1D5FDs81T0LPfQ53SinLRqVH2JaM91Vdz",
+       0.3,
+       1.0
+      ],
+      [
+       "1QX7PvewsIDtCu52JMVNHhbXvfu0lt8pU",
+       0.3,
+       1.0
+      ]
+     ],
+     "Don't buy this bag yet, not until you hear what I promise.": [
+      [
+       "1hLNRckTxMFQZJ8Zc4-wKHTrlfssMhs77",
+       13.57,
+       1.0
+      ],
+      [
+       "1xU8OFFVFjK_V-HnBVHxxGHWx3GfB9spm",
+       3.93,
+       1.0
+      ]
+     ]
+    }
+   },
+   "est_seconds": 55.6,
+   "project": "P01",
+   "hook_text": "Before you click buy, let me be completely honest with you.",
+   "hook_label": "BE HONEST FIRST",
+   "hook_type": "warning",
+   "opening_shot": [
+    "1uXgrPZLbk7r6YAhgTcw7-6twlZDfSRsO",
+    0.35
+   ]
+  },
+  {
+   "name": "LC_261208_Hobo20_Christmas_B065_P01_H2_susanhonest",
+   "id": "P01H2",
+   "format": "ugc",
+   "engine": "storyboard",
+   "hook": "H2",
+   "ugc": {
+    "script": "U01",
+    "angle": "susanhonest",
+    "words": 180,
+    "structure": "honest_maker",
+    "hook": {
+     "type": "warning",
+     "label": "BE HONEST FIRST",
+     "feature": null
+    },
+    "alt_hooks": [
+     {
+      "text": "I'm Susan. After three decades, these are the last bags I'll make.",
+      "type": "promise",
+      "label": "SUSAN'S LAST BAGS",
+      "feature": null,
+      "show": [
+       "strap",
+       "leather"
+      ]
+     },
+     {
+      "text": "At a busy cafe, do you keep your bag on your lap?",
+      "type": "question",
+      "label": "ON YOUR LAP?",
+      "feature": null,
+      "show": [
+       "tie",
+       "cafe"
+      ]
+     },
+     {
+      "text": "Don't buy this bag yet, not until you hear what I promise.",
+      "type": "warning",
+      "label": "DON'T BUY YET",
+      "feature": null,
+      "show": [
+       "zip_hand",
+       "lock"
+      ]
+     }
+    ],
+    "numbers": [],
+    "alt_shots": {
+     "I'm Susan. After three decades, these are the last bags I'll make.": [
+      [
+       "1dyAIstYitFS0YKZ9X5p7spKw_fIiddi4",
+       3.77,
+       1.0
+      ],
+      [
+       "16pRpwsOoSf3PPoL0SJPACOZWAl-5whCx",
+       1.11,
+       1.0
+      ]
+     ],
+     "At a busy cafe, do you keep your bag on your lap?": [
+      [
+       "1D5FDs81T0LPfQ53SinLRqVH2JaM91Vdz",
+       0.3,
+       1.0
+      ],
+      [
+       "1QX7PvewsIDtCu52JMVNHhbXvfu0lt8pU",
+       0.3,
+       1.0
+      ]
+     ],
+     "Don't buy this bag yet, not until you hear what I promise.": [
+      [
+       "1hLNRckTxMFQZJ8Zc4-wKHTrlfssMhs77",
+       13.57,
+       1.0
+      ],
+      [
+       "1xU8OFFVFjK_V-HnBVHxxGHWx3GfB9spm",
+       3.93,
+       1.0
+      ]
+     ]
+    }
+   },
+   "est_seconds": 56.0,
+   "project": "P01",
+   "hook_text": "I'm Susan. After three decades, these are the last bags I'll make.",
+   "hook_label": "SUSAN'S LAST BAGS",
+   "hook_type": "promise",
+   "opening_shot": [
+    "1dyAIstYitFS0YKZ9X5p7spKw_fIiddi4",
+    3.77
+   ],
+   "hook_source": "script"
+  },
+  {
+   "name": "LC_261208_Hobo20_Christmas_B065_P01_H3_susanhonest",
+   "id": "P01H3",
+   "format": "ugc",
+   "engine": "storyboard",
+   "hook": "H3",
+   "ugc": {
+    "script": "U01",
+    "angle": "susanhonest",
+    "words": 180,
+    "structure": "honest_maker",
+    "hook": {
+     "type": "warning",
+     "label": "BE HONEST FIRST",
+     "feature": null
+    },
+    "alt_hooks": [
+     {
+      "text": "I'm Susan. After three decades, these are the last bags I'll make.",
+      "type": "promise",
+      "label": "SUSAN'S LAST BAGS",
+      "feature": null,
+      "show": [
+       "strap",
+       "leather"
+      ]
+     },
+     {
+      "text": "At a busy cafe, do you keep your bag on your lap?",
+      "type": "question",
+      "label": "ON YOUR LAP?",
+      "feature": null,
+      "show": [
+       "tie",
+       "cafe"
+      ]
+     },
+     {
+      "text": "Don't buy this bag yet, not until you hear what I promise.",
+      "type": "warning",
+      "label": "DON'T BUY YET",
+      "feature": null,
+      "show": [
+       "zip_hand",
+       "lock"
+      ]
+     }
+    ],
+    "numbers": [],
+    "alt_shots": {
+     "I'm Susan. After three decades, these are the last bags I'll make.": [
+      [
+       "1dyAIstYitFS0YKZ9X5p7spKw_fIiddi4",
+       3.77,
+       1.0
+      ],
+      [
+       "16pRpwsOoSf3PPoL0SJPACOZWAl-5whCx",
+       1.11,
+       1.0
+      ]
+     ],
+     "At a busy cafe, do you keep your bag on your lap?": [
+      [
+       "1D5FDs81T0LPfQ53SinLRqVH2JaM91Vdz",
+       0.3,
+       1.0
+      ],
+      [
+       "1QX7PvewsIDtCu52JMVNHhbXvfu0lt8pU",
+       0.3,
+       1.0
+      ]
+     ],
+     "Don't buy this bag yet, not until you hear what I promise.": [
+      [
+       "1hLNRckTxMFQZJ8Zc4-wKHTrlfssMhs77",
+       13.57,
+       1.0
+      ],
+      [
+       "1xU8OFFVFjK_V-HnBVHxxGHWx3GfB9spm",
+       3.93,
+       1.0
+      ]
+     ]
+    }
+   },
+   "est_seconds": 56.0,
+   "project": "P01",
+   "hook_text": "At a busy cafe, do you keep your bag on your lap?",
+   "hook_label": "ON YOUR LAP?",
+   "hook_type": "question",
+   "opening_shot": [
+    "1D5FDs81T0LPfQ53SinLRqVH2JaM91Vdz",
+    0.3
+   ],
+   "hook_source": "script"
+  },
+  {
+   "name": "LC_261208_Hobo20_Christmas_B065_P01_H4_susanhonest",
+   "id": "P01H4",
+   "format": "ugc",
+   "engine": "storyboard",
+   "hook": "H4",
+   "ugc": {
+    "script": "U01",
+    "angle": "susanhonest",
+    "words": 180,
+    "structure": "honest_maker",
+    "hook": {
+     "type": "warning",
+     "label": "BE HONEST FIRST",
+     "feature": null
+    },
+    "alt_hooks": [
+     {
+      "text": "I'm Susan. After three decades, these are the last bags I'll make.",
+      "type": "promise",
+      "label": "SUSAN'S LAST BAGS",
+      "feature": null,
+      "show": [
+       "strap",
+       "leather"
+      ]
+     },
+     {
+      "text": "At a busy cafe, do you keep your bag on your lap?",
+      "type": "question",
+      "label": "ON YOUR LAP?",
+      "feature": null,
+      "show": [
+       "tie",
+       "cafe"
+      ]
+     },
+     {
+      "text": "Don't buy this bag yet, not until you hear what I promise.",
+      "type": "warning",
+      "label": "DON'T BUY YET",
+      "feature": null,
+      "show": [
+       "zip_hand",
+       "lock"
+      ]
+     }
+    ],
+    "numbers": [],
+    "alt_shots": {
+     "I'm Susan. After three decades, these are the last bags I'll make.": [
+      [
+       "1dyAIstYitFS0YKZ9X5p7spKw_fIiddi4",
+       3.77,
+       1.0
+      ],
+      [
+       "16pRpwsOoSf3PPoL0SJPACOZWAl-5whCx",
+       1.11,
+       1.0
+      ]
+     ],
+     "At a busy cafe, do you keep your bag on your lap?": [
+      [
+       "1D5FDs81T0LPfQ53SinLRqVH2JaM91Vdz",
+       0.3,
+       1.0
+      ],
+      [
+       "1QX7PvewsIDtCu52JMVNHhbXvfu0lt8pU",
+       0.3,
+       1.0
+      ]
+     ],
+     "Don't buy this bag yet, not until you hear what I promise.": [
+      [
+       "1hLNRckTxMFQZJ8Zc4-wKHTrlfssMhs77",
+       13.57,
+       1.0
+      ],
+      [
+       "1xU8OFFVFjK_V-HnBVHxxGHWx3GfB9spm",
+       3.93,
+       1.0
+      ]
+     ]
+    }
+   },
+   "est_seconds": 56.0,
+   "project": "P01",
+   "hook_text": "Don't buy this bag yet, not until you hear what I promise.",
+   "hook_label": "DON'T BUY YET",
+   "hook_type": "warning",
+   "opening_shot": [
+    "1hLNRckTxMFQZJ8Zc4-wKHTrlfssMhs77",
+    13.57
+   ],
+   "hook_source": "script"
+  },
+  {
+   "name": "LC_261208_Hobo20_Christmas_B065_P02_H1_letgo",
+   "id": "P02H1",
+   "format": "ugc",
+   "engine": "storyboard",
+   "hook": "H1",
+   "ugc": {
+    "script": "U02",
+    "angle": "letgo",
+    "words": 177,
+    "structure": "myth_fact",
+    "hook": {
+     "type": "question",
+     "label": "HAND ON BAG",
+     "feature": null
+    },
+    "alt_hooks": [
+     {
+      "text": "Warning: one crowd in this bag, and you'll regret waiting.",
+      "type": "warning",
+      "label": "FAIR WARNING",
+      "feature": null,
+      "show": [
+       "strap",
+       "worn"
+      ]
+     },
+     {
+      "text": "Packed Christmas market, and one hand stuck on your bag.",
+      "type": "problem",
+      "label": "PACKED MARKET",
+      "feature": null,
+      "show": [
+       "crowd",
+       "walking"
+      ]
+     },
+     {
+      "text": "Watch this bag lock shut before the crowd gets close.",
+      "type": "promise",
+      "label": "LOCKS SHUT",
+      "feature": null,
+      "show": [
+       "zip_hand",
+       "lock"
+      ]
+     }
+    ],
+    "numbers": [],
+    "alt_shots": {
+     "Warning: one crowd in this bag, and you'll regret waiting.": [
+      [
+       "16pRpwsOoSf3PPoL0SJPACOZWAl-5whCx",
+       1.11,
+       1.0
+      ],
+      [
+       "1BIyTpW4MOBNJ3dCrNJ24FmqaoI8gTMnz",
+       4.85,
+       1.0
+      ]
+     ],
+     "Packed Christmas market, and one hand stuck on your bag.": [
+      [
+       "1xU8OFFVFjK_V-HnBVHxxGHWx3GfB9spm",
+       3.93,
+       1.0
+      ],
+      [
+       "1hLNRckTxMFQZJ8Zc4-wKHTrlfssMhs77",
+       3.86,
+       1.0
+      ]
+     ],
+     "Watch this bag lock shut before the crowd gets close.": [
+      [
+       "1jj9bUZ0Abd154CbKbjT6OU8I_pBoYg7S",
+       0.3,
+       1.0
+      ],
+      [
+       "1d-NfhyXONZdjfr9UBSKd99VUPx9mK7HB",
+       28.1,
+       1.0
+      ]
+     ]
+    }
+   },
+   "est_seconds": 54.9,
+   "project": "P02",
+   "hook_text": "Still walking through crowds with one hand on your bag?",
+   "hook_label": "HAND ON BAG",
+   "hook_type": "question",
+   "opening_shot": [
+    "ai/clips/BR07.mp4",
+    0.0
+   ],
+   "thin_script": true
+  },
+  {
+   "name": "LC_261208_Hobo20_Christmas_B065_P02_H2_letgo",
+   "id": "P02H2",
+   "format": "ugc",
+   "engine": "storyboard",
+   "hook": "H2",
+   "ugc": {
+    "script": "U02",
+    "angle": "letgo",
+    "words": 177,
+    "structure": "myth_fact",
+    "hook": {
+     "type": "question",
+     "label": "HAND ON BAG",
+     "feature": null
+    },
+    "alt_hooks": [
+     {
+      "text": "Warning: one crowd in this bag, and you'll regret waiting.",
+      "type": "warning",
+      "label": "FAIR WARNING",
+      "feature": null,
+      "show": [
+       "strap",
+       "worn"
+      ]
+     },
+     {
+      "text": "Packed Christmas market, and one hand stuck on your bag.",
+      "type": "problem",
+      "label": "PACKED MARKET",
+      "feature": null,
+      "show": [
+       "crowd",
+       "walking"
+      ]
+     },
+     {
+      "text": "Watch this bag lock shut before the crowd gets close.",
+      "type": "promise",
+      "label": "LOCKS SHUT",
+      "feature": null,
+      "show": [
+       "zip_hand",
+       "lock"
+      ]
+     }
+    ],
+    "numbers": [],
+    "alt_shots": {
+     "Warning: one crowd in this bag, and you'll regret waiting.": [
+      [
+       "16pRpwsOoSf3PPoL0SJPACOZWAl-5whCx",
+       1.11,
+       1.0
+      ],
+      [
+       "1BIyTpW4MOBNJ3dCrNJ24FmqaoI8gTMnz",
+       4.85,
+       1.0
+      ]
+     ],
+     "Packed Christmas market, and one hand stuck on your bag.": [
+      [
+       "1xU8OFFVFjK_V-HnBVHxxGHWx3GfB9spm",
+       3.93,
+       1.0
+      ],
+      [
+       "1hLNRckTxMFQZJ8Zc4-wKHTrlfssMhs77",
+       3.86,
+       1.0
+      ]
+     ],
+     "Watch this bag lock shut before the crowd gets close.": [
+      [
+       "1jj9bUZ0Abd154CbKbjT6OU8I_pBoYg7S",
+       0.3,
+       1.0
+      ],
+      [
+       "1d-NfhyXONZdjfr9UBSKd99VUPx9mK7HB",
+       28.1,
+       1.0
+      ]
+     ]
+    }
+   },
+   "est_seconds": 54.9,
+   "project": "P02",
+   "hook_text": "Warning: one crowd in this bag, and you'll regret waiting.",
+   "hook_label": "FAIR WARNING",
+   "hook_type": "warning",
+   "opening_shot": [
+    "16pRpwsOoSf3PPoL0SJPACOZWAl-5whCx",
+    1.11
+   ],
+   "hook_source": "script",
+   "thin_script": true
+  },
+  {
+   "name": "LC_261208_Hobo20_Christmas_B065_P02_H3_letgo",
+   "id": "P02H3",
+   "format": "ugc",
+   "engine": "storyboard",
+   "hook": "H3",
+   "ugc": {
+    "script": "U02",
+    "angle": "letgo",
+    "words": 177,
+    "structure": "myth_fact",
+    "hook": {
+     "type": "question",
+     "label": "HAND ON BAG",
+     "feature": null
+    },
+    "alt_hooks": [
+     {
+      "text": "Warning: one crowd in this bag, and you'll regret waiting.",
+      "type": "warning",
+      "label": "FAIR WARNING",
+      "feature": null,
+      "show": [
+       "strap",
+       "worn"
+      ]
+     },
+     {
+      "text": "Packed Christmas market, and one hand stuck on your bag.",
+      "type": "problem",
+      "label": "PACKED MARKET",
+      "feature": null,
+      "show": [
+       "crowd",
+       "walking"
+      ]
+     },
+     {
+      "text": "Watch this bag lock shut before the crowd gets close.",
+      "type": "promise",
+      "label": "LOCKS SHUT",
+      "feature": null,
+      "show": [
+       "zip_hand",
+       "lock"
+      ]
+     }
+    ],
+    "numbers": [],
+    "alt_shots": {
+     "Warning: one crowd in this bag, and you'll regret waiting.": [
+      [
+       "16pRpwsOoSf3PPoL0SJPACOZWAl-5whCx",
+       1.11,
+       1.0
+      ],
+      [
+       "1BIyTpW4MOBNJ3dCrNJ24FmqaoI8gTMnz",
+       4.85,
+       1.0
+      ]
+     ],
+     "Packed Christmas market, and one hand stuck on your bag.": [
+      [
+       "1xU8OFFVFjK_V-HnBVHxxGHWx3GfB9spm",
+       3.93,
+       1.0
+      ],
+      [
+       "1hLNRckTxMFQZJ8Zc4-wKHTrlfssMhs77",
+       3.86,
+       1.0
+      ]
+     ],
+     "Watch this bag lock shut before the crowd gets close.": [
+      [
+       "1jj9bUZ0Abd154CbKbjT6OU8I_pBoYg7S",
+       0.3,
+       1.0
+      ],
+      [
+       "1d-NfhyXONZdjfr9UBSKd99VUPx9mK7HB",
+       28.1,
+       1.0
+      ]
+     ]
+    }
+   },
+   "est_seconds": 54.9,
+   "project": "P02",
+   "hook_text": "Packed Christmas market, and one hand stuck on your bag.",
+   "hook_label": "PACKED MARKET",
+   "hook_type": "problem",
+   "opening_shot": [
+    "1xU8OFFVFjK_V-HnBVHxxGHWx3GfB9spm",
+    3.93
+   ],
+   "hook_source": "script",
+   "thin_script": true
+  },
+  {
+   "name": "LC_261208_Hobo20_Christmas_B065_P02_H4_letgo",
+   "id": "P02H4",
+   "format": "ugc",
+   "engine": "storyboard",
+   "hook": "H4",
+   "ugc": {
+    "script": "U02",
+    "angle": "letgo",
+    "words": 177,
+    "structure": "myth_fact",
+    "hook": {
+     "type": "question",
+     "label": "HAND ON BAG",
+     "feature": null
+    },
+    "alt_hooks": [
+     {
+      "text": "Warning: one crowd in this bag, and you'll regret waiting.",
+      "type": "warning",
+      "label": "FAIR WARNING",
+      "feature": null,
+      "show": [
+       "strap",
+       "worn"
+      ]
+     },
+     {
+      "text": "Packed Christmas market, and one hand stuck on your bag.",
+      "type": "problem",
+      "label": "PACKED MARKET",
+      "feature": null,
+      "show": [
+       "crowd",
+       "walking"
+      ]
+     },
+     {
+      "text": "Watch this bag lock shut before the crowd gets close.",
+      "type": "promise",
+      "label": "LOCKS SHUT",
+      "feature": null,
+      "show": [
+       "zip_hand",
+       "lock"
+      ]
+     }
+    ],
+    "numbers": [],
+    "alt_shots": {
+     "Warning: one crowd in this bag, and you'll regret waiting.": [
+      [
+       "16pRpwsOoSf3PPoL0SJPACOZWAl-5whCx",
+       1.11,
+       1.0
+      ],
+      [
+       "1BIyTpW4MOBNJ3dCrNJ24FmqaoI8gTMnz",
+       4.85,
+       1.0
+      ]
+     ],
+     "Packed Christmas market, and one hand stuck on your bag.": [
+      [
+       "1xU8OFFVFjK_V-HnBVHxxGHWx3GfB9spm",
+       3.93,
+       1.0
+      ],
+      [
+       "1hLNRckTxMFQZJ8Zc4-wKHTrlfssMhs77",
+       3.86,
+       1.0
+      ]
+     ],
+     "Watch this bag lock shut before the crowd gets close.": [
+      [
+       "1jj9bUZ0Abd154CbKbjT6OU8I_pBoYg7S",
+       0.3,
+       1.0
+      ],
+      [
+       "1d-NfhyXONZdjfr9UBSKd99VUPx9mK7HB",
+       28.1,
+       1.0
+      ]
+     ]
+    }
+   },
+   "est_seconds": 54.9,
+   "project": "P02",
+   "hook_text": "Watch this bag lock shut before the crowd gets close.",
+   "hook_label": "LOCKS SHUT",
+   "hook_type": "promise",
+   "opening_shot": [
+    "1jj9bUZ0Abd154CbKbjT6OU8I_pBoYg7S",
+    0.3
+   ],
+   "hook_source": "script",
+   "thin_script": true
+  },
+  {
+   "name": "LC_261208_Hobo20_Christmas_B065_P03_H1_momgift",
+   "id": "P03H1",
+   "format": "ugc",
+   "engine": "storyboard",
+   "hook": "H1",
+   "ugc": {
+    "script": "U03",
+    "angle": "momgift",
+    "words": 183,
+    "structure": "gift_reveal",
+    "hook": {
+     "type": "question",
+     "label": "MOM'S KEYS",
+     "feature": null
+    },
+    "alt_hooks": [
+     {
+      "text": "This Christmas, give Mom a bag with a pocket for her keys.",
+      "type": "promise",
+      "label": "GIFT FOR MOM",
+      "feature": null,
+      "show": [
+       "pocket",
+       "packing"
+      ]
+     },
+     {
+      "text": "Mom's keys always sink to the bottom of her bag.",
+      "type": "problem",
+      "label": "AT THE BOTTOM",
+      "feature": null,
+      "show": [
+       "side_zip",
+       "inside"
+      ]
+     },
+     {
+      "text": "Before you wrap another scarf for Mom, look at this bag's pockets.",
+      "type": "warning",
+      "label": "BEFORE YOU WRAP",
+      "feature": null,
+      "show": [
+       "zip_hand",
+       "pocket"
+      ]
+     }
+    ],
+    "numbers": [],
+    "alt_shots": {
+     "This Christmas, give Mom a bag with a pocket for her keys.": [
+      [
+       "1NJ4uEdRS_owjCYxscjp6Zfo7oPLusOTs",
+       8.25,
+       1.0
+      ],
+      [
+       "1ekqw02DJjLI-s4z_gW2sAlGxVdwmGHR-",
+       0.92,
+       1.0
+      ]
+     ],
+     "Mom's keys always sink to the bottom of her bag.": [
+      [
+       "1QyTd_HZn3Ugh4uERNnMQ6F1THsaGp0Un",
+       95.16,
+       1.0
+      ],
+      [
+       "16pRpwsOoSf3PPoL0SJPACOZWAl-5whCx",
+       1.11,
+       1.0
+      ]
+     ],
+     "Before you wrap another scarf for Mom, look at this bag's pockets.": [
+      [
+       "1RUnAvISNlqtfTs_HSwZUH7qVgNMVmDQa",
+       25.05,
+       1.0
+      ],
+      [
+       "1xN6lY9N7k_y44j37nGaZkRpfUn4zs8i4",
+       0.3,
+       1.0
+      ]
+     ]
+    }
+   },
+   "est_seconds": 56.7,
+   "project": "P03",
+   "hook_text": "Does your mom check for her keys every time she goes out?",
+   "hook_label": "MOM'S KEYS",
+   "hook_type": "question",
+   "opening_shot": [
+    "1GouRFx6AQgG2dzusg8wJ3MrpwTYca4nB",
+    4.89
+   ]
+  },
+  {
+   "name": "LC_261208_Hobo20_Christmas_B065_P03_H2_momgift",
+   "id": "P03H2",
+   "format": "ugc",
+   "engine": "storyboard",
+   "hook": "H2",
+   "ugc": {
+    "script": "U03",
+    "angle": "momgift",
+    "words": 183,
+    "structure": "gift_reveal",
+    "hook": {
+     "type": "question",
+     "label": "MOM'S KEYS",
+     "feature": null
+    },
+    "alt_hooks": [
+     {
+      "text": "This Christmas, give Mom a bag with a pocket for her keys.",
+      "type": "promise",
+      "label": "GIFT FOR MOM",
+      "feature": null,
+      "show": [
+       "pocket",
+       "packing"
+      ]
+     },
+     {
+      "text": "Mom's keys always sink to the bottom of her bag.",
+      "type": "problem",
+      "label": "AT THE BOTTOM",
+      "feature": null,
+      "show": [
+       "side_zip",
+       "inside"
+      ]
+     },
+     {
+      "text": "Before you wrap another scarf for Mom, look at this bag's pockets.",
+      "type": "warning",
+      "label": "BEFORE YOU WRAP",
+      "feature": null,
+      "show": [
+       "zip_hand",
+       "pocket"
+      ]
+     }
+    ],
+    "numbers": [],
+    "alt_shots": {
+     "This Christmas, give Mom a bag with a pocket for her keys.": [
+      [
+       "1NJ4uEdRS_owjCYxscjp6Zfo7oPLusOTs",
+       8.25,
+       1.0
+      ],
+      [
+       "1ekqw02DJjLI-s4z_gW2sAlGxVdwmGHR-",
+       0.92,
+       1.0
+      ]
+     ],
+     "Mom's keys always sink to the bottom of her bag.": [
+      [
+       "1QyTd_HZn3Ugh4uERNnMQ6F1THsaGp0Un",
+       95.16,
+       1.0
+      ],
+      [
+       "16pRpwsOoSf3PPoL0SJPACOZWAl-5whCx",
+       1.11,
+       1.0
+      ]
+     ],
+     "Before you wrap another scarf for Mom, look at this bag's pockets.": [
+      [
+       "1RUnAvISNlqtfTs_HSwZUH7qVgNMVmDQa",
+       25.05,
+       1.0
+      ],
+      [
+       "1xN6lY9N7k_y44j37nGaZkRpfUn4zs8i4",
+       0.3,
+       1.0
+      ]
+     ]
+    }
+   },
+   "est_seconds": 56.7,
+   "project": "P03",
+   "hook_text": "This Christmas, give Mom a bag with a pocket for her keys.",
+   "hook_label": "GIFT FOR MOM",
+   "hook_type": "promise",
+   "opening_shot": [
+    "1NJ4uEdRS_owjCYxscjp6Zfo7oPLusOTs",
+    8.25
+   ],
+   "hook_source": "script"
+  },
+  {
+   "name": "LC_261208_Hobo20_Christmas_B065_P03_H3_momgift",
+   "id": "P03H3",
+   "format": "ugc",
+   "engine": "storyboard",
+   "hook": "H3",
+   "ugc": {
+    "script": "U03",
+    "angle": "momgift",
+    "words": 183,
+    "structure": "gift_reveal",
+    "hook": {
+     "type": "question",
+     "label": "MOM'S KEYS",
+     "feature": null
+    },
+    "alt_hooks": [
+     {
+      "text": "This Christmas, give Mom a bag with a pocket for her keys.",
+      "type": "promise",
+      "label": "GIFT FOR MOM",
+      "feature": null,
+      "show": [
+       "pocket",
+       "packing"
+      ]
+     },
+     {
+      "text": "Mom's keys always sink to the bottom of her bag.",
+      "type": "problem",
+      "label": "AT THE BOTTOM",
+      "feature": null,
+      "show": [
+       "side_zip",
+       "inside"
+      ]
+     },
+     {
+      "text": "Before you wrap another scarf for Mom, look at this bag's pockets.",
+      "type": "warning",
+      "label": "BEFORE YOU WRAP",
+      "feature": null,
+      "show": [
+       "zip_hand",
+       "pocket"
+      ]
+     }
+    ],
+    "numbers": [],
+    "alt_shots": {
+     "This Christmas, give Mom a bag with a pocket for her keys.": [
+      [
+       "1NJ4uEdRS_owjCYxscjp6Zfo7oPLusOTs",
+       8.25,
+       1.0
+      ],
+      [
+       "1ekqw02DJjLI-s4z_gW2sAlGxVdwmGHR-",
+       0.92,
+       1.0
+      ]
+     ],
+     "Mom's keys always sink to the bottom of her bag.": [
+      [
+       "1QyTd_HZn3Ugh4uERNnMQ6F1THsaGp0Un",
+       95.16,
+       1.0
+      ],
+      [
+       "16pRpwsOoSf3PPoL0SJPACOZWAl-5whCx",
+       1.11,
+       1.0
+      ]
+     ],
+     "Before you wrap another scarf for Mom, look at this bag's pockets.": [
+      [
+       "1RUnAvISNlqtfTs_HSwZUH7qVgNMVmDQa",
+       25.05,
+       1.0
+      ],
+      [
+       "1xN6lY9N7k_y44j37nGaZkRpfUn4zs8i4",
+       0.3,
+       1.0
+      ]
+     ]
+    }
+   },
+   "est_seconds": 56.0,
+   "project": "P03",
+   "hook_text": "Mom's keys always sink to the bottom of her bag.",
+   "hook_label": "AT THE BOTTOM",
+   "hook_type": "problem",
+   "opening_shot": [
+    "1QyTd_HZn3Ugh4uERNnMQ6F1THsaGp0Un",
+    95.16
+   ],
+   "hook_source": "script"
+  },
+  {
+   "name": "LC_261208_Hobo20_Christmas_B065_P03_H4_momgift",
+   "id": "P03H4",
+   "format": "ugc",
+   "engine": "storyboard",
+   "hook": "H4",
+   "ugc": {
+    "script": "U03",
+    "angle": "momgift",
+    "words": 183,
+    "structure": "gift_reveal",
+    "hook": {
+     "type": "question",
+     "label": "MOM'S KEYS",
+     "feature": null
+    },
+    "alt_hooks": [
+     {
+      "text": "This Christmas, give Mom a bag with a pocket for her keys.",
+      "type": "promise",
+      "label": "GIFT FOR MOM",
+      "feature": null,
+      "show": [
+       "pocket",
+       "packing"
+      ]
+     },
+     {
+      "text": "Mom's keys always sink to the bottom of her bag.",
+      "type": "problem",
+      "label": "AT THE BOTTOM",
+      "feature": null,
+      "show": [
+       "side_zip",
+       "inside"
+      ]
+     },
+     {
+      "text": "Before you wrap another scarf for Mom, look at this bag's pockets.",
+      "type": "warning",
+      "label": "BEFORE YOU WRAP",
+      "feature": null,
+      "show": [
+       "zip_hand",
+       "pocket"
+      ]
+     }
+    ],
+    "numbers": [],
+    "alt_shots": {
+     "This Christmas, give Mom a bag with a pocket for her keys.": [
+      [
+       "1NJ4uEdRS_owjCYxscjp6Zfo7oPLusOTs",
+       8.25,
+       1.0
+      ],
+      [
+       "1ekqw02DJjLI-s4z_gW2sAlGxVdwmGHR-",
+       0.92,
+       1.0
+      ]
+     ],
+     "Mom's keys always sink to the bottom of her bag.": [
+      [
+       "1QyTd_HZn3Ugh4uERNnMQ6F1THsaGp0Un",
+       95.16,
+       1.0
+      ],
+      [
+       "16pRpwsOoSf3PPoL0SJPACOZWAl-5whCx",
+       1.11,
+       1.0
+      ]
+     ],
+     "Before you wrap another scarf for Mom, look at this bag's pockets.": [
+      [
+       "1RUnAvISNlqtfTs_HSwZUH7qVgNMVmDQa",
+       25.05,
+       1.0
+      ],
+      [
+       "1xN6lY9N7k_y44j37nGaZkRpfUn4zs8i4",
+       0.3,
+       1.0
+      ]
+     ]
+    }
+   },
+   "est_seconds": 56.7,
+   "project": "P03",
+   "hook_text": "Before you wrap another scarf for Mom, look at this bag's pockets.",
+   "hook_label": "BEFORE YOU WRAP",
+   "hook_type": "warning",
+   "opening_shot": [
+    "1RUnAvISNlqtfTs_HSwZUH7qVgNMVmDQa",
+    25.05
+   ],
+   "hook_source": "script"
+  }
+ ],
+ "tts_lines": 35,
+ "tts_dupes": {},
+ "est_credits": 45.3,
+ "budget": 1000.0,
+ "colour_images": {
+  "Galaxy Black": "/tmp/run/w2-hobo20/site/hobo_2_0_colour_galaxy_black.jpg",
+  "Dark Sienna": "/tmp/run/w2-hobo20/site/hobo_2_0_colour_dark_sienna.jpg",
+  "Beige": "/tmp/run/w2-hobo20/site/hobo_2_0_colour_beige.jpg"
+ },
+ "packshots": [
+  "/tmp/run/w2-hobo20/site/hobo_2_0_colour_galaxy_black.jpg",
+  "/tmp/run/w2-hobo20/site/hobo_2_0_colour_dark_sienna.jpg",
+  "/tmp/run/w2-hobo20/site/hobo_2_0_colour_beige.jpg"
+ ],
+ "brief": null,
+ "ai": {
+  "stills": 10,
+  "clips": 1,
+  "est_credits": 28.75,
+  "budget": {
+   "cap": 1000.0,
+   "tts_est": 13.5,
+   "reserve": 8.0
+  },
+  "scenes": [
+   "p01_s01_cafe_chair_still",
+   "p01_s02_terrace_chair_high",
+   "p01_s03",
+   "p01_s04",
+   "p02_s05_editorial_still_life",
+   "p02_s06_frost_window_hook",
+   "p02_s08",
+   "p03_s09_gift_moment",
+   "p03_s11_gift_box_nest",
+   "p03_s12"
+  ],
+  "next": "python3 pipeline/ai_gen.py show --out /tmp/run/w2-hobo20"
+ },
+ "winners_source": null,
+ "winners_note": null,
+ "winners_used": [],
+ "unmatched_winners": [],
+ "warnings": [
+  "Hobo 2.0: reviews [7, 8, 6] left out: reviews.json does not say they are about this bag (Julian 2026-11-19: quotes only from reviews of the bag in the ad)",
+  "ideas: P02 H3: only 0 good footage moments show 'crowd': the opening may not match",
+  "ideas: P02 c1: only 0 good footage moments show 'crowd' for Hobo 2.0: the picture may not match",
+  "ideas: P02 c2: only 0 good footage moments show 'crowd' for Hobo 2.0: the picture may not match",
+  "ideas: P02 c2: only 0 good footage moments show 'street' for Hobo 2.0: the picture may not match",
+  "ideas: playbook keep_winners: no value static in this batch: a batch of 6+ statics carries the proven winners' layouts (pick your colour ROAS 2.93; set value 2.57) next to the new formats",
+  "ideas: playbook hook_formula: P01 H2: \"I'm Susan. After three decades, these are the last bags I'll make.\" follows none of the rulebook's hook formulas (how to, a question, a number, a warning, a contrast, watch, a moment, at last, the truth about, imagine, if you, who else, hidden, the offer)",
+  "ideas: playbook hook_concrete: P01 H4: \"Don't buy this bag yet, not until you hear what I promise.\" names nothing a picture can show and no number: the opening shot cannot prove it",
+  "ideas: playbook hook_formula: P03 H2: 'This Christmas, give Mom a bag with a pocket for her keys.' follows none of the rulebook's hook formulas (how to, a question, a number, a warning, a contrast, watch, a moment, at last, the truth about, imagine, if you, who else, hidden, the offer)",
+  "ideas: playbook hook_formula: P03 H3: \"Mom's keys always sink to the bottom of her bag.\" follows none of the rulebook's hook formulas (how to, a question, a number, a warning, a contrast, watch, a moment, at last, the truth about, imagine, if you, who else, hidden, the offer)",
+  "ideas: 10 AI statics of 12 (6 designed ads, 4 studio scenes; about 10 credits plus retries); 1 motion stills, about 9 credits more",
+  "Hobo 2.0 has 4 earlier batch(es) in the novelty log: the statics start 4 step(s) further in their photo / headline cycle (other photos and captions than before)",
+  "motion stills: 1 (AM01), ~8.75 credits each (kling3_0 pro, 5 s loop): generate them after the stills passed the gate (ai_gen.py show)",
+  "P01: hook types repeat (warning, promise, question, warning)",
+  "P02 (H1, H2, H3, H4) thin script: about 55 s (the ugc format runs 55-80 s; Hobo 2.0 has few feature lines, reviews or colours to talk about: it runs as it is; more feature lines or reviews in its notes make it longer)",
+  "P01H2, P01H3, P01H4, P02H2, P02H3, P02H4, P03H2, P03H3, P03H4: edited by hand after the last expand; the new versions are built from _before_hooks/ without those edits (copies in _before_hooks/edited/). Body fixes go into _before_hooks/<Vnn spec>.json (then expand again), hook fixes into the P..H.. spec after the last expand"
+ ],
+ "winner_reviews": false,
+ "seed": 1,
+ "hooks": 4,
+ "pipeline": "catalog",
+ "video_format": "ugc",
+ "ugc_numbers": [],
+ "voice": {
+  "voice_type": "element",
+  "voice_id": "241459b6-b4e8-4a2a-9868-da8bcdcd0558",
+  "speed": 1.0
+ },
+ "projects": [
+  {
+   "id": "P01",
+   "from_id": "V01",
+   "angle": "susanhonest",
+   "engine": "storyboard",
+   "format": "ugc",
+   "hooks": [
+    {
+     "hook": "H1",
+     "id": "P01H1",
+     "name": "LC_261208_Hobo20_Christmas_B065_P01_H1_susanhonest",
+     "hook_text": "Before you click buy, let me be completely honest with you.",
+     "label": "BE HONEST FIRST",
+     "type": "warning",
+     "shot": [
+      "1uXgrPZLbk7r6YAhgTcw7-6twlZDfSRsO",
+      0.35
+     ],
+     "est_seconds": 55.6
+    },
+    {
+     "hook": "H2",
+     "id": "P01H2",
+     "name": "LC_261208_Hobo20_Christmas_B065_P01_H2_susanhonest",
+     "hook_text": "I'm Susan. After three decades, these are the last bags I'll make.",
+     "label": "SUSAN'S LAST BAGS",
+     "type": "promise",
+     "shot": [
+      "1dyAIstYitFS0YKZ9X5p7spKw_fIiddi4",
+      3.77
+     ],
+     "est_seconds": 56.0
+    },
+    {
+     "hook": "H3",
+     "id": "P01H3",
+     "name": "LC_261208_Hobo20_Christmas_B065_P01_H3_susanhonest",
+     "hook_text": "At a busy cafe, do you keep your bag on your lap?",
+     "label": "ON YOUR LAP?",
+     "type": "question",
+     "shot": [
+      "1D5FDs81T0LPfQ53SinLRqVH2JaM91Vdz",
+      0.3
+     ],
+     "est_seconds": 56.0
+    },
+    {
+     "hook": "H4",
+     "id": "P01H4",
+     "name": "LC_261208_Hobo20_Christmas_B065_P01_H4_susanhonest",
+     "hook_text": "Don't buy this bag yet, not until you hear what I promise.",
+     "label": "DON'T BUY YET",
+     "type": "warning",
+     "shot": [
+      "1hLNRckTxMFQZJ8Zc4-wKHTrlfssMhs77",
+      13.57
+     ],
+     "est_seconds": 56.0
+    }
+   ]
+  },
+  {
+   "id": "P02",
+   "from_id": "V02",
+   "angle": "letgo",
+   "engine": "storyboard",
+   "format": "ugc",
+   "hooks": [
+    {
+     "hook": "H1",
+     "id": "P02H1",
+     "name": "LC_261208_Hobo20_Christmas_B065_P02_H1_letgo",
+     "hook_text": "Still walking through crowds with one hand on your bag?",
+     "label": "HAND ON BAG",
+     "type": "question",
+     "shot": [
+      "ai/clips/BR07.mp4",
+      0.0
+     ],
+     "est_seconds": 54.9
+    },
+    {
+     "hook": "H2",
+     "id": "P02H2",
+     "name": "LC_261208_Hobo20_Christmas_B065_P02_H2_letgo",
+     "hook_text": "Warning: one crowd in this bag, and you'll regret waiting.",
+     "label": "FAIR WARNING",
+     "type": "warning",
+     "shot": [
+      "16pRpwsOoSf3PPoL0SJPACOZWAl-5whCx",
+      1.11
+     ],
+     "est_seconds": 54.9
+    },
+    {
+     "hook": "H3",
+     "id": "P02H3",
+     "name": "LC_261208_Hobo20_Christmas_B065_P02_H3_letgo",
+     "hook_text": "Packed Christmas market, and one hand stuck on your bag.",
+     "label": "PACKED MARKET",
+     "type": "problem",
+     "shot": [
+      "1xU8OFFVFjK_V-HnBVHxxGHWx3GfB9spm",
+      3.93
+     ],
+     "est_seconds": 54.9
+    },
+    {
+     "hook": "H4",
+     "id": "P02H4",
+     "name": "LC_261208_Hobo20_Christmas_B065_P02_H4_letgo",
+     "hook_text": "Watch this bag lock shut before the crowd gets close.",
+     "label": "LOCKS SHUT",
+     "type": "promise",
+     "shot": [
+      "1jj9bUZ0Abd154CbKbjT6OU8I_pBoYg7S",
+      0.3
+     ],
+     "est_seconds": 54.9
+    }
+   ]
+  },
+  {
+   "id": "P03",
+   "from_id": "V03",
+   "angle": "momgift",
+   "engine": "storyboard",
+   "format": "ugc",
+   "hooks": [
+    {
+     "hook": "H1",
+     "id": "P03H1",
+     "name": "LC_261208_Hobo20_Christmas_B065_P03_H1_momgift",
+     "hook_text": "Does your mom check for her keys every time she goes out?",
+     "label": "MOM'S KEYS",
+     "type": "question",
+     "shot": [
+      "1GouRFx6AQgG2dzusg8wJ3MrpwTYca4nB",
+      4.89
+     ],
+     "est_seconds": 56.7
+    },
+    {
+     "hook": "H2",
+     "id": "P03H2",
+     "name": "LC_261208_Hobo20_Christmas_B065_P03_H2_momgift",
+     "hook_text": "This Christmas, give Mom a bag with a pocket for her keys.",
+     "label": "GIFT FOR MOM",
+     "type": "promise",
+     "shot": [
+      "1NJ4uEdRS_owjCYxscjp6Zfo7oPLusOTs",
+      8.25
+     ],
+     "est_seconds": 56.7
+    },
+    {
+     "hook": "H3",
+     "id": "P03H3",
+     "name": "LC_261208_Hobo20_Christmas_B065_P03_H3_momgift",
+     "hook_text": "Mom's keys always sink to the bottom of her bag.",
+     "label": "AT THE BOTTOM",
+     "type": "problem",
+     "shot": [
+      "1QyTd_HZn3Ugh4uERNnMQ6F1THsaGp0Un",
+      95.16
+     ],
+     "est_seconds": 56.0
+    },
+    {
+     "hook": "H4",
+     "id": "P03H4",
+     "name": "LC_261208_Hobo20_Christmas_B065_P03_H4_momgift",
+     "hook_text": "Before you wrap another scarf for Mom, look at this bag's pockets.",
+     "label": "BEFORE YOU WRAP",
+     "type": "warning",
+     "shot": [
+      "1RUnAvISNlqtfTs_HSwZUH7qVgNMVmDQa",
+      25.05
+     ],
+     "est_seconds": 56.7
+    }
+   ]
+  }
+ ],
+ "hooks_seed": 1
+}
