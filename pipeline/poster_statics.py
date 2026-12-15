@@ -333,7 +333,8 @@ def bigword(a, bag, W, H):
     if l2:                                          # (QA 2026-12-08: the sub was dropped)
         draw_lines(d, l2, f2, tone(ink, -0.15) if sum(ink) > 380 else tone(ink, 0.3), W / 2, y + 14, align="center", lh=1.2)
     if offer(a):                                    # (beside the strap at the bag's upper corner: never on its handle rings)
-        sticker(c, min(box[2] + 10, W - 130), box[1] + 0.12 * (box[3] - box[1]), 106, offer(a), acc, bg, angle=-12)
+        r_ = int(a.get("sticker_r", 106))           # (B075 QA 2026-12-15: 106 was the batch's smallest offer)
+        sticker(c, min(box[2] + 10, W - 24 - r_), box[1] + 0.12 * (box[3] - box[1]), r_, offer(a), acc, bg, angle=-12)
     return c
 
 
@@ -458,7 +459,7 @@ def split(a, bag, W, H):
         top = o.split()[0]
         d = ImageDraw.Draw(c)
         band = box[1] - ty - 40          # (B073 QA 2026-12-15: a wide bag left the offer small beside it and a band of empty page
-        if band > 300:                   # above it: the offer then fills that band, big)
+        if band > 200:                   # above it: the offer then fills that band, big)
             fo = ANTON(300)
             while (tw(d, top, fo) > sx - 140 or fo.size * 0.95 + 70 > band - 30) and fo.size > 70:
                 fo = ANTON(int(fo.size * 0.94))
@@ -467,7 +468,7 @@ def split(a, bag, W, H):
                 fo = ANTON(int(fo.size * 0.93))
         bb = d.textbbox((0, 0), top, font=fo)
         yb = H - 120 - (bb[3] - bb[1]) - 60
-        if band > 300:
+        if band > 200:
             yb = ty + (band - (bb[3] - bb[1]) - 64) / 2 + 10
         d.text((60 - bb[0], yb - bb[1]), top, font=fo, fill=acc)
         rest = " ".join(o.split()[1:])
@@ -617,7 +618,8 @@ def poster(a, bag, W, H):
     sub = (a.get("sub") or "").upper()
     f2 = fit_one(d, sub, ANTON, 84, W - 160) if sub else None
     bottom = H - 105 - (f2.size * 1.2 if f2 else 0) - 14
-    box = place(c, bag, W / 2, bottom, W - 220, bottom - y - 12)
+    gap = (bottom - y - 12) - fit_h(bag, W - 220, bottom - y - 12).height   # (B073 QA 2026-12-15: a wide bag under a one-line
+    box = place(c, bag, W / 2, bottom - 0.5 * max(0, gap), W - 220, bottom - y - 12)  # headline left a third of the page empty above it)
     if f2:
         xy = ((W - tw(d, sub, f2)) / 2, H - 105 - f2.size * 1.05)
         d.text(xy, sub, font=f2, fill=ink)
