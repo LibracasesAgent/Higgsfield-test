@@ -370,7 +370,7 @@ def letter(a, bag, W, H):
     fs, ls = block(d, a.get("headline", ""), DIDONE_I, 58, W - 200, 2)
     y = draw_lines(d, ls, fs, ink, W / 2, base + 70, align="center")
     if a.get("sub"):
-        f2, l2 = block(d, a["sub"], SANS, 30, W - 240, 2)
+        f2, l2 = block(d, a["sub"], SANS, 40, W - 240, 2)    # (B073 QA 2026-12-15: 30 read as 9 pt on a phone)
         y = draw_lines(d, l2, f2, tone(ink, 0.35), W / 2, y + 18, align="center")
     if offer(a):
         ps_ = int(a.get("pill_size") or 46)   # (QA 2026-12-08 B067 S08: a larger offer pill where the page is mostly empty)
@@ -389,7 +389,9 @@ def callout(a, bag, W, H):
         f2, l2 = block(d, a["sub"], DIDONE_I, 46, W - 200, 1)
         y = draw_lines(d, l2, f2, acc, 72, y + 4)
     margin = int(a.get("margin", 250))         # the labels live in the side margins, never on the bag (smaller: a bigger bag)
-    box = place(c, bag, W / 2, H - 150, W - 2 * margin - 20, H - 150 - (y + 70))
+    bw_, bh_ = W - 2 * margin - 20, H - 150 - (y + 70)
+    gap = bh_ - fit_h(bag, bw_, bh_).height    # (B073 QA 2026-12-15: a wide bag is width-bound and sat on the floor under a
+    box = place(c, bag, W / 2, H - 150 - 0.45 * max(0, gap), bw_, bh_)   # third of empty page: it now sits in the middle of its band)
     fl = HAND(50)
     lh = int(sum(fl.getmetrics()) * 0.92)
     used = {True: [], False: []}
@@ -448,16 +450,25 @@ def split(a, bag, W, H):
     txt = txt.rotate(90, expand=True)
     c.alpha_composite(txt, (sx + (W - sx - txt.width) // 2, 40))
     d = ImageDraw.Draw(c)
-    box = place(c, bag, sx + 10, H - 120, W * 0.72, H - 120 - btop)
+    bcx = min(sx + 10, W - 34 - fit_h(bag, W * 0.72, H - 120 - btop).width / 2)   # (B073 QA 2026-12-15: a wide bag ran off the right edge)
+    box = place(c, bag, bcx, H - 120, W * 0.72, H - 120 - btop)
     if offer(a):
         o = offer(a)
         fo = ANTON(150)
         top = o.split()[0]
         d = ImageDraw.Draw(c)
-        while tw(d, top, fo) > box[0] - 70 and fo.size > 70:
-            fo = ANTON(int(fo.size * 0.93))
+        band = box[1] - ty - 40          # (B073 QA 2026-12-15: a wide bag left the offer small beside it and a band of empty page
+        if band > 300:                   # above it: the offer then fills that band, big)
+            fo = ANTON(300)
+            while (tw(d, top, fo) > sx - 140 or fo.size * 0.95 + 70 > band - 30) and fo.size > 70:
+                fo = ANTON(int(fo.size * 0.94))
+        else:
+            while tw(d, top, fo) > box[0] - 70 and fo.size > 70:
+                fo = ANTON(int(fo.size * 0.93))
         bb = d.textbbox((0, 0), top, font=fo)
         yb = H - 120 - (bb[3] - bb[1]) - 60
+        if band > 300:
+            yb = ty + (band - (bb[3] - bb[1]) - 64) / 2 + 10
         d.text((60 - bb[0], yb - bb[1]), top, font=fo, fill=acc)
         rest = " ".join(o.split()[1:])
         if rest:
