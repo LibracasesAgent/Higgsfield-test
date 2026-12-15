@@ -1,0 +1,500 @@
+{
+ "ok": true,
+ "created": "2026-12-09",
+ "product": "Hobo Bag",
+ "theme": "christmas",
+ "theme_name": "Christmas",
+ "offer": "50% off + free matching pouch wallet",
+ "seed": 1,
+ "cta": "Shop Now",
+ "rows": 40,
+ "csv": "/tmp/run/wk2hobo/ad_copy.csv",
+ "statics": [
+  {
+   "id": "S01",
+   "ad_name": "LC_261208_HoboBag_Christmas_B067_S01_workbenchsti",
+   "angle": "ad",
+   "primary_text_1": "Most gifts end up in a drawer. Not this one.\nThe Hobo Bag: 50% off + free wallet.",
+   "primary_text_2": "Still looking for the perfect Christmas gift?\nDivided compartments, so nothing sinks to the bottom.\nTwo straps, so you can wear it on the shoulder, as a handbag, or crossbody.\nIt's 50% off right now, with a free matching pouch wallet. 🎁\nTap Shop Now to get one for her.",
+   "headline_1": "Christmas Gift Sorted: The Hobo Bag",
+   "headline_2": "Now 50% Off: The Hobo Bag",
+   "description": "Free matching pouch wallet",
+   "cta": "Shop Now",
+   "cta_type": "SHOP_NOW"
+  },
+  {
+   "id": "S02",
+   "ad_name": "LC_261208_HoboBag_Christmas_B067_S02_editorial",
+   "angle": "ad",
+   "primary_text_1": "Most bags look the same from the front. Turn this one around.\n50% off the Hobo Bag + free wallet.",
+   "primary_text_2": "This bag has a pocket you can't see from the front.\nTwo straps, so you can wear it on the shoulder, as a handbag, or crossbody.\nSoft, water-resistant leather that looks expensive.\nNow 50% off, with a free matching pouch wallet in the box. 🎁\nTap Shop Now to get one for her.",
+   "headline_1": "Christmas Gift Sorted",
+   "headline_2": "Hobo Bag: 50% Off + Free Wallet",
+   "description": "50% off + free shipping",
+   "cta": "Shop Now",
+   "cta_type": "SHOP_NOW"
+  },
+  {
+   "id": "S03",
+   "ad_name": "LC_261208_HoboBag_Christmas_B067_S03_studio",
+   "angle": "studio",
+   "primary_text_1": "If your bag is one big black hole, this is for you.\nThe Hobo Bag: 50% off + free wallet.",
+   "primary_text_2": "The gift she'll use every day.\nTwo gold side zips, one on each side, for your keys and phone.\nDivided compartments, so nothing sinks to the bottom.\nIt's 50% off right now, with a free matching pouch wallet. 🎁\nTap Shop Now to get one for her.",
+   "headline_1": "The Gift She'll Use Every Day",
+   "headline_2": "Gold Side Zips + Smart Compartments",
+   "description": "Now 50% off",
+   "cta": "Shop Now",
+   "cta_type": "SHOP_NOW"
+  },
+  {
+   "id": "S04",
+   "ad_name": "LC_261208_HoboBag_Christmas_B067_S04_makershelf",
+   "angle": "ad",
+   "primary_text_1": "One bag, three ways to wear it.\n50% off the Hobo Bag + free wallet.",
+   "primary_text_2": "Take a closer look at the Hobo Bag.\nTwo straps, so you can wear it on the shoulder, as a handbag, or crossbody.\nSoft, water-resistant leather that looks expensive.\nIt arrives with a free matching pouch wallet, and it's 50% off right now. 🎁\nTap Shop Now to get one for her.",
+   "headline_1": "The Hobo Bag: 3 Ways to Wear",
+   "headline_2": "50% Off the Hobo Bag + Free Wallet",
+   "description": "1-year warranty + easy returns",
+   "cta": "Shop Now",
+   "cta_type": "SHOP_NOW"
+  },
+  {
+   "id": "S05",
+   "ad_name": "LC_261208_HoboBag_Christmas_B067_S05_ribbonhang",
+   "angle": "ad",
+   "primary_text_1": "Stop digging for your keys at the bottom of your bag.\nThe Hobo Bag, now 50% off with a free matching pouch wallet.",
+   "primary_text_2": "Soft leather that's water-resistant and scratch-proof.\nA hidden pocket on the back. It sits flat against you, so your passport and cards stay right there.\nTwo gold side zips, one on each side, for your keys and phone.\nIt arrives with a free matching pouch wallet, and it's 50% off right now. 🎁\nTap Shop Now to get one for her.",
+   "headline_1": "Meet the Hobo Bag: Hidden Back Pocket",
+   "headline_2": "Free Matching Pouch Wallet Included",
+   "description": "6 colors + free shipping",
+   "cta": "Shop Now",
+   "cta_type": "SHOP_NOW"
+  },
+  {
+   "id": "S06",
+   "ad_name": "LC_261208_HoboBag_Christmas_B067_S06_posterbigword",
+   "angle": "poster",
+   "primary_text_1": "Be honest: how long does it take you to find your keys?\n50% off the Hobo Bag + free wallet.",
+   "primary_text_2": "Have you seen the Hobo Bag yet?\nDivided compartments, so nothing sinks to the bottom.\nTwo straps, so you can wear it on the shoulder, as a handbag, or crossbody.\nIt's 50% off right now, with a free matching pouch wallet. 🎁\nTap Shop Now to get one for her.",
+   "headline_1": "Smart Compartments + 3 Ways to Wear",
+   "headline_2": "Meet the Hobo Bag: Smart Compartments",
+   "description": "6 colors to choose from",
+   "cta": "Shop Now",
+   "cta_type": "SHOP_NOW"
+  },
+  {
+   "id": "S07",
+   "ad_name": "LC_261208_HoboBag_Christmas_B067_S07_gifttag",
+   "angle": "ad",
+   "primary_text_1": "Need a gift for someone who carries everything?\nThe Hobo Bag, now 50% off with a free matching pouch wallet.",
+   "primary_text_2": "Where do you keep your cards when you're out?\nSoft, water-resistant leather that looks expensive.\nA hidden pocket on the back. It sits flat against you, so your passport and cards stay right there.\nIt arrives with a free matching pouch wallet, and it's 50% off right now. 🎁\nTap Shop Now to get one for her.",
+   "headline_1": "Meet the Hobo Bag: Soft Leather",
+   "headline_2": "Soft Leather + Hidden Back Pocket",
+   "description": "Free shipping",
+   "cta": "Shop Now",
+   "cta_type": "SHOP_NOW"
+  },
+  {
+   "id": "S08",
+   "ad_name": "LC_261208_HoboBag_Christmas_B067_S08_posterletter",
+   "angle": "poster",
+   "primary_text_1": "You reach for your keys and they're right where you left them.\nThe Hobo Bag: 50% off + free wallet.",
+   "primary_text_2": "Looking for a gift? Meet the Hobo Bag.\nA hidden pocket on the back. It sits flat against you, so your passport and cards stay right there.\nTwo gold side zips, one on each side, for your keys and phone.\nNow 50% off, with a free matching pouch wallet in the box. 🎁\nTap Shop Now to get one for her.",
+   "headline_1": "The Hobo Bag: Hidden Back Pocket",
+   "headline_2": "Hidden Back Pocket + Gold Side Zips",
+   "description": "Free matching pouch wallet",
+   "cta": "Shop Now",
+   "cta_type": "SHOP_NOW"
+  },
+  {
+   "id": "S09",
+   "ad_name": "LC_261208_HoboBag_Christmas_B067_S09_doorhook",
+   "angle": "ad",
+   "primary_text_1": "Most gifts end up in a drawer. Not this one.\nThe Hobo Bag, now 50% off with a free matching pouch wallet.",
+   "primary_text_2": "Still looking for the perfect Christmas gift?\nDivided compartments, so nothing sinks to the bottom.\nTwo straps, so you can wear it on the shoulder, as a handbag, or crossbody.\nNow 50% off, with a free matching pouch wallet. 🎁\nTap Shop Now to get one for her.",
+   "headline_1": "The Hobo Bag: Smart Compartments",
+   "headline_2": "50% Off the Hobo Bag + Free Wallet",
+   "description": "50% off + free shipping",
+   "cta": "Shop Now",
+   "cta_type": "SHOP_NOW"
+  },
+  {
+   "id": "S10",
+   "ad_name": "LC_261208_HoboBag_Christmas_B067_S10_flatlay",
+   "angle": "ad",
+   "primary_text_1": "Most bags look the same from the front. Turn this one around.\nThe Hobo Bag, now 50% off with a free matching pouch wallet.",
+   "primary_text_2": "Take a closer look at the Hobo Bag.\nDivided compartments, so nothing sinks to the bottom.\nTwo straps, so you can wear it on the shoulder, as a handbag, or crossbody.\nNow 50% off, with a free matching pouch wallet. 🎁\nTap Shop Now to get one for her.",
+   "headline_1": "The Gift She'll Use Every Day",
+   "headline_2": "Now 50% Off: The Hobo Bag",
+   "description": "6 colors + free shipping",
+   "cta": "Shop Now",
+   "cta_type": "SHOP_NOW"
+  },
+  {
+   "id": "S11",
+   "ad_name": "LC_261208_HoboBag_Christmas_B067_S11_archniche",
+   "angle": "ad",
+   "primary_text_1": "Soft leather that's water-resistant and scratch-proof.\nThe Hobo Bag, now 50% off with a free matching pouch wallet.",
+   "primary_text_2": "This bag has a pocket you can't see from the front.\nDivided compartments, so nothing sinks to the bottom.\nTwo straps, so you can wear it on the shoulder, as a handbag, or crossbody.\nNow 50% off, with a free matching pouch wallet in the box. 🎁\nTap Shop Now to get one for her.",
+   "headline_1": "Christmas Gift Sorted: The Hobo Bag",
+   "headline_2": "Hobo Bag: 50% Off + Free Wallet",
+   "description": "6 colors to choose from",
+   "cta": "Shop Now",
+   "cta_type": "SHOP_NOW"
+  },
+  {
+   "id": "S12",
+   "ad_name": "LC_261208_HoboBag_Christmas_B067_S12_postercallout",
+   "angle": "poster",
+   "primary_text_1": "Stop digging for your keys at the bottom of your bag.\n50% off the Hobo Bag + free wallet.",
+   "primary_text_2": "One bag, three ways to wear it.\nTwo gold side zips, one on each side, for your keys and phone.\nDivided compartments, so nothing sinks to the bottom.\nNow 50% off, with a free matching pouch wallet in the box. 🎁\nTap Shop Now to get one for her.",
+   "headline_1": "Meet the Hobo Bag: Gold Side Zips",
+   "headline_2": "Free Matching Pouch Wallet Included",
+   "description": "Now 50% off",
+   "cta": "Shop Now",
+   "cta_type": "SHOP_NOW"
+  }
+ ],
+ "projects": [
+  {
+   "id": "P01",
+   "angle": "lastbags",
+   "engine": "storyboard",
+   "product": "Hobo Bag",
+   "winner": null,
+   "primary_text_1": "Be honest: how long does it take you to find your keys?\nThe Hobo Bag, now 50% off with a free matching pouch wallet.",
+   "primary_text_2": "If your bag is one big black hole, this is for you.\nA hidden pocket on the back. It sits flat against you, so your passport and cards stay right there.\nDivided compartments, so nothing sinks to the bottom.\nIt arrives with a free matching pouch wallet, and it's 50% off right now. 🎁\nTap Shop Now to get one for her.",
+   "headline_1": "Hidden Back Pocket + Smart Compartments",
+   "headline_2": "The Hobo Bag: Hidden Back Pocket",
+   "description": "1-year warranty + easy returns",
+   "cta": "Shop Now",
+   "cta_type": "SHOP_NOW",
+   "versions": [
+    {
+     "hook": "H1",
+     "id": "P01H1",
+     "ad_name": "LC_261208_HoboBag_Christmas_B067_P01_H1_lastbags",
+     "hook_text": "Three decades of making bags, and these are the last ones.",
+     "hook_first_line": "Three decades of making bags, and these are the last ones.",
+     "primary_text_2_hook": "Three decades of making bags, and these are the last ones.\nA hidden pocket on the back. It sits flat against you, so your passport and cards stay right there.\nDivided compartments, so nothing sinks to the bottom.\nIt arrives with a free matching pouch wallet, and it's 50% off right now. 🎁\nTap Shop Now to get one for her."
+    },
+    {
+     "hook": "H2",
+     "id": "P01H2",
+     "ad_name": "LC_261208_HoboBag_Christmas_B067_P01_H2_lastbags",
+     "hook_text": "Before you buy another handbag, hear why my workshop is ending.",
+     "hook_first_line": "Before you buy another handbag, hear why my workshop is ending.",
+     "primary_text_2_hook": "Before you buy another handbag, hear why my workshop is ending.\nA hidden pocket on the back. It sits flat against you, so your passport and cards stay right there.\nDivided compartments, so nothing sinks to the bottom.\nIt arrives with a free matching pouch wallet, and it's 50% off right now. 🎁\nTap Shop Now to get one for her."
+    },
+    {
+     "hook": "H3",
+     "id": "P01H3",
+     "ad_name": "LC_261208_HoboBag_Christmas_B067_P01_H3_lastbags",
+     "hook_text": "Most bags fall apart in months. These were made to be carried.",
+     "hook_first_line": "Most bags fall apart in months. These were made to be carried.",
+     "primary_text_2_hook": "Most bags fall apart in months. These were made to be carried.\nA hidden pocket on the back. It sits flat against you, so your passport and cards stay right there.\nDivided compartments, so nothing sinks to the bottom.\nIt arrives with a free matching pouch wallet, and it's 50% off right now. 🎁\nTap Shop Now to get one for her."
+    },
+    {
+     "hook": "H4",
+     "id": "P01H4",
+     "ad_name": "LC_261208_HoboBag_Christmas_B067_P01_H4_lastbags",
+     "hook_text": "If you've wanted a hobo bag stitched by hand, these are the last ones.",
+     "hook_first_line": "If you've wanted a hobo bag stitched by hand, these are the last ones.",
+     "primary_text_2_hook": "If you've wanted a hobo bag stitched by hand, these are the last ones.\nA hidden pocket on the back. It sits flat against you, so your passport and cards stay right there.\nDivided compartments, so nothing sinks to the bottom.\nIt arrives with a free matching pouch wallet, and it's 50% off right now. 🎁\nTap Shop Now to get one for her."
+    }
+   ]
+  },
+  {
+   "id": "P02",
+   "angle": "honestfirst",
+   "engine": "storyboard",
+   "product": "Hobo Bag",
+   "winner": null,
+   "primary_text_1": "The gift she'll use every day.\nThe Hobo Bag: 50% off + free wallet.",
+   "primary_text_2": "Where do you keep your cards when you're out?\nSoft, water-resistant leather that looks expensive.\nA hidden pocket on the back. It sits flat against you, so your passport and cards stay right there.\nIt's 50% off right now, with a free matching pouch wallet. 🎁\nTap Shop Now to get one for her.",
+   "headline_1": "The Hobo Bag: Soft Leather",
+   "headline_2": "Soft Leather + Hidden Back Pocket",
+   "description": "Free shipping",
+   "cta": "Shop Now",
+   "cta_type": "SHOP_NOW",
+   "versions": [
+    {
+     "hook": "H1",
+     "id": "P02H1",
+     "ad_name": "LC_261208_HoboBag_Christmas_B067_P02_H1_honestfirst",
+     "hook_text": "Before you buy one of my bags, let me be completely honest.",
+     "hook_first_line": "Before you buy one of my bags, let me be completely honest.",
+     "primary_text_2_hook": "Before you buy one of my bags, let me be completely honest.\nSoft, water-resistant leather that looks expensive.\nA hidden pocket on the back. It sits flat against you, so your passport and cards stay right there.\nIt's 50% off right now, with a free matching pouch wallet. 🎁\nTap Shop Now to get one for her."
+    },
+    {
+     "hook": "H2",
+     "id": "P02H2",
+     "ad_name": "LC_261208_HoboBag_Christmas_B067_P02_H2_honestfirst",
+     "hook_text": "Ever had a bag's seams come loose within a month?",
+     "hook_first_line": "Ever had a bag's seams come loose within a month?",
+     "primary_text_2_hook": "Ever had a bag's seams come loose within a month?\nSoft, water-resistant leather that looks expensive.\nA hidden pocket on the back. It sits flat against you, so your passport and cards stay right there.\nIt's 50% off right now, with a free matching pouch wallet. 🎁\nTap Shop Now to get one for her."
+    },
+    {
+     "hook": "H3",
+     "id": "P02H3",
+     "ad_name": "LC_261208_HoboBag_Christmas_B067_P02_H3_honestfirst",
+     "hook_text": "The real reason my bags hold up when they're packed full.",
+     "hook_first_line": "The real reason my bags hold up when they're packed full.",
+     "primary_text_2_hook": "The real reason my bags hold up when they're packed full.\nSoft, water-resistant leather that looks expensive.\nA hidden pocket on the back. It sits flat against you, so your passport and cards stay right there.\nIt's 50% off right now, with a free matching pouch wallet. 🎁\nTap Shop Now to get one for her."
+    },
+    {
+     "hook": "H4",
+     "id": "P02H4",
+     "ad_name": "LC_261208_HoboBag_Christmas_B067_P02_H4_honestfirst",
+     "hook_text": "Most bags leave your cards right on top. These keep them flat against you.",
+     "hook_first_line": "Most bags leave your cards right on top. These keep them flat against you.",
+     "primary_text_2_hook": "Most bags leave your cards right on top. These keep them flat against you.\nSoft, water-resistant leather that looks expensive.\nA hidden pocket on the back. It sits flat against you, so your passport and cards stay right there.\nIt's 50% off right now, with a free matching pouch wallet. 🎁\nTap Shop Now to get one for her."
+    }
+   ]
+  },
+  {
+   "id": "P03",
+   "angle": "wroteme",
+   "engine": "storyboard",
+   "product": "Hobo Bag",
+   "winner": null,
+   "primary_text_1": "Need a gift for someone who carries everything?\n50% off the Hobo Bag + free wallet.",
+   "primary_text_2": "Have you seen the Hobo Bag yet?\nDivided compartments, so nothing sinks to the bottom.\nA hidden pocket on the back. It sits flat against you, so your passport and cards stay right there.\nNow 50% off, with a free matching pouch wallet. 🎁\nTap Shop Now to get one for her.",
+   "headline_1": "Smart Compartments + Hidden Back Pocket",
+   "headline_2": "The Hobo Bag: Smart Compartments",
+   "description": "Free matching pouch wallet",
+   "cta": "Shop Now",
+   "cta_type": "SHOP_NOW",
+   "versions": [
+    {
+     "hook": "H1",
+     "id": "P03H1",
+     "ad_name": "LC_261208_HoboBag_Christmas_B067_P03_H1_wroteme",
+     "hook_text": "After three decades, I finally said yes.",
+     "hook_first_line": "After three decades, I finally said yes.",
+     "primary_text_2_hook": "After three decades, I finally said yes.\nDivided compartments, so nothing sinks to the bottom.\nA hidden pocket on the back. It sits flat against you, so your passport and cards stay right there.\nNow 50% off, with a free matching pouch wallet. 🎁\nTap Shop Now to get one for her."
+    },
+    {
+     "hook": "H2",
+     "id": "P03H2",
+     "ad_name": "LC_261208_HoboBag_Christmas_B067_P03_H2_wroteme",
+     "hook_text": "Can a bag stitched by hand ever be easy to afford?",
+     "hook_first_line": "Can a bag stitched by hand ever be easy to afford?",
+     "primary_text_2_hook": "Can a bag stitched by hand ever be easy to afford?\nDivided compartments, so nothing sinks to the bottom.\nA hidden pocket on the back. It sits flat against you, so your passport and cards stay right there.\nNow 50% off, with a free matching pouch wallet. 🎁\nTap Shop Now to get one for her."
+    },
+    {
+     "hook": "H3",
+     "id": "P03H3",
+     "ad_name": "LC_261208_HoboBag_Christmas_B067_P03_H3_wroteme",
+     "hook_text": "The real reason these hobo bags are going out now.",
+     "hook_first_line": "The real reason these hobo bags are going out now.",
+     "primary_text_2_hook": "The real reason these hobo bags are going out now.\nDivided compartments, so nothing sinks to the bottom.\nA hidden pocket on the back. It sits flat against you, so your passport and cards stay right there.\nNow 50% off, with a free matching pouch wallet. 🎁\nTap Shop Now to get one for her."
+    },
+    {
+     "hook": "H4",
+     "id": "P03H4",
+     "ad_name": "LC_261208_HoboBag_Christmas_B067_P03_H4_wroteme",
+     "hook_text": "Six hours a bag, every seam by hand. Now I'm letting them go.",
+     "hook_first_line": "Six hours a bag, every seam by hand. Now I'm letting them go.",
+     "primary_text_2_hook": "Six hours a bag, every seam by hand. Now I'm letting them go.\nDivided compartments, so nothing sinks to the bottom.\nA hidden pocket on the back. It sits flat against you, so your passport and cards stay right there.\nNow 50% off, with a free matching pouch wallet. 🎁\nTap Shop Now to get one for her."
+    }
+   ]
+  },
+  {
+   "id": "P04",
+   "angle": "firstbag",
+   "engine": "storyboard",
+   "product": "Hobo Bag",
+   "winner": null,
+   "primary_text_1": "You reach for your keys and they're right where you left them.\nThe Hobo Bag, now 50% off with a free matching pouch wallet.",
+   "primary_text_2": "Looking for a gift? Meet the Hobo Bag.\nA hidden pocket on the back. It sits flat against you, so your passport and cards stay right there.\nTwo gold side zips, one on each side, for your keys and phone.\nNow 50% off, with a free matching pouch wallet. 🎁\nTap Shop Now to get one for her.",
+   "headline_1": "Christmas Gift Sorted",
+   "headline_2": "Hidden Back Pocket + Gold Side Zips",
+   "description": "50% off + free shipping",
+   "cta": "Shop Now",
+   "cta_type": "SHOP_NOW",
+   "versions": [
+    {
+     "hook": "H1",
+     "id": "P04H1",
+     "ad_name": "LC_261208_HoboBag_Christmas_B067_P04_H1_firstbag",
+     "hook_text": "The first hobo bag I ever made was for my own daughter.",
+     "hook_first_line": "",
+     "primary_text_2_hook": ""
+    },
+    {
+     "hook": "H2",
+     "id": "P04H2",
+     "ad_name": "LC_261208_HoboBag_Christmas_B067_P04_H2_firstbag",
+     "hook_text": "Years from now, will you still carry the handbag you have today?",
+     "hook_first_line": "Years from now, will you still carry the handbag you have today?",
+     "primary_text_2_hook": "Years from now, will you still carry the handbag you have today?\nA hidden pocket on the back. It sits flat against you, so your passport and cards stay right there.\nTwo gold side zips, one on each side, for your keys and phone.\nNow 50% off, with a free matching pouch wallet. 🎁\nTap Shop Now to get one for her."
+    },
+    {
+     "hook": "H3",
+     "id": "P04H3",
+     "ad_name": "LC_261208_HoboBag_Christmas_B067_P04_H3_firstbag",
+     "hook_text": "Look at the hobo bag I made her. She still carries it.",
+     "hook_first_line": "Look at the hobo bag I made her. She still carries it.",
+     "primary_text_2_hook": "Look at the hobo bag I made her. She still carries it.\nA hidden pocket on the back. It sits flat against you, so your passport and cards stay right there.\nTwo gold side zips, one on each side, for your keys and phone.\nNow 50% off, with a free matching pouch wallet. 🎁\nTap Shop Now to get one for her."
+    },
+    {
+     "hook": "H4",
+     "id": "P04H4",
+     "ad_name": "LC_261208_HoboBag_Christmas_B067_P04_H4_firstbag",
+     "hook_text": "Two straps, because I wanted her to wear it any way she liked.",
+     "hook_first_line": "Two straps, because I wanted her to wear it any way she liked.",
+     "primary_text_2_hook": "Two straps, because I wanted her to wear it any way she liked.\nA hidden pocket on the back. It sits flat against you, so your passport and cards stay right there.\nTwo gold side zips, one on each side, for your keys and phone.\nNow 50% off, with a free matching pouch wallet. 🎁\nTap Shop Now to get one for her."
+    }
+   ]
+  },
+  {
+   "id": "P05",
+   "angle": "tooflashy",
+   "engine": "storyboard",
+   "product": "Hobo Bag",
+   "winner": null,
+   "primary_text_1": "Most gifts end up in a drawer. Not this one.\n50% off the Hobo Bag + free wallet.",
+   "primary_text_2": "Still looking for the perfect Christmas gift?\nA hidden pocket on the back. It sits flat against you, so your passport and cards stay right there.\nTwo gold side zips, one on each side, for your keys and phone.\nNow 50% off, with a free matching pouch wallet. 🎁\nTap Shop Now to get one for her.",
+   "headline_1": "Meet the Hobo Bag: Hidden Back Pocket",
+   "headline_2": "50% Off the Hobo Bag + Free Wallet",
+   "description": "1-year warranty + easy returns",
+   "cta": "Shop Now",
+   "cta_type": "SHOP_NOW",
+   "versions": [
+    {
+     "hook": "H1",
+     "id": "P05H1",
+     "ad_name": "LC_261208_HoboBag_Christmas_B067_P05_H1_tooflashy",
+     "hook_text": "Ever skipped a bag because it looked a bit too flashy for you?",
+     "hook_first_line": "Ever skipped a bag because it looked a bit too flashy for you?",
+     "primary_text_2_hook": "Ever skipped a bag because it looked a bit too flashy for you?\nA hidden pocket on the back. It sits flat against you, so your passport and cards stay right there.\nTwo gold side zips, one on each side, for your keys and phone.\nNow 50% off, with a free matching pouch wallet. 🎁\nTap Shop Now to get one for her."
+    },
+    {
+     "hook": "H2",
+     "id": "P05H2",
+     "ad_name": "LC_261208_HoboBag_Christmas_B067_P05_H2_tooflashy",
+     "hook_text": "If you skip bags that look too dressy, look at this one.",
+     "hook_first_line": "If you skip bags that look too dressy, look at this one.",
+     "primary_text_2_hook": "If you skip bags that look too dressy, look at this one.\nA hidden pocket on the back. It sits flat against you, so your passport and cards stay right there.\nTwo gold side zips, one on each side, for your keys and phone.\nNow 50% off, with a free matching pouch wallet. 🎁\nTap Shop Now to get one for her."
+    },
+    {
+     "hook": "H3",
+     "id": "P05H3",
+     "ad_name": "LC_261208_HoboBag_Christmas_B067_P05_H3_tooflashy",
+     "hook_text": "Most bags sag on a chair. This one holds its shape.",
+     "hook_first_line": "Most bags sag on a chair. This one holds its shape.",
+     "primary_text_2_hook": "Most bags sag on a chair. This one holds its shape.\nA hidden pocket on the back. It sits flat against you, so your passport and cards stay right there.\nTwo gold side zips, one on each side, for your keys and phone.\nNow 50% off, with a free matching pouch wallet. 🎁\nTap Shop Now to get one for her."
+    },
+    {
+     "hook": "H4",
+     "id": "P05H4",
+     "ad_name": "LC_261208_HoboBag_Christmas_B067_P05_H4_tooflashy",
+     "hook_text": "Look closer: this bag is not as flashy as you think.",
+     "hook_first_line": "Look closer: this bag is not as flashy as you think.",
+     "primary_text_2_hook": "Look closer: this bag is not as flashy as you think.\nA hidden pocket on the back. It sits flat against you, so your passport and cards stay right there.\nTwo gold side zips, one on each side, for your keys and phone.\nNow 50% off, with a free matching pouch wallet. 🎁\nTap Shop Now to get one for her."
+    }
+   ]
+  },
+  {
+   "id": "P06",
+   "angle": "grandma",
+   "engine": "storyboard",
+   "product": "Hobo Bag",
+   "winner": null,
+   "primary_text_1": "Most bags look the same from the front. Turn this one around.\nThe Hobo Bag: 50% off + free wallet.",
+   "primary_text_2": "Take a closer look at the Hobo Bag.\nTwo gold side zips, one on each side, for your keys and phone.\nA hidden pocket on the back. It sits flat against you, so your passport and cards stay right there.\nIt arrives with a free matching pouch wallet, and it's 50% off right now. 🎁\nTap Shop Now to get one for her.",
+   "headline_1": "Gold Side Zips + Hidden Back Pocket",
+   "headline_2": "The Hobo Bag: Gold Side Zips",
+   "description": "Now 50% off",
+   "cta": "Shop Now",
+   "cta_type": "SHOP_NOW",
+   "versions": [
+    {
+     "hook": "H1",
+     "id": "P06H1",
+     "ad_name": "LC_261208_HoboBag_Christmas_B067_P06_H1_grandma",
+     "hook_text": "Your grandma stops at the front door to make sure her keys are there.",
+     "hook_first_line": "Your grandma stops at the front door to make sure her keys are there.",
+     "primary_text_2_hook": "Your grandma stops at the front door to make sure her keys are there.\nTwo gold side zips, one on each side, for your keys and phone.\nA hidden pocket on the back. It sits flat against you, so your passport and cards stay right there.\nIt arrives with a free matching pouch wallet, and it's 50% off right now. 🎁\nTap Shop Now to get one for her."
+    },
+    {
+     "hook": "H2",
+     "id": "P06H2",
+     "ad_name": "LC_261208_HoboBag_Christmas_B067_P06_H2_grandma",
+     "hook_text": "What would stop your grandma from worrying about her keys?",
+     "hook_first_line": "What would stop your grandma from worrying about her keys?",
+     "primary_text_2_hook": "What would stop your grandma from worrying about her keys?\nTwo gold side zips, one on each side, for your keys and phone.\nA hidden pocket on the back. It sits flat against you, so your passport and cards stay right there.\nIt arrives with a free matching pouch wallet, and it's 50% off right now. 🎁\nTap Shop Now to get one for her."
+    },
+    {
+     "hook": "H3",
+     "id": "P06H3",
+     "ad_name": "LC_261208_HoboBag_Christmas_B067_P06_H3_grandma",
+     "hook_text": "Give your grandma a bag where her keys and cards each have a spot.",
+     "hook_first_line": "Give your grandma a bag where her keys and cards each have a spot.",
+     "primary_text_2_hook": "Give your grandma a bag where her keys and cards each have a spot.\nTwo gold side zips, one on each side, for your keys and phone.\nA hidden pocket on the back. It sits flat against you, so your passport and cards stay right there.\nIt arrives with a free matching pouch wallet, and it's 50% off right now. 🎁\nTap Shop Now to get one for her."
+    },
+    {
+     "hook": "H4",
+     "id": "P06H4",
+     "ad_name": "LC_261208_HoboBag_Christmas_B067_P06_H4_grandma",
+     "hook_text": "Before you buy your grandma another scarf, look at this bag.",
+     "hook_first_line": "Before you buy your grandma another scarf, look at this bag.",
+     "primary_text_2_hook": "Before you buy your grandma another scarf, look at this bag.\nTwo gold side zips, one on each side, for your keys and phone.\nA hidden pocket on the back. It sits flat against you, so your passport and cards stay right there.\nIt arrives with a free matching pouch wallet, and it's 50% off right now. 🎁\nTap Shop Now to get one for her."
+    }
+   ]
+  },
+  {
+   "id": "P07",
+   "angle": "regret",
+   "engine": "storyboard",
+   "product": "Hobo Bag",
+   "winner": null,
+   "primary_text_1": "Soft leather that's water-resistant and scratch-proof.\n50% off the Hobo Bag + free wallet.",
+   "primary_text_2": "This bag has a pocket you can't see from the front.\nTwo straps, so you can wear it on the shoulder, as a handbag, or crossbody.\nNow 50% off, with a free matching pouch wallet in the box. 🎁\nTap Shop Now to get one for her.",
+   "headline_1": "3 Ways to Wear + Soft Leather",
+   "headline_2": "Meet the Hobo Bag: 3 Ways to Wear",
+   "description": "6 colors + free shipping",
+   "cta": "Shop Now",
+   "cta_type": "SHOP_NOW",
+   "versions": [
+    {
+     "hook": "H1",
+     "id": "P07H1",
+     "ad_name": "LC_261208_HoboBag_Christmas_B067_P07_H1_regret",
+     "hook_text": "Warning: you'll regret one thing about this bag.",
+     "hook_first_line": "Warning: you'll regret one thing about this bag.",
+     "primary_text_2_hook": "Warning: you'll regret one thing about this bag.\nTwo straps, so you can wear it on the shoulder, as a handbag, or crossbody.\nNow 50% off, with a free matching pouch wallet in the box. 🎁\nTap Shop Now to get one for her."
+    },
+    {
+     "hook": "H2",
+     "id": "P07H2",
+     "ad_name": "LC_261208_HoboBag_Christmas_B067_P07_H2_regret",
+     "hook_text": "Do you hold your bag tight every time a crowd gets close?",
+     "hook_first_line": "Do you hold your bag tight every time a crowd gets close?",
+     "primary_text_2_hook": "Do you hold your bag tight every time a crowd gets close?\nTwo straps, so you can wear it on the shoulder, as a handbag, or crossbody.\nNow 50% off, with a free matching pouch wallet in the box. 🎁\nTap Shop Now to get one for her."
+    },
+    {
+     "hook": "H3",
+     "id": "P07H3",
+     "ad_name": "LC_261208_HoboBag_Christmas_B067_P07_H3_regret",
+     "hook_text": "Most bags with hidden pockets look bulky. This one just looks nice.",
+     "hook_first_line": "Most bags with hidden pockets look bulky. This one just looks nice.",
+     "primary_text_2_hook": "Most bags with hidden pockets look bulky. This one just looks nice.\nTwo straps, so you can wear it on the shoulder, as a handbag, or crossbody.\nNow 50% off, with a free matching pouch wallet in the box. 🎁\nTap Shop Now to get one for her."
+    },
+    {
+     "hook": "H4",
+     "id": "P07H4",
+     "ad_name": "LC_261208_HoboBag_Christmas_B067_P07_H4_regret",
+     "hook_text": "Crowded street, and your hand never leaves your bag's strap.",
+     "hook_first_line": "Crowded street, and your hand never leaves your bag's strap.",
+     "primary_text_2_hook": "Crowded street, and your hand never leaves your bag's strap.\nTwo straps, so you can wear it on the shoulder, as a handbag, or crossbody.\nNow 50% off, with a free matching pouch wallet in the box. 🎁\nTap Shop Now to get one for her."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "P04H1: no hook_first_line (dates: 'The first': Julian 2026-12-07: no dates in the ads ('Sale ends 30 Nov', 'order ; hook_generic: 'The first hobo bag I ever made was for my own daughter.' names nothing a pictur): use the shared primary texts"
+ ],
+ "problems": []
+}

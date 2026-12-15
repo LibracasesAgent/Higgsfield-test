@@ -5188,7 +5188,377 @@
      "flags": []
     }
    ]
+  },
+  {
+   "id": "B067",
+   "n": 67,
+   "rev": 1,
+   "date": "2026-12-08",
+   "product": "Hobo Bag",
+   "theme": "Christmas",
+   "pipeline": "catalog",
+   "request": "Weekly batch Hobo Bag: 7 video projects + 3 image projects, Christmas, remade on the story system",
+   "statics": 12,
+   "projects": 7,
+   "hooks": 4,
+   "seed": 1,
+   "status": "uploaded",
+   "folder": "B067 – 2026-12-08 – Hobo Bag Christmas – 12 statics + 7 projects",
+   "link": "https://drive.google.com/drive/folders/1kRywjVX7ezp7qQNklhGL32AWJgl4XH5H",
+   "ads": [
+    {
+     "name": "LC_261208_HoboBag_Christmas_B067_S01_workbenchsti",
+     "kind": "static",
+     "fp": "s|ad|AS01.png|the workshop is closing. the last bags.",
+     "label": "The workshop is closing. The last bags.",
+     "flags": []
+    },
+    {
+     "name": "LC_261208_HoboBag_Christmas_B067_S02_editorial",
+     "kind": "static",
+     "fp": "s|ad|AS02.png|every seam stitched by hand.",
+     "label": "Every seam stitched by hand.",
+     "flags": []
+    },
+    {
+     "name": "LC_261208_HoboBag_Christmas_B067_S03_studio",
+     "kind": "static",
+     "fp": "s|studio|hobo_bag_colour_blue.jpg|the last bags, with a matching wallet.",
+     "label": "The last bags, with a matching wallet.",
+     "flags": []
+    },
+    {
+     "name": "LC_261208_HoboBag_Christmas_B067_S04_makershelf",
+     "kind": "static",
+     "fp": "s|ad|AS04.png|three decades of bags. these are the last.",
+     "label": "Three decades of bags. These are the last.",
+     "flags": []
+    },
+    {
+     "name": "LC_261208_HoboBag_Christmas_B067_S05_ribbonhang",
+     "kind": "static",
+     "fp": "s|ad|AS05.png|for the one who carries everyone's things.",
+     "label": "For the one who carries everyone's things.",
+     "flags": []
+    },
+    {
+     "name": "LC_261208_HoboBag_Christmas_B067_S06_posterbigword",
+     "kind": "static",
+     "fp": "s|poster|hobo_bag_colour_dark_sienna.jpg|the gift she'll take everywhere.",
+     "label": "The gift she'll take everywhere.",
+     "flags": []
+    },
+    {
+     "name": "LC_261208_HoboBag_Christmas_B067_S07_gifttag",
+     "kind": "static",
+     "fp": "s|ad|AS06.png|her keys, finally in one place.",
+     "label": "Her keys, finally in one place.",
+     "flags": []
+    },
+    {
+     "name": "LC_261208_HoboBag_Christmas_B067_S08_posterletter",
+     "kind": "static",
+     "fp": "s|poster|hobo_bag_colour_burgundy.jpg|for mom, with a matching wallet.",
+     "label": "For Mom, with a matching wallet.",
+     "flags": []
+    },
+    {
+     "name": "LC_261208_HoboBag_Christmas_B067_S09_doorhook",
+     "kind": "static",
+     "fp": "s|ad|AS07.png|keys on the side, ready at the door.",
+     "label": "Keys on the side, ready at the door.",
+     "flags": []
+    },
+    {
+     "name": "LC_261208_HoboBag_Christmas_B067_S10_flatlay",
+     "kind": "static",
+     "fp": "s|ad|AS08.png|no more digging at the bottom.",
+     "label": "No more digging at the bottom.",
+     "flags": []
+    },
+    {
+     "name": "LC_261208_HoboBag_Christmas_B067_S11_archniche",
+     "kind": "static",
+     "fp": "s|ad|AS09.png|phone, keys, cards. each has its place.",
+     "label": "Phone, keys, cards. Each has its place.",
+     "flags": []
+    },
+    {
+     "name": "LC_261208_HoboBag_Christmas_B067_S12_postercallout",
+     "kind": "static",
+     "fp": "s|poster|hobo_bag_colour_dark_sienna.jpg|a side zip just for keys.",
+     "label": "A side zip just for keys.",
+     "flags": []
+    },
+    {
+     "name": "LC_261208_HoboBag_Christmas_B067_P01_H1_lastbags",
+     "kind": "video",
+     "fp": "v|three decades of making bags, and these are the last ones.|",
+     "label": "Three decades of making bags, and these are the last ones.",
+     "flags": [
+      "scorecard: speech 82% (target >= 85%); pause 0.83s (target <= 0.8 s); 3 repeated shots (target <= 0)"
+     ]
+    },
+    {
+     "name": "LC_261208_HoboBag_Christmas_B067_P01_H2_lastbags",
+     "kind": "video",
+     "fp": "v|before you buy another handbag, hear why my workshop is ending.|",
+     "label": "Before you buy another handbag, hear why my workshop is ending.",
+     "flags": [
+      "scorecard: speech 83% (target >= 85%); pause 0.83s (target <= 0.8 s); 3 repeated shots (target <= 0)"
+     ]
+    },
+    {
+     "name": "LC_261208_HoboBag_Christmas_B067_P01_H3_lastbags",
+     "kind": "video",
+     "fp": "v|most bags fall apart in months. these were made to be carried.|",
+     "label": "Most bags fall apart in months. These were made to be carried.",
+     "flags": [
+      "scorecard: speech 83% (target >= 85%); pause 0.83s (target <= 0.8 s); 3 repeated shots (target <= 0)"
+     ]
+    },
+    {
+     "name": "LC_261208_HoboBag_Christmas_B067_P01_H4_lastbags",
+     "kind": "video",
+     "fp": "v|if you've wanted a hobo bag stitched by hand, these are the last ones.|",
+     "label": "If you've wanted a hobo bag stitched by hand, these are the last ones.",
+     "flags": [
+      "scorecard: speech 83% (target >= 85%); pause 0.83s (target <= 0.8 s); 3 repeated shots (target <= 0)"
+     ]
+    },
+    {
+     "name": "LC_261208_HoboBag_Christmas_B067_P02_H1_honestfirst",
+     "kind": "video",
+     "fp": "v|before you buy one of my bags, let me be completely honest.|",
+     "label": "Before you buy one of my bags, let me be completely honest.",
+     "flags": [
+      "scorecard: speech 81% (target >= 85%); pause 0.85s (target <= 0.8 s); 2 repeated shots (target <= 0)",
+      "footage unverified: 2 shot(s) under a feature line come from unlabelled sources: look at qa/P02H1.jpg"
+     ]
+    },
+    {
+     "name": "LC_261208_HoboBag_Christmas_B067_P02_H2_honestfirst",
+     "kind": "video",
+     "fp": "v|ever had a bag's seams come loose within a month?|",
+     "label": "Ever had a bag's seams come loose within a month?",
+     "flags": [
+      "scorecard: speech 81% (target >= 85%); pause 0.85s (target <= 0.8 s); 1 repeated shots (target <= 0)",
+      "footage unverified: 2 shot(s) under a feature line come from unlabelled sources: look at qa/P02H2.jpg"
+     ]
+    },
+    {
+     "name": "LC_261208_HoboBag_Christmas_B067_P02_H3_honestfirst",
+     "kind": "video",
+     "fp": "v|the real reason my bags hold up when they're packed full.|",
+     "label": "The real reason my bags hold up when they're packed full.",
+     "flags": [
+      "scorecard: speech 81% (target >= 85%); pause 0.85s (target <= 0.8 s); 1 repeated shots (target <= 0)",
+      "footage unverified: 2 shot(s) under a feature line come from unlabelled sources: look at qa/P02H3.jpg"
+     ]
+    },
+    {
+     "name": "LC_261208_HoboBag_Christmas_B067_P02_H4_honestfirst",
+     "kind": "video",
+     "fp": "v|most bags leave your cards right on top. these keep them flat against you.|",
+     "label": "Most bags leave your cards right on top. These keep them flat against you.",
+     "flags": [
+      "scorecard: speech 81% (target >= 85%); pause 0.85s (target <= 0.8 s); 2 repeated shots (target <= 0)",
+      "footage unverified: 2 shot(s) under a feature line come from unlabelled sources: look at qa/P02H4.jpg"
+     ]
+    },
+    {
+     "name": "LC_261208_HoboBag_Christmas_B067_P03_H2_wroteme",
+     "kind": "video",
+     "fp": "v|can a bag stitched by hand ever be easy to afford?|",
+     "label": "Can a bag stitched by hand ever be easy to afford?",
+     "flags": [
+      "length 50.9s (want 55-85s)",
+      "scorecard: speech 79% (target >= 85%); 1 repeated shots (target <= 0)",
+      "footage unverified: 1 shot(s) under a feature line come from unlabelled sources: look at qa/P03H2.jpg"
+     ]
+    },
+    {
+     "name": "LC_261208_HoboBag_Christmas_B067_P03_H3_wroteme",
+     "kind": "video",
+     "fp": "v|the real reason these hobo bags are going out now.|",
+     "label": "The real reason these hobo bags are going out now.",
+     "flags": [
+      "scorecard: speech 79% (target >= 85%); 1 repeated shots (target <= 0)",
+      "footage unverified: 1 shot(s) under a feature line come from unlabelled sources: look at qa/P03H3.jpg"
+     ]
+    },
+    {
+     "name": "LC_261208_HoboBag_Christmas_B067_P03_H4_wroteme",
+     "kind": "video",
+     "fp": "v|six hours a bag, every seam by hand. now i'm letting them go.|",
+     "label": "Six hours a bag, every seam by hand. Now I'm letting them go.",
+     "flags": [
+      "length 52.8s (want 55-85s)",
+      "scorecard: speech 78% (target >= 85%); 1 repeated shots (target <= 0)",
+      "footage unverified: 1 shot(s) under a feature line come from unlabelled sources: look at qa/P03H4.jpg"
+     ]
+    },
+    {
+     "name": "LC_261208_HoboBag_Christmas_B067_P03_H1_wroteme",
+     "kind": "video",
+     "fp": "v|after three decades, i finally said yes.|",
+     "label": "After three decades, I finally said yes.",
+     "flags": [
+      "scorecard: speech 78% (target >= 85%); 1 repeated shots (target <= 0)",
+      "footage unverified: 1 shot(s) under a feature line come from unlabelled sources: look at qa/P03H1.jpg"
+     ]
+    },
+    {
+     "name": "LC_261208_HoboBag_Christmas_B067_P05_H1_tooflashy",
+     "kind": "video",
+     "fp": "v|ever skipped a bag because it looked a bit too flashy for you?|",
+     "label": "Ever skipped a bag because it looked a bit too flashy for you?",
+     "flags": [
+      "scorecard: speech 84% (target >= 85%); pause 0.82s (target <= 0.8 s); 1 repeated shots (target <= 0)"
+     ]
+    },
+    {
+     "name": "LC_261208_HoboBag_Christmas_B067_P05_H2_tooflashy",
+     "kind": "video",
+     "fp": "v|if you skip bags that look too dressy, look at this one.|",
+     "label": "If you skip bags that look too dressy, look at this one.",
+     "flags": [
+      "scorecard: speech 84% (target >= 85%); pause 0.82s (target <= 0.8 s); 1 repeated shots (target <= 0)"
+     ]
+    },
+    {
+     "name": "LC_261208_HoboBag_Christmas_B067_P05_H3_tooflashy",
+     "kind": "video",
+     "fp": "v|most bags sag on a chair. this one holds its shape.|",
+     "label": "Most bags sag on a chair. This one holds its shape.",
+     "flags": [
+      "scorecard: 183 wpm (target 185 to 215); speech 83% (target >= 85%); pause 0.82s (target <= 0.8 s); 1 repeated shots (target <= 0)"
+     ]
+    },
+    {
+     "name": "LC_261208_HoboBag_Christmas_B067_P05_H4_tooflashy",
+     "kind": "video",
+     "fp": "v|look closer: this bag is not as flashy as you think.|",
+     "label": "Look closer: this bag is not as flashy as you think.",
+     "flags": [
+      "scorecard: speech 83% (target >= 85%); pause 0.82s (target <= 0.8 s); 1 repeated shots (target <= 0)"
+     ]
+    },
+    {
+     "name": "LC_261208_HoboBag_Christmas_B067_P06_H2_grandma",
+     "kind": "video",
+     "fp": "v|what would stop your grandma from worrying about her keys?|",
+     "label": "What would stop your grandma from worrying about her keys?",
+     "flags": [
+      "scorecard: speech 76% (target >= 85%); pause 1.14s (target <= 0.8 s); 1 repeated shots (target <= 0)",
+      "footage unverified: 2 shot(s) under a feature line come from unlabelled sources: look at qa/P06H2.jpg"
+     ]
+    },
+    {
+     "name": "LC_261208_HoboBag_Christmas_B067_P06_H3_grandma",
+     "kind": "video",
+     "fp": "v|give your grandma a bag where her keys and cards each have a spot.|",
+     "label": "Give your grandma a bag where her keys and cards each have a spot.",
+     "flags": [
+      "scorecard: speech 76% (target >= 85%); pause 1.14s (target <= 0.8 s); 1 repeated shots (target <= 0)",
+      "footage unverified: 2 shot(s) under a feature line come from unlabelled sources: look at qa/P06H3.jpg"
+     ]
+    },
+    {
+     "name": "LC_261208_HoboBag_Christmas_B067_P06_H4_grandma",
+     "kind": "video",
+     "fp": "v|before you buy your grandma another scarf, look at this bag.|",
+     "label": "Before you buy your grandma another scarf, look at this bag.",
+     "flags": [
+      "scorecard: 182 wpm (target 185 to 215); speech 77% (target >= 85%); pause 1.14s (target <= 0.8 s); 1 repeated shots (target <= 0)",
+      "footage unverified: 2 shot(s) under a feature line come from unlabelled sources: look at qa/P06H4.jpg"
+     ]
+    },
+    {
+     "name": "LC_261208_HoboBag_Christmas_B067_P07_H1_regret",
+     "kind": "video",
+     "fp": "v|warning: you'll regret one thing about this bag.|",
+     "label": "Warning: you'll regret one thing about this bag.",
+     "flags": [
+      "length 53.1s (want 55-85s)",
+      "scorecard: speech 80% (target >= 85%); pause 1.22s (target <= 0.8 s)",
+      "footage unverified: 3 shot(s) under a feature line come from unlabelled sources: look at qa/P07H1.jpg"
+     ]
+    },
+    {
+     "name": "LC_261208_HoboBag_Christmas_B067_P07_H2_regret",
+     "kind": "video",
+     "fp": "v|do you hold your bag tight every time a crowd gets close?|",
+     "label": "Do you hold your bag tight every time a crowd gets close?",
+     "flags": [
+      "length 53.3s (want 55-85s)",
+      "scorecard: speech 80% (target >= 85%); pause 1.18s (target <= 0.8 s)",
+      "footage unverified: 3 shot(s) under a feature line come from unlabelled sources: look at qa/P07H2.jpg"
+     ]
+    },
+    {
+     "name": "LC_261208_HoboBag_Christmas_B067_P04_H1_firstbag",
+     "kind": "video",
+     "fp": "v|the first hobo bag i ever made was for my own daughter.|",
+     "label": "The first hobo bag I ever made was for my own daughter.",
+     "flags": [
+      "length 51.4s (want 55-85s)",
+      "scorecard: 219 wpm (target 185 to 215); speech 83% (target >= 85%); pause 0.81s (target <= 0.8 s); 3 repeated shots (target <= 0)"
+     ]
+    },
+    {
+     "name": "LC_261208_HoboBag_Christmas_B067_P04_H3_firstbag",
+     "kind": "video",
+     "fp": "v|look at the hobo bag i made her. she still carries it.|",
+     "label": "Look at the hobo bag I made her. She still carries it.",
+     "flags": [
+      "length 51.5s (want 55-85s)",
+      "scorecard: 219 wpm (target 185 to 215); speech 83% (target >= 85%); pause 0.81s (target <= 0.8 s); 3 repeated shots (target <= 0)"
+     ]
+    },
+    {
+     "name": "LC_261208_HoboBag_Christmas_B067_P04_H4_firstbag",
+     "kind": "video",
+     "fp": "v|two straps, because i wanted her to wear it any way she liked.|",
+     "label": "Two straps, because I wanted her to wear it any way she liked.",
+     "flags": [
+      "length 51.3s (want 55-85s)",
+      "scorecard: 221 wpm (target 185 to 215); speech 83% (target >= 85%); pause 0.81s (target <= 0.8 s); 2 repeated shots (target <= 0)"
+     ]
+    },
+    {
+     "name": "LC_261208_HoboBag_Christmas_B067_P06_H1_grandma",
+     "kind": "video",
+     "fp": "v|your grandma stops at the front door to make sure her keys are there.|",
+     "label": "Your grandma stops at the front door to make sure her keys are there.",
+     "flags": [
+      "scorecard: speech 77% (target >= 85%); pause 1.14s (target <= 0.8 s); 2 repeated shots (target <= 0)",
+      "footage unverified: 2 shot(s) under a feature line come from unlabelled sources: look at qa/P06H1.jpg"
+     ]
+    },
+    {
+     "name": "LC_261208_HoboBag_Christmas_B067_P07_H4_regret",
+     "kind": "video",
+     "fp": "v|crowded street, and your hand never leaves your bag's strap.|",
+     "label": "Crowded street, and your hand never leaves your bag's strap.",
+     "flags": [
+      "length 54.1s (want 55-85s)",
+      "scorecard: speech 80% (target >= 85%); pause 1.14s (target <= 0.8 s)",
+      "footage unverified: 4 shot(s) under a feature line come from unlabelled sources: look at qa/P07H4.jpg"
+     ]
+    },
+    {
+     "name": "LC_261208_HoboBag_Christmas_B067_P04_H2_firstbag",
+     "kind": "video",
+     "fp": "v|years from now, will you still carry the handbag you have today?|",
+     "label": "Years from now, will you still carry the handbag you have today?",
+     "flags": [
+      "length 51.3s (want 55-85s)",
+      "scorecard: 220 wpm (target 185 to 215); speech 83% (target >= 85%); pause 0.81s (target <= 0.8 s); 3 repeated shots (target <= 0)"
+     ]
+    }
+   ]
   }
  ],
- "next": 60
+ "next": 68
 }
