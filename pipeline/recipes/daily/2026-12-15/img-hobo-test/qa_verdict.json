@@ -1,0 +1,101 @@
+{
+ "pass": false,
+ "batch": "B068",
+ "checked": "2026-12-15",
+ "summary": "All 8 statics pass: words exactly as the sheet, the real Hobo Bag, no person/hand/face, real-looking, offer visible, true claims, US English, no dates, no static repeat. The only blocker is ad_copy.csv: 6 of 8 rows tell a different story than the static they run with. Fixing it is a text edit; nothing needs re-rendering and no credits are needed.",
+ "checks": {
+  "make_batch_check": "ok (86 texts, 0 problems)",
+  "batch_repeats": "[] (no static an earlier Hobo Bag batch ran; ledger fingerprint layout+photo+words)",
+  "faces": "0 on all 8 (YuNet strict + loose, Haar)",
+  "qa_report": "8/8 ok, no hard flags",
+  "ocr": "tesseract read the plain lines; the stylised ones (KEYS, 50%, receipt) were read by eye at full size"
+ },
+ "files": {
+  "LC_261215_HoboBag_Christmas_B068_S01_posterbigword.png": {
+   "ok": true,
+   "problems": [],
+   "notes": [
+    "The black 50% OFF sticker (x 791-1000, y 294-503) covers the middle of the S in KEYS. KEYS still reads at phone size.",
+    "Sub line 'Divided compartments. Nothing gets lost.' (y ~1245) is small: about 9 pt on a phone. 'Nothing gets lost' is stronger than the fact ('nothing sinks to the bottom').",
+    "Same poster look (bigword) and same Dark Sienna cutout as B067 S06 from one week earlier (GIFT on cranberry). The word and color differ, so the ledger does not count it as a repeat. S07 uses the same cutout."
+   ]
+  },
+  "LC_261215_HoboBag_Christmas_B068_S02_howtoprint.png": {
+   "ok": true,
+   "problems": [],
+   "notes": [
+    "The Burgundy bag renders wine/oxblood; the packshot is plum (Lab a19 b-2 vs a22 b+5, dE 7.7). It still reads as burgundy, not Red. All 3 candidates have the same warm shift (dE 5.0-6.5), so a different pick would not fix it.",
+    "The watch dial (x ~50-115, y ~490-560) carries ~5 px pseudo-text that cannot be read at any size. It is not a brand name."
+   ]
+  },
+  "LC_261215_HoboBag_Christmas_B068_S03_bookstacksti.png": {
+   "ok": true,
+   "problems": [],
+   "notes": []
+  },
+  "LC_261215_HoboBag_Christmas_B068_S04_posterposter.png": {
+   "ok": true,
+   "problems": [],
+   "notes": [
+    "The bag is the smallest in the batch: about 42% of the width and 37% of the height, with wide empty grey margins. The 50% sticker (197 px) is also the smallest offer. Julian's rule is 'bag big, no empty space; the offer big'.",
+    "The cutout of the Galaxy Black packshot frays the gold side hardware: the left swivel hook / D-ring at x ~395-430, y ~775-910 and the right hook at x ~690-720, y ~730-830. It only shows when zoomed in.",
+    "'Still digging for your keys?' is close to B037's story static 'Digging for your keys at the front door?' (also Galaxy Black). The words differ, so it is not a ledger repeat."
+   ]
+  },
+  "LC_261215_HoboBag_Christmas_B068_S05_magazine.png": {
+   "ok": true,
+   "problems": [],
+   "notes": [
+    "The handle passes in front of the masthead between LIBRA and CASES. This is the cover convention and LIBRA CASES reads fine.",
+    "magazine_cover was last used in B036 (Burgundy, 'THE BAG WITH A HIDDEN POCKET'), not in the last batch."
+   ]
+  },
+  "LC_261215_HoboBag_Christmas_B068_S06_armchairstil.png": {
+   "ok": true,
+   "problems": [],
+   "notes": []
+  },
+  "LC_261215_HoboBag_Christmas_B068_S07_posterbigpct.png": {
+   "ok": true,
+   "problems": [],
+   "notes": [
+    "The bag sits left of center (center x ~455) to make room for OFF, and the handle crosses the 0 of 50. Both read fine."
+   ]
+  },
+  "LC_261215_HoboBag_Christmas_B068_S08_giftreceipt.png": {
+   "ok": true,
+   "problems": [],
+   "notes": [
+    "The story line 'For Mom. Something just for her.' and 'Bag + matching wallet' are the smallest text on the static (~30 px caps, about 11 pt on a phone). They are readable but not set big.",
+    "The text is printed along the length of the strip, like a banner; a real till receipt prints across its width. It still reads as a receipt.",
+    "The wording is close to B067 S08 'For Mom, with a matching wallet.' from the last batch. The design is different (AI receipt photo vs 2D poster).",
+    "The 50% sticker ends ~15 px from the bottom edge and ~20 px from the right edge. It is not clipped."
+   ]
+  },
+  "ad_copy.csv": {
+   "ok": false,
+   "problems": [
+    "S01 row: primary_text_1 'Most gifts end up in a drawer. Not this one.' and primary_text_2 'Still looking for the perfect Christmas gift?' tell a gift story over the KEYS / never-at-the-bottom static. headline_1 'Christmas Gift Sorted: The Hobo Bag' is a British idiom.",
+    "S02 row: primary_text_1 'Most bags look the same from the front. Turn this one around.' and primary_text_2 'This bag has a pocket you can't see from the front.' sell the hidden back pocket over 'How to never dig for your keys. Divided compartments inside.' headline_1 is 'Christmas Gift Sorted'.",
+    "S03 row: primary_text_1 'One bag, three ways to wear it.' (3 ways to wear) runs over 'This bag won't swallow your keys.'",
+    "S05 row: primary_text_1 'Where do you keep your cards when you're out?' and primary_text_2 'If your bag is one big black hole, this is for you.' talk to the viewer about her own bag over 'The bag Mom won't buy herself' (the gift story). The headlines are about the hidden back pocket ('Meet the Hobo Bag: Hidden Back Pocket').",
+    "S06 row: primary_text_1 'Be honest: how long does it take you to find your keys?' runs over 'Mom would never buy this for herself.' This is the I01 story on an I02 static. The headlines are 'Smart Compartments + 3 Ways to Wear' and 'Meet the Hobo Bag: Smart Compartments'.",
+    "S08 row: primary_text_1 'You reach for your keys and they're right where you left them.' runs over the gift receipt for Mom.",
+    "Why it blocks: in the feed, primary text 1 sits directly above the picture, so 6 of the 8 ads tell two stories at once. That breaks the batch's own brief (each image project is ONE story in 4 designs) and the owner's cold-read rule (it must make sense to a stranger). Only S04 ('Stop digging for your keys at the bottom of your bag.') and S07 ('Need a gift for someone who carries everything?') match their picture.",
+    "Fix (orchestrator, text only): rewrite primary_text_1, primary_text_2, headline_1 and headline_2 for S01, S02, S03, S05, S06 and S08. I01 rows (S01-S04) tell keys never at the bottom / divided compartments. I02 rows (S05-S08) tell the gift for Mom who won't buy it herself, the bag + matching wallet. Use packet facts only, no 'Meet the', no 'Sorted', primary text 1 under 125 characters. Then run python3 pipeline/make_batch.py check --out /tmp/run/img-hobo-test until it passes."
+   ],
+   "notes": [
+    "Soft compliance warning: S01 primary_text_2 contains 'perfect' (hype_soft).",
+    "'Meet the Hobo Bag' also opens S07 headline_1 and S08 primary_text_2. It is a banned hook opener under RULEBOOK section 3; the check allows it in copy, but it is the engine's template line."
+   ]
+  }
+ },
+ "batch_notes": [
+  "Image projects: within I01 (S01-S04) and within I02 (S05-S08) the four designs are clearly different (bigword poster / top-down how-to print / book-stack still / street-poster question; magazine cover / armchair still / big-% poster / gift receipt), and each set tells one story. The two projects tell different stories (problem_fix keys vs a gift for Mom).",
+  "Each design follows its own pin's idea (refs/chosen.jpg). None copies a pin 1:1, and no pin's brand (Miu Miu, General Foods, Felis, canyon coffee) appears.",
+  "The keys-at-the-bottom story is the most-run Hobo static story (about 20 captions since B036, including B067 'No more digging at the bottom.'). The 'Mom won't buy it herself' insight ran in B059r2. Both use new words and new designs, as the strategist disclosed.",
+  "I01 carries no Christmas touch although the file names say Christmas. That is fine for an evergreen story; this is a note only.",
+  "Plan soft warning: keep_winners has no value or colors static in this 8-static test.",
+  "Housekeeping: /tmp/run/img-hobo-test/S07_before.png (the old S07 render) sits in the $OUT root. upload takes only statics/<name>.png, so it is not uploaded. refs/chosen.jpg still shows the pre-cold-read lines for S02, S07 and S08; the strategy sheet has the final words."
+ ]
+}

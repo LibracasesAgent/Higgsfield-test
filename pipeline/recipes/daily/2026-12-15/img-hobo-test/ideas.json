@@ -1,0 +1,191 @@
+{
+ "product": "Hobo Bag",
+ "theme": "christmas",
+ "date": "2026-12-15",
+ "request": "Image ads only: Hobo Bag test, 2 image projects x 4 variations. Ideas from Pinterest, each project unique, the 4 variations of a project are the same story in clearly different designs.",
+ "research": [
+  "Weekly brief 30 Nov - 6 Dec (8.2 days old, stale): the Hobo Bag money is Susan 198 (H5 $4,074 at 2.82, H1 2.80, H2 5.66), 147-H1 (2.62) and the unnamed ad '14' ($2,422 at 3.01); the set statics '5' and '2' (3.35 / 4.68) carry the account.",
+  "Winner transcripts raw198_H5, raw147_H1, raw139_H4: all three say the same everyday promise ('divided compartments, so you're never digging for your keys again'; 139: 'my old bag was one big black hole') and the same identity turn ('you shouldn't have to advertise for a brand to look put together'). I01 takes the first, I02 the second, told as the gift-giver's insight.",
+  "performance.json (Oct 6 - Nov 4): our best statics are simple, one idea + the offer (S09 pick your colour 2.93 / 76 purchases, S03 free wallet promo 3.10, B017 'Yes, the zip locks.' 2.46); question/moment openings beat offer openings (52% / 2.45 vs 43% / 1.39). Julian 2026-11-05: 'I like gifting angle for Christmas'.",
+  "docs/research/2026-12-converting-stories.md (Ad Library read 2026-12-07): the long-running image ads are the 3-Piece Set statics (458 / 386 / 306 days): one customer line or 'Carry Elegance, Save 60%', the offer big. A fresh Ad Library read from the Higgsfield sandbox was blocked in this session (permission), so this file is the Ad Library source.",
+  "125 earlier Hobo Bag static captions (novelty log): keys + side zip ran about 15 times ('Keys? One zip away.', 'No more digging for keys.', 'Nothing sinks to the bottom.'); B059r2 used the 'she'd never buy it herself' insight inside a claw-machine game. New words for both stories, no line repeated.",
+  "Design: docs/research/2026-12-design-principles/sheet.jpg (the 4 the owner liked: one cue, empty space, small wordmark, one serif line, small 50% label: that warm-beige look is used once here, S06); the static library sheets (typography_poster, editorial_photo, sale_offer, flatlay_callout, christmas_gift) and 216 fresh pins from 12 searches in $OUT/refs (sheet_0-8.jpg). Each of the 8 designs follows its own pin: $OUT/refs/chosen.jpg.",
+  "Last batch B067 used workbench_still, bigword_editorial, maker_shelf, ribbon_hang, gift_tag, door_hook, flatlay_notes, arch_niche and the poster looks bigword / letter / callout: none of those ad formats here; four formats of our own (howto_print, bookstack_still, armchair_still, gift_receipt) + magazine_cover (owner's star), and posters only as bigword (new word and colour), split and bigpct."
+ ],
+ "projects": [],
+ "statics": [
+  {
+   "id": "S01",
+   "image_project": "I01",
+   "image_title": "Keys never at the bottom",
+   "ref_pin": "/tmp/run/img-hobo-test/refs/img/109.jpg",
+   "layout": "poster",
+   "look": "bigword",
+   "story": "problem_fix",
+   "feature": "SMART COMPARTMENTS",
+   "palette": "butter",
+   "colour": "Brown",
+   "idea": "Big-type poster after pin 109 (PEACH SODA: one giant word behind the product, a calm serif line under it): KEYS set giant on a butter-yellow page, the real brown bag over it, and the line finishes the sentence: keys never end up at the bottom of this bag.",
+   "word": "KEYS",
+   "headline": "Never at the bottom of this bag.",
+   "sub": "Divided compartments. Nothing sinks to the bottom.",
+   "copy": {
+    "primary_text_1": "Keys at the bottom of your bag again? Not with this one.",
+    "primary_text_2": "The Hobo Bag is divided inside, so nothing sinks to the bottom.\nYour keys, phone and wallet each have their own spot.\nTwo straps: wear it on the shoulder, as a handbag or crossbody.\nIt's 50% off right now, with a free matching pouch wallet.",
+    "headline_1": "Never Dig for Your Keys Again",
+    "headline_2": "The Hobo Bag: 50% Off Now",
+    "description": "Free matching pouch wallet"
+   }
+  },
+  {
+   "id": "S02",
+   "image_project": "I01",
+   "image_title": "Keys never at the bottom",
+   "ref_pin": "/tmp/run/img-hobo-test/refs/img/123.jpg",
+   "layout": "ad",
+   "format": "howto_print",
+   "format_name": "How-to print ad",
+   "people": "none",
+   "art": "A real top-down photograph styled like a classic mid-century magazine print ad: a saturated cobalt-blue linen cloth fills the whole frame, a few real breakfast-table objects placed loosely around the closed bag, soft morning daylight from one side with gentle natural shadows and real cloth texture; a very large cream old-style serif headline with tight leading set across the upper third over the calm cloth, one smaller cream serif line under the bag, the offer in a solid deep-red rectangular label with cream type near the bottom edge; no packaging, no newspaper, no logos.",
+   "words": [
+    "How to never dig for your keys.",
+    "Divided compartments inside.",
+    "50% OFF"
+   ],
+   "headline": "How to never dig for your keys.",
+   "story": "problem_fix",
+   "feature": "SMART COMPARTMENTS",
+   "idea": "A how-to print ad after pin 123 ('How to civilize 7 a.m.': a flat lay on cobalt cloth, a huge serif headline): the morning rush, keys next to the closed burgundy bag, coffee and a watch on the breakfast table; the answer is the bag, divided inside so nothing sinks.",
+   "scene": {
+    "colour": "Burgundy",
+    "prompt": "Seen from directly above on a cobalt-blue linen cloth: the closed burgundy bag lies flat in the lower middle with its strap curving beside it, a white cup of coffee on a saucer at the top right, a ring of house keys lying just beside the bag, a slim gold wristwatch at the left edge; soft morning daylight from the left, natural shadows; the upper third of the cloth calm and clear for the headline."
+   }
+  },
+  {
+   "id": "S03",
+   "image_project": "I01",
+   "image_title": "Keys never at the bottom",
+   "ref_pin": "/tmp/run/img-hobo-test/refs/img/039.jpg",
+   "layout": "ad",
+   "format": "bookstack_still",
+   "format_name": "Book-stack still life",
+   "people": "none",
+   "art": "A quiet editorial still-life photograph shot straight on at table height: the bag standing on a neat stack of plain cloth-bound hardback books on a pale wood table against a warm painted wall, one or two everyday objects beside it, soft window light from one side with a gentle real shadow on the wall, true paper, cloth and leather textures; the words set in a large elegant serif in the calm wall space above the bag, the offer in a solid rounded label under the line; plain book spines with no titles or writing.",
+   "words": [
+    "This bag won't swallow your keys.",
+    "50% OFF"
+   ],
+   "headline": "This bag won't swallow your keys.",
+   "story": "problem_fix",
+   "feature": "SMART COMPARTMENTS",
+   "idea": "An editorial still life after pin 039 (a bag on a stack of books, keys beside it): the grey bag up on three plain hardbacks against a terracotta wall, the house keys resting on the top book in plain sight; the line says the opposite of the black-hole bag: this one won't swallow your keys.",
+   "scene": {
+    "colour": "Grey",
+    "prompt": "The grey bag stands upright on a stack of three plain hardback books (rust, cream and olive cloth covers, no titles) on a pale oak table against a warm terracotta-painted wall; a ring of house keys rests on the top book in front of the bag, a white ceramic coffee cup stands beside the stack; soft morning window light from the left, a gentle shadow on the wall; the upper third of the wall calm and clear for the words."
+   }
+  },
+  {
+   "id": "S04",
+   "image_project": "I01",
+   "image_title": "Keys never at the bottom",
+   "ref_pin": "/tmp/run/img-hobo-test/refs/img/017.jpg",
+   "layout": "poster",
+   "look": "poster",
+   "story": "problem_fix",
+   "feature": "SMART COMPARTMENTS",
+   "palette": "snow",
+   "colour": "Black",
+   "idea": "A printed street poster after pin 017 ('HAVE YOU SEEN THIS BAG?': a bold condensed question, the bag, one bold answer line): the everyday annoyance asked out loud in big black caps, the real black bag under it, the answer in one line, the 50% on a red sticker.",
+   "headline": "Still digging for your keys?",
+   "sub": "Not with this bag."
+  },
+  {
+   "id": "S05",
+   "image_project": "I02",
+   "image_title": "The bag Mom won't buy herself",
+   "ref_pin": "/tmp/run/img-hobo-test/refs/img/118.jpg",
+   "layout": "ad",
+   "format": "magazine_cover",
+   "words": [
+    "LIBRA CASES",
+    "THE GIFT ISSUE",
+    "The bag Mom won't buy herself",
+    "50% OFF + FREE WALLET"
+   ],
+   "headline": "The bag Mom won't buy herself",
+   "story": "gift",
+   "idea": "A magazine cover after pin 118 (a calm serif masthead, the product as the cover star, two cover lines): the blue bag as the star of THE GIFT ISSUE with a slim green velvet bow on its handle; the cover line is the whole story: the bag Mom won't buy herself, 50% off with the matching wallet.",
+   "scene": {
+    "colour": "Blue",
+    "prompt": "The blue bag stands large in the center as the cover star on a seamless warm cream studio backdrop, a slim dark-green velvet ribbon tied in a small bow around its handle, its matching pouch wallet leaning against its front corner, soft directional studio light from the left with a gentle shadow to the right; the top band calm for the tall masthead and the left third calm for the cover lines."
+   },
+   "copy": {
+    "primary_text_1": "Mom never buys herself a nice bag. So give her one.",
+    "primary_text_2": "The Hobo Bag comes with a matching pouch wallet, free.\nSoft, water-resistant leather that looks expensive.\nDivided inside, so her keys and phone each have a spot.\nIt's 50% off right now. 🎁",
+    "headline_1": "The Gift Mom Won't Buy Herself",
+    "headline_2": "50% Off + Free Matching Wallet",
+    "description": "Bag + matching pouch wallet"
+   }
+  },
+  {
+   "id": "S06",
+   "image_project": "I02",
+   "image_title": "The bag Mom won't buy herself",
+   "ref_pin": "/tmp/run/img-hobo-test/refs/img/179.jpg",
+   "layout": "ad",
+   "format": "armchair_still",
+   "format_name": "Armchair still life",
+   "people": "none",
+   "art": "A real interior photograph composed like a calm editorial still life: one upholstered armchair in a warm, lived-in living room, shot straight on at seat height, the bag sitting on its seat as the only subject, warm lamp light mixed with soft daylight, real fabric texture, wood grain and gentle shadows, a slight film-like warmth; a small LIBRA CASES wordmark in widely spaced caps at the top, the line set large in an elegant serif on the calm wall above the chair, the offer in a solid deep-red rounded label under the line; nobody in the room.",
+   "words": [
+    "LIBRA CASES",
+    "Mom would never buy this for herself.",
+    "50% OFF"
+   ],
+   "headline": "Mom would never buy this for herself.",
+   "story": "gift",
+   "idea": "An armchair still life after pin 179 (a bag alone on an armchair by a lamp): the red bag waiting on the seat of an old cream armchair in a warm, lamp-lit living room, a thin red bow on its handle: the bag is the gift; the line is what everyone says about their mom.",
+   "scene": {
+    "colour": "Red",
+    "prompt": "The red bag sits upright on the seat of an old cream linen armchair in a warm living room with walnut wood paneling, a brass floor lamp glowing beside the chair, a folded oatmeal knit throw over one arm, a thin red satin ribbon tied in a small bow on the bag's handle (the bag itself is the gift; no other present in the room); the paneled wall above the chair calm and clear for the words."
+   }
+  },
+  {
+   "id": "S07",
+   "image_project": "I02",
+   "image_title": "The bag Mom won't buy herself",
+   "ref_pin": "/tmp/run/img-hobo-test/refs/img/104.jpg",
+   "layout": "poster",
+   "look": "bigpct",
+   "story": "gift",
+   "palette": "pine",
+   "colour": "Brown",
+   "idea": "A color-block sale poster after pin 104 (the % in giant numerals filling the page, the subject over it): 50% in giant gold numerals on pine green, the real brown bag standing over them, one serif line under it: Mom never treats herself, so treat her.",
+   "headline": "Mom never treats herself. So treat her."
+  },
+  {
+   "id": "S08",
+   "image_project": "I02",
+   "image_title": "The bag Mom won't buy herself",
+   "ref_pin": "/tmp/run/img-hobo-test/refs/img/183.jpg",
+   "layout": "ad",
+   "format": "gift_receipt",
+   "format_name": "Gift receipt",
+   "people": "none",
+   "art": "A real photograph of a gift on a table: the closed bag stands on a light oak table, and a long strip of white thermal-paper gift receipt lies across the table in the foreground, slightly curled at its ends, printed like a real till receipt in crisp black type (a bold condensed sans for the top line, a clean monospace for the rest) with thin dotted rules between the lines, set large enough to read on a phone, real paper grain and a soft shadow under it; warm window daylight; the receipt carries only the first three lines (no barcode digits, no prices, no store name); the offer 50% OFF is NOT on the receipt: it is a round red sale sticker with bold white type stuck on the table beside the receipt.",
+   "words": [
+    "GIFT RECEIPT",
+    "For Mom. Something just for her.",
+    "Bag + matching wallet",
+    "50% OFF"
+   ],
+   "headline": "For Mom. Something just for her.",
+   "story": "gift",
+   "idea": "A gift receipt after pin 183 (a till receipt as the ad, big bold type): the black bag tied with a red satin bow on an oak table, the gift receipt in front of it says who it is for (Mom: something just for her), what is in the box (the bag + its matching wallet) and a red 50% OFF sticker sits beside it.",
+   "scene": {
+    "colour": "Black",
+    "prompt": "The black bag stands closed on a light oak table by a window, a red satin ribbon tied in a bow around its handle; in the foreground a long white paper gift receipt lies diagonally across the table, its ends gently curling, never covering the bag; a small sprig of fresh pine lies beside the receipt; soft warm daylight from the left, real shadows."
+   }
+  }
+ ]
+}

@@ -1,0 +1,113 @@
+{
+ "ok": true,
+ "created": "2026-12-15",
+ "product": "Hobo Bag",
+ "theme": "christmas",
+ "theme_name": "Christmas",
+ "offer": "50% off + free matching pouch wallet",
+ "seed": 1,
+ "cta": "Shop Now",
+ "rows": 8,
+ "csv": "/tmp/run/img-hobo-test/ad_copy.csv",
+ "statics": [
+  {
+   "id": "S01",
+   "ad_name": "LC_261215_HoboBag_Christmas_B068_S01_posterbigword",
+   "angle": "poster",
+   "primary_text_1": "Keys at the bottom of your bag again? Not with this one.",
+   "primary_text_2": "The Hobo Bag is divided inside, so nothing sinks to the bottom.\nYour keys, phone and wallet each have their own spot.\nTwo straps: wear it on the shoulder, as a handbag or crossbody.\nIt's 50% off right now, with a free matching pouch wallet.",
+   "headline_1": "Never Dig for Your Keys Again",
+   "headline_2": "The Hobo Bag: 50% Off Now",
+   "description": "Free matching pouch wallet",
+   "cta": "Shop Now",
+   "cta_type": "SHOP_NOW"
+  },
+  {
+   "id": "S02",
+   "ad_name": "LC_261215_HoboBag_Christmas_B068_S02_howtoprint",
+   "angle": "ad",
+   "primary_text_1": "Keys at the bottom of your bag again? Not with this one.",
+   "primary_text_2": "The Hobo Bag is divided inside, so nothing sinks to the bottom.\nYour keys, phone and wallet each have their own spot.\nTwo straps: wear it on the shoulder, as a handbag or crossbody.\nIt's 50% off right now, with a free matching pouch wallet.",
+   "headline_1": "Never Dig for Your Keys Again",
+   "headline_2": "The Hobo Bag: 50% Off Now",
+   "description": "Free matching pouch wallet",
+   "cta": "Shop Now",
+   "cta_type": "SHOP_NOW"
+  },
+  {
+   "id": "S03",
+   "ad_name": "LC_261215_HoboBag_Christmas_B068_S03_bookstacksti",
+   "angle": "ad",
+   "primary_text_1": "Keys at the bottom of your bag again? Not with this one.",
+   "primary_text_2": "The Hobo Bag is divided inside, so nothing sinks to the bottom.\nYour keys, phone and wallet each have their own spot.\nTwo straps: wear it on the shoulder, as a handbag or crossbody.\nIt's 50% off right now, with a free matching pouch wallet.",
+   "headline_1": "Never Dig for Your Keys Again",
+   "headline_2": "The Hobo Bag: 50% Off Now",
+   "description": "Free matching pouch wallet",
+   "cta": "Shop Now",
+   "cta_type": "SHOP_NOW"
+  },
+  {
+   "id": "S04",
+   "ad_name": "LC_261215_HoboBag_Christmas_B068_S04_posterposter",
+   "angle": "poster",
+   "primary_text_1": "Keys at the bottom of your bag again? Not with this one.",
+   "primary_text_2": "The Hobo Bag is divided inside, so nothing sinks to the bottom.\nYour keys, phone and wallet each have their own spot.\nTwo straps: wear it on the shoulder, as a handbag or crossbody.\nIt's 50% off right now, with a free matching pouch wallet.",
+   "headline_1": "Never Dig for Your Keys Again",
+   "headline_2": "The Hobo Bag: 50% Off Now",
+   "description": "Free matching pouch wallet",
+   "cta": "Shop Now",
+   "cta_type": "SHOP_NOW"
+  },
+  {
+   "id": "S05",
+   "ad_name": "LC_261215_HoboBag_Christmas_B068_S05_magazine",
+   "angle": "ad",
+   "primary_text_1": "Mom never buys herself a nice bag. So give her one.",
+   "primary_text_2": "The Hobo Bag comes with a matching pouch wallet, free.\nSoft, water-resistant leather that looks expensive.\nDivided inside, so her keys and phone each have a spot.\nIt's 50% off right now. 🎁",
+   "headline_1": "The Gift Mom Won't Buy Herself",
+   "headline_2": "50% Off + Free Matching Wallet",
+   "description": "Bag + matching pouch wallet",
+   "cta": "Shop Now",
+   "cta_type": "SHOP_NOW"
+  },
+  {
+   "id": "S06",
+   "ad_name": "LC_261215_HoboBag_Christmas_B068_S06_armchairstil",
+   "angle": "ad",
+   "primary_text_1": "Mom never buys herself a nice bag. So give her one.",
+   "primary_text_2": "The Hobo Bag comes with a matching pouch wallet, free.\nSoft, water-resistant leather that looks expensive.\nDivided inside, so her keys and phone each have a spot.\nIt's 50% off right now. 🎁",
+   "headline_1": "The Gift Mom Won't Buy Herself",
+   "headline_2": "50% Off + Free Matching Wallet",
+   "description": "Bag + matching pouch wallet",
+   "cta": "Shop Now",
+   "cta_type": "SHOP_NOW"
+  },
+  {
+   "id": "S07",
+   "ad_name": "LC_261215_HoboBag_Christmas_B068_S07_posterbigpct",
+   "angle": "poster",
+   "primary_text_1": "Mom never buys herself a nice bag. So give her one.",
+   "primary_text_2": "The Hobo Bag comes with a matching pouch wallet, free.\nSoft, water-resistant leather that looks expensive.\nDivided inside, so her keys and phone each have a spot.\nIt's 50% off right now. 🎁",
+   "headline_1": "The Gift Mom Won't Buy Herself",
+   "headline_2": "50% Off + Free Matching Wallet",
+   "description": "Bag + matching pouch wallet",
+   "cta": "Shop Now",
+   "cta_type": "SHOP_NOW"
+  },
+  {
+   "id": "S08",
+   "ad_name": "LC_261215_HoboBag_Christmas_B068_S08_giftreceipt",
+   "angle": "ad",
+   "primary_text_1": "Mom never buys herself a nice bag. So give her one.",
+   "primary_text_2": "The Hobo Bag comes with a matching pouch wallet, free.\nSoft, water-resistant leather that looks expensive.\nDivided inside, so her keys and phone each have a spot.\nIt's 50% off right now. 🎁",
+   "headline_1": "The Gift Mom Won't Buy Herself",
+   "headline_2": "50% Off + Free Matching Wallet",
+   "description": "Bag + matching pouch wallet",
+   "cta": "Shop Now",
+   "cta_type": "SHOP_NOW"
+  }
+ ],
+ "projects": [],
+ "notes": [],
+ "problems": []
+}

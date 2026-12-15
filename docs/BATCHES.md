@@ -55,12 +55,7 @@ Made by `pipeline/ledger.py` at every upload; one row per batch. A batch id is i
 | B057r2 | 2026-11-28 | Vintage Bag | Christmas | planned | 12 statics + 3 projects |  | Christmas batch for the winners brief's top product: every line shown in the footage, real stories with the offer and CTA only at the end, no presenter, the whole bag visible |  |
 | B058 | 2026-11-28 | Vintage Bag | Christmas | uploaded | 12 statics + 3 projects | 24 ads | B058 – 2026-11-28 – Vintage Bag Christmas – 12 statics + 3 projects | https://drive.google.com/drive/folders/1rqvwYv8Mfdee7_Oq6yBR1kEr32xNrD84 |
 | B059r2 | 2026-12-07 | Hobo Bag | Christmas | uploaded | 4 statics + 2 projects | 12 ads | B059r2 – 2026-12-07 – Hobo Bag Christmas – 4 statics | https://drive.google.com/drive/folders/15agg2WWAgULLM0pf-lWpjr6MMqCvFDbq |
-<<<<<<< HEAD
-<<<<<<< HEAD
-| B067 | 2026-12-08 | Hobo Bag | Christmas | uploaded | 12 statics + 7 projects | 39 ads | B067 – 2026-12-08 – Hobo Bag Christmas – 12 statics + 7 projects | https://drive.google.com/drive/folders/1kRywjVX7ezp7qQNklhGL32AWJgl4XH5H |
-=======
-| B065 | 2026-12-08 | Hobo 2.0 | Christmas | uploaded | 12 statics + 3 projects | 22 ads | B065 – 2026-12-08 – Hobo 2.0 Christmas – 12 statics + 3 projects | https://drive.google.com/drive/folders/1evjct_sjvKU4SZhxH_MSBPIkEA68CILH |
->>>>>>> origin/claude/weekly2-1208-hobo20
-=======
 | B064 | 2026-12-08 | Vintage Bag | Christmas | uploaded | 12 statics + 3 projects | 22 ads | B064 – 2026-12-08 – Vintage Bag Christmas – 12 statics + 3 projects | https://drive.google.com/drive/folders/1xpcPEnO2vixXCctBbcMTbZ5wsOKf0mzN |
->>>>>>> origin/claude/weekly2-1208-vintage
+| B065 | 2026-12-08 | Hobo 2.0 | Christmas | uploaded | 12 statics + 3 projects | 22 ads | B065 – 2026-12-08 – Hobo 2.0 Christmas – 12 statics + 3 projects | https://drive.google.com/drive/folders/1evjct_sjvKU4SZhxH_MSBPIkEA68CILH |
+| B067 | 2026-12-08 | Hobo Bag | Christmas | uploaded | 12 statics + 7 projects | 39 ads | B067 – 2026-12-08 – Hobo Bag Christmas – 12 statics + 7 projects | https://drive.google.com/drive/folders/1kRywjVX7ezp7qQNklhGL32AWJgl4XH5H |
+| B068 | 2026-12-15 | Hobo Bag | Christmas | uploaded | 8 statics + 0 projects | 8 ads | B068 – 2026-12-15 – Hobo Bag Christmas – 8 statics | https://drive.google.com/drive/folders/1eJLbt80N5NE2jjGscidxFb0_lBqfrj1T |
