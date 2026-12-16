@@ -2215,7 +2215,9 @@ def l_story(a, sd):
             scrim(c, 0, 240, 0.42, rise=False)       # (the brand mark and the sticker read on a bright photo too)
             d = ImageDraw.Draw(c)
             wordmark(d, M, WHITE, x=M)
-            offer_sticker(c, W - M - 118, M + 118, 108, a, angle=10)
+            sxy = a.get("sticker_xy")                  # (B072 QA 2026-12-15: a spec can move the sticker off a bag's strap)
+            offer_sticker(c, sxy[0] * W if sxy else W - M - 118, sxy[1] * H if sxy else M + 118, 108, a,
+                          angle=-10 if sxy and sxy[0] < 0.5 else 10)
             small = kicker or hook                     # (the small spaced line over the customer's words)
             if small:
                 put(d, [spaced(small)], fk, (232, 205, 150), k_top, W - 2 * M, x=M)
@@ -2278,8 +2280,9 @@ def l_story(a, sd):
     right_calm = calm((W // 2, 0, W, ph_h // 2)) <= calm((0, 0, W // 2, ph_h // 2))
     if look == "list":                         # (the sticker in the photo's calmer top corner, the mark in the other)
         wordmark(d, M, WHITE, x=M if right_calm else None)
-        offer_sticker(c, W - M - 116 if right_calm else M + 116, M + 116, 106, a, angle=10 if right_calm else -10,
-                      side="right" if right_calm else "left")
+        sxy = a.get("sticker_xy")              # (a spec can move the sticker off a bag's strap)
+        offer_sticker(c, sxy[0] * W if sxy else (W - M - 116 if right_calm else M + 116), sxy[1] * H if sxy else M + 116, 106, a,
+                      angle=10 if right_calm else -10, side="right" if right_calm else "left")
     else:
         wordmark(d, M, WHITE)
     if kicker and look != "list":

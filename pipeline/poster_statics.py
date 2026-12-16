@@ -428,7 +428,7 @@ def split(a, bag, W, H):
     name = (a.get("word") or "HOBO BAG").upper()
     d = ImageDraw.Draw(c)
     brand(d, W, 52, ink, x=60, align="left")
-    fh, ls = block(d, a.get("headline", "").upper(), ANTON, 96, sx - 110, 3)
+    fh, ls = block(d, a.get("headline", "").upper(), ANTON, int(a.get("hsize", 96)), sx - 110, 3)   # (hsize: room for the bag)
     y = draw_lines(d, ls, fh, ink, 60, 110, lh=1.0)
     fs, l2 = block(d, a.get("sub", ""), DIDONE_I, 40, sx - 120, 2)
     y = draw_lines(d, l2, fs, tone(ink, 0.3), 62, y + 10)
@@ -627,7 +627,7 @@ def poster(a, bag, W, H):
             bs.note("text", d.textbbox(xy, sub, font=f2), label=sub)
     if offer(a):
         cx, cy = clear_spot(bag, box, 128, W, top=y + 4, bottom=H - 105 - (f2.size * 1.2 if f2 else 0))
-        sticker(c, cx, cy, 128, offer(a), acc, (255, 255, 255), angle=12)
+        sticker(c, cx, cy, 128, offer(a), acc, (255, 255, 255) if sum(acc) < 450 else bg, angle=12)   # (B070: white on a cream accent was unreadable)
     brand(d, W, H - 64, ink)
     return c
 
