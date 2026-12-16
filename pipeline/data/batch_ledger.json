@@ -6846,7 +6846,134 @@
    "projects": 3,
    "hooks": 4,
    "seed": 1,
-   "status": "planned"
+   "status": "uploaded",
+   "folder": "B076 – 2026-12-16 – Hobo 2.0 Christmas – 3 projects",
+   "link": "https://drive.google.com/drive/folders/1l2SqMTNfAXVwxzbEX-TTWGh16v21F_KI",
+   "ads": [
+    {
+     "name": "LC_261216_Hobo20_Christmas_B076_P01_H1_notinabox",
+     "kind": "video",
+     "fp": "v|i'm closing my workshop, and my last bags shouldn't sit in boxes.|",
+     "label": "I'm closing my workshop, and my last bags shouldn't sit in boxes.",
+     "flags": [
+      "scorecard: speech 84% (target >= 85%); pause 0.81s (target <= 0.8 s); 1 repeated shots (target <= 0)",
+      "footage unverified: 3 shot(s) under a feature line come from unlabelled sources: look at qa/P01H1.jpg"
+     ]
+    },
+    {
+     "name": "LC_261216_Hobo20_Christmas_B076_P01_H2_notinabox",
+     "kind": "video",
+     "fp": "v|what happens to my last bags when my workshop closes?|",
+     "label": "What happens to my last bags when my workshop closes?",
+     "flags": [
+      "scorecard: pause 0.81s (target <= 0.8 s); 1 repeated shots (target <= 0)",
+      "footage unverified: 3 shot(s) under a feature line come from unlabelled sources: look at qa/P01H2.jpg"
+     ]
+    },
+    {
+     "name": "LC_261216_Hobo20_Christmas_B076_P01_H3_notinabox",
+     "kind": "video",
+     "fp": "v|before you buy a christmas gift, hear why my workshop is closing.|",
+     "label": "Before you buy a Christmas gift, hear why my workshop is closing.",
+     "flags": [
+      "scorecard: speech 85% (target >= 85%); pause 0.81s (target <= 0.8 s); 1 repeated shots (target <= 0)",
+      "footage unverified: 3 shot(s) under a feature line come from unlabelled sources: look at qa/P01H3.jpg"
+     ]
+    },
+    {
+     "name": "LC_261216_Hobo20_Christmas_B076_P01_H4_notinabox",
+     "kind": "video",
+     "fp": "v|watch two gold zips clip together on one of my last bags.|",
+     "label": "Watch two gold zips clip together on one of my last bags.",
+     "flags": [
+      "scorecard: pause 0.81s (target <= 0.8 s); 1 repeated shots (target <= 0)",
+      "footage unverified: 2 shot(s) under a feature line come from unlabelled sources: look at qa/P01H4.jpg"
+     ]
+    },
+    {
+     "name": "LC_261216_Hobo20_Christmas_B076_P02_H1_todinner",
+     "kind": "video",
+     "fp": "v|unlike most security bags, this one looks good at dinner.|",
+     "label": "Unlike most security bags, this one looks good at dinner.",
+     "flags": [
+      "scorecard: speech 80% (target >= 85%); pause 0.89s (target <= 0.8 s); shot 5.2s (target <= 4 s); 1 repeated shots (target <= 0)",
+      "footage unverified: 1 shot(s) under a feature line come from unlabelled sources: look at qa/P02H1.jpg"
+     ]
+    },
+    {
+     "name": "LC_261216_Hobo20_Christmas_B076_P02_H2_todinner",
+     "kind": "video",
+     "fp": "v|would you guess this soft handbag has a strap for your chair?|",
+     "label": "Would you guess this soft handbag has a strap for your chair?",
+     "flags": [
+      "scorecard: speech 80% (target >= 85%); pause 0.89s (target <= 0.8 s); shot 5.2s (target <= 4 s); 1 repeated shots (target <= 0)",
+      "footage unverified: 1 shot(s) under a feature line come from unlabelled sources: look at qa/P02H2.jpg",
+      "body differs from H1 (body match 60.2; under 10 = the same body): look at qa/P02.jpg"
+     ]
+    },
+    {
+     "name": "LC_261216_Hobo20_Christmas_B076_P02_H3_todinner",
+     "kind": "video",
+     "fp": "v|before you write off security bags, look at this one.|",
+     "label": "Before you write off security bags, look at this one.",
+     "flags": [
+      "scorecard: speech 80% (target >= 85%); pause 0.89s (target <= 0.8 s); shot 5.2s (target <= 4 s); 1 repeated shots (target <= 0)",
+      "footage unverified: 1 shot(s) under a feature line come from unlabelled sources: look at qa/P02H3.jpg",
+      "body differs from H1 (body match 60.2; under 10 = the same body): look at qa/P02.jpg"
+     ]
+    },
+    {
+     "name": "LC_261216_Hobo20_Christmas_B076_P02_H4_todinner",
+     "kind": "video",
+     "fp": "v|watch your cards slip into a lining that blocks card scanners.|",
+     "label": "Watch your cards slip into a lining that blocks card scanners.",
+     "flags": [
+      "scorecard: speech 81% (target >= 85%); pause 0.89s (target <= 0.8 s); shot 5.2s (target <= 4 s); 1 repeated shots (target <= 0)",
+      "footage unverified: 1 shot(s) under a feature line come from unlabelled sources: look at qa/P02H4.jpg",
+      "body differs from H1 (body match 60.2; under 10 = the same body): look at qa/P02.jpg"
+     ]
+    },
+    {
+     "name": "LC_261216_Hobo20_Christmas_B076_P03_H1_triphome",
+     "kind": "video",
+     "fp": "v|flying home for the holidays? watch how to pack this bag.|",
+     "label": "Flying home for the holidays? Watch how to pack this bag.",
+     "flags": [
+      "scorecard: speech 85% (target >= 85%); pause 0.87s (target <= 0.8 s)",
+      "footage unverified: 1 shot(s) under a feature line come from unlabelled sources: look at qa/P03H1.jpg"
+     ]
+    },
+    {
+     "name": "LC_261216_Hobo20_Christmas_B076_P03_H2_triphome",
+     "kind": "video",
+     "fp": "v|before you fly home, check the back of this bag.|",
+     "label": "Before you fly home, check the back of this bag.",
+     "flags": [
+      "scorecard: pause 0.87s (target <= 0.8 s)",
+      "footage unverified: 1 shot(s) under a feature line come from unlabelled sources: look at qa/P03H2.jpg"
+     ]
+    },
+    {
+     "name": "LC_261216_Hobo20_Christmas_B076_P03_H3_triphome",
+     "kind": "video",
+     "fp": "v|still digging for your id at the bottom of your bag?|",
+     "label": "Still digging for your ID at the bottom of your bag?",
+     "flags": [
+      "scorecard: pause 0.87s (target <= 0.8 s)",
+      "footage unverified: 1 shot(s) under a feature line come from unlabelled sources: look at qa/P03H3.jpg"
+     ]
+    },
+    {
+     "name": "LC_261216_Hobo20_Christmas_B076_P03_H4_triphome",
+     "kind": "video",
+     "fp": "v|watch where your id, cards and keys go in this bag.|",
+     "label": "Watch where your ID, cards and keys go in this bag.",
+     "flags": [
+      "scorecard: pause 0.87s (target <= 0.8 s)",
+      "footage unverified: 1 shot(s) under a feature line come from unlabelled sources: look at qa/P03H4.jpg"
+     ]
+    }
+   ]
   },
   {
    "id": "B077",

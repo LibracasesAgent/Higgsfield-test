@@ -1,0 +1,567 @@
+{
+ "batch": "B076",
+ "made_by": "edit-director 2026-12-16",
+ "common": {
+  "format": "9:16, 1080p, 5 s, sound OFF (the voice and music carry the sound; the proof shots' own sound comes from the real clips)",
+  "pipeline": "docs/STORY_SYSTEM.md section 3: pull Pinterest refs for the scene (python3 pipeline/pinterest_refs.py --out $OUT/refs/<BRnn> --q '<pinterest>' --no-base --max 24), pick the most real phone photo; start frame on GPT Image 2.6 high 2k 9:16 with TWO refs (the Pinterest photo + the packshot of the colour named); motion on the bake-off model (docs/research/2026-12-broll-bakeoff/README.md, owner's pick), prompt = 'moves' + 'the bag stays exactly the same'",
+  "people": "people only from behind or far away; no face, no profile, no chin; no hands in close-up (medium distance at most); no extra bag of ours in frame except BR05 (three colours by design); BR11 shows a generic tourist sling, never a Libra bag",
+  "bag": "the real Hobo 2.0 from the packshot: same shape, colour, two gold top zip pulls, gold side zips with tassel, studded strap hardware; closed (except BR08 shows it sitting in an open gift box, still closed itself); the whole bag in frame, never cut off; the pouch wallet in the packshot is NOT in the scene",
+  "file": "save as $OUT/<file> (the specs already point at broll/BRnn.mp4); a clip that fails the look test: make it again; if it still fails, put the request's fallback into the spec (_before_hooks/<V0n>.json for body shots, the P0nH# spec for hook shots), drop its shows_line and re-run projects.py expand only for body changes",
+  "continuity": "BR01, BR02, BR04, BR05, BR06, BR09 are ONE workshop: use the same Pinterest reference and the same light for all six (and the same Susan: grey hair in a low bun, canvas apron, always from behind)",
+  "look_test": "look at every frame: the bag identical to the packshot, nothing morphing, no extra bag, no face, the street / room a real place; credits are not the limit"
+ },
+ "requests": [
+  {
+   "id": "BR01",
+   "project": "P01",
+   "where": "H1 hook (both phrases)",
+   "colour": "dark_sienna",
+   "priority": "H1 only",
+   "phrases": [
+    {
+     "start_in_clip": 0.0,
+     "shows_line": "I'm closing my workshop,",
+     "framing": "wide"
+    },
+    {
+     "start_in_clip": 2.0,
+     "shows_line": "and my last bags shouldn't sit in boxes.",
+     "framing": "closer (zoom 1.28)"
+    }
+   ],
+   "scene": "Susan's small leather workshop in late-afternoon window light: an older woman with grey hair in a low bun and a canvas apron, seen from behind / over the shoulder at medium-wide distance, lowers the real bag into an open kraft-paper box lined with tissue on her wooden workbench; a few taped kraft boxes stacked beside it, a spool of waxed thread and leather offcuts on the bench.",
+   "pinterest": "leather workshop workbench kraft box window light",
+   "moves": "her arms lower the bag slowly into the box, dust in the window light; the camera stays still or drifts in slightly",
+   "first_frame_rule": "the bag is already moving down into the box in frame 1 (the hook's first frame must be the bag doing something)",
+   "fallback": "1V3yUdzGCQMe_CZ07LK_a5JWh90m83wYG @1.0 (hands lay the tan bag on a white sheet): does not show a workshop",
+   "file": "broll/BR01.mp4",
+   "packshot": "/tmp/run/wk3-hobo20/site/hobo_2_0_colour_dark_sienna.jpg",
+   "seconds_on_screen": {
+    "P01H1": 4.5
+   }
+  },
+  {
+   "id": "BR02",
+   "project": "P01",
+   "where": "H2 hook (both phrases) and H3 hook phrase 2",
+   "colour": "dark_sienna",
+   "priority": "H2, H3",
+   "phrases": [
+    {
+     "start_in_clip": 0.0,
+     "shows_line": "What happens to my last bags",
+     "framing": "H2 wide"
+    },
+    {
+     "start_in_clip": 2.6,
+     "shows_line": "when my workshop closes? / hear why my workshop is closing.",
+     "framing": "H2 closer, H3 wide"
+    }
+   ],
+   "scene": "The same workshop at dusk: Susan seen from behind switches off the lamp over the workbench and walks toward the door with the bag on her shoulder; taped boxes on the shelves, the room going dim.",
+   "pinterest": "small workshop at dusk desk lamp empty bench",
+   "moves": "she reaches up, the lamp goes off, she turns and walks away from camera with the bag; light fades",
+   "first_frame_rule": "she is already walking / reaching with the bag on her shoulder in frame 1",
+   "fallback": "1Q_pR00npYxDsHKQqmbexLGkqxKBg88z6 @104.0 (hands hold the tan bag at its strap clip): no workshop",
+   "file": "broll/BR02.mp4",
+   "packshot": "/tmp/run/wk3-hobo20/site/hobo_2_0_colour_dark_sienna.jpg",
+   "seconds_on_screen": {
+    "P01H2": 4.0,
+    "P01H3": 2.17
+   }
+  },
+  {
+   "id": "BR03",
+   "project": "P01",
+   "where": "H3 hook phrase 1",
+   "colour": "dark_sienna",
+   "priority": "H3 only",
+   "phrases": [
+    {
+     "start_in_clip": 0.0,
+     "shows_line": "Before you buy a Christmas gift,",
+     "framing": "wide"
+    }
+   ],
+   "scene": "A Christmas shopping street at dusk, lit shop windows and a few strings of warm lights, people far away and soft; a woman in a wool coat seen from behind walks past the windows with the bag on her shoulder.",
+   "pinterest": "christmas shopping street dusk woman from behind shop windows",
+   "moves": "she walks away from camera, the bag swaying at her side, bokeh lights shimmer",
+   "first_frame_rule": "she is mid-stride in frame 1",
+   "fallback": "1ElqCurQCuIxO4-P6DKuoys-dKmH-CShe @6.0 (tan bag held up in a garden): no gift, no street",
+   "file": "broll/BR03.mp4",
+   "packshot": "/tmp/run/wk3-hobo20/site/hobo_2_0_colour_dark_sienna.jpg",
+   "seconds_on_screen": {
+    "P01H3": 1.93
+   }
+  },
+  {
+   "id": "BR04",
+   "project": "P01",
+   "where": "body c1 phrase 1 (all 4 versions)",
+   "colour": "dark_sienna",
+   "priority": "body: critical",
+   "phrases": [
+    {
+     "start_in_clip": 0.0,
+     "shows_line": "I'm Susan, and I've made bags most of my life.",
+     "framing": "wide"
+    }
+   ],
+   "scene": "Susan seen from behind / over the shoulder at her wooden workbench, working on the bag that sits in front of her (threading the strap, a needle and waxed thread, an awl, leather offcuts), warm window light, a lived-in workshop with tools on a pegboard.",
+   "pinterest": "leather craftswoman workbench from behind window light",
+   "moves": "her arms work slowly on the strap, the camera drifts a little; no close-up of hands",
+   "fallback": "1GxB8sUITUM8oVrNzP6l-yCLHyvM55Jxj @45.5 (a hand smooths the stitched front seam of a tan bag): the craft, not the maker",
+   "file": "broll/BR04.mp4",
+   "packshot": "/tmp/run/wk3-hobo20/site/hobo_2_0_colour_dark_sienna.jpg",
+   "seconds_on_screen": {
+    "P01H1": 3.0,
+    "P01H2": 3.0,
+    "P01H3": 3.0,
+    "P01H4": 3.0
+   }
+  },
+  {
+   "id": "BR05",
+   "project": "P01",
+   "where": "body c1 phrases 2-3 (all versions)",
+   "colour": "galaxy_black + dark_sienna + beige (three bags, one per colour, use all three packshots)",
+   "priority": "body: critical",
+   "phrases": [
+    {
+     "start_in_clip": 0.0,
+     "shows_line": "Now my workshop is done for good,",
+     "framing": "wide"
+    },
+    {
+     "start_in_clip": 2.5,
+     "shows_line": "and these are the last bags I'll ever make.",
+     "framing": "closer (zoom 1.28)"
+    }
+   ],
+   "scene": "The workshop being closed: the workbench cleared, tools packed into a crate, taped kraft boxes stacked against the wall, and three of the bags (black, dark sienna, beige) standing side by side on the bench; nobody in frame.",
+   "pinterest": "empty workshop workbench moving boxes window light",
+   "moves": "slow push-in toward the three bags, dust drifting in the light; the bags do not move or change",
+   "fallback": "1Q_pR00npYxDsHKQqmbexLGkqxKBg88z6 @120.0 (hands hold the tan bag): one bag, no workshop. If three bags come out wrong, one dark sienna bag on the cleared bench is acceptable",
+   "file": "broll/BR05.mp4",
+   "packshot": [
+    "/tmp/run/wk3-hobo20/site/hobo_2_0_colour_galaxy_black.jpg",
+    "/tmp/run/wk3-hobo20/site/hobo_2_0_colour_dark_sienna.jpg",
+    "/tmp/run/wk3-hobo20/site/hobo_2_0_colour_beige.jpg"
+   ],
+   "seconds_on_screen": {
+    "P01H1": 4.5,
+    "P01H2": 4.5,
+    "P01H3": 4.5,
+    "P01H4": 4.5
+   }
+  },
+  {
+   "id": "BR06",
+   "project": "P01",
+   "where": "body c2 phrases 1-2 (all versions)",
+   "colour": "dark_sienna (standing bag) + bags folded in tissue in the boxes",
+   "priority": "body: critical",
+   "phrases": [
+    {
+     "start_in_clip": 0.0,
+     "shows_line": "Right now they're sitting in boxes, and that bothers me.",
+     "framing": "wide"
+    },
+    {
+     "start_in_clip": 3.3,
+     "shows_line": "A bag isn't made for a shelf.",
+     "framing": "closer (zoom 1.28) on the bag standing on the shelf"
+    }
+   ],
+   "scene": "A wooden workshop shelf: several open kraft boxes with the bags folded in white tissue, and one bag standing on its own on the shelf beside them; dim, a little dust, window light from the side.",
+   "pinterest": "kraft boxes tissue paper wooden shelf workshop",
+   "moves": "slow sideways camera move along the shelf ending on the standing bag",
+   "fallback": "1Lobu7k12nY6T6yr5DJZPvFutrZQ87q3k @100.3 (the bag lying closed and alone on a bed): sitting unused, no boxes",
+   "file": "broll/BR06.mp4",
+   "packshot": "/tmp/run/wk3-hobo20/site/hobo_2_0_colour_dark_sienna.jpg",
+   "seconds_on_screen": {
+    "P01H1": 4.73,
+    "P01H2": 4.73,
+    "P01H3": 4.73,
+    "P01H4": 4.73
+   }
+  },
+  {
+   "id": "BR07",
+   "project": "P01",
+   "where": "body c3 phrases 1 and 4 (all versions)",
+   "colour": "dark_sienna (the cut-in zip shots are tan)",
+   "priority": "body: critical",
+   "phrases": [
+    {
+     "start_in_clip": 0.0,
+     "shows_line": "So picture this one on a busy street.",
+     "framing": "wide"
+    },
+    {
+     "start_in_clip": 1.85,
+     "shows_line": "so a quick hand in a crowd can't just unzip it.",
+     "framing": "closer (zoom 1.28) on the bag in the crowd"
+    }
+   ],
+   "scene": "A busy city sidewalk on a winter afternoon, people passing close in coats; a woman seen from behind walks into the crowd with the bag on her shoulder, the two gold zip pulls clipped together at the top of the bag.",
+   "pinterest": "busy city sidewalk winter crowd woman walking from behind handbag",
+   "moves": "she walks away into the crowd, passers-by brush past at the edges (backs and shoulders only, nobody faces the camera)",
+   "fallback": "1uXgrPZLbk7r6YAhgTcw7-6twlZDfSRsO @0.2 (tan bag on the shoulder from behind) for phrase 1, 1jj9bUZ0Abd154CbKbjT6OU8I_pBoYg7S @4.0 (the joined pulls) for phrase 4: no street, no crowd",
+   "file": "broll/BR07.mp4",
+   "packshot": "/tmp/run/wk3-hobo20/site/hobo_2_0_colour_dark_sienna.jpg",
+   "seconds_on_screen": {
+    "P01H1": 5.1,
+    "P01H2": 5.1,
+    "P01H3": 5.1,
+    "P01H4": 5.1
+   }
+  },
+  {
+   "id": "BR08",
+   "project": "P01",
+   "where": "body c6 phrases 2 and 4 (all versions)",
+   "colour": "dark_sienna",
+   "priority": "body: critical",
+   "phrases": [
+    {
+     "start_in_clip": 2.6,
+     "shows_line": "or a gift someone will carry every day,",
+     "framing": "closer (zoom 1.28) on the open gift box"
+    },
+    {
+     "start_in_clip": 0.0,
+     "shows_line": "I'd much rather see it wrapped under a tree",
+     "framing": "wide"
+    }
+   ],
+   "scene": "A living room at night: a real Christmas tree with warm white lights, a few wrapped presents under it, and an open gift box with white tissue and a red satin ribbon holding the bag, the bag's top and handles showing; no people. One Christmas touch, warm and calm.",
+   "pinterest": "christmas tree gift box tissue paper ribbon night",
+   "moves": "slow push-in toward the open box, the tree lights twinkle softly",
+   "fallback": "1_asIntjy-vOHagR2ipCx9e-NuhCBSTDl @1.0 (pouch wallet over the open tan bag): no gift, no tree",
+   "file": "broll/BR08.mp4",
+   "packshot": "/tmp/run/wk3-hobo20/site/hobo_2_0_colour_dark_sienna.jpg",
+   "seconds_on_screen": {
+    "P01H1": 4.03,
+    "P01H2": 4.03,
+    "P01H3": 4.03,
+    "P01H4": 4.03
+   }
+  },
+  {
+   "id": "BR09",
+   "project": "P01",
+   "where": "body c6 phrase 5 (all versions)",
+   "colour": "dark_sienna",
+   "priority": "body",
+   "phrases": [
+    {
+     "start_in_clip": 0.0,
+     "shows_line": "than sitting in my workshop.",
+     "framing": "wide"
+    }
+   ],
+   "scene": "The bag standing alone on the cleared wooden workbench in the dim workshop (same workshop as BR04/BR05), late window light across the bench, dust in the air; nobody in frame.",
+   "pinterest": "old wooden workbench window light empty workshop",
+   "moves": "dust drifts through the light, a very slow push-in; nothing else moves",
+   "fallback": "1Lobu7k12nY6T6yr5DJZPvFutrZQ87q3k @100.3 (the bag alone on a bed)",
+   "file": "broll/BR09.mp4",
+   "packshot": "/tmp/run/wk3-hobo20/site/hobo_2_0_colour_dark_sienna.jpg",
+   "seconds_on_screen": {
+    "P01H1": 1.6,
+    "P01H2": 1.6,
+    "P01H3": 1.6,
+    "P01H4": 1.6
+   }
+  },
+  {
+   "id": "BR10",
+   "project": "P02",
+   "where": "H1 hook phrase 2",
+   "colour": "galaxy_black",
+   "priority": "H1 only",
+   "phrases": [
+    {
+     "start_in_clip": 0.0,
+     "shows_line": "this one looks good at dinner.",
+     "framing": "wide"
+    }
+   ],
+   "scene": "A warm candlelit restaurant at night; a woman in a dark wool coat seen from behind walks between the tables toward her seat with the black bag on her shoulder; other diners far away and soft, no faces.",
+   "pinterest": "candlelit restaurant interior night woman from behind",
+   "moves": "she walks away from camera between the tables, candle flames flicker",
+   "fallback": "1I9WcHLd5KaIANP9QzC69YCO4pKa7vhmH @5.0 (the black bag hanging on a dining-chair back)",
+   "file": "broll/BR10.mp4",
+   "packshot": "/tmp/run/wk3-hobo20/site/hobo_2_0_colour_galaxy_black.jpg",
+   "seconds_on_screen": {
+    "P02H1": 1.53
+   }
+  },
+  {
+   "id": "BR11",
+   "project": "P02",
+   "where": "body c1 phrases 1-2 (all versions)",
+   "colour": "none (no Libra bag in this shot)",
+   "priority": "body: critical",
+   "phrases": [
+    {
+     "start_in_clip": 0.0,
+     "shows_line": "When you hear security bag,",
+     "framing": "wide"
+    },
+    {
+     "start_in_clip": 1.85,
+     "shows_line": "you probably picture a bulky tourist crossbody.",
+     "framing": "closer (zoom 1.28) on the sling"
+    }
+   ],
+   "scene": "A busy sightseeing square in daylight; a tourist seen from behind (cap, rain jacket) wears a bulky grey nylon crossbody sling with a water-bottle pocket, a folded map in hand; other tourists far away. Plain generic gear, no logo, no brand, and NOT the Hobo 2.0 (the line is the stereotype the bag answers).",
+   "pinterest": "tourist from behind crossbody sling bag city square",
+   "moves": "the tourist turns slightly, looking around, people pass in the distance",
+   "fallback": "none in the library (no tourist footage): the phrase would show the wrong picture",
+   "file": "broll/BR11.mp4",
+   "packshot": null,
+   "seconds_on_screen": {
+    "P02H1": 4.93,
+    "P02H2": 4.93,
+    "P02H3": 4.93,
+    "P02H4": 4.93
+   }
+  },
+  {
+   "id": "BR12",
+   "project": "P02",
+   "where": "body c1 phrase 3 (all versions)",
+   "colour": "none (no bag)",
+   "priority": "body",
+   "phrases": [
+    {
+     "start_in_clip": 0.0,
+     "shows_line": "Not something you'd wear to a nice dinner.",
+     "framing": "wide"
+    }
+   ],
+   "scene": "A nice restaurant table set for dinner at night: white tablecloth, two wine glasses, small candles, a little bread basket, warm low light, a blurred dining room behind; nobody's face in frame.",
+   "pinterest": "candlelit restaurant table for two night",
+   "moves": "candle flames flicker, a slow push-in over the table",
+   "fallback": "1I9WcHLd5KaIANP9QzC69YCO4pKa7vhmH @5.0 (dining chair): a chair, not a restaurant",
+   "file": "broll/BR12.mp4",
+   "packshot": null,
+   "seconds_on_screen": {
+    "P02H1": 2.17,
+    "P02H2": 2.17,
+    "P02H3": 2.17,
+    "P02H4": 2.17
+   }
+  },
+  {
+   "id": "BR13",
+   "project": "P02",
+   "where": "body c4 phrase 4 (all versions)",
+   "colour": "galaxy_black",
+   "priority": "body",
+   "phrases": [
+    {
+     "start_in_clip": 0.0,
+     "shows_line": "not on the floor behind your seat where you can't see it.",
+     "framing": "wide, low angle"
+    }
+   ],
+   "scene": "Low angle under a restaurant table at night: the black bag left on the floor behind a wooden dining chair, half in shadow, chair legs and a diner's shoes far in soft focus, nobody looking at it.",
+   "pinterest": "handbag on restaurant floor under chair",
+   "moves": "very slow push-in toward the bag on the floor; candle light flickers on the floorboards",
+   "fallback": "1BJo9-k08c-2e3Ad1KYteSNOxAKguuktL @42.5 (the closed black bag on a wooden floor)",
+   "file": "broll/BR13.mp4",
+   "packshot": "/tmp/run/wk3-hobo20/site/hobo_2_0_colour_galaxy_black.jpg",
+   "seconds_on_screen": {
+    "P02H1": 3.33,
+    "P02H2": 3.33,
+    "P02H3": 3.33,
+    "P02H4": 3.33
+   }
+  },
+  {
+   "id": "BR14",
+   "project": "P02",
+   "where": "body c6 phrase 4 (all versions)",
+   "colour": "galaxy_black",
+   "priority": "body",
+   "phrases": [
+    {
+     "start_in_clip": 0.0,
+     "shows_line": "not at a holiday dinner, not anywhere.",
+     "framing": "wide"
+    }
+   ],
+   "scene": "A holiday dinner table at home by candlelight (a little greenery and one small ornament, plates, glasses), the black bag hanging by its strap on the back of a dining chair in the foreground; people at the table only as blurred shoulders, no faces.",
+   "pinterest": "holiday dinner table candles dining chair",
+   "moves": "candle flames flicker, a slow drift past the chair back",
+   "fallback": "1I9WcHLd5KaIANP9QzC69YCO4pKa7vhmH @5.0 (bag on a dining-chair back), not in H2 (H2 shows that clip)",
+   "file": "broll/BR14.mp4",
+   "packshot": "/tmp/run/wk3-hobo20/site/hobo_2_0_colour_galaxy_black.jpg",
+   "seconds_on_screen": {
+    "P02H1": 1.5,
+    "P02H2": 1.5,
+    "P02H3": 1.5,
+    "P02H4": 1.5
+   }
+  },
+  {
+   "id": "BR15",
+   "project": "P03",
+   "where": "H1 hook phrase 1",
+   "colour": "galaxy_black",
+   "priority": "H1 only",
+   "phrases": [
+    {
+     "start_in_clip": 0.0,
+     "shows_line": "Flying home for the holidays?",
+     "framing": "wide"
+    }
+   ],
+   "scene": "An airport departures hall with a few holiday decorations (a tree, garlands), a woman seen from behind wheels a carry-on suitcase with the black bag worn crossbody; travellers far away.",
+   "pinterest": "airport departures hall christmas tree woman from behind suitcase",
+   "moves": "she walks away from camera wheeling the suitcase",
+   "first_frame_rule": "she is mid-stride in frame 1",
+   "fallback": "1YFHcsmw3dCYj0O47ym18387r7SKsc0ss @1.0 (bag resting on a suitcase handle, tan)",
+   "file": "broll/BR15.mp4",
+   "packshot": "/tmp/run/wk3-hobo20/site/hobo_2_0_colour_galaxy_black.jpg",
+   "seconds_on_screen": {
+    "P03H1": 2.03
+   }
+  },
+  {
+   "id": "BR16",
+   "project": "P03",
+   "where": "H2 hook phrase 1",
+   "colour": "galaxy_black",
+   "priority": "H2 only",
+   "phrases": [
+    {
+     "start_in_clip": 0.0,
+     "shows_line": "Before you fly home,",
+     "framing": "wide"
+    }
+   ],
+   "scene": "A big airport window at dusk with a plane parked outside; a woman seen from behind walks up to the window with the black bag on her shoulder.",
+   "pinterest": "airport window plane sunset woman from behind",
+   "moves": "she walks toward the window, the plane's lights blink",
+   "first_frame_rule": "she is mid-stride in frame 1",
+   "fallback": "1YFHcsmw3dCYj0O47ym18387r7SKsc0ss @3.5 (bag on a suitcase, tan)",
+   "file": "broll/BR16.mp4",
+   "packshot": "/tmp/run/wk3-hobo20/site/hobo_2_0_colour_galaxy_black.jpg",
+   "seconds_on_screen": {
+    "P03H2": 1.47
+   }
+  },
+  {
+   "id": "BR17",
+   "project": "P03",
+   "where": "body c1 phrase 1 (all versions)",
+   "colour": "none needed (optional: the black bag is NOT in this shot; the next shot shows it open on the bed)",
+   "priority": "body",
+   "phrases": [
+    {
+     "start_in_clip": 0.0,
+     "shows_line": "You're flying home for the holidays first thing in the morning.",
+     "framing": "wide"
+    }
+   ],
+   "scene": "The night before: a packed carry-on suitcase standing by a bedroom door, a winter coat over its handle, a warm bedside lamp and a string of holiday lights; nobody in frame.",
+   "pinterest": "carry-on suitcase by bedroom door string lights night",
+   "moves": "the string lights twinkle, a slow push-in",
+   "fallback": "1YFHcsmw3dCYj0O47ym18387r7SKsc0ss @1.0 (the bag on a carry-on in a hallway, tan)",
+   "file": "broll/BR17.mp4",
+   "packshot": null,
+   "seconds_on_screen": {
+    "P03H1": 2.97,
+    "P03H2": 2.97,
+    "P03H3": 2.97,
+    "P03H4": 2.97
+   }
+  },
+  {
+   "id": "BR18",
+   "project": "P03",
+   "where": "body c5 phrase 4 (all versions)",
+   "colour": "galaxy_black",
+   "priority": "body",
+   "phrases": [
+    {
+     "start_in_clip": 0.0,
+     "shows_line": "and the other has your suitcase.",
+     "framing": "wide"
+    }
+   ],
+   "scene": "Early morning on a city street: a woman seen from behind walks with a coffee cup in one hand and a rolling carry-on in the other, the black bag worn crossbody on its wide strap.",
+   "pinterest": "woman walking with suitcase and coffee from behind morning street",
+   "moves": "she walks away, the suitcase rolls, steam from the cup",
+   "fallback": "1YFHcsmw3dCYj0O47ym18387r7SKsc0ss @7.5 (a hand grips the suitcase handle, tan bag)",
+   "file": "broll/BR18.mp4",
+   "packshot": "/tmp/run/wk3-hobo20/site/hobo_2_0_colour_galaxy_black.jpg",
+   "seconds_on_screen": {
+    "P03H1": 1.73,
+    "P03H2": 1.73,
+    "P03H3": 1.73,
+    "P03H4": 1.73
+   }
+  },
+  {
+   "id": "BR19",
+   "project": "P03",
+   "where": "body c6 phrases 1-2 (all versions)",
+   "colour": "galaxy_black",
+   "priority": "body",
+   "phrases": [
+    {
+     "start_in_clip": 0.0,
+     "shows_line": "At the airport, your ID",
+     "framing": "wide"
+    },
+    {
+     "start_in_clip": 1.6,
+     "shows_line": "is right where you put it.",
+     "framing": "closer (zoom 1.28) on the bag at her side"
+    }
+   ],
+   "scene": "An airport security line seen from behind: she stands in the queue with the black bag crossbody, grey trays and travellers ahead far and soft; at about 2 s her hand goes to the back of the bag.",
+   "pinterest": "airport security line from behind travelers",
+   "moves": "the line shuffles forward, her hand reaches to the back pocket of the bag (medium distance, no close-up)",
+   "fallback": "17d0r1M1O-b-lX-Udll54t89HJyjgqCKl @5.0 (black bag on the shoulder from the back), not used elsewhere in P03",
+   "file": "broll/BR19.mp4",
+   "packshot": "/tmp/run/wk3-hobo20/site/hobo_2_0_colour_galaxy_black.jpg",
+   "seconds_on_screen": {
+    "P03H1": 3.2,
+    "P03H2": 3.2,
+    "P03H3": 3.2,
+    "P03H4": 3.2
+   }
+  },
+  {
+   "id": "BR20",
+   "project": "P03",
+   "where": "body c7 phrase 3 (all versions)",
+   "colour": "galaxy_black",
+   "priority": "body",
+   "phrases": [
+    {
+     "start_in_clip": 0.0,
+     "shows_line": "from your front door to your seat.",
+     "framing": "wide"
+    }
+   ],
+   "scene": "Inside a plane cabin in soft daylight: a woman seen from behind / over the shoulder settles into her window seat and sets the black bag on her lap; the window behind her, nobody's face.",
+   "pinterest": "airplane window seat woman from behind",
+   "moves": "she sits down and settles the bag on her lap, light through the window",
+   "fallback": "1l_GYJnpNEqrS2BuutK1A_35vU4byegSH @15.0 (out the front door from behind, tan bag)",
+   "file": "broll/BR20.mp4",
+   "packshot": "/tmp/run/wk3-hobo20/site/hobo_2_0_colour_galaxy_black.jpg",
+   "seconds_on_screen": {
+    "P03H1": 2.67,
+    "P03H2": 2.67,
+    "P03H3": 2.67,
+    "P03H4": 2.67
+   }
+  }
+ ]
+}

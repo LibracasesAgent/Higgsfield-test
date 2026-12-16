@@ -1,0 +1,1677 @@
+{
+ "prefix": "LC_261216_Hobo20_Christmas_B076",
+ "rev": 1,
+ "batch_id": {
+  "id": "B076",
+  "n": 76,
+  "rev": 1
+ },
+ "created": "2026-12-16",
+ "request": "Weekly batch Hobo 2.0: 3 video projects, Christmas as a light touch, videos only (this week's image ads were made on 2026-12-15 as B070-B075)",
+ "product": "Hobo 2.0",
+ "product_key": "hobo 2.0",
+ "product_source": "built-in",
+ "theme": "christmas",
+ "theme_name": "Christmas",
+ "offer": "50% off + free pouch wallet",
+ "statics": [],
+ "videos": [
+  {
+   "name": "LC_261216_Hobo20_Christmas_B076_P01_H1_notinabox",
+   "id": "P01H1",
+   "format": "ugc",
+   "engine": "storyboard",
+   "hook": "H1",
+   "ugc": {
+    "script": "U01",
+    "angle": "notinabox",
+    "words": 203,
+    "structure": "maker_reason",
+    "hook": {
+     "type": "problem",
+     "label": "MY LAST BAGS",
+     "feature": null
+    },
+    "alt_hooks": [
+     {
+      "text": "What happens to my last bags when my workshop closes?",
+      "type": "question",
+      "label": "THE LAST BAGS",
+      "feature": null,
+      "show": [
+       "strap",
+       "handheld",
+       "home"
+      ]
+     },
+     {
+      "text": "Before you buy a Christmas gift, hear why my workshop is closing.",
+      "type": "warning",
+      "label": "BEFORE YOU BUY",
+      "feature": null,
+      "show": [
+       "walking",
+       "worn",
+       "outdoor"
+      ]
+     },
+     {
+      "text": "Watch two gold zips clip together on one of my last bags.",
+      "type": "promise",
+      "label": "WATCH THE ZIPS",
+      "feature": null,
+      "show": [
+       "zip_hand",
+       "lock",
+       "zip"
+      ]
+     }
+    ],
+    "numbers": [],
+    "alt_shots": {
+     "What happens to my last bags when my workshop closes?": [
+      [
+       "broll/BR02.mp4",
+       0.0,
+       1.0,
+       {
+        "shows_line": "What happens to my last bags"
+       }
+      ],
+      [
+       "broll/BR02.mp4",
+       2.6,
+       1.0,
+       {
+        "zoom": [
+         1.28,
+         1.34
+        ],
+        "focus": [
+         0.5,
+         0.55
+        ],
+        "shows_line": "when my workshop closes?"
+       }
+      ]
+     ],
+     "Before you buy a Christmas gift, hear why my workshop is closing.": [
+      [
+       "broll/BR03.mp4",
+       0.0,
+       1.0,
+       {
+        "shows_line": "Before you buy a Christmas gift,"
+       }
+      ],
+      [
+       "broll/BR02.mp4",
+       2.6,
+       1.0,
+       {
+        "shows_line": "hear why my workshop is closing."
+       }
+      ]
+     ],
+     "Watch two gold zips clip together on one of my last bags.": [
+      [
+       "1d-NfhyXONZdjfr9UBSKd99VUPx9mK7HB",
+       8.0,
+       1.0,
+       {
+        "shows_line": "Watch two gold zips clip together"
+       }
+      ],
+      [
+       "1M38-LkFDDMV8AIgzC2Swo67wl8wCDbOs",
+       0.2,
+       1.0,
+       {
+        "shows_line": "on one of my last bags."
+       }
+      ]
+     ]
+    }
+   },
+   "est_seconds": 62.5,
+   "project": "P01",
+   "hook_text": "I'm closing my workshop, and my last bags shouldn't sit in boxes.",
+   "hook_label": "MY LAST BAGS",
+   "hook_type": "problem",
+   "opening_shot": [
+    "broll/BR01.mp4",
+    0.0
+   ]
+  },
+  {
+   "name": "LC_261216_Hobo20_Christmas_B076_P01_H2_notinabox",
+   "id": "P01H2",
+   "format": "ugc",
+   "engine": "storyboard",
+   "hook": "H2",
+   "ugc": {
+    "script": "U01",
+    "angle": "notinabox",
+    "words": 203,
+    "structure": "maker_reason",
+    "hook": {
+     "type": "problem",
+     "label": "MY LAST BAGS",
+     "feature": null
+    },
+    "alt_hooks": [
+     {
+      "text": "What happens to my last bags when my workshop closes?",
+      "type": "question",
+      "label": "THE LAST BAGS",
+      "feature": null,
+      "show": [
+       "strap",
+       "handheld",
+       "home"
+      ]
+     },
+     {
+      "text": "Before you buy a Christmas gift, hear why my workshop is closing.",
+      "type": "warning",
+      "label": "BEFORE YOU BUY",
+      "feature": null,
+      "show": [
+       "walking",
+       "worn",
+       "outdoor"
+      ]
+     },
+     {
+      "text": "Watch two gold zips clip together on one of my last bags.",
+      "type": "promise",
+      "label": "WATCH THE ZIPS",
+      "feature": null,
+      "show": [
+       "zip_hand",
+       "lock",
+       "zip"
+      ]
+     }
+    ],
+    "numbers": [],
+    "alt_shots": {
+     "What happens to my last bags when my workshop closes?": [
+      [
+       "broll/BR02.mp4",
+       0.0,
+       1.0,
+       {
+        "shows_line": "What happens to my last bags"
+       }
+      ],
+      [
+       "broll/BR02.mp4",
+       2.6,
+       1.0,
+       {
+        "zoom": [
+         1.28,
+         1.34
+        ],
+        "focus": [
+         0.5,
+         0.55
+        ],
+        "shows_line": "when my workshop closes?"
+       }
+      ]
+     ],
+     "Before you buy a Christmas gift, hear why my workshop is closing.": [
+      [
+       "broll/BR03.mp4",
+       0.0,
+       1.0,
+       {
+        "shows_line": "Before you buy a Christmas gift,"
+       }
+      ],
+      [
+       "broll/BR02.mp4",
+       2.6,
+       1.0,
+       {
+        "shows_line": "hear why my workshop is closing."
+       }
+      ]
+     ],
+     "Watch two gold zips clip together on one of my last bags.": [
+      [
+       "1d-NfhyXONZdjfr9UBSKd99VUPx9mK7HB",
+       8.0,
+       1.0,
+       {
+        "shows_line": "Watch two gold zips clip together"
+       }
+      ],
+      [
+       "1M38-LkFDDMV8AIgzC2Swo67wl8wCDbOs",
+       0.2,
+       1.0,
+       {
+        "shows_line": "on one of my last bags."
+       }
+      ]
+     ]
+    }
+   },
+   "est_seconds": 61.8,
+   "project": "P01",
+   "hook_text": "What happens to my last bags when my workshop closes?",
+   "hook_label": "THE LAST BAGS",
+   "hook_type": "question",
+   "opening_shot": [
+    "broll/BR02.mp4",
+    0.0
+   ],
+   "hook_source": "script"
+  },
+  {
+   "name": "LC_261216_Hobo20_Christmas_B076_P01_H3_notinabox",
+   "id": "P01H3",
+   "format": "ugc",
+   "engine": "storyboard",
+   "hook": "H3",
+   "ugc": {
+    "script": "U01",
+    "angle": "notinabox",
+    "words": 203,
+    "structure": "maker_reason",
+    "hook": {
+     "type": "problem",
+     "label": "MY LAST BAGS",
+     "feature": null
+    },
+    "alt_hooks": [
+     {
+      "text": "What happens to my last bags when my workshop closes?",
+      "type": "question",
+      "label": "THE LAST BAGS",
+      "feature": null,
+      "show": [
+       "strap",
+       "handheld",
+       "home"
+      ]
+     },
+     {
+      "text": "Before you buy a Christmas gift, hear why my workshop is closing.",
+      "type": "warning",
+      "label": "BEFORE YOU BUY",
+      "feature": null,
+      "show": [
+       "walking",
+       "worn",
+       "outdoor"
+      ]
+     },
+     {
+      "text": "Watch two gold zips clip together on one of my last bags.",
+      "type": "promise",
+      "label": "WATCH THE ZIPS",
+      "feature": null,
+      "show": [
+       "zip_hand",
+       "lock",
+       "zip"
+      ]
+     }
+    ],
+    "numbers": [],
+    "alt_shots": {
+     "What happens to my last bags when my workshop closes?": [
+      [
+       "broll/BR02.mp4",
+       0.0,
+       1.0,
+       {
+        "shows_line": "What happens to my last bags"
+       }
+      ],
+      [
+       "broll/BR02.mp4",
+       2.6,
+       1.0,
+       {
+        "zoom": [
+         1.28,
+         1.34
+        ],
+        "focus": [
+         0.5,
+         0.55
+        ],
+        "shows_line": "when my workshop closes?"
+       }
+      ]
+     ],
+     "Before you buy a Christmas gift, hear why my workshop is closing.": [
+      [
+       "broll/BR03.mp4",
+       0.0,
+       1.0,
+       {
+        "shows_line": "Before you buy a Christmas gift,"
+       }
+      ],
+      [
+       "broll/BR02.mp4",
+       2.6,
+       1.0,
+       {
+        "shows_line": "hear why my workshop is closing."
+       }
+      ]
+     ],
+     "Watch two gold zips clip together on one of my last bags.": [
+      [
+       "1d-NfhyXONZdjfr9UBSKd99VUPx9mK7HB",
+       8.0,
+       1.0,
+       {
+        "shows_line": "Watch two gold zips clip together"
+       }
+      ],
+      [
+       "1M38-LkFDDMV8AIgzC2Swo67wl8wCDbOs",
+       0.2,
+       1.0,
+       {
+        "shows_line": "on one of my last bags."
+       }
+      ]
+     ]
+    }
+   },
+   "est_seconds": 62.5,
+   "project": "P01",
+   "hook_text": "Before you buy a Christmas gift, hear why my workshop is closing.",
+   "hook_label": "BEFORE YOU BUY",
+   "hook_type": "warning",
+   "opening_shot": [
+    "broll/BR03.mp4",
+    0.0
+   ],
+   "hook_source": "script"
+  },
+  {
+   "name": "LC_261216_Hobo20_Christmas_B076_P01_H4_notinabox",
+   "id": "P01H4",
+   "format": "ugc",
+   "engine": "storyboard",
+   "hook": "H4",
+   "ugc": {
+    "script": "U01",
+    "angle": "notinabox",
+    "words": 203,
+    "structure": "maker_reason",
+    "hook": {
+     "type": "problem",
+     "label": "MY LAST BAGS",
+     "feature": null
+    },
+    "alt_hooks": [
+     {
+      "text": "What happens to my last bags when my workshop closes?",
+      "type": "question",
+      "label": "THE LAST BAGS",
+      "feature": null,
+      "show": [
+       "strap",
+       "handheld",
+       "home"
+      ]
+     },
+     {
+      "text": "Before you buy a Christmas gift, hear why my workshop is closing.",
+      "type": "warning",
+      "label": "BEFORE YOU BUY",
+      "feature": null,
+      "show": [
+       "walking",
+       "worn",
+       "outdoor"
+      ]
+     },
+     {
+      "text": "Watch two gold zips clip together on one of my last bags.",
+      "type": "promise",
+      "label": "WATCH THE ZIPS",
+      "feature": null,
+      "show": [
+       "zip_hand",
+       "lock",
+       "zip"
+      ]
+     }
+    ],
+    "numbers": [],
+    "alt_shots": {
+     "What happens to my last bags when my workshop closes?": [
+      [
+       "broll/BR02.mp4",
+       0.0,
+       1.0,
+       {
+        "shows_line": "What happens to my last bags"
+       }
+      ],
+      [
+       "broll/BR02.mp4",
+       2.6,
+       1.0,
+       {
+        "zoom": [
+         1.28,
+         1.34
+        ],
+        "focus": [
+         0.5,
+         0.55
+        ],
+        "shows_line": "when my workshop closes?"
+       }
+      ]
+     ],
+     "Before you buy a Christmas gift, hear why my workshop is closing.": [
+      [
+       "broll/BR03.mp4",
+       0.0,
+       1.0,
+       {
+        "shows_line": "Before you buy a Christmas gift,"
+       }
+      ],
+      [
+       "broll/BR02.mp4",
+       2.6,
+       1.0,
+       {
+        "shows_line": "hear why my workshop is closing."
+       }
+      ]
+     ],
+     "Watch two gold zips clip together on one of my last bags.": [
+      [
+       "1d-NfhyXONZdjfr9UBSKd99VUPx9mK7HB",
+       8.0,
+       1.0,
+       {
+        "shows_line": "Watch two gold zips clip together"
+       }
+      ],
+      [
+       "1M38-LkFDDMV8AIgzC2Swo67wl8wCDbOs",
+       0.2,
+       1.0,
+       {
+        "shows_line": "on one of my last bags."
+       }
+      ]
+     ]
+    }
+   },
+   "est_seconds": 62.5,
+   "project": "P01",
+   "hook_text": "Watch two gold zips clip together on one of my last bags.",
+   "hook_label": "WATCH THE ZIPS",
+   "hook_type": "promise",
+   "opening_shot": [
+    "1d-NfhyXONZdjfr9UBSKd99VUPx9mK7HB",
+    8.0
+   ],
+   "hook_source": "script"
+  },
+  {
+   "name": "LC_261216_Hobo20_Christmas_B076_P02_H1_todinner",
+   "id": "P02H1",
+   "format": "ugc",
+   "engine": "storyboard",
+   "hook": "H1",
+   "ugc": {
+    "script": "U02",
+    "angle": "todinner",
+    "words": 179,
+    "structure": "honest_doubt",
+    "hook": {
+     "type": "promise",
+     "label": "GOES TO DINNER",
+     "feature": null
+    },
+    "alt_hooks": [
+     {
+      "text": "Would you guess this soft handbag has a strap for your chair?",
+      "type": "question",
+      "label": "A CHAIR STRAP",
+      "feature": null,
+      "show": [
+       "tie",
+       "cafe",
+       "placed"
+      ]
+     },
+     {
+      "text": "Before you write off security bags, look at this one.",
+      "type": "warning",
+      "label": "LOOK AGAIN",
+      "feature": null,
+      "show": [
+       "strap",
+       "handheld",
+       "leather"
+      ]
+     },
+     {
+      "text": "Watch your cards slip into a lining that blocks card scanners.",
+      "type": "promise",
+      "label": "CARDS STAY PRIVATE",
+      "feature": null,
+      "show": [
+       "inside",
+       "pocket",
+       "packing"
+      ]
+     }
+    ],
+    "numbers": [],
+    "alt_shots": {
+     "Would you guess this soft handbag has a strap for your chair?": [
+      [
+       "1FFnl2Gi3bfeQMOyhEvvh1BuvE_DQA61K",
+       0.3,
+       1.0,
+       {
+        "shows_line": "Would you guess this soft handbag"
+       }
+      ],
+      [
+       "1I9WcHLd5KaIANP9QzC69YCO4pKa7vhmH",
+       3.0,
+       1.0,
+       {
+        "shows_line": "has a strap for your chair?"
+       }
+      ]
+     ],
+     "Before you write off security bags, look at this one.": [
+      [
+       "1q4iylS5UTrzCRPCxYtV8h2GO8i_RAJd_",
+       7.3,
+       1.0,
+       {
+        "shows_line": "Before you write off security bags, look at this one."
+       }
+      ]
+     ],
+     "Watch your cards slip into a lining that blocks card scanners.": [
+      [
+       "1_pbWyiMT0R3Ixq7vjTyfbjH_e2wFnKA5",
+       0.2,
+       1.0,
+       {
+        "shows_line": "Watch your cards slip into a lining"
+       }
+      ],
+      [
+       "1fvGoS-3nfaIZzcUEzzfun-2s_gSqH3Mw",
+       5.0,
+       1.0,
+       {
+        "shows_line": "that blocks card scanners."
+       }
+      ]
+     ]
+    }
+   },
+   "est_seconds": 55.3,
+   "project": "P02",
+   "hook_text": "Unlike most security bags, this one looks good at dinner.",
+   "hook_label": "GOES TO DINNER",
+   "hook_type": "promise",
+   "opening_shot": [
+    "1mmd-HenqC1c0zdn1oDv07ZatDcmTHJzw",
+    6.2
+   ]
+  },
+  {
+   "name": "LC_261216_Hobo20_Christmas_B076_P02_H2_todinner",
+   "id": "P02H2",
+   "format": "ugc",
+   "engine": "storyboard",
+   "hook": "H2",
+   "ugc": {
+    "script": "U02",
+    "angle": "todinner",
+    "words": 179,
+    "structure": "honest_doubt",
+    "hook": {
+     "type": "promise",
+     "label": "GOES TO DINNER",
+     "feature": null
+    },
+    "alt_hooks": [
+     {
+      "text": "Would you guess this soft handbag has a strap for your chair?",
+      "type": "question",
+      "label": "A CHAIR STRAP",
+      "feature": null,
+      "show": [
+       "tie",
+       "cafe",
+       "placed"
+      ]
+     },
+     {
+      "text": "Before you write off security bags, look at this one.",
+      "type": "warning",
+      "label": "LOOK AGAIN",
+      "feature": null,
+      "show": [
+       "strap",
+       "handheld",
+       "leather"
+      ]
+     },
+     {
+      "text": "Watch your cards slip into a lining that blocks card scanners.",
+      "type": "promise",
+      "label": "CARDS STAY PRIVATE",
+      "feature": null,
+      "show": [
+       "inside",
+       "pocket",
+       "packing"
+      ]
+     }
+    ],
+    "numbers": [],
+    "alt_shots": {
+     "Would you guess this soft handbag has a strap for your chair?": [
+      [
+       "1FFnl2Gi3bfeQMOyhEvvh1BuvE_DQA61K",
+       0.3,
+       1.0,
+       {
+        "shows_line": "Would you guess this soft handbag"
+       }
+      ],
+      [
+       "1I9WcHLd5KaIANP9QzC69YCO4pKa7vhmH",
+       3.0,
+       1.0,
+       {
+        "shows_line": "has a strap for your chair?"
+       }
+      ]
+     ],
+     "Before you write off security bags, look at this one.": [
+      [
+       "1q4iylS5UTrzCRPCxYtV8h2GO8i_RAJd_",
+       7.3,
+       1.0,
+       {
+        "shows_line": "Before you write off security bags, look at this one."
+       }
+      ]
+     ],
+     "Watch your cards slip into a lining that blocks card scanners.": [
+      [
+       "1_pbWyiMT0R3Ixq7vjTyfbjH_e2wFnKA5",
+       0.2,
+       1.0,
+       {
+        "shows_line": "Watch your cards slip into a lining"
+       }
+      ],
+      [
+       "1fvGoS-3nfaIZzcUEzzfun-2s_gSqH3Mw",
+       5.0,
+       1.0,
+       {
+        "shows_line": "that blocks card scanners."
+       }
+      ]
+     ]
+    }
+   },
+   "est_seconds": 56.0,
+   "project": "P02",
+   "hook_text": "Would you guess this soft handbag has a strap for your chair?",
+   "hook_label": "A CHAIR STRAP",
+   "hook_type": "question",
+   "opening_shot": [
+    "1FFnl2Gi3bfeQMOyhEvvh1BuvE_DQA61K",
+    0.3
+   ],
+   "hook_source": "script"
+  },
+  {
+   "name": "LC_261216_Hobo20_Christmas_B076_P02_H3_todinner",
+   "id": "P02H3",
+   "format": "ugc",
+   "engine": "storyboard",
+   "hook": "H3",
+   "ugc": {
+    "script": "U02",
+    "angle": "todinner",
+    "words": 179,
+    "structure": "honest_doubt",
+    "hook": {
+     "type": "promise",
+     "label": "GOES TO DINNER",
+     "feature": null
+    },
+    "alt_hooks": [
+     {
+      "text": "Would you guess this soft handbag has a strap for your chair?",
+      "type": "question",
+      "label": "A CHAIR STRAP",
+      "feature": null,
+      "show": [
+       "tie",
+       "cafe",
+       "placed"
+      ]
+     },
+     {
+      "text": "Before you write off security bags, look at this one.",
+      "type": "warning",
+      "label": "LOOK AGAIN",
+      "feature": null,
+      "show": [
+       "strap",
+       "handheld",
+       "leather"
+      ]
+     },
+     {
+      "text": "Watch your cards slip into a lining that blocks card scanners.",
+      "type": "promise",
+      "label": "CARDS STAY PRIVATE",
+      "feature": null,
+      "show": [
+       "inside",
+       "pocket",
+       "packing"
+      ]
+     }
+    ],
+    "numbers": [],
+    "alt_shots": {
+     "Would you guess this soft handbag has a strap for your chair?": [
+      [
+       "1FFnl2Gi3bfeQMOyhEvvh1BuvE_DQA61K",
+       0.3,
+       1.0,
+       {
+        "shows_line": "Would you guess this soft handbag"
+       }
+      ],
+      [
+       "1I9WcHLd5KaIANP9QzC69YCO4pKa7vhmH",
+       3.0,
+       1.0,
+       {
+        "shows_line": "has a strap for your chair?"
+       }
+      ]
+     ],
+     "Before you write off security bags, look at this one.": [
+      [
+       "1q4iylS5UTrzCRPCxYtV8h2GO8i_RAJd_",
+       7.3,
+       1.0,
+       {
+        "shows_line": "Before you write off security bags, look at this one."
+       }
+      ]
+     ],
+     "Watch your cards slip into a lining that blocks card scanners.": [
+      [
+       "1_pbWyiMT0R3Ixq7vjTyfbjH_e2wFnKA5",
+       0.2,
+       1.0,
+       {
+        "shows_line": "Watch your cards slip into a lining"
+       }
+      ],
+      [
+       "1fvGoS-3nfaIZzcUEzzfun-2s_gSqH3Mw",
+       5.0,
+       1.0,
+       {
+        "shows_line": "that blocks card scanners."
+       }
+      ]
+     ]
+    }
+   },
+   "est_seconds": 55.3,
+   "project": "P02",
+   "hook_text": "Before you write off security bags, look at this one.",
+   "hook_label": "LOOK AGAIN",
+   "hook_type": "warning",
+   "opening_shot": [
+    "1q4iylS5UTrzCRPCxYtV8h2GO8i_RAJd_",
+    7.3
+   ],
+   "hook_source": "script"
+  },
+  {
+   "name": "LC_261216_Hobo20_Christmas_B076_P02_H4_todinner",
+   "id": "P02H4",
+   "format": "ugc",
+   "engine": "storyboard",
+   "hook": "H4",
+   "ugc": {
+    "script": "U02",
+    "angle": "todinner",
+    "words": 179,
+    "structure": "honest_doubt",
+    "hook": {
+     "type": "promise",
+     "label": "GOES TO DINNER",
+     "feature": null
+    },
+    "alt_hooks": [
+     {
+      "text": "Would you guess this soft handbag has a strap for your chair?",
+      "type": "question",
+      "label": "A CHAIR STRAP",
+      "feature": null,
+      "show": [
+       "tie",
+       "cafe",
+       "placed"
+      ]
+     },
+     {
+      "text": "Before you write off security bags, look at this one.",
+      "type": "warning",
+      "label": "LOOK AGAIN",
+      "feature": null,
+      "show": [
+       "strap",
+       "handheld",
+       "leather"
+      ]
+     },
+     {
+      "text": "Watch your cards slip into a lining that blocks card scanners.",
+      "type": "promise",
+      "label": "CARDS STAY PRIVATE",
+      "feature": null,
+      "show": [
+       "inside",
+       "pocket",
+       "packing"
+      ]
+     }
+    ],
+    "numbers": [],
+    "alt_shots": {
+     "Would you guess this soft handbag has a strap for your chair?": [
+      [
+       "1FFnl2Gi3bfeQMOyhEvvh1BuvE_DQA61K",
+       0.3,
+       1.0,
+       {
+        "shows_line": "Would you guess this soft handbag"
+       }
+      ],
+      [
+       "1I9WcHLd5KaIANP9QzC69YCO4pKa7vhmH",
+       3.0,
+       1.0,
+       {
+        "shows_line": "has a strap for your chair?"
+       }
+      ]
+     ],
+     "Before you write off security bags, look at this one.": [
+      [
+       "1q4iylS5UTrzCRPCxYtV8h2GO8i_RAJd_",
+       7.3,
+       1.0,
+       {
+        "shows_line": "Before you write off security bags, look at this one."
+       }
+      ]
+     ],
+     "Watch your cards slip into a lining that blocks card scanners.": [
+      [
+       "1_pbWyiMT0R3Ixq7vjTyfbjH_e2wFnKA5",
+       0.2,
+       1.0,
+       {
+        "shows_line": "Watch your cards slip into a lining"
+       }
+      ],
+      [
+       "1fvGoS-3nfaIZzcUEzzfun-2s_gSqH3Mw",
+       5.0,
+       1.0,
+       {
+        "shows_line": "that blocks card scanners."
+       }
+      ]
+     ]
+    }
+   },
+   "est_seconds": 55.7,
+   "project": "P02",
+   "hook_text": "Watch your cards slip into a lining that blocks card scanners.",
+   "hook_label": "CARDS STAY PRIVATE",
+   "hook_type": "promise",
+   "opening_shot": [
+    "1_pbWyiMT0R3Ixq7vjTyfbjH_e2wFnKA5",
+    0.2
+   ],
+   "hook_source": "script"
+  },
+  {
+   "name": "LC_261216_Hobo20_Christmas_B076_P03_H1_triphome",
+   "id": "P03H1",
+   "format": "ugc",
+   "engine": "storyboard",
+   "hook": "H1",
+   "ugc": {
+    "script": "U03",
+    "angle": "triphome",
+    "words": 207,
+    "structure": "night_before",
+    "hook": {
+     "type": "promise",
+     "label": "PACK LIKE THIS",
+     "feature": null
+    },
+    "alt_hooks": [
+     {
+      "text": "Watch where your ID, cards and keys go in this bag.",
+      "type": "promise",
+      "label": "WATCH THIS",
+      "feature": null,
+      "show": [
+       "pocket",
+       "packing",
+       "zip_hand"
+      ]
+     },
+     {
+      "text": "Before you fly home, check the back of this bag.",
+      "type": "warning",
+      "label": "CHECK THE BACK",
+      "feature": null,
+      "show": [
+       "zip_hand",
+       "pocket",
+       "packing"
+      ]
+     },
+     {
+      "text": "Still digging for your ID at the bottom of your bag?",
+      "type": "question",
+      "label": "AT THE BOTTOM",
+      "feature": null,
+      "show": [
+       "inside",
+       "packing"
+      ]
+     }
+    ],
+    "numbers": [],
+    "alt_shots": {
+     "Watch where your ID, cards and keys go in this bag.": [
+      [
+       "1vmTxJC0hHDHI8fE7nHMaRrI0IJtv8Vg_",
+       8.6,
+       1.0,
+       {
+        "shows_line": "Watch where your ID,"
+       }
+      ],
+      [
+       "1M_7E-FiVV22EMBTT_VumlAi8tZDycHt7",
+       0.4,
+       1.0,
+       {
+        "shows_line": "cards and keys go in this bag."
+       }
+      ]
+     ],
+     "Before you fly home, check the back of this bag.": [
+      [
+       "broll/BR16.mp4",
+       0.0,
+       1.0,
+       {
+        "shows_line": "Before you fly home,"
+       }
+      ],
+      [
+       "1BIyTpW4MOBNJ3dCrNJ24FmqaoI8gTMnz",
+       9.0,
+       1.0,
+       {
+        "shows_line": "check the back of this bag."
+       }
+      ]
+     ],
+     "Still digging for your ID at the bottom of your bag?": [
+      [
+       "1HWu9K7UA1xCpA8KX9rgiKiJiBvevFsC2",
+       60.8,
+       1.0,
+       {
+        "shows_line": "Still digging for your ID"
+       }
+      ],
+      [
+       "1EtdjjuGuIlIDomfqa0FU8AHzUFmLhvu7",
+       0.3,
+       1.0,
+       {
+        "shows_line": "at the bottom of your bag?"
+       }
+      ]
+     ]
+    }
+   },
+   "est_seconds": 63.8,
+   "project": "P03",
+   "hook_text": "Flying home for the holidays? Watch how to pack this bag.",
+   "hook_label": "PACK LIKE THIS",
+   "hook_type": "promise",
+   "opening_shot": [
+    "broll/BR15.mp4",
+    0.0
+   ]
+  },
+  {
+   "name": "LC_261216_Hobo20_Christmas_B076_P03_H2_triphome",
+   "id": "P03H2",
+   "format": "ugc",
+   "engine": "storyboard",
+   "hook": "H2",
+   "ugc": {
+    "script": "U03",
+    "angle": "triphome",
+    "words": 207,
+    "structure": "night_before",
+    "hook": {
+     "type": "promise",
+     "label": "PACK LIKE THIS",
+     "feature": null
+    },
+    "alt_hooks": [
+     {
+      "text": "Watch where your ID, cards and keys go in this bag.",
+      "type": "promise",
+      "label": "WATCH THIS",
+      "feature": null,
+      "show": [
+       "pocket",
+       "packing",
+       "zip_hand"
+      ]
+     },
+     {
+      "text": "Before you fly home, check the back of this bag.",
+      "type": "warning",
+      "label": "CHECK THE BACK",
+      "feature": null,
+      "show": [
+       "zip_hand",
+       "pocket",
+       "packing"
+      ]
+     },
+     {
+      "text": "Still digging for your ID at the bottom of your bag?",
+      "type": "question",
+      "label": "AT THE BOTTOM",
+      "feature": null,
+      "show": [
+       "inside",
+       "packing"
+      ]
+     }
+    ],
+    "numbers": [],
+    "alt_shots": {
+     "Watch where your ID, cards and keys go in this bag.": [
+      [
+       "1vmTxJC0hHDHI8fE7nHMaRrI0IJtv8Vg_",
+       8.6,
+       1.0,
+       {
+        "shows_line": "Watch where your ID,"
+       }
+      ],
+      [
+       "1M_7E-FiVV22EMBTT_VumlAi8tZDycHt7",
+       0.4,
+       1.0,
+       {
+        "shows_line": "cards and keys go in this bag."
+       }
+      ]
+     ],
+     "Before you fly home, check the back of this bag.": [
+      [
+       "broll/BR16.mp4",
+       0.0,
+       1.0,
+       {
+        "shows_line": "Before you fly home,"
+       }
+      ],
+      [
+       "1BIyTpW4MOBNJ3dCrNJ24FmqaoI8gTMnz",
+       9.0,
+       1.0,
+       {
+        "shows_line": "check the back of this bag."
+       }
+      ]
+     ],
+     "Still digging for your ID at the bottom of your bag?": [
+      [
+       "1HWu9K7UA1xCpA8KX9rgiKiJiBvevFsC2",
+       60.8,
+       1.0,
+       {
+        "shows_line": "Still digging for your ID"
+       }
+      ],
+      [
+       "1EtdjjuGuIlIDomfqa0FU8AHzUFmLhvu7",
+       0.3,
+       1.0,
+       {
+        "shows_line": "at the bottom of your bag?"
+       }
+      ]
+     ]
+    }
+   },
+   "est_seconds": 63.4,
+   "project": "P03",
+   "hook_text": "Before you fly home, check the back of this bag.",
+   "hook_label": "CHECK THE BACK",
+   "hook_type": "warning",
+   "opening_shot": [
+    "broll/BR16.mp4",
+    0.0
+   ],
+   "hook_source": "script"
+  },
+  {
+   "name": "LC_261216_Hobo20_Christmas_B076_P03_H3_triphome",
+   "id": "P03H3",
+   "format": "ugc",
+   "engine": "storyboard",
+   "hook": "H3",
+   "ugc": {
+    "script": "U03",
+    "angle": "triphome",
+    "words": 207,
+    "structure": "night_before",
+    "hook": {
+     "type": "promise",
+     "label": "PACK LIKE THIS",
+     "feature": null
+    },
+    "alt_hooks": [
+     {
+      "text": "Watch where your ID, cards and keys go in this bag.",
+      "type": "promise",
+      "label": "WATCH THIS",
+      "feature": null,
+      "show": [
+       "pocket",
+       "packing",
+       "zip_hand"
+      ]
+     },
+     {
+      "text": "Before you fly home, check the back of this bag.",
+      "type": "warning",
+      "label": "CHECK THE BACK",
+      "feature": null,
+      "show": [
+       "zip_hand",
+       "pocket",
+       "packing"
+      ]
+     },
+     {
+      "text": "Still digging for your ID at the bottom of your bag?",
+      "type": "question",
+      "label": "AT THE BOTTOM",
+      "feature": null,
+      "show": [
+       "inside",
+       "packing"
+      ]
+     }
+    ],
+    "numbers": [],
+    "alt_shots": {
+     "Watch where your ID, cards and keys go in this bag.": [
+      [
+       "1vmTxJC0hHDHI8fE7nHMaRrI0IJtv8Vg_",
+       8.6,
+       1.0,
+       {
+        "shows_line": "Watch where your ID,"
+       }
+      ],
+      [
+       "1M_7E-FiVV22EMBTT_VumlAi8tZDycHt7",
+       0.4,
+       1.0,
+       {
+        "shows_line": "cards and keys go in this bag."
+       }
+      ]
+     ],
+     "Before you fly home, check the back of this bag.": [
+      [
+       "broll/BR16.mp4",
+       0.0,
+       1.0,
+       {
+        "shows_line": "Before you fly home,"
+       }
+      ],
+      [
+       "1BIyTpW4MOBNJ3dCrNJ24FmqaoI8gTMnz",
+       9.0,
+       1.0,
+       {
+        "shows_line": "check the back of this bag."
+       }
+      ]
+     ],
+     "Still digging for your ID at the bottom of your bag?": [
+      [
+       "1HWu9K7UA1xCpA8KX9rgiKiJiBvevFsC2",
+       60.8,
+       1.0,
+       {
+        "shows_line": "Still digging for your ID"
+       }
+      ],
+      [
+       "1EtdjjuGuIlIDomfqa0FU8AHzUFmLhvu7",
+       0.3,
+       1.0,
+       {
+        "shows_line": "at the bottom of your bag?"
+       }
+      ]
+     ]
+    }
+   },
+   "est_seconds": 63.8,
+   "project": "P03",
+   "hook_text": "Still digging for your ID at the bottom of your bag?",
+   "hook_label": "AT THE BOTTOM",
+   "hook_type": "question",
+   "opening_shot": [
+    "1HWu9K7UA1xCpA8KX9rgiKiJiBvevFsC2",
+    60.8
+   ],
+   "hook_source": "script"
+  },
+  {
+   "name": "LC_261216_Hobo20_Christmas_B076_P03_H4_triphome",
+   "id": "P03H4",
+   "format": "ugc",
+   "engine": "storyboard",
+   "hook": "H4",
+   "ugc": {
+    "script": "U03",
+    "angle": "triphome",
+    "words": 207,
+    "structure": "night_before",
+    "hook": {
+     "type": "promise",
+     "label": "PACK LIKE THIS",
+     "feature": null
+    },
+    "alt_hooks": [
+     {
+      "text": "Watch where your ID, cards and keys go in this bag.",
+      "type": "promise",
+      "label": "WATCH THIS",
+      "feature": null,
+      "show": [
+       "pocket",
+       "packing",
+       "zip_hand"
+      ]
+     },
+     {
+      "text": "Before you fly home, check the back of this bag.",
+      "type": "warning",
+      "label": "CHECK THE BACK",
+      "feature": null,
+      "show": [
+       "zip_hand",
+       "pocket",
+       "packing"
+      ]
+     },
+     {
+      "text": "Still digging for your ID at the bottom of your bag?",
+      "type": "question",
+      "label": "AT THE BOTTOM",
+      "feature": null,
+      "show": [
+       "inside",
+       "packing"
+      ]
+     }
+    ],
+    "numbers": [],
+    "alt_shots": {
+     "Watch where your ID, cards and keys go in this bag.": [
+      [
+       "1vmTxJC0hHDHI8fE7nHMaRrI0IJtv8Vg_",
+       8.6,
+       1.0,
+       {
+        "shows_line": "Watch where your ID,"
+       }
+      ],
+      [
+       "1M_7E-FiVV22EMBTT_VumlAi8tZDycHt7",
+       0.4,
+       1.0,
+       {
+        "shows_line": "cards and keys go in this bag."
+       }
+      ]
+     ],
+     "Before you fly home, check the back of this bag.": [
+      [
+       "broll/BR16.mp4",
+       0.0,
+       1.0,
+       {
+        "shows_line": "Before you fly home,"
+       }
+      ],
+      [
+       "1BIyTpW4MOBNJ3dCrNJ24FmqaoI8gTMnz",
+       9.0,
+       1.0,
+       {
+        "shows_line": "check the back of this bag."
+       }
+      ]
+     ],
+     "Still digging for your ID at the bottom of your bag?": [
+      [
+       "1HWu9K7UA1xCpA8KX9rgiKiJiBvevFsC2",
+       60.8,
+       1.0,
+       {
+        "shows_line": "Still digging for your ID"
+       }
+      ],
+      [
+       "1EtdjjuGuIlIDomfqa0FU8AHzUFmLhvu7",
+       0.3,
+       1.0,
+       {
+        "shows_line": "at the bottom of your bag?"
+       }
+      ]
+     ]
+    }
+   },
+   "est_seconds": 63.8,
+   "project": "P03",
+   "hook_text": "Watch where your ID, cards and keys go in this bag.",
+   "hook_label": "WATCH THIS",
+   "hook_type": "promise",
+   "opening_shot": [
+    "1vmTxJC0hHDHI8fE7nHMaRrI0IJtv8Vg_",
+    8.6
+   ],
+   "hook_source": "script"
+  }
+ ],
+ "tts_lines": 34,
+ "tts_dupes": {},
+ "est_credits": 44.0,
+ "budget": 1000.0,
+ "colour_images": {
+  "Galaxy Black": "/tmp/run/wk3-hobo20/site/hobo_2_0_colour_galaxy_black.jpg",
+  "Dark Sienna": "/tmp/run/wk3-hobo20/site/hobo_2_0_colour_dark_sienna.jpg",
+  "Beige": "/tmp/run/wk3-hobo20/site/hobo_2_0_colour_beige.jpg"
+ },
+ "packshots": [
+  "/tmp/run/wk3-hobo20/site/hobo_2_0_colour_galaxy_black.jpg",
+  "/tmp/run/wk3-hobo20/site/hobo_2_0_colour_dark_sienna.jpg",
+  "/tmp/run/wk3-hobo20/site/hobo_2_0_colour_beige.jpg"
+ ],
+ "brief": null,
+ "winners_source": null,
+ "winners_note": null,
+ "winners_used": [],
+ "unmatched_winners": [],
+ "warnings": [
+  "Hobo 2.0: reviews [7, 8, 6] left out: reviews.json does not say they are about this bag (Julian 2026-11-19: quotes only from reviews of the bag in the ad)",
+  "ideas: playbook hook_formula: P01 H1: \"I'm closing my workshop, and my last bags shouldn't sit in boxes.\" follows none of the rulebook's hook formulas (how to, a question, a number, a warning, a contrast, watch, a moment, at last, the truth about, imagine, if you, who else, hidden, the offer)",
+  "re-plan: keeps batch number B076 (planned in this --out, not uploaded yet)",
+  "Hobo 2.0 has 6 earlier batch(es) in the novelty log: the statics start 6 step(s) further in their photo / headline cycle (other photos and captions than before)",
+  "P02: hook types repeat (promise, question, warning, promise)",
+  "P03: hook types repeat (promise, warning, question, promise)"
+ ],
+ "winner_reviews": false,
+ "seed": 1,
+ "hooks": 4,
+ "pipeline": "catalog",
+ "video_format": "ugc",
+ "ugc_numbers": [],
+ "voice": {
+  "voice_type": "element",
+  "voice_id": "241459b6-b4e8-4a2a-9868-da8bcdcd0558",
+  "speed": 1.0
+ },
+ "projects": [
+  {
+   "id": "P01",
+   "from_id": "V01",
+   "angle": "notinabox",
+   "engine": "storyboard",
+   "format": "ugc",
+   "hooks": [
+    {
+     "hook": "H1",
+     "id": "P01H1",
+     "name": "LC_261216_Hobo20_Christmas_B076_P01_H1_notinabox",
+     "hook_text": "I'm closing my workshop, and my last bags shouldn't sit in boxes.",
+     "label": "MY LAST BAGS",
+     "type": "problem",
+     "shot": [
+      "broll/BR01.mp4",
+      0.0
+     ],
+     "est_seconds": 62.5
+    },
+    {
+     "hook": "H2",
+     "id": "P01H2",
+     "name": "LC_261216_Hobo20_Christmas_B076_P01_H2_notinabox",
+     "hook_text": "What happens to my last bags when my workshop closes?",
+     "label": "THE LAST BAGS",
+     "type": "question",
+     "shot": [
+      "broll/BR02.mp4",
+      0.0
+     ],
+     "est_seconds": 61.8
+    },
+    {
+     "hook": "H3",
+     "id": "P01H3",
+     "name": "LC_261216_Hobo20_Christmas_B076_P01_H3_notinabox",
+     "hook_text": "Before you buy a Christmas gift, hear why my workshop is closing.",
+     "label": "BEFORE YOU BUY",
+     "type": "warning",
+     "shot": [
+      "broll/BR03.mp4",
+      0.0
+     ],
+     "est_seconds": 62.5
+    },
+    {
+     "hook": "H4",
+     "id": "P01H4",
+     "name": "LC_261216_Hobo20_Christmas_B076_P01_H4_notinabox",
+     "hook_text": "Watch two gold zips clip together on one of my last bags.",
+     "label": "WATCH THE ZIPS",
+     "type": "promise",
+     "shot": [
+      "1d-NfhyXONZdjfr9UBSKd99VUPx9mK7HB",
+      8.0
+     ],
+     "est_seconds": 62.5
+    }
+   ]
+  },
+  {
+   "id": "P02",
+   "from_id": "V02",
+   "angle": "todinner",
+   "engine": "storyboard",
+   "format": "ugc",
+   "hooks": [
+    {
+     "hook": "H1",
+     "id": "P02H1",
+     "name": "LC_261216_Hobo20_Christmas_B076_P02_H1_todinner",
+     "hook_text": "Unlike most security bags, this one looks good at dinner.",
+     "label": "GOES TO DINNER",
+     "type": "promise",
+     "shot": [
+      "1mmd-HenqC1c0zdn1oDv07ZatDcmTHJzw",
+      6.2
+     ],
+     "est_seconds": 55.3
+    },
+    {
+     "hook": "H2",
+     "id": "P02H2",
+     "name": "LC_261216_Hobo20_Christmas_B076_P02_H2_todinner",
+     "hook_text": "Would you guess this soft handbag has a strap for your chair?",
+     "label": "A CHAIR STRAP",
+     "type": "question",
+     "shot": [
+      "1FFnl2Gi3bfeQMOyhEvvh1BuvE_DQA61K",
+      0.3
+     ],
+     "est_seconds": 56.0
+    },
+    {
+     "hook": "H3",
+     "id": "P02H3",
+     "name": "LC_261216_Hobo20_Christmas_B076_P02_H3_todinner",
+     "hook_text": "Before you write off security bags, look at this one.",
+     "label": "LOOK AGAIN",
+     "type": "warning",
+     "shot": [
+      "1q4iylS5UTrzCRPCxYtV8h2GO8i_RAJd_",
+      7.3
+     ],
+     "est_seconds": 55.3
+    },
+    {
+     "hook": "H4",
+     "id": "P02H4",
+     "name": "LC_261216_Hobo20_Christmas_B076_P02_H4_todinner",
+     "hook_text": "Watch your cards slip into a lining that blocks card scanners.",
+     "label": "CARDS STAY PRIVATE",
+     "type": "promise",
+     "shot": [
+      "1_pbWyiMT0R3Ixq7vjTyfbjH_e2wFnKA5",
+      0.2
+     ],
+     "est_seconds": 55.7
+    }
+   ]
+  },
+  {
+   "id": "P03",
+   "from_id": "V03",
+   "angle": "triphome",
+   "engine": "storyboard",
+   "format": "ugc",
+   "hooks": [
+    {
+     "hook": "H1",
+     "id": "P03H1",
+     "name": "LC_261216_Hobo20_Christmas_B076_P03_H1_triphome",
+     "hook_text": "Flying home for the holidays? Watch how to pack this bag.",
+     "label": "PACK LIKE THIS",
+     "type": "promise",
+     "shot": [
+      "broll/BR15.mp4",
+      0.0
+     ],
+     "est_seconds": 63.8
+    },
+    {
+     "hook": "H2",
+     "id": "P03H2",
+     "name": "LC_261216_Hobo20_Christmas_B076_P03_H2_triphome",
+     "hook_text": "Before you fly home, check the back of this bag.",
+     "label": "CHECK THE BACK",
+     "type": "warning",
+     "shot": [
+      "broll/BR16.mp4",
+      0.0
+     ],
+     "est_seconds": 63.4
+    },
+    {
+     "hook": "H3",
+     "id": "P03H3",
+     "name": "LC_261216_Hobo20_Christmas_B076_P03_H3_triphome",
+     "hook_text": "Still digging for your ID at the bottom of your bag?",
+     "label": "AT THE BOTTOM",
+     "type": "question",
+     "shot": [
+      "1HWu9K7UA1xCpA8KX9rgiKiJiBvevFsC2",
+      60.8
+     ],
+     "est_seconds": 63.8
+    },
+    {
+     "hook": "H4",
+     "id": "P03H4",
+     "name": "LC_261216_Hobo20_Christmas_B076_P03_H4_triphome",
+     "hook_text": "Watch where your ID, cards and keys go in this bag.",
+     "label": "WATCH THIS",
+     "type": "promise",
+     "shot": [
+      "1vmTxJC0hHDHI8fE7nHMaRrI0IJtv8Vg_",
+      8.6
+     ],
+     "est_seconds": 63.8
+    }
+   ]
+  }
+ ],
+ "hooks_seed": 1
+}

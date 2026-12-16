@@ -1,0 +1,178 @@
+{
+ "pass": false,
+ "batch": "B076",
+ "out": "/tmp/run/wk3-hobo20",
+ "reviewed": "2026-12-16",
+ "summary": "FAIL: 5 of 12 videos blocked (P02 H1-H4 body: 'bulky tourist crossbody' over our own bag; P03 H3 hook: a different tote as hero and our bag as the digging problem) + ad_copy.csv headline 'Sorted' (not US English). P01 H1-H4 and P03 H1, H2, H4 pass.",
+ "coverage": {
+  "shotmatch": "100% for all 12 longforms (P01 planned 51 s; P02 match 4.9 s + planned ~46 s; P03 planned ~52 s)",
+  "by_eye": "P01 ~100%, P02 ~94% with one contradicting phrase, P03 ~100% except H3's 2.8 s hook"
+ },
+ "compliance": "python3 pipeline/make_batch.py check --out $OUT: ok, 186 checked, 0 problems",
+ "files": {
+  "LC_261216_Hobo20_Christmas_B076_P01_H1_notinabox.mp4": {
+   "ok": true,
+   "problems": [],
+   "notes": [
+    "53.6-56.4 s (H1; H2 53.1, H3 53.2, H4 53.3): 'with a free pouch wallet and free shipping' - the pouch in 'Rebecca On the stairs.mp4' @12.03 is cut off at the top edge and sits behind the offer card; only a sliver shows until the end card. Better: a shot with the whole pouch in frame (soft).",
+    "22.1-25.2 s proof shot 'Lockable Zippers Brown.MOV' has no audio track: plays silent (render log), so the proof shot has no clip sound (soft).",
+    "7.5-12.0 s BR05: three AI bags in a row (black, tan, beige) - all Hobo 2.0 colours and the story's 'last bags', not another product (noted, not a fault).",
+    "scorecard soft misses: speech 84-86%, longest pause 0.81 s, 1 repeated shot; H1 hook follows no rulebook formula (plan warning).",
+    "checked ok: decodes cleanly; 1080x1920 30 fps; spoken words = script (whisper small.en, 0 differences); one voice; captions = script, within 0.35 s of the voice (p95); -14 LUFS, LRA 2.2-2.3; no black frames (only freeze = the end card still); no face in any frame (YuNet + Haar on every 0.25 s, every hit looked at: lamp, hands, bag); Hobo 2.0 in every shot; Susan lines stay inside the approved raw123_H4/raw198_H5 premise, no new claim; no date; US English; offer + 'Tap the link below.' only in ch7; end card Hobo 2.0 + 50% OFF + pouch in the packshot inside the house safe zone; ends on why it fits you; body identical to the other 3 versions (frame diff <= 4.0); shotmatch --coverage 100% (all planned), by eye all phrases match."
+   ]
+  },
+  "LC_261216_Hobo20_Christmas_B076_P01_H2_notinabox.mp4": {
+   "ok": true,
+   "problems": [],
+   "notes": [
+    "53.6-56.4 s (H1; H2 53.1, H3 53.2, H4 53.3): 'with a free pouch wallet and free shipping' - the pouch in 'Rebecca On the stairs.mp4' @12.03 is cut off at the top edge and sits behind the offer card; only a sliver shows until the end card. Better: a shot with the whole pouch in frame (soft).",
+    "22.1-25.2 s proof shot 'Lockable Zippers Brown.MOV' has no audio track: plays silent (render log), so the proof shot has no clip sound (soft).",
+    "7.5-12.0 s BR05: three AI bags in a row (black, tan, beige) - all Hobo 2.0 colours and the story's 'last bags', not another product (noted, not a fault).",
+    "scorecard soft misses: speech 84-86%, longest pause 0.81 s, 1 repeated shot; H1 hook follows no rulebook formula (plan warning).",
+    "checked ok: decodes cleanly; 1080x1920 30 fps; spoken words = script (whisper small.en, 0 differences); one voice; captions = script, within 0.35 s of the voice (p95); -14 LUFS, LRA 2.2-2.3; no black frames (only freeze = the end card still); no face in any frame (YuNet + Haar on every 0.25 s, every hit looked at: lamp, hands, bag); Hobo 2.0 in every shot; Susan lines stay inside the approved raw123_H4/raw198_H5 premise, no new claim; no date; US English; offer + 'Tap the link below.' only in ch7; end card Hobo 2.0 + 50% OFF + pouch in the packshot inside the house safe zone; ends on why it fits you; body identical to the other 3 versions (frame diff <= 4.0); shotmatch --coverage 100% (all planned), by eye all phrases match."
+   ]
+  },
+  "LC_261216_Hobo20_Christmas_B076_P01_H3_notinabox.mp4": {
+   "ok": true,
+   "problems": [],
+   "notes": [
+    "53.6-56.4 s (H1; H2 53.1, H3 53.2, H4 53.3): 'with a free pouch wallet and free shipping' - the pouch in 'Rebecca On the stairs.mp4' @12.03 is cut off at the top edge and sits behind the offer card; only a sliver shows until the end card. Better: a shot with the whole pouch in frame (soft).",
+    "22.1-25.2 s proof shot 'Lockable Zippers Brown.MOV' has no audio track: plays silent (render log), so the proof shot has no clip sound (soft).",
+    "7.5-12.0 s BR05: three AI bags in a row (black, tan, beige) - all Hobo 2.0 colours and the story's 'last bags', not another product (noted, not a fault).",
+    "scorecard soft misses: speech 84-86%, longest pause 0.81 s, 1 repeated shot; H1 hook follows no rulebook formula (plan warning).",
+    "checked ok: decodes cleanly; 1080x1920 30 fps; spoken words = script (whisper small.en, 0 differences); one voice; captions = script, within 0.35 s of the voice (p95); -14 LUFS, LRA 2.2-2.3; no black frames (only freeze = the end card still); no face in any frame (YuNet + Haar on every 0.25 s, every hit looked at: lamp, hands, bag); Hobo 2.0 in every shot; Susan lines stay inside the approved raw123_H4/raw198_H5 premise, no new claim; no date; US English; offer + 'Tap the link below.' only in ch7; end card Hobo 2.0 + 50% OFF + pouch in the packshot inside the house safe zone; ends on why it fits you; body identical to the other 3 versions (frame diff <= 4.0); shotmatch --coverage 100% (all planned), by eye all phrases match."
+   ]
+  },
+  "LC_261216_Hobo20_Christmas_B076_P01_H4_notinabox.mp4": {
+   "ok": true,
+   "problems": [],
+   "notes": [
+    "53.6-56.4 s (H1; H2 53.1, H3 53.2, H4 53.3): 'with a free pouch wallet and free shipping' - the pouch in 'Rebecca On the stairs.mp4' @12.03 is cut off at the top edge and sits behind the offer card; only a sliver shows until the end card. Better: a shot with the whole pouch in frame (soft).",
+    "22.1-25.2 s proof shot 'Lockable Zippers Brown.MOV' has no audio track: plays silent (render log), so the proof shot has no clip sound (soft).",
+    "7.5-12.0 s BR05: three AI bags in a row (black, tan, beige) - all Hobo 2.0 colours and the story's 'last bags', not another product (noted, not a fault).",
+    "scorecard soft misses: speech 84-86%, longest pause 0.81 s, 1 repeated shot; H1 hook follows no rulebook formula (plan warning).",
+    "checked ok: decodes cleanly; 1080x1920 30 fps; spoken words = script (whisper small.en, 0 differences); one voice; captions = script, within 0.35 s of the voice (p95); -14 LUFS, LRA 2.2-2.3; no black frames (only freeze = the end card still); no face in any frame (YuNet + Haar on every 0.25 s, every hit looked at: lamp, hands, bag); Hobo 2.0 in every shot; Susan lines stay inside the approved raw123_H4/raw198_H5 premise, no new claim; no date; US English; offer + 'Tap the link below.' only in ch7; end card Hobo 2.0 + 50% OFF + pouch in the packshot inside the house safe zone; ends on why it fits you; body identical to the other 3 versions (frame diff <= 4.0); shotmatch --coverage 100% (all planned), by eye all phrases match."
+   ]
+  },
+  "LC_261216_Hobo20_Christmas_B076_P02_H1_todinner.mp4": {
+   "ok": false,
+   "problems": [
+    "BLOCKER (body ch1, picture contradicts the words) 5.17-8.20 s: 'you probably picture a bulky tourist crossbody.' plays over the advertised Hobo 2.0 itself, worn crossbody on the eyelet strap, sharp and recognisable (library 'black hobo bag.MOV' @13.0; the segment has no shows_line and shotmatch scored it a label 'match' because crossbody ~ worn). The viewer is told the bulky tourist bag IS this bag (the PLAYBOOK 4r 'one big tote over OUR bag' failure). FIX: in $OUT/_before_hooks/<V02 spec>.json replace that body shot (ch1, ~1.9-5.0 s into V02_c1) with a picture that is neither the Hobo 2.0 nor another bag as hero, e.g. a new AI b-roll of a busy sightseeing square seen from behind / far away (no bag in close-up), or, with no new clip, start BR12 (the candlelit dinner table) at 'you probably picture'; give the segment a shows_line, run projects.py expand and render --only P02H1,P02H2,P02H3,P02H4."
+   ],
+   "notes": [
+    "0.00-1.73 and 3.27-5.17 s: the same action (a hand clipping the two pulls) plays twice within 5 s (IMG_4134 then 'Lockable Zippers black 2') (soft).",
+    "ch3 'On the walk over, it sits across your body' (H1 20.73-22.60 s): IMG_2021 shows the bag on one shoulder, not crossbody; the next shot shows the wide strap (soft).",
+    "scorecard soft misses: speech 80% (<85%), longest pause 0.89 s (between ch4 and ch5, ~35 s), 1 repeated shot.",
+    "checked ok otherwise: decodes; spoken words = script (only 'walkover'/'Hobo 2 .0' ASR spellings); one voice; captions synced; -14 LUFS LRA 2.5; no black frames; no face anywhere; Hobo 2.0 in every shot (AI BR10/BR12/BR13/BR14 match the site packshot); no date; US English; RFID / table strap claims in the packet facts; offer only in ch7; end card 50% OFF; ends on 'you shouldn't have to look like a tourist'; chair-strap proof shot shows the strap round the chair slat; shotmatch --coverage 100%, by eye ~94% (the 3 s blocker)."
+   ]
+  },
+  "LC_261216_Hobo20_Christmas_B076_P02_H2_todinner.mp4": {
+   "ok": false,
+   "problems": [
+    "BLOCKER (body ch1, picture contradicts the words) 5.90-8.93 s: 'you probably picture a bulky tourist crossbody.' plays over the advertised Hobo 2.0 itself, worn crossbody on the eyelet strap, sharp and recognisable (library 'black hobo bag.MOV' @13.0; the segment has no shows_line and shotmatch scored it a label 'match' because crossbody ~ worn). The viewer is told the bulky tourist bag IS this bag (the PLAYBOOK 4r 'one big tote over OUR bag' failure). FIX: in $OUT/_before_hooks/<V02 spec>.json replace that body shot (ch1, ~1.9-5.0 s into V02_c1) with a picture that is neither the Hobo 2.0 nor another bag as hero, e.g. a new AI b-roll of a busy sightseeing square seen from behind / far away (no bag in close-up), or, with no new clip, start BR12 (the candlelit dinner table) at 'you probably picture'; give the segment a shows_line, run projects.py expand and render --only P02H1,P02H2,P02H3,P02H4."
+   ],
+   "notes": [
+    "body vs H1: report.json's 'body differs from H1 (body match 60.2)' on H2/H4 is a false alarm: frame-exact compare of all 26 body shots, max mean diff 5.2 (same body).",
+    "H2 and H3 open on near-identical pictures (the black bag hanging from its eyelet strap in the same white dining room) (soft).",
+    "ch3 'On the walk over, it sits across your body' (H1 20.73-22.60 s): IMG_2021 shows the bag on one shoulder, not crossbody; the next shot shows the wide strap (soft).",
+    "scorecard soft misses: speech 80% (<85%), longest pause 0.89 s (between ch4 and ch5, ~35 s), 1 repeated shot.",
+    "checked ok otherwise: decodes; spoken words = script (only 'walkover'/'Hobo 2 .0' ASR spellings); one voice; captions synced; -14 LUFS LRA 2.5; no black frames; no face anywhere; Hobo 2.0 in every shot (AI BR10/BR12/BR13/BR14 match the site packshot); no date; US English; RFID / table strap claims in the packet facts; offer only in ch7; end card 50% OFF; ends on 'you shouldn't have to look like a tourist'; chair-strap proof shot shows the strap round the chair slat; shotmatch --coverage 100%, by eye ~94% (the 3 s blocker)."
+   ]
+  },
+  "LC_261216_Hobo20_Christmas_B076_P02_H3_todinner.mp4": {
+   "ok": false,
+   "problems": [
+    "BLOCKER (body ch1, picture contradicts the words) 4.40-7.43 s: 'you probably picture a bulky tourist crossbody.' plays over the advertised Hobo 2.0 itself, worn crossbody on the eyelet strap, sharp and recognisable (library 'black hobo bag.MOV' @13.0; the segment has no shows_line and shotmatch scored it a label 'match' because crossbody ~ worn). The viewer is told the bulky tourist bag IS this bag (the PLAYBOOK 4r 'one big tote over OUR bag' failure). FIX: in $OUT/_before_hooks/<V02 spec>.json replace that body shot (ch1, ~1.9-5.0 s into V02_c1) with a picture that is neither the Hobo 2.0 nor another bag as hero, e.g. a new AI b-roll of a busy sightseeing square seen from behind / far away (no bag in close-up), or, with no new clip, start BR12 (the candlelit dinner table) at 'you probably picture'; give the segment a shows_line, run projects.py expand and render --only P02H1,P02H2,P02H3,P02H4."
+   ],
+   "notes": [
+    "H2 and H3 open on near-identical pictures (the black bag hanging from its eyelet strap in the same white dining room) (soft).",
+    "ch3 'On the walk over, it sits across your body' (H1 20.73-22.60 s): IMG_2021 shows the bag on one shoulder, not crossbody; the next shot shows the wide strap (soft).",
+    "scorecard soft misses: speech 80% (<85%), longest pause 0.89 s (between ch4 and ch5, ~35 s), 1 repeated shot.",
+    "checked ok otherwise: decodes; spoken words = script (only 'walkover'/'Hobo 2 .0' ASR spellings); one voice; captions synced; -14 LUFS LRA 2.5; no black frames; no face anywhere; Hobo 2.0 in every shot (AI BR10/BR12/BR13/BR14 match the site packshot); no date; US English; RFID / table strap claims in the packet facts; offer only in ch7; end card 50% OFF; ends on 'you shouldn't have to look like a tourist'; chair-strap proof shot shows the strap round the chair slat; shotmatch --coverage 100%, by eye ~94% (the 3 s blocker)."
+   ]
+  },
+  "LC_261216_Hobo20_Christmas_B076_P02_H4_todinner.mp4": {
+   "ok": false,
+   "problems": [
+    "BLOCKER (body ch1, picture contradicts the words) 5.63-8.67 s: 'you probably picture a bulky tourist crossbody.' plays over the advertised Hobo 2.0 itself, worn crossbody on the eyelet strap, sharp and recognisable (library 'black hobo bag.MOV' @13.0; the segment has no shows_line and shotmatch scored it a label 'match' because crossbody ~ worn). The viewer is told the bulky tourist bag IS this bag (the PLAYBOOK 4r 'one big tote over OUR bag' failure). FIX: in $OUT/_before_hooks/<V02 spec>.json replace that body shot (ch1, ~1.9-5.0 s into V02_c1) with a picture that is neither the Hobo 2.0 nor another bag as hero, e.g. a new AI b-roll of a busy sightseeing square seen from behind / far away (no bag in close-up), or, with no new clip, start BR12 (the candlelit dinner table) at 'you probably picture'; give the segment a shows_line, run projects.py expand and render --only P02H1,P02H2,P02H3,P02H4."
+   ],
+   "notes": [
+    "body vs H1: report.json's 'body differs from H1 (body match 60.2)' on H2/H4 is a false alarm: frame-exact compare of all 26 body shots, max mean diff 5.2 (same body).",
+    "ch3 'On the walk over, it sits across your body' (H1 20.73-22.60 s): IMG_2021 shows the bag on one shoulder, not crossbody; the next shot shows the wide strap (soft).",
+    "scorecard soft misses: speech 80% (<85%), longest pause 0.89 s (between ch4 and ch5, ~35 s), 1 repeated shot.",
+    "checked ok otherwise: decodes; spoken words = script (only 'walkover'/'Hobo 2 .0' ASR spellings); one voice; captions synced; -14 LUFS LRA 2.5; no black frames; no face anywhere; Hobo 2.0 in every shot (AI BR10/BR12/BR13/BR14 match the site packshot); no date; US English; RFID / table strap claims in the packet facts; offer only in ch7; end card 50% OFF; ends on 'you shouldn't have to look like a tourist'; chair-strap proof shot shows the strap round the chair slat; shotmatch --coverage 100%, by eye ~94% (the 3 s blocker)."
+   ]
+  },
+  "LC_261216_Hobo20_Christmas_B076_P03_H1_triphome.mp4": {
+   "ok": true,
+   "problems": [],
+   "notes": [
+    "ch3 'Your phone goes in a pocket inside,' (21.13-22.97 s): IMG_8803 shows the phone going to the OUTSIDE side zip, not a pocket inside; better an inner-pocket shot (packet tag inside, 88 moments) (soft).",
+    "ch7 'So if your trips always start with a messy bag,' (44.47-45.32 s): Dump Bag.mp4 @28.6 opens on ~0.8 s of a black bag being shaken out - blurred, but it can read as the advertised black bag being the messy one; start the clip ~1 s later (@29.6) so only the heap shows (soft).",
+    "ch6 'and it's in your hand.' (42.63-44.47 s) shows a phone leaving the back pocket while the line is about the ID (soft).",
+    "'One pull on the back zip' (~41-43 s): 'pull' is soft; 4 of 8 ASR passes heard 'pole' - worth one listen (soft).",
+    "ch5 coffee shot (orchestrator's item, H1 34.70-36.23 s): checked every 0.25 s and full-res at 35.2 s: no chin or face (neck + necklace only at the top edge); the cup enters at ~36.0 s on the word 'coffee' (36.02 s), on screen ~0.25 s.",
+    "proof shot ch2 'RDIF Credit Cards Back Pocket.MOV' has no audio track: silent (soft). Scorecard soft misses: longest pause 0.87 s, speech 85%.",
+    "checked ok otherwise: decodes; spoken words = the plan's hook + script; one voice; captions synced; -14 LUFS LRA 1.8; no black frames; no face anywhere (airport/plane/street AI people from behind or far away); AI bags (BR15-BR20) match the site packshot; no date ('the holidays', 'in the morning' only); US English; offer only in ch8; end card 50% OFF; ends on why it fits you; body identical across versions (frame diff <= 6.4); shotmatch --coverage 100%."
+   ]
+  },
+  "LC_261216_Hobo20_Christmas_B076_P03_H2_triphome.mp4": {
+   "ok": true,
+   "problems": [],
+   "notes": [
+    "ch3 'Your phone goes in a pocket inside,' (20.83-22.67 s): IMG_8803 shows the phone going to the OUTSIDE side zip, not a pocket inside; better an inner-pocket shot (packet tag inside, 88 moments) (soft).",
+    "ch7 'So if your trips always start with a messy bag,' (44.17-45.02 s): Dump Bag.mp4 @28.6 opens on ~0.8 s of a black bag being shaken out - blurred, but it can read as the advertised black bag being the messy one; start the clip ~1 s later (@29.6) so only the heap shows (soft).",
+    "ch6 'and it's in your hand.' (42.33-44.17 s) shows a phone leaving the back pocket while the line is about the ID (soft).",
+    "'One pull on the back zip' (~41-43 s): 'pull' is soft; 4 of 8 ASR passes heard 'pole' - worth one listen (soft).",
+    "ch5 coffee shot (orchestrator's item, H1 34.70-36.23 s): checked every 0.25 s and full-res at 35.2 s: no chin or face (neck + necklace only at the top edge); the cup enters at ~36.0 s on the word 'coffee' (36.02 s), on screen ~0.25 s.",
+    "proof shot ch2 'RDIF Credit Cards Back Pocket.MOV' has no audio track: silent (soft). Scorecard soft misses: longest pause 0.87 s, speech 85%.",
+    "checked ok otherwise: decodes; spoken words = the plan's hook + script; one voice; captions synced; -14 LUFS LRA 1.8; no black frames; no face anywhere (airport/plane/street AI people from behind or far away); AI bags (BR15-BR20) match the site packshot; no date ('the holidays', 'in the morning' only); US English; offer only in ch8; end card 50% OFF; ends on why it fits you; body identical across versions (frame diff <= 6.4); shotmatch --coverage 100%."
+   ]
+  },
+  "LC_261216_Hobo20_Christmas_B076_P03_H3_triphome.mp4": {
+   "ok": false,
+   "problems": [
+    "BLOCKER (hook, first 3 s) 1.37-2.80 s 'at the bottom of your bag?': the picture is a DIFFERENT bag as the full-frame hero ('Black hole.mov': an open black tote with a magnetic snap tab, two thin handles, dark fabric lining and no zip top - not the Hobo 2.0, though the library files it under HOBO 2.0); and 0.00-1.37 s 'Still digging for your ID' shows a hand digging inside the Hobo 2.0 itself (eyelet strap, grey lining), i.e. the advertised bag as the problem. Breaks 'ONE bag on screen / the product shown is the product named' and makes our bag the culprit. FIX: re-cut the hook in $OUT/LC_261216_Hobo20_Christmas_B076_P03_H3_triphome.json with pictures of the mess that show neither another bag nor the Hobo 2.0 as the culprit - e.g. Dump Bag.mp4 at its heap-only moment (clip_index 34.62 'bag contents dumped on table, bag not in view') under 'at the bottom of your bag?' and a hand searching that heap for 'Still digging for your ID' (or an AI b-roll of the same, no bag in view); then render --only P03H3."
+   ],
+   "notes": [
+    "ch3 'Your phone goes in a pocket inside,' (20.47-22.31 s): IMG_8803 shows the phone going to the OUTSIDE side zip, not a pocket inside; better an inner-pocket shot (packet tag inside, 88 moments) (soft).",
+    "ch7 'So if your trips always start with a messy bag,' (43.80-44.65 s): Dump Bag.mp4 @28.6 opens on ~0.8 s of a black bag being shaken out - blurred, but it can read as the advertised black bag being the messy one; start the clip ~1 s later (@29.6) so only the heap shows (soft).",
+    "ch6 'and it's in your hand.' (41.97-43.81 s) shows a phone leaving the back pocket while the line is about the ID (soft).",
+    "'One pull on the back zip' (~41-43 s): 'pull' is soft; 4 of 8 ASR passes heard 'pole' - worth one listen (soft).",
+    "ch5 coffee shot (orchestrator's item, H1 34.70-36.23 s): checked every 0.25 s and full-res at 35.2 s: no chin or face (neck + necklace only at the top edge); the cup enters at ~36.0 s on the word 'coffee' (36.02 s), on screen ~0.25 s.",
+    "proof shot ch2 'RDIF Credit Cards Back Pocket.MOV' has no audio track: silent (soft). Scorecard soft misses: longest pause 0.87 s, speech 85%.",
+    "checked ok otherwise: decodes; spoken words = the plan's hook + script; one voice; captions synced; -14 LUFS LRA 1.8; no black frames; no face anywhere (airport/plane/street AI people from behind or far away); AI bags (BR15-BR20) match the site packshot; no date ('the holidays', 'in the morning' only); US English; offer only in ch8; end card 50% OFF; ends on why it fits you; body identical across versions (frame diff <= 6.4); shotmatch --coverage 100%."
+   ]
+  },
+  "LC_261216_Hobo20_Christmas_B076_P03_H4_triphome.mp4": {
+   "ok": true,
+   "problems": [],
+   "notes": [
+    "ch3 'Your phone goes in a pocket inside,' (22.37-24.21 s): IMG_8803 shows the phone going to the OUTSIDE side zip, not a pocket inside; better an inner-pocket shot (packet tag inside, 88 moments) (soft).",
+    "ch7 'So if your trips always start with a messy bag,' (45.70-46.55 s): Dump Bag.mp4 @28.6 opens on ~0.8 s of a black bag being shaken out - blurred, but it can read as the advertised black bag being the messy one; start the clip ~1 s later (@29.6) so only the heap shows (soft).",
+    "ch6 'and it's in your hand.' (43.87-45.71 s) shows a phone leaving the back pocket while the line is about the ID (soft).",
+    "'One pull on the back zip' (~41-43 s): 'pull' is soft; 4 of 8 ASR passes heard 'pole' - worth one listen (soft).",
+    "ch5 coffee shot (orchestrator's item, H1 34.70-36.23 s): checked every 0.25 s and full-res at 35.2 s: no chin or face (neck + necklace only at the top edge); the cup enters at ~36.0 s on the word 'coffee' (36.02 s), on screen ~0.25 s.",
+    "proof shot ch2 'RDIF Credit Cards Back Pocket.MOV' has no audio track: silent (soft). Scorecard soft misses: longest pause 0.87 s, speech 85%.",
+    "checked ok otherwise: decodes; spoken words = the plan's hook + script; one voice; captions synced; -14 LUFS LRA 1.8; no black frames; no face anywhere (airport/plane/street AI people from behind or far away); AI bags (BR15-BR20) match the site packshot; no date ('the holidays', 'in the morning' only); US English; offer only in ch8; end card 50% OFF; ends on why it fits you; body identical across versions (frame diff <= 6.4); shotmatch --coverage 100%."
+   ]
+  },
+  "ad_copy.csv": {
+   "ok": false,
+   "problems": [
+    "headline_1 'Christmas Gift Sorted' (P01 H1-H4 rows) and 'Christmas Gift Sorted: The Hobo 2.0' (P03 H1-H4 rows): 'sorted' (= taken care of) is British/Australian, not US English (Julian 2026-12-07 hard rule; the us_english regex only catches spellings, so make_batch check passes it). FIX: e.g. 'Christmas Gift, Done' (20) and 'Her Christmas Gift, Done: Hobo 2.0' (34), then python3 pipeline/make_batch.py check --out $OUT."
+   ],
+   "notes": [
+    "checked ok: 12 rows, ad_name exactly the 12 files, hook_first_line = each version's spoken hook (P03 order as plan.json); primary_text_1 75-96 chars (<=125), headlines <=35 (<=40), descriptions <=26 (<=30); 1 emoji; no em dash; no price figures; 'free shipping' wording; no dates; facts all in the packet; make_batch.py check ok (186 checked, 0 problems).",
+    "soft: P01 primary_text_1 'Most gifts end up in a drawer.' is an unprovable generalisation and P01's copy never mentions Susan's story; P03 primary_text_1 leads with the RFID lining, which the P03 video never mentions; primary_text_2 'the perfect Christmas gift' uses a soft-banned hype word."
+   ]
+  }
+ },
+ "resolved_before_upload": [
+  "P02 (all 4): 'you probably picture a bulky tourist crossbody' no longer plays over our bag: the candlelit dinner table (BR12) from that phrase on",
+  "P03 H3 hook: the different bag ('Black hole', now marked unusable in clip_index) and the hand in our bag are gone: hands in the spilled heap (Dump Bag @29.6), no bag in view",
+  "P03 (all 4): 'messy bag' starts on the heap (@33.0), not on a bag being shaken out",
+  "P03 c5: the coffee shot is cropped (zoom 1.24, focus 0.64) so no chin shows",
+  "ad copy: 'Christmas Gift, Done' (not British 'Sorted'), no 'perfect' gift line"
+ ]
+}

@@ -1,0 +1,2066 @@
+{
+ "batch": "B076",
+ "note": "block_s = seconds inside the voice take's block (the render's own word timings); every row is one shot pinned to its first word ({'at': n}) and carries shows_line",
+ "projects": {
+  "P01": {
+   "title": "Susan: not in a box",
+   "spec": "LC_261216_Hobo20_Christmas_B076_V01_notinabox.json",
+   "hooks": {
+    "H1": [
+     {
+      "kind": "hook",
+      "chapter": null,
+      "beat": null,
+      "phrase": "I'm closing my workshop,",
+      "at_word": 0,
+      "block_s": [
+       0.0,
+       1.77
+      ],
+      "seconds": 1.77,
+      "picture": "AI BR01: Susan from behind at her workbench lowers the bag into a kraft box",
+      "source": "AI b-roll BR01",
+      "src": "broll/BR01.mp4",
+      "src_name": "BR01",
+      "src_start": 0.0,
+      "framing": "as shot",
+      "proof_natural_sound": false,
+      "shows_line": "I'm closing my workshop,",
+      "label": "MY LAST BAGS"
+     },
+     {
+      "kind": "hook",
+      "chapter": null,
+      "beat": null,
+      "phrase": "and my last bags shouldn't sit in boxes.",
+      "at_word": 4,
+      "block_s": [
+       1.77,
+       4.49
+      ],
+      "seconds": 2.72,
+      "picture": "AI BR01 closer: the bag settling into the box, more boxes stacked behind",
+      "source": "AI b-roll BR01",
+      "src": "broll/BR01.mp4",
+      "src_name": "BR01",
+      "src_start": 2.0,
+      "framing": "closer",
+      "proof_natural_sound": false,
+      "shows_line": "and my last bags shouldn't sit in boxes."
+     }
+    ],
+    "H2": [
+     {
+      "kind": "hook",
+      "chapter": null,
+      "beat": null,
+      "phrase": "What happens to my last bags",
+      "at_word": 0,
+      "block_s": [
+       0.0,
+       2.09
+      ],
+      "seconds": 2.09,
+      "picture": "AI BR02: dusk in the workshop, Susan from behind carries a bag toward the door",
+      "source": "AI b-roll BR02",
+      "src": "broll/BR02.mp4",
+      "src_name": "BR02",
+      "src_start": 0.0,
+      "framing": "as shot",
+      "proof_natural_sound": false,
+      "shows_line": "What happens to my last bags",
+      "label": "THE LAST BAGS"
+     },
+     {
+      "kind": "hook",
+      "chapter": null,
+      "beat": null,
+      "phrase": "when my workshop closes?",
+      "at_word": 6,
+      "block_s": [
+       2.09,
+       4.01
+      ],
+      "seconds": 1.92,
+      "picture": "AI BR02 closer: the bench lamp goes off, the empty workshop",
+      "source": "AI b-roll BR02",
+      "src": "broll/BR02.mp4",
+      "src_name": "BR02",
+      "src_start": 2.6,
+      "framing": "closer",
+      "proof_natural_sound": false,
+      "shows_line": "when my workshop closes?"
+     }
+    ],
+    "H3": [
+     {
+      "kind": "hook",
+      "chapter": null,
+      "beat": null,
+      "phrase": "Before you buy a Christmas gift,",
+      "at_word": 0,
+      "block_s": [
+       0.0,
+       1.93
+      ],
+      "seconds": 1.93,
+      "picture": "AI BR03: lit Christmas shopping street at dusk, woman from behind with the bag",
+      "source": "AI b-roll BR03",
+      "src": "broll/BR03.mp4",
+      "src_name": "BR03",
+      "src_start": 0.0,
+      "framing": "as shot",
+      "proof_natural_sound": false,
+      "shows_line": "Before you buy a Christmas gift,",
+      "label": "BEFORE YOU BUY"
+     },
+     {
+      "kind": "hook",
+      "chapter": null,
+      "beat": null,
+      "phrase": "hear why my workshop is closing.",
+      "at_word": 6,
+      "block_s": [
+       1.93,
+       4.1
+      ],
+      "seconds": 2.17,
+      "picture": "AI BR02: the workshop at dusk, lamp off",
+      "source": "AI b-roll BR02",
+      "src": "broll/BR02.mp4",
+      "src_name": "BR02",
+      "src_start": 2.6,
+      "framing": "as shot",
+      "proof_natural_sound": false,
+      "shows_line": "hear why my workshop is closing."
+     }
+    ],
+    "H4": [
+     {
+      "kind": "hook",
+      "chapter": null,
+      "beat": null,
+      "phrase": "Watch two gold zips clip together",
+      "at_word": 0,
+      "block_s": [
+       0.0,
+       2.47
+      ],
+      "seconds": 2.47,
+      "picture": "macro: fingers bring the two gold pulls together and clip them",
+      "source": "library",
+      "src": "1d-NfhyXONZdjfr9UBSKd99VUPx9mK7HB",
+      "src_name": "Brridget Lockable Zippers.mov",
+      "src_start": 8.0,
+      "framing": "as shot",
+      "proof_natural_sound": false,
+      "shows_line": "Watch two gold zips clip together",
+      "label": "WATCH THE ZIPS"
+     },
+     {
+      "kind": "hook",
+      "chapter": null,
+      "beat": null,
+      "phrase": "on one of my last bags.",
+      "at_word": 6,
+      "block_s": [
+       2.47,
+       4.17
+      ],
+      "seconds": 1.7,
+      "picture": "a hand lifts the whole tan bag by its strap",
+      "source": "library",
+      "src": "1M38-LkFDDMV8AIgzC2Swo67wl8wCDbOs",
+      "src_name": "Brown Quality Hobo.MOV",
+      "src_start": 0.2,
+      "framing": "as shot",
+      "proof_natural_sound": false,
+      "shows_line": "on one of my last bags."
+     }
+    ]
+   },
+   "body": [
+    {
+     "kind": "body",
+     "chapter": 1,
+     "beat": "who",
+     "phrase": "I'm Susan, and I've made bags most of my life.",
+     "at_word": 0,
+     "block_s": [
+      0.0,
+      2.99
+     ],
+     "seconds": 2.99,
+     "picture": "AI BR04: Susan from behind at the bench, working on a bag",
+     "source": "AI b-roll BR04",
+     "src": "broll/BR04.mp4",
+     "src_name": "BR04",
+     "src_start": 0.0,
+     "framing": "as shot",
+     "proof_natural_sound": false,
+     "shows_line": "I'm Susan, and I've made bags most of my life."
+    },
+    {
+     "kind": "body",
+     "chapter": 1,
+     "beat": "who",
+     "phrase": "Now my workshop is done for good,",
+     "at_word": 10,
+     "block_s": [
+      2.99,
+      5.13
+     ],
+     "seconds": 2.14,
+     "picture": "AI BR05: the cleared workbench, taped boxes, tools packed away",
+     "source": "AI b-roll BR05",
+     "src": "broll/BR05.mp4",
+     "src_name": "BR05",
+     "src_start": 0.0,
+     "framing": "as shot",
+     "proof_natural_sound": false,
+     "shows_line": "Now my workshop is done for good,"
+    },
+    {
+     "kind": "body",
+     "chapter": 1,
+     "beat": "who",
+     "phrase": "and these are the last bags I'll ever make.",
+     "at_word": 17,
+     "block_s": [
+      5.13,
+      7.49
+     ],
+     "seconds": 2.36,
+     "picture": "AI BR05 closer: the last bags standing in a row on the bench",
+     "source": "AI b-roll BR05",
+     "src": "broll/BR05.mp4",
+     "src_name": "BR05",
+     "src_start": 2.5,
+     "framing": "closer",
+     "proof_natural_sound": false,
+     "shows_line": "and these are the last bags I'll ever make."
+    },
+    {
+     "kind": "body",
+     "chapter": 2,
+     "beat": "reason",
+     "phrase": "Right now they're sitting in boxes, and that bothers me.",
+     "at_word": 0,
+     "block_s": [
+      0.0,
+      3.19
+     ],
+     "seconds": 3.19,
+     "picture": "AI BR06: open kraft boxes on a workshop shelf, bags in tissue",
+     "source": "AI b-roll BR06",
+     "src": "broll/BR06.mp4",
+     "src_name": "BR06",
+     "src_start": 0.0,
+     "framing": "as shot",
+     "proof_natural_sound": false,
+     "shows_line": "Right now they're sitting in boxes, and that bothers me."
+    },
+    {
+     "kind": "body",
+     "chapter": 2,
+     "beat": "reason",
+     "phrase": "A bag isn't made for a shelf.",
+     "at_word": 10,
+     "block_s": [
+      3.19,
+      4.75
+     ],
+     "seconds": 1.56,
+     "picture": "AI BR06 closer: one bag standing alone on the shelf",
+     "source": "AI b-roll BR06",
+     "src": "broll/BR06.mp4",
+     "src_name": "BR06",
+     "src_start": 3.3,
+     "framing": "closer",
+     "proof_natural_sound": false,
+     "shows_line": "A bag isn't made for a shelf."
+    },
+    {
+     "kind": "body",
+     "chapter": 2,
+     "beat": "reason",
+     "phrase": "It's made to go out with you every day.",
+     "at_word": 17,
+     "block_s": [
+      4.75,
+      6.65
+     ],
+     "seconds": 1.9,
+     "picture": "woman from behind opens her front door and walks out, tan bag on her",
+     "source": "library",
+     "src": "1l_GYJnpNEqrS2BuutK1A_35vU4byegSH",
+     "src_name": "Bridget Styling Broll Ending.mov",
+     "src_start": 15.3,
+     "framing": "as shot",
+     "proof_natural_sound": false,
+     "shows_line": "It's made to go out with you every day."
+    },
+    {
+     "kind": "body",
+     "chapter": 3,
+     "beat": "promise",
+     "phrase": "So picture this one on a busy street.",
+     "at_word": 0,
+     "block_s": [
+      0.0,
+      2.07
+     ],
+     "seconds": 2.07,
+     "picture": "AI BR07: busy winter street, woman from behind walks into the crowd, bag on shoulder",
+     "source": "AI b-roll BR07",
+     "src": "broll/BR07.mp4",
+     "src_name": "BR07",
+     "src_start": 0.0,
+     "framing": "as shot",
+     "proof_natural_sound": false,
+     "shows_line": "So picture this one on a busy street."
+    },
+    {
+     "kind": "body",
+     "chapter": 3,
+     "beat": "promise",
+     "phrase": "You pull the two gold zips to the middle",
+     "at_word": 8,
+     "block_s": [
+      2.07,
+      3.51
+     ],
+     "seconds": 1.44,
+     "picture": "two hands pull the tan bag's two gold zip pulls to the middle",
+     "source": "library",
+     "src": "19cgwEd63jVplBoRJPdC_oQXXzCUwB_Bm",
+     "src_name": "Zipper locks_2605.mov",
+     "src_start": 6.4,
+     "framing": "as shot",
+     "proof_natural_sound": false,
+     "shows_line": "You pull the two gold zips to the middle"
+    },
+    {
+     "kind": "body",
+     "chapter": 3,
+     "beat": "promise",
+     "phrase": "and clip them together. The top stays shut,",
+     "at_word": 17,
+     "block_s": [
+      3.51,
+      6.59
+     ],
+     "seconds": 3.08,
+     "picture": "PROOF: fingers clip the two gold pulls together, then the clipped pulls held (own sound)",
+     "source": "library",
+     "src": "11poF1pVppESMbpDqGtIrZTpBoR9ut1pK",
+     "src_name": "Lockable Zippers Brown.MOV",
+     "src_start": 0.25,
+     "framing": "as shot",
+     "proof_natural_sound": true,
+     "shows_line": "and clip them together. The top stays shut,"
+    },
+    {
+     "kind": "body",
+     "chapter": 3,
+     "beat": "promise",
+     "phrase": "so a quick hand in a crowd can't just unzip it.",
+     "at_word": 25,
+     "block_s": [
+      6.59,
+      9.63
+     ],
+     "seconds": 3.04,
+     "picture": "AI BR07 closer: the bag on her shoulder, pulls clipped, people brushing past",
+     "source": "AI b-roll BR07",
+     "src": "broll/BR07.mp4",
+     "src_name": "BR07",
+     "src_start": 1.85,
+     "framing": "closer",
+     "proof_natural_sound": false,
+     "shows_line": "so a quick hand in a crowd can't just unzip it."
+    },
+    {
+     "kind": "body",
+     "chapter": 4,
+     "beat": "second_promise",
+     "phrase": "It comes with two straps.",
+     "at_word": 0,
+     "block_s": [
+      0.0,
+      1.53
+     ],
+     "seconds": 1.53,
+     "picture": "a hand holds up the extra crossbody strap, still banded as it comes",
+     "source": "library",
+     "src": "1_i6NIha8DuiazqV7RMQoF7ExwjxhkOcE",
+     "src_name": "Additional Crossbody Strap Beige.MOV",
+     "src_start": 0.3,
+     "framing": "as shot",
+     "proof_natural_sound": false,
+     "shows_line": "It comes with two straps."
+    },
+    {
+     "kind": "body",
+     "chapter": 4,
+     "beat": "second_promise",
+     "phrase": "The wide one goes across your body for a long day out.",
+     "at_word": 5,
+     "block_s": [
+      1.53,
+      4.39
+     ],
+     "seconds": 2.86,
+     "picture": "woman from behind outdoors, tan bag worn crossbody on the wide strap",
+     "source": "library",
+     "src": "1-R2UFCpKUZMrIeo7eHYDevhGQTdVklhB",
+     "src_name": "Crossbody Brown Lifestyle.mov",
+     "src_start": 0.15,
+     "framing": "as shot",
+     "proof_natural_sound": false,
+     "shows_line": "The wide one goes across your body for a long day out."
+    },
+    {
+     "kind": "body",
+     "chapter": 4,
+     "beat": "second_promise",
+     "phrase": "The handbag strap is for",
+     "at_word": 17,
+     "block_s": [
+      4.39,
+      6.05
+     ],
+     "seconds": 1.66,
+     "picture": "hand holds the beige bag up by its short handbag strap",
+     "source": "library",
+     "src": "1EUn2G9e3MybyEgwQsdUaXgsbXu3bQXfa",
+     "src_name": "Beige 360 up close Features Quality.MOV",
+     "src_start": 4.6,
+     "framing": "as shot",
+     "proof_natural_sound": false,
+     "shows_line": "The handbag strap is for"
+    },
+    {
+     "kind": "body",
+     "chapter": 4,
+     "beat": "second_promise",
+     "phrase": "when you'd rather carry it in your hand.",
+     "at_word": 22,
+     "block_s": [
+      6.05,
+      7.78
+     ],
+     "seconds": 1.73,
+     "picture": "walking POV: the beige bag carried low in her hand over stone paving",
+     "source": "library",
+     "src": "16-1eaSQSybKUtf0TcgNFBFNdyTEMBreh",
+     "src_name": "Walking Beige .MOV",
+     "src_start": 0.3,
+     "framing": "as shot",
+     "proof_natural_sound": false,
+     "shows_line": "when you'd rather carry it in your hand."
+    },
+    {
+     "kind": "body",
+     "chapter": 5,
+     "beat": "same",
+     "phrase": "My last bags are all the same soft hobo,",
+     "at_word": 0,
+     "block_s": [
+      0.0,
+      2.83
+     ],
+     "seconds": 2.83,
+     "picture": "a hand squeezes the soft tan hobo, it gives under her fingers",
+     "source": "library",
+     "src": "1dyAIstYitFS0YKZ9X5p7spKw_fIiddi4",
+     "src_name": "Brown Bag Quality Touch Leather.MOV",
+     "src_start": 2.0,
+     "framing": "as shot",
+     "proof_natural_sound": false,
+     "shows_line": "My last bags are all the same soft hobo,"
+    },
+    {
+     "kind": "body",
+     "chapter": 5,
+     "beat": "same",
+     "phrase": "with the same gold zips",
+     "at_word": 9,
+     "block_s": [
+      2.83,
+      4.69
+     ],
+     "seconds": 1.86,
+     "picture": "macro: the long gold side zip and its pull on tan leather",
+     "source": "library",
+     "src": "1f6kyaiBCEWKytXqZIqUsR1vZ6dL0HyAl",
+     "src_name": "Bagexteriorstitching_2604.mov",
+     "src_start": 21.3,
+     "framing": "as shot",
+     "proof_natural_sound": false,
+     "shows_line": "with the same gold zips"
+    },
+    {
+     "kind": "body",
+     "chapter": 5,
+     "beat": "same",
+     "phrase": "and both straps.",
+     "at_word": 14,
+     "block_s": [
+      4.69,
+      6.26
+     ],
+     "seconds": 1.57,
+     "picture": "black bag swinging from its studded strap, the second strap hanging below",
+     "source": "library",
+     "src": "1FFnl2Gi3bfeQMOyhEvvh1BuvE_DQA61K",
+     "src_name": "FullSizeRender (13).mp4",
+     "src_start": 0.3,
+     "framing": "as shot",
+     "proof_natural_sound": false,
+     "shows_line": "and both straps."
+    },
+    {
+     "kind": "body",
+     "chapter": 6,
+     "beat": "you",
+     "phrase": "So if you've been waiting for the right bag,",
+     "at_word": 0,
+     "block_s": [
+      0.0,
+      1.81
+     ],
+     "seconds": 1.81,
+     "picture": "the tan bag turns slowly on its strap against white boards",
+     "source": "library",
+     "src": "17JXQLQU4bS5fd5-W79STr0a0vUgmdbpu",
+     "src_name": "Brown Hobo Quality.MOV",
+     "src_start": 0.3,
+     "framing": "as shot",
+     "proof_natural_sound": false,
+     "shows_line": "So if you've been waiting for the right bag,"
+    },
+    {
+     "kind": "body",
+     "chapter": 6,
+     "beat": "you",
+     "phrase": "or a gift someone will carry every day,",
+     "at_word": 9,
+     "block_s": [
+      1.81,
+      4.01
+     ],
+     "seconds": 2.2,
+     "picture": "AI BR08 closer: the bag in an open gift box with tissue and ribbon",
+     "source": "AI b-roll BR08",
+     "src": "broll/BR08.mp4",
+     "src_name": "BR08",
+     "src_start": 2.6,
+     "framing": "closer",
+     "proof_natural_sound": false,
+     "shows_line": "or a gift someone will carry every day,"
+    },
+    {
+     "kind": "body",
+     "chapter": 6,
+     "beat": "you",
+     "phrase": "this is it.",
+     "at_word": 17,
+     "block_s": [
+      4.01,
+      5.37
+     ],
+     "seconds": 1.36,
+     "picture": "tan bag worn at her hip, her hand resting on it",
+     "source": "library",
+     "src": "102anEGqkM2gnS6c0FR615wAqdjCFVxhR",
+     "src_name": "Bridget Broll Quality Bag Leather Touch.mp4",
+     "src_start": 1.0,
+     "framing": "as shot",
+     "proof_natural_sound": false,
+     "shows_line": "this is it."
+    },
+    {
+     "kind": "body",
+     "chapter": 6,
+     "beat": "you",
+     "phrase": "I'd much rather see it wrapped under a tree",
+     "at_word": 20,
+     "block_s": [
+      5.37,
+      7.21
+     ],
+     "seconds": 1.84,
+     "picture": "AI BR08 wide: lit Christmas tree, wrapped gifts, the boxed bag beneath",
+     "source": "AI b-roll BR08",
+     "src": "broll/BR08.mp4",
+     "src_name": "BR08",
+     "src_start": 0.0,
+     "framing": "as shot",
+     "proof_natural_sound": false,
+     "shows_line": "I'd much rather see it wrapped under a tree"
+    },
+    {
+     "kind": "body",
+     "chapter": 6,
+     "beat": "you",
+     "phrase": "than sitting in my workshop.",
+     "at_word": 29,
+     "block_s": [
+      7.21,
+      8.81
+     ],
+     "seconds": 1.6,
+     "picture": "AI BR09: the bag alone on the dim, cleared workbench",
+     "source": "AI b-roll BR09",
+     "src": "broll/BR09.mp4",
+     "src_name": "BR09",
+     "src_start": 0.0,
+     "framing": "as shot",
+     "proof_natural_sound": false,
+     "shows_line": "than sitting in my workshop."
+    },
+    {
+     "kind": "body",
+     "chapter": 7,
+     "beat": "offer",
+     "phrase": "So every one of them is 50% off right now,",
+     "at_word": 0,
+     "block_s": [
+      0.0,
+      2.51
+     ],
+     "seconds": 2.51,
+     "picture": "tan bag on a garden bench, front pocket (offer)",
+     "source": "library",
+     "src": "1PkP56aGjs6ZI2Hr3tRpJz4Qyy8hSN5qT",
+     "src_name": "Ashley Restaurant Table Strap.mp4",
+     "src_start": 12.6,
+     "framing": "as shot",
+     "proof_natural_sound": false,
+     "shows_line": "So every one of them is 50% off right now,"
+    },
+    {
+     "kind": "body",
+     "chapter": 7,
+     "beat": "offer",
+     "phrase": "with a free pouch wallet and free shipping.",
+     "at_word": 10,
+     "block_s": [
+      2.51,
+      6.15
+     ],
+     "seconds": 3.64,
+     "picture": "the pouch wallet lifted over the open bag",
+     "source": "library",
+     "src": "1Ab1D8bOZCBzW1vZUVcKHQFd_lwZjCQ4B",
+     "src_name": "Rebecca On the stairs.mp4",
+     "src_start": 12.8,
+     "framing": "as shot",
+     "proof_natural_sound": false,
+     "shows_line": "with a free pouch wallet and free shipping."
+    },
+    {
+     "kind": "body",
+     "chapter": 7,
+     "beat": "offer",
+     "phrase": "Tap the link below.",
+     "at_word": 18,
+     "block_s": [
+      6.15,
+      7.9
+     ],
+     "seconds": 1.75,
+     "picture": "packshot: the bag and the pouch wallet",
+     "source": "library",
+     "src": "site/hobo_2_0_colour_dark_sienna.jpg",
+     "src_name": "site/hobo_2_0_colour_dark_sienna.jpg",
+     "src_start": 0,
+     "framing": "as shot",
+     "proof_natural_sound": false,
+     "shows_line": "Tap the link below."
+    }
+   ]
+  },
+  "P02": {
+   "title": "A security bag, at dinner",
+   "spec": "LC_261216_Hobo20_Christmas_B076_V02_todinner.json",
+   "hooks": {
+    "H1": [
+     {
+      "kind": "hook",
+      "chapter": null,
+      "beat": null,
+      "phrase": "Unlike most security bags,",
+      "at_word": 0,
+      "block_s": [
+       0.0,
+       1.73
+      ],
+      "seconds": 1.73,
+      "picture": "two hands bring the black bag's gold pulls together to clip them",
+      "source": "library",
+      "src": "1mmd-HenqC1c0zdn1oDv07ZatDcmTHJzw",
+      "src_name": "IMG_4134.mp4",
+      "src_start": 6.2,
+      "framing": "as shot",
+      "proof_natural_sound": false,
+      "shows_line": "Unlike most security bags,",
+      "label": "GOES TO DINNER"
+     },
+     {
+      "kind": "hook",
+      "chapter": null,
+      "beat": null,
+      "phrase": "this one looks good at dinner.",
+      "at_word": 4,
+      "block_s": [
+       1.73,
+       3.25
+      ],
+      "seconds": 1.52,
+      "picture": "AI BR10: candlelit restaurant at night, woman from behind walks to her table, black bag on shoulder",
+      "source": "AI b-roll BR10",
+      "src": "broll/BR10.mp4",
+      "src_name": "BR10",
+      "src_start": 0.0,
+      "framing": "as shot",
+      "proof_natural_sound": false,
+      "shows_line": "this one looks good at dinner."
+     }
+    ],
+    "H2": [
+     {
+      "kind": "hook",
+      "chapter": null,
+      "beat": null,
+      "phrase": "Would you guess this soft handbag",
+      "at_word": 0,
+      "block_s": [
+       0.0,
+       2.11
+      ],
+      "seconds": 2.11,
+      "picture": "the black bag swings softly from its strap",
+      "source": "library",
+      "src": "1FFnl2Gi3bfeQMOyhEvvh1BuvE_DQA61K",
+      "src_name": "FullSizeRender (13).mp4",
+      "src_start": 0.3,
+      "framing": "as shot",
+      "proof_natural_sound": false,
+      "shows_line": "Would you guess this soft handbag",
+      "label": "A CHAIR STRAP"
+     },
+     {
+      "kind": "hook",
+      "chapter": null,
+      "beat": null,
+      "phrase": "has a strap for your chair?",
+      "at_word": 6,
+      "block_s": [
+       2.11,
+       4.02
+      ],
+      "seconds": 1.91,
+      "picture": "a hand hangs the bag by its strap on a dining-chair back",
+      "source": "library",
+      "src": "1I9WcHLd5KaIANP9QzC69YCO4pKa7vhmH",
+      "src_name": "FullSizeRender (5).mp4",
+      "src_start": 3.0,
+      "framing": "as shot",
+      "proof_natural_sound": false,
+      "shows_line": "has a strap for your chair?"
+     }
+    ],
+    "H3": [
+     {
+      "kind": "hook",
+      "chapter": null,
+      "beat": null,
+      "phrase": "Before you write off security bags, look at this one.",
+      "at_word": 0,
+      "block_s": [
+       0.0,
+       2.5
+      ],
+      "seconds": 2.5,
+      "picture": "a hand lifts the black bag into frame by its studded strap",
+      "source": "library",
+      "src": "1q4iylS5UTrzCRPCxYtV8h2GO8i_RAJd_",
+      "src_name": "FullSizeRender (15).mp4",
+      "src_start": 7.3,
+      "framing": "as shot",
+      "proof_natural_sound": false,
+      "shows_line": "Before you write off security bags, look at this one.",
+      "label": "LOOK AGAIN"
+     }
+    ],
+    "H4": [
+     {
+      "kind": "hook",
+      "chapter": null,
+      "beat": null,
+      "phrase": "Watch your cards slip into a lining",
+      "at_word": 0,
+      "block_s": [
+       0.0,
+       1.95
+      ],
+      "seconds": 1.95,
+      "picture": "cards slide into the back zip pocket",
+      "source": "library",
+      "src": "1_pbWyiMT0R3Ixq7vjTyfbjH_e2wFnKA5",
+      "src_name": "RDIF Credit Cards Back Pocket.MOV",
+      "src_start": 0.2,
+      "framing": "as shot",
+      "proof_natural_sound": false,
+      "shows_line": "Watch your cards slip into a lining",
+      "label": "CARDS STAY PRIVATE"
+     },
+     {
+      "kind": "hook",
+      "chapter": null,
+      "beat": null,
+      "phrase": "that blocks card scanners.",
+      "at_word": 7,
+      "block_s": [
+       1.95,
+       3.74
+      ],
+      "seconds": 1.79,
+      "picture": "the open bag's grey lining and inner pocket",
+      "source": "library",
+      "src": "1fvGoS-3nfaIZzcUEzzfun-2s_gSqH3Mw",
+      "src_name": "rfid safe pocket.MOV",
+      "src_start": 5.0,
+      "framing": "as shot",
+      "proof_natural_sound": false,
+      "shows_line": "that blocks card scanners."
+     }
+    ]
+   },
+   "body": [
+    {
+     "kind": "body",
+     "chapter": 1,
+     "beat": "doubt",
+     "phrase": "When you hear security bag,",
+     "at_word": 0,
+     "block_s": [
+      0.0,
+      1.89
+     ],
+     "seconds": 1.89,
+     "picture": "AI BR11: busy sightseeing square, a tourist from behind with a bulky nylon sling",
+     "source": "AI b-roll BR11",
+     "src": "broll/BR11.mp4",
+     "src_name": "BR11",
+     "src_start": 0.0,
+     "framing": "as shot",
+     "proof_natural_sound": false,
+     "shows_line": "When you hear security bag,"
+    },
+    {
+     "kind": "body",
+     "chapter": 1,
+     "beat": "doubt",
+     "phrase": "you probably picture a bulky tourist crossbody.",
+     "at_word": 5,
+     "block_s": [
+      1.89,
+      4.95
+     ],
+     "seconds": 3.06,
+     "picture": "AI BR11 closer: the bulky nylon crossbody on the tourist's back",
+     "source": "AI b-roll BR11",
+     "src": "broll/BR11.mp4",
+     "src_name": "BR11",
+     "src_start": 1.85,
+     "framing": "closer",
+     "proof_natural_sound": false,
+     "shows_line": "you probably picture a bulky tourist crossbody."
+    },
+    {
+     "kind": "body",
+     "chapter": 1,
+     "beat": "doubt",
+     "phrase": "Not something you'd wear to a nice dinner.",
+     "at_word": 12,
+     "block_s": [
+      4.95,
+      7.1
+     ],
+     "seconds": 2.15,
+     "picture": "AI BR12: a candlelit restaurant table set for dinner, nobody's face",
+     "source": "AI b-roll BR12",
+     "src": "broll/BR12.mp4",
+     "src_name": "BR12",
+     "src_start": 0.0,
+     "framing": "as shot",
+     "proof_natural_sound": false,
+     "shows_line": "Not something you'd wear to a nice dinner."
+    },
+    {
+     "kind": "body",
+     "chapter": 2,
+     "beat": "wrong",
+     "phrase": "But this one is a security bag.",
+     "at_word": 0,
+     "block_s": [
+      0.0,
+      2.69
+     ],
+     "seconds": 2.69,
+     "picture": "the black bag held up by its strap turns to show its hidden back zip pocket",
+     "source": "library",
+     "src": "1BIyTpW4MOBNJ3dCrNJ24FmqaoI8gTMnz",
+     "src_name": "Black 360 Back Pocket Zip.MOV",
+     "src_start": 6.8,
+     "framing": "as shot",
+     "proof_natural_sound": false,
+     "shows_line": "But this one is a security bag."
+    },
+    {
+     "kind": "body",
+     "chapter": 2,
+     "beat": "wrong",
+     "phrase": "It's a soft, slouchy hobo",
+     "at_word": 7,
+     "block_s": [
+      2.69,
+      4.51
+     ],
+     "seconds": 1.82,
+     "picture": "a hand presses the soft black leather, the bag slouches",
+     "source": "library",
+     "src": "1c9QcJMIyC4PI56UK2oXvmrVQEuRc5nx8",
+     "src_name": "FullSizeRender (10).mp4",
+     "src_start": 13.6,
+     "framing": "as shot",
+     "proof_natural_sound": false,
+     "shows_line": "It's a soft, slouchy hobo"
+    },
+    {
+     "kind": "body",
+     "chapter": 2,
+     "beat": "wrong",
+     "phrase": "with gold zips,",
+     "at_word": 12,
+     "block_s": [
+      4.51,
+      6.33
+     ],
+     "seconds": 1.82,
+     "picture": "a hand slides the long gold side zip up the black bag",
+     "source": "library",
+     "src": "1aL8QFOJeRD-I1l0lZQSldUiOiIEjhR46",
+     "src_name": "Secure Side Zip Pocke.MOV",
+     "src_start": 1.2,
+     "framing": "as shot",
+     "proof_natural_sound": false,
+     "shows_line": "with gold zips,"
+    },
+    {
+     "kind": "body",
+     "chapter": 2,
+     "beat": "wrong",
+     "phrase": "and nobody at the table",
+     "at_word": 15,
+     "block_s": [
+      6.33,
+      8.11
+     ],
+     "seconds": 1.78,
+     "picture": "at a cafe table: the black bag on the seat right beside her, coffee, phone",
+     "source": "library",
+     "src": "11tqk2IZR6czbE_Rol_zpxOSGyApOQDmy",
+     "src_name": "Julia Secure Table Cafe",
+     "src_start": 0.2,
+     "framing": "as shot",
+     "proof_natural_sound": false,
+     "shows_line": "and nobody at the table"
+    },
+    {
+     "kind": "body",
+     "chapter": 2,
+     "beat": "wrong",
+     "phrase": "would ever guess what it does.",
+     "at_word": 20,
+     "block_s": [
+      8.11,
+      10.35
+     ],
+     "seconds": 2.24,
+     "picture": "closer: the bag beside her while she looks at her phone",
+     "source": "library",
+     "src": "11tqk2IZR6czbE_Rol_zpxOSGyApOQDmy",
+     "src_name": "Julia Secure Table Cafe",
+     "src_start": 2.4,
+     "framing": "closer",
+     "proof_natural_sound": false,
+     "shows_line": "would ever guess what it does."
+    },
+    {
+     "kind": "body",
+     "chapter": 3,
+     "beat": "wrong",
+     "phrase": "On the walk over, it sits across your body",
+     "at_word": 0,
+     "block_s": [
+      0.0,
+      1.87
+     ],
+     "seconds": 1.87,
+     "picture": "she walks to her table, black bag on her shoulder (torso only)",
+     "source": "library",
+     "src": "1QX7PvewsIDtCu52JMVNHhbXvfu0lt8pU",
+     "src_name": "IMG_2021.MOV",
+     "src_start": 0.3,
+     "framing": "as shot",
+     "proof_natural_sound": false,
+     "shows_line": "On the walk over, it sits across your body"
+    },
+    {
+     "kind": "body",
+     "chapter": 3,
+     "beat": "wrong",
+     "phrase": "on the wide strap.",
+     "at_word": 9,
+     "block_s": [
+      1.87,
+      3.43
+     ],
+     "seconds": 1.56,
+     "picture": "the wide strap with gold hardware across a camel coat",
+     "source": "library",
+     "src": "1ukNYoREClAtiOwqccv6XJTEM4e5yC4M6",
+     "src_name": "close up zip phone pocket.MOV",
+     "src_start": 2.4,
+     "framing": "as shot",
+     "proof_natural_sound": false,
+     "shows_line": "on the wide strap."
+    },
+    {
+     "kind": "body",
+     "chapter": 3,
+     "beat": "wrong",
+     "phrase": "With your good coat on, it just looks like a nice handbag.",
+     "at_word": 13,
+     "block_s": [
+      3.43,
+      5.88
+     ],
+     "seconds": 2.45,
+     "picture": "black bag on the shoulder of a stone-colored trench coat",
+     "source": "library",
+     "src": "1xckKfgWOCLTomMMu9jksmpS5IW_mI78-",
+     "src_name": "back pocket hidden phone safe sec.MOV",
+     "src_start": 0.2,
+     "framing": "as shot",
+     "proof_natural_sound": false,
+     "shows_line": "With your good coat on, it just looks like a nice handbag."
+    },
+    {
+     "kind": "body",
+     "chapter": 4,
+     "beat": "reason",
+     "phrase": "Then you sit down,",
+     "at_word": 0,
+     "block_s": [
+      0.0,
+      1.35
+     ],
+     "seconds": 1.35,
+     "picture": "seated on a cafe bench, the black bag set down beside her",
+     "source": "library",
+     "src": "1XJbrYzp-jZl33yYkGVRoA8MHqGAKQdkW",
+     "src_name": "Julia Secure Pocket Phone Cafe",
+     "src_start": 1.6,
+     "framing": "as shot",
+     "proof_natural_sound": false,
+     "shows_line": "Then you sit down,"
+    },
+    {
+     "kind": "body",
+     "chapter": 4,
+     "beat": "reason",
+     "phrase": "and a little strap loops around your chair.",
+     "at_word": 4,
+     "block_s": [
+      1.35,
+      3.85
+     ],
+     "seconds": 2.5,
+     "picture": "PROOF: hands wrap the little strap round the dining-chair slat and clip it (own sound)",
+     "source": "library",
+     "src": "1k5t-OSFD1AOBHVK1C9LD14pOsK_M8u3A",
+     "src_name": "IMG_4137.mp4",
+     "src_start": 6.6,
+     "framing": "as shot",
+     "proof_natural_sound": true,
+     "shows_line": "and a little strap loops around your chair."
+    },
+    {
+     "kind": "body",
+     "chapter": 4,
+     "beat": "reason",
+     "phrase": "So your bag stays right next to you,",
+     "at_word": 12,
+     "block_s": [
+      3.85,
+      5.95
+     ],
+     "seconds": 2.1,
+     "picture": "closer: the bag hangs clipped to her chair, her hand at it",
+     "source": "library",
+     "src": "1k5t-OSFD1AOBHVK1C9LD14pOsK_M8u3A",
+     "src_name": "IMG_4137.mp4",
+     "src_start": 15.6,
+     "framing": "closer",
+     "proof_natural_sound": false,
+     "shows_line": "So your bag stays right next to you,"
+    },
+    {
+     "kind": "body",
+     "chapter": 4,
+     "beat": "reason",
+     "phrase": "not on the floor behind your seat where you can't see it.",
+     "at_word": 20,
+     "block_s": [
+      5.95,
+      9.27
+     ],
+     "seconds": 3.32,
+     "picture": "AI BR13: low angle, a bag left on a restaurant floor behind a chair, in shadow",
+     "source": "AI b-roll BR13",
+     "src": "broll/BR13.mp4",
+     "src_name": "BR13",
+     "src_start": 0.0,
+     "framing": "as shot",
+     "proof_natural_sound": false,
+     "shows_line": "not on the floor behind your seat where you can't see it."
+    },
+    {
+     "kind": "body",
+     "chapter": 5,
+     "beat": "second_reason",
+     "phrase": "And while it sits there,",
+     "at_word": 0,
+     "block_s": [
+      0.0,
+      1.67
+     ],
+     "seconds": 1.67,
+     "picture": "the black bag sitting on an orange restaurant booth seat",
+     "source": "library",
+     "src": "1rPHuXrIPMpEdfpE4SBCUw-kmiugOHU8V",
+     "src_name": "Rebecca Bag still.mp4",
+     "src_start": 0.3,
+     "framing": "as shot",
+     "proof_natural_sound": false,
+     "shows_line": "And while it sits there,"
+    },
+    {
+     "kind": "body",
+     "chapter": 5,
+     "beat": "second_reason",
+     "phrase": "the RFID lining blocks card scanners,",
+     "at_word": 5,
+     "block_s": [
+      1.67,
+      4.11
+     ],
+     "seconds": 2.44,
+     "picture": "cards slide into a pocket of the grey lining",
+     "source": "library",
+     "src": "1M_7E-FiVV22EMBTT_VumlAi8tZDycHt7",
+     "src_name": "RFID Credit Cards Interior.MOV",
+     "src_start": 0.3,
+     "framing": "as shot",
+     "proof_natural_sound": false,
+     "shows_line": "the RFID lining blocks card scanners,"
+    },
+    {
+     "kind": "body",
+     "chapter": 5,
+     "beat": "second_reason",
+     "phrase": "so the cards inside stay private.",
+     "at_word": 11,
+     "block_s": [
+      4.11,
+      6.48
+     ],
+     "seconds": 2.37,
+     "picture": "the card wallet goes into the inner zip pocket, out of sight",
+     "source": "library",
+     "src": "1jr6qIQWOvP2B1d5YEkNN3BYCc1A5MB2I",
+     "src_name": "Wallet in pockte.mp4",
+     "src_start": 23.0,
+     "framing": "as shot",
+     "proof_natural_sound": false,
+     "shows_line": "so the cards inside stay private."
+    },
+    {
+     "kind": "body",
+     "chapter": 6,
+     "beat": "you",
+     "phrase": "That's the whole point.",
+     "at_word": 0,
+     "block_s": [
+      0.0,
+      1.65
+     ],
+     "seconds": 1.65,
+     "picture": "black bag on her shoulder in a cafe, her hand on top",
+     "source": "library",
+     "src": "1KrR781UEs1Kq_ZgfUAylQx5lumykwiBB",
+     "src_name": "IMG_2017.MOV",
+     "src_start": 0.2,
+     "framing": "as shot",
+     "proof_natural_sound": false,
+     "shows_line": "That's the whole point."
+    },
+    {
+     "kind": "body",
+     "chapter": 6,
+     "beat": "you",
+     "phrase": "You shouldn't have to look like a tourist to keep your things safe.",
+     "at_word": 4,
+     "block_s": [
+      1.65,
+      4.15
+     ],
+     "seconds": 2.5,
+     "picture": "a ringed hand on the worn bag, gold side zip, cafe booth",
+     "source": "library",
+     "src": "12u6vdLTFL-HULwW17as3iFXa4RTfO18B",
+     "src_name": "IMG_2026.MOV",
+     "src_start": 0.3,
+     "framing": "as shot",
+     "proof_natural_sound": false,
+     "shows_line": "You shouldn't have to look like a tourist to keep your things safe."
+    },
+    {
+     "kind": "body",
+     "chapter": 6,
+     "beat": "you",
+     "phrase": "Not on the walk home,",
+     "at_word": 17,
+     "block_s": [
+      4.15,
+      5.45
+     ],
+     "seconds": 1.3,
+     "picture": "walking by a stone wall, black bag on the shoulder of a suede jacket",
+     "source": "library",
+     "src": "17d0r1M1O-b-lX-Udll54t89HJyjgqCKl",
+     "src_name": "lifestyle.MOV",
+     "src_start": 2.4,
+     "framing": "as shot",
+     "proof_natural_sound": false,
+     "shows_line": "Not on the walk home,"
+    },
+    {
+     "kind": "body",
+     "chapter": 6,
+     "beat": "you",
+     "phrase": "not at a holiday dinner, not anywhere.",
+     "at_word": 22,
+     "block_s": [
+      5.45,
+      6.95
+     ],
+     "seconds": 1.5,
+     "picture": "AI BR14: holiday dinner table by candlelight, the black bag hanging on a chair",
+     "source": "AI b-roll BR14",
+     "src": "broll/BR14.mp4",
+     "src_name": "BR14",
+     "src_start": 0.0,
+     "framing": "as shot",
+     "proof_natural_sound": false,
+     "shows_line": "not at a holiday dinner, not anywhere."
+    },
+    {
+     "kind": "body",
+     "chapter": 7,
+     "beat": "offer",
+     "phrase": "The Hobo 2.0 is 50% off right now,",
+     "at_word": 0,
+     "block_s": [
+      0.0,
+      3.55
+     ],
+     "seconds": 3.55,
+     "picture": "the black bag hanging and turning on its strap (offer)",
+     "source": "library",
+     "src": "154I_wJBJBSRmvQRZ7o90FkUnhdh2YgoN",
+     "src_name": "FullSizeRender (16).mp4",
+     "src_start": 0.4,
+     "framing": "as shot",
+     "proof_natural_sound": false,
+     "shows_line": "The Hobo 2.0 is 50% off right now,"
+    },
+    {
+     "kind": "body",
+     "chapter": 7,
+     "beat": "offer",
+     "phrase": "with a free pouch wallet and free shipping.",
+     "at_word": 8,
+     "block_s": [
+      3.55,
+      6.17
+     ],
+     "seconds": 2.62,
+     "picture": "the black pouch wallet held over the bag",
+     "source": "library",
+     "src": "17LUvhickgvbD5s_IJbInLyIYgOQ1ALfY",
+     "src_name": "IMG_4148.mp4",
+     "src_start": 13.36,
+     "framing": "as shot",
+     "proof_natural_sound": false,
+     "shows_line": "with a free pouch wallet and free shipping."
+    },
+    {
+     "kind": "body",
+     "chapter": 7,
+     "beat": "offer",
+     "phrase": "Tap the link below.",
+     "at_word": 16,
+     "block_s": [
+      6.17,
+      7.65
+     ],
+     "seconds": 1.48,
+     "picture": "packshot: the black bag and pouch",
+     "source": "library",
+     "src": "site/hobo_2_0_00.jpg",
+     "src_name": "site/hobo_2_0_00.jpg",
+     "src_start": 0,
+     "framing": "as shot",
+     "proof_natural_sound": false,
+     "shows_line": "Tap the link below."
+    }
+   ]
+  },
+  "P03": {
+   "title": "Packed for the trip home",
+   "spec": "LC_261216_Hobo20_Christmas_B076_V03_triphome.json",
+   "hooks": {
+    "H1": [
+     {
+      "kind": "hook",
+      "chapter": null,
+      "beat": null,
+      "phrase": "Flying home for the holidays?",
+      "at_word": 0,
+      "block_s": [
+       0.0,
+       2.05
+      ],
+      "seconds": 2.05,
+      "picture": "AI BR15: holiday-decorated departures hall, woman from behind with carry-on, black bag crossbody",
+      "source": "AI b-roll BR15",
+      "src": "broll/BR15.mp4",
+      "src_name": "BR15",
+      "src_start": 0.0,
+      "framing": "as shot",
+      "proof_natural_sound": false,
+      "shows_line": "Flying home for the holidays?",
+      "label": "PACK LIKE THIS"
+     },
+     {
+      "kind": "hook",
+      "chapter": null,
+      "beat": null,
+      "phrase": "Watch how to pack this bag.",
+      "at_word": 5,
+      "block_s": [
+       2.05,
+       3.45
+      ],
+      "seconds": 1.4,
+      "picture": "hands pack the open black bag's compartments",
+      "source": "library",
+      "src": "1aQBAjT5py7LopNasEMJwnwEBgq3mF2v6",
+      "src_name": "FullSizeRender (8).mp4",
+      "src_start": 10.6,
+      "framing": "as shot",
+      "proof_natural_sound": false,
+      "shows_line": "Watch how to pack this bag."
+     }
+    ],
+    "H2": [
+     {
+      "kind": "hook",
+      "chapter": null,
+      "beat": null,
+      "phrase": "Before you fly home,",
+      "at_word": 0,
+      "block_s": [
+       0.0,
+       1.47
+      ],
+      "seconds": 1.47,
+      "picture": "AI BR16: airport window at dusk, a plane outside, woman from behind, bag on shoulder",
+      "source": "AI b-roll BR16",
+      "src": "broll/BR16.mp4",
+      "src_name": "BR16",
+      "src_start": 0.0,
+      "framing": "as shot",
+      "proof_natural_sound": false,
+      "shows_line": "Before you fly home,",
+      "label": "CHECK THE BACK"
+     },
+     {
+      "kind": "hook",
+      "chapter": null,
+      "beat": null,
+      "phrase": "check the back of this bag.",
+      "at_word": 4,
+      "block_s": [
+       1.47,
+       3.17
+      ],
+      "seconds": 1.7,
+      "picture": "a hand tilts the black bag to show its back zip pocket",
+      "source": "library",
+      "src": "1BIyTpW4MOBNJ3dCrNJ24FmqaoI8gTMnz",
+      "src_name": "Black 360 Back Pocket Zip.MOV",
+      "src_start": 9.0,
+      "framing": "as shot",
+      "proof_natural_sound": false,
+      "shows_line": "check the back of this bag."
+     }
+    ],
+    "H3": [
+     {
+      "kind": "hook",
+      "chapter": null,
+      "beat": null,
+      "phrase": "Still digging for your ID",
+      "at_word": 0,
+      "block_s": [
+       0.0,
+       1.37
+      ],
+      "seconds": 1.37,
+      "picture": "a hand digs deep into the open black bag",
+      "source": "library",
+      "src": "1HWu9K7UA1xCpA8KX9rgiKiJiBvevFsC2",
+      "src_name": "unpacking bag.MOV",
+      "src_start": 60.8,
+      "framing": "as shot",
+      "proof_natural_sound": false,
+      "shows_line": "Still digging for your ID",
+      "label": "AT THE BOTTOM"
+     },
+     {
+      "kind": "hook",
+      "chapter": null,
+      "beat": null,
+      "phrase": "at the bottom of your bag?",
+      "at_word": 5,
+      "block_s": [
+       1.37,
+       2.8
+      ],
+      "seconds": 1.43,
+      "picture": "looking down into a bag, everything piled at the bottom",
+      "source": "library",
+      "src": "1EtdjjuGuIlIDomfqa0FU8AHzUFmLhvu7",
+      "src_name": "Black hole.mov",
+      "src_start": 0.3,
+      "framing": "as shot",
+      "proof_natural_sound": false,
+      "shows_line": "at the bottom of your bag?"
+     }
+    ],
+    "H4": [
+     {
+      "kind": "hook",
+      "chapter": null,
+      "beat": null,
+      "phrase": "Watch where your ID,",
+      "at_word": 0,
+      "block_s": [
+       0.0,
+       2.29
+      ],
+      "seconds": 2.29,
+      "picture": "a passport slides into the inner zip pocket",
+      "source": "library",
+      "src": "1vmTxJC0hHDHI8fE7nHMaRrI0IJtv8Vg_",
+      "src_name": "Passport.mp4",
+      "src_start": 8.6,
+      "framing": "as shot",
+      "proof_natural_sound": false,
+      "shows_line": "Watch where your ID,",
+      "label": "WATCH THIS"
+     },
+     {
+      "kind": "hook",
+      "chapter": null,
+      "beat": null,
+      "phrase": "cards and keys go in this bag.",
+      "at_word": 4,
+      "block_s": [
+       2.29,
+       4.7
+      ],
+      "seconds": 2.41,
+      "picture": "cards slide into a lining pocket",
+      "source": "library",
+      "src": "1M_7E-FiVV22EMBTT_VumlAi8tZDycHt7",
+      "src_name": "RFID Credit Cards Interior.MOV",
+      "src_start": 0.4,
+      "framing": "as shot",
+      "proof_natural_sound": false,
+      "shows_line": "cards and keys go in this bag."
+     }
+    ]
+   },
+   "body": [
+    {
+     "kind": "body",
+     "chapter": 1,
+     "beat": "occasion",
+     "phrase": "You're flying home for the holidays first thing in the morning.",
+     "at_word": 0,
+     "block_s": [
+      0.0,
+      2.97
+     ],
+     "seconds": 2.97,
+     "picture": "AI BR17: night, a packed carry-on by the bedroom door, coat, string lights",
+     "source": "AI b-roll BR17",
+     "src": "broll/BR17.mp4",
+     "src_name": "BR17",
+     "src_start": 0.0,
+     "framing": "as shot",
+     "proof_natural_sound": false,
+     "shows_line": "You're flying home for the holidays first thing in the morning."
+    },
+    {
+     "kind": "body",
+     "chapter": 1,
+     "beat": "occasion",
+     "phrase": "Your bag is open on the bed, and",
+     "at_word": 11,
+     "block_s": [
+      2.97,
+      4.63
+     ],
+     "seconds": 1.66,
+     "picture": "the black bag lies open on a white bed",
+     "source": "library",
+     "src": "1Lobu7k12nY6T6yr5DJZPvFutrZQ87q3k",
+     "src_name": "Lock zipper.mp4",
+     "src_start": 26.6,
+     "framing": "as shot",
+     "proof_natural_sound": false,
+     "shows_line": "Your bag is open on the bed, and"
+    },
+    {
+     "kind": "body",
+     "chapter": 1,
+     "beat": "occasion",
+     "phrase": "half your life is spread out next to it.",
+     "at_word": 19,
+     "block_s": [
+      4.63,
+      6.8
+     ],
+     "seconds": 2.17,
+     "picture": "wallet, notebook, wipes spread on the table next to the open bag",
+     "source": "library",
+     "src": "1CjZGYrcaE63PlI4z57Yhrsh_RUIa-MI9",
+     "src_name": "alice organised bag.mp4",
+     "src_start": 27.0,
+     "framing": "as shot",
+     "proof_natural_sound": false,
+     "shows_line": "half your life is spread out next to it."
+    },
+    {
+     "kind": "body",
+     "chapter": 2,
+     "beat": "pack",
+     "phrase": "So you give everything a place.",
+     "at_word": 0,
+     "block_s": [
+      0.0,
+      1.69
+     ],
+     "seconds": 1.69,
+     "picture": "top view: tumbler, notebook, pen each in a pocket of the open bag",
+     "source": "library",
+     "src": "1fKQ6MF6lWMUQnekaOP-KLVdEFaLAHH06",
+     "src_name": "IMG_4152.mp4",
+     "src_start": 1.0,
+     "framing": "as shot",
+     "proof_natural_sound": false,
+     "shows_line": "So you give everything a place."
+    },
+    {
+     "kind": "body",
+     "chapter": 2,
+     "beat": "pack",
+     "phrase": "Your ID and your cards go in the",
+     "at_word": 6,
+     "block_s": [
+      1.69,
+      4.49
+     ],
+     "seconds": 2.8,
+     "picture": "PROOF: cards slide into the back zip pocket, the zip closes (own sound)",
+     "source": "library",
+     "src": "1_pbWyiMT0R3Ixq7vjTyfbjH_e2wFnKA5",
+     "src_name": "RDIF Credit Cards Back Pocket.MOV",
+     "src_start": 0.0,
+     "framing": "as shot",
+     "proof_natural_sound": true,
+     "shows_line": "Your ID and your cards go in the"
+    },
+    {
+     "kind": "body",
+     "chapter": 2,
+     "beat": "pack",
+     "phrase": "hidden zip pocket on the back, out of sight.",
+     "at_word": 14,
+     "block_s": [
+      4.49,
+      7.45
+     ],
+     "seconds": 2.96,
+     "picture": "the back of the bag, the zip pocket closed flat",
+     "source": "library",
+     "src": "1NJ4uEdRS_owjCYxscjp6Zfo7oPLusOTs",
+     "src_name": "Peppermints pocket.mp4",
+     "src_start": 11.6,
+     "framing": "as shot",
+     "proof_natural_sound": false,
+     "shows_line": "hidden zip pocket on the back, out of sight."
+    },
+    {
+     "kind": "body",
+     "chapter": 3,
+     "beat": "pack",
+     "phrase": "Your keys go in the side zip,",
+     "at_word": 0,
+     "block_s": [
+      0.0,
+      1.45
+     ],
+     "seconds": 1.45,
+     "picture": "car keys slide into the gold side zip pocket",
+     "source": "library",
+     "src": "11-xAyuUty9mQyBaOlq7JhSKxPC3Kt7f_",
+     "src_name": "alice keys in secue side pocket.mp4",
+     "src_start": 4.9,
+     "framing": "as shot",
+     "proof_natural_sound": false,
+     "shows_line": "Your keys go in the side zip,"
+    },
+    {
+     "kind": "body",
+     "chapter": 3,
+     "beat": "pack",
+     "phrase": "right where your hand finds them.",
+     "at_word": 7,
+     "block_s": [
+      1.45,
+      3.41
+     ],
+     "seconds": 1.96,
+     "picture": "seated, the bag worn at her side, her hand goes straight to the side zip",
+     "source": "library",
+     "src": "1By6UDK_b53k698DQJcy_d5kLxJFwhmdA",
+     "src_name": "IMG_8802.MOV",
+     "src_start": 0.4,
+     "framing": "as shot",
+     "proof_natural_sound": false,
+     "shows_line": "right where your hand finds them."
+    },
+    {
+     "kind": "body",
+     "chapter": 3,
+     "beat": "pack",
+     "phrase": "Your phone goes in a pocket inside,",
+     "at_word": 13,
+     "block_s": [
+      3.41,
+      5.25
+     ],
+     "seconds": 1.84,
+     "picture": "her phone in hand at the bag's zip pocket (same seat)",
+     "source": "library",
+     "src": "1ETdwChKeZM9UwyYdxaAAu3Hz__0p-1QK",
+     "src_name": "IMG_8803.MOV",
+     "src_start": 2.5,
+     "framing": "as shot",
+     "proof_natural_sound": false,
+     "shows_line": "Your phone goes in a pocket inside,"
+    },
+    {
+     "kind": "body",
+     "chapter": 3,
+     "beat": "pack",
+     "phrase": "so nothing ends up at the bottom.",
+     "at_word": 20,
+     "block_s": [
+      5.25,
+      7.77
+     ],
+     "seconds": 2.52,
+     "picture": "a bottle goes into its own inner pocket, the lining tidy",
+     "source": "library",
+     "src": "1KKrhuDdTbmFTH03YD-rL6vqet5mv1dmX",
+     "src_name": "Waterbottle.mp4",
+     "src_start": 59.5,
+     "framing": "as shot",
+     "proof_natural_sound": false,
+     "shows_line": "so nothing ends up at the bottom."
+    },
+    {
+     "kind": "body",
+     "chapter": 4,
+     "beat": "close",
+     "phrase": "Then you zip it up and",
+     "at_word": 0,
+     "block_s": [
+      0.0,
+      1.41
+     ],
+     "seconds": 1.41,
+     "picture": "a hand zips the open black bag shut on a bench",
+     "source": "library",
+     "src": "1yfl4rEMV3Dk6sDQbcUsCNg-Jt5n7XYfm",
+     "src_name": "zip bag hobo 2.0.MOV",
+     "src_start": 1.3,
+     "framing": "as shot",
+     "proof_natural_sound": false,
+     "shows_line": "Then you zip it up and"
+    },
+    {
+     "kind": "body",
+     "chapter": 4,
+     "beat": "close",
+     "phrase": "clip the two gold pulls together, so the top",
+     "at_word": 6,
+     "block_s": [
+      1.41,
+      3.59
+     ],
+     "seconds": 2.18,
+     "picture": "PROOF: two hands bring the gold pulls together and clip them (own sound)",
+     "source": "library",
+     "src": "1mmd-HenqC1c0zdn1oDv07ZatDcmTHJzw",
+     "src_name": "IMG_4134.mp4",
+     "src_start": 6.0,
+     "framing": "as shot",
+     "proof_natural_sound": true,
+     "shows_line": "clip the two gold pulls together, so the top"
+    },
+    {
+     "kind": "body",
+     "chapter": 4,
+     "beat": "close",
+     "phrase": "stays zipped for the whole trip.",
+     "at_word": 15,
+     "block_s": [
+      3.59,
+      5.97
+     ],
+     "seconds": 2.38,
+     "picture": "closer: the two pulls clipped at the middle of the closed top",
+     "source": "library",
+     "src": "1mmd-HenqC1c0zdn1oDv07ZatDcmTHJzw",
+     "src_name": "IMG_4134.mp4",
+     "src_start": 13.6,
+     "framing": "closer",
+     "proof_natural_sound": false,
+     "shows_line": "stays zipped for the whole trip."
+    },
+    {
+     "kind": "body",
+     "chapter": 5,
+     "beat": "morning",
+     "phrase": "In the morning, you just grab it and go.",
+     "at_word": 0,
+     "block_s": [
+      0.0,
+      1.39
+     ],
+     "seconds": 1.39,
+     "picture": "at home, a hand grabs the black bag up by its studded strap",
+     "source": "library",
+     "src": "1q4iylS5UTrzCRPCxYtV8h2GO8i_RAJd_",
+     "src_name": "FullSizeRender (15).mp4",
+     "src_start": 7.3,
+     "framing": "as shot",
+     "proof_natural_sound": false,
+     "shows_line": "In the morning, you just grab it and go."
+    },
+    {
+     "kind": "body",
+     "chapter": 5,
+     "beat": "morning",
+     "phrase": "The wide strap goes across your body,",
+     "at_word": 9,
+     "block_s": [
+      1.39,
+      3.25
+     ],
+     "seconds": 1.86,
+     "picture": "the wide strap across a camel coat, bag at her hip",
+     "source": "library",
+     "src": "1ukNYoREClAtiOwqccv6XJTEM4e5yC4M6",
+     "src_name": "close up zip phone pocket.MOV",
+     "src_start": 2.4,
+     "framing": "as shot",
+     "proof_natural_sound": false,
+     "shows_line": "The wide strap goes across your body,"
+    },
+    {
+     "kind": "body",
+     "chapter": 5,
+     "beat": "morning",
+     "phrase": "so one hand has your coffee",
+     "at_word": 16,
+     "block_s": [
+      3.25,
+      4.79
+     ],
+     "seconds": 1.54,
+     "picture": "her hand lifts a coffee cup, the bag worn on her shoulder",
+     "source": "library",
+     "src": "1vQ60YUOFw9JcdIDfNNguIPL_7pBxsRw6",
+     "src_name": "IMG_2029.MOV",
+     "src_start": 5.2,
+     "framing": "as shot",
+     "proof_natural_sound": false,
+     "shows_line": "so one hand has your coffee"
+    },
+    {
+     "kind": "body",
+     "chapter": 5,
+     "beat": "morning",
+     "phrase": "and the other has your suitcase.",
+     "at_word": 22,
+     "block_s": [
+      4.79,
+      6.49
+     ],
+     "seconds": 1.7,
+     "picture": "AI BR18: morning street from behind, coffee in one hand, carry-on in the other, bag crossbody",
+     "source": "AI b-roll BR18",
+     "src": "broll/BR18.mp4",
+     "src_name": "BR18",
+     "src_start": 0.0,
+     "framing": "as shot",
+     "proof_natural_sound": false,
+     "shows_line": "and the other has your suitcase."
+    },
+    {
+     "kind": "body",
+     "chapter": 6,
+     "beat": "morning",
+     "phrase": "At the airport, your ID",
+     "at_word": 0,
+     "block_s": [
+      0.0,
+      1.31
+     ],
+     "seconds": 1.31,
+     "picture": "AI BR19: airport security line from behind, black bag crossbody",
+     "source": "AI b-roll BR19",
+     "src": "broll/BR19.mp4",
+     "src_name": "BR19",
+     "src_start": 0.0,
+     "framing": "as shot",
+     "proof_natural_sound": false,
+     "shows_line": "At the airport, your ID"
+    },
+    {
+     "kind": "body",
+     "chapter": 6,
+     "beat": "morning",
+     "phrase": "is right where you put it.",
+     "at_word": 5,
+     "block_s": [
+      1.31,
+      3.23
+     ],
+     "seconds": 1.92,
+     "picture": "AI BR19 closer: her hand goes to the back of the bag in the line",
+     "source": "AI b-roll BR19",
+     "src": "broll/BR19.mp4",
+     "src_name": "BR19",
+     "src_start": 1.6,
+     "framing": "closer",
+     "proof_natural_sound": false,
+     "shows_line": "is right where you put it."
+    },
+    {
+     "kind": "body",
+     "chapter": 6,
+     "beat": "morning",
+     "phrase": "One pull on the back zip,",
+     "at_word": 11,
+     "block_s": [
+      3.23,
+      4.67
+     ],
+     "seconds": 1.44,
+     "picture": "one pull opens the back zip pocket",
+     "source": "library",
+     "src": "1IGWx7rvSoT1FPx1elh5QU06GiMi7CTvO",
+     "src_name": "Back Zip Pocket Black.MOV",
+     "src_start": 0.2,
+     "framing": "as shot",
+     "proof_natural_sound": false,
+     "shows_line": "One pull on the back zip,"
+    },
+    {
+     "kind": "body",
+     "chapter": 6,
+     "beat": "morning",
+     "phrase": "and it's in your hand.",
+     "at_word": 17,
+     "block_s": [
+      4.67,
+      6.52
+     ],
+     "seconds": 1.85,
+     "picture": "bag worn over a trench coat, her phone comes out of the back pocket into her hand",
+     "source": "library",
+     "src": "1xckKfgWOCLTomMMu9jksmpS5IW_mI78-",
+     "src_name": "back pocket hidden phone safe sec.MOV",
+     "src_start": 6.6,
+     "framing": "as shot",
+     "proof_natural_sound": false,
+     "shows_line": "and it's in your hand."
+    },
+    {
+     "kind": "body",
+     "chapter": 7,
+     "beat": "morning",
+     "phrase": "So if your trips always start with a messy bag,",
+     "at_word": 0,
+     "block_s": [
+      0.0,
+      2.81
+     ],
+     "seconds": 2.81,
+     "picture": "a bag's contents dumped in a heap on a table",
+     "source": "library",
+     "src": "1VF6To_3AghBd5m9_tk8bUcqzzrr85PrA",
+     "src_name": "Dump Bag.mp4",
+     "src_start": 28.6,
+     "framing": "as shot",
+     "proof_natural_sound": false,
+     "shows_line": "So if your trips always start with a messy bag,"
+    },
+    {
+     "kind": "body",
+     "chapter": 7,
+     "beat": "morning",
+     "phrase": "this one keeps everything in its place,",
+     "at_word": 10,
+     "block_s": [
+      2.81,
+      5.33
+     ],
+     "seconds": 2.52,
+     "picture": "inside the bag: tumbler in its holder, laptop in its sleeve",
+     "source": "library",
+     "src": "1zXDKJTjouSLICR6xe8HaeclF5pqxCQfg",
+     "src_name": "cup holder in bag.MOV",
+     "src_start": 0.6,
+     "framing": "as shot",
+     "proof_natural_sound": false,
+     "shows_line": "this one keeps everything in its place,"
+    },
+    {
+     "kind": "body",
+     "chapter": 7,
+     "beat": "morning",
+     "phrase": "from your front door to your seat.",
+     "at_word": 17,
+     "block_s": [
+      5.33,
+      7.99
+     ],
+     "seconds": 2.66,
+     "picture": "AI BR20: plane cabin from behind, she settles into her seat, bag on her lap",
+     "source": "AI b-roll BR20",
+     "src": "broll/BR20.mp4",
+     "src_name": "BR20",
+     "src_start": 0.0,
+     "framing": "as shot",
+     "proof_natural_sound": false,
+     "shows_line": "from your front door to your seat."
+    },
+    {
+     "kind": "body",
+     "chapter": 8,
+     "beat": "offer",
+     "phrase": "The Hobo 2.0 is 50% off right now,",
+     "at_word": 0,
+     "block_s": [
+      0.0,
+      2.55
+     ],
+     "seconds": 2.55,
+     "picture": "the front of the black bag hanging from its strap (offer)",
+     "source": "library",
+     "src": "1FFnl2Gi3bfeQMOyhEvvh1BuvE_DQA61K",
+     "src_name": "FullSizeRender (13).mp4",
+     "src_start": 4.5,
+     "framing": "as shot",
+     "proof_natural_sound": false,
+     "shows_line": "The Hobo 2.0 is 50% off right now,"
+    },
+    {
+     "kind": "body",
+     "chapter": 8,
+     "beat": "offer",
+     "phrase": "and it comes with a free pouch wallet",
+     "at_word": 8,
+     "block_s": [
+      2.55,
+      4.27
+     ],
+     "seconds": 1.72,
+     "picture": "hands hold the black pouch wallet",
+     "source": "library",
+     "src": "10QvL6NpjSlCbavOPnJEGemOGY7syKCry",
+     "src_name": "FullSizeRender (14).mp4",
+     "src_start": 10.0,
+     "framing": "as shot",
+     "proof_natural_sound": false,
+     "shows_line": "and it comes with a free pouch wallet"
+    },
+    {
+     "kind": "body",
+     "chapter": 8,
+     "beat": "offer",
+     "phrase": "and free shipping. Tap the link below.",
+     "at_word": 16,
+     "block_s": [
+      4.27,
+      7.02
+     ],
+     "seconds": 2.75,
+     "picture": "packshot: the black bag and pouch",
+     "source": "library",
+     "src": "site/hobo_2_0_00.jpg",
+     "src_name": "site/hobo_2_0_00.jpg",
+     "src_start": 0,
+     "framing": "as shot",
+     "proof_natural_sound": false,
+     "shows_line": "and free shipping. Tap the link below."
+    }
+   ]
+  }
+ }
+}
