@@ -2153,7 +2153,7 @@ def l_story(a, sd):
     if look == "quote" and not rv:          # (the hook look's review card is optional since Julian 2026-11-05: "I would not put a review here")
         raise ValueError(f"story {look}: needs a review (reviews.json number)")
     M = SCENE_M
-    fk = SANS(24, "SemiBold")
+    fk = SANS(int(a.get("ksize", 24)), "SemiBold")     # (ksize: B072 QA 2026-12-16, the small kicker read as 8 px on a phone)
 
     def wordmark(d, y, ink, x=None):
         t = "L I B R A   C A S E S"

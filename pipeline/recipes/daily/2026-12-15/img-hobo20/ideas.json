@@ -1,0 +1,344 @@
+{
+ "product": "Hobo 2.0",
+ "theme": "christmas",
+ "date": "2026-12-15",
+ "request": "Image ads only, all bags after the Hobo Bag test B068 (owner 2026-12-15: 'these are not bad, do for all remaining'): 4 image projects x 4 variations. Ideas from Pinterest, each project unique, the 4 variations of a project are the same story in clearly different designs.",
+ "research": [
+  "Weekly brief 30 Nov - 6 Dec (8.2 days old, stale; still the newest in Drive): every Hobo 2.0 ad in it is on pause (creator 170(5) $296 at ROAS 0, C120 video, and the plain offer static C166 'Static50Off GalaxyBlack' $88 at 0, CTR 1.5%): an offer with no story does not sell this bag.",
+  "performance.json (Oct 6 - Nov 4): the Hobo 2.0's money is B017: S04 'Yes, the zip locks.' ($798, ROAS 2.46, 21 purchases, our best Hobo 2.0 ad), P04 'ordinary bag vs this one' (2.79-2.97), S02 'The gift they will use daily.' (5.22 on $64), S05 'Zips that lock. Lining that blocks.' (3.99 on $25); the best Hobo 2.0 hook rate is the trip hook 'Where does everything go when you pack a weekend bag?' (54%).",
+  "Winner transcript raw172_H4 (the only Hobo 2.0 creator winner, ROAS 2.95, CTR 7.1%): reason 1 'the zippers lock, the lining blocks card scanners ... I stopped clutching my purse in crowds'; reason 3 'it looks nothing like a typical anti-theft bag'. I01 takes the lock, I03 the lining.",
+  "Review 11 (Sarah M., verified, Hobo 2.0 page): 'I travel solo a lot and this bag has completely changed how safe I feel.' Julian 2026-11-05: anti-theft on trains, the metro, travel and busy tourist spots is a good angle; the gifting angle works for Christmas. I02 is the trip, I04 the gift.",
+  "What the Hobo 2.0 already ran (packet, novelty log): the table strap at the cafe (B015, B065 x4), lock + Christmas crowds (B065 x3), Mom's keys (B065 x3), 'Soft bag. Zips that lock.' / 'Looks soft. Locks shut.' (B065). No earlier static told the trip / hidden-pocket story or made the RFID lining a story; none of those lines, formats or Mom come back.",
+  "Design: the static library sheets (typography_poster, editorial_photo, flatlay_callout, sale_offer) and 376 fresh pins from 22 searches (museum labels, YES posters, vintage print ads, luggage tags, travel tickets, postcards, cards flat lays, warning signs, risograph, gift ribbon, kraft, giant numerals, stone plinths, passport flat lays, hotel beds, hard-light bag photos, question posters, contactless cards, postage stamps) in $OUT/refs (sheet_0-9.jpg, more/refs/sheet_0-6.jpg). Each of the 16 designs follows its own pin: $OUT/refs/chosen.jpg. None of B068's 8 pins.",
+  "Rules applied: B068's cold read (answers that read one way, FREE said plainly, the bag itself the gift, LIBRA CASES never LIBRA alone, no price on a receipt, no sad or vague lines, only the packet's exact facts); no dates; US English; the bag and objects only in every AI static; Christmas only in I04, as one ribbon, one pine sprig or one line.",
+  "Cold read 2026-12-15 (a fresh reader, 2 s an ad): 'locks' was unclear and 'Nobody opens it in a crowd' overpromised, so every lock line now says what the fact and the site's lock photo show (lockable zips; the two top pulls clip together) and never that nobody can open it; I04 gives reasons (two straps, lockable zips) instead of 'for her + free wallet' four times; the two straps are on S10 and S13; Hobo 2.0 is named on one image per project (S02, S06, S10, S14); free shipping in every project's copy."
+ ],
+ "projects": [],
+ "statics": [
+  {
+   "id": "S01",
+   "image_project": "I01",
+   "image_title": "Yes, it locks",
+   "ref_pin": "/tmp/run/img-hobo20/refs/img/031.jpg",
+   "layout": "poster",
+   "look": "bigword",
+   "story": "proof",
+   "feature": "LOCKABLE ZIPPERS",
+   "palette": "red",
+   "colour": "Beige",
+   "idea": "A giant-word poster after pin 031 (one word set huge in condensed type, nothing else): LOCK fills a red page tone on tone, the real Beige bag stands over it, and one line under it says exactly how it locks: the two top zips clip together.",
+   "word": "LOCK",
+   "headline": "Two top zips that clip together and lock.",
+   "copy": {
+    "primary_text_1": "Could a stranger unzip your bag in a crowd? This one has lockable zippers.\nThe Hobo 2.0 is 50% off.",
+    "primary_text_2": "The Hobo 2.0's two top zips clip together and lock.\nLock them before a busy train, market or street.\nIt still looks like an everyday hobo, and the lining blocks card scanners, too.\nIt's 50% off right now, with a free pouch wallet and free shipping.",
+    "headline_1": "A Handbag With Lockable Zips",
+    "headline_2": "Hobo 2.0: 50% Off + Free Wallet",
+    "description": "Free shipping on every order"
+   }
+  },
+  {
+   "id": "S02",
+   "image_project": "I01",
+   "image_title": "Yes, it locks",
+   "ref_pin": "/tmp/run/img-hobo20/refs/img/003.jpg",
+   "layout": "ad",
+   "format": "museum_label",
+   "format_name": "Museum exhibit label",
+   "people": "none",
+   "art": "A real photograph of a quiet modern gallery: the bag displayed alone on a tall matte plinth against a pale warm-grey wall, soft even gallery light from above with one gentle shadow, true plaster, paper and leather textures; on the wall beside the plinth a large matte white museum wall label laid out like a real exhibit label (a small widely spaced caps name line with the product name, a larger title line, one description line) in a clean black grotesque type, set big enough to read on a phone; a large round red dot sticker on the label's lower corner carries the offer in bold white type; no other artworks, no frames, nobody in the room.",
+   "words": [
+    "HOBO 2.0",
+    "A handbag with lockable zips",
+    "For busy streets and trains.",
+    "50% OFF"
+   ],
+   "headline": "A handbag with lockable zips",
+   "story": "proof",
+   "feature": "LOCKABLE ZIPPERS",
+   "idea": "A museum exhibit after pin 003 (a kraft label on the corner of a rust plinth): the Galaxy Black bag shown like a piece in a gallery, the wall label reads like a real one (the name HOBO 2.0, a title, one line): a handbag with lockable zips, for busy streets and trains; the gallery's red dot sticker carries 50% OFF.",
+   "scene": {
+    "colour": "Galaxy Black",
+    "prompt": "The closed Galaxy Black bag stands alone on top of a tall matte rust-red plinth in a quiet gallery with a pale warm-grey wall, soft even light from above casting a gentle shadow; a large white wall label hangs on the wall to the right of the plinth at the bag's height, a round red dot sticker on its lower corner; the rest of the wall bare and calm."
+   }
+  },
+  {
+   "id": "S03",
+   "image_project": "I01",
+   "image_title": "Yes, it locks",
+   "ref_pin": "/tmp/run/img-hobo20/refs/more/refs/img/064.jpg",
+   "layout": "poster",
+   "headline": "Lock the zips before the crowd.",
+   "story": "proof",
+   "feature": "LOCKABLE ZIPPERS",
+   "idea": "2D poster (callout) in place of the AI 'macro_detail' ad, same story and words. The proof up close after pin 064 (one shaft of hard light on a dark bag): a macro of the top of the Galaxy Black bag, its two gold zip pulls clipped together exactly as the site's lock photo shows, the light grazing the gold; the line gives the reason to do it: lock the zips before the crowd.",
+   "look": "callout",
+   "points": [
+    {
+     "x": 0.35,
+     "y": 0.46,
+     "text": "Two top zips"
+    },
+    {
+     "x": 0.62,
+     "y": 0.47,
+     "text": "Clip together to lock"
+    }
+   ]
+  },
+  {
+   "id": "S04",
+   "image_project": "I01",
+   "image_title": "Yes, it locks",
+   "ref_pin": "/tmp/run/img-hobo20/refs/more/refs/img/079.jpg",
+   "layout": "poster",
+   "look": "poster",
+   "story": "proof",
+   "feature": "LOCKABLE ZIPPERS",
+   "palette": "butter",
+   "colour": "Dark Sienna",
+   "idea": "A printed street poster after pin 079 ('what is going on?': one bold question fills the sheet): the doubt everyone has about a soft hobo asked out loud in bold caps on butter-yellow paper, the real Dark Sienna bag under it, the answer in one plain line: this one has lockable zips.",
+   "headline": "Could a stranger unzip your bag?",
+   "sub": "This one has lockable zips."
+  },
+  {
+   "id": "S05",
+   "image_project": "I02",
+   "image_title": "Hidden pockets for the trip",
+   "ref_pin": "/tmp/run/img-hobo20/refs/more/refs/img/049.jpg",
+   "layout": "ad",
+   "format": "hotel_morning",
+   "format_name": "Hotel morning still life",
+   "people": "none",
+   "art": "A real candid travel photograph in a sunny hotel room: a crisp white made bed, sheer curtains glowing with soft morning light, the bag resting on the bed as the clear subject with a few travel objects beside it, natural shadows, true linen, paper and leather textures, a slight warm film tone; the words set large in a clean dark serif across the calm upper part of the frame (the pale wall and curtains), the offer in a solid deep-green rounded label with cream type under the line; nobody in the room.",
+   "words": [
+    "Traveling? Hidden pockets for your passport and cards.",
+    "50% OFF"
+   ],
+   "headline": "Traveling? Hidden pockets for your passport and cards.",
+   "story": "moment",
+   "feature": "HIDDEN POCKETS",
+   "idea": "A hotel morning after pin 049 (a bag on an unmade hotel bed by the window): the closed Dark Sienna bag on a white hotel bed, a passport and a folded city map beside it, the trip about to start; the line says where the passport and cards go: the hidden pockets.",
+   "scene": {
+    "colour": "Dark Sienna",
+    "prompt": "The closed Dark Sienna bag sits upright on a crisp white made hotel bed in morning light, a plain navy passport with no visible writing and a folded paper city map lie beside it on the duvet, a plain white room key card next to the passport, sheer curtains glowing behind the bed; the upper third of the frame (the pale wall and curtains) calm and clear for the words."
+   },
+   "copy": {
+    "primary_text_1": "Going on a trip? Keep your passport and cards where no one else can see them.\nThe Hobo 2.0 is 50% off.",
+    "primary_text_2": "The Hobo 2.0 has hidden pockets for your passport, phone and cards.\nLockable zippers for busy streets and train stations.\nTwo straps: wear it crossbody on the go, or carry it as a handbag at dinner.\nIt's 50% off right now, with a free pouch wallet and free shipping.",
+    "headline_1": "Passport and Cards, Hidden Away",
+    "headline_2": "Hobo 2.0: 50% Off Right Now",
+    "description": "Free pouch wallet + shipping"
+   }
+  },
+  {
+   "id": "S06",
+   "image_project": "I02",
+   "image_title": "Hidden pockets for the trip",
+   "ref_pin": "/tmp/run/img-hobo20/refs/img/075.jpg",
+   "layout": "poster",
+   "headline": "Passport and cards, hidden away.",
+   "story": "moment",
+   "feature": "HIDDEN POCKETS",
+   "idea": "2D poster (bigpct) in place of the AI 'luggage_tag' ad, same story and words. A luggage tag after pin 075 (a printed travel-club tag on a suitcase handle, a map around it): the Beige bag ready on top of an olive suitcase, an oversized vintage tag tied to its handle prints HOBO 2.0 and the promise in big retro type (passport and cards, hidden away), the 50% OFF on a red sticker on the tag.",
+   "look": "bigpct"
+  },
+  {
+   "id": "S07",
+   "image_project": "I02",
+   "image_title": "Hidden pockets for the trip",
+   "ref_pin": "/tmp/run/img-hobo20/refs/more/refs/img/022.jpg",
+   "layout": "story",
+   "look": "quote",
+   "story": "moment",
+   "feature": "HIDDEN POCKETS",
+   "idea": "The customer's own words after pin 022 (a passport, a map and a camera laid out on a wooden table): the Galaxy Black bag on an old map with a passport and a camera, the travel day about to start; the headline is Sarah M.'s verbatim review about traveling solo, the kicker names the fix: hidden pockets for every trip.",
+   "hook": "Hidden pockets for every trip",
+   "review": 11,
+   "review_text": "I travel solo a lot and this bag has completely changed how safe I feel.",
+   "scene": {
+    "kind": "object",
+    "colour": "Galaxy Black",
+    "prompt": "Seen from above at a slight angle on a weathered wooden table: the closed Galaxy Black bag lies on an unfolded vintage paper map, a plain navy passport with no visible writing, a small film camera and a white coffee cup beside it, warm morning light from the left with soft shadows; the bottom 40% of the frame calm and darker (the dark wood and the edge of the map) for the words."
+   }
+  },
+  {
+   "id": "S08",
+   "image_project": "I02",
+   "image_title": "Hidden pockets for the trip",
+   "ref_pin": "/tmp/run/img-hobo20/refs/img/117.jpg",
+   "layout": "poster",
+   "look": "paper",
+   "story": "moment",
+   "feature": "HIDDEN POCKETS",
+   "palette": "sage",
+   "colour": "Beige",
+   "idea": "A travel scrapbook after pin 117 (a postcard, a photo, a stamp and a map taped into a journal): the real Beige bag in a taped polaroid on a sage page, the line on a sticky note like a packing reminder (phone, cards, passport: out of sight), 50% OFF on a torn strip.",
+   "headline": "Phone, cards, passport: out of sight."
+  },
+  {
+   "id": "S09",
+   "image_project": "I03",
+   "image_title": "Card scanners, blocked",
+   "ref_pin": "/tmp/run/img-hobo20/refs/img/124.jpg",
+   "layout": "poster",
+   "headline": "The lining blocks contactless card scanners.",
+   "story": "problem_fix",
+   "feature": "RFID LINING",
+   "idea": "2D poster (bigword) in place of the AI 'card_flatlay' ad, same story and words. A card flat lay after pin 124 (bank cards and a candle on dark slate, shot from above): the Beige bag lies on slate with three plain contactless cards fanned beside it, the cards that go in it; the line says what the lining does: it blocks contactless card scanners.",
+   "copy": {
+    "primary_text_1": "Contactless cards in your bag? This bag's lining blocks card scanners.\nThe Hobo 2.0 is 50% off.",
+    "primary_text_2": "The Hobo 2.0 has an RFID lining that blocks card scanners.\nLockable zippers, too, for busy crowds.\nIt still looks like an everyday handbag.\nIt's 50% off right now, with a free pouch wallet and free shipping.",
+    "headline_1": "Card Scanners? Blocked.",
+    "headline_2": "RFID Lining, Now 50% Off",
+    "description": "Free shipping on every order"
+   },
+   "look": "bigword",
+   "word": "CARDS"
+  },
+  {
+   "id": "S10",
+   "image_project": "I03",
+   "image_title": "Card scanners, blocked",
+   "ref_pin": "/tmp/run/img-hobo20/refs/img/072.jpg",
+   "layout": "poster",
+   "look": "split",
+   "story": "problem_fix",
+   "feature": "RFID LINING",
+   "palette": "snow",
+   "colour": "Galaxy Black",
+   "idea": "A split poster after pin 072 (a label with the name set vertical down both edges): a light page with a red strip, HOBO 2.0 set vertical in the strip, the headline in bold caps asks and answers (card scanners? blocked), three ticks of what you get (the RFID lining, two straps, the free pouch wallet), the real Galaxy Black bag across the split, 50% big.",
+   "word": "HOBO 2.0",
+   "headline": "Card scanners? Blocked.",
+   "ticks": [
+    "RFID-blocking lining",
+    "Comes with two straps",
+    "Free pouch wallet"
+   ]
+  },
+  {
+   "id": "S11",
+   "image_project": "I03",
+   "image_title": "Card scanners, blocked",
+   "ref_pin": "/tmp/run/img-hobo20/refs/more/refs/img/104.jpg",
+   "layout": "ad",
+   "format": "neon_offer",
+   "words": [
+    "50% OFF",
+    "Its lining blocks card scanners."
+   ],
+   "headline": "Its lining blocks card scanners.",
+   "story": "problem_fix",
+   "feature": "RFID LINING",
+   "idea": "A neon sign after pin 104 (cards glowing in the dark): 50% OFF in warm pink neon on a dark plaster wall, the Dark Sienna bag on a ledge below with two plain cards leaning on it, lit by the glow; one clean active line says the fix: its lining blocks card scanners.",
+   "scene": {
+    "colour": "Dark Sienna",
+    "prompt": "A dark plaster wall at night in a quiet boutique: a real glass neon tube sign reading the offer glows warm pink on the wall, the closed Dark Sienna bag stands on a concrete ledge below it, its surface lit by the soft pink glow, two plain bank cards with no writing lean against its side; the bottom band of the frame calm and dark for the story line."
+   }
+  },
+  {
+   "id": "S12",
+   "image_project": "I03",
+   "image_title": "Card scanners, blocked",
+   "ref_pin": "/tmp/run/img-hobo20/refs/img/133.jpg",
+   "layout": "story",
+   "look": "list",
+   "story": "problem_fix",
+   "feature": "RFID LINING",
+   "idea": "The problem-solution anatomy after pin 133 (a cafe desk by the window with a card, a phone and a coffee): the Dark Sienna bag on a sunny cafe table with a contactless card next to the coffee, the moment you pay; the hook names the worry with 'cards' on the marker, the answer says the lining blocks card scanners.",
+   "hook": "Contactless cards in your bag?",
+   "highlight": [
+    "cards"
+   ],
+   "scene": {
+    "kind": "object",
+    "colour": "Dark Sienna",
+    "prompt": "A sunny cafe table by a window: the closed Dark Sienna bag stands on the light oak table, a plain contactless bank card with no writing and a phone lying screen down sit beside a cup of coffee with latte art, soft daylight from the window, real wood and ceramic textures; the top third of the frame calm (a plain pale wall) and the bottom right corner calm for the words."
+   },
+   "points": [
+    "Its lining blocks card scanners",
+    "Lockable top zips",
+    "A free pouch wallet"
+   ]
+  },
+  {
+   "id": "S13",
+   "image_project": "I04",
+   "image_title": "Her gift, wallet included",
+   "ref_pin": "/tmp/run/img-hobo20/refs/more/refs/img/126.jpg",
+   "layout": "ad",
+   "format": "bow_hook",
+   "format_name": "Ribbon bow on a wall hook",
+   "people": "none",
+   "art": "A real interior photograph: the bag hangs naturally by its handle from a brass hook on a deep burgundy painted wall, a red satin ribbon tied in a big bow on its handle as the only festive touch, its pouch wallet resting on a small wooden bench below, soft window light from one side with true satin sheen, paint and leather textures and a gentle shadow on the wall; the words set large in a cream serif in the calm wall space above the hook, the offer in a solid cream rounded label with burgundy type under the line; nobody in the room.",
+   "words": [
+    "Her gift works as a handbag or crossbody.",
+    "50% OFF + FREE WALLET"
+   ],
+   "headline": "Her gift works as a handbag or crossbody.",
+   "story": "gift",
+   "idea": "The bag as the gift after pin 126 (a black hobo with a red satin bow on burgundy), hung the way a real bag hangs: the Galaxy Black bag on a brass wall hook with one red bow on its handle, its pouch wallet on the bench below; the line gives her reason to like it (it comes with two straps: a handbag or a crossbody) and the offer says the wallet is free.",
+   "scene": {
+    "colour": "Galaxy Black",
+    "prompt": "The closed Galaxy Black bag hangs by its top handle from a brass hook on a deep burgundy painted wall, a red satin ribbon tied in a big bow on the handle, its matching black pouch wallet resting on a small dark wooden bench directly below; soft window light from the left, a gentle shadow on the wall; the wall above the hook calm and clear for the words."
+   },
+   "copy": {
+    "primary_text_1": "Looking for a gift for her? This bag comes with two straps and a free pouch wallet.\nThe Hobo 2.0 is 50% off.",
+    "primary_text_2": "The Hobo 2.0 comes with two straps: a handbag strap and a wide crossbody strap.\nLockable zippers for busy streets and trains.\nThe pouch wallet comes free with it.\nIt's 50% off right now, with free shipping.",
+    "headline_1": "A Gift for Her, Wallet Included",
+    "headline_2": "Hobo 2.0: 50% Off + Free Wallet",
+    "description": "Free shipping on every order"
+   }
+  },
+  {
+   "id": "S14",
+   "image_project": "I04",
+   "image_title": "Her gift, wallet included",
+   "ref_pin": "/tmp/run/img-hobo20/refs/lib/R148.jpg",
+   "layout": "poster",
+   "look": "callout",
+   "story": "gift",
+   "palette": "cream",
+   "colour": "Dark Sienna",
+   "idea": "A callout poster after library pin R148 (a serif line and handwritten labels drawn to a bag): the real Dark Sienna bag on cream, the serif line names the gift (gift her the Hobo 2.0), one handwritten label drawn to the top gives her reason (lockable top zips), one to the pouch wallet says it is free.",
+   "headline": "Gift her the Hobo 2.0.",
+   "points": [
+    {
+     "x": 0.68,
+     "y": 0.49,
+     "text": "lockable top zips"
+    },
+    {
+     "x": 0.3,
+     "y": 0.86,
+     "text": "free pouch wallet"
+    }
+   ]
+  },
+  {
+   "id": "S15",
+   "image_project": "I04",
+   "image_title": "Her gift, wallet included",
+   "ref_pin": "/tmp/run/img-hobo20/refs/img/208.jpg",
+   "layout": "poster",
+   "headline": "A gift for her.",
+   "story": "gift",
+   "idea": "2D poster (poster) in place of the AI 'pine_side_table' ad, same story and words. A quiet holiday still life after pin 208 (warm wood, a small potted pine, low warm light): the Beige bag on a walnut side table against a forest-green wall, its pouch wallet leaning on it and one pine sprig in a little glass bottle as the only Christmas touch; the line says who it is for and that the wallet comes with it.",
+   "look": "poster",
+   "sub": "Wallet included."
+  },
+  {
+   "id": "S16",
+   "image_project": "I04",
+   "image_title": "Her gift, wallet included",
+   "ref_pin": "/tmp/run/img-hobo20/refs/img/219.jpg",
+   "layout": "poster",
+   "look": "bigpct",
+   "story": "gift",
+   "palette": "cranberry",
+   "colour": "Galaxy Black",
+   "idea": "A giant-numeral poster after pin 219 (one huge numeral fills the page and a subject overlaps it): 50% in giant cream numerals on cranberry, the real Galaxy Black bag over them, one line with her reason: an everyday bag she'll carry every day, so the gift gets used.",
+   "headline": "A gift she'll carry every day."
+  }
+ ]
+}

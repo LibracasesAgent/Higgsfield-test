@@ -1,0 +1,174 @@
+{
+ "pass": false,
+ "batch": "B072",
+ "product": "Hobo 2.0",
+ "out": "/tmp/run/img-hobo20",
+ "blocking": [
+  "LC_261215_Hobo20_Christmas_B072_S06_luggagetag.png",
+  "LC_261215_Hobo20_Christmas_B072_S07_quote.png",
+  "LC_261215_Hobo20_Christmas_B072_S12_hook.png"
+ ],
+ "checks": {
+  "make_batch_check": "ok (exit 0, 173 texts, 0 problems)",
+  "batch_repeats": "[] (also run without its exception guard: ledger.repeats against B013, B015, B017, B031, B065 = none)",
+  "faces_people_hands": "none in any of the 16",
+  "dates_us_english": "no dates; US spelling (Traveling)",
+  "offer": "50% on all 16; the free wallet is named on S07, S10, S12, S13, S14 and S15 ('Wallet included.'), and in every copy row",
+  "projects": "I01 lock, I02 trip/hidden pockets, I03 RFID, I04 gift: 4 different stories, 4 different designs inside each"
+ },
+ "files": {
+  "LC_261215_Hobo20_Christmas_B072_S01_posterbigword.png": {
+   "ok": true,
+   "problems": [],
+   "notes": [
+    "Words exact (LIBRA CASES / LOCK / 50% OFF / 'Two top zips that clip together and lock.'); real Beige packshot, sticker clear of the strap.",
+    "Wording: the site's lock photo shows ONE top zip whose two pulls clip together; 'two zip pulls' would be exact (the lockable claim itself is true; B065 used the same words).",
+    "Same template as S09 and S15 (the same Beige packshot cut-out, scalloped % sticker top right, coloured page): Meta may group them as one look. Free wallet not named on the image (in the copy only)."
+   ]
+  },
+  "LC_261215_Hobo20_Christmas_B072_S02_museumlabel.png": {
+   "ok": true,
+   "problems": [],
+   "notes": [
+    "AI still (AS01) reads exactly HOBO 2.0 / A handbag with lockable zips / For busy streets and trains. / 50% OFF; Galaxy Black bag matches the packshot (handle keepers, gold rings, centre seam, side zips, pouch), closed, no person; real gallery look.",
+    "The plinth takes the lower half: the bag fills about a fifth of the frame (Julian: bag big, no empty space). Free wallet not named."
+   ]
+  },
+  "LC_261215_Hobo20_Christmas_B072_S03_postercallout.png": {
+   "ok": true,
+   "problems": [],
+   "notes": [
+    "2D poster, words exact; real Galaxy Black packshot.",
+    "Both callout dots point at the bag's top where the clipped pulls are not visible in this packshot, so 'Clip together to lock' points at nothing you can see. Same callout template as S14. Free wallet not named."
+   ]
+  },
+  "LC_261215_Hobo20_Christmas_B072_S04_posterposter.png": {
+   "ok": true,
+   "problems": [],
+   "notes": [
+    "Words exact; real Dark Sienna packshot. The % sticker sits BEHIND the strap's right keeper (strap fully visible): fine, a little crowded.",
+    "Same 'poster' look as S15. Free wallet not named."
+   ]
+  },
+  "LC_261215_Hobo20_Christmas_B072_S05_hotelmorning.png": {
+   "ok": true,
+   "problems": [],
+   "notes": [
+    "AI still (AS03) reads exactly 'Traveling? Hidden pockets for your passport and cards.' / 50% OFF (US spelling); Dark Sienna bag incl. perforation, hardware, closed top zip; passport and key card blank; map has no legible lettering; looks like a real photo.",
+    "Free wallet not named on the image."
+   ]
+  },
+  "LC_261215_Hobo20_Christmas_B072_S06_luggagetag.png": {
+   "ok": false,
+   "problems": [
+    "The luggage tag (with the words and the 50% OFF) hangs IN FRONT of the bag's right edge: from x~705 to ~760 px, y~480-1020 it covers the right ~50 px of the front panel and the whole right side (side zip, pull tab, lower ring). Tags must never be over the bag, and the whole bag must be in view; the still also breaks its own prompt ('never covering the front of the bag').",
+    "FIX: all three candidates (ai/cands/AS04_c1-c3) have the same fault, so swapping does not help. Either re-make AS04 once with the tag clear of the bag (for example tied to the right handle ring and hanging at least ~40 px right of the bag's side, or lying on the suitcase lid to the right), check the contact sheet, and run render --only S06; or `ai_gen.py reject AS04` and ship a 2D poster stand-in with the same words (as done for S03/S09/S15)."
+   ],
+   "notes": [
+    "Otherwise good: the words are exact (HOBO 2.0 / Passport and cards, hidden away. / 50% OFF), the Beige bag matches the packshot, no person, the map has no lettering, and it looks real."
+   ]
+  },
+  "LC_261215_Hobo20_Christmas_B072_S07_quote.png": {
+   "ok": false,
+   "problems": [
+    "The black '+ FREE POUCH WALLET' pill runs into the black bag: its right end (x~385-405 px, y~365-425) covers the bag's left side edge and hides a gold hardware piece that AS05 shows there. At phone size the pill reads as part of the bag. Words or stickers must never be over the bag.",
+    "FIX: move the 50% sticker and pill group left and up, or shorten or wrap the pill ('+ FREE' / 'POUCH WALLET') so it ends at least ~30 px clear of the bag (right edge <= ~355 px at that height); then render --only S07. In the same re-render, set the kicker 'HIDDEN POCKETS FOR EVERY TRIP' larger and on the dark part of the frame: at phone width (390 px) it is ~8 px gold caps on the busy map and barely legible (tesseract could not read it). It is the only place this static names the project's story (hidden pockets)."
+   ],
+   "notes": [
+    "Quote is review 11 (Sarah M., verified, Hobo 2.0 page), first sentence verbatim; name and Verified Buyer correct.",
+    "AI still AS05: Galaxy Black bag correct and closed; camera, passport and cup carry no brand or lettering; the map has no legible text; no person."
+   ]
+  },
+  "LC_261215_Hobo20_Christmas_B072_S08_posterpaper.png": {
+   "ok": true,
+   "problems": [],
+   "notes": [
+    "Words exact ('Phone, cards, passport: out of sight.' / 50% OFF); the note is clear of the bag; real Beige packshot; reads like a taped scrapbook page.",
+    "Free wallet not named."
+   ]
+  },
+  "LC_261215_Hobo20_Christmas_B072_S09_posterbigword.png": {
+   "ok": true,
+   "problems": [],
+   "notes": [
+    "Words exact; sticker clear of the strap; real Beige packshot.",
+    "Near-twin of S01 and S15 (same Beige packshot, same sticker, same layout): use another color packshot for variety. The giant 'CARDS' reads as 'CARD' (the S sits under the sticker); it is decorative, so fine. The strategy sheet row still describes the AI card flat lay after 'in place of'.",
+    "Free wallet not named."
+   ]
+  },
+  "LC_261215_Hobo20_Christmas_B072_S10_postersplit.png": {
+   "ok": true,
+   "problems": [],
+   "notes": [
+    "Words exact (CARD SCANNERS? BLOCKED. / 3 ticks / 50% OFF / HOBO 2.0); ticks readable at phone width; real Galaxy Black packshot.",
+    "Empty block left of the bag (x 0-540, y 560-1030), against 'no empty space'."
+   ]
+  },
+  "LC_261215_Hobo20_Christmas_B072_S11_neon.png": {
+   "ok": true,
+   "problems": [],
+   "notes": [
+    "AI still (AS07): the neon reads exactly 50% OFF, the footer reads 'Its lining blocks card scanners.'; the handle sits under the neon without touching it; the cards are blank; Dark Sienna bag correct; real look.",
+    "Free wallet not named."
+   ]
+  },
+  "LC_261215_Hobo20_Christmas_B072_S12_hook.png": {
+   "ok": false,
+   "problems": [
+    "The black '+ FREE POUCH WALLET' pill touches the strap and covers its edge: its rounded left end overlaps the outer 2-4 px of the handle's right keeper loop (x~656-672 px, y~294-318), and at phone width the pill visibly sits on the strap. Stickers must never be over the strap (the same fault was already fixed on S07's sticker).",
+    "FIX: move the sticker and pill group up and right, or shorten the pill, so its left end clears the strap by >= ~20 px (left edge >= ~695 px between y 263 and 318), or put the group at the photo's top-left like S07; then render --only S12."
+   ],
+   "notes": [
+    "Words exact (hook with 'cards' on the marker; 1 Its lining blocks card scanners / 2 Lockable top zips / 3 A free pouch wallet). The phone shows no logo and the card is blank. Dark Sienna bag correct, no person.",
+    "Point 3 repeats the gift the pill already says. The empty dark band under the list (y~1200-1350) could be used."
+   ]
+  },
+  "LC_261215_Hobo20_Christmas_B072_S13_bowhook.png": {
+   "ok": true,
+   "problems": [],
+   "notes": [
+    "AI still (AS09): words exact ('Her gift works as a handbag or crossbody.' / 50% OFF + FREE WALLET); Galaxy Black bag correct (keepers, rings, studs, side zips, closed top); the bow and hook are believable; the wallet on the bench; Christmas is one ribbon; no person.",
+    "The crossbody half of the line rests on the second strap, which is not shown (a true fact)."
+   ]
+  },
+  "LC_261215_Hobo20_Christmas_B072_S14_postercallout.png": {
+   "ok": true,
+   "problems": [],
+   "notes": [
+    "Words exact (Gift her the Hobo 2.0. / lockable top zips / free pouch wallet / 50% OFF); real Dark Sienna packshot.",
+    "The headline mostly names the bag; the callouts carry the reasons. Same callout template as S03."
+   ]
+  },
+  "LC_261215_Hobo20_Christmas_B072_S15_posterposter.png": {
+   "ok": true,
+   "problems": [],
+   "notes": [
+    "Words exact (A GIFT FOR HER. / WALLET INCLUDED. / 50% OFF); real Beige packshot; sticker clear of the strap.",
+    "'Wallet included.' does not say FREE (the B068 cold read asked for FREE said plainly). The line is near name-only. Third Beige near-twin with S01/S09. The strategy sheet row still describes the AI pine side table."
+   ]
+  },
+  "LC_261215_Hobo20_Christmas_B072_S16_posterbigpct.png": {
+   "ok": true,
+   "problems": [],
+   "notes": [
+    "Words exact (50% / OFF / A gift she'll carry every day.); real Galaxy Black packshot over the numerals, readable.",
+    "Free wallet not named."
+   ]
+  },
+  "ad_copy.csv": {
+   "ok": true,
+   "problems": [],
+   "notes": [
+    "16 rows; ad_name values equal the 16 files in statics/; one copy per image project, and each fits its 4 pictures (lock / trip and hidden pockets / RFID / gift).",
+    "Primary text 1 is two lines of 95-108 characters; headlines <= 31; descriptions 28; no dashes, emojis, prices or dates; 'free shipping' (not 'free US shipping'); US English; every claim is in the packet (lockable zips, RFID lining, hidden pockets, two straps, free pouch wallet, free shipping).",
+    "S01-S04 primary text 2 repeats the 'two top zips' wording (see S01)."
+   ]
+  }
+ },
+ "resolved_before_upload": [
+  "S06 luggage tag (AS04 rejected: the tag covered the bag's right side in all 3 candidates) -> bigpct poster, same words",
+  "S07 + S12 gift tag shortened to '+ FREE WALLET' and clear of the bag and strap; S07 kicker 24 -> 34 px",
+  "S03/S09/S15 (AI stills held only by the gate's OCR) shipped as 2D posters with the sheet's words; S12 the story list look (the hook no longer on the handle)",
+  "ad_copy regenerated: 16 rows = 16 files; primary text 1 carries the offer"
+ ]
+}
