@@ -203,7 +203,7 @@ THEMES = {
         close="For Cyber Week it's {off_sp}[, plus {gift_sp}]. Tap the link below.",
         sub="{P} off the {short}[ + {gift_w}].", cta="Shop the deal", lead="This is our Cyber Week deal."),
     "christmas": dict(
-        label="GIFT IDEA", hooks=["Still looking for the perfect Christmas gift?", "Most gifts end up in a drawer. Not this one."],
+        label="GIFT IDEA", hooks=["Still looking for a Christmas gift she'll actually use?", "Most gifts end up in a drawer. Not this one."],
         hero="The gift she'll use every day.", bold=["GIFT", "SORTED."], offer_title="{P} OFF",
         offer_sub="[+ FREE {GIFT_W} FOR HER]",
         close=["[It arrives with {gift_sp}, and ]it's {off_sp} right now. Tap the link below.",

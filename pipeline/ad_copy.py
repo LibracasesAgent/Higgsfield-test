@@ -77,8 +77,8 @@ CTA_LINE = {
 HEADLINES = {
     "offer": ["{short}: {P} Off[ + Free {GIFT_Wt}]", "{P} Off the {short}[ + Free {GIFT_Wt}]", "Now {P} Off: The {short}"],
     "sale": ["{TH}: {P} Off the {short}", "{TH} Deal: {P} Off[ + Free {GIFT_Wt}]", "{TH}: {P} Off"],
-    "christmas": ["The Gift She'll Use Every Day", "Christmas Gift Sorted: The {short}", "Christmas Gift Sorted"],
-    "gift": ["The Gift That Gets Used Every Day", "Gift Sorted: The {short}", "Gift Sorted"],
+    "christmas": ["The Gift She'll Use Every Day", "Her Christmas Gift, Done: The {short}", "Christmas Gift, Done"],   # (not "Sorted": British, B076 QA)
+    "gift": ["The Gift That Gets Used Every Day", "Her Gift, Done: The {short}", "Gift, Done"],
     "mothers day": ["For the Mom Who Carries Everything", "The Gift for Mom: The {short}", "A Gift for Mom"],
     "travel": ["Made for Travel Day", "Pack Smarter With the {short}", "Pack Smarter"],
     "feature": ["{t1} + {t2}", "Meet the {short}: {t1}", "The {short}: {t1}"],

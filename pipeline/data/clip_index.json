@@ -4390,7 +4390,7 @@
   "product": "Hobo 2.0",
   "colour": "black",
   "faces": "none",
-  "usable": "yes",
+  "usable": "no",
   "note": "Black hole",
   "text": "none",
   "auto": true,
@@ -4439,7 +4439,8 @@
     "desc": "open black bag with glasses, power bank, wallet inside"
    }
   ],
-  "design": "eyelet"
+  "design": "eyelet",
+  "why_not": "a different bag (open black tote with a magnetic snap, no zip top), not the Hobo 2.0 (B076 QA, 2026-12-16)"
  },
  {
   "n": 123,

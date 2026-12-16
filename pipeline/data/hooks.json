@@ -31,7 +31,7 @@
   "Black Friday: the bag everyone asks about is {price_sp}.": {"type": "offer", "labels": ["{P} OFF", "BLACK FRIDAY DEAL"]},
   "Cyber Monday: last call for {P} off.": {"type": "offer", "labels": ["LAST CALL", "CYBER MONDAY"]},
   "Cyber Week: {P} off is still on.": {"type": "offer", "labels": ["CYBER WEEK", "{P} OFF"]},
-  "Still looking for the perfect Christmas gift?": {"type": "question", "labels": ["GIFT IDEA", "STILL LOOKING?"]},
+  "Still looking for a Christmas gift she'll actually use?": {"type": "question", "labels": ["GIFT IDEA", "STILL LOOKING?"]},
   "Most gifts end up in a drawer. Not this one.": {"type": "gift", "labels": ["GIFT SORTED", "GIFT IDEA"]},
   "Looking for a gift that actually gets used?": {"type": "question", "labels": ["GIFT IDEA", "STILL LOOKING?"]},
   "Still trying to figure out what to get your mom?": {"type": "question", "labels": ["FOR MUM", "GIFT FOR MUM"]},
