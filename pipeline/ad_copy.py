@@ -574,6 +574,9 @@ def sheet_copy(out):
         c = x.get("copy") if isinstance(x.get("copy"), dict) else group.get(x.get("image_project"))
         if c:
             res[x["id"]] = {f: str(c[f]).strip() for f in COPY_FIELDS if c.get(f)}
+    for x in sheet.get("projects") or []:   # a video project's own copy for its 4 hook versions (B078 QA 2026-12-16: the template
+        if isinstance(x.get("copy"), dict) and x.get("id"):    # gave a self-purchase story gift copy and swapped two projects')
+            res[x["id"]] = {f: str(x["copy"][f]).strip() for f in COPY_FIELDS if x["copy"].get(f)}
     return res
 
 
@@ -630,6 +633,12 @@ def write(out, seed=1):
         c = copy_set(prod, w, x["id"], angle, 100 + k, tag_order=tag_order,
                      review_n=rev if ANGLES.get(angle) == "review" else None,
                      avoid_hooks=[h.get("hook_text") for h in hs], only_tags=only)
+        if own.get(x["id"]):           # the sheet's own copy for this project (its story, not the template's)
+            for f_, t_ in own[x["id"]].items():
+                why = w.why_not(t_, f_, prod)
+                if why:
+                    w.problems.append(dict(where=x["id"], field=f_, why=f"the sheet's copy {t_!r}: {'; '.join(why)}"))
+                c[f_] = t_
         raw = compliance.raw_text((x.get("winner") or {}).get("key") or "") if eng == "remix" else ""
         versions = []
         for h in hs:
