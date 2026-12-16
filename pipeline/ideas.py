@@ -639,7 +639,8 @@ def poster_problems(s, sid, P, W, items):
             P.append(f"{sid}: ticks: 3 short lines (<= 4 words each)")
         for t in tk:
             items.append(dict(where=f"{sid} tick", text=t, source="ours"))
-    lim = {"bigword": 8, "letter": 6, "callout": 6, "split": 4, "bigpct": 8, "paper": 8, "poster": 6}[lk]
+    lim = {"bigword": 8, "letter": 8, "callout": 6, "split": 4, "bigpct": 8, "paper": 8, "poster": 6}[lk]   # (letter: an italic 58 px line
+    # over two lines like bigword's 62; B074 S11 set a 7-word verbatim review there at full size, 2026-12-16)
     if s.get("headline") and nwords(s["headline"]) > lim:
         P.append(f"{sid}: headline over {lim} words for the {lk} look (it is set big: say less)")
 

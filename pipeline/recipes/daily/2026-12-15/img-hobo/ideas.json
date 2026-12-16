@@ -1,0 +1,378 @@
+{
+ "product": "Hobo Bag",
+ "theme": "christmas",
+ "date": "2026-12-15",
+ "request": "Image ads only, all bags after the Hobo Bag test B068 (owner 2026-12-15: 'these are not bad, do for all remaining'): 4 image projects x 4 variations. Ideas from Pinterest, each project unique, the 4 variations of a project are the same story in clearly different designs.",
+ "research": [
+  "Weekly brief 30 Nov - 6 Dec (8.2 days old, stale, still the newest in Drive): the Hobo Bag money is Susan 198 (H5 $4,074 at 2.82, H1 $2,289 at 2.80, H2 5.66), 147-H1 ($1,676 at 2.62), 113-H2 ($1,079 at 2.86) and the unnamed '14' ($2,422 at 3.01); the 3-Piece Set statics '5', '2' and DEC08_1 (3.20-4.68) carry the account.",
+  "Winner transcripts raw198_H5, raw147_H1, raw139_H4, c9_V2 (read in full): three promises repeat in plain words: 'a hidden pocket in the back, flush against your body, so your cash and cards are safe in any crowd' (I01), 'quality leather ... you shouldn't have to advertise for a brand to look put together' / 'not too much for a woman who has taste' (I03), and 'find your perfect color' + the free matching wallet (I04). B068 already took the fourth (divided compartments, keys) and the gift-for-Mom turn.",
+  "performance.json (Oct 6 - Nov 4): our best statics are simple, one idea + the offer: S09 pick your colour (ROAS 2.93, 76 purchases, our best ad), S07 set value 2.57, B017 'Yes, the zip locks.' 2.46 (a short proof line over the picture that shows it). Julian 2026-11-05: anti-theft in crowds 'is a good angle', 'I like gifting angle for Christmas', 'Looks expensive, works three ways is better' than a feature name.",
+  "docs/research/2026-12-converting-stories.md (the Ad Library read of 2026-12-07; a fresh read from the Higgsfield sandbox is blocked, so this file is the Ad Library source): the long-running image ads lead with one human line ('Spacious, lightweight, and so many compliments!' -Jenny H., 458 days) or the value, the offer big. I03 S11 uses Beverly D.'s verified review verbatim ('Looks expensive but price was so nice.') as the proof.",
+  "133 earlier Hobo Bag static captions (novelty log): the back pocket ran as 'Cards on your side', 'Cards stay against you', 'Packed train/station ...' (always a feature line, never the BACK of the bag in the picture); the two straps as 'Two straps, three looks' / 'Shoulder, hand or crossbody' (a list); rain + leather three times; 'Six colours. 50% off.' once. Every line here is new, and the pictures show what the old lines only named (the back view, the long strap on a peg, six ribbon colors).",
+  "Pinterest: 248 fresh pins from 13 searches ($OUT/refs/sheet_0-10.jpg: back views, hooks and peg rails, strap flat lays, leather macro, hard-light still lifes, testimonial cards, color swatches, gift tags, risograph, museum labels, 1960s print ads, editorial type, poster grids) + 97 from 5 more ($OUT/more/refs: closet shelves, subway posters, polaroid + sticky notes, ribbon spools, hand-drawn arrows). 16 different pins chosen, one per design: $OUT/refs/chosen.jpg.",
+  "Formats: none of B068's (howto_print, bookstack_still, magazine_cover, armchair_still, gift_receipt) and none of its poster looks (bigword, poster, bigpct). Eight formats of our own (back_view_still, station_poster, entry_bench, museum_label, spotlight_still, raindrop_still, ribbon_spools, closet_shelf; museum_label and spotlight_still also ran today in B072 / B075), flat_lay and bold_poster from the library, one story quote static, and five 2D posters on the looks B068 did not use (paper x2, callout, split, letter).",
+  "Cold read 2026-12-15 (a fresh reader, 2 s per ad): lines rewritten plainer (no 'Psst', no 'Turn it around', no tense clash, gift said on every I04 image), each project names the product (THE HOBO BAG in the words, the vertical HOBO BAG name or the LIBRA CASES mark every poster and story static carries), and the free wallet is consistent per project: on every I03 image (the story static's sticker carries its tag), on none of I01 / I02 / I04 (the posters can only print the %; their copy carries the wallet). The old sheet: ideas.before_coldread.json."
+ ],
+ "projects": [],
+ "statics": [
+  {
+   "id": "S01",
+   "image_project": "I01",
+   "image_title": "The pocket on the back",
+   "ref_pin": "/tmp/run/img-hobo/refs/img/017.jpg",
+   "layout": "ad",
+   "format": "back_view_still",
+   "format_name": "Back-view still life",
+   "people": "none",
+   "art": "A real editorial still-life photograph of the bag seen from its BACK, shot straight on at bag height: the bag stands on a pale limestone ledge against a sunlit limestone wall, one hard late-afternoon sunbeam throws a crisp diagonal shadow across the stone, true stone grain and leather texture, warm natural color, a slight film softness; the zipped pocket across the back of the bag faces the camera, sharp and clearly visible, nothing sticking out of it; the line set in a large elegant dark serif across the calm upper wall, the offer in a big solid deep-red rounded label with cream type under the line; nothing else on the wall.",
+   "words": [
+    "A hidden back pocket for your cards.",
+    "50% OFF"
+   ],
+   "headline": "A hidden back pocket for your cards.",
+   "story": "problem_fix",
+   "feature": "HIDDEN BACK POCKET",
+   "idea": "A back-view still life after pin 017 (a bag alone on a limestone ledge in one hard sunbeam): for once the ad shows the BACK of the bag, where the zip pocket sits, and the line says plainly what it is and what it is for: a hidden back pocket for your cards.",
+   "scene": {
+    "colour": "Dark Sienna",
+    "ref": "hobo_bag_05.jpg",
+    "prompt": "The Dark Sienna bag seen from its back stands upright on a pale limestone ledge in the lower half of the frame, its short handle arching up, the zipped pocket across its back facing the camera in the middle of the bag; a hard diagonal sunbeam and its shadow fall across the limestone wall behind it; the upper third of the wall calm and clear for the words."
+   },
+   "copy": {
+    "primary_text_1": "This bag has a pocket on the back that sits right against you. That's where your cards go.\nNow 50% off + free wallet.",
+    "primary_text_2": "It's hidden on the back of the bag, flat against your body.\nSo on a busy train or a crowded street, your cards stay right there with you.\nInside, divided compartments keep everything else in its place.\nIt's 50% off right now, with a free matching pouch wallet.",
+    "headline_1": "Your Cards Stay Right Against You",
+    "headline_2": "50% Off + Free Matching Wallet",
+    "description": "Free shipping on every order"
+   }
+  },
+  {
+   "id": "S02",
+   "image_project": "I01",
+   "image_title": "The pocket on the back",
+   "ref_pin": "/tmp/run/img-hobo/more/refs/img/029.jpg",
+   "layout": "poster",
+   "headline": "The pocket the crowd can't see.",
+   "story": "problem_fix",
+   "feature": "HIDDEN BACK POCKET",
+   "idea": "2D poster (callout) in place of the AI 'station_poster' ad, same story and words. 2D callout poster on the real back-view packshot (Dark Sienna): the hidden back pocket labelled; in place of the AI station poster, which showed the front and had the sticker on the bag. ",
+   "look": "callout",
+   "points": [
+    {
+     "x": 0.42,
+     "y": 0.64,
+     "text": "Hidden back pocket"
+    },
+    {
+     "x": 0.72,
+     "y": 0.64,
+     "text": "Your cards go here"
+    }
+   ]
+  },
+  {
+   "id": "S03",
+   "image_project": "I01",
+   "image_title": "The pocket on the back",
+   "ref_pin": "/tmp/run/img-hobo/more/refs/img/039.jpg",
+   "layout": "poster",
+   "look": "paper",
+   "story": "problem_fix",
+   "feature": "HIDDEN BACK POCKET",
+   "palette": "blush",
+   "colour": "Grey",
+   "idea": "A scrapbook page after pin more/039 (polaroids with yellow sticky notes in handwriting): the Dark Sienna (back view) bag in a taped polaroid, a sticky note in handwriting says where the cards go and why, the torn strip carries 50% OFF, LIBRA CASES at the top.",
+   "headline": "Your cards ride on the back, against you."
+  },
+  {
+   "id": "S04",
+   "image_project": "I01",
+   "image_title": "The pocket on the back",
+   "ref_pin": "/tmp/run/img-hobo/refs/img/247.jpg",
+   "layout": "ad",
+   "format": "bold_poster",
+   "words": [
+    "Your cards sit against your body.",
+    "50% OFF"
+   ],
+   "headline": "Your cards sit against your body.",
+   "story": "problem_fix",
+   "feature": "HIDDEN BACK POCKET",
+   "idea": "A bold one-color poster after pin 247 (huge heavy type filling the page over one clean product shot): 50% OFF huge on deep teal, the bag seen from its BACK so the zip pocket is in plain view, one line under it: your cards sit against your body.",
+   "scene": {
+    "colour": "Dark Sienna",
+    "ref": "hobo_bag_05.jpg",
+    "prompt": "The Dark Sienna bag seen from its back, standing upright and large in the lower two thirds of a flat, saturated deep teal background, the zipped pocket across its back facing the camera in the middle of the bag, a soft natural drop shadow under it; the top third of the teal calm for the huge offer and the line."
+   }
+  },
+  {
+   "id": "S05",
+   "image_project": "I02",
+   "image_title": "Hands full? Wear it crossbody",
+   "ref_pin": "/tmp/run/img-hobo/refs/img/029.jpg",
+   "layout": "ad",
+   "format": "entry_bench",
+   "people": "none",
+   "words": [
+    "Hands full? Wear it crossbody.",
+    "50% OFF"
+   ],
+   "headline": "Hands full? Wear it crossbody.",
+   "story": "ways",
+   "feature": "3 WAYS TO WEAR",
+   "idea": "An entryway still after pin 029 (a warm entry with a bench under the hooks): the bag waits on the bench with its long strap already clipped on, next to two coffees and a bunch of flowers, the things that will fill your hands: hands full, wear it crossbody.",
+   "scene": {
+    "colour": "Blue",
+    "prompt": "On a low oak bench against a warm taupe wall by the front door: the Blue bag sits upright and closed with its long crossbody strap clipped on and laid in a loose loop beside it; to its left a cardboard tray with two takeaway coffees with plain white lids, and a bunch of pink tulips wrapped in brown paper lying across the bench; a woven rug on the floor below; the wall above the bench calm and clear for the words."
+   },
+   "copy": {
+    "primary_text_1": "Hands full? Clip on the long strap and wear it crossbody. Both straps come with the bag.\nNow 50% off + free wallet.",
+    "primary_text_2": "The Hobo Bag comes with two straps.\nThe short one for your shoulder or your hand, the long one to wear it crossbody.\nSoft, water-resistant leather that looks expensive.\nIt's 50% off right now, with a free matching pouch wallet.",
+    "headline_1": "Hands Full? Wear It Crossbody",
+    "headline_2": "50% Off + Free Matching Wallet",
+    "description": "Two straps included"
+   },
+   "format_name": "Entryway bench, ready to go",
+   "art": "A real interior photograph of a calm, sunlit entryway by the front door, shot straight on at bench height: a low oak bench against a warm taupe plaster wall; on the bench the bag sits ready to go, its LONG crossbody strap clipped on and laid out in a loose loop beside it, next to the things that will fill your hands on the way out: a cardboard tray holding two takeaway coffees with plain white lids and a bunch of tulips wrapped in brown paper; soft morning window light with gentle real shadows, true wood grain and plaster texture; the line set large in a clean dark serif on the calm wall above the bench, the offer in a big solid black rounded label with cream type at the lower right of the wall; nothing written on the cups, the paper or the bag; nobody in the room."
+  },
+  {
+   "id": "S06",
+   "image_project": "I02",
+   "image_title": "Hands full? Wear it crossbody",
+   "ref_pin": "/tmp/run/img-hobo/refs/img/044.jpg",
+   "layout": "ad",
+   "format": "flat_lay",
+   "words": [
+    "Hands free.",
+    "The long strap goes crossbody.",
+    "50% OFF"
+   ],
+   "headline": "Hands free. The long strap goes crossbody.",
+   "story": "ways",
+   "feature": "3 WAYS TO WEAR",
+   "idea": "A top-down flat lay after pin 044 (a crossbody bag with its strap laid out in a loop among everyday things): the Dark Sienna bag with its long strap in a wide loop next to the things that fill your hands (a coffee, the keys): hands free, the long strap goes crossbody.",
+   "scene": {
+    "colour": "Dark Sienna",
+    "prompt": "Seen from directly above on a natural oatmeal linen throw: the closed Dark Sienna bag lies in the middle, its long crossbody strap laid out in a wide loose loop around it and its short shoulder strap arched at the top; around it a takeaway coffee cup with a plain white lid, a ring of house keys, a small paperback book and a pair of white sneakers at the lower edge; soft window daylight from the left with natural shadows; the top quarter of the linen calm for the headline."
+   }
+  },
+  {
+   "id": "S07",
+   "image_project": "I02",
+   "image_title": "Hands full? Wear it crossbody",
+   "ref_pin": "/tmp/run/img-hobo/refs/img/233.jpg",
+   "layout": "poster",
+   "look": "callout",
+   "story": "ways",
+   "feature": "3 WAYS TO WEAR",
+   "palette": "cream",
+   "colour": "Burgundy",
+   "idea": "A callout poster after pin 233 (the product big, thin leader lines to short labels): the Burgundy bag on cream, two handwritten labels on thin lines point at the two straps and say what each one is for, LIBRA CASES at the top.",
+   "headline": "Which strap today?",
+   "sub": "Both come with the bag.",
+   "points": [
+    {
+     "x": 0.45,
+     "y": 0.06,
+     "text": "short strap: shoulder or hand"
+    },
+    {
+     "x": 0.93,
+     "y": 0.76,
+     "text": "long strap: crossbody, hands free"
+    }
+   ]
+  },
+  {
+   "id": "S08",
+   "image_project": "I02",
+   "image_title": "Hands full? Wear it crossbody",
+   "ref_pin": "/tmp/run/img-hobo/refs/img/246.jpg",
+   "layout": "poster",
+   "look": "split",
+   "story": "ways",
+   "feature": "3 WAYS TO WEAR",
+   "palette": "butter",
+   "colour": "Grey",
+   "idea": "A two-tone split poster after pin 246 (a dark vertical name strip, a bold headline, short spec ticks): HOBO BAG set vertical in the black strip, the Grey bag over it, the promise in big condensed caps and the three ways to wear it as ticks.",
+   "headline": "Clip on. Go hands-free.",
+   "ticks": [
+    "On your shoulder",
+    "In your hand",
+    "Crossbody, hands free"
+   ]
+  },
+  {
+   "id": "S09",
+   "image_project": "I03",
+   "image_title": "Looks expensive. Isn't.",
+   "ref_pin": "/tmp/run/img-hobo/refs/img/172.jpg",
+   "layout": "ad",
+   "format": "museum_label",
+   "format_name": "Museum plinth and label",
+   "people": "none",
+   "art": "A real photograph inside a quiet modern art gallery: the bag displayed alone on a tall white museum plinth against a deep forest-green painted gallery wall, lit by one warm gallery spotlight from above with a soft real shadow, a pale polished concrete floor; a large printed exhibition label of matte cream card hangs on the wall beside the bag at the bag's height, close to the camera and big enough to read on a phone: the product name as its title in black caps, then the two short lines in a clean black museum sans; the offer on a big solid red rectangular sale label with white type stuck on the wall just below it; nothing else on the walls, nobody in the room.",
+   "words": [
+    "THE HOBO BAG",
+    "Looks expensive.",
+    "Only you know the price.",
+    "50% OFF + FREE WALLET"
+   ],
+   "headline": "Looks expensive. Only you know the price.",
+   "story": "proof",
+   "feature": "SOFT LEATHER",
+   "idea": "A gallery piece after pin 172 (an object on a plinth with its printed museum label): the Dark Sienna bag displayed like art, the label names it (THE HOBO BAG) and tells the secret every bargain hunter likes: it looks expensive, only you know the price; the red sale label carries 50% OFF + FREE WALLET.",
+   "scene": {
+    "colour": "Dark Sienna",
+    "prompt": "The Dark Sienna bag stands upright and closed on a tall white museum plinth in the left half of the frame, its short handle up, its long strap draped neatly down one side of the plinth; behind it a deep forest-green gallery wall; in the right half, at the bag's height, a large cream exhibition label on the wall with a big red sale label just below it; a warm spotlight from above; a strip of pale concrete floor at the bottom."
+   },
+   "copy": {
+    "primary_text_1": "It looks like a bag you saved up for. Only you know the price.\nNow 50% off + free wallet.",
+    "primary_text_2": "Soft, water-resistant leather that looks expensive.\nInside, divided compartments, and a hidden pocket on the back for your cards.\nA matching pouch wallet comes free with it.\nIt's 50% off right now, with free shipping.",
+    "headline_1": "It Looks Expensive. It Isn't.",
+    "headline_2": "50% Off + Free Matching Wallet",
+    "description": "Soft, water-resistant leather"
+   }
+  },
+  {
+   "id": "S10",
+   "image_project": "I03",
+   "image_title": "Looks expensive. Isn't.",
+   "ref_pin": "/tmp/run/img-hobo/refs/img/073.jpg",
+   "layout": "ad",
+   "format": "spotlight_still",
+   "format_name": "Spotlight still life",
+   "people": "none",
+   "art": "A dark, moody luxury still-life photograph: a near-black room, one warm hard beam of window light falls diagonally across a dark stone block and the floor, the bag stands in the pool of light with a long crisp shadow, the leather grain and the gold hardware catch the light, the rest of the frame falls off into deep shadow; real stone texture, film-like warmth, nothing glossy; the line set in a large elegant cream serif in the dark space above the bag, the offer in a big solid cream rounded label with dark type under the line.",
+   "words": [
+    "Looks like a splurge. It wasn't.",
+    "50% OFF + FREE WALLET"
+   ],
+   "headline": "Looks like a splurge. It wasn't.",
+   "story": "proof",
+   "feature": "SOFT LEATHER",
+   "idea": "A spotlight still life after pin 073 (a bag in one beam of warm light in a dark room): the Burgundy bag lit like a luxury campaign, so the picture proves the leather looks expensive, and the line says the fun part: it looks like a splurge, it wasn't.",
+   "scene": {
+    "colour": "Burgundy",
+    "prompt": "The Burgundy bag stands upright and closed on a low dark stone block in a warm diagonal beam of light, its short handle up, its long strap trailing onto the stone, a crisp shadow stretching to the right; the rest of the room falls into deep shadow; the top third of the frame dark and calm for the words."
+   }
+  },
+  {
+   "id": "S11",
+   "image_project": "I03",
+   "image_title": "Looks expensive. Isn't.",
+   "ref_pin": "/tmp/run/img-hobo/refs/img/101.jpg",
+   "layout": "poster",
+   "story": "proof",
+   "feature": "SOFT LEATHER",
+   "idea": "2D letter poster (L[bag]OKS, the black bag as the O): the customer's own words (Beverly D., verified, review 8, verbatim) as the line, her name under it, the offer pill; in place of the AI quote scene whose still failed the gate's colour check.",
+   "look": "letter",
+   "headline": "“Looks expensive but price was so nice.”",
+   "sub": "Beverly D., verified buyer",
+   "word": "LOOKS"
+  },
+  {
+   "id": "S12",
+   "image_project": "I03",
+   "image_title": "Looks expensive. Isn't.",
+   "ref_pin": "/tmp/run/img-hobo/refs/img/058.jpg",
+   "layout": "ad",
+   "format": "raindrop_still",
+   "format_name": "After-the-rain still life",
+   "people": "none",
+   "art": "A real, moody still-life photograph just after a rain shower: the bag stands on a dark wet slate step against a dark charcoal plaster wall, a few clear raindrops beaded on its top leather and its strap, one fallen leaf on the wet stone, soft grey overcast light with gentle reflections on the slate, true leather grain and stone texture, the whole bag large in the frame; the first line set in a large elegant cream serif on the calm dark wall above the bag, the second line smaller under it, the offer in a big solid cream rounded label with dark type at the bottom; nothing written on the bag.",
+   "words": [
+    "Looks expensive. Isn't.",
+    "Soft, water-resistant leather.",
+    "50% OFF + FREE WALLET"
+   ],
+   "headline": "Looks expensive. Isn't.",
+   "story": "proof",
+   "feature": "SOFT LEATHER",
+   "idea": "An after-the-rain still life after pin 058 ('Leather after rain': raindrops beading on soft leather): the Grey bag on wet slate with the rain still on it, the proof of the soft, water-resistant leather, and the punchline above it: looks expensive, isn't.",
+   "scene": {
+    "colour": "Grey",
+    "prompt": "The Grey bag stands upright and closed on a dark wet slate step against a charcoal plaster wall, a few clear raindrops beaded on its top leather and its strap, one fallen yellow leaf on the wet stone beside it, soft overcast light; the upper third of the wall calm and dark for the words."
+   }
+  },
+  {
+   "id": "S13",
+   "image_project": "I04",
+   "image_title": "A gift in her color",
+   "ref_pin": "/tmp/run/img-hobo/more/refs/img/071.jpg",
+   "layout": "ad",
+   "format": "ribbon_spools",
+   "format_name": "Ribbon spools still life",
+   "people": "none",
+   "art": "A real, warm still-life photograph on a light oak table against a plain cream wall: the bag stands in the center, and in front of it a neat row of six spools of satin ribbon in the bag's six colors (warm brown, black, navy blue, grey, burgundy, red), their loose ribbon ends curling across the wood, a pair of small brass scissors beside them; soft window daylight from the left with real shadows, true satin sheen and wood grain; the line set large in a warm dark serif on the calm cream wall above the bag, the offer in a big solid red rounded label with cream type at the bottom; no wrapped boxes, nothing written on the ribbons or spools.",
+   "words": [
+    "A gift in her favorite color.",
+    "50% OFF"
+   ],
+   "headline": "A gift in her favorite color.",
+   "story": "gift",
+   "idea": "A gift-wrapping still life after pin more/071 (ribbon spools lined up by color): six ribbon spools in the bag's six colors in front of the Blue bag, the one Christmas touch is the wrapping ribbon itself, and the line says the gift: a gift in her favorite color.",
+   "scene": {
+    "colour": "Blue",
+    "prompt": "The Blue bag stands upright and closed in the center of a light oak table, its matching pouch wallet leaning against its front corner; in front of it, a row of six spools of satin ribbon (warm brown, black, navy blue, grey, burgundy, red) with their loose ends curling across the table, small brass scissors beside the spools; a plain cream wall behind, the upper third of the wall calm for the words."
+   },
+   "copy": {
+    "primary_text_1": "Not sure what to get her? Start with her favorite color. The Hobo Bag comes in six.\nNow 50% off + free wallet.",
+    "primary_text_2": "Dark Sienna, Galaxy Black, Blue, Grey, Burgundy or Red.\nA matching pouch wallet in the same color comes free.\nSoft leather that looks expensive, with divided compartments inside.\nIt's 50% off right now. 🎁",
+    "headline_1": "A Gift in Her Favorite Color",
+    "headline_2": "50% Off + Free Matching Wallet",
+    "description": "Wallet in the same color"
+   }
+  },
+  {
+   "id": "S14",
+   "image_project": "I04",
+   "image_title": "A gift in her color",
+   "ref_pin": "/tmp/run/img-hobo/more/refs/img/003.jpg",
+   "layout": "ad",
+   "format": "closet_shelf",
+   "format_name": "Closet shelf color match",
+   "people": "none",
+   "art": "A real interior photograph of an open built-in closet with warm wooden shelves and soft warm shelf lighting, shot straight on at eye level: on the middle shelf the bag stands alone beside a neat stack of folded knit sweaters and a silk scarf in the very same color as the bag, a thin cream satin ribbon tied in a small bow on the bag's handle; real wood grain, soft fabric folds, true color, gentle shadows; the line set large in a clean dark serif on the calm cream wall panel above the shelves, the offer in a big solid black rounded label with cream type at the bottom; no other bags, nothing written on anything, nobody in the room.",
+   "words": [
+    "Loves burgundy? Here's her gift.",
+    "50% OFF"
+   ],
+   "headline": "Loves burgundy? Here's her gift.",
+   "story": "gift",
+   "idea": "Her closet after pin more/003 (a warm wood closet shelf, softly lit): her burgundy sweaters and scarf already tell you her color, the Burgundy bag stands next to them with a thin ribbon on its handle (the one Christmas touch): loves burgundy? here's her gift.",
+   "scene": {
+    "colour": "Burgundy",
+    "prompt": "An open closet with warm oak shelves and soft shelf lighting: on the middle shelf, the Burgundy bag stands upright and closed, a thin cream satin ribbon tied in a small bow on its short handle; beside it a neat stack of three folded burgundy knit sweaters and a burgundy silk scarf folded on top; the shelf below holds a folded cream blanket; the cream wall panel above the shelves calm and clear for the words."
+   }
+  },
+  {
+   "id": "S15",
+   "image_project": "I04",
+   "image_title": "A gift in her color",
+   "ref_pin": "/tmp/run/img-hobo/refs/img/113.jpg",
+   "layout": "poster",
+   "look": "letter",
+   "story": "gift",
+   "palette": "snow",
+   "colour": "Red",
+   "word": "COLOR",
+   "idea": "A type poster after pin 113 ('what is your favorite color?' with lipsticks standing in for the letters): COLOR set huge with the Red bag standing in for its first O, the gift line under it in italic and the product's name and six colors in the small line.",
+   "headline": "Gift her favorite color.",
+   "sub": "The Hobo Bag comes in six colors."
+  },
+  {
+   "id": "S16",
+   "image_project": "I04",
+   "image_title": "A gift in her color",
+   "ref_pin": "/tmp/run/img-hobo/more/refs/img/055.jpg",
+   "layout": "poster",
+   "look": "paper",
+   "story": "gift",
+   "palette": "pine",
+   "colour": "Dark Sienna",
+   "idea": "A gift note after pin more/055 (a polaroid next to a handwritten note on kraft paper): the Dark Sienna bag in a taped polaroid on a pine-green page (the Christmas touch), a sticky note with a friend's gift tip in plain color words, the torn strip carries 50% OFF, LIBRA CASES at the top.",
+   "headline": "Loves brown? Gift her this one."
+  }
+ ]
+}

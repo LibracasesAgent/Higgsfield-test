@@ -1,0 +1,173 @@
+{
+ "pass": false,
+ "batch": "B074",
+ "product": "Hobo Bag",
+ "checked": "2026-12-16",
+ "summary": "13 of 16 statics pass. Three are blocked: S02 (the line is about the back card pocket but the poster shows the bag's front, and the red 50% circle sits on the bag's base), S11 (repeats B014 S09 per batch_repeats, draws a fake 'Shop now' button, and its review excerpt tells a different story from I03 and leads with 'lightweight'), S16 (the story line is handwriting too small to read on a phone). The strategy sheet does not describe what ships for S03 and S11. ad_copy.csv passes as text: 16 rows, the names match, Meta limits are met and the facts are true. Its S02 and S11 rows will match once those two pictures are fixed.",
+ "checks": {
+  "make_batch_check": "ok (168 texts, 0 problems, 1 allowed: review 12's 'four days' as a verbatim review)",
+  "ideas_check": "0 problems, 2 warnings (keep_winners: no value static; 10 AI statics)",
+  "batch_repeats": "['repeat: S11_quotes was already made in B014 (2026-10-21)']: same layout 'quotes' + same packshot hobo_bag_colour_galaxy_black.jpg as B014 S09 (review 6 there, review 12 here)",
+  "faces": "YuNet 0 on all 16; Haar-only soft hits on leather in S04 and S06, looked at: no face, hand or person",
+  "ocr": "tesseract read the plain lines; every word was also read by eye at 1080x1350 and at phone width (390 px)",
+  "qa_report": "16/16 ok, no hard flags (3 stale entries S11_hero, S06_studio, S10_hero are not in statics/; upload goes by plan.json, so they are harmless)",
+  "files_vs_plan": "statics/ = the 16 plan.json names, all 1080x1350 RGB",
+  "offer": "50% OFF on all 16 = the Hobo Bag's own %; '+ FREE WALLET' on the 4 I03 statics only (by the sheet's design); no other %"
+ },
+ "files": {
+  "LC_261215_HoboBag_Christmas_B074_S01_backviewstil.png": {
+   "ok": true,
+   "problems": [],
+   "notes": [
+    "Exact words. The real Dark Sienna back view (zip pocket, side hardware, tassels) as in hobo_bag_05. Real limestone and sun look. The line and the picture tell the same thing."
+   ]
+  },
+  "LC_261215_HoboBag_Christmas_B074_S02_stationposte.png": {
+   "ok": false,
+   "problems": [
+    "Picture vs words: the line 'The card pocket faces you, not the crowd.' is about the back pocket, but the poster shows the Galaxy Black bag's FRONT (V zip + tassel). The only pocket the viewer sees faces the viewer and the crowd, the opposite of the line. The packet says 'a back pocket needs the back view: scene.ref', and S03 was moved to the back view for the same reason. FIX: make AS02 again with scene.ref hobo_bag_05.jpg (the back view, Dark Sienna: the only back-view packshot). Keep the same words and keep the red circle in the poster's lower-right corner, clear of the bag. Gate it, look at it, run render --only S02 and set the sheet's colour to Dark Sienna.",
+    "Sticker over the bag: the red 50% OFF circle covers the bottom-right corner of the bag body, about x 680-770, y 930-945. Nothing may sit on the bag or its strap. The re-make above must leave a visible gap between the circle and the bag."
+   ],
+   "notes": [
+    "The words are exact, the station is real-looking and empty of people, and there is no other signage."
+   ]
+  },
+  "LC_261215_HoboBag_Christmas_B074_S03_posterpaper.png": {
+   "ok": true,
+   "problems": [],
+   "notes": [
+    "Real back-view packshot hobo_bag_05 (Dark Sienna) with a clean cutout. The note 'Your cards ride on the back, against you.' reads at phone size. The sheet still says 'colour: Grey' and 'the Grey bag' for S03: fix the sheet (see strategy_sheet.md)."
+   ]
+  },
+  "LC_261215_HoboBag_Christmas_B074_S04_poster.png": {
+   "ok": true,
+   "problems": [],
+   "notes": [
+    "Real Dark Sienna back view. The handle clears 50% OFF by a few px. The line sits about 40 px from the edges, tight but not clipped."
+   ]
+  },
+  "LC_261215_HoboBag_Christmas_B074_S05_entrybench.png": {
+   "ok": true,
+   "problems": [],
+   "notes": [
+    "Real Blue bag with the long strap clipped on and looped, plus coffees and tulips (the hands-full moment). No person. The headline ends about 25 px from the right edge: tight, not clipped.",
+    "Tulips are a spring prop in a Christmas batch. Christmas is meant to be a light touch, so this is acceptable."
+   ]
+  },
+  "LC_261215_HoboBag_Christmas_B074_S06_flatlay.png": {
+   "ok": true,
+   "problems": [],
+   "notes": [
+    "Real Dark Sienna bag, long strap looped, pouch wallet, coffee, keys, blank book, sneakers. The words are exact (50% OFF set first). The handle clears the small line."
+   ]
+  },
+  "LC_261215_HoboBag_Christmas_B074_S07_postercallout.png": {
+   "ok": true,
+   "problems": [],
+   "notes": [
+    "The leader dots land on the handle (short strap) and on the long strap. The 50% OFF pill is small (about 280 px wide, 55 px type) and the top right is empty: Julian's rule is 'offer big, no empty space'. The handwritten labels are small but readable on a phone. 'Which strap today?' is not a date (the dates ban passes)."
+   ]
+  },
+  "LC_261215_HoboBag_Christmas_B074_S08_postersplit.png": {
+   "ok": true,
+   "problems": [],
+   "notes": [
+    "Should fix: the Grey bag fills only about 13% of the page (x 500-900, y 765-1225), bottom-right, with its right half dark grey on the near-black strip. The yellow between the ticks and 50% is empty. Julian's rule is 'bag big and in the centre, no empty space', and B072 S10 (same look) has a bag about twice this size. Fix: drop the sub line, which repeats the third tick, so the bag gets the height, then run render --only S08.",
+    "The headline breaks 'CLIP ON. GO / HANDS-FREE.' and splits 'Go hands-free'. 'CLIP ON. / GO HANDS-FREE.' reads better."
+   ]
+  },
+  "LC_261215_HoboBag_Christmas_B074_S09_museumlabel.png": {
+   "ok": true,
+   "problems": [],
+   "notes": [
+    "The words are exact and the real Dark Sienna bag with its wallet sits on the plinth. The label lines are small but readable on a phone. The same museum-label idea ran today in B072 S02 (Hobo 2.0) and B075 S01 (Slouchy), so the sheet's claim 'never run for any bag' is no longer true."
+   ]
+  },
+  "LC_261215_HoboBag_Christmas_B074_S10_spotlightsti.png": {
+   "ok": true,
+   "problems": [],
+   "notes": [
+    "The Burgundy renders as wine/oxblood (hue about 356) against the plum packshot (about 337) under warm light. It still reads as burgundy, not Red. 'It wasn't' is past tense (as if bought already): acceptable as a punchline. The same spotlight-still format ran today in B075 S11. It also shares S12's look: a dark still life, a cream serif line and a cream pill."
+   ]
+  },
+  "LC_261215_HoboBag_Christmas_B074_S11_quotes.png": {
+   "ok": false,
+   "problems": [
+    "Repeat (Julian 2026-12-07 hard rule; plan exits 2 on it): make_batch.batch_repeats returns 'repeat: S11_quotes was already made in B014 (2026-10-21)'. This is the engine's quotes layout with the same Galaxy Black packshot as B014 S09. The quotes layout has already run 6 times for this bag (B011, B014, B019, B036 x3).",
+    "Fake button: a red 'Shop now' button at about x 400-680, y 1185-1270. The rulebook says 'a static never fakes a button; the CTA is Meta's button' (fake_ui; RULEBOOK section 7 'no fake buttons').",
+    "Off-story: the card quotes only 'spacious, lightweight, and super functional with lots of pockets', not I03's story (it looks expensive) and not the sheet's review_text 'I've received so many compliments'. It also puts 'lightweight' up front, a claim word the rulebook refuses in our own words because no product fact gives the weight. The picture is a plain packshot on cream, with no moment.",
+    "FIX: replace S11 with a new design that is not the quotes layout and has no button. Make the failed AI quote scene (AS08) once more with the same prompt (the weekly batch has no credit cap) as the story quote the sheet describes, using a verbatim line that tells I03's story: Jenny H. 'I've received so many compliments', or Beverly D. (review 8, verified) 'Looks expensive but price was so nice.' Keep the 50% OFF + FREE WALLET sticker. If the scene fails the gate again, use a 2D poster with that verbatim line, the name and the offer. Then run render --only S11, check that batch_repeats returns [], and update ideas.json and the strategy sheet."
+   ],
+   "notes": [
+    "The excerpt shown is verbatim (review 12, the first two sentences), the name is correct and 'Verified customer' is true per reviews.json."
+   ]
+  },
+  "LC_261215_HoboBag_Christmas_B074_S12_raindropstil.png": {
+   "ok": true,
+   "problems": [],
+   "notes": [
+    "The words are exact, the real Grey bag has believable raindrops and 'Soft, water-resistant leather' is a packet fact. The offer pill runs about 15 px from both side edges: tight, not clipped."
+   ]
+  },
+  "LC_261215_HoboBag_Christmas_B074_S13_ribbonspools.png": {
+   "ok": true,
+   "problems": [],
+   "notes": [
+    "The real Blue bag and wallet, six ribbon spools in the six colors and blank brass scissors. The handle clears the headline."
+   ]
+  },
+  "LC_261215_HoboBag_Christmas_B074_S14_closetshelf.png": {
+   "ok": true,
+   "problems": [],
+   "notes": [
+    "Burgundy bag with a cream bow on the handle and matching sweaters. Same warm wine shift as S10. The bow on the handle echoes B068 S06's red bow. Same type system as S13 (a serif line on top, a big pill at the bottom)."
+   ]
+  },
+  "LC_261215_HoboBag_Christmas_B074_S15_posterletter.png": {
+   "ok": true,
+   "problems": [],
+   "notes": [
+    "COLOR reads with the real Red bag as the O. 'six colors' is true. The bag is letter-sized and there are wide empty bands above and below the word."
+   ]
+  },
+  "LC_261215_HoboBag_Christmas_B074_S16_posterpaper.png": {
+   "ok": false,
+   "problems": [
+    "Unreadable on a phone: the only story line, 'Loves warm brown? Gift her this one.', is handwriting with about 25 px capitals on the note (about x 725-1000, y 815-905). That is about 9 px tall at phone width, and tesseract cannot read it even at full size. S03's note and the B071 S10 / B072 S08 notes are about twice the size. Cause: poster_statics.paper keeps the question on its own line, and 'Loves warm brown?' only fits the note at about 40 px. FIX: shorten the question so it sets large, for example headline 'Loves brown? Gift her this one.', then run render --only S16 (2D, no credits). Check that the note text is at least S03's size."
+   ],
+   "notes": [
+    "The real Dark Sienna packshot. Pine green + gold strip is close to B068 S07's green and gold. This is the same paper look as S03 (different project)."
+   ]
+  },
+  "ad_copy.csv": {
+   "ok": true,
+   "problems": [],
+   "notes": [
+    "16 rows; the ad_name values are exactly the 16 files in statics/ (none missing, none extra, no duplicates). Primary text 1 is 89-117 characters, headlines 27-33, descriptions 19-29, CTA Shop Now, one emoji (I04), no em dashes, no prices, no dates, US English (the 'Grey' color name as on the site).",
+    "Every claim is in the packet: the hidden back pocket flat against you, divided compartments, two straps (shoulder / hand / crossbody), soft water-resistant leather, the free matching pouch wallet, free shipping on every order, six colors.",
+    "The 4 rows of each project share one copy (by design) and tell that project's story. The S02 row (back pocket) and the S11 row (looks expensive) match their pictures only after the fixes above.",
+    "The I02 headline_1 'Shoulder, Hand or Crossbody' is a list of feature words and an old caption (the sheet's own research names it). 'Hands Full? Wear It Crossbody' would carry the story."
+   ]
+  },
+  "strategy_sheet.md": {
+   "ok": false,
+   "problems": [
+    "It does not describe what ships. S03 says 'the Grey bag in a taped polaroid' (ideas.json colour Grey), but it ships the Dark Sienna back view hobo_bag_05. S11 says Jenny H.'s 'so many compliments' over the Galaxy Black bag 'on a walnut sideboard in lamp light', but it ships a plain cream packshot card quoting 'spacious, lightweight ... pockets'. FIX: after S02 and S11 are redone, set S02's colour, S03's colour and idea, and S11's idea and review_text in ideas.json to what ships, then regenerate strategy_sheet.md/.csv.",
+    "The Formats bullet says museum_label and spotlight_still were 'never run for any bag'. Both ran today, in B072 (Hobo 2.0) and B075 (Slouchy). Correct the claim."
+   ]
+  }
+ },
+ "notes_batch": [
+  "B068 likeness: no line, story, format or poster look of B068 comes back. B068 was keys/compartments and 'Mom won't buy it herself'; B074 is the back pocket, the crossbody strap, looks expensive and a gift in her color. But 6 AI ads (S01, S05, S10, S12, S13, S14) use B068's type system: a serif line plus a rounded red/black/cream offer pill, as in B068 S03/S06. Next to B068 they will read as one series.",
+  "Same-day siblings (other products, so the per-product checks don't flag them): S09 museum label = B072 S02 / B075 S01; S10 spotlight still = B075 S11; S05 entry bench 'Hands full? Wear it crossbody.' = B071 S09 'Quick errand? Grab the crossbody.' / B075 S15 entry console. S03/S16 paper, S07 callout and S08 split are the same poster looks as B071 and B072.",
+  "Within projects: S10 and S12 (I03) and S13 and S14 (I04) are the least distinct pairs (same type treatment). All four projects tell different stories.",
+  "12 of 16 statics carry '50% OFF' only. The free wallet is in the picture and in the copy, and in the words only on I03. This is the sheet's choice: the % is the hero, which the rule asks for."
+ ],
+ "resolved_before_upload": [
+  "S02 (AS02 rejected: front view under a back-pocket line, sticker on the bag) -> callout poster on the real back view hobo_bag_05, 'The pocket the crowd can't see.', the pocket labelled",
+  "S11 (quotes layout = repeat of B014, a Shop now button, an off-story quote) -> letter poster L[bag]OKS with Beverly D.'s verified review 8 verbatim; batch_repeats []",
+  "S16 note line shortened to 'Loves brown? Gift her this one.' (bigger handwriting); S08 sub dropped (it repeated the third tick)",
+  "ideas.json + strategy sheet: S02/S03/S11 describe what ships, the formats line corrected; I02 headline 'Hands Full? Wear It Crossbody'",
+  "primary text 1 of every project carries the offer; ad_copy 16 rows = 16 files"
+ ]
+}
