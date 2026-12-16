@@ -762,13 +762,18 @@ def natural_sounds(d, segs, say=None):
         if s.get("natural"):
             sp = min(max(float(s.get("speed", 1.0) or 1.0), 0.5), 2.0)
             src = loc(d, s["src"])
-            key = hashlib.md5(f"{s['src']}|{s['start']}|{L}|{sp}|{NATURAL_LUFS}".encode()).hexdigest()[:12]
+            win = s.get("natural_window")       # [a, b] s into the shot: only that bit's sound (a click), so it is not lost in room
+            w0, w1 = (float(win[0]), min(float(win[1]), L)) if win else (0.0, L)      # tone (B077 P01 H3 2026-12-16)
+            gain = float(s.get("natural_gain", 1.0) or 1.0)
+            key = hashlib.md5(f"{s['src']}|{s['start']}|{L}|{sp}|{NATURAL_LUFS}|{w0}|{w1}".encode()).hexdigest()[:12]
             wav = os.path.join(d, f"_nat_{key}.wav")
-            a0, a1 = float(s["start"]), float(s["start"]) + L * sp
+            a0, a1 = float(s["start"]) + w0 * sp, float(s["start"]) + w1 * sp
+            Lw = w1 - w0
             if not os.path.exists(wav):
-                r = subprocess.run(["ffmpeg", "-hide_banner", "-loglevel", "error", "-ss", f"{a0:.3f}", "-t", f"{L * sp:.3f}", "-i", src,
+                r = subprocess.run(["ffmpeg", "-hide_banner", "-loglevel", "error", "-ss", f"{a0:.3f}", "-t", f"{Lw * sp:.3f}", "-i", src,
                                     "-vn", "-af", f"atempo={sp},aresample=48000,aformat=channel_layouts=stereo,loudnorm=I={NATURAL_LUFS}:TP=-6,"
-                                    f"afade=t=in:d=0.08,afade=t=out:st={max(L - 0.12, 0):.3f}:d=0.12", "-y", wav],
+                                    f"afade=t=in:d={min(0.08, Lw / 4):.3f},afade=t=out:st={max(Lw - min(0.12, Lw / 4), 0):.3f}:d={min(0.12, Lw / 4):.3f}",
+                                    "-y", wav],
                                    capture_output=True, text=True)
                 if r.returncode or not os.path.exists(wav):
                     say(f"natural sound: {s['src']} {a0:.1f} s has no sound track: silent")
@@ -785,7 +790,7 @@ def natural_sounds(d, segs, say=None):
             elif len(heard) > NATURAL_WORDS:
                 say(f"natural sound: {s['src']} {a0:.1f} s has someone talking ({' '.join(w['w'] for w in heard[:6])}): left out")
             else:
-                out.append(dict(src=os.path.abspath(wav), at=round(t, 3), gain=1.0))
+                out.append(dict(src=os.path.abspath(wav), at=round(t + w0, 3), gain=gain))
                 say(f"natural sound: {s['src']} {a0:.1f}-{a1:.1f} s under the voice at {t:.1f} s")
         t += L
     return out

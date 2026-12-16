@@ -204,14 +204,14 @@ THEMES = {
         sub="{P} off the {short}[ + {gift_w}].", cta="Shop the deal", lead="This is our Cyber Week deal."),
     "christmas": dict(
         label="GIFT IDEA", hooks=["Still looking for a Christmas gift she'll actually use?", "Most gifts end up in a drawer. Not this one."],
-        hero="The gift she'll use every day.", bold=["GIFT", "SORTED."], offer_title="{P} OFF",
-        offer_sub="[+ FREE {GIFT_W} FOR HER]",
+        hero="The gift she'll use every day.", bold=["GIFT", "DONE."], offer_title="{P} OFF",
+        offer_sub="[+ FREE {GIFT_W}]",          # (not "... FOR HER": B078 QA 2026-12-16, wrong in a treat-yourself story)
         close=["[It arrives with {gift_sp}, and ]it's {off_sp} right now. Tap the link below.",
                "[It arrives with {gift_sp}. ]Tap the link below."],
-        sub="{P} off[ + {gift_sp} in the box].", cta="Shop the gift", lead="It makes the perfect Christmas gift."),
+        sub="{P} off[ + {gift_sp} in the box].", cta="Shop the gift", lead="It makes an easy Christmas gift."),
     "gift": dict(   # a gift with no Christmas word (birthday, Valentine's, Father's Day ...): no Christmas lines, no "her"
         label="GIFT IDEA", hooks=["Looking for a gift that actually gets used?", "Most gifts end up in a drawer. Not this one."],
-        hero="The gift that gets used every day.", bold=["GIFT", "SORTED."], offer_title="{P} OFF",
+        hero="The gift that gets used every day.", bold=["GIFT", "DONE."], offer_title="{P} OFF",
         offer_sub="[+ FREE {GIFT_W}]",
         close=["[It arrives with {gift_sp}, and ]it's {off_sp} right now. Tap the link below.",
                "[It arrives with {gift_sp}. ]Tap the link below."],
