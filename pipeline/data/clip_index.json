@@ -11947,8 +11947,8 @@
   "rights_ok": "unknown",
   "product": "Hobo 2.0",
   "colour": "",
-  "faces": "none",
-  "usable": "yes",
+  "faces": "yes",
+  "usable": "no",
   "note": "Sue - Edited Full Vid",
   "text": "none",
   "auto": true,
@@ -11996,7 +11996,8 @@
     "desc": "woman standing in bedroom, hair hides face, carries tan bag"
    }
   ],
-  "design": "eyelet"
+  "design": "eyelet",
+  "why_not": "face at ~5 s, 48 s and 56 s (B076 edit director, 2026-12-16)"
  },
  {
   "n": 303,
@@ -39025,6 +39026,7 @@
    {
     "t": 0.77,
     "tags": [
+     "coffee",
      "snap",
      "stairs",
      "strap",
@@ -39037,6 +39039,7 @@
    {
     "t": 2.31,
     "tags": [
+     "coffee",
      "snap",
      "stairs",
      "strap",
@@ -39049,6 +39052,7 @@
    {
     "t": 3.86,
     "tags": [
+     "coffee",
      "snap",
      "stairs",
      "strap",
@@ -39061,6 +39065,7 @@
    {
     "t": 5.4,
     "tags": [
+     "coffee",
      "snap",
      "stairs",
      "strap",
