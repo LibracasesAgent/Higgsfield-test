@@ -132,6 +132,7 @@ HOOK_WORDS, HOOK_SIZE = 10, 46                    # the opening line stays one c
 #                                                   px when it is too wide for two lines at CAP_SIZE)
 NO_END = set(("a an the of to for with and or but nor so as than if then plus your my her his its their our these those "
               "in on at by from into onto about over under after before until without through during since across around "
+              "against toward towards between among along behind beside within upon "   # ("flat against / you keeps": B078 QA)
               "can will would could should "
               "not no i we she he they it's that's there's here's what's who's let's i'm you're we're they're "
               "every each some any very just more most you've we've they've i've i'd you'd we'd they'd she'd he'd "
