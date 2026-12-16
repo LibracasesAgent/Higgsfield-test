@@ -1,0 +1,1505 @@
+{
+ "batch": "B077",
+ "made": "2026-12-16",
+ "by": "edit-director",
+ "out": "/tmp/run/wk3-vintage",
+ "how": "Every phrase of every script (1.5-3 s) and the picture it needs. source library = a labelled moment I looked at frame by frame; ai = AI b-roll made for exactly that phrase (broll_requests.json); photo = the site packshot under 'Tap the link below.' just before the end card. t / dur = ad seconds in that version (body: H1), from a dry run of storyboard.build on the real voice takes (no render). Every pick carries {'at': <word>, 'shows_line': <phrase>} in the specs.",
+ "projects": [
+  {
+   "id": "P01",
+   "angle": "susanboxes",
+   "spec_body": "_before_hooks/LC_261216_VintageBag_Christmas_B077_V01_susanboxes.json",
+   "hooks": {
+    "H1": {
+     "vo": "V01_hook.mp3",
+     "text": "My last bags are sitting in boxes instead of being worn.",
+     "label": "STILL IN BOXES",
+     "phrases": [
+      {
+       "phrase": "My last bags are sitting in boxes",
+       "t": 0.0,
+       "dur": 2.0,
+       "source": "ai",
+       "src": "ai/clips/BR06.mp4",
+       "start": 0.2,
+       "shows": "AI: boxes on a workshop shelf, one open with the black bag inside",
+       "proof": false,
+       "offer": false,
+       "ai_id": "BR06"
+      },
+      {
+       "phrase": "instead of being worn.",
+       "t": 2.0,
+       "dur": 1.73,
+       "source": "library",
+       "src": "1ni45Zrqs01boihMG9jmX7TP95mIh9WvJ",
+       "start": 0.1,
+       "shows": "side view, the orange bag crossbody at her hip (worn)",
+       "proof": false,
+       "offer": false
+      }
+     ]
+    },
+    "H2": {
+     "vo": "P01H2_hook.mp3",
+     "text": "Who's going to wear my last bags when I stop making them?",
+     "label": "WHO'LL WEAR THEM?",
+     "phrases": [
+      {
+       "phrase": "Who's going to wear my last bags",
+       "t": 0.0,
+       "dur": 1.63,
+       "source": "library",
+       "src": "1ni45Zrqs01boihMG9jmX7TP95mIh9WvJ",
+       "start": 0.1,
+       "shows": "side view, the orange bag crossbody at her hip (worn)",
+       "proof": false,
+       "offer": false
+      },
+      {
+       "phrase": "when I stop making them?",
+       "t": 1.63,
+       "dur": 1.73,
+       "source": "ai",
+       "src": "ai/clips/BR07.mp4",
+       "start": 0.2,
+       "shows": "AI: the maker's bench at dusk, tools laid down, the lamp goes off",
+       "proof": false,
+       "offer": false,
+       "ai_id": "BR07"
+      }
+     ]
+    },
+    "H3": {
+     "vo": "P01H3_hook.mp3",
+     "text": "Listen: I made this flap to snap shut with one hand.",
+     "label": "LISTEN",
+     "phrases": [
+      {
+       "phrase": "Listen: I made this flap to snap",
+       "t": 0.0,
+       "dur": 2.53,
+       "source": "library",
+       "src": "1gNLpeLxuXf79Ne9igUZ74zW3Tax6KT2k",
+       "start": 5.8,
+       "shows": "a hand works the snap tab, its click on 'snap' (own sound)",
+       "proof": true,
+       "offer": false
+      },
+      {
+       "phrase": "shut with one hand.",
+       "t": 2.53,
+       "dur": 1.67,
+       "source": "library",
+       "src": "10aSieQA3Lb3YEflOG3dXN2sIgckqMv4f",
+       "start": 13.7,
+       "shows": "a finger presses the brown bag's snap shut",
+       "proof": false,
+       "offer": false
+      }
+     ]
+    },
+    "H4": {
+     "vo": "P01H4_hook.mp3",
+     "text": "Ever wonder who makes the bag you carry every day?",
+     "label": "WHO MAKES IT?",
+     "phrases": [
+      {
+       "phrase": "Ever wonder who makes the bag",
+       "t": 0.0,
+       "dur": 1.33,
+       "source": "library",
+       "src": "1o8rPE2AJd2ShdhbCpZh5ki9D4cobHHNZ",
+       "start": 0.0,
+       "shows": "hands hook the strap clip onto the bag's ring",
+       "proof": false,
+       "offer": false
+      },
+      {
+       "phrase": "you carry every day?",
+       "t": 1.33,
+       "dur": 1.47,
+       "source": "library",
+       "src": "1aJoixN_KNw1NiTQ8YYlPlWFzVv5aKnVn",
+       "start": 11.8,
+       "shows": "the bag worn crossbody at her hip",
+       "proof": false,
+       "offer": false
+      }
+     ]
+    }
+   },
+   "body": [
+    {
+     "chapter": "c1",
+     "block": 1,
+     "vo": "V01_c1.mp3",
+     "proof": false,
+     "text": "I'm Susan. I've made bags by hand for decades, and now I'm retiring. The workshop is nearly empty, and the last ones are boxed up on a shelf.",
+     "phrases": [
+      {
+       "phrase": "I'm Susan. I've made bags by hand for decades,",
+       "t": 3.73,
+       "dur": 3.0,
+       "source": "ai",
+       "src": "ai/clips/BR01.mp4",
+       "start": 0.2,
+       "shows": "AI: Susan's workbench, leather offcuts, awl, waxed thread, a finished bag at the end",
+       "proof": false,
+       "offer": false,
+       "ai_id": "BR01"
+      },
+      {
+       "phrase": "and now I'm retiring. The workshop is nearly empty,",
+       "t": 6.73,
+       "dur": 3.26,
+       "source": "ai",
+       "src": "ai/clips/BR02.mp4",
+       "start": 0.2,
+       "shows": "AI: the workshop nearly empty: cleared bench, bare shelves, apron on its peg",
+       "proof": false,
+       "offer": false,
+       "ai_id": "BR02"
+      },
+      {
+       "phrase": "and the last ones are boxed up on a shelf.",
+       "t": 10.0,
+       "dur": 1.9,
+       "source": "ai",
+       "src": "ai/clips/BR03.mp4",
+       "start": 0.2,
+       "shows": "AI: a shelf of plain boxes, one open with the closed bag inside",
+       "proof": false,
+       "offer": false,
+       "ai_id": "BR03"
+      }
+     ]
+    },
+    {
+     "chapter": "c2",
+     "block": 2,
+     "vo": "V01_c2.mp3",
+     "proof": false,
+     "text": "And I don't want that. A bag is made to be carried, not kept in a box. I'd rather see every last one out in the world, with a woman who'll actually use it every day. So I'm letting them go.",
+     "phrases": [
+      {
+       "phrase": "And I don't want that.",
+       "t": 11.9,
+       "dur": 1.63,
+       "source": "library",
+       "src": "1RBVau1xzNnxVDMq1vJDP_lojDjV9UgYJ",
+       "start": 3.0,
+       "shows": "a hand lifts the black bag up by its strap at a window",
+       "proof": false,
+       "offer": false
+      },
+      {
+       "phrase": "A bag is made to be carried,",
+       "t": 13.53,
+       "dur": 1.83,
+       "source": "library",
+       "src": "1ADfvEWAKMrFQiOui9z0_DXf_SQoGOEzc",
+       "start": 0.2,
+       "shows": "woman from behind walks a misty path, the bag crossbody",
+       "proof": false,
+       "offer": false
+      },
+      {
+       "phrase": "not kept in a box.",
+       "t": 15.37,
+       "dur": 1.4,
+       "source": "ai",
+       "src": "ai/clips/BR04.mp4",
+       "start": 0.2,
+       "shows": "AI: an empty open box, crumpled tissue, on the workbench",
+       "proof": false,
+       "offer": false,
+       "ai_id": "BR04"
+      },
+      {
+       "phrase": "I'd rather see every last one out in the world,",
+       "t": 16.77,
+       "dur": 2.23,
+       "source": "library",
+       "src": "195deHD_NpwLsKGYpFQBlO3Nlqd9nvt4E",
+       "start": 0.0,
+       "shows": "she walks a garden path toward camera, bag crossbody (torso only)",
+       "proof": false,
+       "offer": false
+      },
+      {
+       "phrase": "with a woman who'll actually use it every day.",
+       "t": 19.0,
+       "dur": 3.07,
+       "source": "library",
+       "src": "1n_iVN9Lf1dKnL9Mo1ixhZiHX-MBBv7gp",
+       "start": 1.0,
+       "shows": "her hand opens the bag at her waist, beige jacket (using it)",
+       "proof": false,
+       "offer": false
+      },
+      {
+       "phrase": "So I'm letting them go.",
+       "t": 22.07,
+       "dur": 1.5,
+       "source": "library",
+       "src": "1ViQ_U6AhkuQz8RRi2q8Q0Bg_2X_oifXE",
+       "start": 0.3,
+       "shows": "from behind she walks away along a stone wall, bag crossbody",
+       "proof": false,
+       "offer": false
+      }
+     ]
+    },
+    {
+     "chapter": "c3",
+     "block": 3,
+     "vo": "V01_c3.mp3",
+     "proof": true,
+     "text": "It's the Vintage Bag, made the way I've always made it. One hand brings the flap down, and you hear the click, so you know it's shut. You don't have to put anything down to close it.",
+     "phrases": [
+      {
+       "phrase": "It's the Vintage Bag, made the way I've always made it.",
+       "t": 23.57,
+       "dur": 2.6,
+       "source": "library",
+       "src": "1QjuuSmdJghJjax9FAFoC7_FOql87OB0A",
+       "start": 0.3,
+       "shows": "a hand turns the orange bag: front, flap and gold snap (silent clip)",
+       "proof": false,
+       "offer": false
+      },
+      {
+       "phrase": "One hand brings the flap down, and you hear the click,",
+       "t": 26.17,
+       "dur": 2.8,
+       "source": "library",
+       "src": "17iFr-T6Hmi4mhwk5ZAaeEt3rIeZ1G1Rj",
+       "start": 5.2,
+       "shows": "PROOF with its own sound: one hand brings the flap down, the click lands on 'click'",
+       "proof": true,
+       "offer": false
+      },
+      {
+       "phrase": "so you know it's shut.",
+       "t": 28.97,
+       "dur": 1.9,
+       "source": "library",
+       "src": "1HNUEQK0mMmDiVbvsG41nEmwlON-IFoU9",
+       "start": 11.7,
+       "shows": "the closed black bag at her hip, snap fastened",
+       "proof": false,
+       "offer": false
+      },
+      {
+       "phrase": "You don't have to put anything down to close it.",
+       "t": 30.87,
+       "dur": 2.3,
+       "source": "library",
+       "src": "1LyryrXa2Haxk8f1x29x3jDkEn8Y3Dh-A",
+       "start": 0.2,
+       "shows": "coffee in one hand, the bag shut at her hip (nothing put down)",
+       "proof": false,
+       "offer": false
+      }
+     ]
+    },
+    {
+     "chapter": "c4",
+     "block": 4,
+     "vo": "V01_c4.mp3",
+     "proof": true,
+     "text": "And the strap adjusts. Keep it short to carry it as a handbag to lunch, or let it out and wear it across your body on a busy street, hands-free.",
+     "phrases": [
+      {
+       "phrase": "And the strap adjusts.",
+       "t": 33.16,
+       "dur": 1.6,
+       "source": "library",
+       "src": "1-rzfYRYKmmUocjp-CfJnrVDnsUBGq_t-",
+       "start": 1.8,
+       "shows": "PROOF: hands show the strap holes and brass buckle",
+       "proof": false,
+       "offer": false
+      },
+      {
+       "phrase": "Keep it short to carry it as a handbag to lunch,",
+       "t": 34.77,
+       "dur": 2.3,
+       "source": "library",
+       "src": "1IK-BMAv3pIGvwccmmPtRGxuAvTltpiwx",
+       "start": 0.2,
+       "shows": "the bag held by hand in a restaurant (lunch)",
+       "proof": false,
+       "offer": false
+      },
+      {
+       "phrase": "or let it out and wear it across your body",
+       "t": 37.06,
+       "dur": 2.53,
+       "source": "library",
+       "src": "1mA13j2449PmvcydF2bI5p1zkI-k-bpTg",
+       "start": 0.2,
+       "shows": "hands work the strap buckle to let it out",
+       "proof": false,
+       "offer": false
+      },
+      {
+       "phrase": "on a busy street, hands-free.",
+       "t": 39.6,
+       "dur": 2.63,
+       "source": "library",
+       "src": "1jiKMP1UF2l5BJcWaYsZycc3JyU4DKf0V",
+       "start": 0.3,
+       "shows": "worn crossbody over a jacket outdoors, hands free",
+       "proof": false,
+       "offer": false
+      }
+     ]
+    },
+    {
+     "chapter": "c5",
+     "block": 5,
+     "vo": "V01_c5.mp3",
+     "proof": false,
+     "text": "So if you've been waiting for one good bag you'll carry every day, this is it. Keep it for yourself, or wrap it up and put it under the tree for someone you love.",
+     "phrases": [
+      {
+       "phrase": "So if you've been waiting for one good bag",
+       "t": 42.23,
+       "dur": 2.07,
+       "source": "library",
+       "src": "17d10LbskjU22G5XWKiZuz5ibKfc35D18",
+       "start": 0.2,
+       "shows": "the brown bag hangs on its strap in front of red flowers",
+       "proof": false,
+       "offer": false
+      },
+      {
+       "phrase": "you'll carry every day, this is it.",
+       "t": 44.3,
+       "dur": 2.97,
+       "source": "library",
+       "src": "1Vmnc83ejq0iUAhhxmKpOq0gn8OnvM0W6",
+       "start": 7.0,
+       "shows": "the bag worn crossbody, her hand on the strap",
+       "proof": false,
+       "offer": false
+      },
+      {
+       "phrase": "Keep it for yourself, or",
+       "t": 47.27,
+       "dur": 1.3,
+       "source": "library",
+       "src": "1qNOv5frbrbN4JAtBuqHDqxjXb15gEeuc",
+       "start": 11.3,
+       "shows": "her hands on the bag at her waist (hers)",
+       "proof": false,
+       "offer": false
+      },
+      {
+       "phrase": "wrap it up and put it under the tree for someone you love.",
+       "t": 48.56,
+       "dur": 2.6,
+       "source": "ai",
+       "src": "ai/clips/BR05.mp4",
+       "start": 0.2,
+       "shows": "AI: the bag with a thin ribbon under a lit Christmas tree",
+       "proof": false,
+       "offer": false,
+       "ai_id": "BR05"
+      }
+     ]
+    },
+    {
+     "chapter": "c6",
+     "block": 6,
+     "vo": "V01_c6.mp3",
+     "proof": false,
+     "text": "That's why every one of them is fifty percent off, with free shipping. Tap the link below.",
+     "phrases": [
+      {
+       "phrase": "That's why every one of them is fifty percent off, with free shipping.",
+       "t": 51.16,
+       "dur": 4.2,
+       "source": "library",
+       "src": "10scnHfhEYwRVQs7OZmemUkahLF4dDt8U",
+       "start": 0.2,
+       "shows": "the whole orange bag on a dark table with flowers (the offer card on it)",
+       "proof": false,
+       "offer": true
+      },
+      {
+       "phrase": "Tap the link below.",
+       "t": 55.37,
+       "dur": 1.43,
+       "source": "photo",
+       "src": "site/vintage_colour_chocolate.jpg",
+       "start": 0,
+       "shows": "the site packshot under 'Tap the link below.' (the end card follows)",
+       "proof": false,
+       "offer": true
+      }
+     ]
+    }
+   ],
+   "coverage": {
+    "P01_H1_susanboxes": {
+     "share": 1.0,
+     "spoken_s": 53.2,
+     "ai_s": 14.2,
+     "library_only": 0.734,
+     "length_s": 56.8,
+     "shots": 27,
+     "avg_shot_s": 2.1,
+     "longest_non_proof_s": 3.07
+    },
+    "P01_H2_susanboxes": {
+     "share": 1.0,
+     "spoken_s": 52.9,
+     "ai_s": 13.9,
+     "library_only": 0.737,
+     "length_s": 56.4,
+     "shots": 27,
+     "avg_shot_s": 2.09,
+     "longest_non_proof_s": 3.07
+    },
+    "P01_H3_susanboxes": {
+     "share": 1.0,
+     "spoken_s": 53.7,
+     "ai_s": 12.2,
+     "library_only": 0.773,
+     "length_s": 57.3,
+     "shots": 27,
+     "avg_shot_s": 2.12,
+     "longest_non_proof_s": 3.07
+    },
+    "P01_H4_susanboxes": {
+     "share": 1.0,
+     "spoken_s": 52.3,
+     "ai_s": 12.2,
+     "library_only": 0.767,
+     "length_s": 55.9,
+     "shots": 27,
+     "avg_shot_s": 2.07,
+     "longest_non_proof_s": 3.07
+    }
+   }
+  },
+  {
+   "id": "P02",
+   "angle": "cafeline",
+   "spec_body": "_before_hooks/LC_261216_VintageBag_Christmas_B077_V02_cafeline.json",
+   "hooks": {
+    "H1": {
+     "vo": "V02_hook.mp3",
+     "text": "Here's why this small bag feels so organized inside.",
+     "label": "SO ORGANIZED",
+     "phrases": [
+      {
+       "phrase": "Here's why this small bag feels so organized inside.",
+       "t": 0.0,
+       "dur": 3.33,
+       "source": "library",
+       "src": "19ppUzbQeGxUQvZWpmf6HN9Bj8P_MC_t4",
+       "start": 0.4,
+       "shows": "top view: hands unsnap and open the flap, the tidy inside (punch-in on 'organized inside')",
+       "proof": false,
+       "offer": false
+      }
+     ]
+    },
+    "H2": {
+     "vo": "P02H2_hook.mp3",
+     "text": "If your wallet always sinks to the bottom, look at this bag.",
+     "label": "AT THE BOTTOM?",
+     "phrases": [
+      {
+       "phrase": "If your wallet always sinks to the",
+       "t": 0.0,
+       "dur": 1.67,
+       "source": "library",
+       "src": "1VF6To_3AghBd5m9_tk8bUcqzzrr85PrA",
+       "start": 32.3,
+       "shows": "a hand digs keys out of a dumped heap (the bag where things sink), no bag in view",
+       "proof": false,
+       "offer": false
+      },
+      {
+       "phrase": "bottom, look at this bag.",
+       "t": 1.67,
+       "dur": 1.87,
+       "source": "library",
+       "src": "10aSieQA3Lb3YEflOG3dXN2sIgckqMv4f",
+       "start": 9.0,
+       "shows": "hands hold our bag open: lining and pockets",
+       "proof": false,
+       "offer": false
+      }
+     ]
+    },
+    "H3": {
+     "vo": "P02H3_hook.mp3",
+     "text": "Before you pick a small bag, look where the wallet goes.",
+     "label": "LOOK INSIDE",
+     "phrases": [
+      {
+       "phrase": "Before you pick a small bag,",
+       "t": 0.0,
+       "dur": 1.87,
+       "source": "library",
+       "src": "17IANSBGhFFCg5SQhFlzuG63ONmYPJppj",
+       "start": 10.8,
+       "shows": "a hand picks the black bag up by the stairs",
+       "proof": false,
+       "offer": false
+      },
+      {
+       "phrase": "look where the wallet goes.",
+       "t": 1.87,
+       "dur": 1.67,
+       "source": "library",
+       "src": "1MvdPIZHiVIGTM7oedtSmDPBNcj7zMq2y",
+       "start": 19.6,
+       "shows": "the open bag: the sections where the wallet sits",
+       "proof": false,
+       "offer": false
+      }
+     ]
+    },
+    "H4": {
+     "vo": "P02H4_hook.mp3",
+     "text": "Most bags are one big pile inside. This one isn't.",
+     "label": "NOT A PILE",
+     "phrases": [
+      {
+       "phrase": "Most bags are one big pile",
+       "t": 0.0,
+       "dur": 1.7,
+       "source": "library",
+       "src": "1VF6To_3AghBd5m9_tk8bUcqzzrr85PrA",
+       "start": 31.0,
+       "shows": "hands in a heap of a bag's contents (one big pile), no bag in view",
+       "proof": false,
+       "offer": false
+      },
+      {
+       "phrase": "inside. This one isn't.",
+       "t": 1.7,
+       "dur": 2.03,
+       "source": "library",
+       "src": "12R_5x3r6xr7pbM8CY0xYyLVlY9pOojDJ",
+       "start": 24.4,
+       "shows": "our bag's tab lifts: a tidy lining with its pockets",
+       "proof": false,
+       "offer": false
+      }
+     ]
+    }
+   },
+   "body": [
+    {
+     "chapter": "c1",
+     "block": 1,
+     "vo": "V02_c1.mp3",
+     "proof": false,
+     "text": "You're next in line at the cafe. There's someone right behind you, your coffee's nearly ready, and you need your wallet now.",
+     "phrases": [
+      {
+       "phrase": "You're next in line at the cafe.",
+       "t": 3.33,
+       "dur": 2.17,
+       "source": "ai",
+       "src": "ai/clips/BR08.mp4",
+       "start": 0.2,
+       "shows": "AI: woman from behind at a cafe counter, the bag crossbody",
+       "proof": false,
+       "offer": false,
+       "ai_id": "BR08"
+      },
+      {
+       "phrase": "There's someone right behind you, your coffee's nearly ready,",
+       "t": 5.5,
+       "dur": 2.23,
+       "source": "ai",
+       "src": "ai/clips/BR09.mp4",
+       "start": 0.2,
+       "shows": "AI: a lidded coffee set on the counter, a customer waiting behind (soft focus)",
+       "proof": false,
+       "offer": false,
+       "ai_id": "BR09"
+      },
+      {
+       "phrase": "and you need your wallet now.",
+       "t": 7.73,
+       "dur": 2.37,
+       "source": "library",
+       "src": "1HNUEQK0mMmDiVbvsG41nEmwlON-IFoU9",
+       "start": 5.6,
+       "shows": "her hand opens the bag at her hip",
+       "proof": false,
+       "offer": false
+      }
+     ]
+    },
+    {
+     "chapter": "c2",
+     "block": 2,
+     "vo": "V02_c2.mp3",
+     "proof": true,
+     "text": "With this bag, you unsnap the flap and your wallet is right there, in its own spot. Your phone has its own spot, and so do your keys.",
+     "phrases": [
+      {
+       "phrase": "With this bag, you unsnap the flap",
+       "t": 10.1,
+       "dur": 2.4,
+       "source": "library",
+       "src": "1gNLpeLxuXf79Ne9igUZ74zW3Tax6KT2k",
+       "start": 6.9,
+       "shows": "PROOF sound: fingers unfasten the snap and lift the flap",
+       "proof": true,
+       "offer": false
+      },
+      {
+       "phrase": "and your wallet is right there,",
+       "t": 12.5,
+       "dur": 1.63,
+       "source": "library",
+       "src": "1LvvnZKxAdkdxoYbD7CWAttjNbFgG_SRF",
+       "start": 1.2,
+       "shows": "the green wallet comes straight out of the open bag (no logo legible)",
+       "proof": false,
+       "offer": false
+      },
+      {
+       "phrase": "in its own spot.",
+       "t": 14.13,
+       "dur": 1.8,
+       "source": "library",
+       "src": "1jgkCse4uMTSToBBDAFFpF0gx_6qI4Zo6",
+       "start": 3.8,
+       "shows": "the bag held open: lining and its pockets",
+       "proof": false,
+       "offer": false
+      },
+      {
+       "phrase": "Your phone has its own spot,",
+       "t": 15.93,
+       "dur": 1.6,
+       "source": "library",
+       "src": "1qNOv5frbrbN4JAtBuqHDqxjXb15gEeuc",
+       "start": 4.6,
+       "shows": "the phone slides into its pocket",
+       "proof": false,
+       "offer": false
+      },
+      {
+       "phrase": "and so do your keys.",
+       "t": 17.53,
+       "dur": 2.37,
+       "source": "ai",
+       "src": "ai/clips/BR10.mp4",
+       "start": 0.2,
+       "shows": "AI: top view into the open bag, keys in the slip pocket",
+       "proof": false,
+       "offer": false,
+       "ai_id": "BR10"
+      }
+     ]
+    },
+    {
+     "chapter": "c3",
+     "block": 3,
+     "vo": "V02_c3.mp3",
+     "proof": false,
+     "text": "Your keys aren't scratching your phone, and you're not holding up the line. You pay, and the line keeps moving.",
+     "phrases": [
+      {
+       "phrase": "Your keys aren't scratching your phone,",
+       "t": 19.9,
+       "dur": 1.77,
+       "source": "library",
+       "src": "1VYOz6vWCsY5iQ6DuiIrqaCkR7HsDLrM6",
+       "start": 0.0,
+       "shows": "phone going into the open bag beside the other things",
+       "proof": false,
+       "offer": false
+      },
+      {
+       "phrase": "and you're not holding up the line. You pay,",
+       "t": 21.67,
+       "dur": 2.4,
+       "source": "ai",
+       "src": "ai/clips/BR11.mp4",
+       "start": 1.8,
+       "shows": "AI (clip 1.8-4.2 s only, from behind): she pays and steps aside, the next customer steps up",
+       "proof": false,
+       "offer": false,
+       "ai_id": "BR11"
+      },
+      {
+       "phrase": "and the line keeps moving.",
+       "t": 24.07,
+       "dur": 1.47,
+       "source": "library",
+       "src": "1ViQ_U6AhkuQz8RRi2q8Q0Bg_2X_oifXE",
+       "start": 0.5,
+       "shows": "from behind she walks on, bag crossbody",
+       "proof": false,
+       "offer": false
+      }
+     ]
+    },
+    {
+     "chapter": "c4",
+     "block": 4,
+     "vo": "V02_c4.mp3",
+     "proof": true,
+     "text": "The flap comes down, and it snaps shut with one hand. Coffee in the other, and you're out the door before the next name is called.",
+     "phrases": [
+      {
+       "phrase": "The flap comes down, and it snaps shut with one hand.",
+       "t": 25.53,
+       "dur": 3.63,
+       "source": "library",
+       "src": "17iFr-T6Hmi4mhwk5ZAaeEt3rIeZ1G1Rj",
+       "start": 5.9,
+       "shows": "PROOF sound: one hand brings the flap down and presses the snap",
+       "proof": true,
+       "offer": false
+      },
+      {
+       "phrase": "Coffee in the other,",
+       "t": 29.17,
+       "dur": 1.3,
+       "source": "library",
+       "src": "1LyryrXa2Haxk8f1x29x3jDkEn8Y3Dh-A",
+       "start": 0.2,
+       "shows": "coffee in her hand, the bag at her hip",
+       "proof": false,
+       "offer": false
+      },
+      {
+       "phrase": "and you're out the door before the next name is called.",
+       "t": 30.47,
+       "dur": 2.43,
+       "source": "ai",
+       "src": "ai/clips/BR12.mp4",
+       "start": 0.2,
+       "shows": "AI: from behind she pushes the cafe door open, coffee in hand",
+       "proof": false,
+       "offer": false,
+       "ai_id": "BR12"
+      }
+     ]
+    },
+    {
+     "chapter": "c5",
+     "block": 5,
+     "vo": "V02_c5.mp3",
+     "proof": false,
+     "text": "And it doesn't look like an organizer at all. It looks like a pretty little handbag, with a soft flap and a gold snap. It goes with jeans for errands, and with a dress at a Christmas party, and nobody would guess how tidy it is inside.",
+     "phrases": [
+      {
+       "phrase": "And it doesn't look like an organizer at all.",
+       "t": 32.9,
+       "dur": 2.7,
+       "source": "library",
+       "src": "1hCWf3bEdaFfFGtnfd26IBmq2Er2ezYKx",
+       "start": 0.2,
+       "shows": "the closed bag styled on a table with flowers",
+       "proof": false,
+       "offer": false
+      },
+      {
+       "phrase": "It looks like a pretty little handbag,",
+       "t": 35.6,
+       "dur": 1.73,
+       "source": "library",
+       "src": "17d10LbskjU22G5XWKiZuz5ibKfc35D18",
+       "start": 0.2,
+       "shows": "the brown bag hanging by its strap before red flowers",
+       "proof": false,
+       "offer": false
+      },
+      {
+       "phrase": "with a soft flap and a gold snap.",
+       "t": 37.33,
+       "dur": 2.33,
+       "source": "library",
+       "src": "1XvPJAFI4PS-3DfdFowqpQIizHU6uUkRV",
+       "start": 0.2,
+       "shows": "close: the soft flap, stitching and the gold snap",
+       "proof": false,
+       "offer": false
+      },
+      {
+       "phrase": "It goes with jeans for errands,",
+       "t": 39.67,
+       "dur": 1.47,
+       "source": "library",
+       "src": "1ADfvEWAKMrFQiOui9z0_DXf_SQoGOEzc",
+       "start": 3.9,
+       "shows": "the bag at her hip against jeans",
+       "proof": false,
+       "offer": false
+      },
+      {
+       "phrase": "and with a dress at a Christmas party,",
+       "t": 41.13,
+       "dur": 2.63,
+       "source": "ai",
+       "src": "ai/clips/BR13.mp4",
+       "start": 0.2,
+       "shows": "AI: from behind in a dress she walks into a room with string lights",
+       "proof": false,
+       "offer": false,
+       "ai_id": "BR13"
+      },
+      {
+       "phrase": "and nobody would guess how tidy it is inside.",
+       "t": 43.77,
+       "dur": 2.6,
+       "source": "library",
+       "src": "1sLYQ_kZRbjFPCQ1AvZZ87Bmtpats2Ynf",
+       "start": 18.0,
+       "shows": "the open bag: its tidy pockets",
+       "proof": false,
+       "offer": false
+      }
+     ]
+    },
+    {
+     "chapter": "c6",
+     "block": 6,
+     "vo": "V02_c6.mp3",
+     "proof": false,
+     "text": "So if you're always on the go and your bag is a mess by lunchtime, this is the one that keeps your phone, wallet and keys where you can see them.",
+     "phrases": [
+      {
+       "phrase": "So if you're always on the go",
+       "t": 46.37,
+       "dur": 1.3,
+       "source": "library",
+       "src": "195deHD_NpwLsKGYpFQBlO3Nlqd9nvt4E",
+       "start": 0.0,
+       "shows": "she walks a path, bag crossbody (on the go)",
+       "proof": false,
+       "offer": false
+      },
+      {
+       "phrase": "and your bag is a mess by lunchtime,",
+       "t": 47.67,
+       "dur": 2.53,
+       "source": "library",
+       "src": "1VF6To_3AghBd5m9_tk8bUcqzzrr85PrA",
+       "start": 35.8,
+       "shows": "a heap of receipts, keys and a notebook dumped on a table, no bag in view",
+       "proof": false,
+       "offer": false
+      },
+      {
+       "phrase": "this is the one that keeps your phone,",
+       "t": 50.2,
+       "dur": 1.9,
+       "source": "library",
+       "src": "1m1IT7G__icZ8VzWV8Rb1jQyVs8rwiANk",
+       "start": 12.6,
+       "shows": "she takes her phone out of the bag at her hip",
+       "proof": false,
+       "offer": false
+      },
+      {
+       "phrase": "wallet and keys where you can see them.",
+       "t": 52.1,
+       "dur": 2.83,
+       "source": "library",
+       "src": "1jOeA-YhiSvgn7lf8YhKR87RNvSOGrTWT",
+       "start": 44.0,
+       "shows": "hands in the open bag, everything in view",
+       "proof": false,
+       "offer": false
+      }
+     ]
+    },
+    {
+     "chapter": "c7",
+     "block": 7,
+     "vo": "V02_c7.mp3",
+     "proof": false,
+     "text": "And right now, the Vintage Bag is fifty percent off, with free shipping. Tap the link below.",
+     "phrases": [
+      {
+       "phrase": "And right now, the Vintage Bag is fifty percent off, with free shipping.",
+       "t": 54.93,
+       "dur": 4.0,
+       "source": "library",
+       "src": "1yjKHIr6LOVpOrPFMQHasYMjttUsFd2uW",
+       "start": 0.3,
+       "shows": "the bag worn crossbody over a beige jacket (the offer card on it)",
+       "proof": false,
+       "offer": true
+      },
+      {
+       "phrase": "Tap the link below.",
+       "t": 58.93,
+       "dur": 1.6,
+       "source": "photo",
+       "src": "site/vintage_10.jpg",
+       "start": 0,
+       "shows": "the site packshot under 'Tap the link below.' (the end card follows)",
+       "proof": false,
+       "offer": true
+      }
+     ]
+    }
+   ],
+   "coverage": {
+    "P02_H1_cafeline": {
+     "share": 1.0,
+     "spoken_s": 56.7,
+     "ai_s": 14.2,
+     "library_only": 0.749,
+     "length_s": 60.5,
+     "shots": 29,
+     "avg_shot_s": 2.09,
+     "longest_non_proof_s": 2.83
+    },
+    "P02_H2_cafeline": {
+     "share": 1.0,
+     "spoken_s": 56.9,
+     "ai_s": 14.2,
+     "library_only": 0.75,
+     "length_s": 60.7,
+     "shots": 29,
+     "avg_shot_s": 2.09,
+     "longest_non_proof_s": 2.83
+    },
+    "P02_H3_cafeline": {
+     "share": 1.0,
+     "spoken_s": 56.9,
+     "ai_s": 14.2,
+     "library_only": 0.75,
+     "length_s": 60.7,
+     "shots": 29,
+     "avg_shot_s": 2.09,
+     "longest_non_proof_s": 2.83
+    },
+    "P02_H4_cafeline": {
+     "share": 1.0,
+     "spoken_s": 57.1,
+     "ai_s": 14.2,
+     "library_only": 0.751,
+     "length_s": 60.9,
+     "shots": 29,
+     "avg_shot_s": 2.1,
+     "longest_non_proof_s": 2.83
+    }
+   }
+  },
+  {
+   "id": "P03",
+   "angle": "wintercoat",
+   "spec_body": "_before_hooks/LC_261216_VintageBag_Christmas_B077_V03_wintercoat.json",
+   "hooks": {
+    "H1": {
+     "vo": "V03_hook.mp3",
+     "text": "How to wear a small handbag over a big winter coat.",
+     "label": "OVER YOUR COAT",
+     "phrases": [
+      {
+       "phrase": "How to wear a small handbag",
+       "t": 0.0,
+       "dur": 2.1,
+       "source": "library",
+       "src": "1lK1opuMdsqZd7C-4QKlUCeiFcP4MS7BB",
+       "start": 7.4,
+       "shows": "hands hook the gold strap clip onto the red bag's ring (bag moving)",
+       "proof": false,
+       "offer": false
+      },
+      {
+       "phrase": "over a big winter coat.",
+       "t": 2.1,
+       "dur": 2.53,
+       "source": "ai",
+       "src": "ai/clips/BR21.mp4",
+       "start": 0.2,
+       "shows": "AI: from behind in a puffer coat, the bag crossbody over it, cold street",
+       "proof": false,
+       "offer": false,
+       "ai_id": "BR21"
+      }
+     ]
+    },
+    "H2": {
+     "vo": "P03H2_hook.mp3",
+     "text": "Is your winter coat too bulky for a crossbody bag?",
+     "label": "TOO BULKY?",
+     "phrases": [
+      {
+       "phrase": "Is your winter coat too bulky for a crossbody bag?",
+       "t": 0.0,
+       "dur": 2.73,
+       "source": "ai",
+       "src": "ai/clips/BR21.mp4",
+       "start": 0.2,
+       "shows": "AI: from behind in a puffer coat, the bag crossbody over it, cold street",
+       "proof": false,
+       "offer": false,
+       "ai_id": "BR21"
+      }
+     ]
+    },
+    "H3": {
+     "vo": "P03H3_hook.mp3",
+     "text": "Both hands full, and your bag still needs carrying?",
+     "label": "HANDS FULL?",
+     "phrases": [
+      {
+       "phrase": "Both hands full,",
+       "t": 0.0,
+       "dur": 1.3,
+       "source": "ai",
+       "src": "ai/clips/BR22.mp4",
+       "start": 0.2,
+       "shows": "AI: from behind at the front door, coffee and keys, the bag dangling from her wrist",
+       "proof": false,
+       "offer": false,
+       "ai_id": "BR22"
+      },
+      {
+       "phrase": "and your bag still needs carrying?",
+       "t": 1.3,
+       "dur": 2.4,
+       "source": "library",
+       "src": "17IANSBGhFFCg5SQhFlzuG63ONmYPJppj",
+       "start": 2.0,
+       "shows": "the bag hangs by its strap by the stairs, waiting",
+       "proof": false,
+       "offer": false
+      }
+     ]
+    },
+    "H4": {
+     "vo": "P03H4_hook.mp3",
+     "text": "Don't leave your handbag at home just because it's coat weather.",
+     "label": "COAT WEATHER",
+     "phrases": [
+      {
+       "phrase": "Don't leave your handbag at home",
+       "t": 0.0,
+       "dur": 1.63,
+       "source": "library",
+       "src": "12R_5x3r6xr7pbM8CY0xYyLVlY9pOojDJ",
+       "start": 33.4,
+       "shows": "at home: hands close the bag's snap by a lamp",
+       "proof": false,
+       "offer": false
+      },
+      {
+       "phrase": "just because it's coat weather.",
+       "t": 1.63,
+       "dur": 1.8,
+       "source": "ai",
+       "src": "ai/clips/BR23.mp4",
+       "start": 0.2,
+       "shows": "AI: hall coat rack, winter coat and scarf, the bag hanging beside",
+       "proof": false,
+       "offer": false,
+       "ai_id": "BR23"
+      }
+     ]
+    }
+   },
+   "body": [
+    {
+     "chapter": "c1",
+     "block": 1,
+     "vo": "V03_c1.mp3",
+     "proof": false,
+     "text": "It's one of those really cold mornings. Big coat on, coffee in one hand, car keys in the other, and you still have to grab your bag.",
+     "phrases": [
+      {
+       "phrase": "It's one of those really cold mornings.",
+       "t": 4.63,
+       "dur": 2.2,
+       "source": "ai",
+       "src": "ai/clips/BR14.mp4",
+       "start": 0.2,
+       "shows": "AI: frost on a car windshield in a driveway, cold low sun",
+       "proof": false,
+       "offer": false,
+       "ai_id": "BR14"
+      },
+      {
+       "phrase": "Big coat on, coffee in one hand, car keys in the other,",
+       "t": 6.83,
+       "dur": 2.97,
+       "source": "ai",
+       "src": "ai/clips/BR15.mp4",
+       "start": 0.2,
+       "shows": "AI: from behind, long winter coat, coffee in one hand, car keys in the other",
+       "proof": false,
+       "offer": false,
+       "ai_id": "BR15"
+      },
+      {
+       "phrase": "and you still have to grab your bag.",
+       "t": 9.8,
+       "dur": 1.73,
+       "source": "ai",
+       "src": "ai/clips/BR24.mp4",
+       "start": 0.2,
+       "shows": "AI: the bag on the hall console by the door, a coat sleeve reaches in and lifts it by its strap",
+       "proof": false,
+       "offer": false,
+       "ai_id": "BR24"
+      }
+     ]
+    },
+    {
+     "chapter": "c2",
+     "block": 2,
+     "vo": "V03_c2.mp3",
+     "proof": false,
+     "text": "Carry it by hand, and you're out of hands. The coffee ends up on the car roof while you open the door.",
+     "phrases": [
+      {
+       "phrase": "Carry it by hand, and you're",
+       "t": 11.53,
+       "dur": 2.03,
+       "source": "library",
+       "src": "1VTuBxxeM0kgk0zBmK93Vn8XJFiMOCLQU",
+       "start": 0.1,
+       "shows": "the orange bag carried in her hand",
+       "proof": false,
+       "offer": false
+      },
+      {
+       "phrase": "out of hands.",
+       "t": 13.57,
+       "dur": 1.43,
+       "source": "ai",
+       "src": "ai/clips/BR16.mp4",
+       "start": 0.2,
+       "shows": "AI (clip 0.2-1.2 s only, from behind, slowed 0.7x): coffee in one hand, the bag in the other",
+       "proof": false,
+       "offer": false,
+       "ai_id": "BR16"
+      },
+      {
+       "phrase": "The coffee ends up on the car roof while you open the door.",
+       "t": 15.0,
+       "dur": 2.73,
+       "source": "ai",
+       "src": "ai/clips/BR17.mp4",
+       "start": 0.2,
+       "shows": "AI: a coffee on the frosty car roof, the door swings open below it",
+       "proof": false,
+       "offer": false,
+       "ai_id": "BR17"
+      }
+     ]
+    },
+    {
+     "chapter": "c3",
+     "block": 3,
+     "vo": "V03_c3.mp3",
+     "proof": true,
+     "text": "Let the strap out, and the same handbag goes across your body, right over the coat.",
+     "phrases": [
+      {
+       "phrase": "Let the strap out, and",
+       "t": 17.73,
+       "dur": 1.9,
+       "source": "library",
+       "src": "1mA13j2449PmvcydF2bI5p1zkI-k-bpTg",
+       "start": 0.2,
+       "shows": "PROOF: hands work the orange strap's buckle",
+       "proof": false,
+       "offer": false
+      },
+      {
+       "phrase": "the same handbag goes across your body,",
+       "t": 19.63,
+       "dur": 1.63,
+       "source": "library",
+       "src": "1ni45Zrqs01boihMG9jmX7TP95mIh9WvJ",
+       "start": 4.6,
+       "shows": "the same orange bag drops from her hands to hang crossbody at her hip",
+       "proof": false,
+       "offer": false
+      },
+      {
+       "phrase": "right over the coat.",
+       "t": 21.26,
+       "dur": 2.07,
+       "source": "ai",
+       "src": "ai/clips/BR20.mp4",
+       "start": 0.2,
+       "shows": "AI: the ginger brown bag crossbody over a wool coat, from behind",
+       "proof": false,
+       "offer": false,
+       "ai_id": "BR20"
+      }
+     ]
+    },
+    {
+     "chapter": "c4",
+     "block": 4,
+     "vo": "V03_c4.mp3",
+     "proof": false,
+     "text": "Now you've got both hands back. Coffee in one, keys in the other, and the bag stays right at your hip while you walk.",
+     "phrases": [
+      {
+       "phrase": "Now you've got both hands back.",
+       "t": 23.33,
+       "dur": 2.6,
+       "source": "library",
+       "src": "1yjKHIr6LOVpOrPFMQHasYMjttUsFd2uW",
+       "start": 5.4,
+       "shows": "worn crossbody, her hands free",
+       "proof": false,
+       "offer": false
+      },
+      {
+       "phrase": "Coffee in one, keys in the other,",
+       "t": 25.93,
+       "dur": 1.87,
+       "source": "ai",
+       "src": "ai/clips/BR18.mp4",
+       "start": 0.2,
+       "shows": "AI: from behind walking to her car, coffee + keys, bag at her hip",
+       "proof": false,
+       "offer": false,
+       "ai_id": "BR18"
+      },
+      {
+       "phrase": "and the bag stays right at your hip while you walk.",
+       "t": 27.8,
+       "dur": 2.5,
+       "source": "library",
+       "src": "1LyryrXa2Haxk8f1x29x3jDkEn8Y3Dh-A",
+       "start": 1.4,
+       "shows": "walking down steps with a coffee, the bag at her hip over a wool coat",
+       "proof": false,
+       "offer": false
+      }
+     ]
+    },
+    {
+     "chapter": "c5",
+     "block": 5,
+     "vo": "V03_c5.mp3",
+     "proof": false,
+     "text": "In the car, you toss it on the passenger seat. Your phone, wallet and keys each have their own spot inside, and the flap stays snapped, so nothing slides out.",
+     "phrases": [
+      {
+       "phrase": "In the car, you toss it on the passenger seat.",
+       "t": 30.3,
+       "dur": 2.9,
+       "source": "library",
+       "src": "1wH3lCTftcdmIwiSxtqv8UvqKMvggB6NJ",
+       "start": 0.0,
+       "shows": "a hand sets the bag on the passenger seat",
+       "proof": false,
+       "offer": false
+      },
+      {
+       "phrase": "Your phone, wallet and keys each have their own spot inside,",
+       "t": 33.2,
+       "dur": 2.93,
+       "source": "library",
+       "src": "17iFr-T6Hmi4mhwk5ZAaeEt3rIeZ1G1Rj",
+       "start": 3.6,
+       "shows": "the open bag: its sections and pockets",
+       "proof": false,
+       "offer": false
+      },
+      {
+       "phrase": "and the flap stays snapped, so nothing slides out.",
+       "t": 36.13,
+       "dur": 2.53,
+       "source": "library",
+       "src": "1BE8DQgDuyDicXUgHyeY1LI-tYBjvLfQv",
+       "start": 1.4,
+       "shows": "the bag upright on the seat, flap snapped",
+       "proof": false,
+       "offer": false
+      }
+     ]
+    },
+    {
+     "chapter": "c6",
+     "block": 6,
+     "vo": "V03_c6.mp3",
+     "proof": false,
+     "text": "Then at dinner, you take the strap back in and carry it as a handbag again. It's dressed up enough for Christmas, and easy enough for every cold morning after.",
+     "phrases": [
+      {
+       "phrase": "Then at dinner, you take the strap back in",
+       "t": 38.66,
+       "dur": 1.77,
+       "source": "library",
+       "src": "1-rzfYRYKmmUocjp-CfJnrVDnsUBGq_t-",
+       "start": 3.0,
+       "shows": "fingers pull the strap through the buckle (taking it in)",
+       "proof": false,
+       "offer": false
+      },
+      {
+       "phrase": "and carry it as a handbag again.",
+       "t": 40.43,
+       "dur": 1.8,
+       "source": "library",
+       "src": "1IK-BMAv3pIGvwccmmPtRGxuAvTltpiwx",
+       "start": 0.2,
+       "shows": "the bag held by hand in a restaurant",
+       "proof": false,
+       "offer": false
+      },
+      {
+       "phrase": "It's dressed up enough for Christmas,",
+       "t": 42.23,
+       "dur": 1.3,
+       "source": "ai",
+       "src": "ai/clips/BR19.mp4",
+       "start": 0.2,
+       "shows": "AI: the bag on a dinner table with candles and a small wreath",
+       "proof": false,
+       "offer": false,
+       "ai_id": "BR19"
+      },
+      {
+       "phrase": "and easy enough for every cold morning after.",
+       "t": 43.53,
+       "dur": 2.5,
+       "source": "library",
+       "src": "1ADfvEWAKMrFQiOui9z0_DXf_SQoGOEzc",
+       "start": 0.2,
+       "shows": "from behind on a misty morning path, bag crossbody",
+       "proof": false,
+       "offer": false
+      }
+     ]
+    },
+    {
+     "chapter": "c7",
+     "block": 7,
+     "vo": "V03_c7.mp3",
+     "proof": false,
+     "text": "So if your winter is coats, coffee and full hands, this is the bag that keeps up with all of it.",
+     "phrases": [
+      {
+       "phrase": "So if your winter is coats,",
+       "t": 46.03,
+       "dur": 1.93,
+       "source": "library",
+       "src": "1n_iVN9Lf1dKnL9Mo1ixhZiHX-MBBv7gp",
+       "start": 13.0,
+       "shows": "the bag crossbody over a plain beige coat",
+       "proof": false,
+       "offer": false
+      },
+      {
+       "phrase": "coffee and full hands,",
+       "t": 47.96,
+       "dur": 1.87,
+       "source": "library",
+       "src": "1PqOCKXPzIB5F2F_GE0pGM34NXUDiS3au",
+       "start": 0.0,
+       "shows": "a hand sets the bag beside the coffee cup in the car",
+       "proof": false,
+       "offer": false
+      },
+      {
+       "phrase": "this is the bag that keeps up with all of it.",
+       "t": 49.83,
+       "dur": 2.4,
+       "source": "library",
+       "src": "1ViQ_U6AhkuQz8RRi2q8Q0Bg_2X_oifXE",
+       "start": 0.3,
+       "shows": "from behind she walks away, bag crossbody",
+       "proof": false,
+       "offer": false
+      }
+     ]
+    },
+    {
+     "chapter": "c8",
+     "block": 8,
+     "vo": "V03_c8.mp3",
+     "proof": false,
+     "text": "Right now you can get the Vintage Bag at fifty percent off, with free shipping. Tap the link below.",
+     "phrases": [
+      {
+       "phrase": "Right now you can get the Vintage Bag at fifty percent off, with free shipping.",
+       "t": 52.23,
+       "dur": 4.3,
+       "source": "library",
+       "src": "1HNUEQK0mMmDiVbvsG41nEmwlON-IFoU9",
+       "start": 1.31,
+       "shows": "the black bag worn crossbody at a stone wall (the offer card on it)",
+       "proof": false,
+       "offer": true
+      },
+      {
+       "phrase": "Tap the link below.",
+       "t": 56.53,
+       "dur": 1.77,
+       "source": "photo",
+       "src": "site/vintage_colour_black.jpg",
+       "start": 0,
+       "shows": "the site packshot under 'Tap the link below.' (the end card follows)",
+       "proof": false,
+       "offer": true
+      }
+     ]
+    }
+   ],
+   "coverage": {
+    "P03_H1_wintercoat": {
+     "share": 1.0,
+     "spoken_s": 54.1,
+     "ai_s": 18.8,
+     "library_only": 0.652,
+     "length_s": 58.3,
+     "shots": 27,
+     "avg_shot_s": 2.16,
+     "longest_non_proof_s": 2.97
+    },
+    "P03_H2_wintercoat": {
+     "share": 1.0,
+     "spoken_s": 52.2,
+     "ai_s": 19.0,
+     "library_only": 0.635,
+     "length_s": 56.4,
+     "shots": 26,
+     "avg_shot_s": 2.17,
+     "longest_non_proof_s": 2.97
+    },
+    "P03_H3_wintercoat": {
+     "share": 1.0,
+     "spoken_s": 53.2,
+     "ai_s": 17.6,
+     "library_only": 0.669,
+     "length_s": 57.4,
+     "shots": 27,
+     "avg_shot_s": 2.12,
+     "longest_non_proof_s": 2.97
+    },
+    "P03_H4_wintercoat": {
+     "share": 1.0,
+     "spoken_s": 52.9,
+     "ai_s": 18.1,
+     "library_only": 0.658,
+     "length_s": 57.1,
+     "shots": 27,
+     "avg_shot_s": 2.11,
+     "longest_non_proof_s": 2.97
+    }
+   }
+  }
+ ]
+}

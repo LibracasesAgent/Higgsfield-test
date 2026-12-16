@@ -6988,7 +6988,131 @@
    "projects": 3,
    "hooks": 4,
    "seed": 1,
-   "status": "planned"
+   "status": "uploaded",
+   "folder": "B077 – 2026-12-16 – Vintage Bag Christmas – 3 projects",
+   "link": "https://drive.google.com/drive/folders/1ARww-sozA1QwjiDVM4PkLRTUUVKx8MVH",
+   "ads": [
+    {
+     "name": "LC_261216_VintageBag_Christmas_B077_P01_H1_susanboxes",
+     "kind": "video",
+     "fp": "v|my last bags are sitting in boxes instead of being worn.|",
+     "label": "My last bags are sitting in boxes instead of being worn.",
+     "flags": [
+      "scorecard: speech 79% (target >= 85%); 1 repeated shots (target <= 0)",
+      "footage unverified: 1 shot(s) under a feature line come from unlabelled sources: look at qa/P01H1.jpg"
+     ]
+    },
+    {
+     "name": "LC_261216_VintageBag_Christmas_B077_P01_H2_susanboxes",
+     "kind": "video",
+     "fp": "v|who's going to wear my last bags when i stop making them?|",
+     "label": "Who's going to wear my last bags when I stop making them?",
+     "flags": [
+      "scorecard: speech 79% (target >= 85%); 1 repeated shots (target <= 0)",
+      "footage unverified: 1 shot(s) under a feature line come from unlabelled sources: look at qa/P01H2.jpg"
+     ]
+    },
+    {
+     "name": "LC_261216_VintageBag_Christmas_B077_P01_H3_susanboxes",
+     "kind": "video",
+     "fp": "v|listen: i made this flap to snap shut with one hand.|",
+     "label": "Listen: I made this flap to snap shut with one hand.",
+     "flags": [
+      "scorecard: speech 79% (target >= 85%); 1 repeated shots (target <= 0)",
+      "footage unverified: 1 shot(s) under a feature line come from unlabelled sources: look at qa/P01H3.jpg"
+     ]
+    },
+    {
+     "name": "LC_261216_VintageBag_Christmas_B077_P01_H4_susanboxes",
+     "kind": "video",
+     "fp": "v|ever wonder who makes the bag you carry every day?|",
+     "label": "Ever wonder who makes the bag you carry every day?",
+     "flags": [
+      "scorecard: speech 79% (target >= 85%); 1 repeated shots (target <= 0)",
+      "footage unverified: 1 shot(s) under a feature line come from unlabelled sources: look at qa/P01H4.jpg"
+     ]
+    },
+    {
+     "name": "LC_261216_VintageBag_Christmas_B077_P02_H1_cafeline",
+     "kind": "video",
+     "fp": "v|here's why this small bag feels so organized inside.|",
+     "label": "Here's why this small bag feels so organized inside.",
+     "flags": [
+      "scorecard: speech 81% (target >= 85%); pause 0.98s (target <= 0.8 s); 2 repeated shots (target <= 0)",
+      "footage unverified: 3 shot(s) under a feature line come from unlabelled sources: look at qa/P02H1.jpg"
+     ]
+    },
+    {
+     "name": "LC_261216_VintageBag_Christmas_B077_P02_H2_cafeline",
+     "kind": "video",
+     "fp": "v|if your wallet always sinks to the bottom, look at this bag.|",
+     "label": "If your wallet always sinks to the bottom, look at this bag.",
+     "flags": [
+      "scorecard: speech 80% (target >= 85%); pause 0.98s (target <= 0.8 s); 1 repeated shots (target <= 0)",
+      "footage unverified: 3 shot(s) under a feature line come from unlabelled sources: look at qa/P02H2.jpg"
+     ]
+    },
+    {
+     "name": "LC_261216_VintageBag_Christmas_B077_P02_H3_cafeline",
+     "kind": "video",
+     "fp": "v|before you pick a small bag, look where the wallet goes.|",
+     "label": "Before you pick a small bag, look where the wallet goes.",
+     "flags": [
+      "scorecard: speech 80% (target >= 85%); pause 0.98s (target <= 0.8 s); 1 repeated shots (target <= 0)",
+      "footage unverified: 3 shot(s) under a feature line come from unlabelled sources: look at qa/P02H3.jpg"
+     ]
+    },
+    {
+     "name": "LC_261216_VintageBag_Christmas_B077_P02_H4_cafeline",
+     "kind": "video",
+     "fp": "v|most bags are one big pile inside. this one isn't.|",
+     "label": "Most bags are one big pile inside. This one isn't.",
+     "flags": [
+      "scorecard: speech 81% (target >= 85%); pause 0.98s (target <= 0.8 s); 1 repeated shots (target <= 0)",
+      "footage unverified: 3 shot(s) under a feature line come from unlabelled sources: look at qa/P02H4.jpg"
+     ]
+    },
+    {
+     "name": "LC_261216_VintageBag_Christmas_B077_P03_H1_wintercoat",
+     "kind": "video",
+     "fp": "v|how to wear a small handbag over a big winter coat.|",
+     "label": "How to wear a small handbag over a big winter coat.",
+     "flags": [
+      "scorecard: speech 79% (target >= 85%); pause 0.84s (target <= 0.8 s); 1 repeated shots (target <= 0)",
+      "footage unverified: 4 shot(s) under a feature line come from unlabelled sources: look at qa/P03H1.jpg"
+     ]
+    },
+    {
+     "name": "LC_261216_VintageBag_Christmas_B077_P03_H2_wintercoat",
+     "kind": "video",
+     "fp": "v|is your winter coat too bulky for a crossbody bag?|",
+     "label": "Is your winter coat too bulky for a crossbody bag?",
+     "flags": [
+      "scorecard: speech 78% (target >= 85%); pause 0.84s (target <= 0.8 s); 1 repeated shots (target <= 0)",
+      "footage unverified: 5 shot(s) under a feature line come from unlabelled sources: look at qa/P03H2.jpg"
+     ]
+    },
+    {
+     "name": "LC_261216_VintageBag_Christmas_B077_P03_H3_wintercoat",
+     "kind": "video",
+     "fp": "v|both hands full, and your bag still needs carrying?|",
+     "label": "Both hands full, and your bag still needs carrying?",
+     "flags": [
+      "scorecard: speech 78% (target >= 85%); pause 0.84s (target <= 0.8 s); 1 repeated shots (target <= 0)",
+      "footage unverified: 4 shot(s) under a feature line come from unlabelled sources: look at qa/P03H3.jpg"
+     ]
+    },
+    {
+     "name": "LC_261216_VintageBag_Christmas_B077_P03_H4_wintercoat",
+     "kind": "video",
+     "fp": "v|don't leave your handbag at home just because it's coat weather.|",
+     "label": "Don't leave your handbag at home just because it's coat weather.",
+     "flags": [
+      "scorecard: speech 78% (target >= 85%); pause 0.84s (target <= 0.8 s); 1 repeated shots (target <= 0)",
+      "footage unverified: 4 shot(s) under a feature line come from unlabelled sources: look at qa/P03H4.jpg"
+     ]
+    }
+   ]
   },
   {
    "id": "B078",

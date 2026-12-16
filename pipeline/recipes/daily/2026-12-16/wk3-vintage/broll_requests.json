@@ -1,0 +1,698 @@
+[
+ {
+  "id": "BR01",
+  "project": "P01 body c1",
+  "versions": [
+   "P01H1",
+   "P01H2",
+   "P01H3",
+   "P01H4"
+  ],
+  "line": "I'm Susan. I've made bags by hand for decades,",
+  "scene": "Susan's small leather workshop, warm window light: a worn wooden workbench with tan leather offcuts, an awl, a spool of waxed thread and a bone folder laid out; at the far end of the bench the finished chocolate Vintage Bag sits closed, whole in frame. Nobody in the picture.",
+  "pinterest_query": "leather craftsman workbench tools warm window light",
+  "pinterest_cmd": "python3 pipeline/pinterest_refs.py --out $OUT/refs/BR01 --q \"leather craftsman workbench tools warm window light\" --no-base --max 24",
+  "needs_bag": true,
+  "bag_colour": "chocolate",
+  "packshot": "/tmp/run/wk3-vintage/site/vintage_colour_chocolate.jpg",
+  "start_frame": "gpt_image_2_6, quality high, 2k, 9:16; references: the chosen Pinterest photo (scene, light, framing) + the packshot (the bag)",
+  "motion": "slow push-in along the bench, dust drifting in the light; the bag stays exactly the same. Image-to-video with the 2026-12-08 bake-off model (docs/research/2026-12-broll-bakeoff/README.md; Kling 4.0 1080p if the owner named none), 5 s, 1080p, sound off; the bag stays exactly the same, never opens",
+  "seconds": 5,
+  "file": "ai/clips/BR01.mp4",
+  "spec_src": "ai/clips/BR01.mp4",
+  "spec_start": 0.2,
+  "fallback": {
+   "src": "1Jub1xsMnp0KU2mn2DcXsjsWre74Xj2XN",
+   "start": 0.2,
+   "note": "the block's spare in the spec; use it only if this clip fails twice: put it in place of the AI pick (same 'at'), drop its 'shows_line', re-run expand / the hook edit; coverage drops by this phrase's seconds"
+  },
+  "rules": "people only from behind or far away, never a face; no close-up hands; one bag (ours) only; whole bag in frame, closed unless the line is about the inside; no text, logos or brand names; Christmas one touch at most; looks like a phone photo / clip, never glossy CGI"
+ },
+ {
+  "id": "BR02",
+  "project": "P01 body c1",
+  "versions": [
+   "P01H1",
+   "P01H2",
+   "P01H3",
+   "P01H4"
+  ],
+  "line": "and now I'm retiring. The workshop is nearly empty,",
+  "scene": "the same small workshop almost empty: the workbench cleared and wiped down, bare shelves, a leather apron hanging on a peg, one stool, late afternoon light through the window. No bag, nobody.",
+  "pinterest_query": "empty craft workshop bare shelves apron hanging window light",
+  "pinterest_cmd": "python3 pipeline/pinterest_refs.py --out $OUT/refs/BR02 --q \"empty craft workshop bare shelves apron hanging window light\" --no-base --max 24",
+  "needs_bag": false,
+  "bag_colour": null,
+  "packshot": null,
+  "start_frame": "gpt_image_2_6, quality high, 2k, 9:16; references: the chosen Pinterest photo (scene, light, framing)",
+  "motion": "very slow pan across the empty bench, light shifting a little. Image-to-video with the 2026-12-08 bake-off model (docs/research/2026-12-broll-bakeoff/README.md; Kling 4.0 1080p if the owner named none), 5 s, 1080p, sound off",
+  "seconds": 5,
+  "file": "ai/clips/BR02.mp4",
+  "spec_src": "ai/clips/BR02.mp4",
+  "spec_start": 0.2,
+  "fallback": {
+   "src": "1EGDTk6LDfsgKHiZX5syCSqw6WhmFL08Z",
+   "start": 0.3,
+   "note": "the block's spare in the spec; use it only if this clip fails twice: put it in place of the AI pick (same 'at'), drop its 'shows_line', re-run expand / the hook edit; coverage drops by this phrase's seconds"
+  },
+  "rules": "people only from behind or far away, never a face; no close-up hands; one bag (ours) only; whole bag in frame, closed unless the line is about the inside; no text, logos or brand names; Christmas one touch at most; looks like a phone photo / clip, never glossy CGI"
+ },
+ {
+  "id": "BR03",
+  "project": "P01 body c1",
+  "versions": [
+   "P01H1",
+   "P01H2",
+   "P01H3",
+   "P01H4"
+  ],
+  "line": "and the last ones are boxed up on a shelf.",
+  "scene": "a plain wooden shelf with four plain brown cardboard boxes (no print); the front box is open with tissue paper and the chocolate Vintage Bag sits inside it, closed, the whole bag visible above the box rim. Workshop wall behind. Nobody.",
+  "pinterest_query": "cardboard boxes on wooden shelf workshop storage tissue paper",
+  "pinterest_cmd": "python3 pipeline/pinterest_refs.py --out $OUT/refs/BR03 --q \"cardboard boxes on wooden shelf workshop storage tissue paper\" --no-base --max 24",
+  "needs_bag": true,
+  "bag_colour": "chocolate",
+  "packshot": "/tmp/run/wk3-vintage/site/vintage_colour_chocolate.jpg",
+  "start_frame": "gpt_image_2_6, quality high, 2k, 9:16; references: the chosen Pinterest photo (scene, light, framing) + the packshot (the bag)",
+  "motion": "slow push-in to the open box, nothing else moves. Image-to-video with the 2026-12-08 bake-off model (docs/research/2026-12-broll-bakeoff/README.md; Kling 4.0 1080p if the owner named none), 5 s, 1080p, sound off; the bag stays exactly the same, never opens",
+  "seconds": 5,
+  "file": "ai/clips/BR03.mp4",
+  "spec_src": "ai/clips/BR03.mp4",
+  "spec_start": 0.2,
+  "fallback": {
+   "src": "1RnPV6uP7TLH9N-_A9Q15XeJLpOaeCUU4",
+   "start": 1.5,
+   "note": "the block's spare in the spec; use it only if this clip fails twice: put it in place of the AI pick (same 'at'), drop its 'shows_line', re-run expand / the hook edit; coverage drops by this phrase's seconds"
+  },
+  "rules": "people only from behind or far away, never a face; no close-up hands; one bag (ours) only; whole bag in frame, closed unless the line is about the inside; no text, logos or brand names; Christmas one touch at most; looks like a phone photo / clip, never glossy CGI"
+ },
+ {
+  "id": "BR04",
+  "project": "P01 body c2",
+  "versions": [
+   "P01H1",
+   "P01H2",
+   "P01H3",
+   "P01H4"
+  ],
+  "line": "not kept in a box.",
+  "scene": "an empty open cardboard box with crumpled white tissue paper on the wooden workbench, the bag already gone. No bag, nobody.",
+  "pinterest_query": "empty open cardboard box tissue paper wooden table",
+  "pinterest_cmd": "python3 pipeline/pinterest_refs.py --out $OUT/refs/BR04 --q \"empty open cardboard box tissue paper wooden table\" --no-base --max 24",
+  "needs_bag": false,
+  "bag_colour": null,
+  "packshot": null,
+  "start_frame": "gpt_image_2_6, quality high, 2k, 9:16; references: the chosen Pinterest photo (scene, light, framing)",
+  "motion": "the tissue settles a little, soft light; slow push-in. Image-to-video with the 2026-12-08 bake-off model (docs/research/2026-12-broll-bakeoff/README.md; Kling 4.0 1080p if the owner named none), 5 s, 1080p, sound off",
+  "seconds": 5,
+  "file": "ai/clips/BR04.mp4",
+  "spec_src": "ai/clips/BR04.mp4",
+  "spec_start": 0.2,
+  "fallback": {
+   "src": "16tPrjwInS7Kzcvs17bMHBP4OwEjFc_Yn",
+   "start": 3.0,
+   "note": "the block's spare in the spec; use it only if this clip fails twice: put it in place of the AI pick (same 'at'), drop its 'shows_line', re-run expand / the hook edit; coverage drops by this phrase's seconds"
+  },
+  "rules": "people only from behind or far away, never a face; no close-up hands; one bag (ours) only; whole bag in frame, closed unless the line is about the inside; no text, logos or brand names; Christmas one touch at most; looks like a phone photo / clip, never glossy CGI"
+ },
+ {
+  "id": "BR05",
+  "project": "P01 body c5",
+  "versions": [
+   "P01H1",
+   "P01H2",
+   "P01H3",
+   "P01H4"
+  ],
+  "line": "wrap it up and put it under the tree for someone you love.",
+  "scene": "the closed chocolate Vintage Bag tied with one thin red ribbon, sitting on a wooden floor under a lit Christmas tree, warm fairy lights out of focus behind. Nobody.",
+  "pinterest_query": "gift under christmas tree wooden floor warm lights",
+  "pinterest_cmd": "python3 pipeline/pinterest_refs.py --out $OUT/refs/BR05 --q \"gift under christmas tree wooden floor warm lights\" --no-base --max 24",
+  "needs_bag": true,
+  "bag_colour": "chocolate",
+  "packshot": "/tmp/run/wk3-vintage/site/vintage_colour_chocolate.jpg",
+  "start_frame": "gpt_image_2_6, quality high, 2k, 9:16; references: the chosen Pinterest photo (scene, light, framing) + the packshot (the bag)",
+  "motion": "the tree lights twinkle softly, gentle push-in; the bag and ribbon stay exactly the same. Image-to-video with the 2026-12-08 bake-off model (docs/research/2026-12-broll-bakeoff/README.md; Kling 4.0 1080p if the owner named none), 5 s, 1080p, sound off; the bag stays exactly the same, never opens",
+  "seconds": 5,
+  "file": "ai/clips/BR05.mp4",
+  "spec_src": "ai/clips/BR05.mp4",
+  "spec_start": 0.2,
+  "fallback": {
+   "src": "1hCWf3bEdaFfFGtnfd26IBmq2Er2ezYKx",
+   "start": 0.3,
+   "note": "the block's spare in the spec; use it only if this clip fails twice: put it in place of the AI pick (same 'at'), drop its 'shows_line', re-run expand / the hook edit; coverage drops by this phrase's seconds"
+  },
+  "rules": "people only from behind or far away, never a face; no close-up hands; one bag (ours) only; whole bag in frame, closed unless the line is about the inside; no text, logos or brand names; Christmas one touch at most; looks like a phone photo / clip, never glossy CGI"
+ },
+ {
+  "id": "BR06",
+  "project": "P01 hook H1",
+  "versions": [
+   "P01H1"
+  ],
+  "line": "My last bags are sitting in boxes",
+  "scene": "a stack of plain cardboard boxes on a workshop shelf in low warm light, one lid lifted showing the black Vintage Bag inside, closed and whole. Different from BR03: wider, darker, a stack not a row. Nobody.",
+  "pinterest_query": "stacked cardboard boxes shelf storage room warm light",
+  "pinterest_cmd": "python3 pipeline/pinterest_refs.py --out $OUT/refs/BR06 --q \"stacked cardboard boxes shelf storage room warm light\" --no-base --max 24",
+  "needs_bag": true,
+  "bag_colour": "black",
+  "packshot": "/tmp/run/wk3-vintage/site/vintage_colour_black.jpg",
+  "start_frame": "gpt_image_2_6, quality high, 2k, 9:16; references: the chosen Pinterest photo (scene, light, framing) + the packshot (the bag)",
+  "motion": "slow push-in toward the open lid, dust in the light. Image-to-video with the 2026-12-08 bake-off model (docs/research/2026-12-broll-bakeoff/README.md; Kling 4.0 1080p if the owner named none), 5 s, 1080p, sound off; the bag stays exactly the same, never opens",
+  "seconds": 5,
+  "file": "ai/clips/BR06.mp4",
+  "spec_src": "ai/clips/BR06.mp4",
+  "spec_start": 0.2,
+  "fallback": {
+   "src": "1HVsV_GJ9Mm-k2AhLLn4AGW-mzNlzd6AJ",
+   "start": 0.3,
+   "note": "the block's spare in the spec; use it only if this clip fails twice: put it in place of the AI pick (same 'at'), drop its 'shows_line', re-run expand / the hook edit; coverage drops by this phrase's seconds"
+  },
+  "rules": "people only from behind or far away, never a face; no close-up hands; one bag (ours) only; whole bag in frame, closed unless the line is about the inside; no text, logos or brand names; Christmas one touch at most; looks like a phone photo / clip, never glossy CGI",
+  "note": "the hook's 2nd shot (1.3-3.7 s); the 1st shot is the real bag swinging on its strap"
+ },
+ {
+  "id": "BR07",
+  "project": "P01 hook H2",
+  "versions": [
+   "P01H2"
+  ],
+  "line": "when I stop making them?",
+  "scene": "the maker's workbench at dusk: an awl, a needle with waxed thread and leather pieces laid down in a neat row, a small desk lamp over them switches off. No bag, nobody.",
+  "pinterest_query": "leather tools laid on workbench desk lamp evening",
+  "pinterest_cmd": "python3 pipeline/pinterest_refs.py --out $OUT/refs/BR07 --q \"leather tools laid on workbench desk lamp evening\" --no-base --max 24",
+  "needs_bag": false,
+  "bag_colour": null,
+  "packshot": null,
+  "start_frame": "gpt_image_2_6, quality high, 2k, 9:16; references: the chosen Pinterest photo (scene, light, framing)",
+  "motion": "the lamp goes off halfway, the room dims; camera still. Image-to-video with the 2026-12-08 bake-off model (docs/research/2026-12-broll-bakeoff/README.md; Kling 4.0 1080p if the owner named none), 5 s, 1080p, sound off",
+  "seconds": 5,
+  "file": "ai/clips/BR07.mp4",
+  "spec_src": "ai/clips/BR07.mp4",
+  "spec_start": 0.2,
+  "fallback": {
+   "src": "1IzBZcPzXuJPCUrAv_rq3QVtbVnQIIBK-",
+   "start": 0.3,
+   "note": "the block's spare in the spec; use it only if this clip fails twice: put it in place of the AI pick (same 'at'), drop its 'shows_line', re-run expand / the hook edit; coverage drops by this phrase's seconds"
+  },
+  "rules": "people only from behind or far away, never a face; no close-up hands; one bag (ours) only; whole bag in frame, closed unless the line is about the inside; no text, logos or brand names; Christmas one touch at most; looks like a phone photo / clip, never glossy CGI"
+ },
+ {
+  "id": "BR08",
+  "project": "P02 body c1",
+  "versions": [
+   "P02H1",
+   "P02H2",
+   "P02H3",
+   "P02H4"
+  ],
+  "line": "You're next in line at the cafe.",
+  "scene": "a cozy cafe counter seen from behind a woman standing next in line: dark wool coat, the black Vintage Bag worn crossbody at her hip (clearly visible, whole), the barista area and menu board soft in the background. Back of her head only, no face.",
+  "pinterest_query": "woman from behind at cafe counter ordering coffee crossbody bag",
+  "pinterest_cmd": "python3 pipeline/pinterest_refs.py --out $OUT/refs/BR08 --q \"woman from behind at cafe counter ordering coffee crossbody bag\" --no-base --max 24",
+  "needs_bag": true,
+  "bag_colour": "black",
+  "packshot": "/tmp/run/wk3-vintage/site/vintage_colour_black.jpg",
+  "bag_reference_frame": "/tmp/run/wk3-vintage/broll_refs/crossbody_over_coat_black_17pDJceU_1.5.jpg",
+  "start_frame": "gpt_image_2_6, quality high, 2k, 9:16; references: the chosen Pinterest photo (scene, light, framing) + the packshot (the bag) + the reference frame",
+  "motion": "she shifts her weight, steam from the espresso machine, a little handheld camera sway. Image-to-video with the 2026-12-08 bake-off model (docs/research/2026-12-broll-bakeoff/README.md; Kling 4.0 1080p if the owner named none), 5 s, 1080p, sound off; the bag stays exactly the same, never opens",
+  "seconds": 5,
+  "file": "ai/clips/BR08.mp4",
+  "spec_src": "ai/clips/BR08.mp4",
+  "spec_start": 0.2,
+  "fallback": {
+   "src": "1R252UTrxdvK5bBTBSgBNWv04zCDUs5KK",
+   "start": 0.5,
+   "note": "the block's spare in the spec; use it only if this clip fails twice: put it in place of the AI pick (same 'at'), drop its 'shows_line', re-run expand / the hook edit; coverage drops by this phrase's seconds"
+  },
+  "rules": "people only from behind or far away, never a face; no close-up hands; one bag (ours) only; whole bag in frame, closed unless the line is about the inside; no text, logos or brand names; Christmas one touch at most; looks like a phone photo / clip, never glossy CGI"
+ },
+ {
+  "id": "BR09",
+  "project": "P02 body c1",
+  "versions": [
+   "P02H1",
+   "P02H2",
+   "P02H3",
+   "P02H4"
+  ],
+  "line": "There's someone right behind you, your coffee's nearly ready,",
+  "scene": "a lidded paper takeaway coffee cup set down on a cafe counter, steam rising; behind it, out of focus, a customer waiting in line (blurred figure, face not readable). No bag needed.",
+  "pinterest_query": "takeaway coffee cup on cafe counter blurred people waiting",
+  "pinterest_cmd": "python3 pipeline/pinterest_refs.py --out $OUT/refs/BR09 --q \"takeaway coffee cup on cafe counter blurred people waiting\" --no-base --max 24",
+  "needs_bag": false,
+  "bag_colour": null,
+  "packshot": null,
+  "start_frame": "gpt_image_2_6, quality high, 2k, 9:16; references: the chosen Pinterest photo (scene, light, framing)",
+  "motion": "steam rises, the blurred figure behind moves slightly. Image-to-video with the 2026-12-08 bake-off model (docs/research/2026-12-broll-bakeoff/README.md; Kling 4.0 1080p if the owner named none), 5 s, 1080p, sound off",
+  "seconds": 5,
+  "file": "ai/clips/BR09.mp4",
+  "spec_src": "ai/clips/BR09.mp4",
+  "spec_start": 0.2,
+  "fallback": {
+   "src": "1IK-BMAv3pIGvwccmmPtRGxuAvTltpiwx",
+   "start": 0.3,
+   "note": "the block's spare in the spec; use it only if this clip fails twice: put it in place of the AI pick (same 'at'), drop its 'shows_line', re-run expand / the hook edit; coverage drops by this phrase's seconds"
+  },
+  "rules": "people only from behind or far away, never a face; no close-up hands; one bag (ours) only; whole bag in frame, closed unless the line is about the inside; no text, logos or brand names; Christmas one touch at most; looks like a phone photo / clip, never glossy CGI"
+ },
+ {
+  "id": "BR10",
+  "project": "P02 body c2",
+  "versions": [
+   "P02H1",
+   "P02H2",
+   "P02H3",
+   "P02H4"
+  ],
+  "line": "and so do your keys.",
+  "scene": "top view straight into the open black Vintage Bag (flap lifted, brass snap tab up): grey satin lining with its zip pocket and slip pocket, a small key ring with two keys sitting in the slip pocket, a phone in the main section. No hands.",
+  "pinterest_query": "top view inside open handbag organized keys phone",
+  "pinterest_cmd": "python3 pipeline/pinterest_refs.py --out $OUT/refs/BR10 --q \"top view inside open handbag organized keys phone\" --no-base --max 24",
+  "needs_bag": true,
+  "bag_colour": "black",
+  "packshot": "/tmp/run/wk3-vintage/site/vintage_colour_black.jpg",
+  "bag_reference_frame": "/tmp/run/wk3-vintage/broll_refs/interior_black_1HNUEQK0_9.5.jpg",
+  "start_frame": "gpt_image_2_6, quality high, 2k, 9:16; references: the chosen Pinterest photo (scene, light, framing) + the packshot (the bag) + the reference frame",
+  "motion": "almost still: a slow push-in, the keys settle. Image-to-video with the 2026-12-08 bake-off model (docs/research/2026-12-broll-bakeoff/README.md; Kling 4.0 1080p if the owner named none), 5 s, 1080p, sound off",
+  "seconds": 5,
+  "file": "ai/clips/BR10.mp4",
+  "spec_src": "ai/clips/BR10.mp4",
+  "spec_start": 0.2,
+  "fallback": {
+   "src": "1nCg9ulE1ZcwawGVIaGZvkMOcrZi_CrAG",
+   "start": 11.0,
+   "note": "the block's spare in the spec; use it only if this clip fails twice: put it in place of the AI pick (same 'at'), drop its 'shows_line', re-run expand / the hook edit; coverage drops by this phrase's seconds"
+  },
+  "rules": "people only from behind or far away, never a face; no close-up hands; one bag (ours) only; whole bag in frame, closed unless the line is about the inside; no text, logos or brand names; Christmas one touch at most; looks like a phone photo / clip, never glossy CGI",
+  "note": "the interior must match the real lining (reference frame); if it comes out wrong, reject: the fallback shows the open bag"
+ },
+ {
+  "id": "BR11",
+  "project": "P02 body c3",
+  "versions": [
+   "P02H1",
+   "P02H2",
+   "P02H3",
+   "P02H4"
+  ],
+  "line": "and you're not holding up the line. You pay,",
+  "scene": "from behind at a little distance: the woman at the cafe counter taps her card on the reader, takes her coffee and steps aside; the next customer steps up and the line moves forward. The black bag crossbody at her hip. No faces.",
+  "pinterest_query": "cafe queue from behind people waiting line coffee shop",
+  "pinterest_cmd": "python3 pipeline/pinterest_refs.py --out $OUT/refs/BR11 --q \"cafe queue from behind people waiting line coffee shop\" --no-base --max 24",
+  "needs_bag": true,
+  "bag_colour": "black",
+  "packshot": "/tmp/run/wk3-vintage/site/vintage_colour_black.jpg",
+  "start_frame": "gpt_image_2_6, quality high, 2k, 9:16; references: the chosen Pinterest photo (scene, light, framing) + the packshot (the bag)",
+  "motion": "she pays and steps aside, the line moves up one place. Image-to-video with the 2026-12-08 bake-off model (docs/research/2026-12-broll-bakeoff/README.md; Kling 4.0 1080p if the owner named none), 5 s, 1080p, sound off; the bag stays exactly the same, never opens",
+  "seconds": 5,
+  "file": "ai/clips/BR11.mp4",
+  "spec_src": "ai/clips/BR11.mp4",
+  "spec_start": 1.8,
+  "fallback": {
+   "src": "1Vmnc83ejq0iUAhhxmKpOq0gn8OnvM0W6",
+   "start": 1.0,
+   "note": "the block's spare in the spec; use it only if this clip fails twice: put it in place of the AI pick (same 'at'), drop its 'shows_line', re-run expand / the hook edit; coverage drops by this phrase's seconds"
+  },
+  "rules": "people only from behind or far away, never a face; no close-up hands; one bag (ours) only; whole bag in frame, closed unless the line is about the inside; no text, logos or brand names; Christmas one touch at most; looks like a phone photo / clip, never glossy CGI",
+  "note": "QA: her profile shows at clip 1.2-1.6 s and a POS screen morphs in at 1.0-1.8 s: the spec plays only clip 1.8-4.2 s (she pays and steps aside, from behind) for 'and you're not holding up the line. You pay,'; 'and the line keeps moving.' is library 1ViQ_U6A. Used for 2.4 s from 1.8."
+ },
+ {
+  "id": "BR12",
+  "project": "P02 body c4",
+  "versions": [
+   "P02H1",
+   "P02H2",
+   "P02H3",
+   "P02H4"
+  ],
+  "line": "and you're out the door before the next name is called.",
+  "scene": "from behind: the woman pushes the cafe's glass door open and walks out onto a winter street, a takeaway coffee in one hand, the black Vintage Bag crossbody at her hip.",
+  "pinterest_query": "woman walking out of cafe door from behind coffee winter street",
+  "pinterest_cmd": "python3 pipeline/pinterest_refs.py --out $OUT/refs/BR12 --q \"woman walking out of cafe door from behind coffee winter street\" --no-base --max 24",
+  "needs_bag": true,
+  "bag_colour": "black",
+  "packshot": "/tmp/run/wk3-vintage/site/vintage_colour_black.jpg",
+  "start_frame": "gpt_image_2_6, quality high, 2k, 9:16; references: the chosen Pinterest photo (scene, light, framing) + the packshot (the bag)",
+  "motion": "she walks out through the door and away. Image-to-video with the 2026-12-08 bake-off model (docs/research/2026-12-broll-bakeoff/README.md; Kling 4.0 1080p if the owner named none), 5 s, 1080p, sound off; the bag stays exactly the same, never opens",
+  "seconds": 5,
+  "file": "ai/clips/BR12.mp4",
+  "spec_src": "ai/clips/BR12.mp4",
+  "spec_start": 0.2,
+  "fallback": {
+   "src": "1ni45Zrqs01boihMG9jmX7TP95mIh9WvJ",
+   "start": 5.0,
+   "note": "the block's spare in the spec; use it only if this clip fails twice: put it in place of the AI pick (same 'at'), drop its 'shows_line', re-run expand / the hook edit; coverage drops by this phrase's seconds"
+  },
+  "rules": "people only from behind or far away, never a face; no close-up hands; one bag (ours) only; whole bag in frame, closed unless the line is about the inside; no text, logos or brand names; Christmas one touch at most; looks like a phone photo / clip, never glossy CGI"
+ },
+ {
+  "id": "BR13",
+  "project": "P02 body c5",
+  "versions": [
+   "P02H1",
+   "P02H2",
+   "P02H3",
+   "P02H4"
+  ],
+  "line": "and with a dress at a Christmas party,",
+  "scene": "from behind: a woman in a simple dark dress walks into a warm living room lit with string lights (the one Christmas touch), the black Vintage Bag crossbody at her hip. No faces in the room.",
+  "pinterest_query": "woman from behind in dress entering room string lights party",
+  "pinterest_cmd": "python3 pipeline/pinterest_refs.py --out $OUT/refs/BR13 --q \"woman from behind in dress entering room string lights party\" --no-base --max 24",
+  "needs_bag": true,
+  "bag_colour": "black",
+  "packshot": "/tmp/run/wk3-vintage/site/vintage_colour_black.jpg",
+  "start_frame": "gpt_image_2_6, quality high, 2k, 9:16; references: the chosen Pinterest photo (scene, light, framing) + the packshot (the bag)",
+  "motion": "she walks into the room, the string lights glow. Image-to-video with the 2026-12-08 bake-off model (docs/research/2026-12-broll-bakeoff/README.md; Kling 4.0 1080p if the owner named none), 5 s, 1080p, sound off; the bag stays exactly the same, never opens",
+  "seconds": 5,
+  "file": "ai/clips/BR13.mp4",
+  "spec_src": "ai/clips/BR13.mp4",
+  "spec_start": 0.2,
+  "fallback": {
+   "src": "1aJoixN_KNw1NiTQ8YYlPlWFzVv5aKnVn",
+   "start": 11.8,
+   "note": "the block's spare in the spec; use it only if this clip fails twice: put it in place of the AI pick (same 'at'), drop its 'shows_line', re-run expand / the hook edit; coverage drops by this phrase's seconds"
+  },
+  "rules": "people only from behind or far away, never a face; no close-up hands; one bag (ours) only; whole bag in frame, closed unless the line is about the inside; no text, logos or brand names; Christmas one touch at most; looks like a phone photo / clip, never glossy CGI"
+ },
+ {
+  "id": "BR14",
+  "project": "P03 body c1",
+  "versions": [
+   "P03H1",
+   "P03H2",
+   "P03H3",
+   "P03H4"
+  ],
+  "line": "It's one of those really cold mornings.",
+  "scene": "a frosty morning driveway: frost crystals on a car windshield, low cold sun, breath-cold air. No bag, nobody.",
+  "pinterest_query": "frost on car windshield cold winter morning driveway",
+  "pinterest_cmd": "python3 pipeline/pinterest_refs.py --out $OUT/refs/BR14 --q \"frost on car windshield cold winter morning driveway\" --no-base --max 24",
+  "needs_bag": false,
+  "bag_colour": null,
+  "packshot": null,
+  "start_frame": "gpt_image_2_6, quality high, 2k, 9:16; references: the chosen Pinterest photo (scene, light, framing)",
+  "motion": "the low sun glints, a little mist drifts; slow push-in. Image-to-video with the 2026-12-08 bake-off model (docs/research/2026-12-broll-bakeoff/README.md; Kling 4.0 1080p if the owner named none), 5 s, 1080p, sound off",
+  "seconds": 5,
+  "file": "ai/clips/BR14.mp4",
+  "spec_src": "ai/clips/BR14.mp4",
+  "spec_start": 0.2,
+  "fallback": {
+   "src": "1o0-jgBxYaVJ_m91gUA9pJPEw1bEHnxkp",
+   "start": 0.3,
+   "note": "the block's spare in the spec; use it only if this clip fails twice: put it in place of the AI pick (same 'at'), drop its 'shows_line', re-run expand / the hook edit; coverage drops by this phrase's seconds"
+  },
+  "rules": "people only from behind or far away, never a face; no close-up hands; one bag (ours) only; whole bag in frame, closed unless the line is about the inside; no text, logos or brand names; Christmas one touch at most; looks like a phone photo / clip, never glossy CGI"
+ },
+ {
+  "id": "BR15",
+  "project": "P03 body c1",
+  "versions": [
+   "P03H1",
+   "P03H2",
+   "P03H3",
+   "P03H4"
+  ],
+  "line": "Big coat on, coffee in one hand, car keys in the other,",
+  "scene": "from behind on a frosty driveway: a woman in a long camel winter coat, a takeaway coffee in one hand and car keys in the other, walking toward her car. No bag in this shot (she has not picked it up yet). No face.",
+  "pinterest_query": "woman from behind long winter coat coffee cup frosty morning",
+  "pinterest_cmd": "python3 pipeline/pinterest_refs.py --out $OUT/refs/BR15 --q \"woman from behind long winter coat coffee cup frosty morning\" --no-base --max 24",
+  "needs_bag": false,
+  "bag_colour": null,
+  "packshot": null,
+  "start_frame": "gpt_image_2_6, quality high, 2k, 9:16; references: the chosen Pinterest photo (scene, light, framing)",
+  "motion": "she walks toward the car, breath in the cold air. Image-to-video with the 2026-12-08 bake-off model (docs/research/2026-12-broll-bakeoff/README.md; Kling 4.0 1080p if the owner named none), 5 s, 1080p, sound off",
+  "seconds": 5,
+  "file": "ai/clips/BR15.mp4",
+  "spec_src": "ai/clips/BR15.mp4",
+  "spec_start": 0.2,
+  "fallback": {
+   "src": "1KL2XpFLndRZFlMMrJMywKqdnOFohUYGI",
+   "start": 0.3,
+   "note": "the block's spare in the spec; use it only if this clip fails twice: put it in place of the AI pick (same 'at'), drop its 'shows_line', re-run expand / the hook edit; coverage drops by this phrase's seconds"
+  },
+  "rules": "people only from behind or far away, never a face; no close-up hands; one bag (ours) only; whole bag in frame, closed unless the line is about the inside; no text, logos or brand names; Christmas one touch at most; looks like a phone photo / clip, never glossy CGI"
+ },
+ {
+  "id": "BR16",
+  "project": "P03 body c2",
+  "versions": [
+   "P03H1",
+   "P03H2",
+   "P03H3",
+   "P03H4"
+  ],
+  "line": "out of hands.",
+  "scene": "from behind at her car on a frosty morning: the woman in the camel coat juggles a coffee, car keys and the ginger brown Vintage Bag held by its short strap in one hand, arms full. No face.",
+  "pinterest_query": "woman from behind hands full coffee keys bag car winter",
+  "pinterest_cmd": "python3 pipeline/pinterest_refs.py --out $OUT/refs/BR16 --q \"woman from behind hands full coffee keys bag car winter\" --no-base --max 24",
+  "needs_bag": true,
+  "bag_colour": "ginger brown",
+  "packshot": "/tmp/run/wk3-vintage/site/vintage_colour_ginger_brown.jpg",
+  "bag_reference_frame": "/tmp/run/wk3-vintage/broll_refs/carried_by_hand_ginger_1VTuBxxe_2.0.jpg",
+  "start_frame": "gpt_image_2_6, quality high, 2k, 9:16; references: the chosen Pinterest photo (scene, light, framing) + the packshot (the bag) + the reference frame",
+  "motion": "she shifts everything between her hands, a little fumble. Image-to-video with the 2026-12-08 bake-off model (docs/research/2026-12-broll-bakeoff/README.md; Kling 4.0 1080p if the owner named none), 5 s, 1080p, sound off; the bag stays exactly the same, never opens",
+  "seconds": 5,
+  "file": "ai/clips/BR16.mp4",
+  "spec_src": "ai/clips/BR16.mp4",
+  "spec_start": 0.2,
+  "spec_speed": 0.7,
+  "remake": "optional: back to the camera the whole 5 s",
+  "fallback": {
+   "src": "1aJoixN_KNw1NiTQ8YYlPlWFzVv5aKnVn",
+   "start": 2.0,
+   "note": "the block's spare in the spec; use it only if this clip fails twice: put it in place of the AI pick (same 'at'), drop its 'shows_line', re-run expand / the hook edit; coverage drops by this phrase's seconds"
+  },
+  "rules": "people only from behind or far away, never a face; no close-up hands; one bag (ours) only; whole bag in frame, closed unless the line is about the inside; no text, logos or brand names; Christmas one touch at most; looks like a phone photo / clip, never glossy CGI",
+  "note": "QA: her face shows in profile at clip 1.4-2.4 s: the spec plays only clip 0.2-1.2 s, slowed to 0.7x, for 'out of hands.' (1.43 s). Optional remake: the same scene with her back to the camera all the way (no head turn); then set speed 1.0."
+ },
+ {
+  "id": "BR17",
+  "project": "P03 body c2",
+  "versions": [
+   "P03H1",
+   "P03H2",
+   "P03H3",
+   "P03H4"
+  ],
+  "line": "The coffee ends up on the car roof while you open the door.",
+  "scene": "a takeaway coffee cup standing on the frosty roof of a car; below it the driver's door swings open (the person out of frame or only a coat shoulder). No bag.",
+  "pinterest_query": "coffee cup on car roof winter morning frost",
+  "pinterest_cmd": "python3 pipeline/pinterest_refs.py --out $OUT/refs/BR17 --q \"coffee cup on car roof winter morning frost\" --no-base --max 24",
+  "needs_bag": false,
+  "bag_colour": null,
+  "packshot": null,
+  "start_frame": "gpt_image_2_6, quality high, 2k, 9:16; references: the chosen Pinterest photo (scene, light, framing)",
+  "motion": "the car door swings open under the cup; the cup stays. Image-to-video with the 2026-12-08 bake-off model (docs/research/2026-12-broll-bakeoff/README.md; Kling 4.0 1080p if the owner named none), 5 s, 1080p, sound off",
+  "seconds": 5,
+  "file": "ai/clips/BR17.mp4",
+  "spec_src": "ai/clips/BR17.mp4",
+  "spec_start": 0.2,
+  "fallback": {
+   "src": "1Im3c7RctJNdALDL9vXI8Vzqwiy_BHXh_",
+   "start": 0.2,
+   "note": "the block's spare in the spec; use it only if this clip fails twice: put it in place of the AI pick (same 'at'), drop its 'shows_line', re-run expand / the hook edit; coverage drops by this phrase's seconds"
+  },
+  "rules": "people only from behind or far away, never a face; no close-up hands; one bag (ours) only; whole bag in frame, closed unless the line is about the inside; no text, logos or brand names; Christmas one touch at most; looks like a phone photo / clip, never glossy CGI",
+  "note": "covers 'The coffee ends up on the car roof while you open the door.' (2.7 s)"
+ },
+ {
+  "id": "BR18",
+  "project": "P03 body c4",
+  "versions": [
+   "P03H1",
+   "P03H2",
+   "P03H3",
+   "P03H4"
+  ],
+  "line": "Coffee in one, keys in the other,",
+  "scene": "from behind: the woman in the camel coat walks to her car, a coffee in one hand and keys in the other, the ginger brown Vintage Bag now crossbody over the coat at her hip. No face.",
+  "pinterest_query": "woman from behind walking to car winter coat crossbody bag coffee",
+  "pinterest_cmd": "python3 pipeline/pinterest_refs.py --out $OUT/refs/BR18 --q \"woman from behind walking to car winter coat crossbody bag coffee\" --no-base --max 24",
+  "needs_bag": true,
+  "bag_colour": "ginger brown",
+  "packshot": "/tmp/run/wk3-vintage/site/vintage_colour_ginger_brown.jpg",
+  "bag_reference_frame": "/tmp/run/wk3-vintage/broll_refs/crossbody_from_behind_ginger_1ADfvEWA_1.0.jpg",
+  "start_frame": "gpt_image_2_6, quality high, 2k, 9:16; references: the chosen Pinterest photo (scene, light, framing) + the packshot (the bag) + the reference frame",
+  "motion": "she walks to the car, the bag moves at her hip. Image-to-video with the 2026-12-08 bake-off model (docs/research/2026-12-broll-bakeoff/README.md; Kling 4.0 1080p if the owner named none), 5 s, 1080p, sound off; the bag stays exactly the same, never opens",
+  "seconds": 5,
+  "file": "ai/clips/BR18.mp4",
+  "spec_src": "ai/clips/BR18.mp4",
+  "spec_start": 0.2,
+  "fallback": {
+   "src": "1qNOv5frbrbN4JAtBuqHDqxjXb15gEeuc",
+   "start": 11.4,
+   "note": "the block's spare in the spec; use it only if this clip fails twice: put it in place of the AI pick (same 'at'), drop its 'shows_line', re-run expand / the hook edit; coverage drops by this phrase's seconds"
+  },
+  "rules": "people only from behind or far away, never a face; no close-up hands; one bag (ours) only; whole bag in frame, closed unless the line is about the inside; no text, logos or brand names; Christmas one touch at most; looks like a phone photo / clip, never glossy CGI"
+ },
+ {
+  "id": "BR19",
+  "project": "P03 body c6",
+  "versions": [
+   "P03H1",
+   "P03H2",
+   "P03H3",
+   "P03H4"
+  ],
+  "line": "It's dressed up enough for Christmas,",
+  "scene": "the closed ginger brown Vintage Bag on a dinner table set for Christmas: two lit candles, a small green wreath, wine glasses, warm light. Nobody.",
+  "pinterest_query": "christmas dinner table candles small wreath warm",
+  "pinterest_cmd": "python3 pipeline/pinterest_refs.py --out $OUT/refs/BR19 --q \"christmas dinner table candles small wreath warm\" --no-base --max 24",
+  "needs_bag": true,
+  "bag_colour": "ginger brown",
+  "packshot": "/tmp/run/wk3-vintage/site/vintage_colour_ginger_brown.jpg",
+  "start_frame": "gpt_image_2_6, quality high, 2k, 9:16; references: the chosen Pinterest photo (scene, light, framing) + the packshot (the bag)",
+  "motion": "the candle flames flicker; slow push-in; the bag stays exactly the same. Image-to-video with the 2026-12-08 bake-off model (docs/research/2026-12-broll-bakeoff/README.md; Kling 4.0 1080p if the owner named none), 5 s, 1080p, sound off; the bag stays exactly the same, never opens",
+  "seconds": 5,
+  "file": "ai/clips/BR19.mp4",
+  "spec_src": "ai/clips/BR19.mp4",
+  "spec_start": 0.2,
+  "fallback": {
+   "src": "1fPb5ajd6-lUfgCOV9MLJ4k94fFq1yjde",
+   "start": 0.3,
+   "note": "the block's spare in the spec; use it only if this clip fails twice: put it in place of the AI pick (same 'at'), drop its 'shows_line', re-run expand / the hook edit; coverage drops by this phrase's seconds"
+  },
+  "rules": "people only from behind or far away, never a face; no close-up hands; one bag (ours) only; whole bag in frame, closed unless the line is about the inside; no text, logos or brand names; Christmas one touch at most; looks like a phone photo / clip, never glossy CGI"
+ },
+ {
+  "id": "BR20",
+  "project": "P03 body c3",
+  "versions": [
+   "P03H1",
+   "P03H2",
+   "P03H3",
+   "P03H4"
+  ],
+  "line": "right over the coat.",
+  "scene": "from behind on a cold city street: a woman in a thick charcoal wool winter coat, the ginger brown Vintage Bag crossbody over the coat at her hip, walking away. No face.",
+  "pinterest_query": "woman from behind wool winter coat crossbody bag cold street",
+  "pinterest_cmd": "python3 pipeline/pinterest_refs.py --out $OUT/refs/BR20 --q \"woman from behind wool winter coat crossbody bag cold street\" --no-base --max 24",
+  "needs_bag": true,
+  "bag_colour": "ginger brown",
+  "packshot": "/tmp/run/wk3-vintage/site/vintage_colour_ginger_brown.jpg",
+  "bag_reference_frame": "/tmp/run/wk3-vintage/broll_refs/crossbody_over_coat_black_17pDJceU_1.5.jpg",
+  "start_frame": "gpt_image_2_6, quality high, 2k, 9:16; references: the chosen Pinterest photo (scene, light, framing) + the packshot (the bag) + the reference frame",
+  "motion": "she walks away down the street. Image-to-video with the 2026-12-08 bake-off model (docs/research/2026-12-broll-bakeoff/README.md; Kling 4.0 1080p if the owner named none), 5 s, 1080p, sound off; the bag stays exactly the same, never opens",
+  "seconds": 5,
+  "file": "ai/clips/BR20.mp4",
+  "spec_src": "ai/clips/BR20.mp4",
+  "spec_start": 0.2,
+  "fallback": {
+   "src": "1Vmnc83ejq0iUAhhxmKpOq0gn8OnvM0W6",
+   "start": 1.0,
+   "note": "the block's spare in the spec; use it only if this clip fails twice: put it in place of the AI pick (same 'at'), drop its 'shows_line', re-run expand / the hook edit; coverage drops by this phrase's seconds"
+  },
+  "rules": "people only from behind or far away, never a face; no close-up hands; one bag (ours) only; whole bag in frame, closed unless the line is about the inside; no text, logos or brand names; Christmas one touch at most; looks like a phone photo / clip, never glossy CGI"
+ },
+ {
+  "id": "BR21",
+  "project": "P03 hooks H1 + H2",
+  "versions": [
+   "P03H1",
+   "P03H2"
+  ],
+  "line": "over a big winter coat.",
+  "scene": "from behind on a cold street: a woman in a bulky puffer coat walking, the ginger brown Vintage Bag crossbody over the puffer, the strap let out long enough. No face.",
+  "pinterest_query": "woman from behind puffer coat crossbody bag street winter",
+  "pinterest_cmd": "python3 pipeline/pinterest_refs.py --out $OUT/refs/BR21 --q \"woman from behind puffer coat crossbody bag street winter\" --no-base --max 24",
+  "needs_bag": true,
+  "bag_colour": "ginger brown",
+  "packshot": "/tmp/run/wk3-vintage/site/vintage_colour_ginger_brown.jpg",
+  "start_frame": "gpt_image_2_6, quality high, 2k, 9:16; references: the chosen Pinterest photo (scene, light, framing) + the packshot (the bag)",
+  "motion": "she walks away, the bag moves at her hip. Image-to-video with the 2026-12-08 bake-off model (docs/research/2026-12-broll-bakeoff/README.md; Kling 4.0 1080p if the owner named none), 5 s, 1080p, sound off; the bag stays exactly the same, never opens",
+  "seconds": 5,
+  "file": "ai/clips/BR21.mp4",
+  "spec_src": "ai/clips/BR21.mp4",
+  "spec_start": 0.2,
+  "fallback": {
+   "src": "1U7takMV_RL2IwrLVrNXY2DajI6Jx9-1J",
+   "start": 6.5,
+   "note": "the block's spare in the spec; use it only if this clip fails twice: put it in place of the AI pick (same 'at'), drop its 'shows_line', re-run expand / the hook edit; coverage drops by this phrase's seconds"
+  },
+  "rules": "people only from behind or far away, never a face; no close-up hands; one bag (ours) only; whole bag in frame, closed unless the line is about the inside; no text, logos or brand names; Christmas one touch at most; looks like a phone photo / clip, never glossy CGI",
+  "note": "the hook's only shot (whole line, ~2.7 s): its first frame must show her moving"
+ },
+ {
+  "id": "BR22",
+  "project": "P03 hook H3",
+  "versions": [
+   "P03H3"
+  ],
+  "line": "Both hands full,",
+  "scene": "from behind in a hallway by the front door: a woman in a winter coat holding a coffee in one hand and keys in the other, the ginger brown Vintage Bag dangling from her wrist by its short strap, swinging. No face.",
+  "pinterest_query": "woman from behind front door hallway coffee keys hands full",
+  "pinterest_cmd": "python3 pipeline/pinterest_refs.py --out $OUT/refs/BR22 --q \"woman from behind front door hallway coffee keys hands full\" --no-base --max 24",
+  "needs_bag": true,
+  "bag_colour": "ginger brown",
+  "packshot": "/tmp/run/wk3-vintage/site/vintage_colour_ginger_brown.jpg",
+  "start_frame": "gpt_image_2_6, quality high, 2k, 9:16; references: the chosen Pinterest photo (scene, light, framing) + the packshot (the bag)",
+  "motion": "the bag swings from her wrist as she reaches for the door. Image-to-video with the 2026-12-08 bake-off model (docs/research/2026-12-broll-bakeoff/README.md; Kling 4.0 1080p if the owner named none), 5 s, 1080p, sound off; the bag stays exactly the same, never opens",
+  "seconds": 5,
+  "file": "ai/clips/BR22.mp4",
+  "spec_src": "ai/clips/BR22.mp4",
+  "spec_start": 0.2,
+  "fallback": {
+   "src": "1RBVau1xzNnxVDMq1vJDP_lojDjV9UgYJ",
+   "start": 3.3,
+   "note": "the block's spare in the spec; use it only if this clip fails twice: put it in place of the AI pick (same 'at'), drop its 'shows_line', re-run expand / the hook edit; coverage drops by this phrase's seconds"
+  },
+  "rules": "people only from behind or far away, never a face; no close-up hands; one bag (ours) only; whole bag in frame, closed unless the line is about the inside; no text, logos or brand names; Christmas one touch at most; looks like a phone photo / clip, never glossy CGI"
+ },
+ {
+  "id": "BR23",
+  "project": "P03 hook H4",
+  "versions": [
+   "P03H4"
+  ],
+  "line": "just because it's coat weather.",
+  "scene": "a hallway coat rack: a winter coat and a knitted scarf on hooks, the ginger brown Vintage Bag hanging on the next hook by its strap, frosty window light. Nobody.",
+  "pinterest_query": "hallway coat rack winter coat scarf bag hanging",
+  "pinterest_cmd": "python3 pipeline/pinterest_refs.py --out $OUT/refs/BR23 --q \"hallway coat rack winter coat scarf bag hanging\" --no-base --max 24",
+  "needs_bag": true,
+  "bag_colour": "ginger brown",
+  "packshot": "/tmp/run/wk3-vintage/site/vintage_colour_ginger_brown.jpg",
+  "start_frame": "gpt_image_2_6, quality high, 2k, 9:16; references: the chosen Pinterest photo (scene, light, framing) + the packshot (the bag)",
+  "motion": "window light shifts, the bag sways very slightly on its hook. Image-to-video with the 2026-12-08 bake-off model (docs/research/2026-12-broll-bakeoff/README.md; Kling 4.0 1080p if the owner named none), 5 s, 1080p, sound off; the bag stays exactly the same, never opens",
+  "seconds": 5,
+  "file": "ai/clips/BR23.mp4",
+  "spec_src": "ai/clips/BR23.mp4",
+  "spec_start": 0.2,
+  "fallback": {
+   "src": "17IANSBGhFFCg5SQhFlzuG63ONmYPJppj",
+   "start": 6.5,
+   "note": "the block's spare in the spec; use it only if this clip fails twice: put it in place of the AI pick (same 'at'), drop its 'shows_line', re-run expand / the hook edit; coverage drops by this phrase's seconds"
+  },
+  "rules": "people only from behind or far away, never a face; no close-up hands; one bag (ours) only; whole bag in frame, closed unless the line is about the inside; no text, logos or brand names; Christmas one touch at most; looks like a phone photo / clip, never glossy CGI"
+ },
+ {
+  "id": "BR24",
+  "project": "P03 body c1",
+  "versions": [
+   "P03H1",
+   "P03H2",
+   "P03H3",
+   "P03H4"
+  ],
+  "line": "and you still have to grab your bag.",
+  "scene": "a hallway console table by the front door, the ginger brown Vintage Bag sitting on it (closed, whole); a coat-sleeved arm reaches in from the edge and lifts it by its short strap (arm and sleeve only, the hand small and not in close-up).",
+  "pinterest_query": "hallway console table by front door morning light bag",
+  "pinterest_cmd": "python3 pipeline/pinterest_refs.py --out $OUT/refs/BR24 --q \"hallway console table by front door morning light bag\" --no-base --max 24",
+  "needs_bag": true,
+  "bag_colour": "ginger brown",
+  "packshot": "/tmp/run/wk3-vintage/site/vintage_colour_ginger_brown.jpg",
+  "start_frame": "gpt_image_2_6, quality high, 2k, 9:16; references: the chosen Pinterest photo (scene, light, framing) + the packshot (the bag)",
+  "motion": "the arm reaches in and lifts the bag by its strap. Image-to-video with the 2026-12-08 bake-off model (docs/research/2026-12-broll-bakeoff/README.md; Kling 4.0 1080p if the owner named none), 5 s, 1080p, sound off; the bag stays exactly the same, never opens",
+  "seconds": 5,
+  "file": "ai/clips/BR24.mp4",
+  "spec_src": "ai/clips/BR24.mp4",
+  "spec_start": 0.2,
+  "fallback": {
+   "src": "1m1IT7G__icZ8VzWV8Rb1jQyVs8rwiANk",
+   "start": 12.6,
+   "note": "the block's spare in the spec; use it only if this clip fails twice: put it in place of the AI pick (same 'at'), drop its 'shows_line', re-run expand / the hook edit; coverage drops by this phrase's seconds"
+  },
+  "rules": "people only from behind or far away, never a face; no close-up hands; one bag (ours) only; whole bag in frame, closed unless the line is about the inside; no text, logos or brand names; Christmas one touch at most; looks like a phone photo / clip, never glossy CGI",
+  "note": "'and you still have to grab your bag': the shot plan's blocker wants a grab; a library shot of the bag on a cabinet fails it"
+ }
+]

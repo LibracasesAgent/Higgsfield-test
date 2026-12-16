@@ -1,0 +1,218 @@
+{
+ "note": "B077 AI b-roll jobs (video producer). start = GPT Image 2.6 high 2k 9:16 start frame; clip = Kling 4.0 image-to-video 1080p 5 s. Pinterest search hit a login wall all session (its 'results' were the wall's backdrop), so scene references are on-disk Pinterest pins from earlier fetches where one fits, else the batch's own anchor frame for a consistent place.",
+ "media": {
+  "pack_chocolate": "4945ee1d-5d11-490d-aafd-a12136a4b701",
+  "pack_black": "4fbdce18-ed98-4ebc-9d8d-6d8d72439387",
+  "pack_ginger": "ca923e14-9091-4e87-978f-9f965ccaec1a",
+  "ref_carried_by_hand_ginger": "3d4eb3dc-713c-4a77-b9b4-77666ded44ce",
+  "ref_crossbody_from_behind_ginger": "ce3c5eba-4576-4483-9f92-7abefdd5964f",
+  "ref_crossbody_over_coat_black": "49c256cb-d0f4-4a3e-a3d4-d06a7534f6a5",
+  "ref_interior_black": "ec75fcec-af21-4576-9660-23b5e4240951",
+  "scene_street_behind_004": "6151ad80-b0ca-434b-8b44-d9a7d0969a7c",
+  "scene_street_snow_001": "d184b2c1-b36d-4efa-b533-a92941fa1797",
+  "scene_entry_112": "31c2215d-c75c-4075-8118-e3740739c187",
+  "scene_entry_hooks_120": "d0158fc3-7764-4485-982d-7fe160fa7feb"
+ },
+ "start": {
+  "BR01": [
+   "59efe02a-a5e3-4e14-8160-a3b4ed5e685f"
+  ],
+  "BR08": [
+   "d4a1cef0-93bf-4562-8d08-9fa3c5a3053b"
+  ],
+  "BR14": [
+   "1988b3da-abf8-4234-a864-a57acbd885ec"
+  ],
+  "BR24": [
+   "787d8266-8f61-40f8-b88f-cd7266dd5782"
+  ],
+  "BR10": [
+   "d69f8927-92db-4e36-b4ad-92a27abe7d10"
+  ],
+  "BR13": [
+   "fbc19bd9-a302-4c57-8943-8cea7d0ef70d",
+   "c17eb751-93f3-4757-adae-c5dffaeb5f22"
+  ],
+  "BR05": [
+   "7589ea04-121b-4466-bc12-c9fc29f428f9"
+  ],
+  "BR19": [
+   "ec86c064-4555-4f35-92ab-29d18cb360cf"
+  ],
+  "BR20": [
+   "aa636a32-218c-4d8a-a29b-4cf548de1b10"
+  ],
+  "BR21": [
+   "8309c666-56a3-4a5b-83c2-e28d2c7e8472"
+  ],
+  "BR02": [
+   "79be9a27-b2d2-469d-92dd-190166a34811"
+  ],
+  "BR03": [
+   "762ce533-3515-46e3-9b5e-5a9357762603"
+  ],
+  "BR04": [
+   "ea0fefc3-e865-490b-90c4-813787ab0bfc"
+  ],
+  "BR06": [
+   "8c4746e4-f0f3-47f8-b918-abd8907aead6"
+  ],
+  "BR07": [
+   "a2f4d7d5-72ad-4351-b24e-6defd8019c15"
+  ],
+  "BR09": [
+   "f13961d3-676c-4e10-b652-d94399b8a0fd"
+  ],
+  "BR11": [
+   "0f03363c-7522-4572-84c5-c88e6d51e4a0"
+  ],
+  "BR12": [
+   "3ec90aa1-6c6e-46de-bf86-85ad4132b526"
+  ],
+  "BR15": [
+   "cb67975c-f557-4fa0-b44d-ce84a2f510cc"
+  ],
+  "BR17": [
+   "ded0fbf0-f96c-4142-ba29-71d46dc02963"
+  ],
+  "BR22": [
+   "8aaa0f6f-e958-44ac-b7cc-353e637061c8"
+  ],
+  "BR23": [
+   "21084cb1-1768-4fd1-980f-2d7da3cfb4c1"
+  ],
+  "BR16": [
+   "98ee9576-0245-4cb7-93e1-93b6ce93efdd"
+  ],
+  "BR18": [
+   "ae383165-e1cc-48b2-944f-cdbe0acb8920"
+  ]
+ },
+ "clip": {
+  "BR01": [
+   "89083050-6171-4319-b6a5-39f1643cf840"
+  ],
+  "BR08": [
+   "1d91c427-f745-442b-897d-582acc99b167"
+  ],
+  "BR14": [
+   "976834f3-eae9-4ea6-9400-0645e1135e0b"
+  ],
+  "BR10": [
+   "9d38af3f-5e4e-43cc-b9a0-01d059ca11d1"
+  ],
+  "BR05": [
+   "af46d5cb-5c33-49fa-818a-6dee720b828a"
+  ],
+  "BR13": [
+   "ef3f9b24-4507-46bc-bc99-307d7e654d2a",
+   "a04c5bf4-9990-45a7-b4d1-c617b407db01"
+  ],
+  "BR19": [
+   "82ec3c7a-db60-41e8-8158-675d3c0bb012"
+  ],
+  "BR20": [
+   "e97a9894-a261-423e-b09c-50ac7756351d"
+  ],
+  "BR21": [
+   "367f440b-edee-4d3e-91d9-64791c549f2a"
+  ],
+  "BR24": [
+   "56c8037b-7a90-4a9f-9271-0d72c672f5de"
+  ],
+  "BR02": [
+   "3421fb02-8be8-4bae-bb77-66e7c8178dab"
+  ],
+  "BR03": [
+   "3991300a-1a87-445f-b809-12da2c6b918a"
+  ],
+  "BR04": [
+   "baa5d04c-786a-4ef7-be9e-c9f2e6552194"
+  ],
+  "BR06": [
+   "67d5d136-7928-4cf2-8207-3fa60fb8a711"
+  ],
+  "BR07": [
+   "01d16a88-d1a7-4136-9f46-99b0e4c96576"
+  ],
+  "BR09": [
+   "0be6dfed-367f-4929-9fec-90757a5636ac"
+  ],
+  "BR11": [
+   "336357df-1b8f-4843-bcf5-35346a3ca346"
+  ],
+  "BR12": [
+   "bdf1682d-3d76-40ec-93f1-02924f0f8c6c"
+  ],
+  "BR15": [
+   "431583ff-65bc-4a58-adb4-f2e8f519afc4",
+   "c79706a9-bfc0-415c-8e16-5209e9c64616"
+  ],
+  "BR17": [
+   "bc9c0e12-88dd-4d4e-a0be-16772e88634c"
+  ],
+  "BR22": [
+   "32cbdc47-12fc-492f-9a67-242689bce6b1",
+   "6929a7ad-71a3-43db-8ca7-b37647b3a396"
+  ],
+  "BR23": [
+   "66bd90dc-7d29-481a-9967-cd1b1eec7de4"
+  ],
+  "BR16": [
+   "dd0d7348-f05e-4999-8a26-40e770585122"
+  ],
+  "BR18": [
+   "f7de8957-57ab-4bce-beae-269c63cdba19"
+  ]
+ },
+ "kept": {
+  "BR01": "v1",
+  "BR08": "v1",
+  "BR14": "v1",
+  "BR10": "v1",
+  "BR02": "v1",
+  "BR04": "v1",
+  "BR05": "v1",
+  "BR06": "v1",
+  "BR07": "v1 (head trimmed 1.0 s so the lamp goes off inside the 1.7 s window)",
+  "BR09": "v1",
+  "BR19": "v1",
+  "BR20": "v1",
+  "BR21": "v1",
+  "BR24": "v1 (head trimmed 1.0 s so the grab falls inside the 1.7 s window)",
+  "BR03": "v1",
+  "BR11": "v1",
+  "BR12": "v1",
+  "BR16": "v1",
+  "BR18": "v1",
+  "BR23": "v1",
+  "BR17": "v1 reversed (v1r)",
+  "BR13": "v2",
+  "BR15": "v2",
+  "BR22": "v2"
+ },
+ "rejected": {
+  "BR13": "v1 clip: a guest in the background turns her head into profile (face detector hit at 1.2 s+)",
+  "BR15": "v1 clip: she turns her head into profile at ~2.5 s (inside the 3.0 s window)",
+  "BR22": "v1 clip: the coffee cup fades out and the bag jumps to her back",
+  "BR17": "v1 as generated: the door closes instead of opening (kept reversed: v1r, the door opens and the arm comes in)"
+ },
+ "scene_refs": {
+  "note": "Pinterest search showed a login wall all session (pipeline/pinterest_refs.py returned 0 pins, or the wall's backdrop images, for every query, 08:20-08:32); scene references used instead:",
+  "BR20": "on-disk Pinterest pin /tmp/broll/christmas_shopping_street_woman_from_behind_handbag/refs/img/004.jpg (2026-12-08 fetch)",
+  "BR21": "on-disk Pinterest pin /tmp/broll/christmas_shopping_street_woman_from_behind_handbag/refs/img/001.jpg",
+  "BR24": "on-disk Pinterest pin /tmp/run/img-3piece/refs/img/112.jpg (entryway console)",
+  "BR23": "BR24 start frame + on-disk Pinterest pin /tmp/run/img-3piece/refs/img/120.jpg (hooks by the door)",
+  "BR22": "BR24 start frame (same hallway)",
+  "BR02 BR03 BR04 BR06 BR07": "BR01 start frame (one workshop)",
+  "BR09 BR11 BR12": "BR08 start frame (one cafe)",
+  "BR15 BR17": "BR14 start frame (one driveway)",
+  "BR16 BR18": "BR15 start frame (same driveway, same woman and coat)",
+  "BR01 BR05 BR08 BR10 BR13 BR14 BR19": "no scene photo: the packshot (+ the edit director's bag reference frame) and the scene words only"
+ },
+ "credits_est": {
+  "start_frames": "25 x GPT Image 2.6 high 2k",
+  "clips": "27 x Kling 4.0 1080p 5 s (24 + 3 remakes) at 18.75",
+  "approx_total": 556
+ }
+}
