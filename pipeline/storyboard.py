@@ -741,6 +741,16 @@ def ugc_shots(d, jobs, segs, spare_all, top):
     snap_frames(segs, n_hook)
 
 
+# whisper's stock hallucinations on non-speech (a click, room tone): never "someone talking" in a proof shot's own sound
+GHOST_LINES = ("thanks for watching", "thank you for watching", "thank you", "bye", "you", "please subscribe", "music")
+
+
+def ghost_only(heard):
+    """True when all whisper heard is one of its stock hallucinations ('Thanks for watching!')."""
+    t = " ".join(re.sub(r"[^a-z ]", "", w["w"].lower()).strip() for w in heard).strip()
+    return bool(t) and any(t == g or t == g + " " + g for g in GHOST_LINES)
+
+
 def natural_sounds(d, segs, say=None):
     """sfx entries (recut: {src, at, gain}) for the segments marked "natural" (a proof block's first clip shot): the clip's own
     sound over the segment's seconds, levelled to NATURAL_LUFS with short fades; skipped when the clip has no sound, is near
@@ -768,6 +778,8 @@ def natural_sounds(d, segs, say=None):
                                  capture_output=True, text=True).stderr
             mv = re.search(r"max_volume: (-?[\d.]+) dB", vol)
             heard = words(wav)
+            if ghost_only(heard):                        # (B077 2026-12-16: whisper heard "Thanks for watching!" on a snap)
+                heard = []
             if mv and float(mv.group(1)) < -45:
                 say(f"natural sound: {s['src']} {a0:.1f} s is near silent: left out")
             elif len(heard) > NATURAL_WORDS:
