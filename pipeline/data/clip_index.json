@@ -784,7 +784,7 @@
   "product": "Hobo Bag",
   "colour": "brown",
   "faces": "none",
-  "usable": "yes",
+  "usable": "no",
   "note": "packing items overhead, 107s",
   "text": "none",
   "moments": [
@@ -832,7 +832,8 @@
     "q": "good",
     "desc": "hands slide a book into brown bag on wooden table"
    }
-  ]
+  ],
+  "why_not": "\"Aveeno\" and \"CLOROX\" labels legible (~12-15 s) (B078 QA, 2026-12-16)"
  },
  {
   "n": 21,
@@ -1061,8 +1062,8 @@
   "rights_ok": "unknown",
   "product": "Hobo Bag",
   "colour": "brown",
-  "faces": "none",
-  "usable": "yes",
+  "faces": "yes",
+  "usable": "no",
   "note": "cafe table with coffee, 4K",
   "text": "none",
   "moments": [
@@ -1106,7 +1107,8 @@
     "q": "good",
     "desc": "brown bag sits on cafe table, coffee cup and plant"
    }
-  ]
+  ],
+  "why_not": "cafe background: a barista full face, a seated man in profile (B078 QA, 2026-12-16)"
  },
  {
   "n": 27,
@@ -14923,8 +14925,8 @@
   "rights_ok": "unknown",
   "product": "Hobo Bag",
   "colour": "brown",
-  "faces": "none",
-  "usable": "yes",
+  "faces": "yes",
+  "usable": "no",
   "note": "Brown - outside / park - walking",
   "text": "none",
   "auto": true,
@@ -14980,7 +14982,8 @@
     "q": "good",
     "desc": "brown bag swings on shoulder, tassel, from behind"
    }
-  ]
+  ],
+  "why_not": "turned head: glasses and cheek line (B078 QA, 2026-12-16)"
  },
  {
   "n": 396,
@@ -16797,7 +16800,7 @@
   "product": "Hobo Bag",
   "colour": "brown",
   "faces": "none",
-  "usable": "yes",
+  "usable": "no",
   "note": "Brown - table / side zipper phone out",
   "text": "none",
   "auto": true,
@@ -16849,7 +16852,8 @@
     "q": "weak",
     "desc": "hand reaches into brown bag, items in foreground"
    }
-  ]
+  ],
+  "why_not": "a Burberry-check scarf (another brand) (B078 QA, 2026-12-16)"
  },
  {
   "n": 447,
@@ -18107,8 +18111,8 @@
   "rights_ok": "unknown",
   "product": "Hobo Bag",
   "colour": "brown",
-  "faces": "none",
-  "usable": "yes",
+  "faces": "yes",
+  "usable": "no",
   "note": "Brown Hobo getting in car",
   "text": "none",
   "auto": true,
@@ -18155,7 +18159,8 @@
     "q": "bad",
     "desc": "dark car, person seated inside, no bag"
    }
-  ]
+  ],
+  "why_not": "her face reflected in the car window (B078 QA, 2026-12-16)"
  },
  {
   "n": 492,
@@ -18297,7 +18302,7 @@
   "product": "Hobo Bag",
   "colour": "brown",
   "faces": "none",
-  "usable": "yes",
+  "usable": "no",
   "note": "Brown Hobo Packing Unpacking",
   "text": "none",
   "auto": true,
@@ -18349,7 +18354,8 @@
     "q": "good",
     "desc": "open brown bag with lipstick, wallet, bottle on table"
    }
-  ]
+  ],
+  "why_not": "a Louis Vuitton Damier wallet (another brand) (B078 QA, 2026-12-16)"
  },
  {
   "n": 495,
@@ -20151,8 +20157,8 @@
   "rights_ok": "unknown",
   "product": "Hobo Bag",
   "colour": "",
-  "faces": "none",
-  "usable": "yes",
+  "faces": "yes",
+  "usable": "no",
   "note": "",
   "text": "none",
   "auto": true,
@@ -20202,7 +20208,8 @@
     "q": "good",
     "desc": "brown bag worn on arm, coral sleeve, stone wall"
    }
-  ]
+  ],
+  "why_not": "mouth and chin show (IMG_0787) (B078 QA, 2026-12-16)"
  },
  {
   "n": 555,
@@ -21489,8 +21496,8 @@
   "rights_ok": "unknown",
   "product": "Hobo Bag",
   "colour": "",
-  "faces": "none",
-  "usable": "yes",
+  "faces": "yes",
+  "usable": "no",
   "note": "",
   "text": "none",
   "auto": true,
@@ -21540,7 +21547,8 @@
     "q": "good",
     "desc": "black bag on seated woman, side view, patio chair"
    }
-  ]
+  ],
+  "why_not": "lips, nose and chin at the top edge (IMG_1459) (B078 QA, 2026-12-16)"
  },
  {
   "n": 586,
@@ -25804,7 +25812,7 @@
   "product": "Hobo Bag",
   "colour": "",
   "faces": "none",
-  "usable": "yes",
+  "usable": "no",
   "note": "",
   "text": "none",
   "auto": true,
@@ -25853,7 +25861,8 @@
     "q": "good",
     "desc": "tan bag front zip pocket closed, hand at side"
    }
-  ]
+  ],
+  "why_not": "a \"monzo\" bank card and EUR notes (another brand) (B078 QA, 2026-12-16)"
  },
  {
   "n": 676,
@@ -31612,7 +31621,7 @@
   "product": "Hobo Bag",
   "colour": "brown",
   "faces": "none",
-  "usable": "yes",
+  "usable": "no",
   "note": "Influee December / Brown hobo - 3 piece / grocery store",
   "text": "none",
   "auto": true,
@@ -31664,7 +31673,8 @@
     "q": "good",
     "desc": "back view in store, brown bag crossbody, cart beside her"
    }
-  ]
+  ],
+  "why_not": "supermarket logos \"Smithfield\" / \"ARMOUR\" legible (B078 QA, 2026-12-16)"
  },
  {
   "n": 873,
@@ -32304,8 +32314,8 @@
   "rights_ok": "unknown",
   "product": "Hobo Bag",
   "colour": "brown",
-  "faces": "none",
-  "usable": "yes",
+  "faces": "yes",
+  "usable": "no",
   "note": "Influee December / Brown hobo - outside / errands",
   "text": "none",
   "auto": true,
@@ -32361,7 +32371,8 @@
     "q": "good",
     "desc": "woman walks away with brown bag, child in pink coat"
    }
-  ]
+  ],
+  "why_not": "profile with glasses and nose (B078 QA, 2026-12-16)"
  },
  {
   "n": 888,
@@ -32624,8 +32635,8 @@
   "rights_ok": "unknown",
   "product": "Hobo Bag",
   "colour": "brown",
-  "faces": "none",
-  "usable": "yes",
+  "faces": "yes",
+  "usable": "no",
   "note": "Influee December / Brown hobo - outside walking w / dog",
   "text": "none",
   "auto": true,
@@ -32680,7 +32691,8 @@
     "q": "good",
     "desc": "back view walking on brick pavement, brown bag on shoulder"
    }
-  ]
+  ],
+  "why_not": "she turns her head: nose, mouth, chin (e.g. ~5 s and ~8-13 s) (B078 QA, 2026-12-16)"
  },
  {
   "n": 894,
