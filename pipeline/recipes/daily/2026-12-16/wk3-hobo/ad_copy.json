@@ -1,0 +1,353 @@
+{
+ "ok": true,
+ "created": "2026-12-16",
+ "product": "Hobo Bag",
+ "theme": "christmas",
+ "theme_name": "Christmas",
+ "offer": "50% off + free matching pouch wallet",
+ "seed": 1,
+ "cta": "Shop Now",
+ "rows": 28,
+ "csv": "/tmp/run/wk3-hobo/ad_copy.csv",
+ "statics": [],
+ "projects": [
+  {
+   "id": "P01",
+   "angle": "organized",
+   "engine": "storyboard",
+   "product": "Hobo Bag",
+   "winner": null,
+   "primary_text_1": "Car, cafe, shops, home. One bag, and everything stays where you put it.\nNow 50% off + a free matching wallet.",
+   "primary_text_2": "Your phone has its own compartment.\nYour cards sit in a hidden pocket on the back, flat against you.\nNothing sinks to the bottom, from your first stop to your last.\nThe Hobo Bag is 50% off right now, with a free matching wallet and free shipping.",
+   "headline_1": "One Bag, Everything in Its Place",
+   "headline_2": "50% Off + Free Matching Wallet",
+   "description": "Free shipping on every order",
+   "cta": "Shop Now",
+   "cta_type": "SHOP_NOW",
+   "versions": [
+    {
+     "hook": "H1",
+     "id": "P01H1",
+     "ad_name": "LC_261216_HoboBag_Christmas_B078_P01_H1_organized",
+     "hook_text": "This might be the most organized bag you'll ever carry.",
+     "hook_first_line": "This might be the most organized bag you'll ever carry.",
+     "primary_text_2_hook": "This might be the most organized bag you'll ever carry.\nYour cards sit in a hidden pocket on the back, flat against you.\nNothing sinks to the bottom, from your first stop to your last.\nThe Hobo Bag is 50% off right now, with a free matching wallet and free shipping."
+    },
+    {
+     "hook": "H2",
+     "id": "P01H2",
+     "ad_name": "LC_261216_HoboBag_Christmas_B078_P01_H2_organized",
+     "hook_text": "Coffee in one hand, and your card's at the bottom again?",
+     "hook_first_line": "Coffee in one hand, and your card's at the bottom again?",
+     "primary_text_2_hook": "Coffee in one hand, and your card's at the bottom again?\nYour cards sit in a hidden pocket on the back, flat against you.\nNothing sinks to the bottom, from your first stop to your last.\nThe Hobo Bag is 50% off right now, with a free matching wallet and free shipping."
+    },
+    {
+     "hook": "H3",
+     "id": "P01H3",
+     "ad_name": "LC_261216_HoboBag_Christmas_B078_P01_H3_organized",
+     "hook_text": "Most bags turn into one big pile by lunch. Watch this one.",
+     "hook_first_line": "Most bags turn into one big pile by lunch. Watch this one.",
+     "primary_text_2_hook": "Most bags turn into one big pile by lunch. Watch this one.\nYour cards sit in a hidden pocket on the back, flat against you.\nNothing sinks to the bottom, from your first stop to your last.\nThe Hobo Bag is 50% off right now, with a free matching wallet and free shipping."
+    },
+    {
+     "hook": "H4",
+     "id": "P01H4",
+     "ad_name": "LC_261216_HoboBag_Christmas_B078_P01_H4_organized",
+     "hook_text": "Car, cafe, shops, home: one bag, and everything stays in its place.",
+     "hook_first_line": "Car, cafe, shops, home: one bag, and everything stays in its place.",
+     "primary_text_2_hook": "Car, cafe, shops, home: one bag, and everything stays in its place.\nYour cards sit in a hidden pocket on the back, flat against you.\nNothing sinks to the bottom, from your first stop to your last.\nThe Hobo Bag is 50% off right now, with a free matching wallet and free shipping."
+    }
+   ]
+  },
+  {
+   "id": "P02",
+   "angle": "notgear",
+   "engine": "storyboard",
+   "product": "Hobo Bag",
+   "winner": null,
+   "primary_text_1": "Thought a safe bag had to look like travel gear?\nNow 50% off + a free matching wallet.",
+   "primary_text_2": "Your cards ride in a hidden pocket on the back, flat against you.\nYour phone has its own zip on the side.\nFrom the outside, it's just a soft hobo with gold zips.\nThe Hobo Bag is 50% off right now, with a free matching wallet and free shipping.",
+   "headline_1": "A Safe Bag That Looks Like a Handbag",
+   "headline_2": "50% Off + Free Matching Wallet",
+   "description": "Free shipping on every order",
+   "cta": "Shop Now",
+   "cta_type": "SHOP_NOW",
+   "versions": [
+    {
+     "hook": "H1",
+     "id": "P02H1",
+     "ad_name": "LC_261216_HoboBag_Christmas_B078_P02_H1_notgear",
+     "hook_text": "Thought a safe bag had to look like travel gear?",
+     "hook_first_line": "Thought a safe bag had to look like travel gear?",
+     "primary_text_2_hook": "Thought a safe bag had to look like travel gear?\nYour phone has its own zip on the side.\nFrom the outside, it's just a soft hobo with gold zips.\nThe Hobo Bag is 50% off right now, with a free matching wallet and free shipping."
+    },
+    {
+     "hook": "H2",
+     "id": "P02H2",
+     "ad_name": "LC_261216_HoboBag_Christmas_B078_P02_H2_notgear",
+     "hook_text": "Your cards go in a pocket on the back that nobody sees.",
+     "hook_first_line": "Your cards go in a pocket on the back that nobody sees.",
+     "primary_text_2_hook": "Your cards go in a pocket on the back that nobody sees.\nYour phone has its own zip on the side.\nFrom the outside, it's just a soft hobo with gold zips.\nThe Hobo Bag is 50% off right now, with a free matching wallet and free shipping."
+    },
+    {
+     "hook": "H3",
+     "id": "P02H3",
+     "ad_name": "LC_261216_HoboBag_Christmas_B078_P02_H3_notgear",
+     "hook_text": "Unlike most travel bags, this one just looks like a handbag.",
+     "hook_first_line": "Unlike most travel bags, this one just looks like a handbag.",
+     "primary_text_2_hook": "Unlike most travel bags, this one just looks like a handbag.\nYour phone has its own zip on the side.\nFrom the outside, it's just a soft hobo with gold zips.\nThe Hobo Bag is 50% off right now, with a free matching wallet and free shipping."
+    },
+    {
+     "hook": "H4",
+     "id": "P02H4",
+     "ad_name": "LC_261216_HoboBag_Christmas_B078_P02_H4_notgear",
+     "hook_text": "Crowded sidewalk, both hands free, and your cards sit flat against you.",
+     "hook_first_line": "Crowded sidewalk, both hands free, and your cards sit flat against you.",
+     "primary_text_2_hook": "Crowded sidewalk, both hands free, and your cards sit flat against you.\nYour phone has its own zip on the side.\nFrom the outside, it's just a soft hobo with gold zips.\nThe Hobo Bag is 50% off right now, with a free matching wallet and free shipping."
+    }
+   ]
+  },
+  {
+   "id": "P03",
+   "angle": "borrowed",
+   "engine": "storyboard",
+   "product": "Hobo Bag",
+   "winner": null,
+   "primary_text_1": "Your daughter comes for lunch and leaves wearing your bag.\nNow 50% off + a free matching wallet.",
+   "primary_text_2": "She clips on the long strap and wears it crossbody.\nHer phone goes in one gold side zip, her keys in the other.\nIt goes with her jeans and with your work coat.\nThe Hobo Bag is 50% off right now, with a free matching wallet and free shipping.",
+   "headline_1": "The Bag She Keeps Borrowing",
+   "headline_2": "50% Off + Free Matching Wallet",
+   "description": "Free shipping on every order",
+   "cta": "Shop Now",
+   "cta_type": "SHOP_NOW",
+   "versions": [
+    {
+     "hook": "H1",
+     "id": "P03H1",
+     "ad_name": "LC_261216_HoboBag_Christmas_B078_P03_H1_borrowed",
+     "hook_text": "Warning: your daughter will borrow this bag and never give it back.",
+     "hook_first_line": "Warning: your daughter will borrow this bag and never give it back.",
+     "primary_text_2_hook": "Warning: your daughter will borrow this bag and never give it back.\nHer phone goes in one gold side zip, her keys in the other.\nIt goes with her jeans and with your work coat.\nThe Hobo Bag is 50% off right now, with a free matching wallet and free shipping."
+    },
+    {
+     "hook": "H2",
+     "id": "P03H2",
+     "ad_name": "LC_261216_HoboBag_Christmas_B078_P03_H2_borrowed",
+     "hook_text": "Is your bag missing from the hook by the door again?",
+     "hook_first_line": "Is your bag missing from the hook by the door again?",
+     "primary_text_2_hook": "Is your bag missing from the hook by the door again?\nHer phone goes in one gold side zip, her keys in the other.\nIt goes with her jeans and with your work coat.\nThe Hobo Bag is 50% off right now, with a free matching wallet and free shipping."
+    },
+    {
+     "hook": "H3",
+     "id": "P03H3",
+     "ad_name": "LC_261216_HoboBag_Christmas_B078_P03_H3_borrowed",
+     "hook_text": "Watch how your daughter wears the bag she called a mom bag.",
+     "hook_first_line": "Watch how your daughter wears the bag she called a mom bag.",
+     "primary_text_2_hook": "Watch how your daughter wears the bag she called a mom bag.\nHer phone goes in one gold side zip, her keys in the other.\nIt goes with her jeans and with your work coat.\nThe Hobo Bag is 50% off right now, with a free matching wallet and free shipping."
+    },
+    {
+     "hook": "H4",
+     "id": "P03H4",
+     "ad_name": "LC_261216_HoboBag_Christmas_B078_P03_H4_borrowed",
+     "hook_text": "Your daughter comes for lunch and leaves wearing your bag.",
+     "hook_first_line": "Your daughter comes for lunch and leaves wearing your bag.",
+     "primary_text_2_hook": "Your daughter comes for lunch and leaves wearing your bag.\nHer phone goes in one gold side zip, her keys in the other.\nIt goes with her jeans and with your work coat.\nThe Hobo Bag is 50% off right now, with a free matching wallet and free shipping."
+    }
+   ]
+  },
+  {
+   "id": "P04",
+   "angle": "unboxed",
+   "engine": "storyboard",
+   "product": "Hobo Bag",
+   "winner": null,
+   "primary_text_1": "She'll open this and find a gold zip on each side.\nNow 50% off + a free matching wallet.",
+   "primary_text_2": "One side zip for her phone, one for her keys, and a hidden pocket on the back for her cards.\nA long strap lets her wear it crossbody on every trip.\nThe Hobo Bag is 50% off right now, with a free matching wallet and free shipping.",
+   "headline_1": "A Gift She'll Carry Everywhere",
+   "headline_2": "50% Off + Free Matching Wallet",
+   "description": "Free shipping on every order",
+   "cta": "Shop Now",
+   "cta_type": "SHOP_NOW",
+   "versions": [
+    {
+     "hook": "H1",
+     "id": "P04H1",
+     "ad_name": "LC_261216_HoboBag_Christmas_B078_P04_H1_unboxed",
+     "hook_text": "She'll open this and find a gold zip on each side.",
+     "hook_first_line": "She'll open this and find a gold zip on each side.",
+     "primary_text_2_hook": "She'll open this and find a gold zip on each side.\nA long strap lets her wear it crossbody on every trip.\nThe Hobo Bag is 50% off right now, with a free matching wallet and free shipping."
+    },
+    {
+     "hook": "H2",
+     "id": "P04H2",
+     "ad_name": "LC_261216_HoboBag_Christmas_B078_P04_H2_unboxed",
+     "hook_text": "Know someone whose phone always sinks to the bottom of her bag?",
+     "hook_first_line": "Know someone whose phone always sinks to the bottom of her bag?",
+     "primary_text_2_hook": "Know someone whose phone always sinks to the bottom of her bag?\nA long strap lets her wear it crossbody on every trip.\nThe Hobo Bag is 50% off right now, with a free matching wallet and free shipping."
+    },
+    {
+     "hook": "H3",
+     "id": "P04H3",
+     "ad_name": "LC_261216_HoboBag_Christmas_B078_P04_H3_unboxed",
+     "hook_text": "Most gifts end up in a drawer. This one rides on her shoulder.",
+     "hook_first_line": "Most gifts end up in a drawer. This one rides on her shoulder.",
+     "primary_text_2_hook": "Most gifts end up in a drawer. This one rides on her shoulder.\nA long strap lets her wear it crossbody on every trip.\nThe Hobo Bag is 50% off right now, with a free matching wallet and free shipping."
+    },
+    {
+     "hook": "H4",
+     "id": "P04H4",
+     "ad_name": "LC_261216_HoboBag_Christmas_B078_P04_H4_unboxed",
+     "hook_text": "She'll turn it around and find a hidden pocket on the back.",
+     "hook_first_line": "She'll turn it around and find a hidden pocket on the back.",
+     "primary_text_2_hook": "She'll turn it around and find a hidden pocket on the back.\nA long strap lets her wear it crossbody on every trip.\nThe Hobo Bag is 50% off right now, with a free matching wallet and free shipping."
+    }
+   ]
+  },
+  {
+   "id": "P05",
+   "angle": "designer",
+   "engine": "storyboard",
+   "product": "Hobo Bag",
+   "winner": null,
+   "primary_text_1": "Think a bag needs a designer name to look expensive?\nNow 50% off + a free matching wallet.",
+   "primary_text_2": "Soft leather, gold zips and straight, even seams.\nYour cards go in a pocket that sits flat against you, and your phone and keys each have their own place.\nThe Hobo Bag is 50% off right now, with a free matching wallet and free shipping.",
+   "headline_1": "No Designer Name Needed",
+   "headline_2": "50% Off + Free Matching Wallet",
+   "description": "Free shipping on every order",
+   "cta": "Shop Now",
+   "cta_type": "SHOP_NOW",
+   "versions": [
+    {
+     "hook": "H1",
+     "id": "P05H1",
+     "ad_name": "LC_261216_HoboBag_Christmas_B078_P05_H1_designer",
+     "hook_text": "The truth about looking expensive: soft leather and gold zips.",
+     "hook_first_line": "The truth about looking expensive: soft leather and gold zips.",
+     "primary_text_2_hook": "The truth about looking expensive: soft leather and gold zips.\nYour cards go in a pocket that sits flat against you, and your phone and keys each have their own place.\nThe Hobo Bag is 50% off right now, with a free matching wallet and free shipping."
+    },
+    {
+     "hook": "H2",
+     "id": "P05H2",
+     "ad_name": "LC_261216_HoboBag_Christmas_B078_P05_H2_designer",
+     "hook_text": "Think a bag needs a designer name to look expensive?",
+     "hook_first_line": "Think a bag needs a designer name to look expensive?",
+     "primary_text_2_hook": "Think a bag needs a designer name to look expensive?\nYour cards go in a pocket that sits flat against you, and your phone and keys each have their own place.\nThe Hobo Bag is 50% off right now, with a free matching wallet and free shipping."
+    },
+    {
+     "hook": "H3",
+     "id": "P05H3",
+     "ad_name": "LC_261216_HoboBag_Christmas_B078_P05_H3_designer",
+     "hook_text": "Before you spend on a designer bag, hold this one first.",
+     "hook_first_line": "Before you spend on a designer bag, hold this one first.",
+     "primary_text_2_hook": "Before you spend on a designer bag, hold this one first.\nYour cards go in a pocket that sits flat against you, and your phone and keys each have their own place.\nThe Hobo Bag is 50% off right now, with a free matching wallet and free shipping."
+    },
+    {
+     "hook": "H4",
+     "id": "P05H4",
+     "ad_name": "LC_261216_HoboBag_Christmas_B078_P05_H4_designer",
+     "hook_text": "Soft leather, gold zips, even seams: no designer name needed.",
+     "hook_first_line": "Soft leather, gold zips, even seams: no designer name needed.",
+     "primary_text_2_hook": "Soft leather, gold zips, even seams: no designer name needed.\nYour cards go in a pocket that sits flat against you, and your phone and keys each have their own place.\nThe Hobo Bag is 50% off right now, with a free matching wallet and free shipping."
+    }
+   ]
+  },
+  {
+   "id": "P06",
+   "angle": "yourturn",
+   "engine": "storyboard",
+   "product": "Hobo Bag",
+   "winner": null,
+   "primary_text_1": "You buy nice things for everyone else. This Christmas, put yourself on the list.\n50% off + a free matching wallet.",
+   "primary_text_2": "Soft and warm brown, with a zip of its own for your keys and sections inside, so your lipstick doesn't roll around.\nA pocket on the back keeps your cards flat against you.\nIt's 50% off right now, with a free matching wallet.\nThat's the bag and the wallet for half the price of just the bag.",
+   "headline_1": "Put Yourself on the List",
+   "headline_2": "The Bag + Wallet for Half the Price",
+   "description": "Free shipping on every order",
+   "cta": "Shop Now",
+   "cta_type": "SHOP_NOW",
+   "versions": [
+    {
+     "hook": "H1",
+     "id": "P06H1",
+     "ad_name": "LC_261216_HoboBag_Christmas_B078_P06_H1_yourturn",
+     "hook_text": "When did you last buy something nice just for you?",
+     "hook_first_line": "When did you last buy something nice just for you?",
+     "primary_text_2_hook": "When did you last buy something nice just for you?\nA pocket on the back keeps your cards flat against you.\nIt's 50% off right now, with a free matching wallet.\nThat's the bag and the wallet for half the price of just the bag."
+    },
+    {
+     "hook": "H2",
+     "id": "P06H2",
+     "ad_name": "LC_261216_HoboBag_Christmas_B078_P06_H2_yourturn",
+     "hook_text": "To the woman who buys the nice things for everyone else.",
+     "hook_first_line": "To the woman who buys the nice things for everyone else.",
+     "primary_text_2_hook": "To the woman who buys the nice things for everyone else.\nA pocket on the back keeps your cards flat against you.\nIt's 50% off right now, with a free matching wallet.\nThat's the bag and the wallet for half the price of just the bag."
+    },
+    {
+     "hook": "H3",
+     "id": "P06H3",
+     "ad_name": "LC_261216_HoboBag_Christmas_B078_P06_H3_yourturn",
+     "hook_text": "Presents for everyone on your list, and nothing for you?",
+     "hook_first_line": "Presents for everyone on your list, and nothing for you?",
+     "primary_text_2_hook": "Presents for everyone on your list, and nothing for you?\nA pocket on the back keeps your cards flat against you.\nIt's 50% off right now, with a free matching wallet.\nThat's the bag and the wallet for half the price of just the bag."
+    },
+    {
+     "hook": "H4",
+     "id": "P06H4",
+     "ad_name": "LC_261216_HoboBag_Christmas_B078_P06_H4_yourturn",
+     "hook_text": "How to put yourself on your own Christmas list.",
+     "hook_first_line": "How to put yourself on your own Christmas list.",
+     "primary_text_2_hook": "How to put yourself on your own Christmas list.\nA pocket on the back keeps your cards flat against you.\nIt's 50% off right now, with a free matching wallet.\nThat's the bag and the wallet for half the price of just the bag."
+    }
+   ]
+  },
+  {
+   "id": "P07",
+   "angle": "everyday",
+   "engine": "storyboard",
+   "product": "Hobo Bag",
+   "winner": null,
+   "primary_text_1": "Saving your nicest things for a day that never comes?\nNow 50% off + a free matching wallet.",
+   "primary_text_2": "Carry it to work, to the store, to lunch.\nYour keys get a zip of their own, your phone and wallet each get their own place, and a pocket on the back holds your cards.\nThe Hobo Bag is 50% off right now, with a free matching wallet and free shipping.",
+   "headline_1": "Made to Be Carried Every Day",
+   "headline_2": "50% Off + Free Matching Wallet",
+   "description": "Free shipping on every order",
+   "cta": "Shop Now",
+   "cta_type": "SHOP_NOW",
+   "versions": [
+    {
+     "hook": "H1",
+     "id": "P07H1",
+     "ad_name": "LC_261216_HoboBag_Christmas_B078_P07_H1_everyday",
+     "hook_text": "One thing I ask of everyone who buys this bag: carry it.",
+     "hook_first_line": "One thing I ask of everyone who buys this bag: carry it.",
+     "primary_text_2_hook": "One thing I ask of everyone who buys this bag: carry it.\nYour keys get a zip of their own, your phone and wallet each get their own place, and a pocket on the back holds your cards.\nThe Hobo Bag is 50% off right now, with a free matching wallet and free shipping."
+    },
+    {
+     "hook": "H2",
+     "id": "P07H2",
+     "ad_name": "LC_261216_HoboBag_Christmas_B078_P07_H2_everyday",
+     "hook_text": "Saving your nicest things for a special day that never comes?",
+     "hook_first_line": "Saving your nicest things for a special day that never comes?",
+     "primary_text_2_hook": "Saving your nicest things for a special day that never comes?\nYour keys get a zip of their own, your phone and wallet each get their own place, and a pocket on the back holds your cards.\nThe Hobo Bag is 50% off right now, with a free matching wallet and free shipping."
+    },
+    {
+     "hook": "H3",
+     "id": "P07H3",
+     "ad_name": "LC_261216_HoboBag_Christmas_B078_P07_H3_everyday",
+     "hook_text": "Keys sinking at the front door? I gave them their own zip.",
+     "hook_first_line": "Keys sinking at the front door? I gave them their own zip.",
+     "primary_text_2_hook": "Keys sinking at the front door? I gave them their own zip.\nYour keys get a zip of their own, your phone and wallet each get their own place, and a pocket on the back holds your cards.\nThe Hobo Bag is 50% off right now, with a free matching wallet and free shipping."
+    },
+    {
+     "hook": "H4",
+     "id": "P07H4",
+     "ad_name": "LC_261216_HoboBag_Christmas_B078_P07_H4_everyday",
+     "hook_text": "This hobo bag belongs on your shoulder, not in your closet.",
+     "hook_first_line": "This hobo bag belongs on your shoulder, not in your closet.",
+     "primary_text_2_hook": "This hobo bag belongs on your shoulder, not in your closet.\nYour keys get a zip of their own, your phone and wallet each get their own place, and a pocket on the back holds your cards.\nThe Hobo Bag is 50% off right now, with a free matching wallet and free shipping."
+    }
+   ]
+  }
+ ],
+ "notes": [],
+ "problems": []
+}

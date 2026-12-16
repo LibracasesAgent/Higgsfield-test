@@ -1,0 +1,794 @@
+{
+ "made_by": "video-producer B078 2026-12-16",
+ "packshot_media": {
+  "dark_sienna": "8ded6321-7fb1-4291-ab9d-2db7683cf4c8",
+  "galaxy_black": "373b1289-3d82-4c47-920a-333589f5415d"
+ },
+ "refs_media": {
+  "BR13": {
+   "media": "8d3792ae-3265-4015-b994-9f86669c9e02",
+   "src": "/tmp/run/img-hobo/refs/img/020.jpg (older Pinterest pull, bag hanging on wall hook)"
+  },
+  "BR20_back": {
+   "media": "6b6603f0-3a9b-42a3-b2e0-699fe7cddedb",
+   "src": "library clip 1pwD5FXA8_dLwraTdrWKc0HJ8tZzzDD06 at 5.0 s (real brown Hobo back pocket), cropped below the hand"
+  }
+ },
+ "stills": {
+  "BR01": [
+   {
+    "v": 1,
+    "job": "3d35b41d-ab1c-4b28-bd73-6d7fc58aa7f2",
+    "model": "gpt_image_2_6",
+    "params": "high 2k 9:16"
+   }
+  ],
+  "BR04": [
+   {
+    "v": 1,
+    "job": "b5df028a-2a9f-4ccb-b6b6-97e919a8e200",
+    "model": "gpt_image_2_6",
+    "params": "high 2k 9:16"
+   }
+  ],
+  "BR05": [
+   {
+    "v": 1,
+    "job": "d79a1a93-7b9f-4076-ab77-1dcbb30f1430",
+    "model": "gpt_image_2_6",
+    "params": "high 2k 9:16"
+   }
+  ],
+  "BR07": [
+   {
+    "v": 1,
+    "job": "9c32beb0-bff8-44d5-872a-7886488f0b30",
+    "model": "gpt_image_2_6",
+    "params": "high 2k 9:16"
+   }
+  ],
+  "BR12": [
+   {
+    "v": 1,
+    "job": "64b80bb3-1e6c-4be8-9701-813c87fa8994",
+    "model": "gpt_image_2_6",
+    "params": "high 2k 9:16"
+   }
+  ],
+  "BR13": [
+   {
+    "v": 1,
+    "job": "cdfbe2a5-0d01-49d4-bb51-acd19018321e",
+    "model": "gpt_image_2_6",
+    "params": "high 2k 9:16"
+   }
+  ],
+  "BR02": [
+   {
+    "v": 1,
+    "job": "e057e46f-73b5-44db-8bee-c16652b9b284",
+    "model": "gpt_image_2_6",
+    "params": "high 2k 9:16",
+    "scene_ref": "BR01 still v1 (same workshop)"
+   }
+  ],
+  "BR03": [
+   {
+    "v": 1,
+    "job": "841f114d-5221-4b6b-9cbc-11e5154a418c",
+    "model": "gpt_image_2_6",
+    "params": "high 2k 9:16",
+    "scene_ref": "BR01 still v1 (same workshop)"
+   }
+  ],
+  "BR10": [
+   {
+    "v": 1,
+    "job": "abe923b6-cda7-4f17-9d11-1556bf532538",
+    "model": "gpt_image_2_6",
+    "params": "high 2k 9:16",
+    "scene_ref": "none: Pinterest 429"
+   }
+  ],
+  "BR11": [
+   {
+    "v": 1,
+    "job": "631550b6-a9e3-4f2a-a322-f8b50795bfc1",
+    "model": "gpt_image_2_6",
+    "params": "high 2k 9:16",
+    "scene_ref": "none: Pinterest 429"
+   }
+  ],
+  "BR06": [
+   {
+    "v": 1,
+    "job": "6dbfd8ed-68e0-4f78-bce2-3f4e5899eefe",
+    "model": "gpt_image_2_6",
+    "params": "high 2k 9:16",
+    "scene_ref": "none: Pinterest 429"
+   }
+  ],
+  "BR08": [
+   {
+    "v": 1,
+    "job": "73b19c51-d49a-4f8a-b027-90c622d4b46c",
+    "model": "gpt_image_2_6",
+    "params": "high 2k 9:16",
+    "scene_ref": "none: Pinterest 429"
+   },
+   {
+    "v": 2,
+    "job": "9c7f80a4-1d63-4ffe-9da3-ce085613e0c7",
+    "model": "gpt_image_2_6",
+    "params": "high 2k 9:16",
+    "why": "v1 clip: the bobble hat pom-pom reads as a face (detector hit at 2.5 s, face-like pattern by eye); painterly fur"
+   }
+  ],
+  "BR09": [
+   {
+    "v": 1,
+    "job": "5327e236-e420-4d40-b82a-fa60052f40c9",
+    "model": "gpt_image_2_6",
+    "params": "high 2k 9:16",
+    "scene_ref": "none: Pinterest 429"
+   }
+  ],
+  "BR14": [
+   {
+    "v": "r2a",
+    "job": "0c754bb3-a2c8-454e-8fc0-af706f48c55a",
+    "model": "gpt_image_2_6",
+    "params": "high 2k 9:16",
+    "scene_ref": "none: Pinterest returned 0 pins (2026-12-16 round 2)"
+   },
+   {
+    "v": "r2b",
+    "job": "c4a4f911-c9ba-49fe-8f23-cbb045e5a943",
+    "model": "gpt_image_2_6",
+    "params": "high 2k 9:16",
+    "scene_ref": "none: Pinterest returned 0 pins (2026-12-16 round 2)"
+   }
+  ],
+  "BR15": [
+   {
+    "v": "r2a",
+    "job": "109b3791-1c44-4dab-b5d2-05f14929373b",
+    "model": "gpt_image_2_6",
+    "params": "high 2k 9:16",
+    "scene_ref": "none: Pinterest returned 0 pins (2026-12-16 round 2)"
+   },
+   {
+    "v": "r2b",
+    "job": "bd150f8f-e45f-490b-b36e-d1c205af1293",
+    "model": "gpt_image_2_6",
+    "params": "high 2k 9:16",
+    "scene_ref": "none: Pinterest returned 0 pins (2026-12-16 round 2)"
+   },
+   {
+    "v": "r2c",
+    "job": "bc10eeaa-d778-4e4d-9d70-d739d930b18f",
+    "model": "gpt_image_2_6",
+    "params": "high 2k 9:16",
+    "scene_ref": "none: Pinterest returned 0 pins (2026-12-16 round 2)",
+    "why": "remake 1: other shoppers only as coat backs at the frame edges, heads out of frame"
+   },
+   {
+    "v": "r2d",
+    "job": "338dc07d-8e06-40a5-a8f5-a96cb9bf98bd",
+    "model": "gpt_image_2_6",
+    "params": "high 2k 9:16",
+    "scene_ref": "none: Pinterest returned 0 pins (2026-12-16 round 2)",
+    "why": "remake 1"
+   }
+  ],
+  "BR16": [
+   {
+    "v": "r2a",
+    "job": "3d043c7f-c4ad-4fd0-9853-e2bf5c6cdf13",
+    "model": "gpt_image_2_6",
+    "params": "high 2k 9:16",
+    "scene_ref": "none: Pinterest returned 0 pins (2026-12-16 round 2)"
+   },
+   {
+    "v": "r2b",
+    "job": "22476813-e329-43b3-b812-4daae37de9ec",
+    "model": "gpt_image_2_6",
+    "params": "high 2k 9:16",
+    "scene_ref": "none: Pinterest returned 0 pins (2026-12-16 round 2)"
+   },
+   {
+    "v": "r2c",
+    "job": "b2d1ea1c-f81b-454f-8f48-94ac1a40208f",
+    "model": "gpt_image_2_6",
+    "params": "high 2k 9:16",
+    "scene_ref": "none: Pinterest returned 0 pins (2026-12-16 round 2)",
+    "why": "remake 1: plain coats, no hoods / fur / pom-poms / backpacks"
+   },
+   {
+    "v": "r2d",
+    "job": "963f310a-64a9-4239-84cb-81094159b1f5",
+    "model": "gpt_image_2_6",
+    "params": "high 2k 9:16",
+    "scene_ref": "none: Pinterest returned 0 pins (2026-12-16 round 2)",
+    "why": "remake 1"
+   }
+  ],
+  "BR17": [
+   {
+    "v": "r2a",
+    "job": "a5646dcd-afce-4474-a89c-110a74b61772",
+    "model": "gpt_image_2_6",
+    "params": "high 2k 9:16",
+    "scene_ref": "none: Pinterest returned 0 pins (2026-12-16 round 2)"
+   },
+   {
+    "v": "r2b",
+    "job": "03915e13-687e-4481-bebe-717d886b201f",
+    "model": "gpt_image_2_6",
+    "params": "high 2k 9:16",
+    "scene_ref": "none: Pinterest returned 0 pins (2026-12-16 round 2)"
+   },
+   {
+    "v": "r2c",
+    "job": "aed944a7-d388-4bf6-881a-4cf96fa9457f",
+    "model": "gpt_image_2_6",
+    "params": "high 2k 9:16",
+    "scene_ref": "none: Pinterest returned 0 pins (2026-12-16 round 2)",
+    "why": "remake 1: passers so close their heads are above the frame"
+   },
+   {
+    "v": "r2d",
+    "job": "470299c9-3b9b-4e90-a844-5aca17e87f1a",
+    "model": "gpt_image_2_6",
+    "params": "high 2k 9:16",
+    "scene_ref": "none: Pinterest returned 0 pins (2026-12-16 round 2)",
+    "why": "remake 1"
+   }
+  ],
+  "BR18": [
+   {
+    "v": "r2a",
+    "job": "2690b335-03fe-4f1d-8a69-08dacbcd6c93",
+    "model": "gpt_image_2_6",
+    "params": "high 2k 9:16",
+    "scene_ref": "none: Pinterest returned 0 pins (2026-12-16 round 2)"
+   },
+   {
+    "v": "r2b",
+    "job": "2a958c13-b6db-46bf-bb77-b28924181d1d",
+    "model": "gpt_image_2_6",
+    "params": "high 2k 9:16",
+    "scene_ref": "none: Pinterest returned 0 pins (2026-12-16 round 2)"
+   },
+   {
+    "v": "r2c",
+    "job": "3e45f22b-d7fe-4aef-91dc-66c5c8173b07",
+    "model": "gpt_image_2_6",
+    "params": "high 2k 9:16",
+    "scene_ref": "none: Pinterest returned 0 pins (2026-12-16 round 2)",
+    "why": "remake 1"
+   },
+   {
+    "v": "r2d",
+    "job": "a58e2227-ea29-48d0-ad05-8b6abdc98569",
+    "model": "gpt_image_2_6",
+    "params": "high 2k 9:16",
+    "scene_ref": "none: Pinterest returned 0 pins (2026-12-16 round 2)",
+    "why": "remake 1"
+   },
+   {
+    "v": "r2e",
+    "job": "9dcd74bb-c632-440f-8410-9811458038da",
+    "model": "gpt_image_2_6",
+    "params": "high 2k 9:16",
+    "scene_ref": "none: Pinterest returned 0 pins (2026-12-16 round 2)",
+    "why": "remake 2: waist-height framing, her head above the frame"
+   },
+   {
+    "v": "r2f",
+    "job": "20c27cd2-7cc6-44cd-8b35-50f0ad36e831",
+    "model": "gpt_image_2_6",
+    "params": "high 2k 9:16",
+    "scene_ref": "none: Pinterest returned 0 pins (2026-12-16 round 2)",
+    "why": "remake 2"
+   }
+  ],
+  "BR19": [
+   {
+    "v": "r2a",
+    "job": "c03062cc-e779-4efb-a2e7-b2e499eb9f3d",
+    "model": "gpt_image_2_6",
+    "params": "high 2k 9:16",
+    "scene_ref": "none: Pinterest returned 0 pins (2026-12-16 round 2)"
+   },
+   {
+    "v": "r2b",
+    "job": "fbe06854-b011-41b2-90ec-8b15be8fe6e0",
+    "model": "gpt_image_2_6",
+    "params": "high 2k 9:16",
+    "scene_ref": "none: Pinterest returned 0 pins (2026-12-16 round 2)"
+   },
+   {
+    "v": "r2c",
+    "job": "2b632f17-ed3f-4a0b-a463-158d6095936e",
+    "model": "gpt_image_2_6",
+    "params": "high 2k 9:16",
+    "scene_ref": "none: Pinterest returned 0 pins (2026-12-16 round 2)",
+    "why": "remake 1: no glasses case (embossed mark), gloves instead"
+   },
+   {
+    "v": "r2d",
+    "job": "c7f854a2-fa52-425c-b94d-67320263f2b7",
+    "model": "gpt_image_2_6",
+    "params": "high 2k 9:16",
+    "scene_ref": "none: Pinterest returned 0 pins (2026-12-16 round 2)",
+    "why": "remake 1"
+   }
+  ],
+  "BR20": [
+   {
+    "v": "r2a",
+    "job": "594910fb-96e0-49c5-a0bf-7848c05a35ac",
+    "model": "gpt_image_2_6",
+    "params": "high 2k 9:16",
+    "scene_ref": "packshot + real back-pocket frame (BR20_back)"
+   },
+   {
+    "v": "r2b",
+    "job": "b6412f5f-d569-4906-8d2d-d2213bb095cb",
+    "model": "gpt_image_2_6",
+    "params": "high 2k 9:16",
+    "scene_ref": "packshot + real back-pocket frame (BR20_back)"
+   }
+  ]
+ },
+ "clips": {
+  "BR01": [
+   {
+    "v": 1,
+    "job": "40e08dc7-0308-457b-9552-939ce6a98331",
+    "start_still_v": 1,
+    "model": "kling4_0",
+    "params": "image-to-video 1080p 5s 9:16 sound off"
+   }
+  ],
+  "BR04": [
+   {
+    "v": 1,
+    "job": "0c821f20-ea28-4c12-8eab-916efe90b66f",
+    "start_still_v": 1,
+    "model": "kling4_0",
+    "params": "image-to-video 1080p 5s 9:16 sound off"
+   }
+  ],
+  "BR05": [
+   {
+    "v": 1,
+    "job": "2ca3febd-44e6-4512-859e-fdeac83bebc0",
+    "start_still_v": 1,
+    "model": "kling4_0",
+    "params": "image-to-video 1080p 5s 9:16 sound off"
+   }
+  ],
+  "BR07": [
+   {
+    "v": 1,
+    "job": "83d9d528-f679-4a5d-b2a9-260f9b94ed0b",
+    "start_still_v": 1,
+    "model": "kling4_0",
+    "params": "image-to-video 1080p 5s 9:16 sound off"
+   }
+  ],
+  "BR12": [
+   {
+    "v": 1,
+    "job": "c0b8a732-3df1-4f57-aca4-2c636eadbfc5",
+    "start_still_v": 1,
+    "model": "kling4_0",
+    "params": "image-to-video 1080p 5s 9:16 sound off"
+   }
+  ],
+  "BR13": [
+   {
+    "v": 1,
+    "job": "188df0ef-c7d7-47aa-8b3a-d2d3fc471edf",
+    "start_still_v": 1,
+    "model": "kling4_0",
+    "params": "image-to-video 1080p 5s 9:16 sound off"
+   }
+  ],
+  "BR02": [
+   {
+    "v": 1,
+    "job": "84b26cf9-a8be-4296-af14-155cbb949b95",
+    "start_still_v": 1,
+    "model": "kling4_0",
+    "params": "image-to-video 1080p 5s 9:16 sound off"
+   },
+   {
+    "v": 2,
+    "job": "2aeabe42-a6cc-48b3-84b2-707f72aee24d",
+    "start_still_v": 1,
+    "model": "kling4_0",
+    "params": "image-to-video 1080p 5s 9:16 sound off",
+    "why": "v1: the thread loops and moves unnaturally around 2.4 s"
+   }
+  ],
+  "BR03": [
+   {
+    "v": 1,
+    "job": "c066c80c-bf62-4cfa-9667-47b36e0f91ab",
+    "start_still_v": 1,
+    "model": "kling4_0",
+    "params": "image-to-video 1080p 5s 9:16 sound off"
+   }
+  ],
+  "BR06": [
+   {
+    "v": 1,
+    "job": "a7308c9f-ea21-4026-8368-dfc02af661f5",
+    "start_still_v": 1,
+    "model": "kling4_0",
+    "params": "image-to-video 1080p 5s 9:16 sound off"
+   }
+  ],
+  "BR08": [
+   {
+    "v": 1,
+    "job": "4eb13fd7-abf0-4f05-88fa-688d172351ef",
+    "start_still_v": 1,
+    "model": "kling4_0",
+    "params": "image-to-video 1080p 5s 9:16 sound off"
+   },
+   {
+    "v": 2,
+    "job": "481809e3-127e-4d95-bb43-9177d07e4d08",
+    "start_still_v": 2,
+    "model": "kling4_0",
+    "params": "image-to-video 1080p 5s 9:16 sound off"
+   }
+  ],
+  "BR09": [
+   {
+    "v": 1,
+    "job": "7e2f7c6f-f43b-4d3e-8ff6-a94690d234da",
+    "start_still_v": 1,
+    "model": "kling4_0",
+    "params": "image-to-video 1080p 5s 9:16 sound off"
+   }
+  ],
+  "BR10": [
+   {
+    "v": 1,
+    "job": "8349d04c-1f4e-46d1-b904-3eefa795614a",
+    "start_still_v": 1,
+    "model": "kling4_0",
+    "params": "image-to-video 1080p 5s 9:16 sound off"
+   },
+   {
+    "v": 2,
+    "job": "a81b646a-6922-49e7-9556-fb4f0adc188c",
+    "start_still_v": 1,
+    "model": "kling4_0",
+    "params": "image-to-video 1080p 5s 9:16 sound off",
+    "why": "v1: the drawer front hinges like a door while it closes (from ~1.8 s)"
+   }
+  ],
+  "BR11": [
+   {
+    "v": 1,
+    "job": "65288c54-4b89-4167-89a0-de7789b23c0d",
+    "start_still_v": 1,
+    "model": "kling4_0",
+    "params": "image-to-video 1080p 5s 9:16 sound off"
+   }
+  ],
+  "BR14": [
+   {
+    "v": "r2a",
+    "job": "d336b9a4-774b-4682-86b9-246833117898",
+    "start_still_v": "r2a",
+    "model": "kling4_0",
+    "params": "image-to-video 1080p 5s 9:16 sound off"
+   }
+  ],
+  "BR15": [
+   {
+    "v": "r2a",
+    "job": "28cb7383-e566-49f3-8eb6-50ca7b71f1ea",
+    "start_still_v": "r2a",
+    "model": "kling4_0",
+    "params": "image-to-video 1080p 5s 9:16 sound off"
+   },
+   {
+    "v": "r2b",
+    "job": "6724c33c-1b9f-4ecd-b8da-1d8090c09948",
+    "start_still_v": "r2b",
+    "model": "kling4_0",
+    "params": "image-to-video 1080p 5s 9:16 sound off"
+   },
+   {
+    "v": "r2c",
+    "job": "a8c21e0c-74ee-4158-b82c-a66e0f032702",
+    "start_still_v": "r2c",
+    "model": "kling4_0",
+    "params": "image-to-video 1080p 5s 9:16 sound off"
+   },
+   {
+    "v": "r2d",
+    "job": "58671609-9f66-488a-9349-428f5f48e7e1",
+    "start_still_v": "r2d",
+    "model": "kling4_0",
+    "params": "image-to-video 1080p 5s 9:16 sound off"
+   }
+  ],
+  "BR16": [
+   {
+    "v": "r2b1",
+    "job": "c440fce2-29c7-4063-889c-0127944fbc06",
+    "start_still_v": "r2b",
+    "model": "kling4_0",
+    "params": "image-to-video 1080p 5s 9:16 sound off"
+   },
+   {
+    "v": "r2b2",
+    "job": "62627a9d-7221-46bf-856b-2beef4181da2",
+    "start_still_v": "r2b",
+    "model": "kling4_0",
+    "params": "image-to-video 1080p 5s 9:16 sound off"
+   },
+   {
+    "v": "r2c",
+    "job": "d2f9cca3-b53a-4ccb-aaed-7305816b206d",
+    "start_still_v": "r2c",
+    "model": "kling4_0",
+    "params": "image-to-video 1080p 5s 9:16 sound off"
+   },
+   {
+    "v": "r2d",
+    "job": "c066f40b-e6fd-4d7d-aca6-b9aa98c4dbe6",
+    "start_still_v": "r2d",
+    "model": "kling4_0",
+    "params": "image-to-video 1080p 5s 9:16 sound off"
+   }
+  ],
+  "BR17": [
+   {
+    "v": "r2a",
+    "job": "b8d4efe0-dc23-4547-a75f-3292acdefbdf",
+    "start_still_v": "r2a",
+    "model": "kling4_0",
+    "params": "image-to-video 1080p 5s 9:16 sound off"
+   },
+   {
+    "v": "r2b",
+    "job": "0d99d608-da08-4bb8-9ad1-feb67ac69803",
+    "start_still_v": "r2b",
+    "model": "kling4_0",
+    "params": "image-to-video 1080p 5s 9:16 sound off"
+   },
+   {
+    "v": "r2c",
+    "job": "f6c85f40-e17d-4982-90a2-b17e033485c5",
+    "start_still_v": "r2c",
+    "model": "kling4_0",
+    "params": "image-to-video 1080p 5s 9:16 sound off"
+   },
+   {
+    "v": "r2d",
+    "job": "449da75d-1630-49c1-b326-f72354fdcf46",
+    "start_still_v": "r2d",
+    "model": "kling4_0",
+    "params": "image-to-video 1080p 5s 9:16 sound off"
+   }
+  ],
+  "BR18": [
+   {
+    "v": "r2b1",
+    "job": "9f9a6e59-fdd2-4cd5-96ee-3ac6c9ef85d7",
+    "start_still_v": "r2b",
+    "model": "kling4_0",
+    "params": "image-to-video 1080p 10s 9:16 sound off"
+   },
+   {
+    "v": "r2b2",
+    "job": "7e950bfc-53ed-49cb-b990-78a3214dc461",
+    "start_still_v": "r2b",
+    "model": "kling4_0",
+    "params": "image-to-video 1080p 10s 9:16 sound off"
+   },
+   {
+    "v": "r2c",
+    "job": "8c371ced-01b8-403d-b875-4955932bda38",
+    "start_still_v": "r2c",
+    "model": "kling4_0",
+    "params": "image-to-video 1080p 10s 9:16 sound off"
+   },
+   {
+    "v": "r2d",
+    "job": "2f07dc45-43f7-40e7-b93f-27d5144ca0e9",
+    "start_still_v": "r2d",
+    "model": "kling4_0",
+    "params": "image-to-video 1080p 10s 9:16 sound off"
+   },
+   {
+    "v": "r2e",
+    "job": "c231cec3-8c29-41e3-af50-85e82053a387",
+    "start_still_v": "r2e",
+    "model": "kling4_0",
+    "params": "image-to-video 1080p 10s 9:16 sound off"
+   },
+   {
+    "v": "r2f",
+    "job": "13eda142-9d38-47c2-81a1-74b97b561524",
+    "start_still_v": "r2f",
+    "model": "kling4_0",
+    "params": "image-to-video 1080p 10s 9:16 sound off"
+   }
+  ],
+  "BR19": [
+   {
+    "v": "r2a",
+    "job": "6054131e-dd18-4693-a33a-846a6daf5ce1",
+    "start_still_v": "r2a",
+    "model": "kling4_0",
+    "params": "image-to-video 1080p 5s 9:16 sound off"
+   },
+   {
+    "v": "r2c",
+    "job": "3ff0c12d-0611-48d6-8c6b-1a9bc9a739c3",
+    "start_still_v": "r2c",
+    "model": "kling4_0",
+    "params": "image-to-video 1080p 5s 9:16 sound off"
+   }
+  ],
+  "BR20": [
+   {
+    "v": "r2a",
+    "job": "ddd6275a-7d43-45b8-a95d-280aa59d4fc9",
+    "start_still_v": "r2a",
+    "model": "kling4_0",
+    "params": "image-to-video 1080p 5s 9:16 sound off"
+   },
+   {
+    "v": "r2b",
+    "job": "b1617bb0-ba7c-45cc-80ce-818b99615705",
+    "start_still_v": "r2b",
+    "model": "kling4_0",
+    "params": "image-to-video 1080p 5s 9:16 sound off"
+   }
+  ]
+ },
+ "rejected": {
+  "BR02_clip_v1": "the waxed thread forms an odd extra loop and moves on its own around 2.4 s (morph)",
+  "BR10_clip_v1": "the drawer front swings like a hinged door as it closes, from ~1.8 s (physically wrong, looks AI)",
+  "BR08_clip_v1": "the bobble-hat pom-pom shows a face-like pattern (YuNet hit at 2.5 s) and the fur looks painterly",
+  "BR15_clip_r2a": "from ~2.6 s a background shopper turns: glasses and profile visible",
+  "BR15_clip_r2b": "around 3.3-4 s the blonde shopper turns her head: a cheek shows",
+  "BR15_clip_r2d": "YuNet hits on the edge shopper (1.0 s, 4.9 s); c is cleaner",
+  "BR16_clip_r2b1": "YuNet hits (2 frames) on an olive fur-trim hood whose folds read as a face",
+  "BR16_clip_r2b2": "same olive hood: face-like folds, YuNet hits at 0.75 / 1.5 s",
+  "BR16_clip_r2d": "YuNet / Haar hits in the crowd; c is clean",
+  "BR17_clip_r2a": "a backpack with a white label patch at 0.5-1.5 s; a passer's cheek edge at ~2 s",
+  "BR17_clip_r2b": "a backpack with a logo patch; a passer's profile late in the clip",
+  "BR17_clip_r2d": "at 1.0 s a man's head fills the frame close to the lens",
+  "BR18_clip_r2b1": "the check happens at 6-9 s (outside the 5.2 s window); odd arm raise at 6 s; logo backpack at 8 s",
+  "BR18_clip_r2b2": "she turns her head down to the right: nose / profile at 2-6 s",
+  "BR18_clip_r2c": "a sliver of her cheek under the beanie at 3.1-4.5 s while she looks into the bag",
+  "BR18_clip_r2d": "she turns her head: profile at 2 s",
+  "BR18_clip_r2e": "a strap loop appears on the bag at ~6 s (morph); the check is outside the window",
+  "BR19_clip_r2a": "an embossed logo-like mark on the glasses case grows with the push-in (3-4 s)"
+ },
+ "kept": {
+  "BR01": {
+   "still_v": 1,
+   "clip_v": 1,
+   "file": "ai/clips/BR01.mp4"
+  },
+  "BR03": {
+   "still_v": 1,
+   "clip_v": 1,
+   "file": "ai/clips/BR03.mp4"
+  },
+  "BR04": {
+   "still_v": 1,
+   "clip_v": 1,
+   "file": "ai/clips/BR04.mp4"
+  },
+  "BR05": {
+   "still_v": 1,
+   "clip_v": 1,
+   "file": "ai/clips/BR05.mp4"
+  },
+  "BR07": {
+   "still_v": 1,
+   "clip_v": 1,
+   "file": "ai/clips/BR07.mp4"
+  },
+  "BR12": {
+   "still_v": 1,
+   "clip_v": 1,
+   "file": "ai/clips/BR12.mp4"
+  },
+  "BR13": {
+   "still_v": 1,
+   "clip_v": 1,
+   "file": "ai/clips/BR13.mp4"
+  },
+  "BR06": {
+   "still_v": 1,
+   "clip_v": 1,
+   "file": "ai/clips/BR06.mp4"
+  },
+  "BR09": {
+   "still_v": 1,
+   "clip_v": 1,
+   "file": "ai/clips/BR09.mp4"
+  },
+  "BR11": {
+   "still_v": 1,
+   "clip_v": 1,
+   "file": "ai/clips/BR11.mp4"
+  },
+  "BR02": {
+   "still_v": 1,
+   "clip_v": 2,
+   "file": "ai/clips/BR02.mp4"
+  },
+  "BR10": {
+   "still_v": 1,
+   "clip_v": 2,
+   "file": "ai/clips/BR10.mp4",
+   "note": "YuNet false hit on the scarf fringe at 4.8 s only (outside the ~2.4 s used); 0-2.5 s clean"
+  },
+  "BR08": {
+   "still_v": 2,
+   "clip_v": 2,
+   "file": "ai/clips/BR08.mp4"
+  },
+  "BR14": {
+   "still_v": "r2a",
+   "clip_v": "r2a",
+   "file": "ai/clips/BR14.mp4"
+  },
+  "BR15": {
+   "still_v": "r2c",
+   "clip_v": "r2c",
+   "file": "ai/clips/BR15.mp4",
+   "note": "remake 1"
+  },
+  "BR16": {
+   "still_v": "r2c",
+   "clip_v": "r2c",
+   "file": "ai/clips/BR16.mp4",
+   "note": "remake 1"
+  },
+  "BR17": {
+   "still_v": "r2c",
+   "clip_v": "r2c",
+   "file": "ai/clips/BR17.mp4",
+   "note": "remake 1"
+  },
+  "BR18": {
+   "still_v": "r2f",
+   "clip_v": "r2f",
+   "file": "ai/clips/BR18.mp4",
+   "note": "remake 2, 10 s; waist-height, no head in frame; YuNet false hit (score 0.70, hair/coat) on the first frames only, below the render check's 0.88"
+  },
+  "BR19": {
+   "still_v": "r2c",
+   "clip_v": "r2c",
+   "file": "ai/clips/BR19.mp4",
+   "note": "remake 1"
+  },
+  "BR20": {
+   "still_v": "r2a",
+   "clip_v": "r2a",
+   "file": "ai/clips/BR20.mp4"
+  }
+ },
+ "round2": {
+  "made_by": "video-producer B078 round 2 2026-12-16",
+  "pinterest": "pipeline/pinterest_refs.py returned 0 pins for every BR14-BR20 query (3 rounds): written real-scene descriptions + packshot instead"
+ }
+}

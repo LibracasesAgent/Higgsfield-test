@@ -1,0 +1,308 @@
+{
+  "reviewer": "qa-reviewer part B (P05-P07), round 2, 2026-12-16",
+  "scope": "LC_261216_HoboBag_Christmas_B078_P05_* / P06_* / P07_* (12 videos, re-rendered: P05 16:58-17:22, P06 17:51-17:57, P07 H1/H2/H4 16:17-16:33, P07 H3 18:00)",
+  "pass": true,
+  "summary": "PASS. Every round-1 blocker is gone at its new second: no faces (P06 H2 hook, P07 coral dress, cafe bystanders, the aisle child), no third-party wallet / card / cash, the problem lines show generic totes (BR19, BR14), the lipstick is shown, the offer card and the Meta copy match each story. The new AI clips BR14, BR15, BR16, BR19, BR20 show no face, no readable logo, and the generic totes do not look like our bag. Notes only: P06 H1 and P07 H1 open on the same frame; P07 runs 53-55 s; a peripheral 'Sure' label in P06's lipstick shot; P07 H3's keys are not visible in BR19.",
+  "how_checked": "decode (ffmpeg -xerror) of all 12; faster-whisper small.en transcripts diffed against the scripts; every shot of each H1 body at 4 frames (4 fps), the hooks and endings of H2-H4 at 4 fps, H2-H4 bodies compared with H1 frame by frame at the exact offsets; YuNet face scan of every extracted frame (every confident hit looked at: leather, gift wrap, hands, a figurine, a wall); BR14-BR16, BR19, BR20 frame by frame at full size; white-dress head turns at full size; natural-sound inserts with VAD (no speech); make_batch.py check: ok, 0 problems; shotmatch --coverage 100% on all 12 (self-declared 'planned'; by eye P05 about 97%, P06 about 95%, P07 about 97%); ad_copy.csv rows for P05-P07 read",
+  "ad_copy": "P05 'Think a bag needs a designer name to look expensive?' / 'No Designer Name Needed' / '50% Off + Free Matching Wallet'; P06 'You buy nice things for everyone else. This Christmas, put yourself on the list.' / 'Put Yourself on the List' / 'The Bag + Wallet for Half the Price'; P07 'Saving your nicest things for a day that never comes?' / 'Made to Be Carried Every Day'. Each is its own video's story; primary text 1 90 / 114 / 91 chars, headlines 23-35, descriptions 28 ('Free shipping on every order'); US English, no hype words, no emoji, no price figures, only packet facts (soft leather, gold zips, side zip for keys, sections, back pocket, free matching wallet, free shipping). OK.",
+  "files": {
+    "LC_261216_HoboBag_Christmas_B078_P05_H1_designer.mp4": {
+      "ok": true,
+      "problems": [],
+      "notes": [
+        "65.2 s; decodes (ffmpeg -xerror); voice = script word for word (faster-whisper vs tts_needed / ideas.json; only ASR spellings 'costs' and 'some day' differ); one voice (the proof-shot natural sounds carry no speech, VAD); offer card '50% OFF + FREE MATCHING WALLET', end card 50% OFF with bag + pouch; no dates; US English; no offer or CTA in any hook; 'Tap the link below.' only at the end",
+        "round-2 changes checked: 10.0-13.4 s BR02 (workshop bench) under 'In all that time, I've heard the same idea again and again'; 35.0-37.9 s 'I stitch every seam myself' now shows the stitched front seam (1w_YUX_1); 40.4-43.0 s BR20 (two blank cards in the back pocket, no logo, no cash, no face); 53.9-55.5 s BR15 gift shop (woman and shoppers from behind only, no readable labels); proof sound plays under 'Run your hand over it' (30.1 s)",
+        "by eye about 97% of the narration shows what is said; the myth line 'a bag only looks expensive if there's a designer name on it' (13.4-17.6 s) plays over our bag worn: neutral",
+        "hook: 1.24 s TTS pause at the colon (2.1-3.3 s), the hook line ends at 5.8 s (soft)",
+        "scorecard soft misses unchanged: speech 83%, pause 0.94 s, 1 repeat; face-scan hits are leather texture / hands (checked)"
+      ]
+    },
+    "LC_261216_HoboBag_Christmas_B078_P05_H2_designer.mp4": {
+      "ok": true,
+      "problems": [],
+      "notes": [
+        "62.0 s; decodes (ffmpeg -xerror); voice = script word for word (faster-whisper vs tts_needed / ideas.json; only ASR spellings 'costs' and 'some day' differ); one voice (the proof-shot natural sounds carry no speech, VAD); offer card '50% OFF + FREE MATCHING WALLET', end card 50% OFF with bag + pouch; no dates; US English; no offer or CTA in any hook; 'Tap the link below.' only at the end",
+        "hook 1J6TLYwW: woman in a white dress walking away, back of the head only; body = H1 body (frame difference 0.0-0.4)",
+        "the same shot (1J6TLYwW from 1.6 s) is also P07's body shot at 11.1-14.0 s: two projects of one batch share this picture (note)"
+      ]
+    },
+    "LC_261216_HoboBag_Christmas_B078_P05_H3_designer.mp4": {
+      "ok": true,
+      "problems": [],
+      "notes": [
+        "62.4 s; decodes (ffmpeg -xerror); voice = script word for word (faster-whisper vs tts_needed / ideas.json; only ASR spellings 'costs' and 'some day' differ); one voice (the proof-shot natural sounds carry no speech, VAD); offer card '50% OFF + FREE MATCHING WALLET', end card 50% OFF with bag + pouch; no dates; US English; no offer or CTA in any hook; 'Tap the link below.' only at the end",
+        "hook now opens on 1zg2CRMv (an arm holds the bag up by its strap against a brick wall) for 'hold this one first': a different first picture from H1 / H4; body = H1 body"
+      ]
+    },
+    "LC_261216_HoboBag_Christmas_B078_P05_H4_designer.mp4": {
+      "ok": true,
+      "problems": [],
+      "notes": [
+        "64.9 s; decodes (ffmpeg -xerror); voice = script word for word (faster-whisper vs tts_needed / ideas.json; only ASR spellings 'costs' and 'some day' differ); one voice (the proof-shot natural sounds carry no speech, VAD); offer card '50% OFF + FREE MATCHING WALLET', end card 50% OFF with bag + pouch; no dates; US English; no offer or CTA in any hook; 'Tap the link below.' only at the end",
+        "hook: finger on leather, gold zip, stitched seam (1GQ2ZD0p at 15.4 s), bag on the shoulder: every phrase has its picture; still opens on a hand on leather like H1 (weak hook test, soft); body = H1 body"
+      ]
+    },
+    "LC_261216_HoboBag_Christmas_B078_P06_H1_yourturn.mp4": {
+      "ok": true,
+      "problems": [],
+      "notes": [
+        "55.8 s; decodes (ffmpeg -xerror); voice = script word for word (faster-whisper vs tts_needed / ideas.json; only ASR spellings 'costs' and 'some day' differ); one voice (the proof-shot natural sounds carry no speech, VAD); offer card '50% OFF + FREE MATCHING WALLET', end card 50% OFF with bag + pouch; no dates; US English; no offer or CTA in any hook; 'Tap the link below.' only at the end",
+        "round-1 blockers gone: 10.8-14.9 s BR19 (an old worn canvas tote on a hallway bench by the front door: generic, nothing like our bag) and 14.9-18.2 s BR14 (a plain canvas tote, keys at the bottom, the phone under a scarf, blank cards) under the make-do / keys-at-the-bottom lines; 33.2-35.0 s the pink lipstick stands in the inner pocket; 36.8-39.2 s BR20 blank cards; 39.2-41.4 s 1Mtx32en (bag on a cafe chair, empty cafe, no faces); grocery aisle and its child gone (BR16 street from behind, no faces, no readable signs)",
+        "the zip proof sound now plays in H1 too (18.2 s, 21.9 s)",
+        "captions match the voice; 'against you keeps / your cards right where' (36.6-37.8 s), no broken 'you keeps' chunk",
+        "notes: 33.2-35.0 s a 'Sure' deodorant label is legible at the top of the lipstick shot (peripheral; crop lower if this is re-rendered); 44.6-47.2 s 1Xj54eAB: she turns her head, ear, earring and the sunglasses' arm and lens edge show, no eye, nose or mouth (back three-quarter view, accepted as in round 1)",
+        "hook opens on 1Ud2dhrP at 17.3 s, the same first frame as P07 H1 (two projects of one batch start on the same picture; a different opening for one of them would make the hook test cleaner) (non-blocking)",
+        "by eye about 95%; scorecard soft misses: speech 81%, pause 0.85 s, 2 repeats (continuations)"
+      ]
+    },
+    "LC_261216_HoboBag_Christmas_B078_P06_H2_yourturn.mp4": {
+      "ok": true,
+      "problems": [],
+      "notes": [
+        "55.8 s; decodes (ffmpeg -xerror); voice = script word for word (faster-whisper vs tts_needed / ideas.json; only ASR spellings 'costs' and 'some day' differ); one voice (the proof-shot natural sounds carry no speech, VAD); offer card '50% OFF + FREE MATCHING WALLET', end card 50% OFF with bag + pouch; no dates; US English; no offer or CTA in any hook; 'Tap the link below.' only at the end",
+        "round-1 face gone: the hook is BR15 (gift shop, the woman and the shopper in the blue puffer only from behind; no face in any frame); a first picture different from H1, H3, H4; body = H1 body (difference 0.0-4.6)",
+        "body notes as H1"
+      ]
+    },
+    "LC_261216_HoboBag_Christmas_B078_P06_H3_yourturn.mp4": {
+      "ok": true,
+      "problems": [],
+      "notes": [
+        "56.4 s; decodes (ffmpeg -xerror); voice = script word for word (faster-whisper vs tts_needed / ideas.json; only ASR spellings 'costs' and 'some day' differ); one voice (the proof-shot natural sounds carry no speech, VAD); offer card '50% OFF + FREE MATCHING WALLET', end card 50% OFF with bag + pouch; no dates; US English; no offer or CTA in any hook; 'Tap the link below.' only at the end",
+        "hook BR05 (bag on a chair by a table of wrapped presents); body = H1 body (difference 0.2-0.3 at the exact offset)",
+        "body notes as H1"
+      ]
+    },
+    "LC_261216_HoboBag_Christmas_B078_P06_H4_yourturn.mp4": {
+      "ok": true,
+      "problems": [],
+      "notes": [
+        "55.6 s; decodes (ffmpeg -xerror); voice = script word for word (faster-whisper vs tts_needed / ideas.json; only ASR spellings 'costs' and 'some day' differ); one voice (the proof-shot natural sounds carry no speech, VAD); offer card '50% OFF + FREE MATCHING WALLET', end card 50% OFF with bag + pouch; no dates; US English; no offer or CTA in any hook; 'Tap the link below.' only at the end",
+        "hook BR12 (bag with a red bow by the tree); body = H1 body",
+        "body notes as H1"
+      ]
+    },
+    "LC_261216_HoboBag_Christmas_B078_P07_H1_everyday.mp4": {
+      "ok": true,
+      "problems": [],
+      "notes": [
+        "54.9 s; decodes (ffmpeg -xerror); voice = script word for word (faster-whisper vs tts_needed / ideas.json; only ASR spellings 'costs' and 'some day' differ); one voice (the proof-shot natural sounds carry no speech, VAD); offer card '50% OFF + FREE MATCHING WALLET', end card 50% OFF with bag + pouch; no dates; US English; no offer or CTA in any hook; 'Tap the link below.' only at the end",
+        "round-1 blockers gone: 11.1-14.0 s 1J6TLYwW (white dress walking away, back of the head only; no face); 22.7-24.3 s 1Mtx32en empty cafe; 28.9-31.8 s 1SCQdB1B (the phone slides into the side zip, no other wallet in frame); 36.0-38.0 s BR20 blank cards",
+        "the zip proof sound now plays in H1 (24.3 s)",
+        "18.4-21.0 s 1Xj54eAB: head turn shows ear, earring, the sunglasses' arm and lens edge, no eye, nose or mouth (accepted as a back view)",
+        "length 54.9 s, under the 55 s target (soft; not 'too short'; voice-driven, do not cut or pad)",
+        "36.0-38.0 s 'for your cards and cash': cards shown, no cash (fine)",
+        "scorecard soft misses: speech 84%, pause 1.00 s, 1 repeat"
+      ]
+    },
+    "LC_261216_HoboBag_Christmas_B078_P07_H2_everyday.mp4": {
+      "ok": true,
+      "problems": [],
+      "notes": [
+        "54.2 s; decodes (ffmpeg -xerror); voice = script word for word (faster-whisper vs tts_needed / ideas.json; only ASR spellings 'costs' and 'some day' differ); one voice (the proof-shot natural sounds carry no speech, VAD); offer card '50% OFF + FREE MATCHING WALLET', end card 50% OFF with bag + pouch; no dates; US English; no offer or CTA in any hook; 'Tap the link below.' only at the end",
+        "hook now opens on 1dDMmLhB (the bag laid on the bed with jeans and a knit) for 'Saving your nicest things...': different from H1; body = H1 body (difference 0.1-4.0)",
+        "length 54.2 s, under 55 s (soft)"
+      ]
+    },
+    "LC_261216_HoboBag_Christmas_B078_P07_H3_everyday.mp4": {
+      "ok": true,
+      "problems": [],
+      "notes": [
+        "53.3 s; decodes (ffmpeg -xerror); voice = script word for word (faster-whisper vs tts_needed / ideas.json; only ASR spellings 'costs' and 'some day' differ); one voice (the proof-shot natural sounds carry no speech, VAD); offer card '50% OFF + FREE MATCHING WALLET', end card 50% OFF with bag + pouch; no dates; US English; no offer or CTA in any hook; 'Tap the link below.' only at the end",
+        "round-1 blocker gone: 0-1.47 s 'Keys sinking at the front door?' now plays over BR19 (a worn generic tote on a bench by the front door), not our bag; then 'I gave them their own zip' on our zip pocket",
+        "the keys themselves are not visible in BR19 (shotlist.md lists BR14 here, which shows keys at the bottom): optional improvement, not blocking",
+        "the render flag 'body differs from H1 (17.3)' is a false positive: frames match H1 at the exact body offset (difference 0.1-4.0)",
+        "length 53.3 s, under 55 s (soft)"
+      ]
+    },
+    "LC_261216_HoboBag_Christmas_B078_P07_H4_everyday.mp4": {
+      "ok": true,
+      "problems": [],
+      "notes": [
+        "54.2 s; decodes (ffmpeg -xerror); voice = script word for word (faster-whisper vs tts_needed / ideas.json; only ASR spellings 'costs' and 'some day' differ); one voice (the proof-shot natural sounds carry no speech, VAD); offer card '50% OFF + FREE MATCHING WALLET', end card 50% OFF with bag + pouch; no dates; US English; no offer or CTA in any hook; 'Tap the link below.' only at the end",
+        "hook unchanged (bag on the shoulder, grey blazer, head out of frame); body = H1 body",
+        "length 54.2 s, under 55 s (soft)"
+      ]
+    }
+  },
+  "round1": {
+    "reviewer": "qa-reviewer part B (P05-P07), 2026-12-16",
+    "scope": "LC_261216_HoboBag_Christmas_B078_P05_* / P06_* / P07_* (12 videos)",
+    "pass": false,
+    "summary": "P05 H1-H4 pass (notes only). P06 H1-H4 and P07 H1-H4 fail: real faces in the footage (P06 H2 hook, P07 body, cafe bystanders in both bodies, a child in the P06 aisle), our own bag shown under the problem lines (P06 body, P07 H3 hook), a Louis Vuitton Damier-style checkerboard wallet under the word 'wallet' (P07), a legible Monzo/Mastercard card with a euro note (P06, P07), and P06's offer card and Meta copy saying 'for her' in a buy-it-for-yourself story.",
+    "how_checked": "every file decoded (ffmpeg -xerror: all OK); audio transcribed with faster-whisper small.en and diffed against tts_needed.json / ideas.json (all 12 match word for word; only 'cost'~'costs' and 'someday'~'some day' are ASR spelling); every shot seen at 4 frames (H1 bodies at 4 fps, H2-H4 first 12 s and last 6 s at 4 fps), suspicious frames at full 1080x1920; YuNet face scan of every extracted frame; AI b-roll BR01-BR06, BR09, BR12 frame by frame vs the Dark Sienna packshot; natural-sound inserts checked with VAD (no speech); shotmatch --coverage run on every longform; make_batch.py check (compliance) ok, 0 problems; ad_copy.csv rows read.",
+    "shotmatch_coverage_tool": {
+      "P05H1": "100% (all 'planned': self-declared shows_line, not a check)",
+      "P05H2": "100%",
+      "P05H3": "100%",
+      "P05H4": "100%",
+      "P06H1": "100%",
+      "P06H2": "100%",
+      "P06H3": "100%",
+      "P06H4": "100%",
+      "P07H1": "100%",
+      "P07H2": "100%",
+      "P07H3": "100%",
+      "P07H4": "100%"
+    },
+    "coverage_by_eye": {
+      "P05": "about 92%: misses 'I've heard the same idea again and again' (cleaning-products aisle) and 'I stitch every seam myself' (a strap buckle)",
+      "P06": "about 83% (FAIL, under 90%): 10.8-18.2 s shows OUR bag under the make-do / keys-at-the-bottom problem lines (no keys, no phone shown), 33.2-35.0 s 'your lipstick' shows no lipstick",
+      "P07": "about 94%, but the shots carry the face / brand problems below"
+    },
+    "files": {
+      "LC_261216_HoboBag_Christmas_B078_P05_H1_designer.mp4": {
+        "ok": true,
+        "problems": [],
+        "notes": [
+          "65.2 s, decodes, voice = script (204/204 words), one voice, -14.1 LUFS LRA 2.5; scorecard soft misses: speech 83%, pause 0.94 s, 1 repeat",
+          "hook runs to 5.8 s: the TTS holds 1.24 s at the colon after 'expensive' (2.1-3.3 s); the hook should land in about 3 s",
+          "H1, H3 and H4 all open on a hand touching brown leather by a zip pull (H3 and H4 from the same 'feeling how smooth' table session): weak hook test; H3 'hold this one first' could open on 1YhwNw7J (the bag lifted off the table)",
+          "2.0-4.0 s caption 'soft leather and gold zips' over a pale champagne/silver-looking zip pull (clip 19-PoZr5P0); the spoken 'gold zips' lands on the warm gold zip at 4.0-6.2 s, so it reads acceptably",
+          "11.5-13.4 s 'I've heard the same idea again and again' over a woman in a cleaning-products aisle (LIBMAN packs on the shelves): unrelated picture",
+          "13.4-17.6 s the myth line 'a bag only looks expensive if there's a designer name on it' plays over OUR bag worn: neutral, not a contradiction",
+          "33.0-35.0 s 'the gold zip slides open smoothly' has no zip sound (only #14 carries natural sound); 35.0-37.9 s 'I stitch every seam myself' shows a strap buckle, not a seam",
+          "40.4-43.0 s euro banknotes + a card with a Mastercard mark go into the pocket (US ad); 52.3-53.9 s white dress with a small metal brand plate on the back; 52.9-53.3 s she turns her head left, ear and sunglasses arm only, no face",
+          "end card 62.6-65.2 s: The Luxury Hobo Bag, 50% OFF (the product's own %), bag + pouch packshot, elements between 255 and 1515 px (pipeline caption band 270-1500); offer card '50% OFF + FREE WALLET FOR HER' 60.2-63.4 s",
+          "ad_copy: primary_text_1 'Be honest: how long does it take you to find your keys?' is not this video's story (looks expensive / no designer name); headline_1 'Meet the Hobo Bag: Soft Leather' uses the rulebook's banned opener 'Meet the' and a feature name; limits ok (92 / 31 / 33 / 30 chars), US English, no hype words, 1 emoji"
+        ]
+      },
+      "LC_261216_HoboBag_Christmas_B078_P05_H2_designer.mp4": {
+        "ok": true,
+        "problems": [],
+        "notes": [
+          "62.0 s, decodes, voice = script, opens on a woman in a white dress walking away (back view, no face); scorecard soft misses: speech 82%, pause 0.94 s",
+          "body = H1 body (same edit list from BR01 on); all H1 body notes apply 3.2 s earlier",
+          "ad_copy as H1"
+        ]
+      },
+      "LC_261216_HoboBag_Christmas_B078_P05_H3_designer.mp4": {
+        "ok": true,
+        "problems": [],
+        "notes": [
+          "62.4 s, decodes, voice = script, hook ends 3.1 s; scorecard soft misses: speech 82%, pause 0.94 s",
+          "opens on clip 19-PoZr5P0 (hand on leather by a zip), the same picture H1 shows at 2.0 s and nearly the same as H4's opening: weak hook test (see H1 note)",
+          "body = H1 body, 2.8 s earlier; ad_copy as H1"
+        ]
+      },
+      "LC_261216_HoboBag_Christmas_B078_P05_H4_designer.mp4": {
+        "ok": true,
+        "problems": [],
+        "notes": [
+          "64.9 s, decodes, voice = script; hook ends about 5.6 s (0.74 s TTS pause after 'leather,'); scorecard soft misses: speech 80%, pause 0.94 s",
+          "opens on 10P7VEuW (finger on leather by a pale zip pull) under 'Soft leather,', then the gold zip, the stitching, the back pocket worn: every hook phrase has its own picture",
+          "body = H1 body, 0.33 s earlier; ad_copy as H1"
+        ]
+      },
+      "LC_261216_HoboBag_Christmas_B078_P06_H1_yourturn.mp4": {
+        "ok": false,
+        "problems": [
+          "10.83-18.17 s (chapter c2, all four versions): OUR Hobo Bag is shown under the problem lines. 10.8-14.9 s 'And for yourself, you make do. You tell yourself it's fine.' over a woman reading with our bag across her body (clip 1XHyroj2); 14.9-18.2 s 'Keys at the bottom, your phone under everything, every single day.' over our bag in black-and-white with a hand rummaging (clip 1tdhK5Rp; no keys, no phone visible). This reads as our bag being the messy one (PLAYBOOK 4r), 3 s before 'So here's one just for you' shows the same bag. FIX in _before_hooks/LC_261216_HoboBag_Christmas_B078_V06_yourturn.json, block c2: an AI b-roll of a plain unbranded tote with keys and a phone sunk at the bottom (hand digging, no face), or a generic bag on a hook for 'you make do'; never our bag; then projects.py expand and render --only P06",
+          "33.20-35.03 s 'and your lipstick doesn't roll around.' (clip 1AUluz7U from 2.2 s): no lipstick is ever visible, only the open bag, a hand going in, a 'Sure' deodorant and a gold bottle on the sill. FIX: start the shot at the moment the pink lipstick comes out (clip_index says about 2.75 s; check by eye), or another inside clip that shows a lipstick in its section",
+          "36.83-39.20 s 'keeps your cards right where you can feel them.' (clip 1ZgpbxwiY): a coral card with a fully legible 'monzo' wordmark, a second card with the Mastercard circles and a 10 euro note, centre frame for 2.4 s (third-party brands, euro cash in a US ad). FIX: another back-pocket clip with plain cards or no visible brand (e.g. 1JIEAwHH back-pocket keys clip at a different moment, or 1EvMG7FM if its card shows no logo)",
+          "39.20-41.40 s 'You'd tell your best friend to treat herself, wouldn't you?' (cafe clip 1U7B7nHc): real bystanders' faces in the background, a waiter in glasses (eyes, nose, mouth) and a man in a cap in profile, detected at 39.25-40.75 s. FIX: zoom/crop to the bag and the cup below the faces (focus about y 0.75) or swap the clip",
+          "about 6.05-6.33 s (end of the grocery shot, clip 1AriDjPf at 0.8 s): a small child in pink, further down the aisle, turns her face to the camera. FIX: start the shot at clip 0.3 s so it ends before about 3.3 s (recheck), or use another 'buying for everyone' picture",
+          "47.32-50.52 s offer card '50% OFF + FREE WALLET FOR HER' contradicts the story ('So here's one just for you', 'the nice thing is yours'). FIX: offer.sub in the V06 body spec -> '+ FREE MATCHING WALLET' (the Christmas theme's '[+ FREE {GIFT_W} FOR HER]', make_batch.py line 208)",
+          "ad_copy P06 (all four rows): primary_text_1 'The gift she'll use every day.' and primary_text_2 'Tap Shop Now to get one for her.' contradict the self-gift story the video tells. FIX: rewrite to the video's promise (e.g. 'When did you last buy something nice just for you?' / 'Treat yourself: 50% off + a free matching wallet.')"
+        ],
+        "notes": [
+          "55.8 s, decodes, voice = script (190/190 words), one voice, -14.1 LUFS; scorecard soft misses: speech 81%, pause 0.85 s, 2 repeats",
+          "no proof-shot natural sound in H1: it was rendered at 10:53 from an edit list without sfx, while H2-H4 (12:19-12:30) play the zip sound at 18.1 s and 21.9 s; re-render H1 for parity",
+          "0.0-3.47 s hook opens on clip 1NyzIbBW (woman in a pink vest at a clothes rack, back view; she turns to the camera later in the clip, PLAYBOOK 4q): H1's window 1.0-4.48 s of the clip shows no face",
+          "36.8 s caption break reads 'you keeps / your cards right where' (looks like a typo): break the caption after 'against you'",
+          "3.5-6.3 s Smithfield / Nathan's / Armour / Eckrich logos on the grocery freezer",
+          "Christmas is one touch ('So this Christmas, put yourself on the list too' over the bag in a gift box): ok; no dates, US English (mom), no offer in any hook, the offer and 'Tap the link below.' only at the end, end card 50% OFF"
+        ]
+      },
+      "LC_261216_HoboBag_Christmas_B078_P06_H2_yourturn.mp4": {
+        "ok": false,
+        "problems": [
+          "1.2-1.6 s, inside the hook: FACE. The woman in the pink/red vest turns to the camera (glasses, eyes, nose, mouth fully visible). The first shot is clip 1NyzIbBW from 3.6 s; the face is at clip time about 4.8-5.3 s. FIX in LC_261216_HoboBag_Christmas_B078_P06_H2_yourturn.json: replace both hook shots with a face-free picture that is not H1's opening (H1 already opens on this clip at 1.0 s, so H2's first frame is the same picture anyway), e.g. BR06 (the wrapped gifts for others) or a 'shopping for everyone' back view; mark 1NyzIbBW in clip_index as a face from about 4.5 s",
+          "same body problems as P06 H1, 0.04 s earlier: our bag under the problem lines 10.79-18.13 s; no lipstick 33.16-34.99 s; Monzo/Mastercard card + euro note 36.79-39.16 s; cafe bystander faces 39.16-41.36 s; child's face in the aisle about 6.0-6.3 s; 'FREE WALLET FOR HER' offer card from 47.28 s; ad copy 'for her'"
+        ],
+        "notes": [
+          "55.8 s, decodes, voice = script; scorecard soft misses: speech 81%, pause 0.85 s",
+          "body = H1 body (frame difference 1.5 on qa/P06.jpg, 0.1-0.3 on my check)"
+        ]
+      },
+      "LC_261216_HoboBag_Christmas_B078_P06_H3_yourturn.mp4": {
+        "ok": false,
+        "problems": [
+          "same body problems as P06 H1, 0.56 s later: our bag under the problem lines 11.39-18.73 s; child's face in the aisle about 6.6-6.9 s (detected 6.75 s); no lipstick 33.76-35.59 s; Monzo/Mastercard card + euro note 37.39-39.76 s; cafe bystander faces 39.76-41.96 s; 'FREE WALLET FOR HER' offer card from 47.88 s; ad copy 'for her'. Fixes as P06 H1 (body spec V06 + projects.py expand)"
+        ],
+        "notes": [
+          "56.4 s, decodes, voice = script; hook BR05 (the bag hung on a chair by a table of wrapped presents) shows what 'Presents for everyone on your list, and nothing for you?' says; the AI bag holds the real bag's V-seam, tassels, buckle; no person",
+          "scorecard soft misses: speech 81%, pause 0.86 s"
+        ]
+      },
+      "LC_261216_HoboBag_Christmas_B078_P06_H4_yourturn.mp4": {
+        "ok": false,
+        "problems": [
+          "same body problems as P06 H1, 0.27 s earlier: our bag under the problem lines 10.56-17.90 s; child's face in the aisle about 5.8-6.07 s; no lipstick 32.93-34.76 s; Monzo/Mastercard card + euro note 36.56-38.93 s; cafe bystander faces 38.93-41.13 s; 'FREE WALLET FOR HER' offer card from 47.05 s; ad copy 'for her'. Fixes as P06 H1"
+        ],
+        "notes": [
+          "55.6 s, decodes, voice = script; hook BR12 (the bag with a red bow by a lit tree) for 'How to put yourself on your own Christmas list.': fine, the bag turns without morphing",
+          "scorecard soft misses: speech 80%, pause 0.85 s, 2 repeats"
+        ]
+      },
+      "LC_261216_HoboBag_Christmas_B078_P07_H1_everyday.mp4": {
+        "ok": false,
+        "problems": [
+          "12.8-13.75 s 'Please don't save it for special occasions.' (shot 11.13-14.00 s, clip 1OQfAeie = IMG_0787.MOV from 0.4 s): FACE. The woman in the coral dress lifts into frame: lips, chin, nose tip, smiling (detector 0.87-0.92 at 12.75-13.25 s); it is also on qa/P07.jpg at 13.9 s. The face is at clip time about 2.0-3.27 s. FIX in _before_hooks/LC_261216_HoboBag_Christmas_B078_V07_everyday.json block c2: use a face-free worn clip for the whole 2.87 s (e.g. 1rW8joq7 walking away, or 1U7pNA6k at the hip), or this clip only to 1.9 s plus a second face-free shot; mark 1OQfAeie in clip_index as a face from 1.9 s",
+          "28.93-31.0 s 'Your phone and wallet each get their own place inside,' (clip 1JOPtTWz from 12.2 s): a brown checkerboard wallet in the Louis Vuitton Damier pattern lies by the bag, on the word 'wallet' (another brand's signature pattern; our offer's wallet is the matching pouch). FIX: another inside/packing moment that shows only our bag and plain items (e.g. 1x-9cSXe inside sections, or 1sGO4rEV), or the matching pouch going in",
+          "22.73-24.27 s 'to lunch with your sister.' (cafe clip 1U7B7nHc): bystanders' faces in the background (waiter in glasses, a man in a cap in profile), detected 22.75-24.0 s. FIX: crop below the faces or swap the clip",
+          "36.00-38.03 s 'for your cards and cash.' (clip 1ZgpbxwiY): legible 'monzo' card, a Mastercard mark and a 10 euro note, centre frame. FIX: a back-pocket clip with plain cards / no brand",
+          "ad_copy P07 is fine; no copy problem"
+        ],
+        "notes": [
+          "54.9 s: under the 55-80 s target (soft flag 'length 54.9s', not 'too short'; the voice sets the length, nothing was cut: report it, do not cut or pad)",
+          "voice = script (190 words), one voice, -14.0 LUFS; scorecard soft misses: speech 84%, pause 1.00 s, 1 repeat; pause 1.06 s at 28.0 s between chapters",
+          "no proof-shot natural sound in H1 (rendered 10:56 from an edit list without sfx; H2-H4 play the side-zip sound on 'Your keys get a zip of their own'): re-render H1 for parity",
+          "25.7-28.9 s 'so they're in your hand before you reach the front door.' shows keys in hand, then fingers going into the back pocket: no door; acceptable",
+          "AI b-roll BR01, BR02, BR03 (Susan's workshop, objects only), BR04 (bag in a gift box), BR09 (closet door closing on the boxed bag), BR12 (bag by the tree): the real bag (V-seam, tassels, gold hardware), no people, no morphing; BR01 at zoom 1.3 crops the handle (push-in), fine",
+          "Susan's lines stay inside the approved story (three decades, the workshop closing for good, the last ones she'll make, 50% off + matching wallet); turn to the viewer before the offer ('let this be the one you use'); end card 50% OFF; no dates; US English",
+          "body-differs flag on H3 (17.4) is false: H3's frames match H1 at the same body time (difference 0.2)"
+        ]
+      },
+      "LC_261216_HoboBag_Christmas_B078_P07_H2_everyday.mp4": {
+        "ok": false,
+        "problems": [
+          "same body problems as P07 H1, 0.74 s earlier: coral-dress face about 12.06-13.01 s; Damier-pattern wallet 28.19-30.26 s; cafe bystander faces 21.99-23.53 s; Monzo/Mastercard + euro note 35.26-37.29 s. Fixes as P07 H1",
+          "0.0-3.73 s the hook opens on the identical picture as H1 (clip 1Ud2dhrP from 17.3 s, the same first frame), although plan.json gave P07H2 the shot 1pwD5FXA8 at 1.0 s. Two of the four hook versions start on the same frame. FIX in LC_261216_HoboBag_Christmas_B078_P07_H2_everyday.json: restore the planned opening shot or another face-free picture that fits 'Saving your nicest things for a special day that never comes?' (e.g. BR09, the boxed bag on the closet shelf)"
+        ],
+        "notes": [
+          "54.2 s: under the 55 s target (soft, not 'too short')",
+          "voice = script; scorecard soft misses: speech 83%, pause 1.00 s; hook pause 1.08 s at 3.2 s before 'I'm Susan'"
+        ]
+      },
+      "LC_261216_HoboBag_Christmas_B078_P07_H3_everyday.mp4": {
+        "ok": false,
+        "problems": [
+          "0.0-1.47 s hook 'Keys sinking at the front door?' plays over OUR bag in black-and-white, worn, with hands going into it (clip 1JlS7-Gl): our bag under the problem line (PLAYBOOK 4r), and the hook names keys and a front door the picture does not show. FIX in LC_261216_HoboBag_Christmas_B078_P07_H3_everyday.json: a plain unbranded bag with keys sunk at the bottom by a front door (AI b-roll, no face, no hands in close-up) for 0-1.47 s, then 'I gave them their own zip' on our side zip as now",
+          "same body problems as P07 H1, 1.64 s earlier: coral-dress face about 11.16-12.11 s (detected 11.25-11.75 s); cafe bystander faces 21.09-22.63 s; Damier-pattern wallet 27.29-29.36 s; Monzo/Mastercard + euro note 34.36-36.39 s. Fixes as P07 H1"
+        ],
+        "notes": [
+          "53.3 s: under the 55 s target (soft, not 'too short')",
+          "voice = script; scorecard soft misses: speech 83%, pause 1.00 s; the render flag 'body differs from H1 (17.4)' is a false positive (frames match H1 at the same body time, difference 0.2)"
+        ]
+      },
+      "LC_261216_HoboBag_Christmas_B078_P07_H4_everyday.mp4": {
+        "ok": false,
+        "problems": [
+          "same body problems as P07 H1, 0.70 s earlier: coral-dress face about 12.1-13.05 s; cafe bystander faces 22.03-23.57 s; Damier-pattern wallet 28.23-30.30 s; Monzo/Mastercard + euro note 35.30-37.33 s. Fixes as P07 H1"
+        ],
+        "notes": [
+          "54.2 s: under the 55 s target (soft, not 'too short')",
+          "hook 'This hobo bag belongs on your shoulder, not in your closet.' over the bag on a shoulder (grey blazer, head out of frame): good",
+          "voice = script; scorecard soft misses: speech 83%, pause 1.00 s"
+        ]
+      }
+    },
+    "batch_level": {
+      "compliance": "python3 pipeline/make_batch.py check --out /tmp/run/wk3-hobo: ok, 420 lines checked, 0 problems",
+      "story_system": "P05 remakes raw33_H5 (Susan, first person), P06 the live Ad Library ad 'Been waiting for the right price...', P07 198-H2 (Susan); no invented person; each ends on why the bag fits the viewer before the offer. Susan's claims stay inside the approved transcripts (raw198_H5: 'Every seam is stitched by my own hands', closing the workshop, the last bags).",
+      "clip_index_corrections_needed": "1OQfAeie (IMG_0787.MOV) shows a face from about 1.9 s; 1NyzIbBW shows a face at about 4.5-5.5 s (PLAYBOOK 4q said 3.3 s); 1U7B7nHc (cafe) has bystander faces in the background; 1AriDjPf (grocery) shows a child's face at about 3.3-3.7 s; 1JOPtTWz carries a Damier-pattern wallet; 1ZgpbxwiY carries a Monzo card",
+      "ad_copy_limits": "all P05-P07 rows within Meta limits (primary text 1: 92 / 67 / 83 chars; headlines 28-35; descriptions 13-30), US English ('colors'), no 'perfect' / 'Sorted', 1 emoji, no prices, no dates"
+    }
+  }
+}

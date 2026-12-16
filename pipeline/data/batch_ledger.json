@@ -7127,7 +7127,297 @@
    "projects": 7,
    "hooks": 4,
    "seed": 1,
-   "status": "planned"
+   "status": "uploaded",
+   "folder": "B078 – 2026-12-16 – Hobo Bag Christmas – 7 projects",
+   "link": "https://drive.google.com/drive/folders/1rrOdxOhwG6tMJbmKJiEzmJZGTPQRH7mc",
+   "ads": [
+    {
+     "name": "LC_261216_HoboBag_Christmas_B078_P01_H1_organized",
+     "kind": "video",
+     "fp": "v|this might be the most organized bag you'll ever carry.|",
+     "label": "This might be the most organized bag you'll ever carry.",
+     "flags": [
+      "scorecard: speech 77% (target >= 85%); 1 repeated shots (target <= 0)",
+      "footage unverified: 1 shot(s) under a feature line come from unlabelled sources: look at qa/P01H1.jpg"
+     ]
+    },
+    {
+     "name": "LC_261216_HoboBag_Christmas_B078_P01_H2_organized",
+     "kind": "video",
+     "fp": "v|coffee in one hand, and your card's at the bottom again?|",
+     "label": "Coffee in one hand, and your card's at the bottom again?",
+     "flags": [
+      "scorecard: speech 77% (target >= 85%); 1 repeated shots (target <= 0)",
+      "footage unverified: 3 shot(s) under a feature line come from unlabelled sources: look at qa/P01H2.jpg"
+     ]
+    },
+    {
+     "name": "LC_261216_HoboBag_Christmas_B078_P01_H3_organized",
+     "kind": "video",
+     "fp": "v|most bags turn into one big pile by lunch. watch this one.|",
+     "label": "Most bags turn into one big pile by lunch. Watch this one.",
+     "flags": [
+      "scorecard: speech 77% (target >= 85%); 1 repeated shots (target <= 0)",
+      "footage unverified: 1 shot(s) under a feature line come from unlabelled sources: look at qa/P01H3.jpg"
+     ]
+    },
+    {
+     "name": "LC_261216_HoboBag_Christmas_B078_P01_H4_organized",
+     "kind": "video",
+     "fp": "v|car, cafe, shops, home: one bag, and everything stays in its place.|",
+     "label": "Car, cafe, shops, home: one bag, and everything stays in its place.",
+     "flags": [
+      "scorecard: speech 75% (target >= 85%); 1 repeated shots (target <= 0)",
+      "footage unverified: 1 shot(s) under a feature line come from unlabelled sources: look at qa/P01H4.jpg"
+     ]
+    },
+    {
+     "name": "LC_261216_HoboBag_Christmas_B078_P02_H1_notgear",
+     "kind": "video",
+     "fp": "v|thought a safe bag had to look like travel gear?|",
+     "label": "Thought a safe bag had to look like travel gear?",
+     "flags": [
+      "scorecard: speech 79% (target >= 85%); 1 repeated shots (target <= 0)"
+     ]
+    },
+    {
+     "name": "LC_261216_HoboBag_Christmas_B078_P02_H2_notgear",
+     "kind": "video",
+     "fp": "v|your cards go in a pocket on the back that nobody sees.|",
+     "label": "Your cards go in a pocket on the back that nobody sees.",
+     "flags": [
+      "scorecard: speech 79% (target >= 85%); 1 repeated shots (target <= 0)",
+      "footage unverified: 1 shot(s) under a feature line come from unlabelled sources: look at qa/P02H2.jpg"
+     ]
+    },
+    {
+     "name": "LC_261216_HoboBag_Christmas_B078_P02_H3_notgear",
+     "kind": "video",
+     "fp": "v|unlike most travel bags, this one just looks like a handbag.|",
+     "label": "Unlike most travel bags, this one just looks like a handbag.",
+     "flags": [
+      "scorecard: speech 79% (target >= 85%); 1 repeated shots (target <= 0)"
+     ]
+    },
+    {
+     "name": "LC_261216_HoboBag_Christmas_B078_P02_H4_notgear",
+     "kind": "video",
+     "fp": "v|crowded sidewalk, both hands free, and your cards sit flat against you.|",
+     "label": "Crowded sidewalk, both hands free, and your cards sit flat against you.",
+     "flags": [
+      "scorecard: speech 77% (target >= 85%); 1 repeated shots (target <= 0)",
+      "footage unverified: 1 shot(s) under a feature line come from unlabelled sources: look at qa/P02H4.jpg"
+     ]
+    },
+    {
+     "name": "LC_261216_HoboBag_Christmas_B078_P03_H1_borrowed",
+     "kind": "video",
+     "fp": "v|warning: your daughter will borrow this bag and never give it back.|",
+     "label": "Warning: your daughter will borrow this bag and never give it back.",
+     "flags": [
+      "scorecard: speech 79% (target >= 85%); pause 0.90s (target <= 0.8 s); 1 repeated shots (target <= 0)"
+     ]
+    },
+    {
+     "name": "LC_261216_HoboBag_Christmas_B078_P03_H2_borrowed",
+     "kind": "video",
+     "fp": "v|is your bag missing from the hook by the door again?|",
+     "label": "Is your bag missing from the hook by the door again?",
+     "flags": [
+      "length 54.4s (want 55-85s)",
+      "scorecard: speech 79% (target >= 85%); pause 0.86s (target <= 0.8 s); 1 repeated shots (target <= 0)"
+     ]
+    },
+    {
+     "name": "LC_261216_HoboBag_Christmas_B078_P03_H3_borrowed",
+     "kind": "video",
+     "fp": "v|watch how your daughter wears the bag she called a mom bag.|",
+     "label": "Watch how your daughter wears the bag she called a mom bag.",
+     "flags": [
+      "scorecard: speech 80% (target >= 85%); pause 0.86s (target <= 0.8 s); 1 repeated shots (target <= 0)",
+      "body differs from H1 (body match 16.9; under 10 = the same body): look at qa/P03.jpg"
+     ]
+    },
+    {
+     "name": "LC_261216_HoboBag_Christmas_B078_P03_H4_borrowed",
+     "kind": "video",
+     "fp": "v|your daughter comes for lunch and leaves wearing your bag.|",
+     "label": "Your daughter comes for lunch and leaves wearing your bag.",
+     "flags": [
+      "length 54.0s (want 55-85s)",
+      "scorecard: speech 79% (target >= 85%); pause 0.86s (target <= 0.8 s); 1 repeated shots (target <= 0)"
+     ]
+    },
+    {
+     "name": "LC_261216_HoboBag_Christmas_B078_P04_H1_unboxed",
+     "kind": "video",
+     "fp": "v|she'll open this and find a gold zip on each side.|",
+     "label": "She'll open this and find a gold zip on each side.",
+     "flags": [
+      "length 52.7s (want 55-85s)",
+      "scorecard: speech 85% (target >= 85%); pause 0.93s (target <= 0.8 s); 1 repeated shots (target <= 0)"
+     ]
+    },
+    {
+     "name": "LC_261216_HoboBag_Christmas_B078_P04_H2_unboxed",
+     "kind": "video",
+     "fp": "v|know someone whose phone always sinks to the bottom of her bag?|",
+     "label": "Know someone whose phone always sinks to the bottom of her bag?",
+     "flags": [
+      "length 52.1s (want 55-85s)",
+      "scorecard: pause 0.89s (target <= 0.8 s); 1 repeated shots (target <= 0)",
+      "footage unverified: 2 shot(s) under a feature line come from unlabelled sources: look at qa/P04H2.jpg"
+     ]
+    },
+    {
+     "name": "LC_261216_HoboBag_Christmas_B078_P04_H3_unboxed",
+     "kind": "video",
+     "fp": "v|most gifts end up in a drawer. this one rides on her shoulder.|",
+     "label": "Most gifts end up in a drawer. This one rides on her shoulder.",
+     "flags": [
+      "length 53.0s (want 55-85s)",
+      "scorecard: speech 85% (target >= 85%); pause 0.89s (target <= 0.8 s); 1 repeated shots (target <= 0)",
+      "footage unverified: 2 shot(s) under a feature line come from unlabelled sources: look at qa/P04H3.jpg",
+      "body differs from H1 (body match 10.1; under 10 = the same body): look at qa/P04.jpg"
+     ]
+    },
+    {
+     "name": "LC_261216_HoboBag_Christmas_B078_P04_H4_unboxed",
+     "kind": "video",
+     "fp": "v|she'll turn it around and find a hidden pocket on the back.|",
+     "label": "She'll turn it around and find a hidden pocket on the back.",
+     "flags": [
+      "length 52.2s (want 55-85s)",
+      "scorecard: pause 0.89s (target <= 0.8 s); 1 repeated shots (target <= 0)",
+      "footage unverified: 2 shot(s) under a feature line come from unlabelled sources: look at qa/P04H4.jpg"
+     ]
+    },
+    {
+     "name": "LC_261216_HoboBag_Christmas_B078_P05_H1_designer",
+     "kind": "video",
+     "fp": "v|the truth about looking expensive: soft leather and gold zips.|",
+     "label": "The truth about looking expensive: soft leather and gold zips.",
+     "flags": [
+      "scorecard: speech 83% (target >= 85%); pause 0.94s (target <= 0.8 s); 1 repeated shots (target <= 0)",
+      "footage unverified: 2 shot(s) under a feature line come from unlabelled sources: look at qa/P05H1.jpg"
+     ]
+    },
+    {
+     "name": "LC_261216_HoboBag_Christmas_B078_P05_H2_designer",
+     "kind": "video",
+     "fp": "v|think a bag needs a designer name to look expensive?|",
+     "label": "Think a bag needs a designer name to look expensive?",
+     "flags": [
+      "scorecard: speech 82% (target >= 85%); pause 0.94s (target <= 0.8 s); 1 repeated shots (target <= 0)",
+      "footage unverified: 2 shot(s) under a feature line come from unlabelled sources: look at qa/P05H2.jpg"
+     ]
+    },
+    {
+     "name": "LC_261216_HoboBag_Christmas_B078_P05_H3_designer",
+     "kind": "video",
+     "fp": "v|before you spend on a designer bag, hold this one first.|",
+     "label": "Before you spend on a designer bag, hold this one first.",
+     "flags": [
+      "scorecard: speech 82% (target >= 85%); pause 0.94s (target <= 0.8 s); 1 repeated shots (target <= 0)",
+      "footage unverified: 2 shot(s) under a feature line come from unlabelled sources: look at qa/P05H3.jpg"
+     ]
+    },
+    {
+     "name": "LC_261216_HoboBag_Christmas_B078_P05_H4_designer",
+     "kind": "video",
+     "fp": "v|soft leather, gold zips, even seams: no designer name needed.|",
+     "label": "Soft leather, gold zips, even seams: no designer name needed.",
+     "flags": [
+      "scorecard: speech 80% (target >= 85%); pause 0.94s (target <= 0.8 s); 1 repeated shots (target <= 0)",
+      "footage unverified: 2 shot(s) under a feature line come from unlabelled sources: look at qa/P05H4.jpg"
+     ]
+    },
+    {
+     "name": "LC_261216_HoboBag_Christmas_B078_P06_H1_yourturn",
+     "kind": "video",
+     "fp": "v|when did you last buy something nice just for you?|",
+     "label": "When did you last buy something nice just for you?",
+     "flags": [
+      "scorecard: speech 81% (target >= 85%); pause 0.85s (target <= 0.8 s); 2 repeated shots (target <= 0)",
+      "footage unverified: 1 shot(s) under a feature line come from unlabelled sources: look at qa/P06H1.jpg"
+     ]
+    },
+    {
+     "name": "LC_261216_HoboBag_Christmas_B078_P06_H2_yourturn",
+     "kind": "video",
+     "fp": "v|to the woman who buys the nice things for everyone else.|",
+     "label": "To the woman who buys the nice things for everyone else.",
+     "flags": [
+      "scorecard: speech 81% (target >= 85%); pause 0.85s (target <= 0.8 s); 4 repeated shots (target <= 0)",
+      "footage unverified: 1 shot(s) under a feature line come from unlabelled sources: look at qa/P06H2.jpg"
+     ]
+    },
+    {
+     "name": "LC_261216_HoboBag_Christmas_B078_P06_H3_yourturn",
+     "kind": "video",
+     "fp": "v|presents for everyone on your list, and nothing for you?|",
+     "label": "Presents for everyone on your list, and nothing for you?",
+     "flags": [
+      "scorecard: speech 81% (target >= 85%); pause 0.86s (target <= 0.8 s); 1 repeated shots (target <= 0)",
+      "footage unverified: 2 shot(s) under a feature line come from unlabelled sources: look at qa/P06H3.jpg"
+     ]
+    },
+    {
+     "name": "LC_261216_HoboBag_Christmas_B078_P06_H4_yourturn",
+     "kind": "video",
+     "fp": "v|how to put yourself on your own christmas list.|",
+     "label": "How to put yourself on your own Christmas list.",
+     "flags": [
+      "scorecard: speech 80% (target >= 85%); pause 0.85s (target <= 0.8 s); 3 repeated shots (target <= 0)",
+      "footage unverified: 1 shot(s) under a feature line come from unlabelled sources: look at qa/P06H4.jpg"
+     ]
+    },
+    {
+     "name": "LC_261216_HoboBag_Christmas_B078_P07_H1_everyday",
+     "kind": "video",
+     "fp": "v|one thing i ask of everyone who buys this bag: carry it.|",
+     "label": "One thing I ask of everyone who buys this bag: carry it.",
+     "flags": [
+      "length 54.9s (want 55-85s)",
+      "scorecard: speech 84% (target >= 85%); pause 1.00s (target <= 0.8 s); 1 repeated shots (target <= 0)",
+      "footage unverified: 2 shot(s) under a feature line come from unlabelled sources: look at qa/P07H1.jpg"
+     ]
+    },
+    {
+     "name": "LC_261216_HoboBag_Christmas_B078_P07_H2_everyday",
+     "kind": "video",
+     "fp": "v|saving your nicest things for a special day that never comes?|",
+     "label": "Saving your nicest things for a special day that never comes?",
+     "flags": [
+      "length 54.2s (want 55-85s)",
+      "scorecard: speech 83% (target >= 85%); pause 1.00s (target <= 0.8 s); 1 repeated shots (target <= 0)",
+      "footage unverified: 2 shot(s) under a feature line come from unlabelled sources: look at qa/P07H2.jpg"
+     ]
+    },
+    {
+     "name": "LC_261216_HoboBag_Christmas_B078_P07_H3_everyday",
+     "kind": "video",
+     "fp": "v|keys sinking at the front door? i gave them their own zip.|",
+     "label": "Keys sinking at the front door? I gave them their own zip.",
+     "flags": [
+      "length 53.3s (want 55-85s)",
+      "scorecard: speech 83% (target >= 85%); pause 1.00s (target <= 0.8 s); 1 repeated shots (target <= 0)",
+      "footage unverified: 2 shot(s) under a feature line come from unlabelled sources: look at qa/P07H3.jpg",
+      "body differs from H1 (body match 17.3; under 10 = the same body): look at qa/P07.jpg"
+     ]
+    },
+    {
+     "name": "LC_261216_HoboBag_Christmas_B078_P07_H4_everyday",
+     "kind": "video",
+     "fp": "v|this hobo bag belongs on your shoulder, not in your closet.|",
+     "label": "This hobo bag belongs on your shoulder, not in your closet.",
+     "flags": [
+      "length 54.2s (want 55-85s)",
+      "scorecard: speech 83% (target >= 85%); pause 1.00s (target <= 0.8 s); 1 repeated shots (target <= 0)",
+      "footage unverified: 2 shot(s) under a feature line come from unlabelled sources: look at qa/P07H4.jpg"
+     ]
+    }
+   ]
   }
  ],
  "next": 79

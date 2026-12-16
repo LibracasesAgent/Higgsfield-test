@@ -1,0 +1,1011 @@
+[
+ {
+  "id": "BR01",
+  "file": "ai/clips/BR01.mp4",
+  "uses": [
+   {
+    "project": "P05",
+    "block": "c1",
+    "versions": [
+     "P05H1",
+     "P05H2",
+     "P05H3",
+     "P05H4"
+    ],
+    "line": "I'm Susan, and I've made bags for three decades.",
+    "seconds": 3.73,
+    "at": "0.00-3.73s of V05_c1.mp3"
+   },
+   {
+    "project": "P07",
+    "block": "c1",
+    "versions": [
+     "P07H1",
+     "P07H2",
+     "P07H3",
+     "P07H4"
+    ],
+    "line": "I'm Susan.",
+    "seconds": 1.3,
+    "at": "0.00-1.30s of V07_c1.mp3"
+   }
+  ],
+  "lines": [
+   "I'm Susan, and I've made bags for three decades.",
+   "I'm Susan."
+  ],
+  "scene": "Susan's small leather workshop: the brown hobo bag sits closed on the end of a worn wooden workbench among leather offcuts, a spool of waxed thread and a few hand tools; warm window light from the side; no person",
+  "pinterest_query": "leather craftsman workbench workshop warm window light",
+  "pinterest_cmd": "python3 pipeline/pinterest_refs.py --out /tmp/run/wk3-hobo/refs/BR01 --q \"leather craftsman workbench workshop warm window light\" --no-base --max 24",
+  "needs_bag": true,
+  "bag_colour": "brown (Dark Sienna)",
+  "packshot": "/tmp/run/wk3-hobo/site/hobo_bag_colour_dark_sienna.jpg",
+  "start_frame": "gpt_image_2_6, quality high, 2k, 9:16; references: the chosen Pinterest photo (scene, light, framing) + the real packshot (the bag)",
+  "clip": "5 s, 1080p, sound off, image-to-video on the 2026-12-08 bake-off model (B065 used kling4_0)",
+  "status": "made",
+  "motion": "slow push-in toward the bag; dust floats in the window light; the bag stays exactly the same",
+  "rules": "real phone-photo look, never glossy CGI; people only from behind or far away, never a face; no hands in close-up; no other bag as the hero and never two of our bags; the whole bag in frame, closed, exactly the packshot's shape, colour, gold zips, tassel and straps (without the pouch); no words, logos or brand names anywhere; at most one Christmas touch",
+  "fallback_if_rejected": {
+   "src": "1uD0qy0zejwR5ivs-GDmykUYJAyeQEiJf",
+   "start": 0.3,
+   "shows": "the brown bag on a wooden table, slow pan"
+  }
+ },
+ {
+  "id": "BR02",
+  "file": "ai/clips/BR02.mp4",
+  "uses": [
+   {
+    "project": "P05",
+    "block": "c1",
+    "versions": [
+     "P05H1",
+     "P05H2",
+     "P05H3",
+     "P05H4"
+    ],
+    "line": "In all that time, I've heard the same idea again and again:",
+    "seconds": 3.46,
+    "at": "3.73-7.19s of V05_c1.mp3"
+   },
+   {
+    "project": "P07",
+    "block": "c1",
+    "versions": [
+     "P07H1",
+     "P07H2",
+     "P07H3",
+     "P07H4"
+    ],
+    "line": "I've spent three decades making bags in my little workshop,",
+    "seconds": 2.73,
+    "at": "1.30-4.03s of V07_c1.mp3"
+   }
+  ],
+  "lines": [
+   "I've spent three decades making bags in my little workshop,",
+   "In all that time, I've heard the same idea again and again:"
+  ],
+  "scene": "close on the same workbench, no bag: an awl, a needle with waxed thread pulled through two pieces of brown leather, offcuts and a spool of thread; warm light; objects only",
+  "pinterest_query": "leather working tools awl waxed thread workbench close up",
+  "pinterest_cmd": "python3 pipeline/pinterest_refs.py --out /tmp/run/wk3-hobo/refs/BR02 --q \"leather working tools awl waxed thread workbench close up\" --no-base --max 24",
+  "needs_bag": false,
+  "bag_colour": null,
+  "packshot": null,
+  "start_frame": "gpt_image_2_6, quality high, 2k, 9:16; references: the chosen Pinterest photo (scene, light, framing)",
+  "clip": "5 s, 1080p, sound off, image-to-video on the 2026-12-08 bake-off model (B065 used kling4_0)",
+  "status": "made",
+  "motion": "slow lateral slide across the bench; the thread end sways a little",
+  "rules": "real phone-photo look, never glossy CGI; people only from behind or far away, never a face; no hands in close-up; no other bag as the hero and never two of our bags; the whole bag in frame, closed, exactly the packshot's shape, colour, gold zips, tassel and straps (without the pouch); no words, logos or brand names anywhere; at most one Christmas touch",
+  "fallback_if_rejected": {
+   "src": "1hskk8rPdp8G_F6ZSmzanMuDVG5NxdTkA",
+   "start": 9.0,
+   "shows": "close: side zip, tassel and clip on brown leather"
+  }
+ },
+ {
+  "id": "BR03",
+  "file": "ai/clips/BR03.mp4",
+  "uses": [
+   {
+    "project": "P05",
+    "block": "c6",
+    "versions": [
+     "P05H1",
+     "P05H2",
+     "P05H3",
+     "P05H4"
+    ],
+    "line": "I'm closing my workshop, so these are my last bags.",
+    "seconds": 2.95,
+    "at": "0.00-2.95s of V05_c6.mp3"
+   },
+   {
+    "project": "P07",
+    "block": "c6",
+    "versions": [
+     "P07H1",
+     "P07H2",
+     "P07H3",
+     "P07H4"
+    ],
+    "line": "My workshop is closing for good, and these are the last ones I'll make.",
+    "seconds": 3.65,
+    "at": "0.00-3.65s of V07_c6.mp3"
+   }
+  ],
+  "lines": [
+   "I'm closing my workshop, so these are my last bags.",
+   "My workshop is closing for good, and these are the last ones I'll make."
+  ],
+  "scene": "the workshop at dusk, closing: the bench cleared, tools hung neatly on a pegboard, a few offcuts swept to one side, the brown hobo bag alone on the bench under a hanging lamp; no person",
+  "pinterest_query": "empty artisan workshop dusk tools hanging pegboard workbench lamp",
+  "pinterest_cmd": "python3 pipeline/pinterest_refs.py --out /tmp/run/wk3-hobo/refs/BR03 --q \"empty artisan workshop dusk tools hanging pegboard workbench lamp\" --no-base --max 24",
+  "needs_bag": true,
+  "bag_colour": "brown (Dark Sienna)",
+  "packshot": "/tmp/run/wk3-hobo/site/hobo_bag_colour_dark_sienna.jpg",
+  "start_frame": "gpt_image_2_6, quality high, 2k, 9:16; references: the chosen Pinterest photo (scene, light, framing) + the real packshot (the bag)",
+  "clip": "5 s, 1080p, sound off, image-to-video on the 2026-12-08 bake-off model (B065 used kling4_0)",
+  "status": "made",
+  "motion": "very slow push-in; the lamp's light warms as the window light fades",
+  "rules": "real phone-photo look, never glossy CGI; people only from behind or far away, never a face; no hands in close-up; no other bag as the hero and never two of our bags; the whole bag in frame, closed, exactly the packshot's shape, colour, gold zips, tassel and straps (without the pouch); no words, logos or brand names anywhere; at most one Christmas touch",
+  "fallback_if_rejected": {
+   "src": "1viEJyIzgtQXsEU3C2n3cpY7NUNr6Hrqy",
+   "start": 2.3,
+   "shows": "the brown bag standing alone on a dark table"
+  }
+ },
+ {
+  "id": "BR04",
+  "file": "ai/clips/BR04.mp4",
+  "uses": [
+   {
+    "project": "P04",
+    "block": "c2",
+    "versions": [
+     "P04H1",
+     "P04H2",
+     "P04H3",
+     "P04H4"
+    ],
+    "line": "She opens the box, lifts out the bag,",
+    "seconds": 2.57,
+    "at": "0.00-2.57s of V04_c2.mp3"
+   },
+   {
+    "project": "P06",
+    "block": "c5",
+    "versions": [
+     "P06H1",
+     "P06H2",
+     "P06H3",
+     "P06H4"
+    ],
+    "line": "So this Christmas, put yourself on the list too.",
+    "seconds": 3.18,
+    "at": "2.21-5.39s of V06_c5.mp3"
+   },
+   {
+    "project": "P07",
+    "block": "c2",
+    "versions": [
+     "P07H1",
+     "P07H2",
+     "P07H3",
+     "P07H4"
+    ],
+    "line": "Don't put it back in the box",
+    "seconds": 1.46,
+    "at": "2.85-4.31s of V07_c2.mp3"
+   }
+  ],
+  "lines": [
+   "Don't put it back in the box",
+   "She opens the box, lifts out the bag,",
+   "So this Christmas, put yourself on the list too."
+  ],
+  "scene": "from above: the brown hobo bag lying closed in an open kraft gift box with white tissue paper folded back, the lid leaning beside it, a red ribbon loose on the table; no hands, no person",
+  "pinterest_query": "handbag in gift box tissue paper christmas flat lay",
+  "pinterest_cmd": "python3 pipeline/pinterest_refs.py --out /tmp/run/wk3-hobo/refs/BR04 --q \"handbag in gift box tissue paper christmas flat lay\" --no-base --max 24",
+  "needs_bag": true,
+  "bag_colour": "brown (Dark Sienna)",
+  "packshot": "/tmp/run/wk3-hobo/site/hobo_bag_colour_dark_sienna.jpg",
+  "start_frame": "gpt_image_2_6, quality high, 2k, 9:16; references: the chosen Pinterest photo (scene, light, framing) + the real packshot (the bag)",
+  "clip": "5 s, 1080p, sound off, image-to-video on the 2026-12-08 bake-off model (B065 used kling4_0)",
+  "status": "made",
+  "motion": "slow top-down push-in; the tissue paper edge settles; the bag stays exactly the same",
+  "rules": "real phone-photo look, never glossy CGI; people only from behind or far away, never a face; no hands in close-up; no other bag as the hero and never two of our bags; the whole bag in frame, closed, exactly the packshot's shape, colour, gold zips, tassel and straps (without the pouch); no words, logos or brand names anywhere; at most one Christmas touch",
+  "fallback_if_rejected": {
+   "src": "1dDMmLhBkEZ8RBxyM7Wy-1m-6fdKPzpet",
+   "start": 1.4,
+   "shows": "the brown bag laid out on the bed with a sweater and jeans"
+  }
+ },
+ {
+  "id": "BR05",
+  "file": "ai/clips/BR05.mp4",
+  "uses": [
+   {
+    "project": "P06",
+    "block": "H3",
+    "versions": [
+     "P06H3"
+    ],
+    "line": "Presents for everyone on your list, and nothing for you?",
+    "seconds": 4.04,
+    "at": "0.00-4.04s of P06H3_hook.mp3"
+   }
+  ],
+  "lines": [
+   "Presents for everyone on your list, and nothing for you?"
+  ],
+  "scene": "a table piled with wrapped Christmas presents (kraft paper, red and green ribbons, gift tags with no writing); the brown hobo bag hangs by its strap from the back of the chair beside the table; soft lamp light, no person",
+  "pinterest_query": "wrapped christmas presents on table chair cozy",
+  "pinterest_cmd": "python3 pipeline/pinterest_refs.py --out /tmp/run/wk3-hobo/refs/BR05 --q \"wrapped christmas presents on table chair cozy\" --no-base --max 24",
+  "needs_bag": true,
+  "bag_colour": "brown (Dark Sienna)",
+  "packshot": "/tmp/run/wk3-hobo/site/hobo_bag_colour_dark_sienna.jpg",
+  "start_frame": "gpt_image_2_6, quality high, 2k, 9:16; references: the chosen Pinterest photo (scene, light, framing) + the real packshot (the bag)",
+  "clip": "5 s, 1080p, sound off, image-to-video on the 2026-12-08 bake-off model (B065 used kling4_0)",
+  "status": "made",
+  "motion": "the bag sways gently on the chair back as if just hung up; slow push-in (this opens P06 H3: the bag moves in the first frame)",
+  "rules": "real phone-photo look, never glossy CGI; people only from behind or far away, never a face; no hands in close-up; no other bag as the hero and never two of our bags; the whole bag in frame, closed, exactly the packshot's shape, colour, gold zips, tassel and straps (without the pouch); no words, logos or brand names anywhere; at most one Christmas touch",
+  "fallback_if_rejected": {
+   "src": "1Mtx32enLMlOkpIfl_Cr1EYezTdody3E1",
+   "start": 1.0,
+   "shows": "the brown bag hanging on a cafe chair"
+  }
+ },
+ {
+  "id": "BR06",
+  "file": "ai/clips/BR06.mp4",
+  "uses": [
+   {
+    "project": "P06",
+    "block": "c1",
+    "versions": [
+     "P06H1",
+     "P06H2",
+     "P06H3",
+     "P06H4"
+    ],
+    "line": "The good scarf for your sister, something pretty for your mom, a little extra for the kids.",
+    "seconds": 4.5,
+    "at": "2.85-7.35s of V06_c1.mp3"
+   }
+  ],
+  "lines": [
+   "The good scarf for your sister, something pretty for your mom, a little extra for the kids."
+  ],
+  "scene": "close on a table of wrapped Christmas gifts, no bag: a soft folded scarf in tissue, a small pretty box with a satin ribbon, two kids' presents in bright paper; warm light",
+  "pinterest_query": "wrapped christmas gifts table scarf ribbon kraft paper",
+  "pinterest_cmd": "python3 pipeline/pinterest_refs.py --out /tmp/run/wk3-hobo/refs/BR06 --q \"wrapped christmas gifts table scarf ribbon kraft paper\" --no-base --max 24",
+  "needs_bag": false,
+  "bag_colour": null,
+  "packshot": null,
+  "start_frame": "gpt_image_2_6, quality high, 2k, 9:16; references: the chosen Pinterest photo (scene, light, framing)",
+  "clip": "5 s, 1080p, sound off, image-to-video on the 2026-12-08 bake-off model (B065 used kling4_0)",
+  "status": "made",
+  "motion": "slow slide along the gifts from the scarf to the small box to the kids' presents (it plays under three phrases in that order, 4.5 s)",
+  "rules": "real phone-photo look, never glossy CGI; people only from behind or far away, never a face; no hands in close-up; no other bag as the hero and never two of our bags; the whole bag in frame, closed, exactly the packshot's shape, colour, gold zips, tassel and straps (without the pouch); no words, logos or brand names anywhere; at most one Christmas touch",
+  "fallback_if_rejected": "no library picture of this: tell the orchestrator (the line needs a rewrite or the version is left out)"
+ },
+ {
+  "id": "BR07",
+  "file": "ai/clips/BR07.mp4",
+  "uses": [
+   {
+    "project": "P01",
+    "block": "c4",
+    "versions": [
+     "P01H1",
+     "P01H2",
+     "P01H3",
+     "P01H4"
+    ],
+    "line": "By the evening, you've been everywhere,",
+    "seconds": 2.33,
+    "at": "0.00-2.33s of V01_c4.mp3"
+   },
+   {
+    "project": "P02",
+    "block": "c1",
+    "versions": [
+     "P02H1",
+     "P02H2",
+     "P02H3",
+     "P02H4"
+    ],
+    "line": "Your scarf is up, the Christmas lights are on,",
+    "seconds": 2.6,
+    "at": "2.63-5.23s of V02_c1.mp3"
+   },
+   {
+    "project": "P04",
+    "block": "c1",
+    "versions": [
+     "P04H1",
+     "P04H2",
+     "P04H3",
+     "P04H4"
+    ],
+    "line": "There's someone on your Christmas list who's always on the move.",
+    "seconds": 3.15,
+    "at": "0.00-3.15s of V04_c1.mp3"
+   }
+  ],
+  "lines": [
+   "By the evening, you've been everywhere,",
+   "There's someone on your Christmas list who's always on the move.",
+   "Your scarf is up, the Christmas lights are on,"
+  ],
+  "scene": "a real shopping street at dusk with Christmas lights strung overhead and lit shop windows; a woman walks away from the camera, scarf up, the brown hobo bag on her shoulder; seen from behind, mid distance",
+  "pinterest_query": "christmas lights shopping street dusk woman walking from behind",
+  "pinterest_cmd": "python3 pipeline/pinterest_refs.py --out /tmp/run/wk3-hobo/refs/BR07 --q \"christmas lights shopping street dusk woman walking from behind\" --no-base --max 24",
+  "needs_bag": true,
+  "bag_colour": "brown (Dark Sienna)",
+  "packshot": "/tmp/run/wk3-hobo/site/hobo_bag_colour_dark_sienna.jpg",
+  "start_frame": "gpt_image_2_6, quality high, 2k, 9:16; references: the chosen Pinterest photo (scene, light, framing) + the real packshot (the bag)",
+  "clip": "5 s, 1080p, sound off, image-to-video on the 2026-12-08 bake-off model (B065 used kling4_0)",
+  "status": "made",
+  "motion": "she walks away at a normal pace, the bag moving with her step; the lights twinkle; handheld follow",
+  "rules": "real phone-photo look, never glossy CGI; people only from behind or far away, never a face; no hands in close-up; no other bag as the hero and never two of our bags; the whole bag in frame, closed, exactly the packshot's shape, colour, gold zips, tassel and straps (without the pouch); no words, logos or brand names anywhere; at most one Christmas touch",
+  "fallback_if_rejected": {
+   "src": "15q1hE40jrwuLEweI2mKNCM4HSgeGqAOS",
+   "start": 3.5,
+   "shows": "she walks away down a lane, the tan bag on her shoulder (1.9 s window)"
+  }
+ },
+ {
+  "id": "BR08",
+  "file": "ai/clips/BR08.mp4",
+  "uses": [
+   {
+    "project": "P02",
+    "block": "H4",
+    "versions": [
+     "P02H4"
+    ],
+    "line": "Crowded sidewalk, both hands free,",
+    "seconds": 2.37,
+    "at": "0.00-2.37s of P02H4_hook.mp3"
+   },
+   {
+    "project": "P04",
+    "block": "c4",
+    "versions": [
+     "P04H1",
+     "P04H2",
+     "P04H3",
+     "P04H4"
+    ],
+    "line": "with both hands free.",
+    "seconds": 1.67,
+    "at": "5.51-7.18s of V04_c4.mp3"
+   }
+  ],
+  "lines": [
+   "Crowded sidewalk, both hands free,",
+   "with both hands free."
+  ],
+  "scene": "a busy city sidewalk in winter, people in coats passing on both sides; in the middle, a woman seen from behind with the brown hobo bag worn crossbody, both hands free; nobody faces the camera",
+  "pinterest_query": "busy city sidewalk crowd winter coats woman from behind shoulder bag",
+  "pinterest_cmd": "python3 pipeline/pinterest_refs.py --out /tmp/run/wk3-hobo/refs/BR08 --q \"busy city sidewalk crowd winter coats woman from behind shoulder bag\" --no-base --max 24",
+  "needs_bag": true,
+  "bag_colour": "brown (Dark Sienna)",
+  "packshot": "/tmp/run/wk3-hobo/site/hobo_bag_colour_dark_sienna.jpg",
+  "start_frame": "gpt_image_2_6, quality high, 2k, 9:16; references: the chosen Pinterest photo (scene, light, framing) + the real packshot (the bag)",
+  "clip": "5 s, 1080p, sound off, image-to-video on the 2026-12-08 bake-off model (B065 used kling4_0)",
+  "status": "made",
+  "motion": "she keeps walking forward while people pass close on her left and right; handheld follow from behind",
+  "rules": "real phone-photo look, never glossy CGI; people only from behind or far away, never a face; no hands in close-up; no other bag as the hero and never two of our bags; the whole bag in frame, closed, exactly the packshot's shape, colour, gold zips, tassel and straps (without the pouch); no words, logos or brand names anywhere; at most one Christmas touch",
+  "fallback_if_rejected": {
+   "src": "10m2gHpPZMFdNRw-dvpfU5naaGde5LOCY",
+   "start": 0.3,
+   "shows": "the brown bag worn crossbody on the stairs"
+  }
+ },
+ {
+  "id": "BR09",
+  "file": "ai/clips/BR09.mp4",
+  "uses": [
+   {
+    "project": "P07",
+    "block": "c2",
+    "versions": [
+     "P07H1",
+     "P07H2",
+     "P07H3",
+     "P07H4"
+    ],
+    "line": "and keep it in the closet for a day that never comes.",
+    "seconds": 2.98,
+    "at": "4.31-7.29s of V07_c2.mp3"
+   }
+  ],
+  "lines": [
+   "and keep it in the closet for a day that never comes."
+  ],
+  "scene": "inside a wardrobe: the brown hobo bag on the top shelf in an open box with tissue, folded sweaters beside it; the closet door is half open",
+  "pinterest_query": "closet shelf handbag box wardrobe door",
+  "pinterest_cmd": "python3 pipeline/pinterest_refs.py --out /tmp/run/wk3-hobo/refs/BR09 --q \"closet shelf handbag box wardrobe door\" --no-base --max 24",
+  "needs_bag": true,
+  "bag_colour": "brown (Dark Sienna)",
+  "packshot": "/tmp/run/wk3-hobo/site/hobo_bag_colour_dark_sienna.jpg",
+  "start_frame": "gpt_image_2_6, quality high, 2k, 9:16; references: the chosen Pinterest photo (scene, light, framing) + the real packshot (the bag)",
+  "clip": "5 s, 1080p, sound off, image-to-video on the 2026-12-08 bake-off model (B065 used kling4_0)",
+  "status": "made",
+  "motion": "the closet door slowly swings shut, the light on the bag narrowing",
+  "rules": "real phone-photo look, never glossy CGI; people only from behind or far away, never a face; no hands in close-up; no other bag as the hero and never two of our bags; the whole bag in frame, closed, exactly the packshot's shape, colour, gold zips, tassel and straps (without the pouch); no words, logos or brand names anywhere; at most one Christmas touch",
+  "fallback_if_rejected": {
+   "src": "1r4YXR3QAVsj2CjVx2zjzAcP6TBHSzVRm",
+   "start": 47.0,
+   "shows": "the brown bag hanging alone on a wall hook"
+  }
+ },
+ {
+  "id": "BR10",
+  "file": "ai/clips/BR10.mp4",
+  "uses": [
+   {
+    "project": "P04",
+    "block": "H3",
+    "versions": [
+     "P04H3"
+    ],
+    "line": "Most gifts end up in a drawer.",
+    "seconds": 2.37,
+    "at": "0.00-2.37s of P04H3_hook.mp3"
+   }
+  ],
+  "lines": [
+   "Most gifts end up in a drawer."
+  ],
+  "scene": "a dresser drawer, half open, full of unused gift sets still in their boxes and cellophane (a candle set, a mug box, folded scarves with tags); no bag, no person, no readable labels",
+  "pinterest_query": "dresser drawer full of unused gifts boxes",
+  "pinterest_cmd": "python3 pipeline/pinterest_refs.py --out /tmp/run/wk3-hobo/refs/BR10 --q \"dresser drawer full of unused gifts boxes\" --no-base --max 24",
+  "needs_bag": false,
+  "bag_colour": null,
+  "packshot": null,
+  "start_frame": "gpt_image_2_6, quality high, 2k, 9:16; references: the chosen Pinterest photo (scene, light, framing)",
+  "clip": "5 s, 1080p, sound off, image-to-video on the 2026-12-08 bake-off model (B065 used kling4_0)",
+  "status": "made",
+  "motion": "the drawer slides shut by itself (or the camera pulls back as it closes); about 2.4 s used",
+  "rules": "real phone-photo look, never glossy CGI; people only from behind or far away, never a face; no hands in close-up; no other bag as the hero and never two of our bags; the whole bag in frame, closed, exactly the packshot's shape, colour, gold zips, tassel and straps (without the pouch); no words, logos or brand names anywhere; at most one Christmas touch",
+  "fallback_if_rejected": "no library picture of this: tell the orchestrator (the line needs a rewrite or the version is left out)"
+ },
+ {
+  "id": "BR11",
+  "file": "ai/clips/BR11.mp4",
+  "uses": [
+   {
+    "project": "P04",
+    "block": "c5",
+    "versions": [
+     "P04H1",
+     "P04H2",
+     "P04H3",
+     "P04H4"
+    ],
+    "line": "not one that ends up in a drawer.",
+    "seconds": 1.5,
+    "at": "3.49-4.99s of V04_c5.mp3"
+   }
+  ],
+  "lines": [
+   "not one that ends up in a drawer."
+  ],
+  "scene": "another drawer, seen from above: gift boxes and a wrapped present pushed to the back, gathering dust, a different dresser and light than BR10 (both can play in P04 H3)",
+  "pinterest_query": "open drawer gift boxes forgotten top view",
+  "pinterest_cmd": "python3 pipeline/pinterest_refs.py --out /tmp/run/wk3-hobo/refs/BR11 --q \"open drawer gift boxes forgotten top view\" --no-base --max 24",
+  "needs_bag": false,
+  "bag_colour": null,
+  "packshot": null,
+  "start_frame": "gpt_image_2_6, quality high, 2k, 9:16; references: the chosen Pinterest photo (scene, light, framing)",
+  "clip": "5 s, 1080p, sound off, image-to-video on the 2026-12-08 bake-off model (B065 used kling4_0)",
+  "status": "made",
+  "motion": "slow top-down push-in, then the drawer starts to close",
+  "rules": "real phone-photo look, never glossy CGI; people only from behind or far away, never a face; no hands in close-up; no other bag as the hero and never two of our bags; the whole bag in frame, closed, exactly the packshot's shape, colour, gold zips, tassel and straps (without the pouch); no words, logos or brand names anywhere; at most one Christmas touch",
+  "fallback_if_rejected": "no library picture of this: tell the orchestrator (the line needs a rewrite or the version is left out)"
+ },
+ {
+  "id": "BR12",
+  "file": "ai/clips/BR12.mp4",
+  "uses": [
+   {
+    "project": "P05",
+    "block": "c5",
+    "versions": [
+     "P05H1",
+     "P05H2",
+     "P05H3",
+     "P05H4"
+    ],
+    "line": "it makes a lovely Christmas gift.",
+    "seconds": 1.79,
+    "at": "9.01-10.80s of V05_c5.mp3"
+   },
+   {
+    "project": "P06",
+    "block": "H4",
+    "versions": [
+     "P06H4"
+    ],
+    "line": "How to put yourself on your own Christmas list.",
+    "seconds": 3.2,
+    "at": "0.00-3.20s of P06H4_hook.mp3"
+   },
+   {
+    "project": "P07",
+    "block": "c5",
+    "versions": [
+     "P07H1",
+     "P07H2",
+     "P07H3",
+     "P07H4"
+    ],
+    "line": "And if you're giving it this Christmas,",
+    "seconds": 1.98,
+    "at": "4.41-6.39s of V07_c5.mp3"
+   }
+  ],
+  "lines": [
+   "And if you're giving it this Christmas,",
+   "How to put yourself on your own Christmas list.",
+   "it makes a lovely Christmas gift."
+  ],
+  "scene": "a cozy living room at night: the brown hobo bag hangs by its strap from the back of a wooden chair beside a lit Christmas tree, a red ribbon tied in a bow on its strap, a few presents under the tree",
+  "pinterest_query": "christmas tree gift ribbon handbag chair cozy living room night",
+  "pinterest_cmd": "python3 pipeline/pinterest_refs.py --out /tmp/run/wk3-hobo/refs/BR12 --q \"christmas tree gift ribbon handbag chair cozy living room night\" --no-base --max 24",
+  "needs_bag": true,
+  "bag_colour": "brown (Dark Sienna)",
+  "packshot": "/tmp/run/wk3-hobo/site/hobo_bag_colour_dark_sienna.jpg",
+  "start_frame": "gpt_image_2_6, quality high, 2k, 9:16; references: the chosen Pinterest photo (scene, light, framing) + the real packshot (the bag)",
+  "clip": "5 s, 1080p, sound off, image-to-video on the 2026-12-08 bake-off model (B065 used kling4_0)",
+  "status": "made",
+  "motion": "the bag turns slightly on its strap, the ribbon ends move, the tree lights twinkle (this opens P06 H4: the bag moves in the first frame)",
+  "rules": "real phone-photo look, never glossy CGI; people only from behind or far away, never a face; no hands in close-up; no other bag as the hero and never two of our bags; the whole bag in frame, closed, exactly the packshot's shape, colour, gold zips, tassel and straps (without the pouch); no words, logos or brand names anywhere; at most one Christmas touch",
+  "fallback_if_rejected": {
+   "src": "1JY4TFRfWH_XsdI6uAvNvDv5TmTeW9sPX",
+   "start": 0.6,
+   "shows": "the brown bag in the snow"
+  }
+ },
+ {
+  "id": "BR13",
+  "file": "ai/clips/BR13.mp4",
+  "uses": [
+   {
+    "project": "P03",
+    "block": "c6",
+    "versions": [
+     "P03H1",
+     "P03H2",
+     "P03H3",
+     "P03H4"
+    ],
+    "line": "So when she's home for Christmas,",
+    "seconds": 1.8,
+    "at": "8.09-9.89s of V03_c6.mp3"
+   }
+  ],
+  "lines": [
+   "So when she's home for Christmas,"
+  ],
+  "scene": "a front hallway at Christmas: the BLACK hobo bag hangs by its strap on a hook by the front door; through the doorway behind it a living room with a lit Christmas tree; no person",
+  "pinterest_query": "entryway hook bag christmas tree living room cozy",
+  "pinterest_cmd": "python3 pipeline/pinterest_refs.py --out /tmp/run/wk3-hobo/refs/BR13 --q \"entryway hook bag christmas tree living room cozy\" --no-base --max 24",
+  "needs_bag": true,
+  "bag_colour": "black",
+  "packshot": "/tmp/run/wk3-hobo/site/hobo_bag_colour_galaxy_black.jpg",
+  "start_frame": "gpt_image_2_6, quality high, 2k, 9:16; references: the chosen Pinterest photo (scene, light, framing) + the real packshot (the bag)",
+  "clip": "5 s, 1080p, sound off, image-to-video on the 2026-12-08 bake-off model (B065 used kling4_0)",
+  "status": "made",
+  "motion": "the bag sways a little on the hook as the front door opens a crack (cold light falls in)",
+  "rules": "real phone-photo look, never glossy CGI; people only from behind or far away, never a face; no hands in close-up; no other bag as the hero and never two of our bags; the whole bag in frame, closed, exactly the packshot's shape, colour, gold zips, tassel and straps (without the pouch); no words, logos or brand names anywhere; at most one Christmas touch",
+  "fallback_if_rejected": {
+   "src": "16bugUA13UINTh8mGcl237pNZ8KnnVjjA",
+   "start": 21.0,
+   "shows": "the black bag hanging by its strap by the door"
+  }
+ },
+ {
+  "id": "BR14",
+  "file": "ai/clips/BR14.mp4",
+  "uses": [
+   {
+    "project": "P01",
+    "block": "H2",
+    "versions": [
+     "P01H2"
+    ],
+    "line": "Coffee in one hand, and your card's at the bottom again?",
+    "seconds": 3.65,
+    "at": "0.00-3.65s of P01H2_hook.mp3"
+   },
+   {
+    "project": "P04",
+    "block": "H2",
+    "versions": [
+     "P04H2"
+    ],
+    "line": "Know someone whose phone always sinks to the bottom of her bag?",
+    "seconds": 3.16,
+    "at": "0.00-3.16s of P04H2_hook.mp3"
+   },
+   {
+    "project": "P06",
+    "block": "c2",
+    "versions": [
+     "P06H1",
+     "P06H2",
+     "P06H3",
+     "P06H4"
+    ],
+    "line": "Keys at the bottom, your phone under everything, every single day.",
+    "seconds": 3.21,
+    "at": "4.13-7.34s of V06_c2.mp3"
+   },
+   {
+    "project": "P07",
+    "block": "H3",
+    "versions": [
+     "P07H3"
+    ],
+    "line": "Keys sinking at the front door?",
+    "seconds": 1.47,
+    "at": "0.00-1.47s of P07H3_hook.mp3"
+   }
+  ],
+  "lines": [
+   "Coffee in one hand, and your card's at the bottom again?",
+   "Keys at the bottom, your phone under everything, every single day.",
+   "Keys sinking at the front door?",
+   "Know someone whose phone always sinks to the bottom of her bag?"
+  ],
+  "scene": "looking down into a plain, unbranded beige canvas tote (not our bag) on a cafe table: its inside one jumbled pile, keys sunk at the bottom, a phone half buried, loose plain cards, crumpled receipts, a scarf, a tangled charger cable; a takeaway coffee cup (plain, no logo) stands beside it; no hands, no person, no logos or words",
+  "pinterest_query": "messy tote bag inside top view keys phone receipts",
+  "pinterest_cmd": "python3 pipeline/pinterest_refs.py --out /tmp/run/wk3-hobo/refs/BR14 --q \"messy tote bag inside top view keys phone receipts\" --no-base --max 24",
+  "needs_bag": false,
+  "bag_colour": null,
+  "packshot": null,
+  "start_frame": "gpt_image_2_6, quality high, 2k, 9:16; references: the chosen Pinterest photo (scene, light, framing)",
+  "clip": "5 s, 1080p, sound off, image-to-video on the 2026-12-08 bake-off model (B065 used kling4_0)",
+  "status": "NEW (QA round 2, 2026-12-16)",
+  "motion": "slow push-in from above; the pile settles a little (a receipt slides, the keys sink deeper)",
+  "rules": "real phone-photo look, never glossy CGI; people only from behind or far away, never a face; no hands in close-up; no other bag as the hero and never two of our bags; the whole bag in frame, closed, exactly the packshot's shape, colour, gold zips, tassel and straps (without the pouch); no words, logos or brand names anywhere; at most one Christmas touch",
+  "fallback_if_rejected": {
+   "src": "1VF6To_3AghBd5m9_tk8bUcqzzrr85PrA",
+   "start": 30.0,
+   "shows": "hands rummage through a heap of dumped things (no bag in view)"
+  }
+ },
+ {
+  "id": "BR15",
+  "file": "ai/clips/BR15.mp4",
+  "uses": [
+   {
+    "project": "P01",
+    "block": "c3",
+    "versions": [
+     "P01H1",
+     "P01H2",
+     "P01H3",
+     "P01H4"
+    ],
+    "line": "After that, a bit of Christmas shopping. The store is busy,",
+    "seconds": 4.03,
+    "at": "0.00-4.03s of V01_c3.mp3"
+   },
+   {
+    "project": "P04",
+    "block": "c5",
+    "versions": [
+     "P04H1",
+     "P04H2",
+     "P04H3",
+     "P04H4"
+    ],
+    "line": "So if you're stuck on what to get her,",
+    "seconds": 1.54,
+    "at": "4.99-6.53s of V04_c5.mp3"
+   },
+   {
+    "project": "P05",
+    "block": "c5",
+    "versions": [
+     "P05H1",
+     "P05H2",
+     "P05H3",
+     "P05H4"
+    ],
+    "line": "And if you're shopping for someone,",
+    "seconds": 1.6,
+    "at": "7.41-9.01s of V05_c5.mp3"
+   },
+   {
+    "project": "P06",
+    "block": "H2",
+    "versions": [
+     "P06H2"
+    ],
+    "line": "To the woman who buys the nice things for everyone else.",
+    "seconds": 3.43,
+    "at": "0.00-3.43s of P06H2_hook.mp3"
+   }
+  ],
+  "lines": [
+   "After that, a bit of Christmas shopping. The store is busy,",
+   "And if you're shopping for someone,",
+   "So if you're stuck on what to get her,",
+   "To the woman who buys the nice things for everyone else."
+  ],
+  "scene": "a busy little gift shop decorated for Christmas (garlands, warm lights, shelves of wrapped gifts and candles with no readable labels); a woman seen from behind browses, the brown hobo bag worn crossbody; other shoppers only from behind or far away, never a face",
+  "pinterest_query": "christmas gift shop interior shoppers from behind warm lights",
+  "pinterest_cmd": "python3 pipeline/pinterest_refs.py --out /tmp/run/wk3-hobo/refs/BR15 --q \"christmas gift shop interior shoppers from behind warm lights\" --no-base --max 24",
+  "needs_bag": true,
+  "bag_colour": "brown (Dark Sienna)",
+  "packshot": "/tmp/run/wk3-hobo/site/hobo_bag_colour_dark_sienna.jpg",
+  "start_frame": "gpt_image_2_6, quality high, 2k, 9:16; references: the chosen Pinterest photo (scene, light, framing) + the real packshot (the bag)",
+  "clip": "5 s, 1080p, sound off, image-to-video on the 2026-12-08 bake-off model (B065 used kling4_0)",
+  "status": "NEW (QA round 2, 2026-12-16)",
+  "motion": "she reaches for a wrapped gift on a shelf and turns it in her hands; slow handheld follow from behind",
+  "rules": "real phone-photo look, never glossy CGI; people only from behind or far away, never a face; no hands in close-up; no other bag as the hero and never two of our bags; the whole bag in frame, closed, exactly the packshot's shape, colour, gold zips, tassel and straps (without the pouch); no words, logos or brand names anywhere; at most one Christmas touch",
+  "fallback_if_rejected": "no library picture of this: tell the orchestrator (the line needs a rewrite or the version is left out)"
+ },
+ {
+  "id": "BR16",
+  "file": "ai/clips/BR16.mp4",
+  "uses": [
+   {
+    "project": "P02",
+    "block": "c1",
+    "versions": [
+     "P02H1",
+     "P02H2",
+     "P02H3",
+     "P02H4"
+    ],
+    "line": "It's a busy afternoon in town.",
+    "seconds": 2.63,
+    "at": "0.00-2.63s of V02_c1.mp3"
+   },
+   {
+    "project": "P06",
+    "block": "c1",
+    "versions": [
+     "P06H1",
+     "P06H2",
+     "P06H3",
+     "P06H4"
+    ],
+    "line": "You're the one who buys the nice things for everybody else.",
+    "seconds": 2.85,
+    "at": "0.00-2.85s of V06_c1.mp3"
+   }
+  ],
+  "lines": [
+   "It's a busy afternoon in town.",
+   "You're the one who buys the nice things for everybody else."
+  ],
+  "scene": "a busy town shopping street on a winter afternoon (daylight, shop fronts with no readable signs, shoppers in coats); a woman walks away from the camera with the brown hobo bag on her shoulder; nobody faces the camera",
+  "pinterest_query": "busy shopping street winter afternoon people walking from behind",
+  "pinterest_cmd": "python3 pipeline/pinterest_refs.py --out /tmp/run/wk3-hobo/refs/BR16 --q \"busy shopping street winter afternoon people walking from behind\" --no-base --max 24",
+  "needs_bag": true,
+  "bag_colour": "brown (Dark Sienna)",
+  "packshot": "/tmp/run/wk3-hobo/site/hobo_bag_colour_dark_sienna.jpg",
+  "start_frame": "gpt_image_2_6, quality high, 2k, 9:16; references: the chosen Pinterest photo (scene, light, framing) + the real packshot (the bag)",
+  "clip": "5 s, 1080p, sound off, image-to-video on the 2026-12-08 bake-off model (B065 used kling4_0)",
+  "status": "NEW (QA round 2, 2026-12-16)",
+  "motion": "she walks away at a normal pace among the shoppers; handheld follow from behind",
+  "rules": "real phone-photo look, never glossy CGI; people only from behind or far away, never a face; no hands in close-up; no other bag as the hero and never two of our bags; the whole bag in frame, closed, exactly the packshot's shape, colour, gold zips, tassel and straps (without the pouch); no words, logos or brand names anywhere; at most one Christmas touch",
+  "fallback_if_rejected": "no library picture of this: tell the orchestrator (the line needs a rewrite or the version is left out)"
+ },
+ {
+  "id": "BR17",
+  "file": "ai/clips/BR17.mp4",
+  "uses": [
+   {
+    "project": "P02",
+    "block": "c1",
+    "versions": [
+     "P02H1",
+     "P02H2",
+     "P02H3",
+     "P02H4"
+    ],
+    "line": "and people brush past you on every side.",
+    "seconds": 2.18,
+    "at": "5.23-7.41s of V02_c1.mp3"
+   }
+  ],
+  "lines": [
+   "and people brush past you on every side."
+  ],
+  "scene": "close behind a woman on a crowded city sidewalk in winter, the brown hobo bag worn crossbody at her hip; people in dark coats pass close on her left and right, shoulders nearly brushing; nobody faces the camera",
+  "pinterest_query": "crowded sidewalk close behind woman crossbody bag people passing",
+  "pinterest_cmd": "python3 pipeline/pinterest_refs.py --out /tmp/run/wk3-hobo/refs/BR17 --q \"crowded sidewalk close behind woman crossbody bag people passing\" --no-base --max 24",
+  "needs_bag": true,
+  "bag_colour": "brown (Dark Sienna)",
+  "packshot": "/tmp/run/wk3-hobo/site/hobo_bag_colour_dark_sienna.jpg",
+  "start_frame": "gpt_image_2_6, quality high, 2k, 9:16; references: the chosen Pinterest photo (scene, light, framing) + the real packshot (the bag)",
+  "clip": "5 s, 1080p, sound off, image-to-video on the 2026-12-08 bake-off model (B065 used kling4_0)",
+  "status": "NEW (QA round 2, 2026-12-16)",
+  "motion": "people stream past on both sides while she walks on; the bag stays at her hip, closed",
+  "rules": "real phone-photo look, never glossy CGI; people only from behind or far away, never a face; no hands in close-up; no other bag as the hero and never two of our bags; the whole bag in frame, closed, exactly the packshot's shape, colour, gold zips, tassel and straps (without the pouch); no words, logos or brand names anywhere; at most one Christmas touch",
+  "fallback_if_rejected": "no library picture of this: tell the orchestrator (the line needs a rewrite or the version is left out)"
+ },
+ {
+  "id": "BR18",
+  "file": "ai/clips/BR18.mp4",
+  "uses": [
+   {
+    "project": "P02",
+    "block": "c2",
+    "versions": [
+     "P02H1",
+     "P02H2",
+     "P02H3",
+     "P02H4"
+    ],
+    "line": "Usually, this is where you'd keep one hand on your bag the whole way, checking that your wallet is still there.",
+    "seconds": 5.18,
+    "at": "0.00-5.18s of V02_c2.mp3"
+   }
+  ],
+  "lines": [
+   "Usually, this is where you'd keep one hand on your bag the whole way, checking that your wallet is still there."
+  ],
+  "scene": "a crowded street from behind: a woman clutches a plain, generic black nylon shoulder bag (NOT our bag, no logo, a different shape: a squarish zip-top nylon bag) tight against her side with one hand clamped on it; then she glances down and unzips it to check inside; people pass; no face, hands only at mid distance",
+  "pinterest_query": "woman clutching shoulder bag crowd from behind worried",
+  "pinterest_cmd": "python3 pipeline/pinterest_refs.py --out /tmp/run/wk3-hobo/refs/BR18 --q \"woman clutching shoulder bag crowd from behind worried\" --no-base --max 24",
+  "needs_bag": false,
+  "bag_colour": null,
+  "packshot": null,
+  "start_frame": "gpt_image_2_6, quality high, 2k, 9:16; references: the chosen Pinterest photo (scene, light, framing)",
+  "clip": "10 s, 1080p, sound off, image-to-video on the 2026-12-08 bake-off model (B065 used kling4_0)",
+  "status": "NEW (QA round 2, 2026-12-16)",
+  "motion": "10 s: she walks with the hand clamped on the generic bag, then stops, unzips it and checks inside (it plays 5.2 s under two phrases: 'keep one hand on your bag' then 'checking that your wallet is still there')",
+  "rules": "real phone-photo look, never glossy CGI; people only from behind or far away, never a face; no hands in close-up; no other bag as the hero and never two of our bags; the whole bag in frame, closed, exactly the packshot's shape, colour, gold zips, tassel and straps (without the pouch); no words, logos or brand names anywhere; at most one Christmas touch",
+  "fallback_if_rejected": "no library picture of this: tell the orchestrator (the line needs a rewrite or the version is left out)"
+ },
+ {
+  "id": "BR19",
+  "file": "ai/clips/BR19.mp4",
+  "uses": [
+   {
+    "project": "P06",
+    "block": "c2",
+    "versions": [
+     "P06H1",
+     "P06H2",
+     "P06H3",
+     "P06H4"
+    ],
+    "line": "And for yourself, you make do. You tell yourself it's fine.",
+    "seconds": 4.13,
+    "at": "0.00-4.13s of V06_c2.mp3"
+   }
+  ],
+  "lines": [
+   "And for yourself, you make do. You tell yourself it's fine."
+  ],
+  "scene": "a front hallway: an old, worn, plain canvas tote (not ours: faded, frayed handles, a stain, no logo) slumped on a wooden bench by the front door, half its things spilling; a coat on a hook above; grey winter light; no person",
+  "pinterest_query": "old worn tote bag on hallway bench by front door",
+  "pinterest_cmd": "python3 pipeline/pinterest_refs.py --out /tmp/run/wk3-hobo/refs/BR19 --q \"old worn tote bag on hallway bench by front door\" --no-base --max 24",
+  "needs_bag": false,
+  "bag_colour": null,
+  "packshot": null,
+  "start_frame": "gpt_image_2_6, quality high, 2k, 9:16; references: the chosen Pinterest photo (scene, light, framing)",
+  "clip": "5 s, 1080p, sound off, image-to-video on the 2026-12-08 bake-off model (B065 used kling4_0)",
+  "status": "NEW (QA round 2, 2026-12-16)",
+  "motion": "slow push-in; the light through the door's glass shifts a little",
+  "rules": "real phone-photo look, never glossy CGI; people only from behind or far away, never a face; no hands in close-up; no other bag as the hero and never two of our bags; the whole bag in frame, closed, exactly the packshot's shape, colour, gold zips, tassel and straps (without the pouch); no words, logos or brand names anywhere; at most one Christmas touch",
+  "fallback_if_rejected": "no library picture of this: tell the orchestrator (the line needs a rewrite or the version is left out)"
+ },
+ {
+  "id": "BR20",
+  "file": "ai/clips/BR20.mp4",
+  "uses": [
+   {
+    "project": "P01",
+    "block": "c2",
+    "versions": [
+     "P01H1",
+     "P01H2",
+     "P01H3",
+     "P01H4"
+    ],
+    "line": "your card isn't somewhere at the bottom.",
+    "seconds": 1.66,
+    "at": "2.07-3.73s of V01_c2.mp3"
+   },
+   {
+    "project": "P02",
+    "block": "H2",
+    "versions": [
+     "P02H2"
+    ],
+    "line": "Your cards go in a pocket on the back that nobody sees.",
+    "seconds": 3.24,
+    "at": "0.00-3.24s of P02H2_hook.mp3"
+   },
+   {
+    "project": "P04",
+    "block": "c3",
+    "versions": [
+     "P04H1",
+     "P04H2",
+     "P04H3",
+     "P04H4"
+    ],
+    "line": "On a trip, her cards ride right next to her body,",
+    "seconds": 3.2,
+    "at": "3.67-6.87s of V04_c3.mp3"
+   },
+   {
+    "project": "P05",
+    "block": "c4",
+    "versions": [
+     "P05H1",
+     "P05H2",
+     "P05H3",
+     "P05H4"
+    ],
+    "line": "Your cards go in a pocket that sits flat against you,",
+    "seconds": 2.62,
+    "at": "2.55-5.17s of V05_c4.mp3"
+   },
+   {
+    "project": "P06",
+    "block": "c4",
+    "versions": [
+     "P06H1",
+     "P06H2",
+     "P06H3",
+     "P06H4"
+    ],
+    "line": "keeps your cards right where you can feel them.",
+    "seconds": 2.35,
+    "at": "7.07-9.42s of V06_c4.mp3"
+   },
+   {
+    "project": "P07",
+    "block": "c4",
+    "versions": [
+     "P07H1",
+     "P07H2",
+     "P07H3",
+     "P07H4"
+    ],
+    "line": "for your cards and cash.",
+    "seconds": 2.03,
+    "at": "7.05-9.08s of V07_c4.mp3"
+   }
+  ],
+  "lines": [
+   "On a trip, her cards ride right next to her body,",
+   "Your cards go in a pocket on the back that nobody sees.",
+   "Your cards go in a pocket that sits flat against you,",
+   "for your cards and cash.",
+   "keeps your cards right where you can feel them.",
+   "your card isn't somewhere at the bottom."
+  ],
+  "scene": "close side view of the brown hobo bag worn against a woman's winter coat: its back zip pocket open a little, two plain blank cards (no logos, no numbers, no text) tucked flat inside; she walks so the bag moves gently; no hands, no face, no money",
+  "pinterest_query": "leather handbag back pocket close up worn coat",
+  "pinterest_cmd": "python3 pipeline/pinterest_refs.py --out /tmp/run/wk3-hobo/refs/BR20 --q \"leather handbag back pocket close up worn coat\" --no-base --max 24",
+  "needs_bag": true,
+  "bag_colour": "brown (Dark Sienna)",
+  "packshot": "/tmp/run/wk3-hobo/site/hobo_bag_colour_dark_sienna.jpg",
+  "start_frame": "gpt_image_2_6, quality high, 2k, 9:16; references: the chosen Pinterest photo (scene, light, framing) + the real packshot (the bag)",
+  "clip": "5 s, 1080p, sound off, image-to-video on the 2026-12-08 bake-off model (B065 used kling4_0)",
+  "status": "NEW (QA round 2, 2026-12-16)",
+  "motion": "the bag sways with her step, the cards stay flat in the pocket; slight handheld follow",
+  "rules": "real phone-photo look, never glossy CGI; people only from behind or far away, never a face; no hands in close-up; no other bag as the hero and never two of our bags; the whole bag in frame, closed, exactly the packshot's shape, colour, gold zips, tassel and straps (without the pouch); no words, logos or brand names anywhere; at most one Christmas touch",
+  "fallback_if_rejected": {
+   "src": "1pwD5FXA8_dLwraTdrWKc0HJ8tZzzDD06",
+   "start": 4.8,
+   "shows": "a hand opens the back zip pocket (no cards)"
+  }
+ }
+]
