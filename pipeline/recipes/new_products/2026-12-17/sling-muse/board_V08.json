@@ -1,0 +1,103 @@
+{
+ "mode": "ugc",
+ "voice_speed": 1.0,
+ "presenter": "maya",
+ "overlay_y": 960,
+ "blocks": [
+  {
+   "talk": "talk/V08_hook.mp4",
+   "text": "Where's your phone right now? In an outside pocket? That's the easiest one to reach.",
+   "broll": [
+    [
+     "TALK",
+     0,
+     1.0,
+     {
+      "at": 0
+     }
+    ]
+   ]
+  },
+  {
+   "talk": "talk/V08_body.mp4",
+   "text": "This bag has a zip pocket on the back. It lies flat against your body and fits phones up to six point nine inches. It's the one pocket nobody else can see. And right now it's fifty percent off, with thirty days to change your mind. Tap the link below.",
+   "broll": [
+    [
+     "TALK",
+     0,
+     1.0,
+     {
+      "at": 0
+     }
+    ],
+    [
+     "broll/L09_back_brown.mp4",
+     0.2,
+     1.0,
+     {
+      "at": 9
+     }
+    ],
+    [
+     "broll/L11_market_brown.mp4",
+     0.5,
+     1.0,
+     {
+      "at": 24
+     }
+    ],
+    [
+     "TALK",
+     0,
+     1.0,
+     {
+      "at": 32
+     }
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "tag",
+   "text": "BACK PHONE POCKET",
+   "block": 1,
+   "word": "back",
+   "dur": 2.2,
+   "y": 960
+  },
+  {
+   "type": "tag",
+   "text": "FITS PHONES UP TO 6.9\"",
+   "block": 1,
+   "word": "fits",
+   "dur": 2.2,
+   "y": 960
+  }
+ ],
+ "offer": {
+  "block": 1,
+  "word": "50",
+  "title": "50% OFF",
+  "sub": "30-DAY MONEY-BACK GUARANTEE"
+ },
+ "end_title": "The Anti-Theft Sling Bag",
+ "end_photo": "site/white_brown.jpg",
+ "end_offer": "50% OFF",
+ "keywords": [
+  "front",
+  "ring",
+  "RFID",
+  "pocket",
+  "50%",
+  "fifty",
+  "thirty",
+  "behind",
+  "pickpockets",
+  "zippers",
+  "back"
+ ],
+ "music": {
+  "seed": 18
+ }
+}

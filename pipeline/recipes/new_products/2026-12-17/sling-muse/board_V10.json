@@ -1,0 +1,89 @@
+{
+ "mode": "ugc",
+ "voice_speed": 1.0,
+ "presenter": "maya",
+ "overlay_y": 960,
+ "blocks": [
+  {
+   "talk": "talk/V10_body.mp4",
+   "text": "Before your next trip, listen. The anti-theft sling is fifty percent off right now. It's worn in front, both zippers clip onto one ring, and your phone rides against your body. Thirty days to change your mind. Tap the link below.",
+   "broll": [
+    [
+     "TALK",
+     0,
+     1.0,
+     {
+      "at": 0
+     }
+    ],
+    [
+     "broll/L01_ring_beige.mp4",
+     0.4,
+     1.0,
+     {
+      "at": 19
+     }
+    ],
+    [
+     "broll/L02_back_beige.mp4",
+     0.8,
+     1.0,
+     {
+      "at": 25
+     }
+    ],
+    [
+     "TALK",
+     0,
+     1.0,
+     {
+      "at": 32
+     }
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "tag",
+   "text": "WORN IN FRONT",
+   "block": 0,
+   "word": "front",
+   "dur": 2.2,
+   "y": 960
+  },
+  {
+   "type": "tag",
+   "text": "RING-LOCK ZIPPERS",
+   "block": 0,
+   "word": "zippers",
+   "dur": 2.2,
+   "y": 960
+  }
+ ],
+ "offer": {
+  "block": 0,
+  "word": "50",
+  "title": "50% OFF",
+  "sub": "30-DAY MONEY-BACK GUARANTEE"
+ },
+ "end_title": "The Anti-Theft Sling Bag",
+ "end_photo": "site/white_brown.jpg",
+ "end_offer": "50% OFF",
+ "keywords": [
+  "front",
+  "ring",
+  "RFID",
+  "pocket",
+  "50%",
+  "fifty",
+  "thirty",
+  "behind",
+  "pickpockets",
+  "zippers",
+  "back"
+ ],
+ "music": {
+  "seed": 20
+ }
+}

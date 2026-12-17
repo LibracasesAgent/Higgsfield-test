@@ -1,0 +1,119 @@
+{
+ "mode": "ugc",
+ "voice_speed": 1.0,
+ "presenter": "maya",
+ "overlay_y": 960,
+ "blocks": [
+  {
+   "talk": "talk/V04_hook.mp4",
+   "text": "Packing for a trip? Here's where everything goes, so it stays yours.",
+   "broll": [
+    [
+     "TALK",
+     0,
+     1.0,
+     {
+      "at": 0
+     }
+    ]
+   ]
+  },
+  {
+   "talk": "talk/V04_body.mp4",
+   "text": "Cards go in the four RFID-blocking slots. Your phone goes in the back pocket, against your body. Earbuds and your boarding pass, up front. Then both zippers onto the ring. And right now it's fifty percent off, with thirty days to change your mind. Tap the link below.",
+   "broll": [
+    [
+     "broll/L03_rfid_beige.mp4",
+     0.5,
+     1.0,
+     {
+      "at": 0
+     }
+    ],
+    [
+     "broll/L02_back_beige.mp4",
+     0.8,
+     1.0,
+     {
+      "at": 8
+     }
+    ],
+    [
+     "broll/L05_front_beige.mp4",
+     1.2,
+     1.0,
+     {
+      "at": 18
+     }
+    ],
+    [
+     "broll/L01_ring_beige.mp4",
+     0.4,
+     1.0,
+     {
+      "at": 25
+     }
+    ],
+    [
+     "TALK",
+     0,
+     1.0,
+     {
+      "at": 31
+     }
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "tag",
+   "text": "4 RFID-BLOCKING SLOTS",
+   "block": 1,
+   "word": "rfid",
+   "dur": 2.2,
+   "y": 960
+  },
+  {
+   "type": "tag",
+   "text": "BACK PHONE POCKET",
+   "block": 1,
+   "word": "back",
+   "dur": 2.2,
+   "y": 960
+  },
+  {
+   "type": "tag",
+   "text": "MAGNETIC FRONT POCKET",
+   "block": 1,
+   "word": "earbuds",
+   "dur": 2.2,
+   "y": 960
+  }
+ ],
+ "offer": {
+  "block": 1,
+  "word": "50",
+  "title": "50% OFF",
+  "sub": "30-DAY MONEY-BACK GUARANTEE"
+ },
+ "end_title": "The Anti-Theft Sling Bag",
+ "end_photo": "site/white_brown.jpg",
+ "end_offer": "50% OFF",
+ "keywords": [
+  "front",
+  "ring",
+  "RFID",
+  "pocket",
+  "50%",
+  "fifty",
+  "thirty",
+  "behind",
+  "pickpockets",
+  "zippers",
+  "back"
+ ],
+ "music": {
+  "seed": 14
+ }
+}

@@ -1,0 +1,103 @@
+{
+ "mode": "ugc",
+ "voice_speed": 1.0,
+ "presenter": "maya",
+ "overlay_y": 960,
+ "blocks": [
+  {
+   "talk": "talk/V03_hook.mp4",
+   "text": "Quick test. Look down at your bag right now. Can you see the zipper?",
+   "broll": [
+    [
+     "TALK",
+     0,
+     1.0,
+     {
+      "at": 0
+     }
+    ]
+   ]
+  },
+  {
+   "talk": "talk/V03_body.mp4",
+   "text": "If it's behind you, it's open to anyone behind you. This one sits in front. Zip it, hook both pulls onto the ring, and press the ring when you want in. No key, no code. And right now it's fifty percent off, with thirty days to change your mind. Tap the link below.",
+   "broll": [
+    [
+     "TALK",
+     0,
+     1.0,
+     {
+      "at": 0
+     }
+    ],
+    [
+     "broll/L11_market_brown.mp4",
+     0.3,
+     1.0,
+     {
+      "at": 10
+     }
+    ],
+    [
+     "broll/L08_ring_brown.mp4",
+     0.3,
+     1.0,
+     {
+      "at": 15
+     }
+    ],
+    [
+     "TALK",
+     0,
+     1.0,
+     {
+      "at": 31
+     }
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "tag",
+   "text": "WORN IN FRONT",
+   "block": 1,
+   "word": "front",
+   "dur": 2.2,
+   "y": 960
+  },
+  {
+   "type": "tag",
+   "text": "PRESS THE RING TO OPEN",
+   "block": 1,
+   "word": "press",
+   "dur": 2.2,
+   "y": 960
+  }
+ ],
+ "offer": {
+  "block": 1,
+  "word": "50",
+  "title": "50% OFF",
+  "sub": "30-DAY MONEY-BACK GUARANTEE"
+ },
+ "end_title": "The Anti-Theft Sling Bag",
+ "end_photo": "site/white_brown.jpg",
+ "end_offer": "50% OFF",
+ "keywords": [
+  "front",
+  "ring",
+  "RFID",
+  "pocket",
+  "50%",
+  "fifty",
+  "thirty",
+  "behind",
+  "pickpockets",
+  "zippers",
+  "back"
+ ],
+ "music": {
+  "seed": 13
+ }
+}

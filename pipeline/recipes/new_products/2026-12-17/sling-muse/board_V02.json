@@ -1,0 +1,119 @@
+{
+ "mode": "ugc",
+ "voice_speed": 1.0,
+ "presenter": "maya",
+ "overlay_y": 960,
+ "blocks": [
+  {
+   "talk": "talk/V02_hook.mp4",
+   "text": "Someone bumps into you on the metro. That's not always an accident. While you look at them, someone else goes for your bag.",
+   "broll": [
+    [
+     "TALK",
+     0,
+     1.0,
+     {
+      "at": 0
+     }
+    ],
+    [
+     "broll/L12_openbag.mp4",
+     0.4,
+     1.0,
+     {
+      "at": 17
+     }
+    ]
+   ]
+  },
+  {
+   "talk": "talk/V02_body.mp4",
+   "text": "So wear it in front, where you can see it, and clip both zippers onto the ring. To open it, you press the ring, so it's slower to get into. That's the point. And right now it's fifty percent off, with thirty days to change your mind. Tap the link below.",
+   "broll": [
+    [
+     "TALK",
+     0,
+     1.0,
+     {
+      "at": 0
+     }
+    ],
+    [
+     "broll/L06_bump_black.mp4",
+     0.2,
+     1.0,
+     {
+      "at": 10
+     }
+    ],
+    [
+     "TALK",
+     0,
+     1.0,
+     {
+      "at": 17
+     }
+    ],
+    [
+     "broll/L07_cafe_black.mp4",
+     0.5,
+     1.0,
+     {
+      "at": 30
+     }
+    ],
+    [
+     "TALK",
+     0,
+     1.0,
+     {
+      "at": 40
+     }
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "tag",
+   "text": "WORN IN FRONT",
+   "block": 1,
+   "word": "front",
+   "dur": 2.2,
+   "y": 960
+  },
+  {
+   "type": "tag",
+   "text": "RING-LOCK ZIPPERS",
+   "block": 1,
+   "word": "clip",
+   "dur": 2.2,
+   "y": 960
+  }
+ ],
+ "offer": {
+  "block": 1,
+  "word": "50",
+  "title": "50% OFF",
+  "sub": "30-DAY MONEY-BACK GUARANTEE"
+ },
+ "end_title": "The Anti-Theft Sling Bag",
+ "end_photo": "site/white_black.jpg",
+ "end_offer": "50% OFF",
+ "keywords": [
+  "front",
+  "ring",
+  "RFID",
+  "pocket",
+  "50%",
+  "fifty",
+  "thirty",
+  "behind",
+  "pickpockets",
+  "zippers",
+  "back"
+ ],
+ "music": {
+  "seed": 12
+ }
+}

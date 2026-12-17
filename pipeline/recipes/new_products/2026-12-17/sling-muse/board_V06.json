@@ -1,0 +1,95 @@
+{
+ "mode": "ugc",
+ "voice_speed": 1.0,
+ "presenter": "maya",
+ "overlay_y": 960,
+ "blocks": [
+  {
+   "talk": "talk/V06_hook.mp4",
+   "text": "Wearing a crossbody keeps you safe when you travel? That's only half true.",
+   "broll": [
+    [
+     "TALK",
+     0,
+     1.0,
+     {
+      "at": 0
+     }
+    ]
+   ]
+  },
+  {
+   "talk": "talk/V06_body.mp4",
+   "text": "Worn behind you, anyone can open it without you seeing. Worn in front, with both zippers clipped onto a ring, it's a lot harder. That's how this one is made. And right now it's fifty percent off, with thirty days to change your mind. Tap the link below.",
+   "broll": [
+    [
+     "broll/L12_openbag.mp4",
+     0.2,
+     1.0,
+     {
+      "at": 0
+     }
+    ],
+    [
+     "broll/L06_bump_black.mp4",
+     0.2,
+     1.0,
+     {
+      "at": 10
+     }
+    ],
+    [
+     "TALK",
+     0,
+     1.0,
+     {
+      "at": 24
+     }
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "tag",
+   "text": "WORN IN FRONT",
+   "block": 1,
+   "word": "front",
+   "dur": 2.2,
+   "y": 960
+  },
+  {
+   "type": "tag",
+   "text": "RING-LOCK ZIPPERS",
+   "block": 1,
+   "word": "clipped",
+   "dur": 2.2,
+   "y": 960
+  }
+ ],
+ "offer": {
+  "block": 1,
+  "word": "50",
+  "title": "50% OFF",
+  "sub": "30-DAY MONEY-BACK GUARANTEE"
+ },
+ "end_title": "The Anti-Theft Sling Bag",
+ "end_photo": "site/white_black.jpg",
+ "end_offer": "50% OFF",
+ "keywords": [
+  "front",
+  "ring",
+  "RFID",
+  "pocket",
+  "50%",
+  "fifty",
+  "thirty",
+  "behind",
+  "pickpockets",
+  "zippers",
+  "back"
+ ],
+ "music": {
+  "seed": 16
+ }
+}

@@ -1,0 +1,111 @@
+{
+ "mode": "ugc",
+ "voice_speed": 1.0,
+ "presenter": "maya",
+ "overlay_y": 960,
+ "blocks": [
+  {
+   "talk": "talk/V01_hook.mp4",
+   "text": "If you're traveling this month, wear your bag in front. Pickpockets go for the bag behind you, the one you can't see.",
+   "broll": [
+    [
+     "TALK",
+     0,
+     1.0,
+     {
+      "at": 0
+     }
+    ],
+    [
+     "broll/L12_openbag.mp4",
+     0.3,
+     1.0,
+     {
+      "at": 10
+     }
+    ]
+   ]
+  },
+  {
+   "talk": "talk/V01_body.mp4",
+   "text": "This one's made to sit on your chest. Both zippers clip onto one ring, and your phone goes in a pocket on the back, against your body. And right now it's fifty percent off, with thirty days to change your mind. Tap the link below.",
+   "broll": [
+    [
+     "TALK",
+     0,
+     1.0,
+     {
+      "at": 0
+     }
+    ],
+    [
+     "broll/L01_ring_beige.mp4",
+     0.4,
+     1.0,
+     {
+      "at": 8
+     }
+    ],
+    [
+     "broll/L02_back_beige.mp4",
+     0.8,
+     1.0,
+     {
+      "at": 14
+     }
+    ],
+    [
+     "TALK",
+     0,
+     1.0,
+     {
+      "at": 27
+     }
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "tag",
+   "text": "RING-LOCK ZIPPERS",
+   "block": 1,
+   "word": "zippers",
+   "dur": 2.2,
+   "y": 960
+  },
+  {
+   "type": "tag",
+   "text": "PHONE POCKET ON THE BACK",
+   "block": 1,
+   "word": "phone",
+   "dur": 2.2,
+   "y": 960
+  }
+ ],
+ "offer": {
+  "block": 1,
+  "word": "50",
+  "title": "50% OFF",
+  "sub": "30-DAY MONEY-BACK GUARANTEE"
+ },
+ "end_title": "The Anti-Theft Sling Bag",
+ "end_photo": "site/white_brown.jpg",
+ "end_offer": "50% OFF",
+ "keywords": [
+  "front",
+  "ring",
+  "RFID",
+  "pocket",
+  "50%",
+  "fifty",
+  "thirty",
+  "behind",
+  "pickpockets",
+  "zippers",
+  "back"
+ ],
+ "music": {
+  "seed": 11
+ }
+}

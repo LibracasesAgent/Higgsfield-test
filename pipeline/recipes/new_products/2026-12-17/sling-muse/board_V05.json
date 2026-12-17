@@ -1,0 +1,119 @@
+{
+ "mode": "ugc",
+ "voice_speed": 1.0,
+ "presenter": "maya",
+ "overlay_y": 960,
+ "blocks": [
+  {
+   "talk": "talk/V05_hook.mp4",
+   "text": "Anti-theft bags usually look like hiking gear. This one doesn't.",
+   "broll": [
+    [
+     "TALK",
+     0,
+     1.0,
+     {
+      "at": 0
+     }
+    ]
+   ]
+  },
+  {
+   "talk": "talk/V05_body.mp4",
+   "text": "Soft faux leather, gold hardware, and a woven strap, in three colors. But both zippers clip onto a ring, and there are four RFID-blocking card slots inside. And right now it's fifty percent off, with thirty days to change your mind. Tap the link below.",
+   "broll": [
+    [
+     "broll/L11_market_brown.mp4",
+     0.2,
+     1.0,
+     {
+      "at": 0
+     }
+    ],
+    [
+     "broll/L13_colors.mp4",
+     0.5,
+     1.0,
+     {
+      "at": 9
+     }
+    ],
+    [
+     "broll/L08_ring_brown.mp4",
+     0.3,
+     1.0,
+     {
+      "at": 12
+     }
+    ],
+    [
+     "broll/L10_rfid_brown.mp4",
+     0.6,
+     1.0,
+     {
+      "at": 19
+     }
+    ],
+    [
+     "TALK",
+     0,
+     1.0,
+     {
+      "at": 28
+     }
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "tag",
+   "text": "3 COLORS",
+   "block": 1,
+   "word": "three",
+   "dur": 2.2,
+   "y": 960
+  },
+  {
+   "type": "tag",
+   "text": "RING-LOCK ZIPPERS",
+   "block": 1,
+   "word": "zippers",
+   "dur": 2.2,
+   "y": 960
+  },
+  {
+   "type": "tag",
+   "text": "4 RFID-BLOCKING SLOTS",
+   "block": 1,
+   "word": "rfid",
+   "dur": 2.2,
+   "y": 960
+  }
+ ],
+ "offer": {
+  "block": 1,
+  "word": "50",
+  "title": "50% OFF",
+  "sub": "30-DAY MONEY-BACK GUARANTEE"
+ },
+ "end_title": "The Anti-Theft Sling Bag",
+ "end_photo": "site/white_brown.jpg",
+ "end_offer": "50% OFF",
+ "keywords": [
+  "front",
+  "ring",
+  "RFID",
+  "pocket",
+  "50%",
+  "fifty",
+  "thirty",
+  "behind",
+  "pickpockets",
+  "zippers",
+  "back"
+ ],
+ "music": {
+  "seed": 15
+ }
+}

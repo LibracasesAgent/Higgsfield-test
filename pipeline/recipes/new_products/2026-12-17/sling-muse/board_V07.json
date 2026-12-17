@@ -1,0 +1,143 @@
+{
+ "mode": "ugc",
+ "voice_speed": 1.0,
+ "presenter": "maya",
+ "overlay_y": 960,
+ "blocks": [
+  {
+   "talk": "talk/V07_hook.mp4",
+   "text": "Four places bags get opened when you travel: airport lines, the metro, markets, and cafe chairs.",
+   "broll": [
+    [
+     "TALK",
+     0,
+     1.0,
+     {
+      "at": 0
+     }
+    ],
+    [
+     "broll/L04_metro_beige.mp4",
+     0.3,
+     1.0,
+     {
+      "at": 10
+     }
+    ],
+    [
+     "TALK",
+     0,
+     1.0,
+     {
+      "at": 12
+     }
+    ]
+   ]
+  },
+  {
+   "talk": "talk/V07_body.mp4",
+   "text": "In all four, this one stays on your front. Zippers on the ring, phone against your body, cards in RFID-blocking slots. It's only ten point six ounces, so it can stay on all day. And right now it's fifty percent off, with thirty days to change your mind. Tap the link below.",
+   "broll": [
+    [
+     "TALK",
+     0,
+     1.0,
+     {
+      "at": 0
+     }
+    ],
+    [
+     "broll/L01_ring_beige.mp4",
+     0.4,
+     1.0,
+     {
+      "at": 9
+     }
+    ],
+    [
+     "broll/L02_back_beige.mp4",
+     0.8,
+     1.0,
+     {
+      "at": 13
+     }
+    ],
+    [
+     "broll/L03_rfid_beige.mp4",
+     0.5,
+     1.0,
+     {
+      "at": 17
+     }
+    ],
+    [
+     "broll/L04_metro_beige.mp4",
+     1.5,
+     1.0,
+     {
+      "at": 22
+     }
+    ],
+    [
+     "TALK",
+     0,
+     1.0,
+     {
+      "at": 35
+     }
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "tag",
+   "text": "RING-LOCK ZIPPERS",
+   "block": 1,
+   "word": "zippers",
+   "dur": 2.2,
+   "y": 960
+  },
+  {
+   "type": "tag",
+   "text": "4 RFID-BLOCKING SLOTS",
+   "block": 1,
+   "word": "rfid",
+   "dur": 2.2,
+   "y": 960
+  },
+  {
+   "type": "tag",
+   "text": "10.6 OZ",
+   "block": 1,
+   "word": "ounces",
+   "dur": 2.2,
+   "y": 960
+  }
+ ],
+ "offer": {
+  "block": 1,
+  "word": "50",
+  "title": "50% OFF",
+  "sub": "30-DAY MONEY-BACK GUARANTEE"
+ },
+ "end_title": "The Anti-Theft Sling Bag",
+ "end_photo": "site/white_brown.jpg",
+ "end_offer": "50% OFF",
+ "keywords": [
+  "front",
+  "ring",
+  "RFID",
+  "pocket",
+  "50%",
+  "fifty",
+  "thirty",
+  "behind",
+  "pickpockets",
+  "zippers",
+  "back"
+ ],
+ "music": {
+  "seed": 17
+ }
+}

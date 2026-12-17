@@ -1,0 +1,303 @@
+{
+ "batch": "B083",
+ "product": "Anti-Theft Sling Bag",
+ "size": [
+  1080,
+  1350
+ ],
+ "offer": "50% OFF",
+ "model": "muse_image_2_0 (Meta Muse Image 2.0), 4:5, 2k, use_case product, the real packshot as image_references",
+ "credits_total": 6.5,
+ "credits_note": "26 Muse Image 2.0 generations x 0.25 (22 first pass, 4 re-makes for S04/S12 headroom); 2D posters 0",
+ "statics": [
+  {
+   "id": "S01",
+   "name": "LC_261217_SlingBag_AntiTheft_B083_S01_LockedRing.jpg",
+   "concept": "Giant word over a macro of the gold ring holding both zipper pulls (beige bag)",
+   "words": [
+    "LOCKED.",
+    "One ring keeps both zippers shut.",
+    "50% OFF",
+    "LIBRA CASES"
+   ],
+   "source": {
+    "model": "muse_image_2_0",
+    "job_id": "e071e35f-6821-46ee-a1d1-985e7e14b489",
+    "raw": "raw/m11.png"
+   },
+   "credits": 0.25
+  },
+  {
+   "id": "S02",
+   "name": "LC_261217_SlingBag_AntiTheft_B083_S02_FlatLayNotes.jpg",
+   "concept": "Top-down flat lay (brown bag) on linen with passport, cards, phone, earbuds, sunglasses; handwritten notes",
+   "words": [
+    "Everything has its place.",
+    "Cards: RFID-blocking slots",
+    "Phone: back pocket",
+    "Earbuds: front pocket",
+    "50% OFF",
+    "LIBRA CASES"
+   ],
+   "source": {
+    "model": "muse_image_2_0",
+    "job_id": "13adde58-0f88-45a9-9944-891ba3d3161c",
+    "raw": "raw/m21.png",
+    "edit": "embossed maker mark on the bag retouched out"
+   },
+   "credits": 0.25
+  },
+  {
+   "id": "S03",
+   "name": "LC_261217_SlingBag_AntiTheft_B083_S03_Versus.jpg",
+   "concept": "Versus table: regular crossbody vs the Anti-Theft Sling, real packshot (brown)",
+   "words": [
+    "Regular crossbody",
+    "vs.",
+    "ANTI-THEFT SLING",
+    "Regular",
+    "Sling",
+    "Worn in front where you can see it",
+    "Zippers hook onto one ring",
+    "RFID-blocking card slots",
+    "Phone pocket against your body",
+    "50% OFF",
+    "LIBRA CASES"
+   ],
+   "source": {
+    "packshot": "src/sw_brown.jpg (cut out, maker mark retouched)"
+   },
+   "credits": 0
+  },
+  {
+   "id": "S04",
+   "name": "LC_261217_SlingBag_AntiTheft_B083_S04_ReviewJordan.jpg",
+   "concept": "Review card: Jordan's quote over the beige bag on a book stack, cream wall",
+   "words": [
+    "★★★★★ (drawn)",
+    "“I never worried about getting pick-pocketed with this bag.”",
+    "— Jordan",
+    "50% OFF",
+    "LIBRA CASES"
+   ],
+   "source": {
+    "model": "muse_image_2_0",
+    "job_id": "f6aa5a37-9913-400a-9c84-2b1f65e0de8f",
+    "raw": "raw/m44.png"
+   },
+   "credits": 0.25
+  },
+  {
+   "id": "S05",
+   "name": "LC_261217_SlingBag_AntiTheft_B083_S05_ReviewKiah.jpg",
+   "concept": "Review card, playful: Kiah W.'s quote over the brown bag hung on a bentwood chair, terracotta wall",
+   "words": [
+    "★★★★★ (drawn)",
+    "“The zipper locking mechanism was so good that I struggled to get into my own bag!”",
+    "— Kiah W.",
+    "50% OFF",
+    "LIBRA CASES"
+   ],
+   "source": {
+    "model": "muse_image_2_0",
+    "job_id": "7520ba1a-3ab0-4d73-8dd4-3eaecf9c784d",
+    "raw": "raw/m51.png"
+   },
+   "credits": 0.25
+  },
+  {
+   "id": "S06",
+   "name": "LC_261217_SlingBag_AntiTheft_B083_S06_RFIDCards.jpg",
+   "concept": "Still life: brown bag on dark slate with three blank cards beside it",
+   "words": [
+    "4 RFID-BLOCKING CARD SLOTS.",
+    "50% OFF",
+    "LIBRA CASES"
+   ],
+   "source": {
+    "model": "muse_image_2_0",
+    "job_id": "b7e08dd4-fc5e-4ab4-9699-89d4e92b613e",
+    "raw": "raw/m61.png",
+    "edit": "embossed maker mark retouched out"
+   },
+   "credits": 0.25
+  },
+  {
+   "id": "S07",
+   "name": "LC_261217_SlingBag_AntiTheft_B083_S07_BackPocket.jpg",
+   "concept": "Still life: beige bag from the back on a marble shelf, phone half in the back zip pocket",
+   "words": [
+    "Your phone rides against your body.",
+    "50% OFF",
+    "LIBRA CASES"
+   ],
+   "source": {
+    "model": "muse_image_2_0",
+    "job_id": "577c1efb-5bcd-40aa-b086-67e6eb0842b3",
+    "raw": "raw/m71.png",
+    "refs": [
+     "beige packshot",
+     "site phone-pocket photo (crop)"
+    ]
+   },
+   "credits": 0.25
+  },
+  {
+   "id": "S08",
+   "name": "LC_261217_SlingBag_AntiTheft_B083_S08_ColorPlinths.jpg",
+   "concept": "Three colors (beige, black, brown) on three travertine plinths",
+   "words": [
+    "3 colors. One job: keep your things yours.",
+    "50% OFF",
+    "LIBRA CASES"
+   ],
+   "source": {
+    "model": "muse_image_2_0",
+    "job_id": "dd5c0d3c-7134-491e-9ead-3f2850df8b4e",
+    "raw": "raw/m81.png",
+    "refs": [
+     "beige",
+     "black",
+     "brown packshots"
+    ]
+   },
+   "credits": 0.25
+  },
+  {
+   "id": "S09",
+   "name": "LC_261217_SlingBag_AntiTheft_B083_S09_HalfPrice.jpg",
+   "concept": "2D color sale poster: HALF PRICE in giant type, real packshot (black) over it",
+   "words": [
+    "HALF PRICE",
+    "The anti-theft sling bag",
+    "50% OFF",
+    "LIBRA CASES"
+   ],
+   "source": {
+    "packshot": "src/sw_black.jpg (cut out, maker mark retouched)"
+   },
+   "credits": 0
+  },
+  {
+   "id": "S10",
+   "name": "LC_261217_SlingBag_AntiTheft_B083_S10_HotelChecklist.jpg",
+   "concept": "Hotel bed still life (black bag, passport) with a handwritten checklist note card",
+   "words": [
+    "Passport ✓",
+    "Cards ✓",
+    "Phone ✓",
+    "Zippers locked ✓",
+    "50% OFF",
+    "LIBRA CASES"
+   ],
+   "source": {
+    "model": "muse_image_2_0",
+    "job_id": "1c6e3abd-6981-4cf1-8b25-cede88afa461",
+    "raw": "raw/m101.png"
+   },
+   "credits": 0.25
+  },
+  {
+   "id": "S11",
+   "name": "LC_261217_SlingBag_AntiTheft_B083_S11_AirportWindow.jpg",
+   "concept": "Brown bag on a carry-on by an airport window, planes blurred, nobody in the scene",
+   "words": [
+    "Made for crowded places.",
+    "50% OFF",
+    "LIBRA CASES"
+   ],
+   "source": {
+    "model": "muse_image_2_0",
+    "job_id": "9182adfe-c59f-462b-91d5-287ee2c6b7af",
+    "raw": "raw/m111.png",
+    "edit": "embossed maker mark retouched out"
+   },
+   "credits": 0.25
+  },
+  {
+   "id": "S12",
+   "name": "LC_261217_SlingBag_AntiTheft_B083_S12_CafeTable.jpg",
+   "concept": "Beige bag on a cafe table with a folded map and espresso, empty European street blurred",
+   "words": [
+    "It doesn't look like a travel bag.",
+    "50% OFF",
+    "LIBRA CASES"
+   ],
+   "source": {
+    "model": "muse_image_2_0",
+    "job_id": "0c0847ff-7c07-4587-bafb-7ad07ed2d393",
+    "raw": "raw/m123.png"
+   },
+   "credits": 0.25
+  },
+  {
+   "id": "S13",
+   "name": "LC_261217_SlingBag_AntiTheft_B083_S13_FrontBigWord.jpg",
+   "concept": "2D poster: FRONT. in giant tone-on-tone type behind the real packshot (beige)",
+   "words": [
+    "FRONT.",
+    "Wear it where you can see it.",
+    "50% OFF",
+    "LIBRA CASES"
+   ],
+   "source": {
+    "packshot": "src/sw_beige.jpg (cut out, maker mark retouched)"
+   },
+   "credits": 0
+  },
+  {
+   "id": "S14",
+   "name": "LC_261217_SlingBag_AntiTheft_B083_S14_FeatureDiagram.jpg",
+   "concept": "Diagram: real packshot (black) with thin callout lines to five features",
+   "words": [
+    "Every detail has a job.",
+    "Ring-lock zippers",
+    "4 RFID slots",
+    "Magnetic front pocket",
+    "Back phone pocket",
+    "7 pockets, 10.6 oz",
+    "50% OFF",
+    "LIBRA CASES"
+   ],
+   "source": {
+    "packshot": "src/sw_black.jpg (cut out, maker mark retouched)"
+   },
+   "credits": 0
+  },
+  {
+   "id": "S15",
+   "name": "LC_261217_SlingBag_AntiTheft_B083_S15_GuaranteePlinth.jpg",
+   "concept": "Brown bag on a travertine plinth in warm window light; the 30-day money-back guarantee",
+   "words": [
+    "Take it on your next trip.",
+    "30 days to change your mind.",
+    "50% OFF",
+    "LIBRA CASES"
+   ],
+   "source": {
+    "model": "muse_image_2_0",
+    "job_id": "ab5a105a-29a4-4a64-a2b5-8796598b0d81",
+    "raw": "raw/m151.png",
+    "edit": "embossed maker mark retouched out"
+   },
+   "credits": 0.25
+  }
+ ],
+ "unused_generations": {
+  "m12": "3bf8d182-61d5-49c2-87a7-6c885663f6f7",
+  "m22": "c9fb0ca2-dd6f-4575-a24a-6e2bacf06a15",
+  "m41": "a50fcc03-fa33-4c44-8e17-731e12f4083c",
+  "m42": "0dc72866-d3cb-4ade-9b0f-0a22a92ebc26",
+  "m52": "cd4395a8-37f3-4071-acff-c6026815eaf7",
+  "m62": "deb9dcab-eeaa-46e4-a333-7c012ec76ff2",
+  "m72": "100ea32e-8496-402e-8b34-5c32a7291678",
+  "m82": "9e769990-c782-4554-9422-d61f505bba09",
+  "m102": "1b80ac48-e2a9-443c-939c-79749c471f41",
+  "m112": "5840a364-6155-4492-842c-39aca829c11a",
+  "m121": "4894bd79-6c67-4660-9e72-9c831b14d0db",
+  "m122": "e35959ce-2415-4fd1-ac48-24e1436a60e6",
+  "m152": "a5b67f50-9908-496b-b22e-9e43f42d6782",
+  "m43": "3a816639-d03c-4343-ba88-5eaa1903e3ae",
+  "m124": "ae0e9020-b5ae-40df-8662-a566ae78a9f9"
+ }
+}
