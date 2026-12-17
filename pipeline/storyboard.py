@@ -403,9 +403,10 @@ class Shots:
         self.last = s
         return s
 
-    def place(self, t0, L, pick, pools, prev=None):
+    def place(self, t0, L, pick, pools, prev=None, own=False):
         """One shot of L s at ad second t0 (see the class). pick: [src, start, weight?, extra?] or None; pools: the lists
-        spares are taken (removed) from, in order; prev: the shot before, for a slot without a pick."""
+        spares are taken (removed) from, in order; prev: the shot before, for a slot without a pick. own: the pick was chosen
+        for these words (pinned to them): a clash takes a closer framing / another moment of the SAME clip before any spare."""
         t1 = t0 + L
         if pick is not None:
             src, st, *r = pick
@@ -413,6 +414,18 @@ class Shots:
             s = self.mk(src, st, ex, L)
             if not self.clash(s, t0, t1):
                 return self.add(s, t0)
+            if own:                                 # (2026-11-24: a hook's market shot must stay a market shot)
+                D = clip_dur(self.d, src)
+                for cl in CLOSER:
+                    s = self.mk(src, st, dict(ex, **cl), L)
+                    if not self.clash(s, t0, t1):
+                        return self.add(s, t0)
+                for off in MOMENTS if D else ():
+                    if 0 <= st + off <= D - L - 0.1:
+                        for e in [ex] + [dict(ex, **cl) for cl in CLOSER]:
+                            s = self.mk(src, round(st + off, 2), e, L)
+                            if not self.clash(s, t0, t1):
+                                return self.add(s, t0)
         for pool in pools:
             for x in pool:
                 s = self.mk(x[0], x[1], x[3] if len(x) > 3 else {}, L)
@@ -509,6 +522,9 @@ def anchored_groups(ws, picks, lead, L, text=None):
     for p in picks:
         i = min(int(anchor(p)), len(idx) - 1) if idx else 0
         c = 0.0 if not cuts else round(lead + ws[idx[i]]["s"] - CUT_LEAD, 3) if ws else 0.0
+        if cuts and cuts[-1] + SHOT_MIN <= L - SHOT_MIN and c < cuts[-1] + SHOT_MIN <= c + 1.0:
+            c = round(cuts[-1] + SHOT_MIN, 3)     # (2026-11-24) a pick a little too close to the cut before comes a little late,
+            #                                       rather than not at all: its words still get their picture
         if cuts and (c < cuts[-1] + SHOT_MIN or c > L - SHOT_MIN):
             kept.append(None)                     # (too close to the cut before, or to the block's end: no shot of its own)
             continue
@@ -540,6 +556,11 @@ def plan_block(sh, t0, L, lead, ws, picks, pools, drop=None, talk=None, ideal=SH
     for a, b in groups:
         pts = ugc_pieces(a, b, ws, lead, long)
         gp = [TALK, 0, 1.0] if tail_talk and (a, b) == groups[-1] else (body[gi] if gi < len(body) else None)
+        own = bool(anc) and gp is not None and not is_t(gp)      # (owner 2026-11-24: the picture of a phrase is ITS pick, never the next
+        if own and len(pts) > 2:                                 # spare in the list) a long phrase stays on its own shot: the same clip
+            D = 0.0 if str(gp[0]).lower().endswith(STILL) else float(clip_dur(sh.d, gp[0]) or 0)   # on (a closer framing), or one
+            if D < float(gp[1]) + (b - a) + 0.2:                 # shot, slowed / held, when the clip cannot run that long (an AI
+                pts = [a, b]                                     # scene clip, a photo)
         for j, (x, y) in enumerate(zip(pts, pts[1:])):
             if talk and is_t(gp):
                 out.append(talk_seg(talk, x, y, nt))
@@ -550,7 +571,8 @@ def plan_block(sh, t0, L, lead, ws, picks, pools, drop=None, talk=None, ideal=SH
                 pick = next((p for p in left if all(t in said for t in p[3]["say"].split())), left[0] if left else None)
                 left = [p for p in left if p is not pick]
             else:
-                pick = gp if j == 0 else None
+                pick = gp if j == 0 else ([gp[0], round(float(gp[1]) + (x - a), 2), gp[2] if len(gp) > 2 else 1.0,
+                                          dict((gp[3] if len(gp) > 3 else {}), **CLOSER[(j - 1) % len(CLOSER)])] if own else None)
                 words_ = _said(ws, lead, x, y)
                 if shotmatch.specific_wants(words_):           # a line that names a feature: the picture must show it
                     later = [] if anc else body[gi + 1:]          # (anchored picks already sit on their own words)
@@ -568,7 +590,7 @@ def plan_block(sh, t0, L, lead, ws, picks, pools, drop=None, talk=None, ideal=SH
                         if src_l is not None:
                             src_l.remove(alt)
                             pick = alt
-            seg = sh.place(t0 + x, y - x, pick, pools, out[-1] if out else sh.last)
+            seg = sh.place(t0 + x, y - x, pick, pools, out[-1] if out else sh.last, own=own and pick is not None and pick[0] == gp[0])
             if not (talk and is_t(gp)) and not named:
                 w_ = _said(ws, lead, x, y)
                 if w_ and _verdict([seg["src"], seg["start"]], w_, float(seg["dur"]) * float(seg.get("speed", 1.0) or 1.0)) == "mismatch":
@@ -719,6 +741,16 @@ def ugc_shots(d, jobs, segs, spare_all, top):
     snap_frames(segs, n_hook)
 
 
+# whisper's stock hallucinations on non-speech (a click, room tone): never "someone talking" in a proof shot's own sound
+GHOST_LINES = ("thanks for watching", "thank you for watching", "thank you", "bye", "you", "please subscribe", "music")
+
+
+def ghost_only(heard):
+    """True when all whisper heard is one of its stock hallucinations ('Thanks for watching!')."""
+    t = " ".join(re.sub(r"[^a-z ]", "", w["w"].lower()).strip() for w in heard).strip()
+    return bool(t) and any(t == g or t == g + " " + g for g in GHOST_LINES)
+
+
 def natural_sounds(d, segs, say=None):
     """sfx entries (recut: {src, at, gain}) for the segments marked "natural" (a proof block's first clip shot): the clip's own
     sound over the segment's seconds, levelled to NATURAL_LUFS with short fades; skipped when the clip has no sound, is near
@@ -730,13 +762,18 @@ def natural_sounds(d, segs, say=None):
         if s.get("natural"):
             sp = min(max(float(s.get("speed", 1.0) or 1.0), 0.5), 2.0)
             src = loc(d, s["src"])
-            key = hashlib.md5(f"{s['src']}|{s['start']}|{L}|{sp}|{NATURAL_LUFS}".encode()).hexdigest()[:12]
+            win = s.get("natural_window")       # [a, b] s into the shot: only that bit's sound (a click), so it is not lost in room
+            w0, w1 = (float(win[0]), min(float(win[1]), L)) if win else (0.0, L)      # tone (B077 P01 H3 2026-12-16)
+            gain = float(s.get("natural_gain", 1.0) or 1.0)
+            key = hashlib.md5(f"{s['src']}|{s['start']}|{L}|{sp}|{NATURAL_LUFS}|{w0}|{w1}".encode()).hexdigest()[:12]
             wav = os.path.join(d, f"_nat_{key}.wav")
-            a0, a1 = float(s["start"]), float(s["start"]) + L * sp
+            a0, a1 = float(s["start"]) + w0 * sp, float(s["start"]) + w1 * sp
+            Lw = w1 - w0
             if not os.path.exists(wav):
-                r = subprocess.run(["ffmpeg", "-hide_banner", "-loglevel", "error", "-ss", f"{a0:.3f}", "-t", f"{L * sp:.3f}", "-i", src,
+                r = subprocess.run(["ffmpeg", "-hide_banner", "-loglevel", "error", "-ss", f"{a0:.3f}", "-t", f"{Lw * sp:.3f}", "-i", src,
                                     "-vn", "-af", f"atempo={sp},aresample=48000,aformat=channel_layouts=stereo,loudnorm=I={NATURAL_LUFS}:TP=-6,"
-                                    f"afade=t=in:d=0.08,afade=t=out:st={max(L - 0.12, 0):.3f}:d=0.12", "-y", wav],
+                                    f"afade=t=in:d={min(0.08, Lw / 4):.3f},afade=t=out:st={max(Lw - min(0.12, Lw / 4), 0):.3f}:d={min(0.12, Lw / 4):.3f}",
+                                    "-y", wav],
                                    capture_output=True, text=True)
                 if r.returncode or not os.path.exists(wav):
                     say(f"natural sound: {s['src']} {a0:.1f} s has no sound track: silent")
@@ -746,12 +783,14 @@ def natural_sounds(d, segs, say=None):
                                  capture_output=True, text=True).stderr
             mv = re.search(r"max_volume: (-?[\d.]+) dB", vol)
             heard = words(wav)
+            if ghost_only(heard):                        # (B077 2026-12-16: whisper heard "Thanks for watching!" on a snap)
+                heard = []
             if mv and float(mv.group(1)) < -45:
                 say(f"natural sound: {s['src']} {a0:.1f} s is near silent: left out")
             elif len(heard) > NATURAL_WORDS:
                 say(f"natural sound: {s['src']} {a0:.1f} s has someone talking ({' '.join(w['w'] for w in heard[:6])}): left out")
             else:
-                out.append(dict(src=os.path.abspath(wav), at=round(t, 3), gain=1.0))
+                out.append(dict(src=os.path.abspath(wav), at=round(t + w0, 3), gain=gain))
                 say(f"natural sound: {s['src']} {a0:.1f}-{a1:.1f} s under the voice at {t:.1f} s")
         t += L
     return out

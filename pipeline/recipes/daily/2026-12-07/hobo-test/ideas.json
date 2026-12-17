@@ -1,0 +1,337 @@
+{
+ "product": "Hobo Bag",
+ "theme": "christmas",
+ "date": "2026-12-07",
+ "no_presenter": "no presenter",
+ "research": [
+  "Weekly brief 30 Nov - 6 Dec 2026 (0 days old): the Hobo Bag's money is ACH-SVIT-198 (H5 $4,074 at ROAS 2.82 / 123 purchases, H1 2.80, H2 5.66), ad 14 (3.01), ACH-MAX-147-H1 (2.62, CTR 10.7%), ACH-YAR-113-H2 (2.86), ACH-YURA-132-H2 (4.01): story ads with a warning or an overheard line, plus one closer",
+  "Transcripts raw198_H5, raw147_H1, raw113_H2, raw94_H4, raw123_H4, c9_V2: 198 wins on 'before you buy, let me be honest' and promises that each end an annoyance (cards safe in a crowd, never digging for keys, looks put together); 147 wins on an overheard family line that opens a loop; c9 on a doubt said out loud",
+  "docs/research/2026-12-converting-stories.md: narrator-told character stories about a named woman, lived scenario details, feature = end of an annoyance + its consequence, an identity turn, the deal as the payoff; Susan's claims (handmade, 31 years, arthritis, workshop, last bags) NOT used",
+  "PLAYBOOK 4r / 4s and the rulebook: no dates or day-bound premise, US English, no hook is an offer or CTA, every line on a big footage tag (strap 350, home 267, zip 248, side_zip 200, pocket 197, worn 157, handheld 129, packing 117, inside 111, walking 51, car 28, pouch 27); statics all designed with their own scene, never a video frame",
+  "B055 (the last Hobo Christmas batch) used night_before and pov and 15 AI formats: this batch uses two new invented structures (the_three_checks, overheard_line) and no format of B055"
+ ],
+ "projects": [
+  {
+   "id": "P01",
+   "slug": "threechecks",
+   "title": "Joanne checks three things",
+   "structure": "the_three_checks",
+   "structure_name": "The three checks",
+   "shape": "A careful named woman tests a Christmas gift for her mom before she buys it: why she doubts, three checks the hands show (each the end of one of her mom's annoyances), the turn about who the gift is really for, the deal as her last check.",
+   "big_idea": "198's 'before you buy, here is what you are really getting' told as a character story: Joanne, who never trusts a bag until she has turned it over, checks the back, the inside and the leather before it becomes her mom's Christmas gift.",
+   "why_new": "Improves ACH-SVIT-198 (H5 $4,074, ROAS 2.82; H2 5.66): keeps its warning-and-honest-check spine and its three proven promises (cards safe on the back, never digging for keys, looks put together) but hands them to a skeptical gift-buyer instead of the unconfirmed maker story, so every claim is a fact we hold and the doubt is the viewer's own. No earlier batch told a character story or used a buyer's checklist as the plot.",
+   "hooks": [
+    {
+     "text": "Before you buy Mom a handbag, check the pocket on its back.",
+     "type": "warning",
+     "label": "BEFORE YOU BUY",
+     "show": [
+      "pocket",
+      "handheld"
+     ]
+    },
+    {
+     "text": "The mistake in your mom's gift: a bag where the keys sink.",
+     "type": "problem",
+     "label": "KEYS SINK",
+     "show": [
+      "inside",
+      "packing"
+     ]
+    },
+    {
+     "text": "Joanne checks three things before a bag becomes her mom's gift.",
+     "type": "promise",
+     "label": "3 CHECKS",
+     "show": [
+      "handheld",
+      "leather"
+     ]
+    },
+    {
+     "text": "Would your mom ever buy herself leather that looks this expensive?",
+     "type": "question",
+     "label": "FOR MOM",
+     "show": [
+      "worn",
+      "leather"
+     ]
+    }
+   ],
+   "chapters": [
+    {
+     "kind": "point",
+     "beat": "doubt",
+     "text": "Joanne doesn't trust a handbag until she's had it in her hands. Her mom has carried the same tired bag for years, and this Christmas Joanne wants to give her something better, not just something newer. So before she buys, she checks three things.",
+     "tag": null,
+     "show": [
+      "handheld",
+      "leather"
+     ]
+    },
+    {
+     "kind": "proof",
+     "beat": "check_1",
+     "number": 1,
+     "text": "First, the back. Her mom walks into town most mornings, and her cards always end up loose at the top of her bag. This one has a hidden pocket on the back that sits flat against her, so the cards ride right there, where nobody behind her can reach.",
+     "tag": "HIDDEN BACK POCKET",
+     "show": [
+      "pocket",
+      "worn"
+     ],
+     "highlight": [
+      "on the back"
+     ],
+     "proof_shot": true
+    },
+    {
+     "kind": "point",
+     "beat": "check_2",
+     "number": 2,
+     "text": "Second, the inside. Her mom loses her keys in her bag about twice a day. Here it's divided into compartments, so the keys go in one, the phone in another, and nothing sinks to the bottom.",
+     "tag": "SMART COMPARTMENTS",
+     "show": [
+      "inside",
+      "packing"
+     ],
+     "highlight": [
+      "nothing sinks"
+     ]
+    },
+    {
+     "kind": "point",
+     "beat": "check_3",
+     "number": 3,
+     "text": "Third, and this is the one Joanne cares about most: it can't look cheap. She runs her hand over it. The leather is soft, it's water-resistant, and it looks expensive, which is exactly the point.",
+     "tag": "SOFT LEATHER",
+     "show": [
+      "leather",
+      "handheld"
+     ],
+     "highlight": [
+      "looks expensive"
+     ]
+    },
+    {
+     "kind": "point",
+     "beat": "turn",
+     "text": "Because her mom would never spend that on herself. She'd say she doesn't need it. So Joanne pictures her walking into town with it on her shoulder, cards on her back, keys where she left them, and that settles it.",
+     "tag": null,
+     "show": [
+      "worn",
+      "walking"
+     ]
+    },
+    {
+     "kind": "offer",
+     "beat": "offer",
+     "text": "And the last thing Joanne checked was the price. The Hobo Bag is fifty percent off right now, with a matching pouch wallet free and free shipping. Her mom gets the bag and the wallet, for half. Tap the link below.",
+     "tag": null,
+     "show": [
+      "pouch",
+      "handheld"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "P02",
+   "slug": "twobags",
+   "title": "Why does Rita carry two bags?",
+   "structure": "overheard_line",
+   "structure_name": "The overheard line",
+   "shape": "One line a family member says out loud about a named woman opens the loop; why it's true and why it stings; the gift that answers it, shown by the hands; the same woman later in her day with one bag; the turn about who she is; the deal.",
+   "big_idea": "Rita leaves the house with two bags, a nice one for the hand and a little crossbody for when she needs her hands free, until her daughter says it out loud in the car and gives her one bag with two straps for Christmas.",
+   "why_new": "Improves ACH-MAX-147-H1 ($1,676, ROAS 2.62, CTR 10.7%): keeps its overheard family line as the hook and the daughter's point of view, but replaces the unconfirmed workshop story with a true, showable problem (two bags) answered by the second strap; leads on 3 WAYS TO WEAR with the gold side zips as the moment's proof. No earlier batch opened on a line someone says to a named woman, or told the two-straps feature as a gift that ends a habit.",
+   "hooks": [
+    {
+     "text": "Her daughter said it in the car: Mom, why two bags?",
+     "type": "question",
+     "label": "WHY TWO BAGS?",
+     "show": [
+      "handheld",
+      "car"
+     ]
+    },
+    {
+     "text": "For the woman who leaves the house with two bags, every time.",
+     "type": "problem",
+     "label": "TWO BAGS",
+     "show": [
+      "worn",
+      "walking"
+     ]
+    },
+    {
+     "text": "Watch one clip turn Rita's handbag into a crossbody.",
+     "type": "promise",
+     "label": "ONE CLIP",
+     "show": [
+      "strap",
+      "worn"
+     ]
+    },
+    {
+     "text": "How to keep your phone in a gold zip, hands free.",
+     "type": "promise",
+     "label": "HANDS FREE",
+     "show": [
+      "side_zip",
+      "zip_hand"
+     ]
+    }
+   ],
+   "chapters": [
+    {
+     "kind": "point",
+     "beat": "overheard",
+     "text": "Rita's daughter said it in the car, half joking: Mom, you're the only person who leaves the house with two bags. And she wasn't wrong. A nice one to carry by hand, and a little crossbody for when Rita needs her hands free.",
+     "tag": null,
+     "show": [
+      "car",
+      "handheld"
+     ]
+    },
+    {
+     "kind": "point",
+     "beat": "sting",
+     "text": "The thing is, Rita likes to look put together, and the little crossbody never did. So every time she went out, she picked one: the bag that looks good, or the bag that leaves her hands free.",
+     "tag": null,
+     "show": [
+      "worn",
+      "strap"
+     ]
+    },
+    {
+     "kind": "proof",
+     "beat": "gift",
+     "number": 1,
+     "text": "So for Christmas, her daughter gave her one bag with two straps. On the short strap, it's a handbag. Clip on the long one, slide it across her body, and it's the crossbody, same bag.",
+     "tag": "3 WAYS TO WEAR",
+     "show": [
+      "strap",
+      "worn"
+     ],
+     "highlight": [
+      "two straps"
+     ],
+     "proof_shot": true
+    },
+    {
+     "kind": "point",
+     "beat": "day",
+     "number": 2,
+     "text": "At the family lunch, it stays on her all afternoon. Her phone is in one gold side zip and her keys in the other, so when someone wants a photo, the phone comes out in one pull and her other hand never puts down her coffee.",
+     "tag": "GOLD SIDE ZIPS",
+     "show": [
+      "side_zip",
+      "zip_hand"
+     ],
+     "highlight": [
+      "one pull"
+     ]
+    },
+    {
+     "kind": "point",
+     "beat": "turn",
+     "text": "And the other bag stays in the closet now. Rita never needed two bags. She needed one that could keep up with her, and still look like her.",
+     "tag": null,
+     "show": [
+      "walking",
+      "worn"
+     ]
+    },
+    {
+     "kind": "offer",
+     "beat": "offer",
+     "text": "If there's a Rita on your list, the Hobo Bag is fifty percent off right now, with a matching pouch wallet free and free shipping. One bag, two straps, and the wallet too. Tap the link below.",
+     "tag": null,
+     "show": [
+      "handheld",
+      "pouch"
+     ]
+    }
+   ]
+  }
+ ],
+ "statics": [
+  {
+   "id": "S01",
+   "project": "P01",
+   "layout": "ad",
+   "format": "letter_board",
+   "format_name": "Kitchen letter board",
+   "art": "A real phone photograph of a black felt letter board with white plastic push-in letters leaning on a kitchen counter, the offer set in the board's biggest letters on top and the story line in large letters below, the real bag standing closed beside the board, whole and large; a mug and a small pine sprig on the counter, warm morning window light, real felt texture, candid angle, no logos.",
+   "people": "none",
+   "idea": "The image project's idea (the gift she'd never buy herself) on a family kitchen letter board: the bag Mom won't buy herself, half price.",
+   "words": [
+    "50% OFF",
+    "The bag Mom won't buy herself"
+   ],
+   "headline": "The bag Mom won't buy herself",
+   "story": "gift",
+   "scene": {
+    "colour": "Burgundy",
+    "prompt": "A black felt letter board with white letters leaning against the tiled wall of a home kitchen counter, the burgundy Hobo Bag standing closed beside it, whole and large in frame, a white mug and a small pine sprig on the wooden counter, warm morning light from a window."
+   }
+  },
+  {
+   "id": "S02",
+   "project": "P01",
+   "layout": "ad",
+   "format": "sticker_burst",
+   "idea": "The same mom's daily annoyance ended: her keys get their own gold side zip; a red starburst carries the offer.",
+   "words": [
+    "Her keys get their own zip.",
+    "50% OFF"
+   ],
+   "headline": "Her keys get their own zip.",
+   "story": "problem_fix",
+   "feature": "GOLD SIDE ZIPS",
+   "scene": {
+    "colour": "Black",
+    "prompt": "The black Hobo Bag closed, whole and large, on a wooden hallway console by the front door, a ring of house keys lying right next to its gold side zip, a folded wool scarf and a small wreath on the wall behind, soft winter daylight, a calm deep green wall above for the words."
+   }
+  },
+  {
+   "id": "S03",
+   "project": "P01",
+   "layout": "ad",
+   "format": "pov_behind",
+   "idea": "The gift in her day: a woman seen from behind on a busy holiday street, the bag on her shoulder, her cards in the pocket against her back.",
+   "words": [
+    "POV: holiday crowds, cards flat against your back",
+    "50% OFF"
+   ],
+   "headline": "POV: holiday crowds, cards flat against your back",
+   "story": "moment",
+   "feature": "HIDDEN BACK POCKET",
+   "scene": {
+    "colour": "Brown",
+    "prompt": "A woman seen from behind walking on a busy city shopping street in winter, the brown Hobo Bag closed on her shoulder, whole and in sharp focus, a camel wool coat, shop windows with warm holiday lights softly blurred ahead, other shoppers only as soft blurred shapes, late afternoon light."
+   }
+  },
+  {
+   "id": "S04",
+   "project": "P01",
+   "layout": "story",
+   "look": "stack",
+   "idea": "What she unwraps, set as the offer stack: the bag, its matching wallet, free shipping, the % huge, a verbatim review.",
+   "story": "value",
+   "hook": "Her gift comes with a matching wallet",
+   "highlight": [
+    "wallet"
+   ],
+   "points": [
+    "The Hobo Bag",
+    "A matching pouch wallet, free",
+    "Free shipping"
+   ],
+   "scene": {
+    "kind": "object",
+    "colour": "Grey",
+    "prompt": "The grey Hobo Bag closed, whole and large in the middle of the frame, resting in an open gift box lined with white tissue paper on a wooden table, its matching pouch wallet beside it, a loose red satin ribbon and a pine sprig on the table, warm evening lamp light."
+   }
+  }
+ ]
+}

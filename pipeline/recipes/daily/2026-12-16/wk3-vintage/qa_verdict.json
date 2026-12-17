@@ -1,0 +1,386 @@
+{
+ "pass": false,
+ "batch": "B077",
+ "product": "Vintage Bag",
+ "round": 2,
+ "checked_at": "2026-12-16 (round 2, after the 12:55-13:48 re-render)",
+ "files": {
+  "LC_261216_VintageBag_Christmas_B077_P01_H1_susanboxes.mp4": {
+   "ok": true,
+   "problems": [],
+   "fixed": [
+    "round-1 click blocker gone: 'One hand brings the flap down, and you hear the click,' (26.17-28.97s) is now 17iFr @5.2, one hand closes the orange bag and its own click is heard on the words: click 28.63s, +10.7 dB over voice and music, on 'the click,' (28.57-29.01)",
+    "H1 now opens on BR06 (the bag in its box) under STILL IN BOXES: voice, label and first picture agree."
+   ],
+   "notes": [
+    "the body's snap shots under 'so you know it's shut' still show two hands (one holds the bag).",
+    "scorecard (soft): 57s \u00b7 209 wpm \u00b7 speech 79% \u00b7 longest pause 0.74s \u00b7 shots 2.1s avg \u00b7 -14.0 LUFS LRA 2.7 \u00b7 1 repeats \u00b7 0 held cards \u00b7 10/12 targets met",
+    "checked in round 2: whisper transcript = script word for word (hook + body), one voice, first word at 0.00s; captions match the voice (median offset -0.02s); decodes with no error; no black frames, the only still picture is the end card; -14.0/-14.1 LUFS; length unchanged (55.9-61.0s); end card 50% OFF on a real packshot; no face in any frame (every new shot sampled 4x, the AI clips frame by frame); shotmatch --coverage 100%."
+   ]
+  },
+  "LC_261216_VintageBag_Christmas_B077_P01_H2_susanboxes.mp4": {
+   "ok": true,
+   "problems": [],
+   "fixed": [
+    "round-1 click blocker gone: 'One hand brings the flap down, and you hear the click,' (25.8-28.6s) is now 17iFr @5.2, one hand closes the orange bag and its own click is heard on the words: click 28.26s, +9.9 dB over voice and music, on 'the click,' (28.22-28.66)"
+   ],
+   "notes": [
+    "the body's snap shots under 'so you know it's shut' still show two hands (one holds the bag).",
+    "scorecard (soft): 57s \u00b7 211 wpm \u00b7 speech 79% \u00b7 longest pause 0.74s \u00b7 shots 2.1s avg \u00b7 -14.1 LUFS LRA 2.8 \u00b7 1 repeats \u00b7 0 held cards \u00b7 10/12 targets met",
+    "checked in round 2: whisper transcript = script word for word (hook + body), one voice, first word at 0.00s; captions match the voice (median offset -0.02s); decodes with no error; no black frames, the only still picture is the end card; -14.0/-14.1 LUFS; length unchanged (55.9-61.0s); end card 50% OFF on a real packshot; no face in any frame (every new shot sampled 4x, the AI clips frame by frame); shotmatch --coverage 100%."
+   ]
+  },
+  "LC_261216_VintageBag_Christmas_B077_P01_H3_susanboxes.mp4": {
+   "ok": false,
+   "problems": [
+    "BLOCKING (borderline) hook H3 0-4.2s: the hook now opens on 1gNLpeLx @5.8 and the tab is pressed shut on 'snap', but its click at 2.33s is only +2.0 dB over the voice and music in its 30 ms and sits under the 's' of 'snap' (its 5 ms peak -13.6 dB is below the loud parts of the surrounding speech, -10.7 dB); the body clicks are +10 dB. With 'Listen:' and the LISTEN label, the hook promises a sound the viewer may not pick out. FIX (spec P01H3, sfx only, picture unchanged): replace the 2.5 s _nat_63844751f0d7.wav with just its click, about 2.20-2.48 s of that file, placed at 2.20s at gain ~2.5 (+8 dB), so the click is as loud as the body's clicks without raising the room-noise bed; render --only P01H3 and re-measure (aim: >= +6 dB)."
+   ],
+   "fixed": [
+    "round-1 click blocker gone: 'One hand brings the flap down, and you hear the click,' (26.63-29.43s) is now 17iFr @5.2, one hand closes the orange bag and its own click is heard on the words: click 29.09s, +9.7 dB over voice and music, on 'the click,' (29.03-29.47)"
+   ],
+   "notes": [
+    "H3 3.0-4.2s ('to snap shut with one hand') is 10aSieQA @13.7: two hands on the chocolate bag.",
+    "the body's snap shots under 'so you know it's shut' still show two hands (one holds the bag).",
+    "scorecard (soft): 57s \u00b7 207 wpm \u00b7 speech 79% \u00b7 longest pause 0.74s \u00b7 shots 2.1s avg \u00b7 -14.1 LUFS LRA 2.8 \u00b7 1 repeats \u00b7 0 held cards \u00b7 10/12 targets met",
+    "checked in round 2: whisper transcript = script word for word (hook + body), one voice, first word at 0.00s; captions match the voice (median offset -0.02s); decodes with no error; no black frames, the only still picture is the end card; -14.0/-14.1 LUFS; length unchanged (55.9-61.0s); end card 50% OFF on a real packshot; no face in any frame (every new shot sampled 4x, the AI clips frame by frame); shotmatch --coverage 100%."
+   ]
+  },
+  "LC_261216_VintageBag_Christmas_B077_P01_H4_susanboxes.mp4": {
+   "ok": true,
+   "problems": [],
+   "fixed": [
+    "round-1 click blocker gone: 'One hand brings the flap down, and you hear the click,' (25.23-28.03s) is now 17iFr @5.2, one hand closes the orange bag and its own click is heard on the words: click 27.7s, +10.5 dB over voice and music, on 'the click,' (27.65-28.09)"
+   ],
+   "notes": [
+    "the body's snap shots under 'so you know it's shut' still show two hands (one holds the bag).",
+    "scorecard (soft): 56s \u00b7 211 wpm \u00b7 speech 79% \u00b7 longest pause 0.74s \u00b7 shots 2.1s avg \u00b7 -14.1 LUFS LRA 2.6 \u00b7 1 repeats \u00b7 0 held cards \u00b7 10/12 targets met",
+    "checked in round 2: whisper transcript = script word for word (hook + body), one voice, first word at 0.00s; captions match the voice (median offset -0.02s); decodes with no error; no black frames, the only still picture is the end card; -14.0/-14.1 LUFS; length unchanged (55.9-61.0s); end card 50% OFF on a real packshot; no face in any frame (every new shot sampled 4x, the AI clips frame by frame); shotmatch --coverage 100%."
+   ]
+  },
+  "LC_261216_VintageBag_Christmas_B077_P02_H1_cafeline.mp4": {
+   "ok": true,
+   "problems": [],
+   "fixed": [
+    "round-1 face blocker gone: BR11 is used only at clip 1.8-4.2 s (21.67-24.07s), the woman paying seen from behind in every frame; 'and the line keeps moving' is 1ViQ_U6A @0.5 (from behind, no face).",
+    "round-1 Mulberry blocker gone: 'and your wallet is right there,' (12.5-14.13s) is 1LvvnZKx @1.2, a green wallet whose small gold plate is unreadable; no brand logo anywhere in the video.",
+    "round-1 contradiction gone: 'and your bag is a mess by lunchtime' (47.67-50.2s) is now the Dump Bag heap (things spilled on a table, no bag, no person in frame)."
+   ],
+   "notes": [
+    "the two snap clicks are heard on their words: 11.3s on 'you unsnap' (11.38-12.04) (+11.4 dB); 27.33s on 'snaps shut' (27.25-27.99) (+6.7 dB)",
+    "still standing from round 1 (soft): BR09's out-of-focus background customer carries a dark shoulder bag; 'Your keys aren't scratching your phone' shows a phone but no keys; about 1.2 s and 1 s of silence at two chapter breaks.",
+    "scorecard (soft): 61s \u00b7 197 wpm \u00b7 speech 81% \u00b7 longest pause 0.98s \u00b7 shots 2.1s avg \u00b7 -14.1 LUFS LRA 2.0 \u00b7 2 repeats \u00b7 0 held cards \u00b7 9/12 targets met",
+    "checked in round 2: whisper transcript = script word for word (hook + body), one voice, first word at 0.00s; captions match the voice (median offset -0.02s); decodes with no error; no black frames, the only still picture is the end card; -14.0/-14.1 LUFS; length unchanged (55.9-61.0s); end card 50% OFF on a real packshot; no face in any frame (every new shot sampled 4x, the AI clips frame by frame); shotmatch --coverage 100%."
+   ]
+  },
+  "LC_261216_VintageBag_Christmas_B077_P02_H2_cafeline.mp4": {
+   "ok": true,
+   "problems": [],
+   "fixed": [
+    "round-1 face blocker gone: BR11 is used only at clip 1.8-4.2 s (21.87-24.27s), the woman paying seen from behind in every frame; 'and the line keeps moving' is 1ViQ_U6A @0.5 (from behind, no face).",
+    "round-1 Mulberry blocker gone: 'and your wallet is right there,' (12.7-14.33s) is 1LvvnZKx @1.2, a green wallet whose small gold plate is unreadable; no brand logo anywhere in the video.",
+    "round-1 contradiction gone: 'and your bag is a mess by lunchtime' (47.87-50.4s) is now the Dump Bag heap (things spilled on a table, no bag, no person in frame)."
+   ],
+   "notes": [
+    "H2 and H4 both open on the same heap clip (1VF6To_3, @32.3 and @31.0): different hook lines and labels, similar first picture. It is Hobo 2.0 folder footage with no bag in view, a woman seen from the chest down, no face.",
+    "the two snap clicks are heard on their words: 11.49s on 'you unsnap' (+13.2 dB); 27.52s on 'snaps shut' (+6.5 dB)",
+    "still standing from round 1 (soft): BR09's out-of-focus background customer carries a dark shoulder bag; 'Your keys aren't scratching your phone' shows a phone but no keys; about 1.2 s and 1 s of silence at two chapter breaks.",
+    "scorecard (soft): 61s \u00b7 199 wpm \u00b7 speech 80% \u00b7 longest pause 0.98s \u00b7 shots 2.1s avg \u00b7 -14.1 LUFS LRA 2.1 \u00b7 1 repeats \u00b7 0 held cards \u00b7 9/12 targets met",
+    "checked in round 2: whisper transcript = script word for word (hook + body), one voice, first word at 0.00s; captions match the voice (median offset -0.02s); decodes with no error; no black frames, the only still picture is the end card; -14.0/-14.1 LUFS; length unchanged (55.9-61.0s); end card 50% OFF on a real packshot; no face in any frame (every new shot sampled 4x, the AI clips frame by frame); shotmatch --coverage 100%."
+   ]
+  },
+  "LC_261216_VintageBag_Christmas_B077_P02_H3_cafeline.mp4": {
+   "ok": true,
+   "problems": [],
+   "fixed": [
+    "round-1 face blocker gone: BR11 is used only at clip 1.8-4.2 s (21.87-24.27s), the woman paying seen from behind in every frame; 'and the line keeps moving' is 1ViQ_U6A @0.5 (from behind, no face).",
+    "round-1 Mulberry blocker gone: 'and your wallet is right there,' (12.7-14.33s) is 1LvvnZKx @1.2, a green wallet whose small gold plate is unreadable; no brand logo anywhere in the video.",
+    "round-1 contradiction gone: 'and your bag is a mess by lunchtime' (47.87-50.4s) is now the Dump Bag heap (things spilled on a table, no bag, no person in frame)."
+   ],
+   "notes": [
+    "the two snap clicks are heard on their words: 11.49s on 'you unsnap' (+12.0 dB); 27.52s on 'snaps shut' (+5.7 dB)",
+    "still standing from round 1 (soft): BR09's out-of-focus background customer carries a dark shoulder bag; 'Your keys aren't scratching your phone' shows a phone but no keys; about 1.2 s and 1 s of silence at two chapter breaks.",
+    "scorecard (soft): 61s \u00b7 198 wpm \u00b7 speech 80% \u00b7 longest pause 0.98s \u00b7 shots 2.1s avg \u00b7 -14.0 LUFS LRA 2.0 \u00b7 1 repeats \u00b7 0 held cards \u00b7 9/12 targets met",
+    "checked in round 2: whisper transcript = script word for word (hook + body), one voice, first word at 0.00s; captions match the voice (median offset -0.02s); decodes with no error; no black frames, the only still picture is the end card; -14.0/-14.1 LUFS; length unchanged (55.9-61.0s); end card 50% OFF on a real packshot; no face in any frame (every new shot sampled 4x, the AI clips frame by frame); shotmatch --coverage 100%."
+   ]
+  },
+  "LC_261216_VintageBag_Christmas_B077_P02_H4_cafeline.mp4": {
+   "ok": true,
+   "problems": [],
+   "fixed": [
+    "round-1 face blocker gone: BR11 is used only at clip 1.8-4.2 s (22.07-24.47s), the woman paying seen from behind in every frame; 'and the line keeps moving' is 1ViQ_U6A @0.5 (from behind, no face).",
+    "round-1 Mulberry blocker gone: 'and your wallet is right there,' (12.9-14.53s) is 1LvvnZKx @1.2, a green wallet whose small gold plate is unreadable; no brand logo anywhere in the video.",
+    "round-1 contradiction gone: 'and your bag is a mess by lunchtime' (48.07-50.6s) is now the Dump Bag heap (things spilled on a table, no bag, no person in frame).",
+    "round-1 H4 contradiction gone: 'Most bags are one big pile' (0-1.70s) is the heap; 'This one isn't' (2.64-3.38s) is our red bag. Only the word 'inside.' (1.74-2.16s) lands on our red bag's open inside: acceptable."
+   ],
+   "notes": [
+    "H4 0.00-0.12s (the very first frame, the thumbnail): a blurred black pouch at the left edge of the Hobo 2.0 Dump Bag clip, lifted out of frame. Starting the clip at 31.15 s instead of 31.0 s would drop it.",
+    "H2 and H4 both open on the same heap clip (1VF6To_3, @32.3 and @31.0): different hook lines and labels, similar first picture. It is Hobo 2.0 folder footage with no bag in view, a woman seen from the chest down, no face.",
+    "the two snap clicks are heard on their words: 11.7s on 'you unsnap' (+13.1 dB); 27.73s on 'snaps shut' (+5.4 dB)",
+    "still standing from round 1 (soft): BR09's out-of-focus background customer carries a dark shoulder bag; 'Your keys aren't scratching your phone' shows a phone but no keys; about 1.2 s and 1 s of silence at two chapter breaks.",
+    "scorecard (soft): 61s \u00b7 197 wpm \u00b7 speech 81% \u00b7 longest pause 0.98s \u00b7 shots 2.1s avg \u00b7 -14.0 LUFS LRA 2.0 \u00b7 1 repeats \u00b7 0 held cards \u00b7 9/12 targets met",
+    "checked in round 2: whisper transcript = script word for word (hook + body), one voice, first word at 0.00s; captions match the voice (median offset -0.02s); decodes with no error; no black frames, the only still picture is the end card; -14.0/-14.1 LUFS; length unchanged (55.9-61.0s); end card 50% OFF on a real packshot; no face in any frame (every new shot sampled 4x, the AI clips frame by frame); shotmatch --coverage 100%."
+   ]
+  },
+  "LC_261216_VintageBag_Christmas_B077_P03_H1_wintercoat.mp4": {
+   "ok": true,
+   "problems": [],
+   "fixed": [
+    "round-1 face blocker gone: BR16 (13.57-15.0s, 'you're out of hands') now plays clip 0.2-1.2 s at 0.7x speed; she is seen from behind in every frame (checked at 5 fps), the head turn is cut off.",
+    "the check scarf is gone: 'over a big winter coat' is BR21 (puffer coat, from behind), 'right over the coat' is BR20 (black coat, from behind); 'the same handbag' is now orange in every shot from 'Carry it by hand' to 'right over the coat'."
+   ],
+   "notes": [
+    "H1 now opens on 1lK1opuM @7.4 (hands clip the strap onto a red bag by a crystal lamp); H4 opens on 12R_5x3r (hands at a red bag by the same lamp): different clips, but a similar first picture. BR21 is in both H1 (2.1-4.6s) and H2 (0-2.7s).",
+    "still standing from round 1 (soft): about 1.1 s of silence after 'right over the coat.'; BR17 (coffee on the car roof) is a reversed clip with a slightly rubbery sleeve.",
+    "scorecard (soft): 58s \u00b7 204 wpm \u00b7 speech 79% \u00b7 longest pause 0.84s \u00b7 shots 2.2s avg \u00b7 -14.0 LUFS LRA 2.0 \u00b7 1 repeats \u00b7 0 held cards \u00b7 9/12 targets met",
+    "checked in round 2: whisper transcript = script word for word (hook + body), one voice, first word at 0.00s; captions match the voice (median offset -0.02s); decodes with no error; no black frames, the only still picture is the end card; -14.0/-14.1 LUFS; length unchanged (55.9-61.0s); end card 50% OFF on a real packshot; no face in any frame (every new shot sampled 4x, the AI clips frame by frame); shotmatch --coverage 100%."
+   ]
+  },
+  "LC_261216_VintageBag_Christmas_B077_P03_H2_wintercoat.mp4": {
+   "ok": true,
+   "problems": [],
+   "fixed": [
+    "round-1 face blocker gone: BR16 (11.67-13.1s, 'you're out of hands') now plays clip 0.2-1.2 s at 0.7x speed; she is seen from behind in every frame (checked at 5 fps), the head turn is cut off.",
+    "the check scarf is gone: 'over a big winter coat' is BR21 (puffer coat, from behind), 'right over the coat' is BR20 (black coat, from behind); 'the same handbag' is now orange in every shot from 'Carry it by hand' to 'right over the coat'."
+   ],
+   "notes": [
+    "still standing from round 1 (soft): about 1.1 s of silence after 'right over the coat.'; BR17 (coffee on the car roof) is a reversed clip with a slightly rubbery sleeve.",
+    "scorecard (soft): 57s \u00b7 210 wpm \u00b7 speech 78% \u00b7 longest pause 0.84s \u00b7 shots 2.2s avg \u00b7 -14.1 LUFS LRA 1.9 \u00b7 1 repeats \u00b7 0 held cards \u00b7 9/12 targets met",
+    "checked in round 2: whisper transcript = script word for word (hook + body), one voice, first word at 0.00s; captions match the voice (median offset -0.02s); decodes with no error; no black frames, the only still picture is the end card; -14.0/-14.1 LUFS; length unchanged (55.9-61.0s); end card 50% OFF on a real packshot; no face in any frame (every new shot sampled 4x, the AI clips frame by frame); shotmatch --coverage 100%."
+   ]
+  },
+  "LC_261216_VintageBag_Christmas_B077_P03_H3_wintercoat.mp4": {
+   "ok": true,
+   "problems": [],
+   "fixed": [
+    "round-1 face blocker gone: BR16 (12.63-14.07s, 'you're out of hands') now plays clip 0.2-1.2 s at 0.7x speed; she is seen from behind in every frame (checked at 5 fps), the head turn is cut off.",
+    "the check scarf is gone: 'over a big winter coat' is BR21 (puffer coat, from behind), 'right over the coat' is BR20 (black coat, from behind); 'the same handbag' is now orange in every shot from 'Carry it by hand' to 'right over the coat'."
+   ],
+   "notes": [
+    "still standing from round 1 (soft): about 1.1 s of silence after 'right over the coat.'; BR17 (coffee on the car roof) is a reversed clip with a slightly rubbery sleeve.",
+    "scorecard (soft): 57s \u00b7 206 wpm \u00b7 speech 78% \u00b7 longest pause 0.84s \u00b7 shots 2.1s avg \u00b7 -14.0 LUFS LRA 1.9 \u00b7 1 repeats \u00b7 0 held cards \u00b7 9/12 targets met",
+    "checked in round 2: whisper transcript = script word for word (hook + body), one voice, first word at 0.00s; captions match the voice (median offset -0.02s); decodes with no error; no black frames, the only still picture is the end card; -14.0/-14.1 LUFS; length unchanged (55.9-61.0s); end card 50% OFF on a real packshot; no face in any frame (every new shot sampled 4x, the AI clips frame by frame); shotmatch --coverage 100%."
+   ]
+  },
+  "LC_261216_VintageBag_Christmas_B077_P03_H4_wintercoat.mp4": {
+   "ok": true,
+   "problems": [],
+   "fixed": [
+    "round-1 face blocker gone: BR16 (12.37-13.8s, 'you're out of hands') now plays clip 0.2-1.2 s at 0.7x speed; she is seen from behind in every frame (checked at 5 fps), the head turn is cut off.",
+    "the check scarf is gone: 'over a big winter coat' is BR21 (puffer coat, from behind), 'right over the coat' is BR20 (black coat, from behind); 'the same handbag' is now orange in every shot from 'Carry it by hand' to 'right over the coat'."
+   ],
+   "notes": [
+    "still standing from round 1 (soft): about 1.1 s of silence after 'right over the coat.'; BR17 (coffee on the car roof) is a reversed clip with a slightly rubbery sleeve.",
+    "scorecard (soft): 57s \u00b7 209 wpm \u00b7 speech 78% \u00b7 longest pause 0.84s \u00b7 shots 2.1s avg \u00b7 -14.1 LUFS LRA 1.9 \u00b7 1 repeats \u00b7 0 held cards \u00b7 9/12 targets met",
+    "checked in round 2: whisper transcript = script word for word (hook + body), one voice, first word at 0.00s; captions match the voice (median offset -0.02s); decodes with no error; no black frames, the only still picture is the end card; -14.0/-14.1 LUFS; length unchanged (55.9-61.0s); end card 50% OFF on a real packshot; no face in any frame (every new shot sampled 4x, the AI clips frame by frame); shotmatch --coverage 100%."
+   ]
+  },
+  "ad_copy.csv": {
+   "ok": true,
+   "problems": [],
+   "notes": [
+    "regenerated 12:37: 12 rows, names = exactly the 12 files; 'perfect' is gone (make_batch check: ok, 0 problems, 0 playbook warnings).",
+    "limits hold: primary_text_1 59-74 chars, headlines <=33, descriptions <=24, 1 emoji, no dashes, no prices, 50% = the product's own %, 'free shipping', US spelling.",
+    "soft: P03 headline_1 'The Vintage Bag: Adjustable Strap' names a feature rather than a benefit; the copy still tells a generic gift / clasp story rather than each video's (Susan's boxes, the cafe line, the winter coat)."
+   ]
+  }
+ },
+ "round1": {
+  "pass": false,
+  "batch": "B077",
+  "product": "Vintage Bag",
+  "checked_at": "2026-12-16",
+  "files": {
+   "LC_261216_VintageBag_Christmas_B077_P01_H1_susanboxes.mp4": {
+    "ok": false,
+    "problems": [
+     "BLOCKING proof-shot sound: the snap's click is audible at 24.21s (under the words 'It's the Vintage Bag, made the way...', orange bag 17iFr @7.1, shot 23.57-26.17s), 4.1s BEFORE the narrator says 'you hear the click' (28.31-29.01s). Under 'One hand brings the flap down, and you hear the click' (26.17-28.97s) the picture is the red bag 12R_5x3r @32.7, a clip with no sound track: nothing is heard when the line says you hear it. FIX in _before_hooks/V01 spec + projects.py expand: put the natural-sound snap shot under that line so its click lands on 'click': src 17iFr-T6Hmi4mhwk5ZAaeEt3rIeZ1G1Rj, start ~5.3, dur ~2.8, natural:true (its click is at clip 7.75 s, so it falls ~28.6s); move the silent red-bag shot (or another snap/hero shot) to 'It's the Vintage Bag, made the way I've always made it'; render --only P01; re-check the click sits on 'click'."
+    ],
+    "notes": [
+     "hook H1 0-1.3s: the first picture is the bag hanging outdoors under the label STILL IN BOXES; the box only arrives at 1.3s (BR06). Opening on BR06 would make voice, label and first picture say the same thing (rulebook section 3).",
+     "the snap shots under 'One hand brings the flap down' / 'so you know it's shut' show two hands (one holds the bag); only the orange-bag shot at the chapter start is one hand.",
+     "the natural sound (2.6 s) also lays a room-noise bed about 10 dB under the voice from the snap shot's start; acceptable.",
+     "scorecard (soft): 57s \u00b7 209 wpm \u00b7 speech 79% \u00b7 longest pause 0.74s \u00b7 shots 2.1s avg \u00b7 -14.0 LUFS LRA 2.8 \u00b7 1 repeats \u00b7 0 held cards \u00b7 10/12 targets met; misses: scorecard: speech 79% (target >= 85%); 1 repeated shots (target <= 0)",
+     "length 56.9 s (55-80 s, not cut down), decodes with no error (ffmpeg -xerror), -14.0 LUFS, no black frames; the only frozen picture is the static end card (last ~2.6 s). shotmatch --coverage 100% (all 'planned' shows_line)."
+    ]
+   },
+   "LC_261216_VintageBag_Christmas_B077_P01_H2_susanboxes.mp4": {
+    "ok": false,
+    "problems": [
+     "BLOCKING proof-shot sound: the snap's click is audible at 23.85s (under the words 'It's the Vintage Bag, made the way...', orange bag 17iFr @7.1, shot 23.2-25.8s), 4.1s BEFORE the narrator says 'you hear the click' (27.96-28.66s). Under 'One hand brings the flap down, and you hear the click' (25.8-28.6s) the picture is the red bag 12R_5x3r @32.7, a clip with no sound track: nothing is heard when the line says you hear it. FIX in _before_hooks/V01 spec + projects.py expand: put the natural-sound snap shot under that line so its click lands on 'click': src 17iFr-T6Hmi4mhwk5ZAaeEt3rIeZ1G1Rj, start ~5.3, dur ~2.8, natural:true (its click is at clip 7.75 s, so it falls ~28.2s); move the silent red-bag shot (or another snap/hero shot) to 'It's the Vintage Bag, made the way I've always made it'; render --only P01; re-check the click sits on 'click'."
+    ],
+    "notes": [
+     "the snap shots under 'One hand brings the flap down' / 'so you know it's shut' show two hands (one holds the bag); only the orange-bag shot at the chapter start is one hand.",
+     "the natural sound (2.6 s) also lays a room-noise bed about 10 dB under the voice from the snap shot's start; acceptable.",
+     "scorecard (soft): 57s \u00b7 211 wpm \u00b7 speech 79% \u00b7 longest pause 0.74s \u00b7 shots 2.1s avg \u00b7 -14.1 LUFS LRA 2.8 \u00b7 1 repeats \u00b7 0 held cards \u00b7 10/12 targets met; misses: scorecard: speech 79% (target >= 85%); 1 repeated shots (target <= 0)",
+     "length 56.5 s (55-80 s, not cut down), decodes with no error (ffmpeg -xerror), -14.0 LUFS, no black frames; the only frozen picture is the static end card (last ~2.6 s). shotmatch --coverage 100% (all 'planned' shows_line)."
+    ]
+   },
+   "LC_261216_VintageBag_Christmas_B077_P01_H3_susanboxes.mp4": {
+    "ok": false,
+    "problems": [
+     "BLOCKING proof-shot sound: the snap's click is audible at 24.68s (under the words 'It's the Vintage Bag, made the way...', orange bag 17iFr @7.1, shot 24.03-26.63s), 4.1s BEFORE the narrator says 'you hear the click' (28.77-29.47s). Under 'One hand brings the flap down, and you hear the click' (26.63-29.43s) the picture is the red bag 12R_5x3r @32.7, a clip with no sound track: nothing is heard when the line says you hear it. FIX in _before_hooks/V01 spec + projects.py expand: put the natural-sound snap shot under that line so its click lands on 'click': src 17iFr-T6Hmi4mhwk5ZAaeEt3rIeZ1G1Rj, start ~5.3, dur ~2.8, natural:true (its click is at clip 7.75 s, so it falls ~29.1s); move the silent red-bag shot (or another snap/hero shot) to 'It's the Vintage Bag, made the way I've always made it'; render --only P01; re-check the click sits on 'click'.",
+     "BLOCKING hook H3 (0-4.2s): the voice says 'Listen: I made this flap to snap shut with one hand.' and the label reads LISTEN, but both hook shots are 1jgkCse4 (IMG_0516), a clip with no sound track (mute): there is nothing to listen to. FIX: open on a snap clip that has its own click (17iFr-T6Hmi4mhwk5ZAaeEt3rIeZ1G1Rj around 5.3-8.1 s, natural:true, or 1gNLpeLxuXf79Ne9igUZ74zW3Tax6KT2k 6.9-9.3) so the click lands on 'snap shut', or change the label; render --only P01H3."
+    ],
+    "notes": [
+     "the snap shots under 'One hand brings the flap down' / 'so you know it's shut' show two hands (one holds the bag); only the orange-bag shot at the chapter start is one hand.",
+     "the natural sound (2.6 s) also lays a room-noise bed about 10 dB under the voice from the snap shot's start; acceptable.",
+     "scorecard (soft): 57s \u00b7 207 wpm \u00b7 speech 79% \u00b7 longest pause 0.74s \u00b7 shots 2.1s avg \u00b7 -14.0 LUFS LRA 2.9 \u00b7 1 repeats \u00b7 0 held cards \u00b7 10/12 targets met; misses: scorecard: speech 79% (target >= 85%); 1 repeated shots (target <= 0)",
+     "length 57.3 s (55-80 s, not cut down), decodes with no error (ffmpeg -xerror), -14.0 LUFS, no black frames; the only frozen picture is the static end card (last ~2.6 s). shotmatch --coverage 100% (all 'planned' shows_line)."
+    ]
+   },
+   "LC_261216_VintageBag_Christmas_B077_P01_H4_susanboxes.mp4": {
+    "ok": false,
+    "problems": [
+     "BLOCKING proof-shot sound: the snap's click is audible at 23.28s (under the words 'It's the Vintage Bag, made the way...', orange bag 17iFr @7.1, shot 22.63-25.23s), 4.1s BEFORE the narrator says 'you hear the click' (27.39-28.09s). Under 'One hand brings the flap down, and you hear the click' (25.23-28.03s) the picture is the red bag 12R_5x3r @32.7, a clip with no sound track: nothing is heard when the line says you hear it. FIX in _before_hooks/V01 spec + projects.py expand: put the natural-sound snap shot under that line so its click lands on 'click': src 17iFr-T6Hmi4mhwk5ZAaeEt3rIeZ1G1Rj, start ~5.3, dur ~2.8, natural:true (its click is at clip 7.75 s, so it falls ~27.7s); move the silent red-bag shot (or another snap/hero shot) to 'It's the Vintage Bag, made the way I've always made it'; render --only P01; re-check the click sits on 'click'."
+    ],
+    "notes": [
+     "the snap shots under 'One hand brings the flap down' / 'so you know it's shut' show two hands (one holds the bag); only the orange-bag shot at the chapter start is one hand.",
+     "the natural sound (2.6 s) also lays a room-noise bed about 10 dB under the voice from the snap shot's start; acceptable.",
+     "scorecard (soft): 56s \u00b7 211 wpm \u00b7 speech 79% \u00b7 longest pause 0.74s \u00b7 shots 2.1s avg \u00b7 -14.1 LUFS LRA 2.8 \u00b7 1 repeats \u00b7 0 held cards \u00b7 10/12 targets met; misses: scorecard: speech 79% (target >= 85%); 1 repeated shots (target <= 0)",
+     "length 55.9 s (55-80 s, not cut down), decodes with no error (ffmpeg -xerror), -14.0 LUFS, no black frames; the only frozen picture is the static end card (last ~2.6 s). shotmatch --coverage 100% (all 'planned' shows_line)."
+    ]
+   },
+   "LC_261216_VintageBag_Christmas_B077_P02_H1_cafeline.mp4": {
+    "ok": false,
+    "problems": [
+     "BLOCKING face: AI b-roll BR11 (cafe counter, 'and you're not holding up the line', shot 21.67-23.27s): the woman paying turns her head and her profile (eye, nose, cheek) is visible at about 22.7-23.1s (clip 1.2-1.6 s). FIX: in _before_hooks/V02 spec use only BR11 clip 0.2-1.0 s (she is seen from behind) or its 1.8-4.1 s part for this phrase, or reject BR11 and remake it 'she keeps facing the counter'; projects.py expand; render --only P02.",
+     "BLOCKING other brand: shot 12.5-14.13s ('and your wallet is right there', 1u_BcAe6ont2BTbyK5uSi7-QFbgZ8sgML @15.0) pulls a black wallet out of the bag whose gold logo reads 'Mulberry ENGLAND' (a competing handbag brand), legible about 13.4-14.13s. FIX: end the shot before clip 15.9 s (hold/slow the 15.0-15.9 part) or use another wallet-out clip with no logo (e.g. a library 'packing' moment), render --only P02.",
+     "picture contradicts the line: 'and your bag is a mess by lunchtime' (47.67-50.2s) is shown over OUR chocolate Vintage Bag, closed and neat on a restaurant table (1fPb5ajd6), so the viewer reads our bag as the mess (the 4r 'one big tote over OUR bag' fault). FIX: a shot of an ordinary unbranded tote with things jumbled inside (AI b-roll, no face), or a hand digging in a generic tote; not our bag."
+    ],
+    "notes": [
+     "the two snap clicks are heard and land on the words: 'you unsnap the flap' (~11.3s) and 'it snaps shut' (~27.4s); each click is 7-11 dB above the voice and music in its 30 ms window.",
+     "BR11 also shows a small morph: a POS screen appears on the counter between clip 1.0 and 1.8 s (across the cut, at 1.3x zoom).",
+     "BR09 ('There's someone right behind you'): the background customer is out of focus and carries a dark shoulder bag; the 'someone' is in front at the counter, not behind you.",
+     "'Your keys aren't scratching your phone' (1VYOz6vWCsY5) shows a phone in the bag but no keys.",
+     "1.2 s silence after 'and so do your keys.' (~18.7-20.0s) and 1 s after 'next name is called.' (~32.4-33.3s): dead air at the chapter breaks (H1 times; the others shift by their hook length).",
+     "scorecard (soft): 61s \u00b7 197 wpm \u00b7 speech 81% \u00b7 longest pause 0.98s \u00b7 shots 2.1s avg \u00b7 -14.1 LUFS LRA 2.0 \u00b7 1 repeats \u00b7 0 held cards \u00b7 9/12 targets met; misses: scorecard: speech 81% (target >= 85%); pause 0.98s (target <= 0.8 s); 1 repeated shots (target <= 0)",
+     "length 60.6 s (55-80 s, not cut down), decodes with no error (ffmpeg -xerror), -14.0 LUFS, no black frames; the only frozen picture is the static end card (last ~2.6 s). shotmatch --coverage 100% (all 'planned' shows_line)."
+    ]
+   },
+   "LC_261216_VintageBag_Christmas_B077_P02_H2_cafeline.mp4": {
+    "ok": false,
+    "problems": [
+     "BLOCKING face: AI b-roll BR11 (cafe counter, 'and you're not holding up the line', shot 21.87-23.47s): the woman paying turns her head and her profile (eye, nose, cheek) is visible at about 22.9-23.3s (clip 1.2-1.6 s). FIX: in _before_hooks/V02 spec use only BR11 clip 0.2-1.0 s (she is seen from behind) or its 1.8-4.1 s part for this phrase, or reject BR11 and remake it 'she keeps facing the counter'; projects.py expand; render --only P02.",
+     "BLOCKING other brand: shot 12.7-14.33s ('and your wallet is right there', 1u_BcAe6ont2BTbyK5uSi7-QFbgZ8sgML @15.0) pulls a black wallet out of the bag whose gold logo reads 'Mulberry ENGLAND' (a competing handbag brand), legible about 13.6-14.33s. FIX: end the shot before clip 15.9 s (hold/slow the 15.0-15.9 part) or use another wallet-out clip with no logo (e.g. a library 'packing' moment), render --only P02.",
+     "picture contradicts the line: 'and your bag is a mess by lunchtime' (47.87-50.4s) is shown over OUR chocolate Vintage Bag, closed and neat on a restaurant table (1fPb5ajd6), so the viewer reads our bag as the mess (the 4r 'one big tote over OUR bag' fault). FIX: a shot of an ordinary unbranded tote with things jumbled inside (AI b-roll, no face), or a hand digging in a generic tote; not our bag."
+    ],
+    "notes": [
+     "the two snap clicks are heard and land on the words: 'you unsnap the flap' (~11.3s) and 'it snaps shut' (~27.4s); each click is 7-11 dB above the voice and music in its 30 ms window.",
+     "BR11 also shows a small morph: a POS screen appears on the counter between clip 1.0 and 1.8 s (across the cut, at 1.3x zoom).",
+     "BR09 ('There's someone right behind you'): the background customer is out of focus and carries a dark shoulder bag; the 'someone' is in front at the counter, not behind you.",
+     "'Your keys aren't scratching your phone' (1VYOz6vWCsY5) shows a phone in the bag but no keys.",
+     "1.2 s silence after 'and so do your keys.' (~18.7-20.0s) and 1 s after 'next name is called.' (~32.4-33.3s): dead air at the chapter breaks (H1 times; the others shift by their hook length).",
+     "scorecard (soft): 61s \u00b7 199 wpm \u00b7 speech 80% \u00b7 longest pause 0.98s \u00b7 shots 2.1s avg \u00b7 -14.1 LUFS LRA 2.1 \u00b7 1 repeats \u00b7 0 held cards \u00b7 9/12 targets met; misses: scorecard: speech 80% (target >= 85%); pause 0.98s (target <= 0.8 s); 1 repeated shots (target <= 0)",
+     "length 60.8 s (55-80 s, not cut down), decodes with no error (ffmpeg -xerror), -14.0 LUFS, no black frames; the only frozen picture is the static end card (last ~2.6 s). shotmatch --coverage 100% (all 'planned' shows_line)."
+    ]
+   },
+   "LC_261216_VintageBag_Christmas_B077_P02_H3_cafeline.mp4": {
+    "ok": false,
+    "problems": [
+     "BLOCKING face: AI b-roll BR11 (cafe counter, 'and you're not holding up the line', shot 21.87-23.47s): the woman paying turns her head and her profile (eye, nose, cheek) is visible at about 22.9-23.3s (clip 1.2-1.6 s). FIX: in _before_hooks/V02 spec use only BR11 clip 0.2-1.0 s (she is seen from behind) or its 1.8-4.1 s part for this phrase, or reject BR11 and remake it 'she keeps facing the counter'; projects.py expand; render --only P02.",
+     "BLOCKING other brand: shot 12.7-14.33s ('and your wallet is right there', 1u_BcAe6ont2BTbyK5uSi7-QFbgZ8sgML @15.0) pulls a black wallet out of the bag whose gold logo reads 'Mulberry ENGLAND' (a competing handbag brand), legible about 13.6-14.33s. FIX: end the shot before clip 15.9 s (hold/slow the 15.0-15.9 part) or use another wallet-out clip with no logo (e.g. a library 'packing' moment), render --only P02.",
+     "picture contradicts the line: 'and your bag is a mess by lunchtime' (47.87-50.4s) is shown over OUR chocolate Vintage Bag, closed and neat on a restaurant table (1fPb5ajd6), so the viewer reads our bag as the mess (the 4r 'one big tote over OUR bag' fault). FIX: a shot of an ordinary unbranded tote with things jumbled inside (AI b-roll, no face), or a hand digging in a generic tote; not our bag."
+    ],
+    "notes": [
+     "the two snap clicks are heard and land on the words: 'you unsnap the flap' (~11.3s) and 'it snaps shut' (~27.4s); each click is 7-11 dB above the voice and music in its 30 ms window.",
+     "BR11 also shows a small morph: a POS screen appears on the counter between clip 1.0 and 1.8 s (across the cut, at 1.3x zoom).",
+     "BR09 ('There's someone right behind you'): the background customer is out of focus and carries a dark shoulder bag; the 'someone' is in front at the counter, not behind you.",
+     "'Your keys aren't scratching your phone' (1VYOz6vWCsY5) shows a phone in the bag but no keys.",
+     "1.2 s silence after 'and so do your keys.' (~18.7-20.0s) and 1 s after 'next name is called.' (~32.4-33.3s): dead air at the chapter breaks (H1 times; the others shift by their hook length).",
+     "scorecard (soft): 61s \u00b7 198 wpm \u00b7 speech 80% \u00b7 longest pause 0.98s \u00b7 shots 2.1s avg \u00b7 -14.0 LUFS LRA 2.0 \u00b7 1 repeats \u00b7 0 held cards \u00b7 9/12 targets met; misses: scorecard: speech 80% (target >= 85%); pause 0.98s (target <= 0.8 s); 1 repeated shots (target <= 0)",
+     "length 60.8 s (55-80 s, not cut down), decodes with no error (ffmpeg -xerror), -14.0 LUFS, no black frames; the only frozen picture is the static end card (last ~2.6 s). shotmatch --coverage 100% (all 'planned' shows_line)."
+    ]
+   },
+   "LC_261216_VintageBag_Christmas_B077_P02_H4_cafeline.mp4": {
+    "ok": false,
+    "problems": [
+     "BLOCKING face: AI b-roll BR11 (cafe counter, 'and you're not holding up the line', shot 22.07-23.67s): the woman paying turns her head and her profile (eye, nose, cheek) is visible at about 23.1-23.5s (clip 1.2-1.6 s). FIX: in _before_hooks/V02 spec use only BR11 clip 0.2-1.0 s (she is seen from behind) or its 1.8-4.1 s part for this phrase, or reject BR11 and remake it 'she keeps facing the counter'; projects.py expand; render --only P02.",
+     "BLOCKING other brand: shot 12.9-14.53s ('and your wallet is right there', 1u_BcAe6ont2BTbyK5uSi7-QFbgZ8sgML @15.0) pulls a black wallet out of the bag whose gold logo reads 'Mulberry ENGLAND' (a competing handbag brand), legible about 13.8-14.53s. FIX: end the shot before clip 15.9 s (hold/slow the 15.0-15.9 part) or use another wallet-out clip with no logo (e.g. a library 'packing' moment), render --only P02.",
+     "picture contradicts the line: 'and your bag is a mess by lunchtime' (48.07-50.6s) is shown over OUR chocolate Vintage Bag, closed and neat on a restaurant table (1fPb5ajd6), so the viewer reads our bag as the mess (the 4r 'one big tote over OUR bag' fault). FIX: a shot of an ordinary unbranded tote with things jumbled inside (AI b-roll, no face), or a hand digging in a generic tote; not our bag.",
+     "picture contradicts the hook (0-2.4s): 'Most bags are one big pile inside.' is shown over OUR orange Vintage Bag's open interior (1dKZIPJdzTK5 @10.6), so our bag reads as the pile; 'This one isn't' then lands on a red Vintage Bag. FIX: open on an ordinary unbranded tote's jumbled inside (AI b-roll) for 'Most bags are one big pile inside', then our bag on 'This one isn't'; render --only P02H4."
+    ],
+    "notes": [
+     "the two snap clicks are heard and land on the words: 'you unsnap the flap' (~11.3s) and 'it snaps shut' (~27.4s); each click is 7-11 dB above the voice and music in its 30 ms window.",
+     "BR11 also shows a small morph: a POS screen appears on the counter between clip 1.0 and 1.8 s (across the cut, at 1.3x zoom).",
+     "BR09 ('There's someone right behind you'): the background customer is out of focus and carries a dark shoulder bag; the 'someone' is in front at the counter, not behind you.",
+     "'Your keys aren't scratching your phone' (1VYOz6vWCsY5) shows a phone in the bag but no keys.",
+     "1.2 s silence after 'and so do your keys.' (~18.7-20.0s) and 1 s after 'next name is called.' (~32.4-33.3s): dead air at the chapter breaks (H1 times; the others shift by their hook length).",
+     "scorecard (soft): 61s \u00b7 197 wpm \u00b7 speech 81% \u00b7 longest pause 0.98s \u00b7 shots 2.1s avg \u00b7 -14.0 LUFS LRA 2.0 \u00b7 2 repeats \u00b7 0 held cards \u00b7 9/12 targets met; misses: scorecard: speech 81% (target >= 85%); pause 0.98s (target <= 0.8 s); 2 repeated shots (target <= 0)",
+     "length 61.0 s (55-80 s, not cut down), decodes with no error (ffmpeg -xerror), -14.0 LUFS, no black frames; the only frozen picture is the static end card (last ~2.6 s). shotmatch --coverage 100% (all 'planned' shows_line)."
+    ]
+   },
+   "LC_261216_VintageBag_Christmas_B077_P03_H1_wintercoat.mp4": {
+    "ok": false,
+    "problems": [
+     "BLOCKING face: AI b-roll BR16 (frosty driveway, 'and you're out of hands', shot 12.83-15.0s): the woman in the camel coat turns to the car and her face in profile (eye, nose, lips, chin) is clearly visible from about 14.0s to 15.0s (clip 1.4-2.4 s). FIX: in _before_hooks/V03 spec use only BR16 clip 0.2-1.2 s (she is from behind) and fill the rest of the phrase with a slowed hold or BR17's opening frames, or reject BR16 and remake it 'she keeps her back to camera'; projects.py expand; render --only P03."
+    ],
+    "notes": [
+     "'the same handbag goes across your body' changes the bag's colour from the orange bag in 'Carry it by hand' to a brown then a black bag (1jiKMP1UF2 / 17pDJceUeF): the words say 'same'.",
+     "1U7takMV (hook H1 2.1-4.6s 'over a big winter coat') and 17pDJceU ('right over the coat'): a light trench, not a big winter coat, and a Burberry-style check scarf fills a third of the frame (another brand's trade dress; no logo). A human should decide; a BR21 / BR20 winter-coat shot avoids both.",
+     "BR17 (coffee on the car roof) is a reversed clip; the coat sleeve reaching for the handle looks slightly rubbery at full size.",
+     "about 1.1 s silence after 'right over the coat.' (~22.6-23.7s in H1; the others shift by their hook length): dead air at a chapter break.",
+     "H1 opens on the same clip and frame (1o8rPE2AJd2S @0.0) as P01 H4: two ads of this batch share an opening picture.",
+     "scorecard (soft): 58s \u00b7 205 wpm \u00b7 speech 79% \u00b7 longest pause 0.84s \u00b7 shots 2.2s avg \u00b7 -14.0 LUFS LRA 2.0 \u00b7 1 repeats \u00b7 0 held cards \u00b7 9/12 targets met; misses: scorecard: speech 79% (target >= 85%); pause 0.84s (target <= 0.8 s); 1 repeated shots (target <= 0)",
+     "length 58.4 s (55-80 s, not cut down), decodes with no error (ffmpeg -xerror), -14.0 LUFS, no black frames; the only frozen picture is the static end card (last ~2.6 s). shotmatch --coverage 100% (all 'planned' shows_line)."
+    ]
+   },
+   "LC_261216_VintageBag_Christmas_B077_P03_H2_wintercoat.mp4": {
+    "ok": false,
+    "problems": [
+     "BLOCKING face: AI b-roll BR16 (frosty driveway, 'and you're out of hands', shot 10.93-13.1s): the woman in the camel coat turns to the car and her face in profile (eye, nose, lips, chin) is clearly visible from about 12.1s to 13.1s (clip 1.4-2.4 s). FIX: in _before_hooks/V03 spec use only BR16 clip 0.2-1.2 s (she is from behind) and fill the rest of the phrase with a slowed hold or BR17's opening frames, or reject BR16 and remake it 'she keeps her back to camera'; projects.py expand; render --only P03."
+    ],
+    "notes": [
+     "'the same handbag goes across your body' changes the bag's colour from the orange bag in 'Carry it by hand' to a brown then a black bag (1jiKMP1UF2 / 17pDJceUeF): the words say 'same'.",
+     "1U7takMV (hook H1 2.1-4.6s 'over a big winter coat') and 17pDJceU ('right over the coat'): a light trench, not a big winter coat, and a Burberry-style check scarf fills a third of the frame (another brand's trade dress; no logo). A human should decide; a BR21 / BR20 winter-coat shot avoids both.",
+     "BR17 (coffee on the car roof) is a reversed clip; the coat sleeve reaching for the handle looks slightly rubbery at full size.",
+     "about 1.1 s silence after 'right over the coat.' (~22.6-23.7s in H1; the others shift by their hook length): dead air at a chapter break.",
+     "scorecard (soft): 56s \u00b7 210 wpm \u00b7 speech 78% \u00b7 longest pause 0.84s \u00b7 shots 2.2s avg \u00b7 -14.1 LUFS LRA 1.9 \u00b7 1 repeats \u00b7 0 held cards \u00b7 9/12 targets met; misses: scorecard: speech 78% (target >= 85%); pause 0.84s (target <= 0.8 s); 1 repeated shots (target <= 0)",
+     "length 56.5 s (55-80 s, not cut down), decodes with no error (ffmpeg -xerror), -14.0 LUFS, no black frames; the only frozen picture is the static end card (last ~2.6 s). shotmatch --coverage 100% (all 'planned' shows_line)."
+    ]
+   },
+   "LC_261216_VintageBag_Christmas_B077_P03_H3_wintercoat.mp4": {
+    "ok": false,
+    "problems": [
+     "BLOCKING face: AI b-roll BR16 (frosty driveway, 'and you're out of hands', shot 11.9-14.07s): the woman in the camel coat turns to the car and her face in profile (eye, nose, lips, chin) is clearly visible from about 13.1s to 14.07s (clip 1.4-2.4 s). FIX: in _before_hooks/V03 spec use only BR16 clip 0.2-1.2 s (she is from behind) and fill the rest of the phrase with a slowed hold or BR17's opening frames, or reject BR16 and remake it 'she keeps her back to camera'; projects.py expand; render --only P03."
+    ],
+    "notes": [
+     "'the same handbag goes across your body' changes the bag's colour from the orange bag in 'Carry it by hand' to a brown then a black bag (1jiKMP1UF2 / 17pDJceUeF): the words say 'same'.",
+     "1U7takMV (hook H1 2.1-4.6s 'over a big winter coat') and 17pDJceU ('right over the coat'): a light trench, not a big winter coat, and a Burberry-style check scarf fills a third of the frame (another brand's trade dress; no logo). A human should decide; a BR21 / BR20 winter-coat shot avoids both.",
+     "BR17 (coffee on the car roof) is a reversed clip; the coat sleeve reaching for the handle looks slightly rubbery at full size.",
+     "about 1.1 s silence after 'right over the coat.' (~22.6-23.7s in H1; the others shift by their hook length): dead air at a chapter break.",
+     "scorecard (soft): 57s \u00b7 206 wpm \u00b7 speech 78% \u00b7 longest pause 0.84s \u00b7 shots 2.1s avg \u00b7 -14.0 LUFS LRA 1.9 \u00b7 1 repeats \u00b7 0 held cards \u00b7 9/12 targets met; misses: scorecard: speech 78% (target >= 85%); pause 0.84s (target <= 0.8 s); 1 repeated shots (target <= 0)",
+     "length 57.5 s (55-80 s, not cut down), decodes with no error (ffmpeg -xerror), -14.0 LUFS, no black frames; the only frozen picture is the static end card (last ~2.6 s). shotmatch --coverage 100% (all 'planned' shows_line)."
+    ]
+   },
+   "LC_261216_VintageBag_Christmas_B077_P03_H4_wintercoat.mp4": {
+    "ok": false,
+    "problems": [
+     "BLOCKING face: AI b-roll BR16 (frosty driveway, 'and you're out of hands', shot 11.63-13.8s): the woman in the camel coat turns to the car and her face in profile (eye, nose, lips, chin) is clearly visible from about 12.8s to 13.8s (clip 1.4-2.4 s). FIX: in _before_hooks/V03 spec use only BR16 clip 0.2-1.2 s (she is from behind) and fill the rest of the phrase with a slowed hold or BR17's opening frames, or reject BR16 and remake it 'she keeps her back to camera'; projects.py expand; render --only P03."
+    ],
+    "notes": [
+     "'the same handbag goes across your body' changes the bag's colour from the orange bag in 'Carry it by hand' to a brown then a black bag (1jiKMP1UF2 / 17pDJceUeF): the words say 'same'.",
+     "1U7takMV (hook H1 2.1-4.6s 'over a big winter coat') and 17pDJceU ('right over the coat'): a light trench, not a big winter coat, and a Burberry-style check scarf fills a third of the frame (another brand's trade dress; no logo). A human should decide; a BR21 / BR20 winter-coat shot avoids both.",
+     "BR17 (coffee on the car roof) is a reversed clip; the coat sleeve reaching for the handle looks slightly rubbery at full size.",
+     "about 1.1 s silence after 'right over the coat.' (~22.6-23.7s in H1; the others shift by their hook length): dead air at a chapter break.",
+     "H4 opens on 12R_5x3r6xr7p (the red bag at the lamp), the same clip P01's body uses at 'One hand brings the flap down'.",
+     "scorecard (soft): 57s \u00b7 209 wpm \u00b7 speech 78% \u00b7 longest pause 0.84s \u00b7 shots 2.1s avg \u00b7 -14.1 LUFS LRA 1.9 \u00b7 1 repeats \u00b7 0 held cards \u00b7 9/12 targets met; misses: scorecard: speech 78% (target >= 85%); pause 0.84s (target <= 0.8 s); 1 repeated shots (target <= 0)",
+     "length 57.2 s (55-80 s, not cut down), decodes with no error (ffmpeg -xerror), -14.0 LUFS, no black frames; the only frozen picture is the static end card (last ~2.6 s). shotmatch --coverage 100% (all 'planned' shows_line)."
+    ]
+   },
+   "ad_copy.csv": {
+    "ok": true,
+    "problems": [],
+    "notes": [
+     "12 rows, ad_name = exactly the 12 video files; hook_first_line = each version's spoken hook.",
+     "Meta limits hold: primary_text_1 59-74 chars (<=125), headlines <=38 (<=40), descriptions <=24 (<=30), 1 emoji, no em dash, no price figure, '50% off' = the product's own %, 'free shipping' (not 'free US shipping'), US spelling ('4 colors').",
+     "make_batch.py check --out: ok, 169 lines checked, 0 problems; soft playbook warning 'perfect' (hype_soft) in P01 primary_text_2.",
+     "The copy does not tell its video's story (P01 is Susan's boxes, its copy is a gift line 'Most gifts end up in a drawer'; P03 is the winter coat, its copy is about the one-hand clasp and loose keys): true and compliant, but a Susan / winter-coat first line would match the ad."
+    ]
+   }
+  }
+ },
+ "resolved_before_upload": [
+  "round 2 (re-render of all 12) cleared every round-1 blocker: click on 'the click', no faces in BR11/BR16, no Mulberry wallet, the mess without our bag, no check scarf",
+  "P01 H3: the hook's click is the snap alone (natural_window 2.12-2.52 s of the shot, gain 1.6) so 'Listen:' is heard; re-rendered and decoded"
+ ]
+}

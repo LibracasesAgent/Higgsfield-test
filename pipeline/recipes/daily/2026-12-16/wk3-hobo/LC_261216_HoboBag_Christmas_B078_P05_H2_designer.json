@@ -1,0 +1,441 @@
+{
+ "mode": "ugc",
+ "voice_speed": 1.0,
+ "blocks": [
+  {
+   "vo": "P05H2_hook.mp3",
+   "broll": [
+    [
+     "1J6TLYwW_SOJEzXCD09Doaw7w5n_WDVnx",
+     1.6,
+     1.0,
+     {
+      "at": 0,
+      "shows_line": "Think a bag needs a designer name to look expensive?"
+     }
+    ]
+   ],
+   "spare": [
+    [
+     "1pwD5FXA8_dLwraTdrWKc0HJ8tZzzDD06",
+     1.0,
+     1.0
+    ]
+   ]
+  },
+  {
+   "vo": "V05_c1.mp3",
+   "broll": [
+    [
+     "ai/clips/BR01.mp4",
+     0.0,
+     1.0,
+     {
+      "at": 0,
+      "shows_line": "I'm Susan, and I've made bags for three decades.",
+      "ai_request": "BR01"
+     }
+    ],
+    [
+     "ai/clips/BR02.mp4",
+     0.0,
+     1.0,
+     {
+      "at": 9,
+      "shows_line": "In all that time, I've heard the same idea again and again:",
+      "ai_request": "BR02"
+     }
+    ],
+    [
+     "1HnsDPkkZX-lOWpGopf_hxxNmC_sMXx6g",
+     0.4,
+     1.0,
+     {
+      "at": 21,
+      "shows_line": "a bag only looks expensive if there's a designer name on it."
+     }
+    ]
+   ],
+   "spare": [
+    [
+     "1SFyH5GX8_D2KC-VwVyqsKBOUi39tLaHi",
+     3.71,
+     1.0
+    ],
+    [
+     "17ZMWNTpSHUFgoFAy80lrXRhNHnNjhZ-a",
+     7.19,
+     1.0
+    ]
+   ],
+   "pace": "slow"
+  },
+  {
+   "vo": "V05_c2.mp3",
+   "broll": [
+    [
+     "1T-dMODm60gHJ4YV1QHowkhXwwQ8mSMs4",
+     0.6,
+     1.0,
+     {
+      "at": 0,
+      "shows_line": "But a name isn't what makes a bag look expensive."
+     }
+    ],
+    [
+     "17YpEh4iZIekpsDr-kE03SIpYBvWPqHWu",
+     8.8,
+     1.0,
+     {
+      "at": 10,
+      "shows_line": "It's what you see up close: soft leather,"
+     }
+    ],
+    [
+     "1NORAQDH7zeOuu8q_6p2ujibtk6V6Q8-0",
+     6.2,
+     1.0,
+     {
+      "at": 18,
+      "shows_line": "gold zips, and seams that are straight and even."
+     }
+    ],
+    [
+     "1YhwNw7JcsdFLXmpOvCeTDELVraU3Uicm",
+     3.0,
+     1.0,
+     {
+      "at": 27,
+      "shows_line": "This one has all of that,"
+     }
+    ],
+    [
+     "1ilZ9dqBeQvmQrSO50lfGIQB5k65aMgw8",
+     0.9,
+     1.0,
+     {
+      "at": 33,
+      "shows_line": "and it looks like it cost far more than it does."
+     }
+    ]
+   ],
+   "spare": [
+    [
+     "1f_9Fjvv6B2cnF8Z0lFf__xn_RJEvpLQ0",
+     11.25,
+     1.0
+    ],
+    [
+     "1_S0UvWZSIsuisD9-virT1ZPzijMaF-08",
+     16.24,
+     1.0
+    ],
+    [
+     "1RDfbLshVfj_-0pZXhC0I46RJ3obq3U3F",
+     0.3,
+     1.0
+    ],
+    [
+     "1ew4LpLFUTvH1qO52xwOpzLblWLFdr9y4",
+     11.44,
+     1.0
+    ]
+   ]
+  },
+  {
+   "vo": "V05_c3.mp3",
+   "broll": [
+    [
+     "1AZt4Xmc2UCLCeOIUsDndJfEIpG1NKKUY",
+     0.3,
+     1.0,
+     {
+      "at": 0,
+      "shows_line": "Run your hand over it. The leather is soft,"
+     }
+    ],
+    [
+     "10AwB1uAdRXbIY2gjhJl1q1pbuip29YJN",
+     9.0,
+     1.0,
+     {
+      "natural": true,
+      "at": 9,
+      "shows_line": "the gold zip slides open smoothly,"
+     }
+    ],
+    [
+     "1w_YUX_1q2U8qOkxfWZHWEn2P-xlJRwZe",
+     7.2,
+     1.0,
+     {
+      "at": 15,
+      "shows_line": "and I stitch every seam myself."
+     }
+    ]
+   ],
+   "spare": [
+    [
+     "1TEuLo_AHVpYwOzvaV3NnrRPxU6Pd2zpt",
+     15.71,
+     1.0
+    ]
+   ],
+   "proof": true
+  },
+  {
+   "vo": "V05_c4.mp3",
+   "broll": [
+    [
+     "1FlWe8ElZtZXmU6mPai0vuswsoVWqjhh4",
+     4.6,
+     1.0,
+     {
+      "at": 0,
+      "shows_line": "And it doesn't just look good, it works."
+     }
+    ],
+    [
+     "ai/clips/BR20.mp4",
+     0.0,
+     1.0,
+     {
+      "at": 8,
+      "shows_line": "Your cards go in a pocket that sits flat against you,",
+      "ai_request": "BR20"
+     }
+    ],
+    [
+     "1SCQdB1Bi9TpZSHUCsI3PLZvoyzXtbxHZ",
+     2.2,
+     1.0,
+     {
+      "at": 19,
+      "shows_line": "and your phone"
+     }
+    ],
+    [
+     "10uhhKdeKztcGarl-uoLMO4kJk8phF54N",
+     6.6,
+     1.0,
+     {
+      "at": 24,
+      "shows_line": "and keys each have their own place inside."
+     }
+    ]
+   ],
+   "spare": [
+    [
+     "1pvfDGeb5u1umKgTKeBxI18dXDGkCTSeF",
+     0.3,
+     1.0
+    ],
+    [
+     "1YClJWkp6Ogpxwo9pf8FBj96U9pnLXgLb",
+     1.43,
+     1.0
+    ],
+    [
+     "1C9xk64VLWK7Z2IDYf2RzvYUZZX5v-JL1",
+     5.24,
+     1.0
+    ]
+   ]
+  },
+  {
+   "vo": "V05_c5.mp3",
+   "broll": [
+    [
+     "14wUeiCVzT-0GnaUPOqy3L3AMjzRa32Zb",
+     1.8,
+     1.0,
+     {
+      "at": 0,
+      "shows_line": "So if you want to look put together,"
+     }
+    ],
+    [
+     "1U7pNA6kat0gXgGrpYE-2T7BjXkXS1eqK",
+     0.4,
+     1.0,
+     {
+      "at": 8,
+      "shows_line": "you don't need a famous name on your arm."
+     }
+    ],
+    [
+     "1nnsvEIfgqziYdrmeUrrtgL3Qo3YHV7Sw",
+     2.0,
+     1.0,
+     {
+      "at": 17,
+      "shows_line": "You need a bag that's made well,"
+     }
+    ],
+    [
+     "15q1hE40jrwuLEweI2mKNCM4HSgeGqAOS",
+     3.5,
+     1.0,
+     {
+      "at": 25,
+      "shows_line": "and that you'll actually carry."
+     }
+    ],
+    [
+     "ai/clips/BR15.mp4",
+     0.0,
+     1.0,
+     {
+      "at": 29,
+      "shows_line": "And if you're shopping for someone,",
+      "ai_request": "BR15"
+     }
+    ],
+    [
+     "ai/clips/BR12.mp4",
+     0.0,
+     1.0,
+     {
+      "at": 35,
+      "shows_line": "it makes a lovely Christmas gift.",
+      "ai_request": "BR12"
+     }
+    ]
+   ],
+   "spare": [
+    [
+     "1TQniUwb0moRuqoiip6okFOIW33_UUXYy",
+     10.21,
+     1.0
+    ]
+   ]
+  },
+  {
+   "vo": "V05_c6.mp3",
+   "broll": [
+    [
+     "ai/clips/BR03.mp4",
+     0.0,
+     1.0,
+     {
+      "at": 0,
+      "shows_line": "I'm closing my workshop, so these are my last bags.",
+      "ai_request": "BR03"
+     }
+    ],
+    [
+     "1v8gKfP9ZYsuh7w5yBwlInmv_-U-pY2x_",
+     6.8,
+     1.0,
+     {
+      "at": 10,
+      "shows_line": "They're fifty percent off right now,"
+     }
+    ],
+    [
+     "1Y2oMC5e85phr54mvZG21xJhEj0dTaI2J",
+     6.4,
+     1.0,
+     {
+      "at": 16,
+      "shows_line": "with a matching wallet free."
+     }
+    ],
+    [
+     "site/hobo_bag_colour_dark_sienna.jpg",
+     0,
+     1.0,
+     {
+      "zoom": [
+       1.0,
+       1.06
+      ],
+      "fit": "auto",
+      "fit_y": 0.3,
+      "at": 21,
+      "shows_line": "Tap the link below."
+     }
+    ]
+   ],
+   "spare": [
+    [
+     "18wOkQ9ToI66y133XanUgEZT0I4Q25Ea1",
+     0.3,
+     1.0
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "label",
+   "text": "DESIGNER NAME?",
+   "block": 0,
+   "at": 0.1,
+   "dur": 1.8
+  },
+  {
+   "type": "tag",
+   "text": "SOFT LEATHER",
+   "block": 2,
+   "dur": 2.6,
+   "word": "soft"
+  }
+ ],
+ "end_title": "The Luxury Hobo Bag",
+ "offer": {
+  "block": 6,
+  "word": "50",
+  "title": "50% OFF",
+  "sub": "+ FREE MATCHING WALLET"
+ },
+ "end_photo": "site/hobo_bag_colour_dark_sienna.jpg",
+ "end_offer": "50% OFF",
+ "keywords": [
+  "50%",
+  "free",
+  "pouch",
+  "wallet",
+  "hidden",
+  "pocket",
+  "leather",
+  "gift",
+  "christmas",
+  "soft leather"
+ ],
+ "spare_broll": [
+  [
+   "1ew4LpLFUTvH1qO52xwOpzLblWLFdr9y4",
+   1.49,
+   1.0
+  ],
+  [
+   "1G6B5yfeTUCh6NAy_fq7kc37qoSOgVmKE",
+   2.65,
+   1.0
+  ],
+  [
+   "1NfJpAj3lHf0XhhUR3984nRv8rKAy4Lo_",
+   4.13,
+   1.0
+  ],
+  [
+   "1_S0UvWZSIsuisD9-virT1ZPzijMaF-08",
+   1.46,
+   1.0
+  ],
+  [
+   "1RDfbLshVfj_-0pZXhC0I46RJ3obq3U3F",
+   4.67,
+   1.0
+  ],
+  [
+   "10ev2Mfet9vPJ-jRrxK4fdn2sr3BmTFTV",
+   29.8,
+   1.0
+  ]
+ ],
+ "music": {
+  "seed": 5
+ }
+}

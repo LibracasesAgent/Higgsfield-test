@@ -1,0 +1,1619 @@
+{
+ "prefix": "LC_261216_VintageBag_Christmas_B077",
+ "rev": 1,
+ "batch_id": {
+  "id": "B077",
+  "n": 77,
+  "rev": 1
+ },
+ "created": "2026-12-16",
+ "request": "Weekly batch Vintage Bag: 3 video projects, Christmas as a light touch, videos only (this week's image ads were made on 2026-12-15 as B070-B075)",
+ "product": "Vintage Bag",
+ "product_key": "vintage",
+ "product_source": "built-in",
+ "theme": "christmas",
+ "theme_name": "Christmas",
+ "offer": "50% off",
+ "statics": [],
+ "videos": [
+  {
+   "name": "LC_261216_VintageBag_Christmas_B077_P01_H1_susanboxes",
+   "id": "P01H1",
+   "format": "ugc",
+   "engine": "storyboard",
+   "hook": "H1",
+   "ugc": {
+    "script": "U01",
+    "angle": "susanboxes",
+    "words": 198,
+    "structure": "maker_letgo",
+    "hook": {
+     "type": "problem",
+     "label": "STILL IN BOXES",
+     "feature": null
+    },
+    "alt_hooks": [
+     {
+      "text": "Who's going to wear my last bags when I stop making them?",
+      "type": "question",
+      "label": "WHO'LL WEAR THEM?",
+      "feature": null,
+      "show": [
+       "walking",
+       "worn"
+      ]
+     },
+     {
+      "text": "Ever wonder who makes the bag you carry every day?",
+      "type": "question",
+      "label": "WHO MAKES IT?",
+      "feature": null,
+      "show": [
+       "strap",
+       "handheld"
+      ]
+     },
+     {
+      "text": "Listen: I made this flap to snap shut with one hand.",
+      "type": "promise",
+      "label": "LISTEN",
+      "feature": null,
+      "show": [
+       "snap",
+       "handheld"
+      ]
+     }
+    ],
+    "numbers": [],
+    "alt_shots": {
+     "Who's going to wear my last bags when I stop making them?": [
+      [
+       "1ni45Zrqs01boihMG9jmX7TP95mIh9WvJ",
+       0.1,
+       1.0,
+       {
+        "shows_line": "Who's going to wear my last bags"
+       }
+      ],
+      [
+       "ai/clips/BR07.mp4",
+       0.2,
+       1.0,
+       {
+        "shows_line": "when I stop making them?"
+       }
+      ]
+     ],
+     "Listen: I made this flap to snap shut with one hand.": [
+      [
+       "1gNLpeLxuXf79Ne9igUZ74zW3Tax6KT2k",
+       5.8,
+       1.0,
+       {
+        "shows_line": "Listen: I made this flap to snap",
+        "natural": true
+       }
+      ],
+      [
+       "10aSieQA3Lb3YEflOG3dXN2sIgckqMv4f",
+       13.7,
+       1.0,
+       {
+        "shows_line": "shut with one hand."
+       }
+      ]
+     ],
+     "Ever wonder who makes the bag you carry every day?": [
+      [
+       "1o8rPE2AJd2ShdhbCpZh5ki9D4cobHHNZ",
+       0.0,
+       1.0,
+       {
+        "shows_line": "Ever wonder who makes the bag"
+       }
+      ],
+      [
+       "1aJoixN_KNw1NiTQ8YYlPlWFzVv5aKnVn",
+       11.8,
+       1.0,
+       {
+        "shows_line": "you carry every day?"
+       }
+      ]
+     ]
+    }
+   },
+   "est_seconds": 60.8,
+   "project": "P01",
+   "hook_text": "My last bags are sitting in boxes instead of being worn.",
+   "hook_label": "STILL IN BOXES",
+   "hook_type": "problem",
+   "opening_shot": [
+    "ai/clips/BR06.mp4",
+    0.2
+   ]
+  },
+  {
+   "name": "LC_261216_VintageBag_Christmas_B077_P01_H2_susanboxes",
+   "id": "P01H2",
+   "format": "ugc",
+   "engine": "storyboard",
+   "hook": "H2",
+   "ugc": {
+    "script": "U01",
+    "angle": "susanboxes",
+    "words": 198,
+    "structure": "maker_letgo",
+    "hook": {
+     "type": "problem",
+     "label": "STILL IN BOXES",
+     "feature": null
+    },
+    "alt_hooks": [
+     {
+      "text": "Who's going to wear my last bags when I stop making them?",
+      "type": "question",
+      "label": "WHO'LL WEAR THEM?",
+      "feature": null,
+      "show": [
+       "walking",
+       "worn"
+      ]
+     },
+     {
+      "text": "Ever wonder who makes the bag you carry every day?",
+      "type": "question",
+      "label": "WHO MAKES IT?",
+      "feature": null,
+      "show": [
+       "strap",
+       "handheld"
+      ]
+     },
+     {
+      "text": "Listen: I made this flap to snap shut with one hand.",
+      "type": "promise",
+      "label": "LISTEN",
+      "feature": null,
+      "show": [
+       "snap",
+       "handheld"
+      ]
+     }
+    ],
+    "numbers": [],
+    "alt_shots": {
+     "Who's going to wear my last bags when I stop making them?": [
+      [
+       "1ni45Zrqs01boihMG9jmX7TP95mIh9WvJ",
+       0.1,
+       1.0,
+       {
+        "shows_line": "Who's going to wear my last bags"
+       }
+      ],
+      [
+       "ai/clips/BR07.mp4",
+       0.2,
+       1.0,
+       {
+        "shows_line": "when I stop making them?"
+       }
+      ]
+     ],
+     "Listen: I made this flap to snap shut with one hand.": [
+      [
+       "1gNLpeLxuXf79Ne9igUZ74zW3Tax6KT2k",
+       5.8,
+       1.0,
+       {
+        "shows_line": "Listen: I made this flap to snap",
+        "natural": true
+       }
+      ],
+      [
+       "10aSieQA3Lb3YEflOG3dXN2sIgckqMv4f",
+       13.7,
+       1.0,
+       {
+        "shows_line": "shut with one hand."
+       }
+      ]
+     ],
+     "Ever wonder who makes the bag you carry every day?": [
+      [
+       "1o8rPE2AJd2ShdhbCpZh5ki9D4cobHHNZ",
+       0.0,
+       1.0,
+       {
+        "shows_line": "Ever wonder who makes the bag"
+       }
+      ],
+      [
+       "1aJoixN_KNw1NiTQ8YYlPlWFzVv5aKnVn",
+       11.8,
+       1.0,
+       {
+        "shows_line": "you carry every day?"
+       }
+      ]
+     ]
+    }
+   },
+   "est_seconds": 61.2,
+   "project": "P01",
+   "hook_text": "Who's going to wear my last bags when I stop making them?",
+   "hook_label": "WHO'LL WEAR THEM?",
+   "hook_type": "question",
+   "opening_shot": [
+    "1ni45Zrqs01boihMG9jmX7TP95mIh9WvJ",
+    0.1
+   ],
+   "hook_source": "script"
+  },
+  {
+   "name": "LC_261216_VintageBag_Christmas_B077_P01_H3_susanboxes",
+   "id": "P01H3",
+   "format": "ugc",
+   "engine": "storyboard",
+   "hook": "H3",
+   "ugc": {
+    "script": "U01",
+    "angle": "susanboxes",
+    "words": 198,
+    "structure": "maker_letgo",
+    "hook": {
+     "type": "problem",
+     "label": "STILL IN BOXES",
+     "feature": null
+    },
+    "alt_hooks": [
+     {
+      "text": "Who's going to wear my last bags when I stop making them?",
+      "type": "question",
+      "label": "WHO'LL WEAR THEM?",
+      "feature": null,
+      "show": [
+       "walking",
+       "worn"
+      ]
+     },
+     {
+      "text": "Ever wonder who makes the bag you carry every day?",
+      "type": "question",
+      "label": "WHO MAKES IT?",
+      "feature": null,
+      "show": [
+       "strap",
+       "handheld"
+      ]
+     },
+     {
+      "text": "Listen: I made this flap to snap shut with one hand.",
+      "type": "promise",
+      "label": "LISTEN",
+      "feature": null,
+      "show": [
+       "snap",
+       "handheld"
+      ]
+     }
+    ],
+    "numbers": [],
+    "alt_shots": {
+     "Who's going to wear my last bags when I stop making them?": [
+      [
+       "1ni45Zrqs01boihMG9jmX7TP95mIh9WvJ",
+       0.1,
+       1.0,
+       {
+        "shows_line": "Who's going to wear my last bags"
+       }
+      ],
+      [
+       "ai/clips/BR07.mp4",
+       0.2,
+       1.0,
+       {
+        "shows_line": "when I stop making them?"
+       }
+      ]
+     ],
+     "Listen: I made this flap to snap shut with one hand.": [
+      [
+       "1gNLpeLxuXf79Ne9igUZ74zW3Tax6KT2k",
+       5.8,
+       1.0,
+       {
+        "shows_line": "Listen: I made this flap to snap",
+        "natural": true
+       }
+      ],
+      [
+       "10aSieQA3Lb3YEflOG3dXN2sIgckqMv4f",
+       13.7,
+       1.0,
+       {
+        "shows_line": "shut with one hand."
+       }
+      ]
+     ],
+     "Ever wonder who makes the bag you carry every day?": [
+      [
+       "1o8rPE2AJd2ShdhbCpZh5ki9D4cobHHNZ",
+       0.0,
+       1.0,
+       {
+        "shows_line": "Ever wonder who makes the bag"
+       }
+      ],
+      [
+       "1aJoixN_KNw1NiTQ8YYlPlWFzVv5aKnVn",
+       11.8,
+       1.0,
+       {
+        "shows_line": "you carry every day?"
+       }
+      ]
+     ]
+    }
+   },
+   "est_seconds": 60.8,
+   "project": "P01",
+   "hook_text": "Listen: I made this flap to snap shut with one hand.",
+   "hook_label": "LISTEN",
+   "hook_type": "promise",
+   "opening_shot": [
+    "1gNLpeLxuXf79Ne9igUZ74zW3Tax6KT2k",
+    5.8
+   ],
+   "hook_source": "script"
+  },
+  {
+   "name": "LC_261216_VintageBag_Christmas_B077_P01_H4_susanboxes",
+   "id": "P01H4",
+   "format": "ugc",
+   "engine": "storyboard",
+   "hook": "H4",
+   "ugc": {
+    "script": "U01",
+    "angle": "susanboxes",
+    "words": 198,
+    "structure": "maker_letgo",
+    "hook": {
+     "type": "problem",
+     "label": "STILL IN BOXES",
+     "feature": null
+    },
+    "alt_hooks": [
+     {
+      "text": "Who's going to wear my last bags when I stop making them?",
+      "type": "question",
+      "label": "WHO'LL WEAR THEM?",
+      "feature": null,
+      "show": [
+       "walking",
+       "worn"
+      ]
+     },
+     {
+      "text": "Ever wonder who makes the bag you carry every day?",
+      "type": "question",
+      "label": "WHO MAKES IT?",
+      "feature": null,
+      "show": [
+       "strap",
+       "handheld"
+      ]
+     },
+     {
+      "text": "Listen: I made this flap to snap shut with one hand.",
+      "type": "promise",
+      "label": "LISTEN",
+      "feature": null,
+      "show": [
+       "snap",
+       "handheld"
+      ]
+     }
+    ],
+    "numbers": [],
+    "alt_shots": {
+     "Who's going to wear my last bags when I stop making them?": [
+      [
+       "1ni45Zrqs01boihMG9jmX7TP95mIh9WvJ",
+       0.1,
+       1.0,
+       {
+        "shows_line": "Who's going to wear my last bags"
+       }
+      ],
+      [
+       "ai/clips/BR07.mp4",
+       0.2,
+       1.0,
+       {
+        "shows_line": "when I stop making them?"
+       }
+      ]
+     ],
+     "Listen: I made this flap to snap shut with one hand.": [
+      [
+       "1gNLpeLxuXf79Ne9igUZ74zW3Tax6KT2k",
+       5.8,
+       1.0,
+       {
+        "shows_line": "Listen: I made this flap to snap",
+        "natural": true
+       }
+      ],
+      [
+       "10aSieQA3Lb3YEflOG3dXN2sIgckqMv4f",
+       13.7,
+       1.0,
+       {
+        "shows_line": "shut with one hand."
+       }
+      ]
+     ],
+     "Ever wonder who makes the bag you carry every day?": [
+      [
+       "1o8rPE2AJd2ShdhbCpZh5ki9D4cobHHNZ",
+       0.0,
+       1.0,
+       {
+        "shows_line": "Ever wonder who makes the bag"
+       }
+      ],
+      [
+       "1aJoixN_KNw1NiTQ8YYlPlWFzVv5aKnVn",
+       11.8,
+       1.0,
+       {
+        "shows_line": "you carry every day?"
+       }
+      ]
+     ]
+    }
+   },
+   "est_seconds": 60.4,
+   "project": "P01",
+   "hook_text": "Ever wonder who makes the bag you carry every day?",
+   "hook_label": "WHO MAKES IT?",
+   "hook_type": "question",
+   "opening_shot": [
+    "1o8rPE2AJd2ShdhbCpZh5ki9D4cobHHNZ",
+    0.0
+   ],
+   "hook_source": "script"
+  },
+  {
+   "name": "LC_261216_VintageBag_Christmas_B077_P02_H1_cafeline",
+   "id": "P02H1",
+   "format": "ugc",
+   "engine": "storyboard",
+   "hook": "H1",
+   "ugc": {
+    "script": "U02",
+    "angle": "cafeline",
+    "words": 200,
+    "structure": "organized_verdict",
+    "hook": {
+     "type": "promise",
+     "label": "SO ORGANIZED",
+     "feature": null
+    },
+    "alt_hooks": [
+     {
+      "text": "If your wallet always sinks to the bottom, look at this bag.",
+      "type": "problem",
+      "label": "AT THE BOTTOM?",
+      "feature": null,
+      "show": [
+       "packing",
+       "inside"
+      ]
+     },
+     {
+      "text": "Most bags are one big pile inside. This one isn't.",
+      "type": "promise",
+      "label": "NOT A PILE",
+      "feature": null,
+      "show": [
+       "pocket",
+       "inside"
+      ]
+     },
+     {
+      "text": "Before you pick a small bag, look where the wallet goes.",
+      "type": "warning",
+      "label": "LOOK INSIDE",
+      "feature": null,
+      "show": [
+       "snap",
+       "inside"
+      ]
+     }
+    ],
+    "numbers": [],
+    "alt_shots": {
+     "If your wallet always sinks to the bottom, look at this bag.": [
+      [
+       "1VF6To_3AghBd5m9_tk8bUcqzzrr85PrA",
+       32.3,
+       1.0,
+       {
+        "shows_line": "If your wallet always sinks to the"
+       }
+      ],
+      [
+       "10aSieQA3Lb3YEflOG3dXN2sIgckqMv4f",
+       9.0,
+       1.0,
+       {
+        "shows_line": "bottom, look at this bag."
+       }
+      ]
+     ],
+     "Before you pick a small bag, look where the wallet goes.": [
+      [
+       "17IANSBGhFFCg5SQhFlzuG63ONmYPJppj",
+       10.8,
+       1.0,
+       {
+        "shows_line": "Before you pick a small bag,"
+       }
+      ],
+      [
+       "1MvdPIZHiVIGTM7oedtSmDPBNcj7zMq2y",
+       19.6,
+       1.0,
+       {
+        "shows_line": "look where the wallet goes."
+       }
+      ]
+     ],
+     "Most bags are one big pile inside. This one isn't.": [
+      [
+       "1VF6To_3AghBd5m9_tk8bUcqzzrr85PrA",
+       31.0,
+       1.0,
+       {
+        "shows_line": "Most bags are one big pile"
+       }
+      ],
+      [
+       "12R_5x3r6xr7pbM8CY0xYyLVlY9pOojDJ",
+       24.4,
+       1.0,
+       {
+        "shows_line": "inside. This one isn't."
+       }
+      ]
+     ]
+    }
+   },
+   "est_seconds": 61.6,
+   "project": "P02",
+   "hook_text": "Here's why this small bag feels so organized inside.",
+   "hook_label": "SO ORGANIZED",
+   "hook_type": "promise",
+   "opening_shot": [
+    "19ppUzbQeGxUQvZWpmf6HN9Bj8P_MC_t4",
+    0.4
+   ]
+  },
+  {
+   "name": "LC_261216_VintageBag_Christmas_B077_P02_H2_cafeline",
+   "id": "P02H2",
+   "format": "ugc",
+   "engine": "storyboard",
+   "hook": "H2",
+   "ugc": {
+    "script": "U02",
+    "angle": "cafeline",
+    "words": 200,
+    "structure": "organized_verdict",
+    "hook": {
+     "type": "promise",
+     "label": "SO ORGANIZED",
+     "feature": null
+    },
+    "alt_hooks": [
+     {
+      "text": "If your wallet always sinks to the bottom, look at this bag.",
+      "type": "problem",
+      "label": "AT THE BOTTOM?",
+      "feature": null,
+      "show": [
+       "packing",
+       "inside"
+      ]
+     },
+     {
+      "text": "Most bags are one big pile inside. This one isn't.",
+      "type": "promise",
+      "label": "NOT A PILE",
+      "feature": null,
+      "show": [
+       "pocket",
+       "inside"
+      ]
+     },
+     {
+      "text": "Before you pick a small bag, look where the wallet goes.",
+      "type": "warning",
+      "label": "LOOK INSIDE",
+      "feature": null,
+      "show": [
+       "snap",
+       "inside"
+      ]
+     }
+    ],
+    "numbers": [],
+    "alt_shots": {
+     "If your wallet always sinks to the bottom, look at this bag.": [
+      [
+       "1VF6To_3AghBd5m9_tk8bUcqzzrr85PrA",
+       32.3,
+       1.0,
+       {
+        "shows_line": "If your wallet always sinks to the"
+       }
+      ],
+      [
+       "10aSieQA3Lb3YEflOG3dXN2sIgckqMv4f",
+       9.0,
+       1.0,
+       {
+        "shows_line": "bottom, look at this bag."
+       }
+      ]
+     ],
+     "Before you pick a small bag, look where the wallet goes.": [
+      [
+       "17IANSBGhFFCg5SQhFlzuG63ONmYPJppj",
+       10.8,
+       1.0,
+       {
+        "shows_line": "Before you pick a small bag,"
+       }
+      ],
+      [
+       "1MvdPIZHiVIGTM7oedtSmDPBNcj7zMq2y",
+       19.6,
+       1.0,
+       {
+        "shows_line": "look where the wallet goes."
+       }
+      ]
+     ],
+     "Most bags are one big pile inside. This one isn't.": [
+      [
+       "1VF6To_3AghBd5m9_tk8bUcqzzrr85PrA",
+       31.0,
+       1.0,
+       {
+        "shows_line": "Most bags are one big pile"
+       }
+      ],
+      [
+       "12R_5x3r6xr7pbM8CY0xYyLVlY9pOojDJ",
+       24.4,
+       1.0,
+       {
+        "shows_line": "inside. This one isn't."
+       }
+      ]
+     ]
+    }
+   },
+   "est_seconds": 62.7,
+   "project": "P02",
+   "hook_text": "If your wallet always sinks to the bottom, look at this bag.",
+   "hook_label": "AT THE BOTTOM?",
+   "hook_type": "problem",
+   "opening_shot": [
+    "1VF6To_3AghBd5m9_tk8bUcqzzrr85PrA",
+    32.3
+   ],
+   "hook_source": "script"
+  },
+  {
+   "name": "LC_261216_VintageBag_Christmas_B077_P02_H3_cafeline",
+   "id": "P02H3",
+   "format": "ugc",
+   "engine": "storyboard",
+   "hook": "H3",
+   "ugc": {
+    "script": "U02",
+    "angle": "cafeline",
+    "words": 200,
+    "structure": "organized_verdict",
+    "hook": {
+     "type": "promise",
+     "label": "SO ORGANIZED",
+     "feature": null
+    },
+    "alt_hooks": [
+     {
+      "text": "If your wallet always sinks to the bottom, look at this bag.",
+      "type": "problem",
+      "label": "AT THE BOTTOM?",
+      "feature": null,
+      "show": [
+       "packing",
+       "inside"
+      ]
+     },
+     {
+      "text": "Most bags are one big pile inside. This one isn't.",
+      "type": "promise",
+      "label": "NOT A PILE",
+      "feature": null,
+      "show": [
+       "pocket",
+       "inside"
+      ]
+     },
+     {
+      "text": "Before you pick a small bag, look where the wallet goes.",
+      "type": "warning",
+      "label": "LOOK INSIDE",
+      "feature": null,
+      "show": [
+       "snap",
+       "inside"
+      ]
+     }
+    ],
+    "numbers": [],
+    "alt_shots": {
+     "If your wallet always sinks to the bottom, look at this bag.": [
+      [
+       "1VF6To_3AghBd5m9_tk8bUcqzzrr85PrA",
+       32.3,
+       1.0,
+       {
+        "shows_line": "If your wallet always sinks to the"
+       }
+      ],
+      [
+       "10aSieQA3Lb3YEflOG3dXN2sIgckqMv4f",
+       9.0,
+       1.0,
+       {
+        "shows_line": "bottom, look at this bag."
+       }
+      ]
+     ],
+     "Before you pick a small bag, look where the wallet goes.": [
+      [
+       "17IANSBGhFFCg5SQhFlzuG63ONmYPJppj",
+       10.8,
+       1.0,
+       {
+        "shows_line": "Before you pick a small bag,"
+       }
+      ],
+      [
+       "1MvdPIZHiVIGTM7oedtSmDPBNcj7zMq2y",
+       19.6,
+       1.0,
+       {
+        "shows_line": "look where the wallet goes."
+       }
+      ]
+     ],
+     "Most bags are one big pile inside. This one isn't.": [
+      [
+       "1VF6To_3AghBd5m9_tk8bUcqzzrr85PrA",
+       31.0,
+       1.0,
+       {
+        "shows_line": "Most bags are one big pile"
+       }
+      ],
+      [
+       "12R_5x3r6xr7pbM8CY0xYyLVlY9pOojDJ",
+       24.4,
+       1.0,
+       {
+        "shows_line": "inside. This one isn't."
+       }
+      ]
+     ]
+    }
+   },
+   "est_seconds": 62.3,
+   "project": "P02",
+   "hook_text": "Before you pick a small bag, look where the wallet goes.",
+   "hook_label": "LOOK INSIDE",
+   "hook_type": "warning",
+   "opening_shot": [
+    "17IANSBGhFFCg5SQhFlzuG63ONmYPJppj",
+    10.8
+   ],
+   "hook_source": "script"
+  },
+  {
+   "name": "LC_261216_VintageBag_Christmas_B077_P02_H4_cafeline",
+   "id": "P02H4",
+   "format": "ugc",
+   "engine": "storyboard",
+   "hook": "H4",
+   "ugc": {
+    "script": "U02",
+    "angle": "cafeline",
+    "words": 200,
+    "structure": "organized_verdict",
+    "hook": {
+     "type": "promise",
+     "label": "SO ORGANIZED",
+     "feature": null
+    },
+    "alt_hooks": [
+     {
+      "text": "If your wallet always sinks to the bottom, look at this bag.",
+      "type": "problem",
+      "label": "AT THE BOTTOM?",
+      "feature": null,
+      "show": [
+       "packing",
+       "inside"
+      ]
+     },
+     {
+      "text": "Most bags are one big pile inside. This one isn't.",
+      "type": "promise",
+      "label": "NOT A PILE",
+      "feature": null,
+      "show": [
+       "pocket",
+       "inside"
+      ]
+     },
+     {
+      "text": "Before you pick a small bag, look where the wallet goes.",
+      "type": "warning",
+      "label": "LOOK INSIDE",
+      "feature": null,
+      "show": [
+       "snap",
+       "inside"
+      ]
+     }
+    ],
+    "numbers": [],
+    "alt_shots": {
+     "If your wallet always sinks to the bottom, look at this bag.": [
+      [
+       "1VF6To_3AghBd5m9_tk8bUcqzzrr85PrA",
+       32.3,
+       1.0,
+       {
+        "shows_line": "If your wallet always sinks to the"
+       }
+      ],
+      [
+       "10aSieQA3Lb3YEflOG3dXN2sIgckqMv4f",
+       9.0,
+       1.0,
+       {
+        "shows_line": "bottom, look at this bag."
+       }
+      ]
+     ],
+     "Before you pick a small bag, look where the wallet goes.": [
+      [
+       "17IANSBGhFFCg5SQhFlzuG63ONmYPJppj",
+       10.8,
+       1.0,
+       {
+        "shows_line": "Before you pick a small bag,"
+       }
+      ],
+      [
+       "1MvdPIZHiVIGTM7oedtSmDPBNcj7zMq2y",
+       19.6,
+       1.0,
+       {
+        "shows_line": "look where the wallet goes."
+       }
+      ]
+     ],
+     "Most bags are one big pile inside. This one isn't.": [
+      [
+       "1VF6To_3AghBd5m9_tk8bUcqzzrr85PrA",
+       31.0,
+       1.0,
+       {
+        "shows_line": "Most bags are one big pile"
+       }
+      ],
+      [
+       "12R_5x3r6xr7pbM8CY0xYyLVlY9pOojDJ",
+       24.4,
+       1.0,
+       {
+        "shows_line": "inside. This one isn't."
+       }
+      ]
+     ]
+    }
+   },
+   "est_seconds": 62.0,
+   "project": "P02",
+   "hook_text": "Most bags are one big pile inside. This one isn't.",
+   "hook_label": "NOT A PILE",
+   "hook_type": "promise",
+   "opening_shot": [
+    "12R_5x3r6xr7pbM8CY0xYyLVlY9pOojDJ",
+    24.4
+   ],
+   "hook_source": "script"
+  },
+  {
+   "name": "LC_261216_VintageBag_Christmas_B077_P03_H1_wintercoat",
+   "id": "P03H1",
+   "format": "ugc",
+   "engine": "storyboard",
+   "hook": "H1",
+   "ugc": {
+    "script": "U03",
+    "angle": "wintercoat",
+    "words": 200,
+    "structure": "one_moment",
+    "hook": {
+     "type": "promise",
+     "label": "OVER YOUR COAT",
+     "feature": null
+    },
+    "alt_hooks": [
+     {
+      "text": "Is your winter coat too bulky for a crossbody bag?",
+      "type": "question",
+      "label": "TOO BULKY?",
+      "feature": null,
+      "show": [
+       "walking",
+       "worn"
+      ]
+     },
+     {
+      "text": "Both hands full, and your bag still needs carrying?",
+      "type": "problem",
+      "label": "HANDS FULL?",
+      "feature": null,
+      "show": [
+       "worn",
+       "walking"
+      ]
+     },
+     {
+      "text": "Don't leave your handbag at home just because it's coat weather.",
+      "type": "warning",
+      "label": "COAT WEATHER",
+      "feature": null,
+      "show": [
+       "snap",
+       "home"
+      ]
+     }
+    ],
+    "numbers": [],
+    "alt_shots": {
+     "Is your winter coat too bulky for a crossbody bag?": [
+      [
+       "ai/clips/BR21.mp4",
+       0.2,
+       1.0,
+       {
+        "shows_line": "Is your winter coat too bulky for a crossbody bag?"
+       }
+      ]
+     ],
+     "Both hands full, and your bag still needs carrying?": [
+      [
+       "ai/clips/BR22.mp4",
+       0.2,
+       1.0,
+       {
+        "shows_line": "Both hands full,"
+       }
+      ],
+      [
+       "17IANSBGhFFCg5SQhFlzuG63ONmYPJppj",
+       2.0,
+       1.0,
+       {
+        "shows_line": "and your bag still needs carrying?"
+       }
+      ]
+     ],
+     "Don't leave your handbag at home just because it's coat weather.": [
+      [
+       "12R_5x3r6xr7pbM8CY0xYyLVlY9pOojDJ",
+       33.4,
+       1.0,
+       {
+        "shows_line": "Don't leave your handbag at home"
+       }
+      ],
+      [
+       "ai/clips/BR23.mp4",
+       0.2,
+       1.0,
+       {
+        "shows_line": "just because it's coat weather."
+       }
+      ]
+     ]
+    }
+   },
+   "est_seconds": 61.7,
+   "project": "P03",
+   "hook_text": "How to wear a small handbag over a big winter coat.",
+   "hook_label": "OVER YOUR COAT",
+   "hook_type": "promise",
+   "opening_shot": [
+    "1lK1opuMdsqZd7C-4QKlUCeiFcP4MS7BB",
+    7.4
+   ]
+  },
+  {
+   "name": "LC_261216_VintageBag_Christmas_B077_P03_H2_wintercoat",
+   "id": "P03H2",
+   "format": "ugc",
+   "engine": "storyboard",
+   "hook": "H2",
+   "ugc": {
+    "script": "U03",
+    "angle": "wintercoat",
+    "words": 200,
+    "structure": "one_moment",
+    "hook": {
+     "type": "promise",
+     "label": "OVER YOUR COAT",
+     "feature": null
+    },
+    "alt_hooks": [
+     {
+      "text": "Is your winter coat too bulky for a crossbody bag?",
+      "type": "question",
+      "label": "TOO BULKY?",
+      "feature": null,
+      "show": [
+       "walking",
+       "worn"
+      ]
+     },
+     {
+      "text": "Both hands full, and your bag still needs carrying?",
+      "type": "problem",
+      "label": "HANDS FULL?",
+      "feature": null,
+      "show": [
+       "worn",
+       "walking"
+      ]
+     },
+     {
+      "text": "Don't leave your handbag at home just because it's coat weather.",
+      "type": "warning",
+      "label": "COAT WEATHER",
+      "feature": null,
+      "show": [
+       "snap",
+       "home"
+      ]
+     }
+    ],
+    "numbers": [],
+    "alt_shots": {
+     "Is your winter coat too bulky for a crossbody bag?": [
+      [
+       "ai/clips/BR21.mp4",
+       0.2,
+       1.0,
+       {
+        "shows_line": "Is your winter coat too bulky for a crossbody bag?"
+       }
+      ]
+     ],
+     "Both hands full, and your bag still needs carrying?": [
+      [
+       "ai/clips/BR22.mp4",
+       0.2,
+       1.0,
+       {
+        "shows_line": "Both hands full,"
+       }
+      ],
+      [
+       "17IANSBGhFFCg5SQhFlzuG63ONmYPJppj",
+       2.0,
+       1.0,
+       {
+        "shows_line": "and your bag still needs carrying?"
+       }
+      ]
+     ],
+     "Don't leave your handbag at home just because it's coat weather.": [
+      [
+       "12R_5x3r6xr7pbM8CY0xYyLVlY9pOojDJ",
+       33.4,
+       1.0,
+       {
+        "shows_line": "Don't leave your handbag at home"
+       }
+      ],
+      [
+       "ai/clips/BR23.mp4",
+       0.2,
+       1.0,
+       {
+        "shows_line": "just because it's coat weather."
+       }
+      ]
+     ]
+    }
+   },
+   "est_seconds": 61.3,
+   "project": "P03",
+   "hook_text": "Is your winter coat too bulky for a crossbody bag?",
+   "hook_label": "TOO BULKY?",
+   "hook_type": "question",
+   "opening_shot": [
+    "ai/clips/BR21.mp4",
+    0.2
+   ],
+   "hook_source": "script"
+  },
+  {
+   "name": "LC_261216_VintageBag_Christmas_B077_P03_H3_wintercoat",
+   "id": "P03H3",
+   "format": "ugc",
+   "engine": "storyboard",
+   "hook": "H3",
+   "ugc": {
+    "script": "U03",
+    "angle": "wintercoat",
+    "words": 200,
+    "structure": "one_moment",
+    "hook": {
+     "type": "promise",
+     "label": "OVER YOUR COAT",
+     "feature": null
+    },
+    "alt_hooks": [
+     {
+      "text": "Is your winter coat too bulky for a crossbody bag?",
+      "type": "question",
+      "label": "TOO BULKY?",
+      "feature": null,
+      "show": [
+       "walking",
+       "worn"
+      ]
+     },
+     {
+      "text": "Both hands full, and your bag still needs carrying?",
+      "type": "problem",
+      "label": "HANDS FULL?",
+      "feature": null,
+      "show": [
+       "worn",
+       "walking"
+      ]
+     },
+     {
+      "text": "Don't leave your handbag at home just because it's coat weather.",
+      "type": "warning",
+      "label": "COAT WEATHER",
+      "feature": null,
+      "show": [
+       "snap",
+       "home"
+      ]
+     }
+    ],
+    "numbers": [],
+    "alt_shots": {
+     "Is your winter coat too bulky for a crossbody bag?": [
+      [
+       "ai/clips/BR21.mp4",
+       0.2,
+       1.0,
+       {
+        "shows_line": "Is your winter coat too bulky for a crossbody bag?"
+       }
+      ]
+     ],
+     "Both hands full, and your bag still needs carrying?": [
+      [
+       "ai/clips/BR22.mp4",
+       0.2,
+       1.0,
+       {
+        "shows_line": "Both hands full,"
+       }
+      ],
+      [
+       "17IANSBGhFFCg5SQhFlzuG63ONmYPJppj",
+       2.0,
+       1.0,
+       {
+        "shows_line": "and your bag still needs carrying?"
+       }
+      ]
+     ],
+     "Don't leave your handbag at home just because it's coat weather.": [
+      [
+       "12R_5x3r6xr7pbM8CY0xYyLVlY9pOojDJ",
+       33.4,
+       1.0,
+       {
+        "shows_line": "Don't leave your handbag at home"
+       }
+      ],
+      [
+       "ai/clips/BR23.mp4",
+       0.2,
+       1.0,
+       {
+        "shows_line": "just because it's coat weather."
+       }
+      ]
+     ]
+    }
+   },
+   "est_seconds": 61.0,
+   "project": "P03",
+   "hook_text": "Both hands full, and your bag still needs carrying?",
+   "hook_label": "HANDS FULL?",
+   "hook_type": "problem",
+   "opening_shot": [
+    "ai/clips/BR22.mp4",
+    0.2
+   ],
+   "hook_source": "script"
+  },
+  {
+   "name": "LC_261216_VintageBag_Christmas_B077_P03_H4_wintercoat",
+   "id": "P03H4",
+   "format": "ugc",
+   "engine": "storyboard",
+   "hook": "H4",
+   "ugc": {
+    "script": "U03",
+    "angle": "wintercoat",
+    "words": 200,
+    "structure": "one_moment",
+    "hook": {
+     "type": "promise",
+     "label": "OVER YOUR COAT",
+     "feature": null
+    },
+    "alt_hooks": [
+     {
+      "text": "Is your winter coat too bulky for a crossbody bag?",
+      "type": "question",
+      "label": "TOO BULKY?",
+      "feature": null,
+      "show": [
+       "walking",
+       "worn"
+      ]
+     },
+     {
+      "text": "Both hands full, and your bag still needs carrying?",
+      "type": "problem",
+      "label": "HANDS FULL?",
+      "feature": null,
+      "show": [
+       "worn",
+       "walking"
+      ]
+     },
+     {
+      "text": "Don't leave your handbag at home just because it's coat weather.",
+      "type": "warning",
+      "label": "COAT WEATHER",
+      "feature": null,
+      "show": [
+       "snap",
+       "home"
+      ]
+     }
+    ],
+    "numbers": [],
+    "alt_shots": {
+     "Is your winter coat too bulky for a crossbody bag?": [
+      [
+       "ai/clips/BR21.mp4",
+       0.2,
+       1.0,
+       {
+        "shows_line": "Is your winter coat too bulky for a crossbody bag?"
+       }
+      ]
+     ],
+     "Both hands full, and your bag still needs carrying?": [
+      [
+       "ai/clips/BR22.mp4",
+       0.2,
+       1.0,
+       {
+        "shows_line": "Both hands full,"
+       }
+      ],
+      [
+       "17IANSBGhFFCg5SQhFlzuG63ONmYPJppj",
+       2.0,
+       1.0,
+       {
+        "shows_line": "and your bag still needs carrying?"
+       }
+      ]
+     ],
+     "Don't leave your handbag at home just because it's coat weather.": [
+      [
+       "12R_5x3r6xr7pbM8CY0xYyLVlY9pOojDJ",
+       33.4,
+       1.0,
+       {
+        "shows_line": "Don't leave your handbag at home"
+       }
+      ],
+      [
+       "ai/clips/BR23.mp4",
+       0.2,
+       1.0,
+       {
+        "shows_line": "just because it's coat weather."
+       }
+      ]
+     ]
+    }
+   },
+   "est_seconds": 61.7,
+   "project": "P03",
+   "hook_text": "Don't leave your handbag at home just because it's coat weather.",
+   "hook_label": "COAT WEATHER",
+   "hook_type": "warning",
+   "opening_shot": [
+    "12R_5x3r6xr7pbM8CY0xYyLVlY9pOojDJ",
+    33.4
+   ],
+   "hook_source": "script"
+  }
+ ],
+ "tts_lines": 33,
+ "tts_dupes": {},
+ "est_credits": 42.7,
+ "budget": 1000.0,
+ "colour_images": {
+  "Ginger Brown": "/tmp/run/wk3-vintage/site/vintage_colour_ginger_brown.jpg",
+  "Black": "/tmp/run/wk3-vintage/site/vintage_colour_black.jpg",
+  "Chocolate": "/tmp/run/wk3-vintage/site/vintage_colour_chocolate.jpg",
+  "Red": "/tmp/run/wk3-vintage/site/vintage_colour_red.jpg"
+ },
+ "packshots": [
+  "/tmp/run/wk3-vintage/site/vintage_colour_ginger_brown.jpg",
+  "/tmp/run/wk3-vintage/site/vintage_colour_black.jpg",
+  "/tmp/run/wk3-vintage/site/vintage_colour_chocolate.jpg",
+  "/tmp/run/wk3-vintage/site/vintage_colour_red.jpg"
+ ],
+ "brief": null,
+ "winners_source": null,
+ "winners_note": null,
+ "winners_used": [],
+ "unmatched_winners": [],
+ "warnings": [
+  "Vintage Bag: reviews [6, 7, 9] left out: reviews.json does not say they are about this bag (Julian 2026-11-19: quotes only from reviews of the bag in the ad)",
+  "re-plan: keeps batch number B077 (planned in this --out, not uploaded yet)",
+  "Vintage Bag has 12 earlier batch(es) in the novelty log: the statics start 12 step(s) further in their photo / headline cycle (other photos and captions than before)",
+  "P01: hook types repeat (problem, question, promise, question)",
+  "P02: hook types repeat (promise, problem, warning, promise)",
+  "P01H2, P01H3, P01H4, P02H2, P02H3, P02H4, P03H2, P03H3, P03H4: edited by hand after the last expand; the new versions are built from _before_hooks/ without those edits (copies in _before_hooks/edited/). Body fixes go into _before_hooks/<Vnn spec>.json (then expand again), hook fixes into the P..H.. spec after the last expand"
+ ],
+ "winner_reviews": false,
+ "seed": 1,
+ "hooks": 4,
+ "pipeline": "catalog",
+ "video_format": "ugc",
+ "ugc_numbers": [],
+ "voice": {
+  "voice_type": "element",
+  "voice_id": "241459b6-b4e8-4a2a-9868-da8bcdcd0558",
+  "speed": 1.0
+ },
+ "projects": [
+  {
+   "id": "P01",
+   "from_id": "V01",
+   "angle": "susanboxes",
+   "engine": "storyboard",
+   "format": "ugc",
+   "hooks": [
+    {
+     "hook": "H1",
+     "id": "P01H1",
+     "name": "LC_261216_VintageBag_Christmas_B077_P01_H1_susanboxes",
+     "hook_text": "My last bags are sitting in boxes instead of being worn.",
+     "label": "STILL IN BOXES",
+     "type": "problem",
+     "shot": [
+      "ai/clips/BR06.mp4",
+      0.2
+     ],
+     "est_seconds": 60.8
+    },
+    {
+     "hook": "H2",
+     "id": "P01H2",
+     "name": "LC_261216_VintageBag_Christmas_B077_P01_H2_susanboxes",
+     "hook_text": "Who's going to wear my last bags when I stop making them?",
+     "label": "WHO'LL WEAR THEM?",
+     "type": "question",
+     "shot": [
+      "1ni45Zrqs01boihMG9jmX7TP95mIh9WvJ",
+      0.1
+     ],
+     "est_seconds": 61.2
+    },
+    {
+     "hook": "H3",
+     "id": "P01H3",
+     "name": "LC_261216_VintageBag_Christmas_B077_P01_H3_susanboxes",
+     "hook_text": "Listen: I made this flap to snap shut with one hand.",
+     "label": "LISTEN",
+     "type": "promise",
+     "shot": [
+      "1gNLpeLxuXf79Ne9igUZ74zW3Tax6KT2k",
+      5.8
+     ],
+     "est_seconds": 60.8
+    },
+    {
+     "hook": "H4",
+     "id": "P01H4",
+     "name": "LC_261216_VintageBag_Christmas_B077_P01_H4_susanboxes",
+     "hook_text": "Ever wonder who makes the bag you carry every day?",
+     "label": "WHO MAKES IT?",
+     "type": "question",
+     "shot": [
+      "1o8rPE2AJd2ShdhbCpZh5ki9D4cobHHNZ",
+      0.0
+     ],
+     "est_seconds": 60.4
+    }
+   ]
+  },
+  {
+   "id": "P02",
+   "from_id": "V02",
+   "angle": "cafeline",
+   "engine": "storyboard",
+   "format": "ugc",
+   "hooks": [
+    {
+     "hook": "H1",
+     "id": "P02H1",
+     "name": "LC_261216_VintageBag_Christmas_B077_P02_H1_cafeline",
+     "hook_text": "Here's why this small bag feels so organized inside.",
+     "label": "SO ORGANIZED",
+     "type": "promise",
+     "shot": [
+      "19ppUzbQeGxUQvZWpmf6HN9Bj8P_MC_t4",
+      0.4
+     ],
+     "est_seconds": 61.6
+    },
+    {
+     "hook": "H2",
+     "id": "P02H2",
+     "name": "LC_261216_VintageBag_Christmas_B077_P02_H2_cafeline",
+     "hook_text": "If your wallet always sinks to the bottom, look at this bag.",
+     "label": "AT THE BOTTOM?",
+     "type": "problem",
+     "shot": [
+      "1VF6To_3AghBd5m9_tk8bUcqzzrr85PrA",
+      32.3
+     ],
+     "est_seconds": 62.7
+    },
+    {
+     "hook": "H3",
+     "id": "P02H3",
+     "name": "LC_261216_VintageBag_Christmas_B077_P02_H3_cafeline",
+     "hook_text": "Before you pick a small bag, look where the wallet goes.",
+     "label": "LOOK INSIDE",
+     "type": "warning",
+     "shot": [
+      "17IANSBGhFFCg5SQhFlzuG63ONmYPJppj",
+      10.8
+     ],
+     "est_seconds": 62.3
+    },
+    {
+     "hook": "H4",
+     "id": "P02H4",
+     "name": "LC_261216_VintageBag_Christmas_B077_P02_H4_cafeline",
+     "hook_text": "Most bags are one big pile inside. This one isn't.",
+     "label": "NOT A PILE",
+     "type": "promise",
+     "shot": [
+      "12R_5x3r6xr7pbM8CY0xYyLVlY9pOojDJ",
+      24.4
+     ],
+     "est_seconds": 62.0
+    }
+   ]
+  },
+  {
+   "id": "P03",
+   "from_id": "V03",
+   "angle": "wintercoat",
+   "engine": "storyboard",
+   "format": "ugc",
+   "hooks": [
+    {
+     "hook": "H1",
+     "id": "P03H1",
+     "name": "LC_261216_VintageBag_Christmas_B077_P03_H1_wintercoat",
+     "hook_text": "How to wear a small handbag over a big winter coat.",
+     "label": "OVER YOUR COAT",
+     "type": "promise",
+     "shot": [
+      "1lK1opuMdsqZd7C-4QKlUCeiFcP4MS7BB",
+      7.4
+     ],
+     "est_seconds": 61.7
+    },
+    {
+     "hook": "H2",
+     "id": "P03H2",
+     "name": "LC_261216_VintageBag_Christmas_B077_P03_H2_wintercoat",
+     "hook_text": "Is your winter coat too bulky for a crossbody bag?",
+     "label": "TOO BULKY?",
+     "type": "question",
+     "shot": [
+      "ai/clips/BR21.mp4",
+      0.2
+     ],
+     "est_seconds": 61.3
+    },
+    {
+     "hook": "H3",
+     "id": "P03H3",
+     "name": "LC_261216_VintageBag_Christmas_B077_P03_H3_wintercoat",
+     "hook_text": "Both hands full, and your bag still needs carrying?",
+     "label": "HANDS FULL?",
+     "type": "problem",
+     "shot": [
+      "ai/clips/BR22.mp4",
+      0.2
+     ],
+     "est_seconds": 61.0
+    },
+    {
+     "hook": "H4",
+     "id": "P03H4",
+     "name": "LC_261216_VintageBag_Christmas_B077_P03_H4_wintercoat",
+     "hook_text": "Don't leave your handbag at home just because it's coat weather.",
+     "label": "COAT WEATHER",
+     "type": "warning",
+     "shot": [
+      "12R_5x3r6xr7pbM8CY0xYyLVlY9pOojDJ",
+      33.4
+     ],
+     "est_seconds": 61.7
+    }
+   ]
+  }
+ ],
+ "hooks_seed": 1
+}

@@ -1,0 +1,256 @@
+{
+ "stills": [
+  {
+   "id": "AS01",
+   "use": "static",
+   "scene": "p00_s01_train_seat",
+   "kind": "object",
+   "colour": "Brown",
+   "layout": "ad",
+   "format": "train_seat",
+   "tag": "trainseat",
+   "words": [
+    "Backpack on the train. Tote at your desk.",
+    "50% OFF"
+   ],
+   "ref": "/tmp/run/img-backpack/site/2_in_1_convertible_backp_colour_brown.jpg",
+   "aspect": "4:5",
+   "file": "ai/AS01.png",
+   "model": "gpt_image_2_6",
+   "params": {
+    "quality": "high",
+    "resolution": "2k",
+    "aspect_ratio": "4:5"
+   },
+   "slot": 0,
+   "prompt": "A candid real phone photograph taken from the next seat inside a quiet, empty commuter train carriage in soft morning daylight: worn navy-blue fabric seats, a big window with the city softly blurred outside, real textures and natural light, nothing glossy; the bag sits upright on the seat as the hero, large, sharp and fully in frame; the words set big in a clean bold sans-serif in the calm upper third of the frame, the offer in a solid red rounded label; the carriage is empty, nobody in the picture. The closed brown backpack stands upright on an empty navy-blue fabric seat of a commuter train, next to the window, large and fully in frame, its top handle and its two backpack straps up and its long woven crossbody strap resting in a loose loop on the seat beside it; morning daylight through the window, the city softly out of focus outside; the carriage empty; the matching pouch is not in the picture; the top third of the frame calm and uncluttered for the words. The exact backpack from the reference image, unchanged: same colour (brown), same shape and proportions, same handles or straps, same zipper pulls and hardware, same stitching and finish. Do not redesign it. The backpack is closed and zipped; its inside is never shown. The only words in the image, each exactly once and spelled exactly as written: \"Backpack on the train. Tote at your desk.\" / \"50% OFF\". Set them as clean, legible type, big, sharp and easy to read on a small phone screen (the main line spans most of the picture's width), never over the backpack. No other text anywhere: no logos, no brand names, no labels or writing on the backpack, no watermark. The offer \"50% OFF\" is the boldest, largest wording in the picture, read in under a second, with perfectly drawn numerals and percent sign. The line \"Backpack on the train. Tote at your desk.\" is the second voice of the ad: smaller than the offer but clearly readable on a phone, never tiny or faint; the picture shows the moment it tells. Nobody is in the picture, not even blurred in the background. Every photographic part looks like a real photograph: true-to-life light and colour, real textures and materials, small natural imperfections, nothing glossy, plastic or computer-generated. Portrait 4:5 composition, the backpack large and clearly visible.",
+   "est_credits": 2
+  },
+  {
+   "id": "AS02",
+   "use": "static",
+   "scene": "p00_s03_sun_ledge",
+   "kind": "object",
+   "colour": "Blue Green",
+   "layout": "ad",
+   "format": "sun_ledge",
+   "tag": "sunledge",
+   "words": [
+    "One bag. Backpack, tote or crossbody.",
+    "50% OFF"
+   ],
+   "ref": "/tmp/run/img-backpack/site/2_in_1_convertible_backp_colour_blue_green.jpg",
+   "aspect": "4:5",
+   "file": "ai/AS02.png",
+   "model": "gpt_image_2_6",
+   "params": {
+    "quality": "high",
+    "resolution": "2k",
+    "aspect_ratio": "4:5"
+   },
+   "slot": 2,
+   "prompt": "A real editorial photograph in hard afternoon sun: the bag stands on a pale travertine ledge against a warm plaster wall, crisp diagonal shadows, a folded cream knit sweater on the ledge beside it, real stone and leather textures, calm and quietly luxurious, nothing glossy; the bag large and sharp, every strap visible; the words set big in an elegant serif on the calm plaster wall above, the offer in a solid deep-red rounded label; nobody in the picture. The closed blue-green backpack stands upright on a pale travertine ledge against a warm sand-colored plaster wall, large and fully in frame; its top handle, its two backpack straps and its long patterned crossbody strap all clearly visible, the long strap hanging in a loose loop over the front edge of the ledge; a folded cream knit sweater on the ledge to its left; hard afternoon sun from the right casting a crisp diagonal shadow on the wall; the matching pouch is not in the picture; the wall above the bag calm and clear for the words. The exact backpack from the reference image, unchanged: same colour (blue green), same shape and proportions, same handles or straps, same zipper pulls and hardware, same stitching and finish. Do not redesign it. The backpack is closed and zipped; its inside is never shown. The only words in the image, each exactly once and spelled exactly as written: \"One bag. Backpack, tote or crossbody.\" / \"50% OFF\". Set them as clean, legible type, big, sharp and easy to read on a small phone screen (the main line spans most of the picture's width), never over the backpack. No other text anywhere: no logos, no brand names, no labels or writing on the backpack, no watermark. The offer \"50% OFF\" is the boldest, largest wording in the picture, read in under a second, with perfectly drawn numerals and percent sign. The line \"One bag. Backpack, tote or crossbody.\" is the second voice of the ad: smaller than the offer but clearly readable on a phone, never tiny or faint; the picture shows the moment it tells. Nobody is in the picture, not even blurred in the background. Every photographic part looks like a real photograph: true-to-life light and colour, real textures and materials, small natural imperfections, nothing glossy, plastic or computer-generated. Portrait 4:5 composition, the backpack large and clearly visible.",
+   "est_credits": 2
+  },
+  {
+   "id": "AS03",
+   "use": "static",
+   "scene": "p00_s05_window_desk",
+   "kind": "object",
+   "colour": "Brown",
+   "layout": "ad",
+   "format": "window_desk",
+   "tag": "windowdesk",
+   "words": [
+    "Your laptop fits. It still looks this good.",
+    "50% OFF"
+   ],
+   "ref": "/tmp/run/img-backpack/site/2_in_1_convertible_backp_colour_brown.jpg",
+   "aspect": "4:5",
+   "file": "ai/AS03.png",
+   "model": "gpt_image_2_6",
+   "params": {
+    "quality": "high",
+    "resolution": "2k",
+    "aspect_ratio": "4:5"
+   },
+   "slot": 4,
+   "prompt": "A candid real phone photo of a bright office desk by a big window in morning light: a pale oak desk, a closed silver laptop lying flat, a plain takeaway coffee cup, the street outside softly out of focus, real reflections and soft shadows, nothing glossy; the bag stands on the desk as the hero, large and sharp; the words set big in a clean modern serif on the calm white wall above the desk, the offer in a solid black rounded label; nobody in the picture. The closed brown backpack stands upright on a pale oak desk by a large window, large and fully in frame, its top handle up; beside it lies a closed slim silver laptop with no logo, a little narrower than the bag, and a plain white takeaway coffee cup with no logo or writing; morning daylight from the window, the street outside softly out of focus; the matching pouch is not in the picture; the white wall above the desk calm and clear for the words. The exact backpack from the reference image, unchanged: same colour (brown), same shape and proportions, same handles or straps, same zipper pulls and hardware, same stitching and finish. Do not redesign it. The backpack is closed and zipped; its inside is never shown. The only words in the image, each exactly once and spelled exactly as written: \"Your laptop fits. It still looks this good.\" / \"50% OFF\". Set them as clean, legible type, big, sharp and easy to read on a small phone screen (the main line spans most of the picture's width), never over the backpack. No other text anywhere: no logos, no brand names, no labels or writing on the backpack, no watermark. The offer \"50% OFF\" is the boldest, largest wording in the picture, read in under a second, with perfectly drawn numerals and percent sign. The line \"Your laptop fits. It still looks this good.\" is the second voice of the ad: smaller than the offer but clearly readable on a phone, never tiny or faint; the picture shows the moment it tells. Nobody is in the picture, not even blurred in the background. Every photographic part looks like a real photograph: true-to-life light and colour, real textures and materials, small natural imperfections, nothing glossy, plastic or computer-generated. Portrait 4:5 composition, the backpack large and clearly visible.",
+   "est_credits": 2
+  },
+  {
+   "id": "AS04",
+   "use": "static",
+   "scene": "p00_s06_flat_lay",
+   "kind": "object",
+   "colour": "Black",
+   "layout": "ad",
+   "format": "flat_lay",
+   "tag": "flatlay",
+   "words": [
+    "Laptop, phone and keys? All in one bag.",
+    "50% OFF"
+   ],
+   "ref": "/tmp/run/img-backpack/site/2_in_1_convertible_backp_colour_black.jpg",
+   "aspect": "4:5",
+   "file": "ai/AS04.png",
+   "model": "gpt_image_2_6",
+   "params": {
+    "quality": "high",
+    "resolution": "2k",
+    "aspect_ratio": "4:5"
+   },
+   "slot": 5,
+   "prompt": "A top-down flat lay photographed from directly above on a real surface (oak table, linen, marble), soft window light from one side with natural shadows, the bag zipped shut in the middle and the everyday things it holds laid neatly around it, a calm empty area at the top for a short serif headline and one small line. Seen from directly above on a warm light-oak tabletop: the closed black backpack lies flat, front up, large in the left half of the frame, its top handle and straps laid neatly; to its right, evenly spaced and not touching it: a closed slim silver laptop with no logo, a little narrower than the bag, a black smartphone lying with its plain back up, and a ring of three brass house keys; nothing else on the table; soft daylight from the left, small natural contact shadows; the top margin calm and empty for the headline. The exact backpack from the reference image, unchanged: same colour (black), same shape and proportions, same handles or straps, same zipper pulls and hardware, same stitching and finish. Do not redesign it. The backpack is closed and zipped; its inside is never shown. The bag is closed (zipped): never show its inside; the items lie next to it, not in it. The only words in the image, each exactly once and spelled exactly as written: \"Laptop, phone and keys? All in one bag.\" / \"50% OFF\". Set them as the headline in an elegant serif, the line in a small sans-serif, big, sharp and easy to read on a small phone screen (the main line spans most of the picture's width), never over the backpack. No other text anywhere: no logos, no brand names, no labels or writing on the backpack, no watermark. The offer \"50% OFF\" is the boldest, largest wording in the picture, read in under a second, with perfectly drawn numerals and percent sign. The line \"Laptop, phone and keys? All in one bag.\" is the second voice of the ad: smaller than the offer but clearly readable on a phone, never tiny or faint; the picture shows the moment it tells. Nobody is in the picture, not even blurred in the background. Every photographic part looks like a real photograph: true-to-life light and colour, real textures and materials, small natural imperfections, nothing glossy, plastic or computer-generated. Portrait 4:5 composition, the backpack large and clearly visible.",
+   "est_credits": 2
+  },
+  {
+   "id": "AS05",
+   "use": "static",
+   "scene": "p00_s09_rain_window",
+   "kind": "object",
+   "colour": "Black",
+   "layout": "ad",
+   "format": "rain_window",
+   "tag": "rainwindow",
+   "words": [
+    "Rainy day? This leather is water-resistant.",
+    "50% OFF"
+   ],
+   "ref": "/tmp/run/img-backpack/site/2_in_1_convertible_backp_colour_black.jpg",
+   "aspect": "4:5",
+   "file": "ai/AS05.png",
+   "model": "gpt_image_2_6",
+   "params": {
+    "quality": "high",
+    "resolution": "2k",
+    "aspect_ratio": "4:5"
+   },
+   "slot": 8,
+   "prompt": "A real, quiet photograph of a window seat on a grey rainy day: rain running down the glass, the street outside softly out of focus, cool daylight, a few real water droplets beaded on the bag's leather as if it just came in from outside, real textures, calm and a little moody but bright enough to read, nothing glossy; the bag large and sharp on the seat; the words set big in a clean white serif in the calm upper part of the rainy window, the offer in a solid warm-red rounded label; nobody in the picture. The closed black backpack stands upright on a wooden window seat with a folded grey wool blanket, large and fully in frame, its top handle and backpack straps up; a few clear water droplets beaded on its top and front leather; behind it a large window with rain running down the glass, the street outside soft and grey; soft cool daylight; the upper part of the window calm for the words. The exact backpack from the reference image, unchanged: same colour (black), same shape and proportions, same handles or straps, same zipper pulls and hardware, same stitching and finish. Do not redesign it. The backpack is closed and zipped; its inside is never shown. The only words in the image, each exactly once and spelled exactly as written: \"Rainy day? This leather is water-resistant.\" / \"50% OFF\". Set them as clean, legible type, big, sharp and easy to read on a small phone screen (the main line spans most of the picture's width), never over the backpack. No other text anywhere: no logos, no brand names, no labels or writing on the backpack, no watermark. The offer \"50% OFF\" is the boldest, largest wording in the picture, read in under a second, with perfectly drawn numerals and percent sign. The line \"Rainy day? This leather is water-resistant.\" is the second voice of the ad: smaller than the offer but clearly readable on a phone, never tiny or faint; the picture shows the moment it tells. Nobody is in the picture, not even blurred in the background. Every photographic part looks like a real photograph: true-to-life light and colour, real textures and materials, small natural imperfections, nothing glossy, plastic or computer-generated. Portrait 4:5 composition, the backpack large and clearly visible.",
+   "est_credits": 2
+  },
+  {
+   "id": "AS06",
+   "use": "static",
+   "scene": "p00_s10_cafe_awning",
+   "kind": "object",
+   "colour": "Wine Red",
+   "layout": "ad",
+   "format": "cafe_awning",
+   "tag": "cafeawning",
+   "words": [
+    "Caught in the rain? It's water-resistant.",
+    "50% OFF"
+   ],
+   "ref": "/tmp/run/img-backpack/site/2_in_1_convertible_backp_colour_wine_red.jpg",
+   "aspect": "4:5",
+   "file": "ai/AS06.png",
+   "model": "gpt_image_2_6",
+   "params": {
+    "quality": "high",
+    "resolution": "2k",
+    "aspect_ratio": "4:5"
+   },
+   "slot": 9,
+   "prompt": "A real candid photograph from a cafe's covered terrace on a rainy day: a small round marble cafe table and a wooden chair under a dark green awning, the cobbled street beyond wet and shining with rain, soft grey daylight and warm light from the cafe window, real textures, nothing glossy; the bag sits on the chair as the hero, large and sharp, a few raindrops beaded on its leather; the words set big in a clean elegant serif on the calm dark awning band at the top, the offer in a solid deep-red rounded label; the street is empty, nobody in the picture. The closed wine red backpack sits on a wooden cafe chair beside a small round marble cafe table under a dark green awning, large and fully in frame, its top handle up; a few clear raindrops beaded on its leather; a white cup of coffee on the table; beyond the awning, light rain falls on an empty cobbled street that shines with wet reflections; soft grey daylight; the matching pouch is not in the picture; the dark awning band at the top calm for the words. The exact backpack from the reference image, unchanged: same colour (wine red), same shape and proportions, same handles or straps, same zipper pulls and hardware, same stitching and finish. Do not redesign it. The backpack is closed and zipped; its inside is never shown. The only words in the image, each exactly once and spelled exactly as written: \"Caught in the rain? It's water-resistant.\" / \"50% OFF\". Set them as clean, legible type, big, sharp and easy to read on a small phone screen (the main line spans most of the picture's width), never over the backpack. No other text anywhere: no logos, no brand names, no labels or writing on the backpack, no watermark. The offer \"50% OFF\" is the boldest, largest wording in the picture, read in under a second, with perfectly drawn numerals and percent sign. The line \"Caught in the rain? It's water-resistant.\" is the second voice of the ad: smaller than the offer but clearly readable on a phone, never tiny or faint; the picture shows the moment it tells. Nobody is in the picture, not even blurred in the background. Every photographic part looks like a real photograph: true-to-life light and colour, real textures and materials, small natural imperfections, nothing glossy, plastic or computer-generated. Portrait 4:5 composition, the backpack large and clearly visible.",
+   "est_credits": 2
+  },
+  {
+   "id": "AS07",
+   "use": "static",
+   "scene": "p00_s11_macro_detail",
+   "kind": "object",
+   "colour": "Brown",
+   "layout": "ad",
+   "format": "macro_detail",
+   "tag": "macro",
+   "words": [
+    "Rain beads up. It's water-resistant.",
+    "50% OFF"
+   ],
+   "ref": "/tmp/run/img-backpack/site/2_in_1_convertible_backp_colour_brown.jpg",
+   "aspect": "4:5",
+   "file": "ai/AS07.png",
+   "model": "gpt_image_2_6",
+   "params": {
+    "quality": "high",
+    "resolution": "2k",
+    "aspect_ratio": "4:5"
+   },
+   "slot": 10,
+   "prompt": "An extreme close-up macro photograph of one detail of the bag (the gold zip pull, the pebbled leather grain, the stitching where the handle meets the ring), razor-sharp on the detail with a soft fall-off, warm natural light, the color of the reference exact, a short line of text in the soft out-of-focus area. A close crop of the front of the closed brown backpack: round clear water droplets beaded on the smooth brown leather, one long gold zip running down the side of the frame and a short run of the perforated dots of the front stripe in sharp focus; soft warm side light from the left; the background a soft warm blur; a calm band at the top of the frame for the words. The exact backpack from the reference image, unchanged: same colour (brown), same shape and proportions, same handles or straps, same zipper pulls and hardware, same stitching and finish. Do not redesign it. The backpack is closed and zipped; its inside is never shown. Only a detail the reference image shows clearly. The only words in the image, each exactly once and spelled exactly as written: \"Rain beads up. It's water-resistant.\" / \"50% OFF\". Set them as a clean small sans-serif or serif, big, sharp and easy to read on a small phone screen (the main line spans most of the picture's width), never over the backpack. No other text anywhere: no logos, no brand names, no labels or writing on the backpack, no watermark. The offer \"50% OFF\" is the boldest, largest wording in the picture, read in under a second, with perfectly drawn numerals and percent sign. The line \"Rain beads up. It's water-resistant.\" is the second voice of the ad: smaller than the offer but clearly readable on a phone, never tiny or faint; the picture shows the moment it tells. Nobody is in the picture, not even blurred in the background. Every photographic part looks like a real photograph: true-to-life light and colour, real textures and materials, small natural imperfections, nothing glossy, plastic or computer-generated. Portrait 4:5 composition, the backpack large and clearly visible.",
+   "est_credits": 2
+  },
+  {
+   "id": "AS08",
+   "use": "static",
+   "scene": "p00_s13_bow_chair",
+   "kind": "object",
+   "colour": "Blue Green",
+   "layout": "ad",
+   "format": "bow_chair",
+   "tag": "bowchair",
+   "words": [
+    "Gift for her? The matching pouch is free.",
+    "50% OFF"
+   ],
+   "ref": "/tmp/run/img-backpack/site/2_in_1_convertible_backp_colour_blue_green.jpg",
+   "aspect": "4:5",
+   "file": "ai/AS08.png",
+   "model": "gpt_image_2_6",
+   "params": {
+    "quality": "high",
+    "resolution": "2k",
+    "aspect_ratio": "4:5"
+   },
+   "slot": 12,
+   "prompt": "A real editorial interior photograph: the bag sits on the seat of a simple vintage wooden chair against a warm honey-colored wood-paneled wall in soft window daylight, a big red satin bow tied on its top handle, its matching pouch standing against it on the seat, real wood grain and soft shadows, warm and calm, nothing glossy; the bag large and sharp, the bow the only festive touch; the words set big in a clean elegant serif on the calm wall above, the offer in a solid red rounded label; nobody in the picture. The closed blue-green backpack sits on the seat of a simple vintage wooden chair against a warm honey-colored wood-paneled wall, large and fully in frame; a big red satin ribbon tied in a bow on its top handle, the ribbon tails hanging down beside the bag, not across its front; the matching blue-green zip pouch with its wrist strap stands on the seat against the bag's front corner; soft window daylight from the left; the wall above the chair calm and clear for the words. The exact backpack from the reference image, unchanged: same colour (blue green), same shape and proportions, same handles or straps, same zipper pulls and hardware, same stitching and finish. Do not redesign it. The backpack is closed and zipped; its inside is never shown. The only words in the image, each exactly once and spelled exactly as written: \"Gift for her? The matching pouch is free.\" / \"50% OFF\". Set them as clean, legible type, big, sharp and easy to read on a small phone screen (the main line spans most of the picture's width), never over the backpack. No other text anywhere: no logos, no brand names, no labels or writing on the backpack, no watermark. The offer \"50% OFF\" is the boldest, largest wording in the picture, read in under a second, with perfectly drawn numerals and percent sign. The line \"Gift for her? The matching pouch is free.\" is the second voice of the ad: smaller than the offer but clearly readable on a phone, never tiny or faint; the picture shows the moment it tells. Nobody is in the picture, not even blurred in the background. Every photographic part looks like a real photograph: true-to-life light and colour, real textures and materials, small natural imperfections, nothing glossy, plastic or computer-generated. Portrait 4:5 composition, the backpack large and clearly visible.",
+   "est_credits": 2
+  },
+  {
+   "id": "AS09",
+   "use": "static",
+   "scene": "p00_s14_gift_moment",
+   "kind": "object",
+   "colour": "Wine Red",
+   "layout": "ad",
+   "format": "gift_moment",
+   "tag": "gifttag",
+   "words": [
+    "For her",
+    "Comes with a matching pouch.",
+    "50% OFF"
+   ],
+   "ref": "/tmp/run/img-backpack/site/2_in_1_convertible_backp_colour_wine_red.jpg",
+   "aspect": "4:5",
+   "file": "ai/AS09.png",
+   "model": "gpt_image_2_6",
+   "params": {
+    "quality": "high",
+    "resolution": "2k",
+    "aspect_ratio": "4:5"
+   },
+   "slot": 13,
+   "prompt": "A candid photo of a real, lived-in home in soft daylight from a window (a sofa or armchair with a throw, a book, a cup of tea), the bag sitting there with a slightly uneven satin ribbon around its handle and a small brown kraft-paper tag tied to it with string, the tag written by hand in pen with real ink. Natural colors, not glossy, no studio look. One short headline set in a clean serif in a calm empty part of the room. The closed wine red backpack stands on a dark walnut sideboard in a warm living room in soft daylight, large and fully in frame; a large kraft-paper gift tag tied with red-and-white baker's twine to its top handle lies flat on the sideboard to the right of the bag, clear of the bag and turned to the camera, its handwriting large; the matching wine red zip pouch lies flat on the sideboard in front of the bag's left corner; soft shadows, real wood grain; the wall above calm for the headline. The exact backpack from the reference image, unchanged: same colour (wine red), same shape and proportions, same handles or straps, same zipper pulls and hardware, same stitching and finish. Do not redesign it. The backpack is closed and zipped; its inside is never shown. The only words in the image, each exactly once and spelled exactly as written: \"For her\" / \"Comes with a matching pouch.\" / \"50% OFF\". Set them as the tag in natural handwriting in dark ink, the headline in a clean serif, big, sharp and easy to read on a small phone screen (the main line spans most of the picture's width), never over the backpack. No other text anywhere: no logos, no brand names, no labels or writing on the backpack, no watermark. The offer \"50% OFF\" is the boldest, largest wording in the picture, read in under a second, with perfectly drawn numerals and percent sign. The lines \"For her\" / \"Comes with a matching pouch.\" are the second voice of the ad: smaller than the offer but clearly readable on a phone, never tiny or faint; the picture shows the moment they tell. Nobody is in the picture, not even blurred in the background. Every photographic part looks like a real photograph: true-to-life light and colour, real textures and materials, small natural imperfections, nothing glossy, plastic or computer-generated. Portrait 4:5 composition, the backpack large and clearly visible.",
+   "est_credits": 2
+  }
+ ],
+ "clips": [],
+ "est_credits": 18,
+ "notes": [],
+ "grade_refs": [],
+ "budget": {
+  "cap": 100.0,
+  "tts_est": 0.0,
+  "reserve": 8.0
+ },
+ "steps": [
+  "1. Upload each distinct `ref` once (media_upload, curl PUT, media_confirm); generate every still with generate_image_batch (model/params/prompt as listed, medias [{value: media_id, role: image_references}], max 12 per call); jobs_wait; download each result to $OUT/<file>.",
+  "2. python3 pipeline/ai_gen.py gate --out $OUT ; LOOK at $OUT/qa/ai_stills.jpg (reference | still): reject any still where the bag's shape, colour, handles or hardware differ from the reference, or that looks AI: python3 pipeline/ai_gen.py reject --out $OUT AS03 ...",
+  "3. For every clip whose start still passed: generate_video_batch (start_image = that still's job id, model/params/prompt as listed); jobs_wait; download to $OUT/<file>. Clips of a rejected still are skipped. If a submission comes back with a preset recommendation instead of a job, send it again with `declined_preset_id` = that preset's id (the project never uses presets).",
+  "3b. Motion stills (AM.. clips, `use: motion`): generate_video_batch with medias [{value: <the still's job id>, role: start_image}, {value: <the same job id>, role: end_image}] (the same still first and last, so the loop has no seam), model/params/prompt as listed.",
+  "4. python3 pipeline/ai_gen.py clips --out $OUT ; LOOK at $OUT/qa/ai_clips.jpg; reject morphing / odd-hand clips with `reject` (a motion still where the bag changes shape, opens, or anything morphs: `reject AM02`). Then render as usual (it applies the result; a motion still whose clip failed ships as the still static alone).",
+  "Report: credits before -> after (balance), how many AI assets passed. Never ship a still or clip you would not believe is real."
+ ]
+}

@@ -1,0 +1,89 @@
+{
+ "prefix": "LC_261215_Hobo20_Christmas_B072",
+ "rev": 1,
+ "batch_id": {
+  "id": "B072",
+  "n": 72,
+  "rev": 1
+ },
+ "created": "2026-12-15",
+ "request": "Image ads only, all bags after the Hobo Bag test B068: Hobo 2.0, 4 image projects x 4 designs.",
+ "product": "Hobo 2.0",
+ "product_key": "hobo 2.0",
+ "product_source": "built-in",
+ "theme": "christmas",
+ "theme_name": "Christmas",
+ "offer": "50% off + free pouch wallet",
+ "statics": [
+  "LC_261215_Hobo20_Christmas_B072_S01_posterbigword",
+  "LC_261215_Hobo20_Christmas_B072_S02_museumlabel",
+  "LC_261215_Hobo20_Christmas_B072_S03_postercallout",
+  "LC_261215_Hobo20_Christmas_B072_S04_posterposter",
+  "LC_261215_Hobo20_Christmas_B072_S05_hotelmorning",
+  "LC_261215_Hobo20_Christmas_B072_S06_posterbigpct",
+  "LC_261215_Hobo20_Christmas_B072_S07_quote",
+  "LC_261215_Hobo20_Christmas_B072_S08_posterpaper",
+  "LC_261215_Hobo20_Christmas_B072_S09_posterbigword",
+  "LC_261215_Hobo20_Christmas_B072_S10_postersplit",
+  "LC_261215_Hobo20_Christmas_B072_S11_neon",
+  "LC_261215_Hobo20_Christmas_B072_S12_hook",
+  "LC_261215_Hobo20_Christmas_B072_S13_bowhook",
+  "LC_261215_Hobo20_Christmas_B072_S14_postercallout",
+  "LC_261215_Hobo20_Christmas_B072_S15_posterposter",
+  "LC_261215_Hobo20_Christmas_B072_S16_posterbigpct"
+ ],
+ "videos": [],
+ "tts_lines": 0,
+ "tts_dupes": {},
+ "est_credits": 0.0,
+ "budget": 1000.0,
+ "colour_images": {
+  "Galaxy Black": "/tmp/run/img-hobo20/site/hobo_2_0_colour_galaxy_black.jpg",
+  "Dark Sienna": "/tmp/run/img-hobo20/site/hobo_2_0_colour_dark_sienna.jpg",
+  "Beige": "/tmp/run/img-hobo20/site/hobo_2_0_colour_beige.jpg"
+ },
+ "packshots": [
+  "/tmp/run/img-hobo20/site/hobo_2_0_colour_galaxy_black.jpg",
+  "/tmp/run/img-hobo20/site/hobo_2_0_colour_dark_sienna.jpg",
+  "/tmp/run/img-hobo20/site/hobo_2_0_colour_beige.jpg"
+ ],
+ "brief": null,
+ "ai": {
+  "stills": 10,
+  "clips": 0,
+  "est_credits": 20,
+  "budget": {
+   "cap": 1000.0,
+   "tts_est": 0.0,
+   "reserve": 8.0
+  },
+  "scenes": [
+   "p00_s02_museum_label",
+   "p00_s03_macro_detail",
+   "p00_s05_hotel_morning",
+   "p00_s06_luggage_tag",
+   "p00_s07",
+   "p00_s09_card_flatlay",
+   "p00_s11_neon_offer",
+   "p00_s12",
+   "p00_s13_bow_hook",
+   "p00_s15_pine_side_table"
+  ],
+  "next": "python3 pipeline/ai_gen.py show --out /tmp/run/img-hobo20"
+ },
+ "winners_source": null,
+ "winners_note": null,
+ "winners_used": [],
+ "unmatched_winners": [],
+ "warnings": [
+  "Hobo 2.0: reviews [7, 8, 6] left out: reviews.json does not say they are about this bag (Julian 2026-11-19: quotes only from reviews of the bag in the ad)",
+  "ideas: playbook keep_winners: no value static in this batch: a batch of 6+ statics carries the proven winners' layouts (pick your colour ROAS 2.93; set value 2.57) next to the new formats",
+  "ideas: 10 AI statics of 16 (8 designed ads, 2 studio scenes; about 10 credits plus retries)",
+  "Hobo 2.0 has 5 earlier batch(es) in the novelty log: the statics start 5 step(s) further in their photo / headline cycle (other photos and captions than before)"
+ ],
+ "winner_reviews": false,
+ "seed": 1,
+ "hooks": 1,
+ "pipeline": "catalog",
+ "video_format": "classic"
+}

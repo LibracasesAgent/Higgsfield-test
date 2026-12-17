@@ -1,0 +1,185 @@
+{
+ "ads": [
+  {
+   "layout": "ad",
+   "photo": "ai/AS40.png",
+   "format": "tissue_box",
+   "words": [
+    "Her Christmas bag, ready.",
+    "50% OFF"
+   ],
+   "headline": "Her Christmas bag, ready.",
+   "name": "LC_261123_VintageBag_Christmas_B054_S11_tissuebox",
+   "ai": {
+    "id": "AS40",
+    "scene": "xmas2_tissue_box",
+    "colour": "Red",
+    "format": "tissue_box",
+    "kind": "object"
+   }
+  },
+  {
+   "layout": "ad",
+   "photo": "ai/AS41.png",
+   "format": "red_studio",
+   "words": [
+    "Small bag. Big Christmas.",
+    "50% OFF"
+   ],
+   "headline": "Small bag. Big Christmas.",
+   "name": "LC_261123_VintageBag_Christmas_B054_S12_redstudio",
+   "ai": {
+    "id": "AS41",
+    "scene": "xmas2_red_studio",
+    "colour": "Black",
+    "format": "red_studio",
+    "kind": "object"
+   }
+  },
+  {
+   "layout": "ad",
+   "photo": "ai/AS42.png",
+   "format": "snowy_street",
+   "words": [
+    "Both hands for the Christmas market.",
+    "50% OFF"
+   ],
+   "headline": "Both hands for the Christmas market.",
+   "name": "LC_261123_VintageBag_Christmas_B054_S13_snowystreet",
+   "ai": {
+    "id": "AS42",
+    "scene": "xmas2_snowy_street",
+    "colour": "Ginger Brown",
+    "format": "snowy_street",
+    "kind": "behind"
+   }
+  },
+  {
+   "layout": "ad",
+   "photo": "ai/AS43.png",
+   "format": "under_tree",
+   "words": [
+    "Under the tree, for her.",
+    "50% OFF"
+   ],
+   "headline": "Under the tree, for her.",
+   "name": "LC_261123_VintageBag_Christmas_B054_S14_undertree",
+   "ai": {
+    "id": "AS43",
+    "scene": "xmas2_under_tree",
+    "colour": "Chocolate",
+    "format": "under_tree",
+    "kind": "object"
+   }
+  },
+  {
+   "layout": "ad",
+   "photo": "ai/AS44.png",
+   "format": "cafe_window",
+   "words": [
+    "One snap. Ready to go.",
+    "50% OFF"
+   ],
+   "headline": "One snap. Ready to go.",
+   "name": "LC_261123_VintageBag_Christmas_B054_S15_cafewindow",
+   "ai": {
+    "id": "AS44",
+    "scene": "xmas2_cafe_window",
+    "colour": "Black",
+    "format": "cafe_window",
+    "kind": "object"
+   }
+  },
+  {
+   "layout": "ad",
+   "photo": "ai/AS45.png",
+   "format": "wishlist",
+   "words": [
+    "Top of her list.",
+    "50% OFF"
+   ],
+   "headline": "Top of her list.",
+   "name": "LC_261123_VintageBag_Christmas_B054_S16_wishlist",
+   "ai": {
+    "id": "AS45",
+    "scene": "xmas2_wishlist",
+    "colour": "Red",
+    "format": "wishlist",
+    "kind": "object"
+   }
+  },
+  {
+   "layout": "ad",
+   "photo": "ai/AS46.png",
+   "format": "window_decal",
+   "words": [
+    "50% OFF",
+    "Christmas, wrapped."
+   ],
+   "headline": "Christmas, wrapped.",
+   "name": "LC_261123_VintageBag_Christmas_B054_S17_windowdecal",
+   "ai": {
+    "id": "AS46",
+    "scene": "xmas2_window_decal",
+    "colour": "Ginger Brown",
+    "format": "window_decal",
+    "kind": "object"
+   }
+  },
+  {
+   "layout": "ad",
+   "photo": "ai/AS47.png",
+   "format": "kraft_flatlay",
+   "words": [
+    "Wrap it for her.",
+    "50% OFF"
+   ],
+   "headline": "Wrap it for her.",
+   "name": "LC_261123_VintageBag_Christmas_B054_S18_kraftflatlay",
+   "ai": {
+    "id": "AS47",
+    "scene": "xmas2_kraft_flatlay",
+    "colour": "Chocolate",
+    "format": "kraft_flatlay",
+    "kind": "object"
+   }
+  },
+  {
+   "layout": "ad",
+   "photo": "ai/AS48.png",
+   "format": "car_presents",
+   "words": [
+    "All the presents. One small bag.",
+    "50% OFF"
+   ],
+   "headline": "All the presents. One small bag.",
+   "name": "LC_261123_VintageBag_Christmas_B054_S19_carpresents",
+   "ai": {
+    "id": "AS48",
+    "scene": "xmas2_car_presents",
+    "colour": "Black",
+    "format": "car_presents",
+    "kind": "object"
+   }
+  },
+  {
+   "layout": "ad",
+   "photo": "ai/AS49.png",
+   "format": "hands_unwrap",
+   "words": [
+    "The one she opens first.",
+    "50% OFF"
+   ],
+   "headline": "The one she opens first.",
+   "name": "LC_261123_VintageBag_Christmas_B054_S20_handsunwrap",
+   "ai": {
+    "id": "AS49",
+    "scene": "xmas2_hands_unwrap",
+    "colour": "Red",
+    "format": "hands_unwrap",
+    "kind": "hand"
+   }
+  }
+ ],
+ "card_photos": []
+}

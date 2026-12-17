@@ -1,0 +1,81 @@
+{
+ "ads": [
+  {
+   "layout": "ad",
+   "photo": "ai/AS01.png",
+   "format": "letter_board",
+   "words": [
+    "50% OFF",
+    "The bag Mom won't buy herself"
+   ],
+   "headline": "The bag Mom won't buy herself",
+   "name": "LC_261207_HoboBag_Christmas_B059_S01_letterboard",
+   "ai": {
+    "id": "AS01",
+    "scene": "p01_s01_letter_board",
+    "colour": "Burgundy",
+    "format": "letter_board"
+   }
+  },
+  {
+   "layout": "ad",
+   "photo": "ai/AS02.png",
+   "format": "sticker_burst",
+   "words": [
+    "Her keys get their own zip.",
+    "50% OFF"
+   ],
+   "headline": "Her keys get their own zip.",
+   "name": "LC_261207_HoboBag_Christmas_B059_S02_burst",
+   "ai": {
+    "id": "AS02",
+    "scene": "p01_s02_sticker_burst",
+    "colour": "Galaxy Black",
+    "format": "sticker_burst"
+   }
+  },
+  {
+   "layout": "ad",
+   "photo": "ai/AS03.png",
+   "format": "pov_behind",
+   "words": [
+    "POV: holiday crowds, cards flat against your back",
+    "50% OFF"
+   ],
+   "headline": "POV: holiday crowds, cards flat against your back",
+   "name": "LC_261207_HoboBag_Christmas_B059_S03_pov",
+   "ai": {
+    "id": "AS03",
+    "scene": "p01_s03_pov_behind",
+    "colour": "Dark Sienna",
+    "format": "pov_behind",
+    "eye_ok": true
+   }
+  },
+  {
+   "look": "stack",
+   "hook": "Her gift comes with a matching wallet",
+   "highlight": [
+    "wallet"
+   ],
+   "points": [
+    "The Hobo Bag",
+    "A matching pouch wallet, free",
+    "Free shipping"
+   ],
+   "layout": "story",
+   "photo": "ai/AS04.png",
+   "headline": "Her gift comes with a matching wallet",
+   "name": "LC_261207_HoboBag_Christmas_B059_S04_stack",
+   "us": "Hobo Bag",
+   "pct": 50,
+   "gift": "free pouch wallet",
+   "ai": {
+    "id": "AS04",
+    "scene": "p01_s04",
+    "colour": "Grey"
+   }
+  }
+ ],
+ "card_photos": []
+}

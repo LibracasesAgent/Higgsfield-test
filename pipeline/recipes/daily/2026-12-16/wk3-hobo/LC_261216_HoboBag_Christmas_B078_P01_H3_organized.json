@@ -1,0 +1,458 @@
+{
+ "mode": "ugc",
+ "voice_speed": 1.0,
+ "blocks": [
+  {
+   "vo": "P01H3_hook.mp3",
+   "broll": [
+    [
+     "1VF6To_3AghBd5m9_tk8bUcqzzrr85PrA",
+     30.0,
+     1.0,
+     {
+      "at": 0,
+      "shows_line": "Most bags turn into one big pile"
+     }
+    ],
+    [
+     "1M8Wa96GbYXrc25pTXwLCudGwYneQTrFJ",
+     28.2,
+     1.0,
+     {
+      "at": 7,
+      "shows_line": "by lunch. Watch this one."
+     }
+    ]
+   ],
+   "spare": []
+  },
+  {
+   "vo": "V01_c1.mp3",
+   "broll": [
+    [
+     "1J6TLYwW_SOJEzXCD09Doaw7w5n_WDVnx",
+     1.6,
+     1.0,
+     {
+      "at": 0,
+      "shows_line": "It's one of those days where you don't stop,"
+     }
+    ],
+    [
+     "1HnsDPkkZX-lOWpGopf_hxxNmC_sMXx6g",
+     0.2,
+     1.0,
+     {
+      "at": 9,
+      "shows_line": "from the minute you leave the house."
+     }
+    ],
+    [
+     "1JlS7-GlKLkqklk0xTO2jwXZ2VezE4us4",
+     0.3,
+     1.0,
+     {
+      "at": 16,
+      "shows_line": "Keys, phone, wallet, lipstick, all coming along."
+     }
+    ],
+    [
+     "19apT6XvQUqXbpP9VhGhwQhNiAsSV25MV",
+     1.4,
+     1.0,
+     {
+      "at": 23,
+      "shows_line": "First, the car."
+     }
+    ],
+    [
+     "1Z8iNqLT_lv441Ow6mTbJ7kMkCFizByxm",
+     15.6,
+     1.0,
+     {
+      "at": 26,
+      "shows_line": "You reach into your bag without looking,"
+     }
+    ],
+    [
+     "1Rj3QE3QSg73kbPB1qCg7qo7az2SvQEPb",
+     0.4,
+     1.0,
+     {
+      "at": 33,
+      "shows_line": "and your phone is right there in its own compartment,"
+     }
+    ],
+    [
+     "1x-9cSXeUtyq2HsuUU9p8BASaqDpzWlpi",
+     7.8,
+     1.0,
+     {
+      "at": 43,
+      "shows_line": "not buried under everything else."
+     }
+    ]
+   ],
+   "spare": [
+    [
+     "1xLH44ogCItKnvQZPnEeZieVOk9Zlgbs-",
+     2.35,
+     1.0
+    ],
+    [
+     "1no4sfl12SIUF-IWkBX4Xo2ri58deQxsx",
+     16.0,
+     1.0
+    ]
+   ]
+  },
+  {
+   "vo": "V01_c2.mp3",
+   "broll": [
+    [
+     "1Mtx32enLMlOkpIfl_Cr1EYezTdody3E1",
+     0.3,
+     1.0,
+     {
+      "at": 0,
+      "shows_line": "Then a coffee. When it's time to pay,"
+     }
+    ],
+    [
+     "ai/clips/BR20.mp4",
+     0.0,
+     1.0,
+     {
+      "at": 8,
+      "shows_line": "your card isn't somewhere at the bottom.",
+      "ai_request": "BR20"
+     }
+    ],
+    [
+     "1pwD5FXA8_dLwraTdrWKc0HJ8tZzzDD06",
+     3.3,
+     1.0,
+     {
+      "natural": true,
+      "at": 15,
+      "shows_line": "It's in the hidden pocket on the back, flat against you."
+     }
+    ],
+    [
+     "1JIEAwHHQq-euKPoS9A91KQSmMEGg7EPj",
+     2.4,
+     1.0,
+     {
+      "at": 26,
+      "shows_line": "You pay, and it zips shut again."
+     }
+    ]
+   ],
+   "spare": [
+    [
+     "1V_Gl2uqBjEzrNrP-PuwY79zL2cnbTgeR",
+     4.31,
+     1.0
+    ],
+    [
+     "1BxylYV2IgKjlh5g12SqzDnMrRfn2YVay",
+     4.44,
+     1.0
+    ]
+   ],
+   "proof": true
+  },
+  {
+   "vo": "V01_c3.mp3",
+   "broll": [
+    [
+     "ai/clips/BR15.mp4",
+     0.0,
+     1.0,
+     {
+      "at": 0,
+      "shows_line": "After that, a bit of Christmas shopping. The store is busy,",
+      "ai_request": "BR15"
+     }
+    ],
+    [
+     "1ilZ9dqBeQvmQrSO50lfGIQB5k65aMgw8",
+     0.9,
+     1.0,
+     {
+      "at": 11,
+      "shows_line": "but your bag is zipped on your shoulder,"
+     }
+    ],
+    [
+     "1U7pNA6kat0gXgGrpYE-2T7BjXkXS1eqK",
+     0.3,
+     1.0,
+     {
+      "at": 19,
+      "shows_line": "and you're not holding on to it."
+     }
+    ]
+   ],
+   "spare": []
+  },
+  {
+   "vo": "V01_c4.mp3",
+   "broll": [
+    [
+     "ai/clips/BR07.mp4",
+     0.0,
+     1.0,
+     {
+      "at": 0,
+      "shows_line": "By the evening, you've been everywhere,",
+      "ai_request": "BR07"
+     }
+    ],
+    [
+     "1sGO4rEV07BOte4__RB02jzWQfYr7REsb",
+     2.3,
+     1.0,
+     {
+      "at": 6,
+      "shows_line": "and not one thing got lost at the bottom."
+     }
+    ],
+    [
+     "1r4YXR3QAVsj2CjVx2zjzAcP6TBHSzVRm",
+     0.5,
+     1.0,
+     {
+      "at": 15,
+      "shows_line": "You hang it by the door,"
+     }
+    ],
+    [
+     "1YClJWkp6Ogpxwo9pf8FBj96U9pnLXgLb",
+     11.6,
+     1.0,
+     {
+      "at": 23,
+      "shows_line": "and everything's still where you put it this morning."
+     }
+    ]
+   ],
+   "spare": [
+    [
+     "1bjlxkeRtv0nGVDDFjMAEw4xGTe3Up-D6",
+     5.41,
+     1.0
+    ],
+    [
+     "1G6RyG3jymGyVpCgZxqJLmQihJVNHYlM-",
+     33.13,
+     1.0
+    ],
+    [
+     "1lyxmzAu5IZH2XZIDzxfexxv4XqzOIdbO",
+     6.62,
+     1.0
+    ]
+   ],
+   "pace": "slow"
+  },
+  {
+   "vo": "V01_c5.mp3",
+   "broll": [
+    [
+     "16ulBkjP0CIwmalGvMlXIE_kTkS5xjMwf",
+     0.2,
+     1.0,
+     {
+      "at": 0,
+      "shows_line": "So if your days look like this,"
+     }
+    ],
+    [
+     "1VtaFz7jQyakUR_5wqqodMvkI-Nu5GbiW",
+     15.8,
+     1.0,
+     {
+      "at": 7,
+      "shows_line": "one stop after another,"
+     }
+    ],
+    [
+     "10m2gHpPZMFdNRw-dvpfU5naaGde5LOCY",
+     0.8,
+     1.0,
+     {
+      "at": 11,
+      "shows_line": "this is the bag that keeps up with you."
+     }
+    ],
+    [
+     "1pvfDGeb5u1umKgTKeBxI18dXDGkCTSeF",
+     1.5,
+     1.0,
+     {
+      "at": 20,
+      "shows_line": "Everything has its place,"
+     }
+    ],
+    [
+     "1Xj54eAB-FmwD5BYTrnrZDBHDk1rS7gmB",
+     0.3,
+     1.0,
+     {
+      "at": 24,
+      "shows_line": "from your first stop to your last."
+     }
+    ]
+   ],
+   "spare": [
+    [
+     "18wOkQ9ToI66y133XanUgEZT0I4Q25Ea1",
+     4.87,
+     1.0
+    ],
+    [
+     "1cDI6dnwlwz-ARmQQ3PfOahefAEy2JYbx",
+     0.3,
+     1.0
+    ],
+    [
+     "1AUluz7URPC6lpawt-o44jCxvTwO2K03Y",
+     4.73,
+     1.0
+    ]
+   ],
+   "pace": "slow"
+  },
+  {
+   "vo": "V01_c6.mp3",
+   "broll": [
+    [
+     "1v8gKfP9ZYsuh7w5yBwlInmv_-U-pY2x_",
+     6.8,
+     1.0,
+     {
+      "at": 0,
+      "shows_line": "It's fifty percent off right now,"
+     }
+    ],
+    [
+     "1Y2oMC5e85phr54mvZG21xJhEj0dTaI2J",
+     6.4,
+     1.0,
+     {
+      "at": 6,
+      "shows_line": "with a matching wallet included."
+     }
+    ],
+    [
+     "site/hobo_bag_colour_dark_sienna.jpg",
+     0,
+     1.0,
+     {
+      "zoom": [
+       1.0,
+       1.06
+      ],
+      "fit": "auto",
+      "fit_y": 0.3,
+      "at": 11,
+      "shows_line": "Tap the link below."
+     }
+    ]
+   ],
+   "spare": [
+    [
+     "18wOkQ9ToI66y133XanUgEZT0I4Q25Ea1",
+     0.3,
+     1.0
+    ],
+    [
+     "1TeEFWPEZ_jATN9so2DZNeyg-mOPQe8jL",
+     5.94,
+     1.0
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "label",
+   "text": "NO MORE PILE",
+   "block": 0,
+   "at": 0.1,
+   "dur": 1.8
+  },
+  {
+   "type": "tag",
+   "text": "SMART COMPARTMENTS",
+   "block": 1,
+   "dur": 2.6,
+   "word": "compartment"
+  },
+  {
+   "type": "tag",
+   "text": "HIDDEN BACK POCKET",
+   "block": 2,
+   "dur": 2.6,
+   "word": "hidden"
+  }
+ ],
+ "end_title": "The Luxury Hobo Bag",
+ "offer": {
+  "block": 6,
+  "word": "50",
+  "title": "50% OFF",
+  "sub": "+ FREE MATCHING WALLET"
+ },
+ "end_photo": "site/hobo_bag_colour_dark_sienna.jpg",
+ "end_offer": "50% OFF",
+ "keywords": [
+  "50%",
+  "free",
+  "pouch",
+  "wallet",
+  "hidden",
+  "pocket",
+  "leather",
+  "gift",
+  "christmas",
+  "own compartment",
+  "hidden pocket"
+ ],
+ "spare_broll": [
+  [
+   "10ev2Mfet9vPJ-jRrxK4fdn2sr3BmTFTV",
+   29.8,
+   1.0
+  ],
+  [
+   "16bugUA13UINTh8mGcl237pNZ8KnnVjjA",
+   21.2,
+   1.0
+  ],
+  [
+   "1f_uobOObpjWFcDK1U8yedlh19SJbAzZB",
+   1.49,
+   1.0
+  ],
+  [
+   "1f_9Fjvv6B2cnF8Z0lFf__xn_RJEvpLQ0",
+   0.75,
+   1.0
+  ],
+  [
+   "1zg2CRMvlkQjNlfLzjdEzt-hJG5uwdh6s",
+   2.99,
+   1.0
+  ],
+  [
+   "1G6B5yfeTUCh6NAy_fq7kc37qoSOgVmKE",
+   24.57,
+   1.0
+  ]
+ ],
+ "music": {
+  "seed": 1
+ }
+}

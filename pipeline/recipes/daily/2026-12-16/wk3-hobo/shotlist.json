@@ -1,0 +1,3208 @@
+{
+ "P01": {
+  "colour": "brown",
+  "end_photo": "site/hobo_bag_colour_dark_sienna.jpg",
+  "takes": {
+   "H1": {
+    "file": "V01_hook.mp3",
+    "text": "This might be the most organized bag you'll ever carry.",
+    "seconds": 3.23,
+    "shots": [
+     {
+      "at_word": 0,
+      "t0": 0.0,
+      "t1": 3.23,
+      "phrase": "This might be the most organized bag you'll ever carry.",
+      "picture": "a hand draws the top zip across the open tan bag, every item in its own pocket",
+      "source": [
+       "lib",
+       "1f7GnzS0MEhMODNOxh34xkeJ28bjzWR9x",
+       0.3,
+       "Hobo Bag/IMG_7323.mov"
+      ]
+     }
+    ]
+   },
+   "H2": {
+    "file": "P01H2_hook.mp3",
+    "text": "Coffee in one hand, and your card's at the bottom again?",
+    "seconds": 3.65,
+    "shots": [
+     {
+      "at_word": 0,
+      "t0": 0.0,
+      "t1": 3.65,
+      "phrase": "Coffee in one hand, and your card's at the bottom again?",
+      "picture": "AI: a plain unbranded canvas tote, its inside one jumbled pile (keys, a phone half buried, loose cards, receipts, a scarf), a takeaway coffee cup beside it",
+      "source": [
+       "ai",
+       "BR14"
+      ]
+     }
+    ]
+   },
+   "H3": {
+    "file": "P01H3_hook.mp3",
+    "text": "Most bags turn into one big pile by lunch. Watch this one.",
+    "seconds": 5.37,
+    "shots": [
+     {
+      "at_word": 0,
+      "t0": 0.0,
+      "t1": 3.23,
+      "phrase": "Most bags turn into one big pile",
+      "picture": "a heap of dumped things on a table, hands rummaging through it (no bag in view)",
+      "source": [
+       "lib",
+       "1VF6To_3AghBd5m9_tk8bUcqzzrr85PrA",
+       30.0,
+       "HOBO 2.0/Dump Bag.mp4"
+      ]
+     },
+     {
+      "at_word": 7,
+      "t0": 3.23,
+      "t1": 5.37,
+      "phrase": "by lunch. Watch this one.",
+      "picture": "a hand holds the brown bag open: its inner zip pockets",
+      "source": [
+       "lib",
+       "1M8Wa96GbYXrc25pTXwLCudGwYneQTrFJ",
+       28.2,
+       "Hobo Bag/Carla_Hoff_IMG_6395.mp4"
+      ]
+     }
+    ]
+   },
+   "H4": {
+    "file": "P01H4_hook.mp3",
+    "text": "Car, cafe, shops, home: one bag, and everything stays in its place.",
+    "seconds": 5.46,
+    "shots": [
+     {
+      "at_word": 0,
+      "t0": 0.0,
+      "t1": 1.35,
+      "phrase": "Car, cafe,",
+      "picture": "the brown bag is set down on a white car seat",
+      "source": [
+       "lib",
+       "1uaFFQN2BDs_Mx3G9QUtl2_B2LRLtGd1R",
+       0.9,
+       "Hobo Bag/Brown - bag / placed on car seat"
+      ]
+     },
+     {
+      "at_word": 2,
+      "t0": 1.35,
+      "t1": 2.75,
+      "phrase": "shops, home:",
+      "picture": "she pushes a cart down a store aisle, the brown bag on her shoulder (from behind), cropped to her and the bag",
+      "source": [
+       "lib",
+       "1hUA6R9yjX7w2k7eDhtBKJ--WZikdycEj",
+       19.3,
+       "Hobo Bag/Mandy Shopping"
+      ],
+      "look": {
+       "zoom": [
+        1.3,
+        1.34
+       ],
+       "focus": [
+        0.45,
+        0.6
+       ]
+      }
+     },
+     {
+      "at_word": 5,
+      "t0": 2.75,
+      "t1": 5.46,
+      "phrase": "one bag, and everything stays in its place.",
+      "picture": "the open tan bag from above, contents neatly in the organiser pockets",
+      "source": [
+       "lib",
+       "1wUQMlHgMYsSS3gEfCx8MoN11ptS3lRWN",
+       0.4,
+       "Hobo Bag/IMG_7369.MOV"
+      ]
+     }
+    ]
+   },
+   "c1": {
+    "file": "V01_c1.mp3",
+    "text": "It's one of those days where you don't stop, from the minute you leave the house. Keys, phone, wallet, lipstick, all coming along. First, the car. You reach into your bag without looking, and your phone is right there in its own compartment, not buried under everything else.",
+    "seconds": 16.21,
+    "shots": [
+     {
+      "at_word": 0,
+      "t0": 0.0,
+      "t1": 2.55,
+      "phrase": "It's one of those days where you don't stop,",
+      "picture": "she walks away down a road, the tan bag on her shoulder",
+      "source": [
+       "lib",
+       "1J6TLYwW_SOJEzXCD09Doaw7w5n_WDVnx",
+       1.6,
+       "Hobo Bag/IMG_5639.MOV"
+      ]
+     },
+     {
+      "at_word": 9,
+      "t0": 2.55,
+      "t1": 4.31,
+      "phrase": "from the minute you leave the house.",
+      "picture": "ready to go: the brown bag on her shoulder over a grey blazer",
+      "source": [
+       "lib",
+       "1HnsDPkkZX-lOWpGopf_hxxNmC_sMXx6g",
+       0.2,
+       "Hobo Bag/IMG_7397.MOV"
+      ]
+     },
+     {
+      "at_word": 16,
+      "t0": 4.31,
+      "t1": 8.11,
+      "phrase": "Keys, phone, wallet, lipstick, all coming along.",
+      "picture": "her hand brings a lipstick to the brown bag she wears and reaches in",
+      "source": [
+       "lib",
+       "1JlS7-GlKLkqklk0xTO2jwXZ2VezE4us4",
+       0.3,
+       "Hobo Bag/Brown - keys side pocket"
+      ]
+     },
+     {
+      "at_word": 23,
+      "t0": 8.11,
+      "t1": 9.63,
+      "phrase": "First, the car.",
+      "picture": "a hand sets the brown bag on the white car seat",
+      "source": [
+       "lib",
+       "19apT6XvQUqXbpP9VhGhwQhNiAsSV25MV",
+       1.4,
+       "Hobo Bag/Brown Hobo in Car on the go.mp4"
+      ]
+     },
+     {
+      "at_word": 26,
+      "t0": 9.63,
+      "t1": 11.73,
+      "phrase": "You reach into your bag without looking,",
+      "picture": "a hand reaches into the open brown bag, the lining in view",
+      "source": [
+       "lib",
+       "1Z8iNqLT_lv441Ow6mTbJ7kMkCFizByxm",
+       15.6,
+       "Hobo Bag/Influee December/Brown hobo - on bed - opening zips"
+      ]
+     },
+     {
+      "at_word": 33,
+      "t0": 11.73,
+      "t1": 14.43,
+      "phrase": "and your phone is right there in its own compartment,",
+      "picture": "her phone comes out of the gold side-zip pocket of the bag she wears",
+      "source": [
+       "lib",
+       "1Rj3QE3QSg73kbPB1qCg7qo7az2SvQEPb",
+       0.4,
+       "Hobo Bag/Brown hobo Hobo Phone Side Zip"
+      ]
+     },
+     {
+      "at_word": 43,
+      "t0": 14.43,
+      "t1": 16.21,
+      "phrase": "not buried under everything else.",
+      "picture": "the open brown bag from above: inner zip pocket and lining, nothing piled",
+      "source": [
+       "lib",
+       "1x-9cSXeUtyq2HsuUU9p8BASaqDpzWlpi",
+       7.8,
+       "Hobo Bag/Influee December/Brown hobo -putting stuff inside 2"
+      ]
+     }
+    ]
+   },
+   "c2": {
+    "file": "V01_c2.mp3",
+    "text": "Then a coffee. When it's time to pay, your card isn't somewhere at the bottom. It's in the hidden pocket on the back, flat against you. You pay, and it zips shut again.",
+    "seconds": 8.76,
+    "shots": [
+     {
+      "at_word": 0,
+      "t0": 0.0,
+      "t1": 2.07,
+      "phrase": "Then a coffee. When it's time to pay,",
+      "picture": "the brown bag hangs on a high chair in an empty cafe",
+      "source": [
+       "lib",
+       "1Mtx32enLMlOkpIfl_Cr1EYezTdody3E1",
+       0.3,
+       "Hobo Bag/Brown  - outside / hanging against the chair"
+      ]
+     },
+     {
+      "at_word": 8,
+      "t0": 2.07,
+      "t1": 3.73,
+      "phrase": "your card isn't somewhere at the bottom.",
+      "picture": "AI: plain cards (no logos) sit in the brown bag's back zip pocket as she walks",
+      "source": [
+       "ai",
+       "BR20"
+      ]
+     },
+     {
+      "at_word": 15,
+      "t0": 3.73,
+      "t1": 6.51,
+      "phrase": "It's in the hidden pocket on the back, flat against you.",
+      "picture": "PROOF: a hand opens the hidden back zip pocket, its own zip sound",
+      "source": [
+       "lib",
+       "1pwD5FXA8_dLwraTdrWKc0HJ8tZzzDD06",
+       3.3,
+       "Hobo Bag/Brown Hobo Back Pocket.mp4"
+      ],
+      "look": {
+       "natural": true
+      }
+     },
+     {
+      "at_word": 26,
+      "t0": 6.51,
+      "t1": 8.76,
+      "phrase": "You pay, and it zips shut again.",
+      "picture": "fingers pull the back pocket's zip shut",
+      "source": [
+       "lib",
+       "1JIEAwHHQq-euKPoS9A91KQSmMEGg7EPj",
+       2.4,
+       "Hobo Bag/Brown  - outside- keys back pocket"
+      ]
+     }
+    ]
+   },
+   "c3": {
+    "file": "V01_c3.mp3",
+    "text": "After that, a bit of Christmas shopping. The store is busy, but your bag is zipped on your shoulder, and you're not holding on to it.",
+    "seconds": 7.71,
+    "shots": [
+     {
+      "at_word": 0,
+      "t0": 0.0,
+      "t1": 4.03,
+      "phrase": "After that, a bit of Christmas shopping. The store is busy,",
+      "picture": "AI: a busy gift shop decorated for Christmas, she browses from behind, the brown bag crossbody",
+      "source": [
+       "ai",
+       "BR15"
+      ]
+     },
+     {
+      "at_word": 11,
+      "t0": 4.03,
+      "t1": 5.45,
+      "phrase": "but your bag is zipped on your shoulder,",
+      "picture": "close: the zipped brown bag on her shoulder, tassel and gold zip",
+      "source": [
+       "lib",
+       "1ilZ9dqBeQvmQrSO50lfGIQB5k65aMgw8",
+       0.9,
+       "Hobo Bag/Brown - room - on shoulder 3"
+      ]
+     },
+     {
+      "at_word": 19,
+      "t0": 5.45,
+      "t1": 7.71,
+      "phrase": "and you're not holding on to it.",
+      "picture": "the brown bag on her shoulder, both hands busy with a book, not on the bag",
+      "source": [
+       "lib",
+       "1U7pNA6kat0gXgGrpYE-2T7BjXkXS1eqK",
+       0.3,
+       "Hobo Bag/IMG_0879.MOV"
+      ]
+     }
+    ]
+   },
+   "c4": {
+    "file": "V01_c4.mp3",
+    "text": "By the evening, you've been everywhere, and not one thing got lost at the bottom. You hang it by the door, and everything's still where you put it this morning.",
+    "seconds": 8.18,
+    "shots": [
+     {
+      "at_word": 0,
+      "t0": 0.0,
+      "t1": 2.33,
+      "phrase": "By the evening, you've been everywhere,",
+      "picture": "AI: a Christmas-lit street at dusk, she walks away, the brown bag on her shoulder",
+      "source": [
+       "ai",
+       "BR07"
+      ]
+     },
+     {
+      "at_word": 6,
+      "t0": 2.33,
+      "t1": 4.63,
+      "phrase": "and not one thing got lost at the bottom.",
+      "picture": "the open tan bag from above, contents neatly arranged in its pockets",
+      "source": [
+       "lib",
+       "1sGO4rEV07BOte4__RB02jzWQfYr7REsb",
+       2.3,
+       "Hobo Bag/IMG_7369.mov"
+      ]
+     },
+     {
+      "at_word": 15,
+      "t0": 4.63,
+      "t1": 6.31,
+      "phrase": "You hang it by the door,",
+      "picture": "the brown bag hanging by its straps on the wall hook",
+      "source": [
+       "lib",
+       "1r4YXR3QAVsj2CjVx2zjzAcP6TBHSzVRm",
+       47.0,
+       "Hobo Bag/Brown  - room / putting things / hanging"
+      ]
+     },
+     {
+      "at_word": 23,
+      "t0": 6.31,
+      "t1": 8.18,
+      "phrase": "and everything's still where you put it this morning.",
+      "picture": "inside the bag: the inner zip pocket and every item where it was put",
+      "source": [
+       "lib",
+       "1YClJWkp6Ogpxwo9pf8FBj96U9pnLXgLb",
+       11.6,
+       "Hobo Bag/IMG_7375.MOV"
+      ]
+     }
+    ]
+   },
+   "c5": {
+    "file": "V01_c5.mp3",
+    "text": "So if your days look like this, one stop after another, this is the bag that keeps up with you. Everything has its place, from your first stop to your last.",
+    "seconds": 8.55,
+    "shots": [
+     {
+      "at_word": 0,
+      "t0": 0.0,
+      "t1": 1.83,
+      "phrase": "So if your days look like this,",
+      "picture": "the brown bag riding along on the car seat in the sun",
+      "source": [
+       "lib",
+       "16ulBkjP0CIwmalGvMlXIE_kTkS5xjMwf",
+       0.2,
+       "Hobo Bag/Influee December/Brown hobo - in car sitting"
+      ]
+     },
+     {
+      "at_word": 7,
+      "t0": 1.83,
+      "t1": 3.21,
+      "phrase": "one stop after another,",
+      "picture": "she climbs into the truck, the brown bag at her hip (from behind)",
+      "source": [
+       "lib",
+       "1VtaFz7jQyakUR_5wqqodMvkI-Nu5GbiW",
+       15.8,
+       "Hobo Bag/Influee December/Brown hobo / pouch - with keyfob"
+      ]
+     },
+     {
+      "at_word": 11,
+      "t0": 3.21,
+      "t1": 5.05,
+      "phrase": "this is the bag that keeps up with you.",
+      "picture": "the brown bag crossbody as she goes up the stairs",
+      "source": [
+       "lib",
+       "10m2gHpPZMFdNRw-dvpfU5naaGde5LOCY",
+       0.8,
+       "Hobo Bag/Brown hobo - walking up to stairs"
+      ]
+     },
+     {
+      "at_word": 20,
+      "t0": 5.05,
+      "t1": 6.43,
+      "phrase": "Everything has its place,",
+      "picture": "fingers slide a tablet into its slot, the compartments of the open bag",
+      "source": [
+       "lib",
+       "1pvfDGeb5u1umKgTKeBxI18dXDGkCTSeF",
+       1.5,
+       "Hobo Bag/IMG_7312.MOV"
+      ]
+     },
+     {
+      "at_word": 24,
+      "t0": 6.43,
+      "t1": 8.55,
+      "phrase": "from your first stop to your last.",
+      "picture": "she walks away down a road, the tan bag on her shoulder",
+      "source": [
+       "lib",
+       "1Xj54eAB-FmwD5BYTrnrZDBHDk1rS7gmB",
+       0.3,
+       "Hobo Bag/IMG_5660.MOV"
+      ]
+     }
+    ]
+   },
+   "c6": {
+    "file": "V01_c6.mp3",
+    "text": "It's fifty percent off right now, with a matching wallet included. Tap the link below.",
+    "seconds": 5.38,
+    "shots": [
+     {
+      "at_word": 0,
+      "t0": 0.0,
+      "t1": 1.77,
+      "phrase": "It's fifty percent off right now,",
+      "picture": "the brown bag and its matching pouch on the kitchen counter (the offer card)",
+      "source": [
+       "lib",
+       "1v8gKfP9ZYsuh7w5yBwlInmv_-U-pY2x_",
+       6.8,
+       "Hobo Bag/Brown - on the kitchen counter / pouch and main bag"
+      ]
+     },
+     {
+      "at_word": 5,
+      "t0": 1.77,
+      "t1": 3.77,
+      "phrase": "with a matching wallet included.",
+      "picture": "hands show the matching brown pouch wallet",
+      "source": [
+       "lib",
+       "1Y2oMC5e85phr54mvZG21xJhEj0dTaI2J",
+       6.4,
+       "Hobo Bag/Brown Hobo Pouch.mp4"
+      ]
+     },
+     {
+      "at_word": 10,
+      "t0": 3.77,
+      "t1": 5.38,
+      "phrase": "Tap the link below.",
+      "picture": "the brown bag, whole (the end card lands on it)",
+      "source": [
+       "card",
+       "site/hobo_bag_colour_dark_sienna.jpg"
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "P02": {
+  "colour": "brown",
+  "end_photo": "site/hobo_bag_colour_dark_sienna.jpg",
+  "takes": {
+   "H1": {
+    "file": "V02_hook.mp3",
+    "text": "Thought a safe bag had to look like travel gear?",
+    "seconds": 2.82,
+    "shots": [
+     {
+      "at_word": 0,
+      "t0": 0.0,
+      "t1": 2.82,
+      "phrase": "Thought a safe bag had to look like travel gear?",
+      "picture": "the brown bag worn across her body as she climbs the stairs",
+      "source": [
+       "lib",
+       "10m2gHpPZMFdNRw-dvpfU5naaGde5LOCY",
+       0.1,
+       "Hobo Bag/Brown hobo - walking up to stairs"
+      ]
+     }
+    ]
+   },
+   "H2": {
+    "file": "P02H2_hook.mp3",
+    "text": "Your cards go in a pocket on the back that nobody sees.",
+    "seconds": 3.24,
+    "shots": [
+     {
+      "at_word": 0,
+      "t0": 0.0,
+      "t1": 3.24,
+      "phrase": "Your cards go in a pocket on the back that nobody sees.",
+      "picture": "AI: plain cards (no logos) sit in the brown bag's back zip pocket as she walks",
+      "source": [
+       "ai",
+       "BR20"
+      ]
+     }
+    ]
+   },
+   "H3": {
+    "file": "P02H3_hook.mp3",
+    "text": "Unlike most travel bags, this one just looks like a handbag.",
+    "seconds": 3.95,
+    "shots": [
+     {
+      "at_word": 0,
+      "t0": 0.0,
+      "t1": 1.83,
+      "phrase": "Unlike most travel bags,",
+      "picture": "from behind, she climbs into the truck, the brown bag at her hip",
+      "source": [
+       "lib",
+       "1VtaFz7jQyakUR_5wqqodMvkI-Nu5GbiW",
+       15.8,
+       "Hobo Bag/Influee December/Brown hobo / pouch - with keyfob"
+      ]
+     },
+     {
+      "at_word": 4,
+      "t0": 1.83,
+      "t1": 3.95,
+      "phrase": "this one just looks like a handbag.",
+      "picture": "the brown bag on her shoulder over a grey blazer: a handbag",
+      "source": [
+       "lib",
+       "14wUeiCVzT-0GnaUPOqy3L3AMjzRa32Zb",
+       0.3,
+       "Hobo Bag/IMG_7398.MOV"
+      ]
+     }
+    ]
+   },
+   "H4": {
+    "file": "P02H4_hook.mp3",
+    "text": "Crowded sidewalk, both hands free, and your cards sit flat against you.",
+    "seconds": 4.92,
+    "shots": [
+     {
+      "at_word": 0,
+      "t0": 0.0,
+      "t1": 2.37,
+      "phrase": "Crowded sidewalk, both hands free,",
+      "picture": "AI: a crowded winter sidewalk, she walks among people from behind, the brown bag crossbody, both hands free",
+      "source": [
+       "ai",
+       "BR08"
+      ]
+     },
+     {
+      "at_word": 5,
+      "t0": 2.37,
+      "t1": 4.92,
+      "phrase": "and your cards sit flat against you.",
+      "picture": "her hand at the back zip pocket of the bag she wears",
+      "source": [
+       "lib",
+       "1gRdQChxJOyp5_CFVQk2w3fF4M9SHYxOD",
+       0.8,
+       "Hobo Bag/IMG_5656.MOV"
+      ]
+     }
+    ]
+   },
+   "c1": {
+    "file": "V02_c1.mp3",
+    "text": "It's a busy afternoon in town. Your scarf is up, the Christmas lights are on, and people brush past you on every side.",
+    "seconds": 7.41,
+    "shots": [
+     {
+      "at_word": 0,
+      "t0": 0.0,
+      "t1": 2.63,
+      "phrase": "It's a busy afternoon in town.",
+      "picture": "AI: a busy town shopping street in the afternoon, she walks away among shoppers, the brown bag on her shoulder",
+      "source": [
+       "ai",
+       "BR16"
+      ]
+     },
+     {
+      "at_word": 6,
+      "t0": 2.63,
+      "t1": 5.23,
+      "phrase": "Your scarf is up, the Christmas lights are on,",
+      "picture": "AI: a lit Christmas shopping street at dusk, she walks away, scarf up, the brown bag on her shoulder",
+      "source": [
+       "ai",
+       "BR07"
+      ]
+     },
+     {
+      "at_word": 15,
+      "t0": 5.23,
+      "t1": 7.41,
+      "phrase": "and people brush past you on every side.",
+      "picture": "AI: close from behind, people brush past her on both sides, the brown bag crossbody",
+      "source": [
+       "ai",
+       "BR17"
+      ]
+     }
+    ]
+   },
+   "c2": {
+    "file": "V02_c2.mp3",
+    "text": "Usually, this is where you'd keep one hand on your bag the whole way, checking that your wallet is still there.",
+    "seconds": 5.18,
+    "shots": [
+     {
+      "at_word": 0,
+      "t0": 0.0,
+      "t1": 5.18,
+      "phrase": "Usually, this is where you'd keep one hand on your bag the whole way, checking that your wallet is still there.",
+      "picture": "AI: in a crowd, from behind, a woman clamps one hand on a plain generic shoulder bag (not ours), then checks inside it",
+      "source": [
+       "ai",
+       "BR18"
+      ]
+     }
+    ]
+   },
+   "c3": {
+    "file": "V02_c3.mp3",
+    "text": "But your cards and cash aren't at the top of this bag. They're in the hidden pocket on the back, zipped and flat against your body, where you can feel them.",
+    "seconds": 9.23,
+    "shots": [
+     {
+      "at_word": 0,
+      "t0": 0.0,
+      "t1": 3.59,
+      "phrase": "But your cards and cash aren't at the top of this bag.",
+      "picture": "hands open the top zip: the main compartment",
+      "source": [
+       "lib",
+       "154a9OPW1zqvjs4q-2ErQiuvuNpKQQnx1",
+       1.4,
+       "Hobo Bag/IMG_7321.MOV"
+      ]
+     },
+     {
+      "at_word": 12,
+      "t0": 3.59,
+      "t1": 6.15,
+      "phrase": "They're in the hidden pocket on the back, zipped",
+      "picture": "PROOF: a hand opens the hidden back zip pocket, its own zip sound",
+      "source": [
+       "lib",
+       "1pwD5FXA8_dLwraTdrWKc0HJ8tZzzDD06",
+       3.3,
+       "Hobo Bag/Brown Hobo Back Pocket.mp4"
+      ],
+      "look": {
+       "natural": true
+      }
+     },
+     {
+      "at_word": 21,
+      "t0": 6.15,
+      "t1": 7.61,
+      "phrase": "and flat against your body,",
+      "picture": "the back zip pocket of the brown bag against her as she wears it",
+      "source": [
+       "lib",
+       "1lJsFt50wgto7Fv61KsjqKZsPVp-Q80UZ",
+       0.6,
+       "Hobo Bag/IMG_0795.MOV"
+      ]
+     },
+     {
+      "at_word": 26,
+      "t0": 7.61,
+      "t1": 9.23,
+      "phrase": "where you can feel them.",
+      "picture": "her hand on the strap of the tan bag she wears",
+      "source": [
+       "lib",
+       "1HnsDPkkZX-lOWpGopf_hxxNmC_sMXx6g",
+       2.4,
+       "Hobo Bag/IMG_7397.MOV"
+      ]
+     }
+    ]
+   },
+   "c4": {
+    "file": "V02_c4.mp3",
+    "text": "Your phone has its own zip on the side, so you never open the whole bag in the crowd. You just keep walking.",
+    "seconds": 5.84,
+    "shots": [
+     {
+      "at_word": 0,
+      "t0": 0.0,
+      "t1": 2.49,
+      "phrase": "Your phone has its own zip on the side,",
+      "picture": "her hand slides the phone into the gold side-zip pocket of the bag she wears",
+      "source": [
+       "lib",
+       "1Rj3QE3QSg73kbPB1qCg7qo7az2SvQEPb",
+       4.9,
+       "Hobo Bag/Brown hobo Hobo Phone Side Zip"
+      ]
+     },
+     {
+      "at_word": 9,
+      "t0": 2.49,
+      "t1": 5.84,
+      "phrase": "so you never open the whole bag in the crowd. You just keep walking.",
+      "picture": "she walks on in a white dress, the zipped tan bag on her shoulder",
+      "source": [
+       "lib",
+       "1J6TLYwW_SOJEzXCD09Doaw7w5n_WDVnx",
+       1.6,
+       "Hobo Bag/IMG_5639.MOV"
+      ]
+     }
+    ]
+   },
+   "c5": {
+    "file": "V02_c5.mp3",
+    "text": "And from the outside, nobody would guess. There's no clip, no belt across the front, nothing that looks like travel gear. Just a soft hobo bag with gold zips.",
+    "seconds": 10.96,
+    "shots": [
+     {
+      "at_word": 0,
+      "t0": 0.0,
+      "t1": 3.19,
+      "phrase": "And from the outside, nobody would guess.",
+      "picture": "the brown bag on her shoulder from the outside, gold zip and tassel",
+      "source": [
+       "lib",
+       "1ilZ9dqBeQvmQrSO50lfGIQB5k65aMgw8",
+       0.2,
+       "Hobo Bag/Brown - room - on shoulder 3"
+      ]
+     },
+     {
+      "at_word": 7,
+      "t0": 3.19,
+      "t1": 6.09,
+      "phrase": "There's no clip, no belt across the front,",
+      "picture": "the plain front of the brown bag on a white table",
+      "source": [
+       "lib",
+       "1T-dMODm60gHJ4YV1QHowkhXwwQ8mSMs4",
+       0.6,
+       "Hobo Bag/Brown Hobo.mp4"
+      ]
+     },
+     {
+      "at_word": 15,
+      "t0": 6.09,
+      "t1": 8.15,
+      "phrase": "nothing that looks like travel gear.",
+      "picture": "the brown bag at her hip on the grass, a book in her hand",
+      "source": [
+       "lib",
+       "1U7pNA6kat0gXgGrpYE-2T7BjXkXS1eqK",
+       0.8,
+       "Hobo Bag/IMG_0879.MOV"
+      ]
+     },
+     {
+      "at_word": 21,
+      "t0": 8.15,
+      "t1": 10.96,
+      "phrase": "Just a soft hobo bag with gold zips.",
+      "picture": "a hand strokes the soft brown leather by the gold top zip",
+      "source": [
+       "lib",
+       "1GQ2ZD0p_Gjpu6vmjXYAxMCOEJqfX1IL-",
+       2.6,
+       "Hobo Bag/Brown Quality Soft Touch.mp4"
+      ]
+     }
+    ]
+   },
+   "c6": {
+    "file": "V02_c6.mp3",
+    "text": "So if you thought a safe bag had to look like gear, this one changes your mind. It's the bag you'd pick anyway, and your cards ride flat against you.",
+    "seconds": 8.85,
+    "shots": [
+     {
+      "at_word": 0,
+      "t0": 0.0,
+      "t1": 3.27,
+      "phrase": "So if you thought a safe bag had to look like gear,",
+      "picture": "she walks away down a road, the tan bag on her shoulder",
+      "source": [
+       "lib",
+       "1Xj54eAB-FmwD5BYTrnrZDBHDk1rS7gmB",
+       0.3,
+       "Hobo Bag/IMG_5660.MOV"
+      ]
+     },
+     {
+      "at_word": 12,
+      "t0": 3.27,
+      "t1": 5.05,
+      "phrase": "this one changes your mind.",
+      "picture": "an arm holds the brown bag up by its strap against a brick wall",
+      "source": [
+       "lib",
+       "1zg2CRMvlkQjNlfLzjdEzt-hJG5uwdh6s",
+       3.4,
+       "Hobo Bag/Brown hobo - out - holding bag"
+      ]
+     },
+     {
+      "at_word": 17,
+      "t0": 5.05,
+      "t1": 6.73,
+      "phrase": "It's the bag you'd pick anyway,",
+      "picture": "the brown bag is picked up by its strap",
+      "source": [
+       "lib",
+       "1YhwNw7JcsdFLXmpOvCeTDELVraU3Uicm",
+       0.2,
+       "Hobo Bag/brown-pick up from table"
+      ]
+     },
+     {
+      "at_word": 23,
+      "t0": 6.73,
+      "t1": 8.85,
+      "phrase": "and your cards ride flat against you.",
+      "picture": "hands open the back zip pocket of the brown bag she wears",
+      "source": [
+       "lib",
+       "18wOkQ9ToI66y133XanUgEZT0I4Q25Ea1",
+       7.0,
+       "Hobo Bag/IMG_0857.MOV"
+      ]
+     }
+    ]
+   },
+   "c7": {
+    "file": "V02_c7.mp3",
+    "text": "Right now it's fifty percent off, with a matching wallet thrown in. Tap the link below.",
+    "seconds": 5.31,
+    "shots": [
+     {
+      "at_word": 0,
+      "t0": 0.0,
+      "t1": 1.93,
+      "phrase": "Right now it's fifty percent off,",
+      "picture": "the brown bag and its matching pouch on the kitchen counter (the offer card)",
+      "source": [
+       "lib",
+       "1v8gKfP9ZYsuh7w5yBwlInmv_-U-pY2x_",
+       6.8,
+       "Hobo Bag/Brown - on the kitchen counter / pouch and main bag"
+      ]
+     },
+     {
+      "at_word": 5,
+      "t0": 1.93,
+      "t1": 3.45,
+      "phrase": "with a matching wallet thrown in.",
+      "picture": "hands show the matching brown pouch wallet",
+      "source": [
+       "lib",
+       "1Y2oMC5e85phr54mvZG21xJhEj0dTaI2J",
+       6.4,
+       "Hobo Bag/Brown Hobo Pouch.mp4"
+      ]
+     },
+     {
+      "at_word": 11,
+      "t0": 3.45,
+      "t1": 5.31,
+      "phrase": "Tap the link below.",
+      "picture": "the brown bag, whole (the end card)",
+      "source": [
+       "card",
+       "site/hobo_bag_colour_dark_sienna.jpg"
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "P03": {
+  "colour": "black",
+  "end_photo": "site/hobo_bag_colour_galaxy_black.jpg",
+  "takes": {
+   "H1": {
+    "file": "V03_hook.mp3",
+    "text": "Warning: your daughter will borrow this bag and never give it back.",
+    "seconds": 3.98,
+    "shots": [
+     {
+      "at_word": 0,
+      "t0": 0.0,
+      "t1": 1.97,
+      "phrase": "Warning: your daughter will borrow this bag",
+      "picture": "a woman lifts the black bag by its strap and swings it onto her shoulder",
+      "source": [
+       "lib",
+       "1OAhxGNCBriMQlQ-0Fc-u_OJViU8yCRfC",
+       0.4,
+       "Hobo Bag/black-styling"
+      ]
+     },
+     {
+      "at_word": 7,
+      "t0": 1.97,
+      "t1": 3.98,
+      "phrase": "and never give it back.",
+      "picture": "she walks off toward the cafe tables, the black bag on her shoulder",
+      "source": [
+       "lib",
+       "1PVkO22H9kksbsI49gtx_m9_qbdmB8S5W",
+       11.6,
+       "Hobo Bag/IMG_1457.MOV"
+      ]
+     }
+    ]
+   },
+   "H2": {
+    "file": "P03H2_hook.mp3",
+    "text": "Is your bag missing from the hook by the door again?",
+    "seconds": 2.99,
+    "shots": [
+     {
+      "at_word": 0,
+      "t0": 0.0,
+      "t1": 2.99,
+      "phrase": "Is your bag missing from the hook by the door again?",
+      "picture": "by the door, a hand lifts the black bag up by its strap",
+      "source": [
+       "lib",
+       "16bugUA13UINTh8mGcl237pNZ8KnnVjjA",
+       2.4,
+       "Hobo Bag/Black - by the door / side zip"
+      ]
+     }
+    ]
+   },
+   "H3": {
+    "file": "P03H3_hook.mp3",
+    "text": "Watch how your daughter wears the bag she called a mom bag.",
+    "seconds": 4.79,
+    "shots": [
+     {
+      "at_word": 0,
+      "t0": 0.0,
+      "t1": 4.79,
+      "phrase": "Watch how your daughter wears the bag she called a mom bag.",
+      "picture": "the black bag crossbody at her hip in the park, from behind, then closer",
+      "source": [
+       "lib",
+       "13WPNZDUpQdyDm4VKoJezn1StKDv4ixu4",
+       8.2,
+       "Hobo Bag/IMG_4567.MOV"
+      ]
+     }
+    ]
+   },
+   "H4": {
+    "file": "P03H4_hook.mp3",
+    "text": "Your daughter comes for lunch and leaves wearing your bag.",
+    "seconds": 2.61,
+    "shots": [
+     {
+      "at_word": 0,
+      "t0": 0.0,
+      "t1": 1.3,
+      "phrase": "Your daughter comes for lunch",
+      "picture": "a hand lifts the black bag by its handle off a cafe table",
+      "source": [
+       "lib",
+       "1h07xUSP4fnoUiJXeMRd4Rvr6BHKMIb5m",
+       1.0,
+       "Hobo Bag/IMG_4580.MOV"
+      ]
+     },
+     {
+      "at_word": 5,
+      "t0": 1.3,
+      "t1": 2.61,
+      "phrase": "and leaves wearing your bag.",
+      "picture": "she walks away down a road, the dark bag on her shoulder",
+      "source": [
+       "lib",
+       "1JHZhA2ED91gbFlyzXLo7xEHKvjFPGphi",
+       0.3,
+       "Hobo Bag/IMG_4558.MOV"
+      ]
+     }
+    ]
+   },
+   "c1": {
+    "file": "V03_c1.mp3",
+    "text": "Your daughter comes over for lunch. You hang your bag by the door, like always. And when she leaves, your bag leaves with her, right there on her shoulder.",
+    "seconds": 7.65,
+    "shots": [
+     {
+      "at_word": 0,
+      "t0": 0.0,
+      "t1": 1.81,
+      "phrase": "Your daughter comes over for lunch.",
+      "picture": "the black bag hangs by its strap beside a cafe table",
+      "source": [
+       "lib",
+       "1WaL0dHM7G48sEIpt1UkACI4B1THjJAQC",
+       13.2,
+       "Hobo Bag/IMG_4588.MOV"
+      ]
+     },
+     {
+      "at_word": 6,
+      "t0": 1.81,
+      "t1": 4.27,
+      "phrase": "You hang your bag by the door, like always.",
+      "picture": "by the hallway door, the black bag hangs by its strap",
+      "source": [
+       "lib",
+       "1f_uobOObpjWFcDK1U8yedlh19SJbAzZB",
+       6.8,
+       "Hobo Bag/Black - by the door / showed to shoulder"
+      ]
+     },
+     {
+      "at_word": 15,
+      "t0": 4.27,
+      "t1": 5.77,
+      "phrase": "And when she leaves,",
+      "picture": "a hand carries the black bag off by its strap",
+      "source": [
+       "lib",
+       "117P6aO1ank_vR6tSzwyFXsBI_ZpDAHtq",
+       16.8,
+       "Hobo Bag/Influee December/Black hobo  - outside - holding"
+      ]
+     },
+     {
+      "at_word": 21,
+      "t0": 5.77,
+      "t1": 7.65,
+      "phrase": "your bag leaves with her, right there on her shoulder.",
+      "picture": "from behind, she walks away along a hedge, the black bag on her shoulder",
+      "source": [
+       "lib",
+       "1urTv7Aoymn68CNFfbHi7mL0kIx14vcnX",
+       0.4,
+       "Hobo Bag/IMG_4559.MOV"
+      ]
+     }
+    ]
+   },
+   "c2": {
+    "file": "V03_c2.mp3",
+    "text": "She clips on the long strap and wears it crossbody, so both hands are free. That's how she wears it everywhere.",
+    "seconds": 6.05,
+    "shots": [
+     {
+      "at_word": 0,
+      "t0": 0.0,
+      "t1": 1.47,
+      "phrase": "She clips on the long strap",
+      "picture": "PROOF: a hand clips the long crossbody strap onto the black bag, its own click",
+      "source": [
+       "lib",
+       "12Ec7mfUk6Ys9vxFA04eGQpmpcsLiPcbS",
+       7.2,
+       "Hobo Bag/Black - putting the crossbody strap"
+      ],
+      "look": {
+       "natural": true
+      }
+     },
+     {
+      "at_word": 6,
+      "t0": 1.47,
+      "t1": 4.45,
+      "phrase": "and wears it crossbody, so both hands are free.",
+      "picture": "the black bag worn crossbody at her waist, hands free",
+      "source": [
+       "lib",
+       "1kwAc6Xtu3LbED3dcTHGW18raXZuzqxNj",
+       2.2,
+       "Hobo Bag/IMG_4589.MOV"
+      ]
+     },
+     {
+      "at_word": 15,
+      "t0": 4.45,
+      "t1": 6.05,
+      "phrase": "That's how she wears it everywhere.",
+      "picture": "she walks by a stone wall, the black bag crossbody (from behind)",
+      "source": [
+       "lib",
+       "1rN2wV6XFGLG5felDVgxKP1R_6n_u-eSQ",
+       1.3,
+       "Hobo Bag/IMG_4593.MOV"
+      ]
+     }
+    ]
+   },
+   "c3": {
+    "file": "V03_c3.mp3",
+    "text": "Her phone goes in the gold zip on one side, her keys in the zip on the other side. So her keys never scratch her phone.",
+    "seconds": 6.65,
+    "shots": [
+     {
+      "at_word": 0,
+      "t0": 0.0,
+      "t1": 2.33,
+      "phrase": "Her phone goes in the gold zip on one side,",
+      "picture": "her hands at the gold side zip of the black bag she wears",
+      "source": [
+       "lib",
+       "1IZyntRG7-VHd01spVJms3AQObclRPzUn",
+       0.4,
+       "Hobo Bag/IMG_4564.MOV"
+      ]
+     },
+     {
+      "at_word": 10,
+      "t0": 2.33,
+      "t1": 4.47,
+      "phrase": "her keys in the zip on the other side.",
+      "picture": "hands at the long gold side zip of the black bag (the keys zip)",
+      "source": [
+       "lib",
+       "1G-kBGQcUbvDKMV0xB_E8JJDkcfE05n30",
+       2.4,
+       "Hobo Bag/Black - on table / car keys in size zip"
+      ]
+     },
+     {
+      "at_word": 19,
+      "t0": 4.47,
+      "t1": 6.65,
+      "phrase": "So her keys never scratch her phone.",
+      "picture": "a hand pulls the black bag's long gold side zip",
+      "source": [
+       "lib",
+       "1524uBg6iCo25tT2dqKoDXFTeZjWODEQV",
+       15.6,
+       "Hobo Bag/Black  - opened and closed zippers"
+      ]
+     }
+    ]
+   },
+   "c4": {
+    "file": "V03_c4.mp3",
+    "text": "Inside, it's divided, so her lipstick doesn't roll around under everything else.",
+    "seconds": 4.7,
+    "shots": [
+     {
+      "at_word": 0,
+      "t0": 0.0,
+      "t1": 1.73,
+      "phrase": "Inside, it's divided,",
+      "picture": "the open black bag: brown lining and the inner zip pocket",
+      "source": [
+       "lib",
+       "1Cwb5IeFopc-HHtfcKXpxiauUYVkTc30C",
+       5.4,
+       "Hobo Bag/Black - indoor / opened zip / pouch"
+      ]
+     },
+     {
+      "at_word": 3,
+      "t0": 1.73,
+      "t1": 4.7,
+      "phrase": "so her lipstick doesn't roll around under everything else.",
+      "picture": "a hand places a lipstick in the inner zip pocket of the open dark bag",
+      "source": [
+       "lib",
+       "1YfDgMaBjey0V1K2PvyuiNaW42CvXmQAM",
+       6.0,
+       "Hobo Bag/Taylor Bag Packing 2.mp4"
+      ]
+     }
+    ]
+   },
+   "c5": {
+    "file": "V03_c5.mp3",
+    "text": "The funny thing is, she used to call it a mom bag. Now it goes with her jeans, her work coat, everything.",
+    "seconds": 6.63,
+    "shots": [
+     {
+      "at_word": 0,
+      "t0": 0.0,
+      "t1": 2.69,
+      "phrase": "The funny thing is, she used to call it a mom bag.",
+      "picture": "a hand holds the black bag up by its strap against a white wall",
+      "source": [
+       "lib",
+       "1G6B5yfeTUCh6NAy_fq7kc37qoSOgVmKE",
+       3.0,
+       "Hobo Bag/Black - by the wall / showed / opened zip"
+      ]
+     },
+     {
+      "at_word": 12,
+      "t0": 2.69,
+      "t1": 4.63,
+      "phrase": "Now it goes with her jeans,",
+      "picture": "the black bag on her shoulder, seated in jeans at a cafe",
+      "source": [
+       "lib",
+       "15AFGw3XpH8pQ7HL4epI2uzoFrT-8c69s",
+       1.0,
+       "Hobo Bag/IMG_1455.MOV"
+      ]
+     },
+     {
+      "at_word": 18,
+      "t0": 4.63,
+      "t1": 6.63,
+      "phrase": "her work coat, everything.",
+      "picture": "the black bag on her shoulder under a beige coat sleeve",
+      "source": [
+       "lib",
+       "17ZMWNTpSHUFgoFAy80lrXRhNHnNjhZ-a",
+       4.2,
+       "Hobo Bag/Influee December/Black hobo - 2 piece / outside - showing top view"
+      ]
+     }
+    ]
+   },
+   "c6": {
+    "file": "V03_c6.mp3",
+    "text": "That's the thing about this bag. It isn't too young or too old. It looks good on both of you, and it works. So when she's home for Christmas, don't be surprised if it walks out the door with her again.",
+    "seconds": 12.66,
+    "shots": [
+     {
+      "at_word": 0,
+      "t0": 0.0,
+      "t1": 2.03,
+      "phrase": "That's the thing about this bag.",
+      "picture": "the black bag on her shoulder at her hip against a stone wall",
+      "source": [
+       "lib",
+       "1SFyH5GX8_D2KC-VwVyqsKBOUi39tLaHi",
+       2.3,
+       "Hobo Bag/IMG_4591.MOV"
+      ]
+     },
+     {
+      "at_word": 6,
+      "t0": 2.03,
+      "t1": 4.51,
+      "phrase": "It isn't too young or too old.",
+      "picture": "the black bag on her shoulder in a shop aisle (from behind)",
+      "source": [
+       "lib",
+       "1TQniUwb0moRuqoiip6okFOIW33_UUXYy",
+       10.0,
+       "Hobo Bag/IMG_1487.MOV"
+      ]
+     },
+     {
+      "at_word": 13,
+      "t0": 4.51,
+      "t1": 6.67,
+      "phrase": "It looks good on both of you,",
+      "picture": "the black bag on her shoulder, seated with a coffee",
+      "source": [
+       "lib",
+       "1lKlKSLwdLa_zcUkZNgvLMib84QUC6op2",
+       0.2,
+       "Hobo Bag/IMG_1458.MOV"
+      ]
+     },
+     {
+      "at_word": 20,
+      "t0": 6.67,
+      "t1": 8.09,
+      "phrase": "and it works.",
+      "picture": "a hand holds the zip pull and strap clip of the black bag",
+      "source": [
+       "lib",
+       "1Q3J8Lo7avARRwK7W60m0q6rD4pe60kip",
+       6.4,
+       "Hobo Bag/IMG_4586.MOV"
+      ]
+     },
+     {
+      "at_word": 25,
+      "t0": 8.09,
+      "t1": 9.89,
+      "phrase": "So when she's home for Christmas,",
+      "picture": "AI: the black bag hanging on a hook by the front door, a lit Christmas tree in the room behind",
+      "source": [
+       "ai",
+       "BR13"
+      ]
+     },
+     {
+      "at_word": 29,
+      "t0": 9.89,
+      "t1": 12.66,
+      "phrase": "don't be surprised if it walks out the door with her again.",
+      "picture": "out through the cafe door, the black bag on her shoulder, from behind",
+      "source": [
+       "lib",
+       "10c2_gZUqck6flJfON5zOlmQDhXXWBqNT",
+       0.2,
+       "Hobo Bag/IMG_1423.MOV"
+      ]
+     }
+    ]
+   },
+   "c7": {
+    "file": "V03_c7.mp3",
+    "text": "Right now it's fifty percent off, and the matching wallet comes free with it. Tap the link below.",
+    "seconds": 6.42,
+    "shots": [
+     {
+      "at_word": 0,
+      "t0": 0.0,
+      "t1": 2.25,
+      "phrase": "Right now it's fifty percent off,",
+      "picture": "the black bag on a white cabinet, closed, handles up (the offer card)",
+      "source": [
+       "lib",
+       "1Ni2LrpV6gsxH-smicF6r01i4SlwQkmeH",
+       10.6,
+       "Hobo Bag/Black - room / opened main zipper 1.0"
+      ]
+     },
+     {
+      "at_word": 5,
+      "t0": 2.25,
+      "t1": 4.69,
+      "phrase": "and the matching wallet comes free with it.",
+      "picture": "hands hold the small matching pouch beside the black bag",
+      "source": [
+       "lib",
+       "1TeEFWPEZ_jATN9so2DZNeyg-mOPQe8jL",
+       1.8,
+       "Hobo Bag/Black hobo - putting stuff in the pouch"
+      ]
+     },
+     {
+      "at_word": 13,
+      "t0": 4.69,
+      "t1": 6.42,
+      "phrase": "Tap the link below.",
+      "picture": "the black bag, whole (the end card)",
+      "source": [
+       "card",
+       "site/hobo_bag_colour_galaxy_black.jpg"
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "P04": {
+  "colour": "brown",
+  "end_photo": "site/hobo_bag_colour_dark_sienna.jpg",
+  "takes": {
+   "H1": {
+    "file": "V04_hook.mp3",
+    "text": "She'll open this and find a gold zip on each side.",
+    "seconds": 3.69,
+    "shots": [
+     {
+      "at_word": 0,
+      "t0": 0.0,
+      "t1": 1.3,
+      "phrase": "She'll open this",
+      "picture": "a hand opens the gold side zip of the brown bag",
+      "source": [
+       "lib",
+       "10uhhKdeKztcGarl-uoLMO4kJk8phF54N",
+       0.9,
+       "Hobo Bag/Influee December/Brown hobo - bed - keys in pockets"
+      ]
+     },
+     {
+      "at_word": 3,
+      "t0": 1.3,
+      "t1": 3.69,
+      "phrase": "and find a gold zip on each side.",
+      "picture": "the brown bag hanging from its strap, the long gold side zip",
+      "source": [
+       "lib",
+       "1YhwNw7JcsdFLXmpOvCeTDELVraU3Uicm",
+       1.2,
+       "Hobo Bag/brown-pick up from table"
+      ]
+     }
+    ]
+   },
+   "H2": {
+    "file": "P04H2_hook.mp3",
+    "text": "Know someone whose phone always sinks to the bottom of her bag?",
+    "seconds": 3.16,
+    "shots": [
+     {
+      "at_word": 0,
+      "t0": 0.0,
+      "t1": 3.16,
+      "phrase": "Know someone whose phone always sinks to the bottom of her bag?",
+      "picture": "AI: a plain unbranded canvas tote, its inside one jumbled pile, the phone sunk under everything",
+      "source": [
+       "ai",
+       "BR14"
+      ]
+     }
+    ]
+   },
+   "H3": {
+    "file": "P04H3_hook.mp3",
+    "text": "Most gifts end up in a drawer. This one rides on her shoulder.",
+    "seconds": 4.01,
+    "shots": [
+     {
+      "at_word": 0,
+      "t0": 0.0,
+      "t1": 2.37,
+      "phrase": "Most gifts end up in a drawer.",
+      "picture": "AI: a dresser drawer of unused gift sets slides shut",
+      "source": [
+       "ai",
+       "BR10"
+      ]
+     },
+     {
+      "at_word": 7,
+      "t0": 2.37,
+      "t1": 4.01,
+      "phrase": "This one rides on her shoulder.",
+      "picture": "the brown bag swings on her shoulder as she walks",
+      "source": [
+       "lib",
+       "1lJsFt50wgto7Fv61KsjqKZsPVp-Q80UZ",
+       0.3,
+       "Hobo Bag/IMG_0795.MOV"
+      ]
+     }
+    ]
+   },
+   "H4": {
+    "file": "P04H4_hook.mp3",
+    "text": "She'll turn it around and find a hidden pocket on the back.",
+    "seconds": 3.21,
+    "shots": [
+     {
+      "at_word": 0,
+      "t0": 0.0,
+      "t1": 1.3,
+      "phrase": "She'll turn it around",
+      "picture": "the brown bag is lifted by its strap and turns",
+      "source": [
+       "lib",
+       "1f_9Fjvv6B2cnF8Z0lFf__xn_RJEvpLQ0",
+       4.8,
+       "Hobo Bag/Brown - on table - holding / rotate"
+      ]
+     },
+     {
+      "at_word": 4,
+      "t0": 1.3,
+      "t1": 3.21,
+      "phrase": "and find a hidden pocket on the back.",
+      "picture": "hands hold up the bag's back, a hand at the hidden zip pocket",
+      "source": [
+       "lib",
+       "1pwD5FXA8_dLwraTdrWKc0HJ8tZzzDD06",
+       1.0,
+       "Hobo Bag/Brown Hobo Back Pocket.mp4"
+      ]
+     }
+    ]
+   },
+   "c1": {
+    "file": "V04_c1.mp3",
+    "text": "There's someone on your Christmas list who's always on the move. Trips, errands, a weekend away, and a phone that's never where she left it.",
+    "seconds": 7.14,
+    "shots": [
+     {
+      "at_word": 0,
+      "t0": 0.0,
+      "t1": 3.15,
+      "phrase": "There's someone on your Christmas list who's always on the move.",
+      "picture": "AI: a Christmas-lit street at dusk, she walks away, the brown bag on her shoulder",
+      "source": [
+       "ai",
+       "BR07"
+      ]
+     },
+     {
+      "at_word": 11,
+      "t0": 3.15,
+      "t1": 5.33,
+      "phrase": "Trips, errands, a weekend away,",
+      "picture": "from behind, she climbs into the truck, the brown bag at her hip",
+      "source": [
+       "lib",
+       "1VtaFz7jQyakUR_5wqqodMvkI-Nu5GbiW",
+       15.8,
+       "Hobo Bag/Influee December/Brown hobo / pouch - with keyfob"
+      ]
+     },
+     {
+      "at_word": 16,
+      "t0": 5.33,
+      "t1": 7.14,
+      "phrase": "and a phone that's never where she left it.",
+      "picture": "hands rummage through a heap of dumped things on a table (no bag in view)",
+      "source": [
+       "lib",
+       "1VF6To_3AghBd5m9_tk8bUcqzzrr85PrA",
+       30.4,
+       "HOBO 2.0/Dump Bag.mp4"
+      ]
+     }
+    ]
+   },
+   "c2": {
+    "file": "V04_c2.mp3",
+    "text": "She opens the box, lifts out the bag, and finds a gold zip on the side. Then she turns it, and there's another one on the other side. One for her phone, one for her keys.",
+    "seconds": 11.77,
+    "shots": [
+     {
+      "at_word": 0,
+      "t0": 0.0,
+      "t1": 2.57,
+      "phrase": "She opens the box, lifts out the bag,",
+      "picture": "AI: the brown bag lying in an open gift box in tissue paper",
+      "source": [
+       "ai",
+       "BR04"
+      ]
+     },
+     {
+      "at_word": 8,
+      "t0": 2.57,
+      "t1": 4.97,
+      "phrase": "and finds a gold zip on the side.",
+      "picture": "PROOF: fingers pull open the gold side zip, its own zip sound",
+      "source": [
+       "lib",
+       "1ftNQdXFnvgYmcLhN12OdbC0R3YQur16X",
+       4.3,
+       "Hobo Bag/Brown - in cafe / Side Zips Keys.mp4"
+      ],
+      "look": {
+       "natural": true
+      }
+     },
+     {
+      "at_word": 16,
+      "t0": 4.97,
+      "t1": 6.61,
+      "phrase": "Then she turns it,",
+      "picture": "the brown bag is lifted from the bed and turned, gold side zip and tassel",
+      "source": [
+       "lib",
+       "1Ud2dhrP5f_E0z2WRMS7yxXJmhTda91-t",
+       17.3,
+       "Hobo Bag/Brown - room / on bed - shown around the bag"
+      ]
+     },
+     {
+      "at_word": 20,
+      "t0": 6.61,
+      "t1": 8.57,
+      "phrase": "and there's another one on the other side.",
+      "picture": "a hand opens the other side zip pocket, black lining inside",
+      "source": [
+       "lib",
+       "19KflxLMLDqPW8uiEwYaV0npPpPWEPnfI",
+       7.8,
+       "Hobo Bag/Brown Up Close Zips Features.mp4"
+      ]
+     },
+     {
+      "at_word": 28,
+      "t0": 8.57,
+      "t1": 11.77,
+      "phrase": "One for her phone, one for her keys.",
+      "picture": "her hand slides the phone into the side-zip pocket of the bag she wears",
+      "source": [
+       "lib",
+       "1Rj3QE3QSg73kbPB1qCg7qo7az2SvQEPb",
+       4.9,
+       "Hobo Bag/Brown hobo Hobo Phone Side Zip"
+      ]
+     }
+    ]
+   },
+   "c3": {
+    "file": "V04_c3.mp3",
+    "text": "On the back, there's a hidden pocket that sits flat against her. On a trip, her cards ride right next to her body, not at the bottom of the bag.",
+    "seconds": 8.35,
+    "shots": [
+     {
+      "at_word": 0,
+      "t0": 0.0,
+      "t1": 1.3,
+      "phrase": "On the back,",
+      "picture": "close: the back zip pocket of the brown bag",
+      "source": [
+       "lib",
+       "1BidTuA7vhnKJ0W923VLBYlXX0LIIueg5",
+       0.2,
+       "Hobo Bag/Brown Back Zip.mp4"
+      ]
+     },
+     {
+      "at_word": 3,
+      "t0": 1.3,
+      "t1": 3.67,
+      "phrase": "there's a hidden pocket that sits flat against her.",
+      "picture": "hands open the back zip pocket of the brown bag on her shoulder",
+      "source": [
+       "lib",
+       "18wOkQ9ToI66y133XanUgEZT0I4Q25Ea1",
+       7.0,
+       "Hobo Bag/IMG_0857.MOV"
+      ]
+     },
+     {
+      "at_word": 12,
+      "t0": 3.67,
+      "t1": 6.87,
+      "phrase": "On a trip, her cards ride right next to her body,",
+      "picture": "AI: plain cards (no logos) sit in the brown bag's back zip pocket as she walks",
+      "source": [
+       "ai",
+       "BR20"
+      ]
+     },
+     {
+      "at_word": 23,
+      "t0": 6.87,
+      "t1": 8.35,
+      "phrase": "not at the bottom of the bag.",
+      "picture": "she points to the back zip pocket of the brown bag she holds",
+      "source": [
+       "lib",
+       "1FlWe8ElZtZXmU6mPai0vuswsoVWqjhh4",
+       0.4,
+       "Hobo Bag/brown-room-back zipper"
+      ]
+     }
+    ]
+   },
+   "c4": {
+    "file": "V04_c4.mp3",
+    "text": "Inside, it's soft and roomy. And there's a long strap, so she can wear it crossbody when she travels, with both hands free.",
+    "seconds": 7.18,
+    "shots": [
+     {
+      "at_word": 0,
+      "t0": 0.0,
+      "t1": 2.07,
+      "phrase": "Inside, it's soft and roomy.",
+      "picture": "the open brown bag from above: lining and the inner zip pocket",
+      "source": [
+       "lib",
+       "1x-9cSXeUtyq2HsuUU9p8BASaqDpzWlpi",
+       7.8,
+       "Hobo Bag/Influee December/Brown hobo -putting stuff inside 2"
+      ]
+     },
+     {
+      "at_word": 5,
+      "t0": 2.07,
+      "t1": 3.53,
+      "phrase": "And there's a long strap,",
+      "picture": "hands hold the long tan strap with its gold buckle",
+      "source": [
+       "lib",
+       "1JWa0uaB2tihKsVO4NghfMVAvqJxYXGbC",
+       0.2,
+       "Hobo Bag/IMG_7395.MOV"
+      ]
+     },
+     {
+      "at_word": 10,
+      "t0": 3.53,
+      "t1": 5.51,
+      "phrase": "so she can wear it crossbody when she travels,",
+      "picture": "the brown bag worn crossbody as she climbs the stairs",
+      "source": [
+       "lib",
+       "10m2gHpPZMFdNRw-dvpfU5naaGde5LOCY",
+       0.8,
+       "Hobo Bag/Brown hobo - walking up to stairs"
+      ]
+     },
+     {
+      "at_word": 19,
+      "t0": 5.51,
+      "t1": 7.18,
+      "phrase": "with both hands free.",
+      "picture": "AI: on a crowded sidewalk, from behind, the brown bag crossbody, both hands free",
+      "source": [
+       "ai",
+       "BR08"
+      ]
+     }
+    ]
+   },
+   "c5": {
+    "file": "V04_c5.mp3",
+    "text": "That's the kind of gift she'll actually use, every day and on every trip, not one that ends up in a drawer. So if you're stuck on what to get her, this is the one she'll carry everywhere.",
+    "seconds": 8.34,
+    "shots": [
+     {
+      "at_word": 0,
+      "t0": 0.0,
+      "t1": 2.19,
+      "phrase": "That's the kind of gift she'll actually use, every day",
+      "picture": "the tan bag on her shoulder with her grey work blazer",
+      "source": [
+       "lib",
+       "1HnsDPkkZX-lOWpGopf_hxxNmC_sMXx6g",
+       0.4,
+       "Hobo Bag/IMG_7397.MOV"
+      ]
+     },
+     {
+      "at_word": 10,
+      "t0": 2.19,
+      "t1": 3.49,
+      "phrase": "and on every trip,",
+      "picture": "the brown bag hangs from its strap inside the car",
+      "source": [
+       "lib",
+       "1n_n64uSzJxegasRwW_1cRTo1dYNuzy3G",
+       5.2,
+       "Hobo Bag/Influee December/Brown hobo - inside car/ holding"
+      ]
+     },
+     {
+      "at_word": 14,
+      "t0": 3.49,
+      "t1": 4.99,
+      "phrase": "not one that ends up in a drawer.",
+      "picture": "AI: an open drawer of boxed gifts still in cellophane, slowly closing",
+      "source": [
+       "ai",
+       "BR11"
+      ]
+     },
+     {
+      "at_word": 22,
+      "t0": 4.99,
+      "t1": 6.53,
+      "phrase": "So if you're stuck on what to get her,",
+      "picture": "AI: a busy gift shop decorated for Christmas, she browses from behind, the brown bag crossbody",
+      "source": [
+       "ai",
+       "BR15"
+      ]
+     },
+     {
+      "at_word": 31,
+      "t0": 6.53,
+      "t1": 8.34,
+      "phrase": "this is the one she'll carry everywhere.",
+      "picture": "she walks away down a road, the tan bag on her shoulder",
+      "source": [
+       "lib",
+       "1Xj54eAB-FmwD5BYTrnrZDBHDk1rS7gmB",
+       0.3,
+       "Hobo Bag/IMG_5660.MOV"
+      ]
+     }
+    ]
+   },
+   "c6": {
+    "file": "V04_c6.mp3",
+    "text": "It's fifty percent off right now, and a little matching wallet comes with it. Tap the link below.",
+    "seconds": 5.6,
+    "shots": [
+     {
+      "at_word": 0,
+      "t0": 0.0,
+      "t1": 1.63,
+      "phrase": "It's fifty percent off right now,",
+      "picture": "the brown bag and its matching pouch on the kitchen counter (the offer card)",
+      "source": [
+       "lib",
+       "1v8gKfP9ZYsuh7w5yBwlInmv_-U-pY2x_",
+       6.8,
+       "Hobo Bag/Brown - on the kitchen counter / pouch and main bag"
+      ]
+     },
+     {
+      "at_word": 5,
+      "t0": 1.63,
+      "t1": 3.43,
+      "phrase": "and a little matching wallet comes with it.",
+      "picture": "hands show the little matching brown pouch wallet",
+      "source": [
+       "lib",
+       "1Y2oMC5e85phr54mvZG21xJhEj0dTaI2J",
+       6.4,
+       "Hobo Bag/Brown Hobo Pouch.mp4"
+      ]
+     },
+     {
+      "at_word": 12,
+      "t0": 3.43,
+      "t1": 5.6,
+      "phrase": "Tap the link below.",
+      "picture": "the brown bag, whole (the end card)",
+      "source": [
+       "card",
+       "site/hobo_bag_colour_dark_sienna.jpg"
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "P05": {
+  "colour": "brown",
+  "end_photo": "site/hobo_bag_colour_dark_sienna.jpg",
+  "takes": {
+   "H1": {
+    "file": "V05_hook.mp3",
+    "text": "The truth about looking expensive: soft leather and gold zips.",
+    "seconds": 6.23,
+    "shots": [
+     {
+      "at_word": 0,
+      "t0": 0.0,
+      "t1": 2.01,
+      "phrase": "The truth about looking expensive:",
+      "picture": "a hand strokes the soft brown leather by the gold top zip",
+      "source": [
+       "lib",
+       "1GQ2ZD0p_Gjpu6vmjXYAxMCOEJqfX1IL-",
+       2.4,
+       "Hobo Bag/Brown Quality Soft Touch.mp4"
+      ]
+     },
+     {
+      "at_word": 5,
+      "t0": 2.01,
+      "t1": 3.97,
+      "phrase": "soft leather",
+      "picture": "fingers press the smooth brown leather by the gold zip pull",
+      "source": [
+       "lib",
+       "19-PoZr5P0ig7n-K8ebaMqOTshi6XbaW9",
+       3.4,
+       "Hobo Bag/Influee December/Brown hobo - table - feeling how smooth 3"
+      ]
+     },
+     {
+      "at_word": 7,
+      "t0": 3.97,
+      "t1": 6.23,
+      "phrase": "and gold zips.",
+      "picture": "fingers hold the gold side zip pull on the brown leather",
+      "source": [
+       "lib",
+       "1CcakagPN5oiWEneKORpvJblnPYnQvWHI",
+       0.8,
+       "Hobo Bag/Brown Beautiful Details.mp4"
+      ]
+     }
+    ]
+   },
+   "H2": {
+    "file": "P05H2_hook.mp3",
+    "text": "Think a bag needs a designer name to look expensive?",
+    "seconds": 3.02,
+    "shots": [
+     {
+      "at_word": 0,
+      "t0": 0.0,
+      "t1": 3.02,
+      "phrase": "Think a bag needs a designer name to look expensive?",
+      "picture": "she walks away in a white dress, the tan bag on her shoulder",
+      "source": [
+       "lib",
+       "1J6TLYwW_SOJEzXCD09Doaw7w5n_WDVnx",
+       1.6,
+       "Hobo Bag/IMG_5639.MOV"
+      ]
+     }
+    ]
+   },
+   "H3": {
+    "file": "P05H3_hook.mp3",
+    "text": "Before you spend on a designer bag, hold this one first.",
+    "seconds": 3.43,
+    "shots": [
+     {
+      "at_word": 0,
+      "t0": 0.0,
+      "t1": 3.43,
+      "phrase": "Before you spend on a designer bag, hold this one first.",
+      "picture": "an arm holds the brown bag up by its strap against a brick wall",
+      "source": [
+       "lib",
+       "1zg2CRMvlkQjNlfLzjdEzt-hJG5uwdh6s",
+       3.0,
+       "Hobo Bag/Brown hobo - out - holding bag"
+      ]
+     }
+    ]
+   },
+   "H4": {
+    "file": "P05H4_hook.mp3",
+    "text": "Soft leather, gold zips, even seams: no designer name needed.",
+    "seconds": 5.88,
+    "shots": [
+     {
+      "at_word": 0,
+      "t0": 0.0,
+      "t1": 1.75,
+      "phrase": "Soft leather,",
+      "picture": "fingers press the smooth brown leather beside the gold zip pull",
+      "source": [
+       "lib",
+       "10P7VEuWg8XrzZjwgFEFYSX8AAAX9Khdj",
+       24.4,
+       "Hobo Bag/Influee December/Brown hobo - table - feeling how smooth"
+      ]
+     },
+     {
+      "at_word": 2,
+      "t0": 1.75,
+      "t1": 3.11,
+      "phrase": "gold zips,",
+      "picture": "fingers hold the gold side zip pull on the brown leather",
+      "source": [
+       "lib",
+       "1CcakagPN5oiWEneKORpvJblnPYnQvWHI",
+       0.8,
+       "Hobo Bag/Brown Beautiful Details.mp4"
+      ]
+     },
+     {
+      "at_word": 5,
+      "t0": 3.11,
+      "t1": 4.55,
+      "phrase": "even seams:",
+      "picture": "close: the brown leather and its stitched seam by the gold zip, a hand at the top",
+      "source": [
+       "lib",
+       "1GQ2ZD0p_Gjpu6vmjXYAxMCOEJqfX1IL-",
+       15.4,
+       "Hobo Bag/Brown Quality Soft Touch.mp4"
+      ]
+     },
+     {
+      "at_word": 7,
+      "t0": 4.55,
+      "t1": 5.88,
+      "phrase": "no designer name needed.",
+      "picture": "the brown bag swings on her shoulder, no logo anywhere",
+      "source": [
+       "lib",
+       "1lJsFt50wgto7Fv61KsjqKZsPVp-Q80UZ",
+       0.3,
+       "Hobo Bag/IMG_0795.MOV"
+      ]
+     }
+    ]
+   },
+   "c1": {
+    "file": "V05_c1.mp3",
+    "text": "I'm Susan, and I've made bags for three decades. In all that time, I've heard the same idea again and again: a bag only looks expensive if there's a designer name on it.",
+    "seconds": 11.39,
+    "shots": [
+     {
+      "at_word": 0,
+      "t0": 0.0,
+      "t1": 3.73,
+      "phrase": "I'm Susan, and I've made bags for three decades.",
+      "picture": "AI: Susan's workshop, the brown bag on a wooden workbench among leather offcuts and waxed thread",
+      "source": [
+       "ai",
+       "BR01"
+      ]
+     },
+     {
+      "at_word": 9,
+      "t0": 3.73,
+      "t1": 7.19,
+      "phrase": "In all that time, I've heard the same idea again and again:",
+      "picture": "AI: close on the workbench, an awl and waxed thread on leather offcuts (Susan talking in her workshop)",
+      "source": [
+       "ai",
+       "BR02"
+      ]
+     },
+     {
+      "at_word": 21,
+      "t0": 7.19,
+      "t1": 11.39,
+      "phrase": "a bag only looks expensive if there's a designer name on it.",
+      "picture": "the tan bag on her shoulder with a grey blazer, looking expensive",
+      "source": [
+       "lib",
+       "1HnsDPkkZX-lOWpGopf_hxxNmC_sMXx6g",
+       0.4,
+       "Hobo Bag/IMG_7397.MOV"
+      ]
+     }
+    ]
+   },
+   "c2": {
+    "file": "V05_c2.mp3",
+    "text": "But a name isn't what makes a bag look expensive. It's what you see up close: soft leather, gold zips, and seams that are straight and even. This one has all of that, and it looks like it cost far more than it does.",
+    "seconds": 12.52,
+    "shots": [
+     {
+      "at_word": 0,
+      "t0": 0.0,
+      "t1": 2.83,
+      "phrase": "But a name isn't what makes a bag look expensive.",
+      "picture": "the brown bag alone on a white table, no logo",
+      "source": [
+       "lib",
+       "1T-dMODm60gHJ4YV1QHowkhXwwQ8mSMs4",
+       0.6,
+       "Hobo Bag/Brown Hobo.mp4"
+      ]
+     },
+     {
+      "at_word": 10,
+      "t0": 2.83,
+      "t1": 5.67,
+      "phrase": "It's what you see up close: soft leather,",
+      "picture": "macro of the brown leather grain and the pocket seam",
+      "source": [
+       "lib",
+       "17YpEh4iZIekpsDr-kE03SIpYBvWPqHWu",
+       8.8,
+       "Hobo Bag/Influee December/Brown 2 piece - table"
+      ]
+     },
+     {
+      "at_word": 18,
+      "t0": 5.67,
+      "t1": 8.71,
+      "phrase": "gold zips, and seams that are straight and even.",
+      "picture": "close: the gold top zip and the even seam of the brown leather",
+      "source": [
+       "lib",
+       "1NORAQDH7zeOuu8q_6p2ujibtk6V6Q8-0",
+       6.2,
+       "Hobo Bag/Influee December/NoVoice_Brown hobo_ kitchen"
+      ]
+     },
+     {
+      "at_word": 27,
+      "t0": 8.71,
+      "t1": 10.19,
+      "phrase": "This one has all of that,",
+      "picture": "the brown bag held by its strap, the whole bag clear",
+      "source": [
+       "lib",
+       "1YhwNw7JcsdFLXmpOvCeTDELVraU3Uicm",
+       3.0,
+       "Hobo Bag/brown-pick up from table"
+      ]
+     },
+     {
+      "at_word": 33,
+      "t0": 10.19,
+      "t1": 12.52,
+      "phrase": "and it looks like it cost far more than it does.",
+      "picture": "close: the brown bag on her shoulder, tassel and gold zip",
+      "source": [
+       "lib",
+       "1ilZ9dqBeQvmQrSO50lfGIQB5k65aMgw8",
+       0.9,
+       "Hobo Bag/Brown - room - on shoulder 3"
+      ]
+     }
+    ]
+   },
+   "c3": {
+    "file": "V05_c3.mp3",
+    "text": "Run your hand over it. The leather is soft, the gold zip slides open smoothly, and I stitch every seam myself.",
+    "seconds": 7.22,
+    "shots": [
+     {
+      "at_word": 0,
+      "t0": 0.0,
+      "t1": 2.87,
+      "phrase": "Run your hand over it. The leather is soft,",
+      "picture": "fingers run over the smooth brown leather by the gold zip pull",
+      "source": [
+       "lib",
+       "1AZt4Xmc2UCLCeOIUsDndJfEIpG1NKKUY",
+       0.3,
+       "Hobo Bag/Influee December/Brown hobo - table - feeling how smooth 2"
+      ]
+     },
+     {
+      "at_word": 9,
+      "t0": 2.87,
+      "t1": 4.89,
+      "phrase": "the gold zip slides open smoothly,",
+      "picture": "PROOF: a hand pulls the gold zip open, its own zip sound",
+      "source": [
+       "lib",
+       "10AwB1uAdRXbIY2gjhJl1q1pbuip29YJN",
+       9.0,
+       "Hobo Bag/brown pouch wallet.MOV"
+      ],
+      "look": {
+       "natural": true
+      }
+     },
+     {
+      "at_word": 15,
+      "t0": 4.89,
+      "t1": 7.22,
+      "phrase": "and I stitch every seam myself.",
+      "picture": "hands hold the bag's front: the even stitched seam by the gold top zip",
+      "source": [
+       "lib",
+       "1w_YUX_1q2U8qOkxfWZHWEn2P-xlJRwZe",
+       7.2,
+       "Hobo Bag/Brown Hobo Stitching.mp4"
+      ]
+     }
+    ]
+   },
+   "c4": {
+    "file": "V05_c4.mp3",
+    "text": "And it doesn't just look good, it works. Your cards go in a pocket that sits flat against you, and your phone and keys each have their own place inside.",
+    "seconds": 8.59,
+    "shots": [
+     {
+      "at_word": 0,
+      "t0": 0.0,
+      "t1": 2.55,
+      "phrase": "And it doesn't just look good, it works.",
+      "picture": "a hand reaches to the gold side zip of the held brown bag",
+      "source": [
+       "lib",
+       "1FlWe8ElZtZXmU6mPai0vuswsoVWqjhh4",
+       4.6,
+       "Hobo Bag/brown-room-back zipper"
+      ]
+     },
+     {
+      "at_word": 8,
+      "t0": 2.55,
+      "t1": 5.17,
+      "phrase": "Your cards go in a pocket that sits flat against you,",
+      "picture": "AI: plain cards (no logos) sit in the brown bag's back zip pocket as she walks",
+      "source": [
+       "ai",
+       "BR20"
+      ]
+     },
+     {
+      "at_word": 19,
+      "t0": 5.17,
+      "t1": 6.59,
+      "phrase": "and your phone",
+      "picture": "a hand slides the phone into the side zip",
+      "source": [
+       "lib",
+       "1SCQdB1Bi9TpZSHUCsI3PLZvoyzXtbxHZ",
+       2.2,
+       "Hobo Bag/brown-side pocket-table"
+      ]
+     },
+     {
+      "at_word": 24,
+      "t0": 6.59,
+      "t1": 8.59,
+      "phrase": "and keys each have their own place inside.",
+      "picture": "hands slip keys into their own zip pocket",
+      "source": [
+       "lib",
+       "10uhhKdeKztcGarl-uoLMO4kJk8phF54N",
+       6.6,
+       "Hobo Bag/Influee December/Brown hobo - bed - keys in pockets"
+      ]
+     }
+    ]
+   },
+   "c5": {
+    "file": "V05_c5.mp3",
+    "text": "So if you want to look put together, you don't need a famous name on your arm. You need a bag that's made well, and that you'll actually carry. And if you're shopping for someone, it makes a lovely Christmas gift.",
+    "seconds": 10.8,
+    "shots": [
+     {
+      "at_word": 0,
+      "t0": 0.0,
+      "t1": 1.75,
+      "phrase": "So if you want to look put together,",
+      "picture": "the tan bag on her shoulder with a blazer, strap clip and gold side zip",
+      "source": [
+       "lib",
+       "14wUeiCVzT-0GnaUPOqy3L3AMjzRa32Zb",
+       1.8,
+       "Hobo Bag/IMG_7398.MOV"
+      ]
+     },
+     {
+      "at_word": 8,
+      "t0": 1.75,
+      "t1": 4.19,
+      "phrase": "you don't need a famous name on your arm.",
+      "picture": "the brown bag on her shoulder on the grass, a book in her hand",
+      "source": [
+       "lib",
+       "1U7pNA6kat0gXgGrpYE-2T7BjXkXS1eqK",
+       0.4,
+       "Hobo Bag/IMG_0879.MOV"
+      ]
+     },
+     {
+      "at_word": 17,
+      "t0": 4.19,
+      "t1": 5.83,
+      "phrase": "You need a bag that's made well,",
+      "picture": "a hand holds the gold strap clip of the brown bag",
+      "source": [
+       "lib",
+       "1nnsvEIfgqziYdrmeUrrtgL3Qo3YHV7Sw",
+       2.0,
+       "Hobo Bag/Brown Hobo Quality Metal Details.mp4"
+      ]
+     },
+     {
+      "at_word": 25,
+      "t0": 5.83,
+      "t1": 7.41,
+      "phrase": "and that you'll actually carry.",
+      "picture": "she walks away down a lane, the tan bag on her shoulder",
+      "source": [
+       "lib",
+       "15q1hE40jrwuLEweI2mKNCM4HSgeGqAOS",
+       3.5,
+       "Hobo Bag/IMG_5662.MOV"
+      ]
+     },
+     {
+      "at_word": 29,
+      "t0": 7.41,
+      "t1": 9.01,
+      "phrase": "And if you're shopping for someone,",
+      "picture": "AI: a busy gift shop decorated for Christmas, she browses from behind, the brown bag crossbody",
+      "source": [
+       "ai",
+       "BR15"
+      ]
+     },
+     {
+      "at_word": 35,
+      "t0": 9.01,
+      "t1": 10.8,
+      "phrase": "it makes a lovely Christmas gift.",
+      "picture": "AI: the brown bag with a red ribbon on its strap under a lit Christmas tree",
+      "source": [
+       "ai",
+       "BR12"
+      ]
+     }
+    ]
+   },
+   "c6": {
+    "file": "V05_c6.mp3",
+    "text": "I'm closing my workshop, so these are my last bags. They're fifty percent off right now, with a matching wallet free. Tap the link below.",
+    "seconds": 7.9,
+    "shots": [
+     {
+      "at_word": 0,
+      "t0": 0.0,
+      "t1": 2.95,
+      "phrase": "I'm closing my workshop, so these are my last bags.",
+      "picture": "AI: the cleared workbench at dusk, tools hung up, the brown bag alone on it",
+      "source": [
+       "ai",
+       "BR03"
+      ]
+     },
+     {
+      "at_word": 10,
+      "t0": 2.95,
+      "t1": 4.53,
+      "phrase": "They're fifty percent off right now,",
+      "picture": "the brown bag and its matching pouch on the kitchen counter (the offer card)",
+      "source": [
+       "lib",
+       "1v8gKfP9ZYsuh7w5yBwlInmv_-U-pY2x_",
+       6.8,
+       "Hobo Bag/Brown - on the kitchen counter / pouch and main bag"
+      ]
+     },
+     {
+      "at_word": 15,
+      "t0": 4.53,
+      "t1": 6.19,
+      "phrase": "with a matching wallet free.",
+      "picture": "hands show the matching brown pouch wallet",
+      "source": [
+       "lib",
+       "1Y2oMC5e85phr54mvZG21xJhEj0dTaI2J",
+       6.4,
+       "Hobo Bag/Brown Hobo Pouch.mp4"
+      ]
+     },
+     {
+      "at_word": 20,
+      "t0": 6.19,
+      "t1": 7.9,
+      "phrase": "Tap the link below.",
+      "picture": "the brown bag, whole (the end card)",
+      "source": [
+       "card",
+       "site/hobo_bag_colour_dark_sienna.jpg"
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "P06": {
+  "colour": "brown",
+  "end_photo": "site/hobo_bag_colour_dark_sienna.jpg",
+  "takes": {
+   "H1": {
+    "file": "V06_hook.mp3",
+    "text": "When did you last buy something nice just for you?",
+    "seconds": 3.46,
+    "shots": [
+     {
+      "at_word": 0,
+      "t0": 0.0,
+      "t1": 3.46,
+      "phrase": "When did you last buy something nice just for you?",
+      "picture": "a hand lifts the brown bag off the bed, gold side zip and tassel",
+      "source": [
+       "lib",
+       "1Ud2dhrP5f_E0z2WRMS7yxXJmhTda91-t",
+       17.3,
+       "Hobo Bag/Brown - room / on bed - shown around the bag"
+      ]
+     }
+    ]
+   },
+   "H2": {
+    "file": "P06H2_hook.mp3",
+    "text": "To the woman who buys the nice things for everyone else.",
+    "seconds": 3.43,
+    "shots": [
+     {
+      "at_word": 0,
+      "t0": 0.0,
+      "t1": 3.43,
+      "phrase": "To the woman who buys the nice things for everyone else.",
+      "picture": "AI: a busy gift shop decorated for Christmas, she browses gifts from behind, the brown bag crossbody",
+      "source": [
+       "ai",
+       "BR15"
+      ]
+     }
+    ]
+   },
+   "H3": {
+    "file": "P06H3_hook.mp3",
+    "text": "Presents for everyone on your list, and nothing for you?",
+    "seconds": 4.04,
+    "shots": [
+     {
+      "at_word": 0,
+      "t0": 0.0,
+      "t1": 4.04,
+      "phrase": "Presents for everyone on your list, and nothing for you?",
+      "picture": "AI: wrapped presents piled on a table, the brown bag hanging by its strap from the chair beside",
+      "source": [
+       "ai",
+       "BR05"
+      ]
+     }
+    ]
+   },
+   "H4": {
+    "file": "P06H4_hook.mp3",
+    "text": "How to put yourself on your own Christmas list.",
+    "seconds": 3.2,
+    "shots": [
+     {
+      "at_word": 0,
+      "t0": 0.0,
+      "t1": 3.2,
+      "phrase": "How to put yourself on your own Christmas list.",
+      "picture": "AI: the brown bag with a red ribbon on its strap under a lit Christmas tree",
+      "source": [
+       "ai",
+       "BR12"
+      ]
+     }
+    ]
+   },
+   "c1": {
+    "file": "V06_c1.mp3",
+    "text": "You're the one who buys the nice things for everybody else. The good scarf for your sister, something pretty for your mom, a little extra for the kids.",
+    "seconds": 7.35,
+    "shots": [
+     {
+      "at_word": 0,
+      "t0": 0.0,
+      "t1": 2.85,
+      "phrase": "You're the one who buys the nice things for everybody else.",
+      "picture": "AI: a busy town shopping street, she walks away among shoppers, the brown bag on her shoulder",
+      "source": [
+       "ai",
+       "BR16"
+      ]
+     },
+     {
+      "at_word": 11,
+      "t0": 2.85,
+      "t1": 7.35,
+      "phrase": "The good scarf for your sister, something pretty for your mom, a little extra for the kids.",
+      "picture": "AI: a table of wrapped Christmas presents: a scarf box, a small pretty box, kids' presents",
+      "source": [
+       "ai",
+       "BR06"
+      ]
+     }
+    ]
+   },
+   "c2": {
+    "file": "V06_c2.mp3",
+    "text": "And for yourself, you make do. You tell yourself it's fine. Keys at the bottom, your phone under everything, every single day.",
+    "seconds": 7.34,
+    "shots": [
+     {
+      "at_word": 0,
+      "t0": 0.0,
+      "t1": 4.13,
+      "phrase": "And for yourself, you make do. You tell yourself it's fine.",
+      "picture": "AI: an old, worn, plain tote (not ours) slumped on a hallway bench by the front door",
+      "source": [
+       "ai",
+       "BR19"
+      ]
+     },
+     {
+      "at_word": 11,
+      "t0": 4.13,
+      "t1": 7.34,
+      "phrase": "Keys at the bottom, your phone under everything, every single day.",
+      "picture": "AI: a plain unbranded canvas tote, its inside one jumbled pile, keys and phone sunk at the bottom",
+      "source": [
+       "ai",
+       "BR14"
+      ]
+     }
+    ]
+   },
+   "c3": {
+    "file": "V06_c3.mp3",
+    "text": "So here's one just for you. Soft, a warm brown, with a zip of its own for your keys, so they're in your hand before you reach the door. No more standing on the step with your hands full.",
+    "seconds": 11.11,
+    "shots": [
+     {
+      "at_word": 0,
+      "t0": 0.0,
+      "t1": 2.07,
+      "phrase": "So here's one just for you.",
+      "picture": "the brown bag lifted by its strap, gold side zip",
+      "source": [
+       "lib",
+       "1YhwNw7JcsdFLXmpOvCeTDELVraU3Uicm",
+       0.2,
+       "Hobo Bag/brown-pick up from table"
+      ]
+     },
+     {
+      "at_word": 6,
+      "t0": 2.07,
+      "t1": 3.77,
+      "phrase": "Soft, a warm brown,",
+      "picture": "a hand strokes the warm brown leather by the gold top zip",
+      "source": [
+       "lib",
+       "1GQ2ZD0p_Gjpu6vmjXYAxMCOEJqfX1IL-",
+       2.4,
+       "Hobo Bag/Brown Quality Soft Touch.mp4"
+      ]
+     },
+     {
+      "at_word": 11,
+      "t0": 3.77,
+      "t1": 5.79,
+      "phrase": "with a zip of its own for your keys,",
+      "picture": "PROOF: a hand opens the gold side zip, keys inside, its own zip sound",
+      "source": [
+       "lib",
+       "1ftNQdXFnvgYmcLhN12OdbC0R3YQur16X",
+       7.4,
+       "Hobo Bag/Brown - in cafe / Side Zips Keys.mp4"
+      ],
+      "look": {
+       "natural": true
+      }
+     },
+     {
+      "at_word": 19,
+      "t0": 5.79,
+      "t1": 8.45,
+      "phrase": "so they're in your hand before you reach the door.",
+      "picture": "her hand holds the car keys at the brown bag",
+      "source": [
+       "lib",
+       "1JIEAwHHQq-euKPoS9A91KQSmMEGg7EPj",
+       0.0,
+       "Hobo Bag/Brown  - outside- keys back pocket"
+      ]
+     },
+     {
+      "at_word": 29,
+      "t0": 8.45,
+      "t1": 11.11,
+      "phrase": "No more standing on the step with your hands full.",
+      "picture": "she goes up the steps, hand on the rail, the brown bag crossbody",
+      "source": [
+       "lib",
+       "10m2gHpPZMFdNRw-dvpfU5naaGde5LOCY",
+       0.6,
+       "Hobo Bag/Brown hobo - walking up to stairs"
+      ]
+     }
+    ]
+   },
+   "c4": {
+    "file": "V06_c4.mp3",
+    "text": "Inside, there are sections, so your phone stays on top and your lipstick doesn't roll around. And a pocket that rides flat against you keeps your cards right where you can feel them.",
+    "seconds": 9.42,
+    "shots": [
+     {
+      "at_word": 0,
+      "t0": 0.0,
+      "t1": 2.01,
+      "phrase": "Inside, there are sections,",
+      "picture": "the open brown bag: lining, the inner zip pocket, a compact",
+      "source": [
+       "lib",
+       "1x-9cSXeUtyq2HsuUU9p8BASaqDpzWlpi",
+       2.4,
+       "Hobo Bag/Influee December/Brown hobo -putting stuff inside 2"
+      ]
+     },
+     {
+      "at_word": 4,
+      "t0": 2.01,
+      "t1": 3.41,
+      "phrase": "so your phone stays on top",
+      "picture": "a hand brings the phone to the tan bag held by its handles",
+      "source": [
+       "lib",
+       "1yy0byvJcTJnj-xlvUJlxwUG6g9Md_sv3",
+       4.2,
+       "Hobo Bag/IMG_7360.MOV"
+      ]
+     },
+     {
+      "at_word": 10,
+      "t0": 3.41,
+      "t1": 5.25,
+      "phrase": "and your lipstick doesn't roll around.",
+      "picture": "inside the open bag: the pink lipstick standing in its inner pocket (cropped to the bag)",
+      "source": [
+       "lib",
+       "1AUluz7URPC6lpawt-o44jCxvTwO2K03Y",
+       4.4,
+       "Hobo Bag/IMG_7319.MOV"
+      ],
+      "look": {
+       "zoom": [
+        1.35,
+        1.4
+       ],
+       "focus": [
+        0.5,
+        0.68
+       ]
+      }
+     },
+     {
+      "at_word": 16,
+      "t0": 5.25,
+      "t1": 7.07,
+      "phrase": "And a pocket that rides flat against you",
+      "picture": "the back zip pocket of the brown bag on her shoulder",
+      "source": [
+       "lib",
+       "1lJsFt50wgto7Fv61KsjqKZsPVp-Q80UZ",
+       0.6,
+       "Hobo Bag/IMG_0795.MOV"
+      ]
+     },
+     {
+      "at_word": 24,
+      "t0": 7.07,
+      "t1": 9.42,
+      "phrase": "keeps your cards right where you can feel them.",
+      "picture": "AI: plain cards (no logos) sit in the brown bag's back zip pocket as she walks",
+      "source": [
+       "ai",
+       "BR20"
+      ]
+     }
+    ]
+   },
+   "c5": {
+    "file": "V06_c5.mp3",
+    "text": "You'd tell your best friend to treat herself, wouldn't you? So this Christmas, put yourself on the list too. Just this once, the nice thing is yours.",
+    "seconds": 8.03,
+    "shots": [
+     {
+      "at_word": 0,
+      "t0": 0.0,
+      "t1": 2.21,
+      "phrase": "You'd tell your best friend to treat herself, wouldn't you?",
+      "picture": "the brown bag hangs on a high chair in an empty cafe",
+      "source": [
+       "lib",
+       "1Mtx32enLMlOkpIfl_Cr1EYezTdody3E1",
+       0.3,
+       "Hobo Bag/Brown  - outside / hanging against the chair"
+      ]
+     },
+     {
+      "at_word": 10,
+      "t0": 2.21,
+      "t1": 5.39,
+      "phrase": "So this Christmas, put yourself on the list too.",
+      "picture": "AI: the brown bag lying in an open gift box in tissue paper",
+      "source": [
+       "ai",
+       "BR04"
+      ]
+     },
+     {
+      "at_word": 19,
+      "t0": 5.39,
+      "t1": 8.03,
+      "phrase": "Just this once, the nice thing is yours.",
+      "picture": "she walks away down a road, the tan bag on her shoulder",
+      "source": [
+       "lib",
+       "1Xj54eAB-FmwD5BYTrnrZDBHDk1rS7gmB",
+       0.3,
+       "Hobo Bag/IMG_5660.MOV"
+      ]
+     }
+    ]
+   },
+   "c6": {
+    "file": "V06_c6.mp3",
+    "text": "It's fifty percent off right now, and the matching wallet comes with it. That's the bag and the wallet for half the price of just the bag. Tap the link below.",
+    "seconds": 8.5,
+    "shots": [
+     {
+      "at_word": 0,
+      "t0": 0.0,
+      "t1": 1.47,
+      "phrase": "It's fifty percent off right now,",
+      "picture": "the brown bag and its matching pouch on the kitchen counter (the offer card)",
+      "source": [
+       "lib",
+       "1v8gKfP9ZYsuh7w5yBwlInmv_-U-pY2x_",
+       6.8,
+       "Hobo Bag/Brown - on the kitchen counter / pouch and main bag"
+      ]
+     },
+     {
+      "at_word": 5,
+      "t0": 1.47,
+      "t1": 3.53,
+      "phrase": "and the matching wallet comes with it.",
+      "picture": "hands show the matching brown pouch wallet",
+      "source": [
+       "lib",
+       "1Y2oMC5e85phr54mvZG21xJhEj0dTaI2J",
+       6.4,
+       "Hobo Bag/Brown Hobo Pouch.mp4"
+      ]
+     },
+     {
+      "at_word": 12,
+      "t0": 3.53,
+      "t1": 6.91,
+      "phrase": "That's the bag and the wallet for half the price of just the bag.",
+      "picture": "a hand holds the pouch wallet above the brown bag: the two together",
+      "source": [
+       "lib",
+       "10AwB1uAdRXbIY2gjhJl1q1pbuip29YJN",
+       5.0,
+       "Hobo Bag/brown pouch wallet.MOV"
+      ]
+     },
+     {
+      "at_word": 26,
+      "t0": 6.91,
+      "t1": 8.5,
+      "phrase": "Tap the link below.",
+      "picture": "the brown bag, whole (the end card)",
+      "source": [
+       "card",
+       "site/hobo_bag_colour_dark_sienna.jpg"
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "P07": {
+  "colour": "brown",
+  "end_photo": "site/hobo_bag_colour_dark_sienna.jpg",
+  "takes": {
+   "H1": {
+    "file": "V07_hook.mp3",
+    "text": "One thing I ask of everyone who buys this bag: carry it.",
+    "seconds": 4.48,
+    "shots": [
+     {
+      "at_word": 0,
+      "t0": 0.0,
+      "t1": 2.49,
+      "phrase": "One thing I ask of everyone who buys this bag:",
+      "picture": "a hand lifts the brown bag off the bed, gold side zip and tassel",
+      "source": [
+       "lib",
+       "1Ud2dhrP5f_E0z2WRMS7yxXJmhTda91-t",
+       17.3,
+       "Hobo Bag/Brown - room / on bed - shown around the bag"
+      ]
+     },
+     {
+      "at_word": 9,
+      "t0": 2.49,
+      "t1": 4.48,
+      "phrase": "carry it.",
+      "picture": "the brown bag on her shoulder, tassel and gold zip",
+      "source": [
+       "lib",
+       "1ilZ9dqBeQvmQrSO50lfGIQB5k65aMgw8",
+       0.9,
+       "Hobo Bag/Brown - room - on shoulder 3"
+      ]
+     }
+    ]
+   },
+   "H2": {
+    "file": "P07H2_hook.mp3",
+    "text": "Saving your nicest things for a special day that never comes?",
+    "seconds": 3.74,
+    "shots": [
+     {
+      "at_word": 0,
+      "t0": 0.0,
+      "t1": 3.74,
+      "phrase": "Saving your nicest things for a special day that never comes?",
+      "picture": "the brown bag laid out on the bed with a knit sweater and jeans",
+      "source": [
+       "lib",
+       "1dDMmLhBkEZ8RBxyM7Wy-1m-6fdKPzpet",
+       1.0,
+       "Hobo Bag/Influee December/Brown hobo - bed w/ clothes"
+      ]
+     }
+    ]
+   },
+   "H3": {
+    "file": "P07H3_hook.mp3",
+    "text": "Keys sinking at the front door? I gave them their own zip.",
+    "seconds": 2.82,
+    "shots": [
+     {
+      "at_word": 0,
+      "t0": 0.0,
+      "t1": 1.47,
+      "phrase": "Keys sinking at the front door?",
+      "picture": "AI: a plain unbranded canvas tote, its inside one jumbled pile, the keys sunk at the bottom",
+      "source": [
+       "ai",
+       "BR14"
+      ]
+     },
+     {
+      "at_word": 6,
+      "t0": 1.47,
+      "t1": 2.82,
+      "phrase": "I gave them their own zip.",
+      "picture": "hands pull the zip and slip the keys into their own pocket",
+      "source": [
+       "lib",
+       "10uhhKdeKztcGarl-uoLMO4kJk8phF54N",
+       6.6,
+       "Hobo Bag/Influee December/Brown hobo - bed - keys in pockets"
+      ]
+     }
+    ]
+   },
+   "H4": {
+    "file": "P07H4_hook.mp3",
+    "text": "This hobo bag belongs on your shoulder, not in your closet.",
+    "seconds": 3.78,
+    "shots": [
+     {
+      "at_word": 0,
+      "t0": 0.0,
+      "t1": 3.78,
+      "phrase": "This hobo bag belongs on your shoulder, not in your closet.",
+      "picture": "the tan bag on her shoulder with a grey blazer, then closer",
+      "source": [
+       "lib",
+       "1HnsDPkkZX-lOWpGopf_hxxNmC_sMXx6g",
+       0.3,
+       "Hobo Bag/IMG_7397.MOV"
+      ]
+     }
+    ]
+   },
+   "c1": {
+    "file": "V07_c1.mp3",
+    "text": "I'm Susan. I've spent three decades making bags in my little workshop, and there's one thing I ask of every woman who buys this one.",
+    "seconds": 6.67,
+    "shots": [
+     {
+      "at_word": 0,
+      "t0": 0.0,
+      "t1": 1.3,
+      "phrase": "I'm Susan.",
+      "picture": "AI: Susan's workshop, the brown bag on a wooden workbench among leather offcuts and waxed thread",
+      "source": [
+       "ai",
+       "BR01"
+      ]
+     },
+     {
+      "at_word": 2,
+      "t0": 1.3,
+      "t1": 4.03,
+      "phrase": "I've spent three decades making bags in my little workshop,",
+      "picture": "AI: close on the workbench, an awl and a spool of waxed thread on leather offcuts",
+      "source": [
+       "ai",
+       "BR02"
+      ]
+     },
+     {
+      "at_word": 12,
+      "t0": 4.03,
+      "t1": 6.67,
+      "phrase": "and there's one thing I ask of every woman who buys this one.",
+      "picture": "the brown bag is lifted by its strap, the whole bag clear",
+      "source": [
+       "lib",
+       "1YhwNw7JcsdFLXmpOvCeTDELVraU3Uicm",
+       0.2,
+       "Hobo Bag/brown-pick up from table"
+      ]
+     }
+    ]
+   },
+   "c2": {
+    "file": "V07_c2.mp3",
+    "text": "Please don't save it for special occasions. Don't put it back in the box and keep it in the closet for a day that never comes. I made it to be carried every single day.",
+    "seconds": 9.86,
+    "shots": [
+     {
+      "at_word": 0,
+      "t0": 0.0,
+      "t1": 2.85,
+      "phrase": "Please don't save it for special occasions.",
+      "picture": "she walks away in a white dress, the tan bag on her shoulder",
+      "source": [
+       "lib",
+       "1J6TLYwW_SOJEzXCD09Doaw7w5n_WDVnx",
+       1.6,
+       "Hobo Bag/IMG_5639.MOV"
+      ]
+     },
+     {
+      "at_word": 7,
+      "t0": 2.85,
+      "t1": 4.31,
+      "phrase": "Don't put it back in the box",
+      "picture": "AI: the brown bag lying in an open gift box in tissue paper",
+      "source": [
+       "ai",
+       "BR04"
+      ]
+     },
+     {
+      "at_word": 15,
+      "t0": 4.31,
+      "t1": 7.29,
+      "phrase": "and keep it in the closet for a day that never comes.",
+      "picture": "AI: the brown bag on a closet shelf, the closet door slowly swings shut",
+      "source": [
+       "ai",
+       "BR09"
+      ]
+     },
+     {
+      "at_word": 26,
+      "t0": 7.29,
+      "t1": 9.86,
+      "phrase": "I made it to be carried every single day.",
+      "picture": "she walks away down a road, the tan bag on her shoulder",
+      "source": [
+       "lib",
+       "1Xj54eAB-FmwD5BYTrnrZDBHDk1rS7gmB",
+       0.3,
+       "Hobo Bag/IMG_5660.MOV"
+      ]
+     }
+    ]
+   },
+   "c3": {
+    "file": "V07_c3.mp3",
+    "text": "To work, to the store, to lunch with your sister. Your keys get a zip of their own, so they're in your hand before you reach the front door.",
+    "seconds": 7.44,
+    "shots": [
+     {
+      "at_word": 0,
+      "t0": 0.0,
+      "t1": 1.73,
+      "phrase": "To work, to the store,",
+      "picture": "the tan bag on her shoulder with her grey work blazer",
+      "source": [
+       "lib",
+       "14wUeiCVzT-0GnaUPOqy3L3AMjzRa32Zb",
+       0.3,
+       "Hobo Bag/IMG_7398.MOV"
+      ]
+     },
+     {
+      "at_word": 5,
+      "t0": 1.73,
+      "t1": 3.27,
+      "phrase": "to lunch with your sister.",
+      "picture": "the brown bag hangs on a high chair in an empty cafe",
+      "source": [
+       "lib",
+       "1Mtx32enLMlOkpIfl_Cr1EYezTdody3E1",
+       0.3,
+       "Hobo Bag/Brown  - outside / hanging against the chair"
+      ]
+     },
+     {
+      "at_word": 11,
+      "t0": 3.27,
+      "t1": 4.73,
+      "phrase": "Your keys get a zip of their own,",
+      "picture": "PROOF: a hand opens the gold side zip, keys inside, its own zip sound",
+      "source": [
+       "lib",
+       "1ftNQdXFnvgYmcLhN12OdbC0R3YQur16X",
+       7.2,
+       "Hobo Bag/Brown - in cafe / Side Zips Keys.mp4"
+      ],
+      "look": {
+       "natural": true
+      }
+     },
+     {
+      "at_word": 19,
+      "t0": 4.73,
+      "t1": 7.44,
+      "phrase": "so they're in your hand before you reach the front door.",
+      "picture": "her hand holds the keys over the brown bag's back zip pocket",
+      "source": [
+       "lib",
+       "1cDI6dnwlwz-ARmQQ3PfOahefAEy2JYbx",
+       0.2,
+       "Hobo Bag/Brown - outside  keys back pocket 2"
+      ]
+     }
+    ]
+   },
+   "c4": {
+    "file": "V07_c4.mp3",
+    "text": "Your phone and wallet each get their own place inside, so nothing sinks to the bottom. And there's a pocket that sits flat against you, for your cards and cash.",
+    "seconds": 9.08,
+    "shots": [
+     {
+      "at_word": 0,
+      "t0": 0.0,
+      "t1": 2.87,
+      "phrase": "Your phone and wallet each get their own place inside,",
+      "picture": "a hand slides the phone into its own side-zip pocket of the brown bag",
+      "source": [
+       "lib",
+       "1SCQdB1Bi9TpZSHUCsI3PLZvoyzXtbxHZ",
+       1.6,
+       "Hobo Bag/brown-side pocket-table"
+      ]
+     },
+     {
+      "at_word": 10,
+      "t0": 2.87,
+      "t1": 4.47,
+      "phrase": "so nothing sinks to the bottom.",
+      "picture": "the open tan bag from above, contents neatly arranged",
+      "source": [
+       "lib",
+       "1sGO4rEV07BOte4__RB02jzWQfYr7REsb",
+       2.3,
+       "Hobo Bag/IMG_7369.mov"
+      ]
+     },
+     {
+      "at_word": 16,
+      "t0": 4.47,
+      "t1": 7.05,
+      "phrase": "And there's a pocket that sits flat against you,",
+      "picture": "the back zip pocket of the brown bag on her shoulder",
+      "source": [
+       "lib",
+       "1lJsFt50wgto7Fv61KsjqKZsPVp-Q80UZ",
+       0.6,
+       "Hobo Bag/IMG_0795.MOV"
+      ]
+     },
+     {
+      "at_word": 25,
+      "t0": 7.05,
+      "t1": 9.08,
+      "phrase": "for your cards and cash.",
+      "picture": "AI: plain cards (no logos) sit in the brown bag's back zip pocket as she walks",
+      "source": [
+       "ai",
+       "BR20"
+      ]
+     }
+    ]
+   },
+   "c5": {
+    "file": "V07_c5.mp3",
+    "text": "So if you've been keeping your nicest things for someday, let this be the one you use. And if you're giving it this Christmas, tell her the same thing.",
+    "seconds": 8.0,
+    "shots": [
+     {
+      "at_word": 0,
+      "t0": 0.0,
+      "t1": 2.93,
+      "phrase": "So if you've been keeping your nicest things for someday,",
+      "picture": "the brown bag laid out on the bed above jeans and a black top",
+      "source": [
+       "lib",
+       "1PTzgnuS7-LGgJAA1oDaBOX7kLLH24v1T",
+       6.0,
+       "Hobo Bag/Influee December/Brown hobo - bed w/ clothes 2"
+      ]
+     },
+     {
+      "at_word": 10,
+      "t0": 2.93,
+      "t1": 4.41,
+      "phrase": "let this be the one you use.",
+      "picture": "the brown bag worn on her shoulder, gold side zip and D-ring",
+      "source": [
+       "lib",
+       "10AwB1uAdRXbIY2gjhJl1q1pbuip29YJN",
+       12.6,
+       "Hobo Bag/brown pouch wallet.MOV"
+      ]
+     },
+     {
+      "at_word": 17,
+      "t0": 4.41,
+      "t1": 6.39,
+      "phrase": "And if you're giving it this Christmas,",
+      "picture": "AI: the brown bag with a red ribbon on its strap under a lit Christmas tree",
+      "source": [
+       "ai",
+       "BR12"
+      ]
+     },
+     {
+      "at_word": 24,
+      "t0": 6.39,
+      "t1": 8.0,
+      "phrase": "tell her the same thing.",
+      "picture": "she walks away down a lane, the tan bag on her shoulder",
+      "source": [
+       "lib",
+       "15q1hE40jrwuLEweI2mKNCM4HSgeGqAOS",
+       3.5,
+       "Hobo Bag/IMG_5662.MOV"
+      ]
+     }
+    ]
+   },
+   "c6": {
+    "file": "V07_c6.mp3",
+    "text": "My workshop is closing for good, and these are the last ones I'll make. They're fifty percent off right now, with a matching wallet free. Tap the link below.",
+    "seconds": 8.77,
+    "shots": [
+     {
+      "at_word": 0,
+      "t0": 0.0,
+      "t1": 3.65,
+      "phrase": "My workshop is closing for good, and these are the last ones I'll make.",
+      "picture": "AI: the cleared workbench at dusk, tools hung up, the brown bag alone on it",
+      "source": [
+       "ai",
+       "BR03"
+      ]
+     },
+     {
+      "at_word": 14,
+      "t0": 3.65,
+      "t1": 5.11,
+      "phrase": "They're fifty percent off right now,",
+      "picture": "the brown bag and its matching pouch on the kitchen counter (the offer card)",
+      "source": [
+       "lib",
+       "1v8gKfP9ZYsuh7w5yBwlInmv_-U-pY2x_",
+       6.8,
+       "Hobo Bag/Brown - on the kitchen counter / pouch and main bag"
+      ]
+     },
+     {
+      "at_word": 19,
+      "t0": 5.11,
+      "t1": 7.15,
+      "phrase": "with a matching wallet free.",
+      "picture": "hands show the matching brown pouch wallet",
+      "source": [
+       "lib",
+       "1Y2oMC5e85phr54mvZG21xJhEj0dTaI2J",
+       6.4,
+       "Hobo Bag/Brown Hobo Pouch.mp4"
+      ]
+     },
+     {
+      "at_word": 24,
+      "t0": 7.15,
+      "t1": 8.77,
+      "phrase": "Tap the link below.",
+      "picture": "the brown bag, whole (the end card)",
+      "source": [
+       "card",
+       "site/hobo_bag_colour_dark_sienna.jpg"
+      ]
+     }
+    ]
+   }
+  }
+ }
+}

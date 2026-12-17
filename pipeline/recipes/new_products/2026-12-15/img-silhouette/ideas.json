@@ -1,0 +1,341 @@
+{
+ "product": "Silhouette Bag",
+ "theme": "christmas",
+ "date": "2026-12-15",
+ "request": "Image ads only, all bags after the Hobo Bag test B068 (owner 2026-12-15: 'these are not bad, do for all remaining'): 4 image projects x 4 variations. Ideas from Pinterest, each project unique, the 4 variations of a project are the same story in clearly different designs.",
+ "research": [
+  "Silhouette Bag facts only from its Drive notes (product file facts.notes): 50% off ($59.95, was $119.95: no price figures on the images), no gift, colors Coffee, Black, Beige, Wine Red, Apricot; seven feature lines (day to night, luxe feel, sleek shape, room for phone/wallet/keys/touch-up, slim straps, dual zipper, clean stitching + glossy quiet-luxury look). No reviews, no labelled footage, no performance data of its own: the one earlier batch (B010, 2026-10-20, AI scenes test) ran template lines ('Room for everything.', 'Sleek shape.', 'Pick your colour.').",
+  "Photos (downloaded from the Drive folder and looked at): five clean white-backdrop packshots, one per color, matched by shade with a sure margin: Coffee = silhouette_01, Black = 09, Beige = 10, Wine Red = 11, Apricot = 12. silhouette_06 has a face flag and 02 / 07 are worn photos marked statics:false: none used. The 2D poster cutout was tested on all five (clean, Beige too).",
+  "Weekly brief 30 Nov - 6 Dec (8.2 days old, stale): no Silhouette ads; the money is the Hobo Bag creator winners (198-H5 $4,074 at 2.82, 147-H1 2.62) and the 3-Piece Set statics '5' / '2' (3.35 / 4.68).",
+  "Winner transcripts read (c9_V2, raw172_H4, raw198_H5, raw139_H4, raw121_H2, testi_blue): the doubt said out loud and answered (172-H4 'I thought a secure bag meant a tiny, cramped one. But this fits ...'; C9_V2 'too flashy ... it actually holds its shape'), the identity turn (198-H5 'you shouldn't have to advertise for a brand to look put together'; C9_V2 'not too much for a woman who has taste'), and the gift line of testi_blue ('a thoughtful gift ... a beautiful and elegant choice'). I01 takes the first, I04 the second; I03 takes our own proven static 'Yes, the zip locks.' (B017 S04, ROAS 2.46) and the B017 P04 contrast (2.97); I02 takes the question / moment openings that beat offer openings (52% hook rate / ROAS 2.45 vs 43% / 1.39).",
+  "B068 (Hobo Bag image test, approved by the owner 2026-12-15) studied first: its sheet, notes, final contact sheet and QA verdict (the ad copy must tell each project's own story; cold-read traps: two-way answers, unclear gift, LIBRA alone, sad lines, vague answers, claims a closed bag can't support). None of its 8 pins or its two stories reused.",
+  "Design: docs/references/statics/README.md and the library sheets (editorial_photo: R251 a baguette bag in hard diagonal window light), docs/research/2026-12-pinterest-statics.md, and 238 fresh pins from 14 idea-specific Pinterest searches ($OUT/refs/sheet_0-9.jpg: what's-in-my-bag flat lays, entryway consoles, office desks, polaroid + sticky notes, leather zip macros, question posters, us-vs-them ads, handwritten callouts, gallery wall text, kraft gift wrap, swing tags, split posters; the clothing-rail search found none, pin 209 stands in). Each of the 16 designs follows its own pin: $OUT/refs/chosen.jpg. The 2D poster looks were test-rendered with this bag first: its long straps make the bag body small in letter / callout, so the 2D designs are the looks that keep the bag big (poster, bigword x2, bigpct, split) plus one paper and one callout."
+ ],
+ "projects": [],
+ "statics": [
+  {
+   "id": "S01",
+   "image_project": "I01",
+   "image_title": "Looks slim, it all fits",
+   "ref_pin": "/tmp/run/img-silhouette/refs/img/007.jpg",
+   "layout": "ad",
+   "format": "knolling_grid",
+   "format_name": "Knolling grid",
+   "people": "none",
+   "art": "A real top-down knolling photograph: objects laid out flat at neat right angles in a tidy grid with even gaps on one solid sheet of matte colored paper, shot straight down in soft even daylight with small natural contact shadows and real paper texture; the bag lies across the upper half of the frame, large, and exactly four everyday items sit in one straight row beneath it; a bold serif headline set in the calm paper margin at the top, the offer in a solid round sticker in a bottom corner; nothing else on the paper.",
+   "words": [
+    "Slim outside. Fits all this.",
+    "50% OFF"
+   ],
+   "headline": "Slim outside. Fits all this.",
+   "story": "problem_fix",
+   "feature": "ROOM FOR EVERYTHING",
+   "idea": "The doubt everyone has about a slim bag (will my stuff fit?) answered by a knolling grid: the closed Beige bag laid flat on terracotta paper and, in a neat row under it, exactly what the facts say it holds: a phone, a slim wallet, keys and a lipstick.",
+   "scene": {
+    "colour": "Beige",
+    "prompt": "Seen from directly above on one sheet of matte terracotta-orange paper: the closed beige bag lies flat and straight across the upper half of the frame with its two long straps laid in neat parallel curves above it; in one straight row beneath it, evenly spaced at right angles: a black smartphone lying with its plain back up, a slim tan leather wallet, a ring of three silver house keys, and a gold lipstick tube; soft even daylight, small natural contact shadows; the top margin of the paper calm and empty for the headline."
+   },
+   "copy": {
+    "primary_text_1": "Slim on the outside. Your phone, wallet, keys and lipstick still fit.\nThe Silhouette Bag is 50% off.",
+    "primary_text_2": "The Silhouette Bag has room for your phone, wallet, keys and touch-up essentials.\nIts long, sleek shape fits what you need without bulging.\nFive colors: Coffee, Black, Beige, Wine Red and Apricot.\nIt's 50% off its full price right now.",
+    "headline_1": "Slim Bag. Your Phone and Keys Fit.",
+    "headline_2": "The Silhouette Bag: 50% Off Now",
+    "description": "Phone, wallet, keys: they fit"
+   }
+  },
+  {
+   "id": "S02",
+   "image_project": "I01",
+   "image_title": "Looks slim, it all fits",
+   "ref_pin": "/tmp/run/img-silhouette/refs/img/108.jpg",
+   "layout": "poster",
+   "look": "poster",
+   "story": "problem_fix",
+   "feature": "ROOM FOR EVERYTHING",
+   "palette": "butter",
+   "colour": "Coffee",
+   "idea": "A printed street poster: the doubt asked out loud in bold black caps on butter yellow (will your phone fit in a bag this slim?), the real Coffee bag under it, the answer in one bold line, the 50% on a black sticker.",
+   "headline": "Will your phone fit?",
+   "sub": "Yes. Wallet and keys too."
+  },
+  {
+   "id": "S03",
+   "image_project": "I01",
+   "image_title": "Looks slim, it all fits",
+   "ref_pin": "/tmp/run/img-silhouette/refs/img/042.jpg",
+   "layout": "poster",
+   "look": "bigword",
+   "story": "problem_fix",
+   "feature": "ROOM FOR EVERYTHING",
+   "palette": "blush",
+   "colour": "Black",
+   "idea": "Big-type poster: SLIM set giant tone on tone on blush, the real Black bag over it, and the line under it is the fact itself: it fits what you need without bulging.",
+   "word": "SLIM",
+   "headline": "Fits what you need, without bulging."
+  },
+  {
+   "id": "S04",
+   "image_project": "I01",
+   "image_title": "Looks slim, it all fits",
+   "ref_pin": "/tmp/run/img-silhouette/refs/img/031.jpg",
+   "layout": "ad",
+   "format": "hall_console",
+   "format_name": "Hallway console moment",
+   "people": "none",
+   "art": "A real interior photograph at eye level of a narrow hallway console table by the front door in calm morning light: a painted wall, a small ceramic dish, a plant, real wood grain and soft natural shadows, the feel of a real home a minute before leaving; the bag stands on the console as the only subject, large and fully in frame; the words set large in a clean elegant serif on the calm wall above the console, the offer in a solid rounded label under the line; nobody in the picture.",
+   "words": [
+    "Keys already in. Grab it and go.",
+    "50% OFF"
+   ],
+   "headline": "Keys already in. Grab it and go.",
+   "story": "problem_fix",
+   "feature": "ROOM FOR EVERYTHING",
+   "idea": "The minute before you leave: the Wine Red bag stands zipped on the hallway console next to an EMPTY key dish (the keys are already in the bag); the line says so: keys in, grab it and go. Nothing lies beside the bag, its inside is never shown.",
+   "scene": {
+    "colour": "Wine Red",
+    "prompt": "The closed wine red bag stands upright on a narrow light-oak console table against a soft dove-grey painted wall by a front door, large and fully in frame; beside it a small empty white ceramic key dish; a small green plant in a terracotta pot at the far end; nothing else on the console; calm morning daylight from the left with gentle shadows; the upper half of the wall calm and clear for the words."
+   }
+  },
+  {
+   "id": "S05",
+   "image_project": "I02",
+   "image_title": "Desk to dinner, one bag",
+   "ref_pin": "/tmp/run/img-silhouette/refs/img/209.jpg",
+   "layout": "ad",
+   "format": "garment_rail",
+   "format_name": "Garment rail, two outfits",
+   "people": "none",
+   "art": "A real interior photograph in a bright, minimal room with a white wall and pale oak floor, hard morning sun from a window casting crisp shadows: the bag is the hero, large, sharp and centered in the foreground close to the camera, sitting on a low oak stool; behind it a simple black metal clothing rail with two garments on plain wooden hangers, kept secondary: smaller, softly out of focus and partly cropped by the left and right edges of the frame; the words set big in a clean modern serif in the calm white wall space above, the offer in a solid black rounded label; nobody in the picture.",
+   "words": [
+    "Goes with the blazer. And the dress.",
+    "50% OFF"
+   ],
+   "headline": "Goes with the blazer. And the dress.",
+   "story": "moment",
+   "feature": "DAY TO NIGHT",
+   "idea": "The bag in front, big and sharp; behind it, soft and cropped at the edges, the two outfits of the day the facts name: a camel blazer for the office and a black satin slip dress for the night. It goes with both.",
+   "scene": {
+    "colour": "Black",
+    "prompt": "The closed black bag sits on a low round oak stool in the center foreground, large and sharp, filling the middle of the frame; behind it, softly out of focus, a black metal clothing rail against a white wall: a camel wool blazer on a wooden hanger at the far left, partly cut off by the frame edge, and a black satin slip dress on a wooden hanger at the far right, partly cut off by the frame edge; hard morning sun from a window at the right casting crisp shadows on the wall; the wall above the rail calm and clear for the words."
+   },
+   "copy": {
+    "primary_text_1": "Work all day, then straight to dinner. One bag does both.\nThe Silhouette Bag is 50% off.",
+    "primary_text_2": "The Silhouette Bag is a sleek under-arm bag for office days, nights out and everything in between.\nWear it with a blazer or a slip dress.\nRoom for your phone, wallet, keys and lipstick.\nIt's 50% off its full price right now.",
+    "headline_1": "One Bag From Your Desk to Dinner",
+    "headline_2": "The Silhouette Bag: 50% Off Now",
+    "description": "Office days and nights out"
+   }
+  },
+  {
+   "id": "S06",
+   "image_project": "I02",
+   "image_title": "Desk to dinner, one bag",
+   "ref_pin": "/tmp/run/img-silhouette/refs/img/061.jpg",
+   "layout": "ad",
+   "format": "desk_dusk",
+   "format_name": "Desk at dusk",
+   "people": "none",
+   "art": "A real photograph of a tidy office desk at the end of the day, blue-hour city lights glowing through the window behind it, a warm desk lamp switched on, real reflections and soft shadows, the quiet mood of the minute before you leave work for dinner; the bag stands on the desk as the hero, large and sharp; the words set big in a clean white serif in the calm dark window area above the desk, the offer in a solid warm-red rounded label; nobody in the picture.",
+   "words": [
+    "Straight from your desk to dinner.",
+    "50% OFF"
+   ],
+   "headline": "Straight from your desk to dinner.",
+   "story": "moment",
+   "feature": "DAY TO NIGHT",
+   "idea": "The end of a work day: the laptop is closed, the desk lamp is on, the city is lit up outside, and the Coffee bag is ready on the desk to go straight to dinner.",
+   "scene": {
+    "colour": "Coffee",
+    "prompt": "A tidy walnut office desk in front of a large window at blue hour, soft city lights out of focus outside; a closed silver laptop at the left, a brass desk lamp glowing warm at the right, a gold lipstick tube standing next to the laptop; the closed coffee-brown bag stands upright in the middle of the desk, large and fully in frame, its two straps up; warm lamp light on the bag, cool blue light from the window; the upper part of the window calm and dark for the words."
+   }
+  },
+  {
+   "id": "S07",
+   "image_project": "I02",
+   "image_title": "Desk to dinner, one bag",
+   "ref_pin": "/tmp/run/img-silhouette/refs/img/065.jpg",
+   "layout": "poster",
+   "headline": "Desk to dinner.",
+   "story": "moment",
+   "feature": "DAY TO NIGHT",
+   "idea": "2D poster (poster) in place of the AI 'dinner_banquette' ad, same story and words. The other end of S06's day: the same kind of moment at night, the Beige bag resting on a deep green velvet banquette beside a candlelit marble table in a warm restaurant; the line is the whole story in four words plus one: desk to dinner, one bag.",
+   "look": "poster",
+   "sub": "One bag."
+  },
+  {
+   "id": "S08",
+   "image_project": "I02",
+   "image_title": "Desk to dinner, one bag",
+   "ref_pin": "/tmp/run/img-silhouette/refs/img/087.jpg",
+   "layout": "poster",
+   "look": "paper",
+   "story": "moment",
+   "feature": "DAY TO NIGHT",
+   "palette": "snow",
+   "colour": "Apricot",
+   "idea": "A scrapbook page: the real Apricot bag in a taped polaroid, a yellow sticky note in handwriting with the day's plan and its answer (work, then dinner? one bag), the 50% OFF on a torn red strip.",
+   "headline": "Work, then dinner? One bag."
+  },
+  {
+   "id": "S09",
+   "image_project": "I03",
+   "image_title": "Sleek, and it zips shut",
+   "ref_pin": "/tmp/run/img-silhouette/refs/img/096.jpg",
+   "layout": "poster",
+   "headline": "Dual zipper.",
+   "story": "proof",
+   "feature": "ZIP CLOSURE",
+   "idea": "2D poster (split) in place of the AI 'macro_detail' ad, same story and words. The proof up close: the closed zip along the top of the Coffee bag and its two diamond-shaped leather zip pulls, razor sharp; the line names what you see and the fact behind it (the dual zipper keeps your things secure).",
+   "copy": {
+    "primary_text_1": "Sleek outside, secure zip on top. Your phone and keys stay put.\nThe Silhouette Bag is 50% off.",
+    "primary_text_2": "The Silhouette Bag closes with a dual zipper.\nIt keeps your things secure and easy to reach.\nSmooth and structured, with clean stitching and a glossy finish.\nIt's 50% off its full price right now.",
+    "headline_1": "Sleek Outside, Secure Zip on Top",
+    "headline_2": "The Silhouette Bag: 50% Off Now",
+    "description": "Secure and easy to reach"
+   },
+   "look": "split",
+   "sub": "Your things stay secure.",
+   "word": "Silhouette",
+   "ticks": [
+    "Zips shut on top",
+    "Easy to open",
+    "Sleek, slim shape"
+   ]
+  },
+  {
+   "id": "S10",
+   "image_project": "I03",
+   "image_title": "Sleek, and it zips shut",
+   "ref_pin": "/tmp/run/img-silhouette/refs/img/136.jpg",
+   "layout": "ad",
+   "format": "split_compare",
+   "words": [
+    "Sleek, and zipped shut.",
+    "Open top",
+    "Dual zipper",
+    "50% OFF"
+   ],
+   "headline": "Sleek, and zipped shut.",
+   "story": "proof",
+   "feature": "ZIP CLOSURE",
+   "idea": "Us vs them, the way the media buyer asked for it: on the left a plain grey open-top tote, dull and flat; on the right the Wine Red bag zipped shut in warm rich light; sleek first, the zip as the proof, the labels the true difference.",
+   "scene": {
+    "colour": "Wine Red",
+    "prompt": "Left half: a plain unbranded grey canvas tote with an open top, slumped on a dull grey backdrop, flat greyish light. Right half: the closed wine red bag standing upright, zipped shut, on a warm cream backdrop in soft bright studio light, glossy and rich; the top band calm for the headline and a calm strip under each side for its label."
+   }
+  },
+  {
+   "id": "S11",
+   "image_project": "I03",
+   "image_title": "Sleek, and it zips shut",
+   "ref_pin": "/tmp/run/img-silhouette/refs/img/226.jpg",
+   "layout": "poster",
+   "look": "bigpct",
+   "story": "proof",
+   "feature": "ZIP CLOSURE",
+   "palette": "red",
+   "colour": "Black",
+   "idea": "A color-block sale poster: 50% in giant cream numerals on bright red, the real Black bag standing over them, one serif line under it: sleek outside, a secure zip on top.",
+   "headline": "Sleek outside. Secure zip on top."
+  },
+  {
+   "id": "S12",
+   "image_project": "I03",
+   "image_title": "Sleek, and it zips shut",
+   "ref_pin": "/tmp/run/img-silhouette/refs/img/138.jpg",
+   "layout": "poster",
+   "look": "callout",
+   "story": "proof",
+   "feature": "ZIP CLOSURE",
+   "palette": "sage",
+   "colour": "Apricot",
+   "idea": "A callout poster: a calm serif headline on sage, the real Apricot bag, and two handwritten labels on thin lines: the dual zipper at the pulls and the zip across the top.",
+   "headline": "Sleek, and your things stay put.",
+   "points": [
+    {
+     "x": 0.46,
+     "y": 0.715,
+     "text": "dual zipper"
+    },
+    {
+     "x": 0.62,
+     "y": 0.71,
+     "text": "zips across the top"
+    }
+   ]
+  },
+  {
+   "id": "S13",
+   "image_project": "I04",
+   "image_title": "A gift for the woman with taste",
+   "ref_pin": "/tmp/run/img-silhouette/refs/img/169.jpg",
+   "layout": "poster",
+   "headline": "A gift for the woman with taste.",
+   "story": "gift",
+   "idea": "2D poster (paper) in place of the AI 'gallery_wall' ad, same story and words. The bag shown the way taste is shown: alone on a white gallery plinth, a thin red satin bow on one strap (the one gift touch), the exhibition title on the wall says who it is for, and the gallery's red dot carries the offer.",
+   "copy": {
+    "primary_text_1": "Shopping for a woman with taste? Give her quiet luxury.\nThe Silhouette Bag is 50% off.",
+    "primary_text_2": "The Silhouette Bag is smooth, structured and glossy: a gift that looks quietly luxe.\nClean stitching and a long, sleek shape.\nRoom for her phone, wallet, keys and lipstick.\nIt's 50% off its full price right now. 🎁",
+    "headline_1": "A Gift for the Woman With Taste",
+    "headline_2": "Quiet Luxury, 50% Off",
+    "description": "A quietly luxe gift"
+   },
+   "look": "paper"
+  },
+  {
+   "id": "S14",
+   "image_project": "I04",
+   "image_title": "A gift for the woman with taste",
+   "ref_pin": "/tmp/run/img-silhouette/refs/img/201.jpg",
+   "layout": "ad",
+   "format": "ribbon_dresser",
+   "words": [
+    "For her. Quietly luxe.",
+    "50% OFF"
+   ],
+   "headline": "For her. Quietly luxe.",
+   "story": "gift",
+   "idea": "The moment before giving: the Beige bag on a dark walnut dresser with a red satin bow on its strap (the bag is the gift); the line says who it is for and why: it is quietly luxe.",
+   "scene": {
+    "colour": "Beige",
+    "prompt": "The closed beige bag stands on a dark walnut dresser in a calm bedroom, a red satin ribbon tied slightly unevenly in a bow around one strap, a short stack of two plain books and a small vase with a single dried stem beside it; soft window daylight from the left, real wood grain and gentle shadows; the wall above the dresser calm and clear for the words."
+   },
+   "format_name": "Ribbon on the dresser",
+   "people": "none",
+   "art": "A candid real photograph of a calm, lived-in bedroom in soft window daylight: the bag stands on a dark walnut dresser as the only subject, large and fully in frame, a red satin ribbon tied slightly unevenly around one strap in a bow (the bag itself is the gift: no box, no tag, no wrapping paper); real wood grain, natural colors, gentle shadows, nothing glossy; the line set big in a clean elegant serif on the calm wall above the dresser, the offer in a solid deep-red rounded label under it; nobody in the room."
+  },
+  {
+   "id": "S15",
+   "image_project": "I04",
+   "image_title": "A gift for the woman with taste",
+   "ref_pin": "/tmp/run/img-silhouette/refs/img/041.jpg",
+   "layout": "poster",
+   "look": "bigword",
+   "story": "gift",
+   "palette": "pine",
+   "colour": "Wine Red",
+   "idea": "Big-type gift poster: HERS set giant tone on tone on pine green, the real Wine Red bag over it, and the line under it: a gift with taste; pine and wine red are the only Christmas touch.",
+   "word": "HERS",
+   "headline": "A gift with taste."
+  },
+  {
+   "id": "S16",
+   "image_project": "I04",
+   "image_title": "A gift for the woman with taste",
+   "ref_pin": "/tmp/run/img-silhouette/refs/img/207.jpg",
+   "layout": "ad",
+   "format": "swing_tag",
+   "words": [
+    "50% OFF",
+    "A quiet-luxury gift for her."
+   ],
+   "headline": "A quiet-luxury gift for her.",
+   "story": "gift",
+   "idea": "An oversized kraft swing tag tied to the Apricot bag's strap with red-and-white baker's twine (the gift touch), the offer printed big on the tag, and one line under the bag: quiet luxury, for her.",
+   "scene": {
+    "colour": "Apricot",
+    "prompt": "The closed apricot bag stands upright on a deep burgundy velvet surface against a matching deep burgundy backdrop; a large thick kraft-paper swing tag hangs from one strap on red-and-white baker's twine, turned toward the camera; soft directional light from the left with a gentle shadow; a calm band under the bag for the line."
+   }
+  }
+ ]
+}

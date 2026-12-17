@@ -1,0 +1,429 @@
+{
+ "mode": "ugc",
+ "voice_speed": 1.0,
+ "blocks": [
+  {
+   "vo": "P02H4_hook.mp3",
+   "broll": [
+    [
+     "ai/clips/BR08.mp4",
+     0.0,
+     1.0,
+     {
+      "at": 0,
+      "shows_line": "Crowded sidewalk, both hands free,",
+      "ai_request": "BR08"
+     }
+    ],
+    [
+     "1gRdQChxJOyp5_CFVQk2w3fF4M9SHYxOD",
+     0.8,
+     1.0,
+     {
+      "at": 5,
+      "shows_line": "and your cards sit flat against you."
+     }
+    ]
+   ],
+   "spare": []
+  },
+  {
+   "vo": "V02_c1.mp3",
+   "broll": [
+    [
+     "ai/clips/BR16.mp4",
+     0.0,
+     1.0,
+     {
+      "at": 0,
+      "shows_line": "It's a busy afternoon in town.",
+      "ai_request": "BR16"
+     }
+    ],
+    [
+     "ai/clips/BR07.mp4",
+     0.0,
+     1.0,
+     {
+      "at": 6,
+      "shows_line": "Your scarf is up, the Christmas lights are on,",
+      "ai_request": "BR07"
+     }
+    ],
+    [
+     "ai/clips/BR17.mp4",
+     0.0,
+     1.0,
+     {
+      "at": 15,
+      "shows_line": "and people brush past you on every side.",
+      "ai_request": "BR17"
+     }
+    ]
+   ],
+   "spare": [
+    [
+     "1MtOonVbf-pqmrcU5DUgY6995LObDfwn7",
+     12.0,
+     1.0
+    ],
+    [
+     "1urTv7Aoymn68CNFfbHi7mL0kIx14vcnX",
+     0.3,
+     1.0
+    ]
+   ],
+   "pace": "slow"
+  },
+  {
+   "vo": "V02_c2.mp3",
+   "broll": [
+    [
+     "ai/clips/BR18.mp4",
+     0.0,
+     1.0,
+     {
+      "at": 0,
+      "shows_line": "Usually, this is where you'd keep one hand on your bag the whole way, checking that your wallet is still there.",
+      "ai_request": "BR18"
+     }
+    ]
+   ],
+   "spare": [
+    [
+     "1hUA6R9yjX7w2k7eDhtBKJ--WZikdycEj",
+     7.58,
+     1.0
+    ]
+   ]
+  },
+  {
+   "vo": "V02_c3.mp3",
+   "broll": [
+    [
+     "154a9OPW1zqvjs4q-2ErQiuvuNpKQQnx1",
+     1.4,
+     1.0,
+     {
+      "at": 0,
+      "shows_line": "But your cards and cash aren't at the top of this bag."
+     }
+    ],
+    [
+     "1pwD5FXA8_dLwraTdrWKc0HJ8tZzzDD06",
+     3.3,
+     1.0,
+     {
+      "natural": true,
+      "at": 12,
+      "shows_line": "They're in the hidden pocket on the back, zipped"
+     }
+    ],
+    [
+     "1lJsFt50wgto7Fv61KsjqKZsPVp-Q80UZ",
+     0.6,
+     1.0,
+     {
+      "at": 21,
+      "shows_line": "and flat against your body,"
+     }
+    ],
+    [
+     "1HnsDPkkZX-lOWpGopf_hxxNmC_sMXx6g",
+     2.4,
+     1.0,
+     {
+      "at": 26,
+      "shows_line": "where you can feel them."
+     }
+    ]
+   ],
+   "spare": [
+    [
+     "16bugUA13UINTh8mGcl237pNZ8KnnVjjA",
+     8.51,
+     1.0
+    ],
+    [
+     "1f_9Fjvv6B2cnF8Z0lFf__xn_RJEvpLQ0",
+     7.75,
+     1.0
+    ],
+    [
+     "1vxD2_uEmihawSUj2aj3TZHmdJLEM2xCg",
+     158.98,
+     1.0
+    ]
+   ],
+   "proof": true
+  },
+  {
+   "vo": "V02_c4.mp3",
+   "broll": [
+    [
+     "1Rj3QE3QSg73kbPB1qCg7qo7az2SvQEPb",
+     4.9,
+     1.0,
+     {
+      "at": 0,
+      "shows_line": "Your phone has its own zip on the side,"
+     }
+    ],
+    [
+     "1J6TLYwW_SOJEzXCD09Doaw7w5n_WDVnx",
+     1.6,
+     1.0,
+     {
+      "at": 9,
+      "shows_line": "so you never open the whole bag in the crowd. You just keep walking."
+     }
+    ]
+   ],
+   "spare": [
+    [
+     "1JlS7-GlKLkqklk0xTO2jwXZ2VezE4us4",
+     3.15,
+     1.0
+    ],
+    [
+     "1SFyH5GX8_D2KC-VwVyqsKBOUi39tLaHi",
+     3.71,
+     1.0
+    ],
+    [
+     "1IZyntRG7-VHd01spVJms3AQObclRPzUn",
+     0.3,
+     1.0
+    ]
+   ],
+   "pace": "fast"
+  },
+  {
+   "vo": "V02_c5.mp3",
+   "broll": [
+    [
+     "1ilZ9dqBeQvmQrSO50lfGIQB5k65aMgw8",
+     0.2,
+     1.0,
+     {
+      "at": 0,
+      "shows_line": "And from the outside, nobody would guess."
+     }
+    ],
+    [
+     "1T-dMODm60gHJ4YV1QHowkhXwwQ8mSMs4",
+     0.6,
+     1.0,
+     {
+      "at": 7,
+      "shows_line": "There's no clip, no belt across the front,"
+     }
+    ],
+    [
+     "1U7pNA6kat0gXgGrpYE-2T7BjXkXS1eqK",
+     0.8,
+     1.0,
+     {
+      "at": 15,
+      "shows_line": "nothing that looks like travel gear."
+     }
+    ],
+    [
+     "1GQ2ZD0p_Gjpu6vmjXYAxMCOEJqfX1IL-",
+     2.6,
+     1.0,
+     {
+      "at": 21,
+      "shows_line": "Just a soft hobo bag with gold zips."
+     }
+    ]
+   ],
+   "spare": [
+    [
+     "1PVkO22H9kksbsI49gtx_m9_qbdmB8S5W",
+     11.8,
+     1.0
+    ],
+    [
+     "1Hh3iKPWqlovbmfcTAQ8_RsXqyxZhLypi",
+     0.56,
+     1.0
+    ]
+   ],
+   "pace": "slow"
+  },
+  {
+   "vo": "V02_c6.mp3",
+   "broll": [
+    [
+     "1Xj54eAB-FmwD5BYTrnrZDBHDk1rS7gmB",
+     0.3,
+     1.0,
+     {
+      "at": 0,
+      "shows_line": "So if you thought a safe bag had to look like gear,"
+     }
+    ],
+    [
+     "1zg2CRMvlkQjNlfLzjdEzt-hJG5uwdh6s",
+     3.4,
+     1.0,
+     {
+      "at": 12,
+      "shows_line": "this one changes your mind."
+     }
+    ],
+    [
+     "1YhwNw7JcsdFLXmpOvCeTDELVraU3Uicm",
+     0.2,
+     1.0,
+     {
+      "at": 17,
+      "shows_line": "It's the bag you'd pick anyway,"
+     }
+    ],
+    [
+     "18wOkQ9ToI66y133XanUgEZT0I4Q25Ea1",
+     7.0,
+     1.0,
+     {
+      "at": 23,
+      "shows_line": "and your cards ride flat against you."
+     }
+    ]
+   ],
+   "spare": [
+    [
+     "1AUluz7URPC6lpawt-o44jCxvTwO2K03Y",
+     4.73,
+     1.0
+    ],
+    [
+     "1_S0UvWZSIsuisD9-virT1ZPzijMaF-08",
+     6.39,
+     1.0
+    ]
+   ],
+   "pace": "slow"
+  },
+  {
+   "vo": "V02_c7.mp3",
+   "broll": [
+    [
+     "1v8gKfP9ZYsuh7w5yBwlInmv_-U-pY2x_",
+     6.8,
+     1.0,
+     {
+      "at": 0,
+      "shows_line": "Right now it's fifty percent off,"
+     }
+    ],
+    [
+     "1Y2oMC5e85phr54mvZG21xJhEj0dTaI2J",
+     6.4,
+     1.0,
+     {
+      "at": 6,
+      "shows_line": "with a matching wallet thrown in."
+     }
+    ],
+    [
+     "site/hobo_bag_colour_dark_sienna.jpg",
+     0,
+     1.0,
+     {
+      "zoom": [
+       1.0,
+       1.06
+      ],
+      "fit": "auto",
+      "fit_y": 0.3,
+      "at": 12,
+      "shows_line": "Tap the link below."
+     }
+    ]
+   ],
+   "spare": [
+    [
+     "1TeEFWPEZ_jATN9so2DZNeyg-mOPQe8jL",
+     10.56,
+     1.0
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "label",
+   "text": "HANDS FREE",
+   "block": 0,
+   "at": 0.1,
+   "dur": 1.8
+  },
+  {
+   "type": "tag",
+   "text": "HIDDEN BACK POCKET",
+   "block": 3,
+   "dur": 2.6,
+   "word": "hidden"
+  },
+  {
+   "type": "tag",
+   "text": "GOLD SIDE ZIPS",
+   "block": 4,
+   "at": 0.15,
+   "dur": 2.6
+  }
+ ],
+ "end_title": "The Luxury Hobo Bag",
+ "offer": {
+  "block": 7,
+  "word": "50",
+  "title": "50% OFF",
+  "sub": "+ FREE MATCHING WALLET"
+ },
+ "end_photo": "site/hobo_bag_colour_dark_sienna.jpg",
+ "end_offer": "50% OFF",
+ "keywords": [
+  "50%",
+  "free",
+  "pouch",
+  "wallet",
+  "hidden",
+  "pocket",
+  "leather",
+  "gift",
+  "christmas",
+  "hidden pocket"
+ ],
+ "spare_broll": [
+  [
+   "1_S0UvWZSIsuisD9-virT1ZPzijMaF-08",
+   1.46,
+   1.0
+  ],
+  [
+   "10ev2Mfet9vPJ-jRrxK4fdn2sr3BmTFTV",
+   29.8,
+   1.0
+  ],
+  [
+   "1f_uobOObpjWFcDK1U8yedlh19SJbAzZB",
+   1.49,
+   1.0
+  ],
+  [
+   "16bugUA13UINTh8mGcl237pNZ8KnnVjjA",
+   2.17,
+   1.0
+  ],
+  [
+   "1G6B5yfeTUCh6NAy_fq7kc37qoSOgVmKE",
+   2.65,
+   1.0
+  ]
+ ],
+ "music": {
+  "seed": 2
+ }
+}

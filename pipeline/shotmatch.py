@@ -8,12 +8,13 @@ a moment's tags against them (`score`). make_batch.ugc_board picks each phrase's
 
   python3 pipeline/shotmatch.py "Keys go in one gold side zip, phone in the other."     # -> the wants of a phrase
 """
+import os
 import re
 import sys
 
 # what a phrase asks for: tag -> (words that ask for it, weight). Specific features weigh most (a line about the clasp needs the clasp).
 WANT = {
-    "snap": (r"snaps?|clasps?|clicks?|magnet\w*|buckles?|fasten\w*|one[- ]hand|closures?|clos(?:e|es|ing)", 5),
+    "snap": (r"snaps?|clasps?|clicks?(?!\s+(?:buy|the link|here|below))|magnet\w*|buckles?|fasten\w*|one[- ]hand|closures?|clos(?:e|es|ing)", 5),
     "side_zip": (r"side zips?|gold (?:side )?zips?|zips? on (?:each|both|either) side|each side", 5),
     "zip": (r"zips?|zippers?|zipped|unzip\w*", 3),
     "zip_hand": (r"opens?|pull\w*|slides?|unzip\w*|open and close", 2),
@@ -31,7 +32,7 @@ WANT = {
     "leather": (r"leather|soft|scratch\w*|water[- ]resistant|stitch\w*|hardware|texture|grain|material|finish", 3),
     "pouch": (r"pouch\w*|matching", 4),
     "colours": (r"colou?rs?|shades?|red|brown|black|blue|gr[ae]y|burgundy|beige|ginger|chocolate", 3),
-    "cafe": (r"caf[eé]|coffee|latte|your table", 3),
+    "cafe": (r"caf[eé]|coffee|latte|your table", 4),
     "coffee": (r"coffees?|lattes?|cups?|tumblers?|takeaway|to-go", 4),           # (Julian 2026-11-04: 'one hand holds the coffee' shows the cup)
     "closing": (r"shut\w*|clos(?:e|es|ing)|press(?:es|ed)?|clicks? (?:shut|closed)|fasten\w*", 4),       # the act of closing it (a hand
     #                                                       at the clasp / zip), not a frame where the clasp is merely visible ('snap')
@@ -42,10 +43,21 @@ WANT = {
     "office": (r"desk|office|work|lunch", 2),
     "car": (r"car|driv\w*|travel\w*|trip|airport|flight|train|journey", 3),
     "shop": (r"shop\w*|store|checkout", 3),
-    "crowd": (r"crowd\w*|busy|rush hour|packed (?:train|platform|station|street|market)", 3),
+    "crowd": (r"crowd\w*|rush hour|packed (?:train|platform|station|street|market|high street)", 4),
     "door": (r"door|leaving|out the door|hurry", 2),
     "handheld": (r"by the handle|by its handle|in your hand", 2),
     "outdoor": (r"outside|outdoors?|park|garden|sunshine|weekend", 2),
+    # scenes and things a line names that the picture must show (owner 2026-11-24, after B054-B056: "if she says tote, a tote should
+    # be shown, but our bag is showing"; before this a line about a place was free and got any packing shot). Only AI scene clips and
+    # clips labelled with these tags answer them; a photo / unlabelled clip under them is 'unverified'.
+    "station": (r"stations?|platforms?|trains?|ticket gates?|the gate", 4),
+    "market": (r"(?:christmas )?markets?|stalls?", 4),
+    "till": (r"till|checkout|card reader|counter|queue\w*", 4),
+    "party": (r"part(?:y|ies)|dinner (?:out|party)|restaurant", 4),      # ('work, errands, dinner' is a list of plans, not a scene)
+    "tree": (r"(?:christmas )?tree", 4),
+    "gift": (r"gifts? box|gift[- ]wrap\w*|presents?|wrap(?:ped|ping)? (?:it|them)|the lid|box open|unwrap\w*", 4),
+    "tote": (r"totes?", 5),
+    "night": (r"tonight|the night|bedroom|suitcase|before a (?:christmas )?trip", 4),
 }
 # what a chapter's feature tag asks for ('ONE-HAND CLASP' -> the clasp), always on top of the words of the phrase
 FEATURE = [
@@ -97,6 +109,8 @@ def wants(text, feature=None, show=()):
     (a strategist's own cue: ['snap', 'hand']) at CHAPTER_SHARE of their weight. A phrase with 'open' or 'close' only counts them with a
     zip / snap word nearby (a bag 'opens' everywhere)."""
     text = re.sub(r"\bblack friday\b|\bcyber monday\b", " ", text or "", flags=re.I)   # ('Black Friday' is no colour)
+    text = re.sub(r"\bno (?:\w+ )?(?:clips?|buckles?|clasps?|snaps?|magnets?)\b", " ", text, flags=re.I)   # ('no plastic clips, no
+    #                                                     bulky buckles' names what the bag does NOT have: no clasp shot, B065 P02)
     w = {t: WANT[t][1] for t, rx in _RE.items() if rx.search(text)}
     if not ({"zip", "side_zip", "snap", "pocket"} & set(w)):
         w.pop("zip_hand", None)
@@ -170,7 +184,35 @@ def moment_index(path=None):
             rows = []
         _IDX[path] = {str(r.get("id")): [(float(m.get("t", 0)), set(m.get("tags") or ()), m.get("q", "good")) for m in r.get("moments") or []]
                       for r in rows if r.get("id") and r.get("moments")}
+        for k, v in bank_moments(os.path.join(os.path.dirname(path), "clip_bank.json")).items():
+            _IDX[path].setdefault(k, v)
     return _IDX[path]
+
+
+def bank_moments(path):
+    """{clip id: [(t, tags, q)]} of the hand-picked clip_bank.json clips, which clip_index.json does not label: the tags their own
+    note and key speak of, at each vetted moment ('good') or spread over the clip. Before this a bank clip under a feature line was
+    always 'unverified' (Julian's call 2026-11-20: 'some clips are not matching the subtitles'; B052's unverified shots were all bank
+    clips). A clip marked "never" (a face in frame) carries no labels: it stays unverified and is never picked anyway."""
+    import json
+    try:
+        bank = json.load(open(path))
+    except (OSError, ValueError):
+        return {}
+    out = {}
+    for sec, d in bank.items():
+        if sec == "winner_raws" or not isinstance(d, dict):
+            continue
+        for key, e in d.items():
+            if not isinstance(e, dict) or not e.get("id") or e.get("never"):
+                continue
+            tags = tags_of_text(f"{e.get('notes') or ''} {key.replace('_', ' ')}")
+            if not tags:
+                continue
+            dur = float(e.get("dur") or 0)
+            ts = [float(t) for t in e.get("good") or []] or [dur * k / 4 for k in range(4)] if dur else [0.0]
+            out[str(e["id"])] = [(t, set(tags), "good") for t in ts]
+    return out
 
 
 def src_key(src):
@@ -180,9 +222,35 @@ def src_key(src):
     return b.rsplit(".", 1)[0] if "." in b else b
 
 
+SCENES = {"station", "market", "till", "party", "tree", "gift", "tote", "night", "crowd", "cafe"}   # place / thing wants: the real
+#                              library rarely has them; an AI scene clip of that scene answers them (ai_tags), the blocker judges them
+AI_TAGS = {}                 # {src: tags} of the batch's AI scene clips (ai_tags(out)): what the scene's own description shows
+
+
+def ai_tags(out):
+    """{'ai/clips/ACnn_c.mp4': tags} of a batch's AI scene clips, read from ai_needed.json: the clip's tags and its scene's own words
+    (scene_text: the strategist's / rework scene, never the keep-the-real-bag text, which names straps and zips of every bag)."""
+    import json
+    import os
+    try:
+        need = json.load(open(os.path.join(out, "ai_needed.json")))
+    except (OSError, ValueError):
+        return {}
+    st = {s["id"]: s for s in need.get("stills") or []}
+    res = {}
+    for c in need.get("clips") or []:
+        s = st.get(c.get("start")) or {}
+        txt = " ".join([str(c.get("scene") or "").replace("_", " "), " ".join(c.get("tags") or ()), s.get("scene_text") or "",
+                        c.get("scene_text") or ""])
+        res[f"ai/clips/{c['id']}_c.mp4"] = tags_of_text(txt) | set(c.get("tags") or ()) & set(WANT)
+    return res
+
+
 def shows(src, start, dur, speed=1.0, idx=None):
     """The tags the picture of a shot shows (the clip from `start` for dur*speed s), or None when the source has no labels (a photo,
-    an AI clip, a new product's clip, a presenter take): then the shot is unverified."""
+    a new product's clip, a presenter take): then the shot is unverified. An AI scene clip shows its scene (AI_TAGS)."""
+    if str(src) in AI_TAGS:
+        return set(AI_TAGS[str(src)])
     ms = (idx if idx is not None else moment_index()).get(src_key(src))
     if not ms:
         return None
@@ -197,8 +265,8 @@ def shows(src, start, dur, speed=1.0, idx=None):
 
 
 # what else shows a want well enough (a line about the compartments over a hand at the inner zip pocket is the right picture)
-ALSO = {"inside": {"pocket", "packing", "zip_hand"}, "pocket": {"inside"}, "packing": {"inside", "pocket"}, "lock": {"zip", "side_zip", "zip_hand"},
-        "strap": {"worn"}, "side_zip": {"zip"}, "zip": {"side_zip", "zip_hand"}, "zip_hand": {"zip", "side_zip"}, "tie": {"placed"},
+ALSO = {"inside": {"pocket", "packing", "zip_hand"}, "pocket": {"inside", "pouch"}, "packing": {"inside", "pocket"}, "lock": {"zip", "side_zip", "zip_hand"},
+        "strap": {"worn"}, "side_zip": {"zip"}, "zip": {"side_zip", "zip_hand"}, "zip_hand": {"zip", "side_zip"}, "tie": {"placed", "gift"},
         "pouch": set(), "snap": set(), "leather": {"hero"}}
 
 
@@ -263,7 +331,47 @@ def audit_lines(rows):
     return bad, unv
 
 
+def coverage(lf, idx=None, skip=()):
+    """How much of a rendered video's narration has a picture that shows what is said (owner 2026-12-08: "whatever the narrator is
+    saying is not matching the video ... very minimum part"). Every spoken shot is one of: 'match' (its labels answer the line's specific
+    wants), 'mismatch', 'planned' (the spec's segment carries `shows_line`: an AI b-roll clip made for exactly that line, or a library
+    shot the edit director picked for it by eye), 'unchecked' (a story line no label can judge and nobody planned a picture for: the
+    random b-roll the owner sees). Returns {spoken, match, planned, mismatch, unchecked (seconds), share (match+planned / spoken),
+    rows}."""
+    t, words = 0.0, lf.get("transcript") or []
+    acc = dict(spoken=0.0, match=0.0, planned=0.0, mismatch=0.0, unchecked=0.0)
+    rows = []
+    for s in lf.get("segments") or []:
+        L = float(s.get("dur") or 0)
+        a, b = t, t + L
+        t = b
+        src = str(s.get("src") or "")
+        if not L or src in skip or src.startswith("talk/") or "/talk/" in src:
+            continue
+        said = said_in(words, a, b)
+        if not said or OFFER_RX.search(said):
+            continue
+        acc["spoken"] += L
+        tg = shows(src, s.get("start", 0), L, s.get("speed", 1.0), idx)
+        v, sp = verify(tg, said)
+        kind = "planned" if s.get("shows_line") else ("match" if sp and v == "ok" else "mismatch" if v == "mismatch" else
+                                                     "unchecked")
+        acc[kind] += L
+        rows.append(dict(at=round(a, 2), dur=round(L, 2), words=said, kind=kind, src=src_key(src)[:24]))
+    acc = {k: round(v, 1) for k, v in acc.items()}
+    acc["share"] = round((acc["match"] + acc["planned"]) / acc["spoken"], 3) if acc["spoken"] else 1.0
+    acc["rows"] = rows
+    return acc
+
+
 if __name__ == "__main__":
+    if sys.argv[1:2] == ["--coverage"]:       # python3 pipeline/shotmatch.py --coverage $OUT/_<name>_longform.json ...
+        import json as _j
+        for f in sys.argv[2:]:
+            c = coverage(_j.load(open(f)))
+            print(f"{os.path.basename(f)[:60]}: {c['share']:.0%} of {c['spoken']:.0f}s narration shows what is said "
+                  f"(match {c['match']}s, planned {c['planned']}s, mismatch {c['mismatch']}s, unchecked {c['unchecked']}s)")
+        sys.exit(0)
     import json as _json
     if sys.argv[1:2] == ["--audit"]:          # python3 pipeline/shotmatch.py --audit $OUT/_<name>_longform.json
         for f in sys.argv[2:]:

@@ -24,7 +24,9 @@ experience, no health / medical claims):
     "id": "P01", "slug": "whatfits", "title": "Pack it for the whole day", "big_idea": "one sentence",
     "why_new": "what no earlier batch did (angle / hook / picture / structure)",
     "structure": "one_moment" (data/story_structures.json) | "<an id of your own>" with "structure_name": "...", "shape": ">= 60 chars",
-    "hooks": [{"text": "<= 14 words", "type": "promise|superlative|question|problem|price", "label": "ON-SCREEN LABEL (<= 3 words)",
+    "format": "closer" (optional: the 25-35 s offer video of the winner 190-H3; 3-6 chapters, 75-120 words, the offer from the first
+              line, how to get it, the sale's real end date; no story structure or presenter; else the 55-80 s story video),
+    "hooks": [{"text": "<= 14 words", "type": "promise|superlative|question|problem|price|warning", "label": "ON-SCREEN LABEL (<= 3 words)",
                "show": ["packing", "inside"]}, ... 4 in all (H1 is the main one, they differ in type and words)],
     "chapters": [{"kind": "point|proof|objection|offer", "text": "1-5 short sentences, one voice take", "tag": "SMART COMPARTMENTS" | null,
                   "number": null | 1, "show": ["inside", "packing"]  (what the picture must SHOW while this is said: footage_index.TAGS),
@@ -53,6 +55,28 @@ experience, no health / medical claims):
     "scene": {"colour": "Burgundy", "ref": "optional site photo (a back view)", "prompt": "what the picture shows: setting, props, light"}
  }]
 }
+IMAGE PROJECTS (Wouter 2026-12-07: 1 project = 4 variations; owner 2026-12-15): a statics-only batch groups its statics in fours:
+    "image_project": "I01", "image_title": "keys in the side zip" (Drive: Statics/I01 – <title>/), "ref_pin": "<the Pinterest pin
+    this design follows: docs/references/statics/... or $OUT/refs/...>", and on the project's first static "copy": {"primary_text_1":
+    "<= 125 chars, the story's hook", "primary_text_2": "3-5 lines: the fix, 1-2 facts, the offer", "headline_1": "<= 40",
+    "headline_2": "<= 40", "description": "<= 30"} (the Meta copy of all 4 tells the pictures' story). One project = ONE story (same story, feature and idea) in 4
+    DIFFERENT designs (a different layout / look / format each, each from its own pin); the projects of a batch tell different stories.
+POSTER statics (layout "poster", owner 2026-12-08: "the statics are fully AI generated and look really bad ... not 3D, use 2D: put the
+bag and make the text and everything do the work, or put some graphics"; sheets from that day: EVERY static is a poster or a real
+layout, never ad / concept / an AI story scene). The real white-backdrop packshot, cut out, on a flat designed page (poster_statics.py;
+references: docs/research/2026-12-pinterest-statics.md, fresh ones each batch: python3 pipeline/pinterest_refs.py --out $OUT/refs):
+    {"id": "S01", "layout": "poster", "look": "bigword|letter|callout|split|bigpct|paper|poster", "story": "gift", "idea": "...",
+     "headline": "the story line, 3-8 words", "sub": "optional second line", "colour": "Burgundy" (which packshot; optional),
+     "palette": "pine|cranberry|cream|blush|butter|cocoa|sage|snow|red" (optional),
+     "word": "HERS" (bigword: ONE word of 2-6 letters set giant behind the bag; letter: a word with an O, the bag stands in for it:
+              "MOM", "LOVE", "GO"; split: the product name set vertical),
+     "points": [{"x": 0.8, "y": 0.2, "text": "a zip on each side"}, ...] (callout: 2-3, x / y = where on the bag, 0-1, <= 6 words),
+     "ticks": ["Gold side zips", "Seven pockets", "Wallet included"] (split: 3, <= 4 words each)}
+  bigword: the giant word tone on tone, the bag over it, the headline under it, the % sticker; letter: "M[bag]M" + the headline in
+  italic + the sub + the % pill; callout: a serif headline, the bag, handwritten labels on thin lines, the % pill; split: two-tone page,
+  the name vertical in the dark strip, the headline in bold caps, 3 ticks, the % big; bigpct: the % in giant numerals, the bag over it,
+  the headline; paper: the bag in a taped polaroid, the headline on a sticky note in handwriting, a torn strip with the %; poster: a
+  street-poster question in bold caps (the headline), the bag, the sub in bold caps, the % sticker. Each look at most twice a batch.
 STORY statics (layout "story", 2026-11-04 "very basic, not top tier"): the layered anatomy of the DTC statics that keep running,
 set by our renderer in exact type over the photo of the moment (brand_statics.l_story):
     {"id": "S03", "layout": "story", "look": "hook|quote|list|versus|stack", "story": "problem_fix", "feature": "GOLD SIDE ZIPS",
@@ -105,7 +129,7 @@ import sys
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 
-LAYOUTS = ("ad", "story", "concept", "studio", "native", "quotes", "value", "offer", "stars", "colours", "checklist", "gifts", "bundle")
+LAYOUTS = ("poster", "ad", "story", "concept", "studio", "native", "quotes", "value", "offer", "stars", "colours", "checklist", "gifts", "bundle")
 SALE_LAYOUTS = ("gifts", "bundle")                   # only while a sale campaign runs (campaign.py): its free gifts / 2-3 bags together
 
 
@@ -116,13 +140,17 @@ def sale_campaign(theme, day=None):
     c = campaign.active(mb().pick_theme(theme or ""), day)
     compliance.use_campaign(c)
     return c
-HOOK_TYPES = ("promise", "superlative", "question", "problem", "price")
+HOOK_TYPES = ("promise", "superlative", "question", "problem", "price", "warning")   # warning: "Don't buy X until ...", "Once this is gone ..."
+#                                                      (the 30-day winners 190 and 198: all ten of their openings are warnings)
 MAX_MOTION = 6                                         # motion stills a batch at most (ai_gen.MAX_MOTION; ~9 credits each)
 MOTION_PEOPLE = re.compile(r"\b(?:woman|women|man|men|person|people|girl|she|he|her|his|hands?|fingers?|face|someone|somebody)\b", re.I)
 MOTION_BAG = re.compile(r"\b(?:bags?|handbags?|hobo|purses?|zips?|zippers?|straps?|pouch)\b", re.I)   # (the motion line never names the bag)
 MAX_HOOK_WORDS = 14
 MAX_CHAPTER_WORDS, MAX_SENTENCES = 70, 5            # (the script engine's own limits are 45 / 3: a strategist's story needs more room)
 WORDS = (170, 285)                                   # the whole script: 55-80 s at 185-215 wpm
+CLOSER_WORDS, CLOSER_CHAPTERS = (75, 120), (3, 6)   # a closer (format "closer"): 25-35 s, the offer from the first line (190-H3, 27 s)
+DEADLINE = re.compile(r"\b(?:30(?:th)?|thirtieth) (?:of )?november\b|\bnovember (?:30|thirtieth)\b|\bcyber monday\b|"
+                      r"\b(?:14(?:th)?|fourteenth) (?:of )?december\b", re.I)   # the sale's real end / the Christmas order-by date
 PRES_WORDS, PRES_CHAPTER_WORDS = (135, 205), 36      # a presenter's script: 55-80 s at her 2.5 words a second; one take of at most 15 s
 CAMS = ("open", "both", "close", "full", "none")
 FACE_WORDS = re.compile(r"\b(face|faces|smil\w+|looking at (?:the )?camera|portrait|selfie|eyes|mouth|lips|mannequin|sunglasses)\b", re.I)
@@ -139,7 +167,7 @@ NEW_FORMATS = ((3, 1),)                               # (ad statics in the batch
 OFFER_FROM = "2026-11-04"                              # Wouter 2026-11-04 'don't have the offer on it': every static shows the offer
 STATIC_STORY_FROM = "2026-11-04"                       # the team 2026-11-04 on the 9 offer-led samples ('story is not enough'):
 #                                                       every static tells a story next to the offer (ideas.check, sheets from this day)
-STORY_LAYOUTS = ("ad", "story", "concept", "studio", "native")   # the layouts whose words the strategist writes: each names its story
+STORY_LAYOUTS = ("poster", "ad", "story", "concept", "studio", "native")   # the layouts whose words the strategist writes: each names its story
 STORY_LOOKS = ("hook", "quote", "list", "versus", "stack")   # layout `story` (brand_statics.l_story): the long-running DTC static anatomy
 STORY_SELF = {"quotes": "proof", "stars": "proof", "checklist": "proof", "value": "value", "bundle": "value", "gifts": "gift"}  # (their own reason)
 NO_STORY = ("offer", "colours")                        # the offer / the colours alone: at most one a batch
@@ -161,6 +189,14 @@ STORY_MAX_FEATURES = 3                               # features one video may ta
 PROOF_TAGS = {"zip", "zip_hand", "side_zip", "snap", "lock", "pocket", "packing", "strap", "tie", "inside"}   # a movement the shot proves
 PEOPLE_TAGS = {"worn", "walking"}                    # the bag on a person
 STILL_TAGS = {"hero", "placed", "colours"}           # the bag just sitting there: never a hook's opening picture
+NO_OFFER_HOOK_FROM = "2026-11-24"
+STORY_SYSTEM_FROM = "2026-12-08"   # sheets from this day remake a named winner (docs/STORY_SYSTEM.md, owner 2026-12-08)
+POSTER_FROM = "2026-12-08"      # owner 2026-12-08 ("fully AI generated ... look really bad", "see the hand ... not even real"): sheets
+#                                 from this day: no AI static with a person or a hand; ads on GPT Image 2.6 high, product-only; posters 2D
+POSTER_LOOKS = ("bigword", "letter", "callout", "split", "bigpct", "paper", "poster")
+POSTER_PALETTES = ("pine", "cranberry", "cream", "blush", "butter", "cocoa", "sage", "snow", "red")
+DESIGNED_STATICS_FROM = "2026-12-07"   # sheets from this day: no video-frame statics (native, a story without its own scene)   # sheets from this day: no hook opens on the offer or asks to buy (owner 2026-11-24)
+CTA_WORDS = re.compile(r"\btap\b|\blink\b|\bshop now\b|\bbuy now\b|\border (?:now|today|yours)\b|\bget yours\b|\bclaim\b", re.I)
 PRICE_WORDS = re.compile(r"\d+\s?%|\bpercent\b|\bhalf[- ]price\b|\bsale\b|\bblack friday\b|\bcyber monday\b|\bdiscount\w*|\$\s?\d|"
                          r"\bbundles?\b|\bprices?\b|\bfree (?:gifts?|shipping|pouch|wallet|jewell?e?ry)", re.I)
 
@@ -267,8 +303,15 @@ def story_problems(p, pid, pr, cov, keys, slib, P, W, date=""):
         P.append(f"{pid}: hooks {', '.join(f'H{k}' for k in priced)} open the presenter's video on the sale: a UGC host does not open "
                  f"with Black Friday or the % (Julian 2026-11-05: 'less aggressive'; B028 P02 H4 'Black Friday prices are live now' had the "
                  f"project's lowest hook rate, 33%); open on the moment, the sale is the close")
-    if len(priced) > 1:
-        P.append(f"{pid}: hooks {', '.join(f'H{k}' for k in priced)} open on the price: one price hook at most, the others a moment or a question")
+    maxp = int((_rules("hooks") or {}).get("offer_hooks_max", 0)) if (date or "") >= NO_OFFER_HOOK_FROM else 1
+    if len(priced) > maxp:            # (owner 2026-11-24: "the hook should not be a CTA"; a story opens the story, the offer is its end)
+        P.append(f"{pid}: hooks {', '.join(f'H{k}' for k in priced)} open on the price or the sale: " +
+                 ("one price hook at most, the others a moment or a question" if maxp == 1 else f"{maxp} price hooks at most" if maxp else "a hook never opens on the offer (owner 2026-11-24: 'the hook should not be a CTA'); "
+                  "open on the situation, the tension or a question; the % and the sale come in the last chapter"))
+    cta = [] if (date or "") < NO_OFFER_HOOK_FROM else [k for k, h in enumerate(hooks[:4], 1) if CTA_WORDS.search(h.get("text") or "") or CTA_WORDS.search(h.get("label") or "")]
+    if cta:
+        P.append(f"{pid}: hooks {', '.join(f'H{k}' for k in cta)} ask the viewer to buy (tap / link / shop / order): the call to action "
+                 f"belongs to the end only (owner 2026-11-24)")
     if (date or "") >= SOFT_OPEN_FROM:
         soft = priced if pres else [k for k in priced if k == 1]
         if soft:
@@ -305,6 +348,52 @@ def story_problems(p, pid, pr, cov, keys, slib, P, W, date=""):
                      f"({', '.join(sorted(PROOF_TAGS))})")
         if pres and c.get("cam") == "full":
             P.append(f"{pid}: a proof shot is footage: its chapter's cam cannot be 'full'")
+    return feats[0] if feats else None
+
+
+def closer_problems(p, pid, pr, cov, keys, P, W, date=""):
+    """The rules of a closer (format "closer", the 30-day winner 190-H3: 27 s, $19.9k, 2026-11-06): the offer from the first line, how
+    to get it, the sale's real end date, the bag shown doing something. It replaces the story rules (a closer IS the offer, so the
+    price may be in every chapter and in every hook); it keeps the truth rules (the % said, a real deadline, at most 3 features)."""
+    chs, hooks = p.get("chapters") or [], p.get("hooks") or []
+    body = [c for c in chs if c.get("kind") != "offer"]
+    if p.get("presenter"):
+        P.append(f"{pid}: a closer is a voice over the real bag (190-H3): no presenter")
+    if not any(h.get("type") == "warning" for h in hooks[:4]):
+        W.append(f"{pid}: no warning hook: all ten openings of the winners 190 and 198 are warnings ('Once this is gone ...', "
+                 f"'Do not buy ... until ...')")
+    if (date or "9999") < DESIGNED_STATICS_FROM and not any(DEADLINE.search(c.get("text") or "") for c in chs):   # (from 2026-12-07
+        #                                      Julian: no dates at all: a closer's urgency is the offer itself, never a deadline)
+        P.append(f"{pid}: a closer says when the sale really ends ('the sale ends on the thirtieth of November'; for a gift, 'order by "
+                 f"the fourteenth of December for the best chance before Christmas'): never 'today' or 'tonight' before the last day")
+    feats = []
+    for c in body:
+        for t in features_in(c.get("text"), keys) + ([c["tag"]] if c.get("tag") in {k[0] for k in keys} else []):
+            if t not in feats:
+                feats.append(t)
+    if len(feats) > STORY_MAX_FEATURES:
+        P.append(f"{pid}: {len(feats)} features ({', '.join(feats)}): a closer names at most {STORY_MAX_FEATURES} (190-H3 names none)")
+    firsts = []
+    for k, h in enumerate(hooks[:4], 1):
+        sh = h.get("show") or []
+        if not sh or sh[0] in STILL_TAGS:
+            P.append(f"{pid} H{k}: the hook opens on {sh[0] if sh else 'nothing'!r}: show the bag doing something (a movement or a person: "
+                     f"{', '.join(sorted(PROOF_TAGS | PEOPLE_TAGS))})")
+        firsts.append(sh[0] if sh else None)
+    if len([f for f in firsts if f]) != len({f for f in firsts if f}):
+        P.append(f"{pid}: the hooks open on the same picture ({', '.join(str(f) for f in firsts)}): four hooks, four different first `show` tags")
+    if not any(set(c.get("show") or []) & PEOPLE_TAGS for c in body) and cov and max(cov.get(t, [0])[0] for t in PEOPLE_TAGS) >= MIN_MOMENTS:
+        P.append(f"{pid}: show the bag on a person (worn / walking) in at least one chapter")
+    off = [c for c in chs if c.get("kind") == "offer"]
+    if off and offer_word_ok(off[-1].get("text"), pr) is False:
+        pct = re.sub(r"\D", "", str(pr["offer"]["badge"]["big"]))
+        P.append(f"{pid}: the offer chapter must say the {pct}% ('{pct} percent' or the number in words): the offer card shows when "
+                 f"that word is said")
+    if len([c for c in body if c.get("proof_shot")]) > 1:
+        P.append(f"{pid}: a closer holds one proof shot at most")
+    for c in body:
+        if c.get("proof_shot") and not set(c.get("show") or []) & PROOF_TAGS:
+            P.append(f"{pid}: the proof shot ({(c.get('text') or '')[:30]!r}...) needs a movement ({', '.join(sorted(PROOF_TAGS))})")
     return feats[0] if feats else None
 
 
@@ -460,8 +549,8 @@ def footage_problem(text, tag, cov, pr):
     what else shows it: shotmatch.ALSO) has fewer good labelled moments for the product than the rulebook's minimum. Then the video
     would put a stand-in under the line (owner 2026-11-05: footage that does not match the captions must never happen)."""
     import shotmatch
-    sp = shotmatch.specific_wants(text, tag)
-    if not sp:
+    sp = {t: w for t, w in shotmatch.specific_wants(text, tag).items() if t not in shotmatch.SCENES}
+    if not sp:                        # (a scene the line names: an AI scene clip shows it; the render blocker checks it, 2026-11-24)
         return None
     need = int(FOOTAGE_RULES.get("min_moments_for_show_tag", MIN_MOMENTS))
     best = {t: max([cov.get(t, [0])[0]] + [cov.get(x, [0])[0] for x in shotmatch.ALSO.get(t, ())]) for t in sp}
@@ -518,6 +607,44 @@ def ad_problems(s, sid, lib, P, W, items):
         W.append(f"{sid}: the {fmt.get('id')} format has nobody in the picture, but the scene names a person: ai_gen tells the model nobody is there")
 
 
+def poster_problems(s, sid, P, W, items):
+    """A 2D poster static (poster_statics.py): a known look, its words short enough to set big, the look's own parts."""
+    lk = s.get("look")
+    if lk not in POSTER_LOOKS:
+        P.append(f"{sid}: look {lk!r}: one of {', '.join(POSTER_LOOKS)}")
+        return
+    if s.get("palette") and s["palette"] not in POSTER_PALETTES:
+        P.append(f"{sid}: palette {s['palette']!r}: one of {', '.join(POSTER_PALETTES)}")
+    if not s.get("headline"):
+        P.append(f"{sid}: headline: the story line the poster sets (3-8 words)")
+    w = str(s.get("word") or "").strip()
+    if lk in ("bigword", "letter"):
+        if not re.fullmatch(r"[A-Za-z']{2,6}", w):
+            P.append(f"{sid}: word: ONE word of 2-6 letters (bigword: set giant behind the bag; letter: the bag stands in for its O)")
+        elif lk == "letter" and "O" not in w.upper():
+            P.append(f"{sid}: word {w!r} has no O: the bag stands in for the O ('MOM', 'LOVE', 'GO')")
+    if w:
+        items.append(dict(where=f"{sid} word", text=w, source="ours"))
+    if lk == "callout":
+        pts = s.get("points") or []
+        if not 2 <= len(pts) <= 3 or not all(isinstance(p, dict) and 0 <= p.get("x", -1) <= 1 and 0 <= p.get("y", -1) <= 1
+                                             and p.get("text") and nwords(p["text"]) <= 6 for p in pts):
+            P.append(f"{sid}: points: 2-3 {{x, y, text}} (x / y 0-1 on the bag, text <= 6 words)")
+        for p in pts:
+            if isinstance(p, dict) and p.get("text"):
+                items.append(dict(where=f"{sid} point", text=p["text"], source="ours"))
+    if lk == "split":
+        tk = s.get("ticks") or []
+        if len(tk) != 3 or any(nwords(t) > 4 for t in tk):
+            P.append(f"{sid}: ticks: 3 short lines (<= 4 words each)")
+        for t in tk:
+            items.append(dict(where=f"{sid} tick", text=t, source="ours"))
+    lim = {"bigword": 8, "letter": 8, "callout": 6, "split": 4, "bigpct": 8, "paper": 8, "poster": 6}[lk]   # (letter: an italic 58 px line
+    # over two lines like bigword's 62; B074 S11 set a 7-word verbatim review there at full size, 2026-12-16)
+    if s.get("headline") and nwords(s["headline"]) > lim:
+        P.append(f"{sid}: headline over {lim} words for the {lk} look (it is set big: say less)")
+
+
 def static_story_problems(stats, pr, P, W):
     """Every static tells a story next to the offer (the team 2026-11-04 on the 9 offer-led samples: 'story is not enough'): a static
     whose words the strategist writes names its `story` (a type of data/static_formats.json 'stories') and, for a feature story, the
@@ -548,7 +675,16 @@ def static_story_problems(stats, pr, P, W):
     bare = [s.get("id") or "?" for s in stats if s.get("layout") in NO_STORY]
     if len(bare) > 1:
         P.append(f"statics: {', '.join(bare)} show the offer / the colours alone, no story: at most one a batch")
+    groups = {}                       # image projects (owner 2026-12-15): 4 designs of ONE story count as one story in the mix
+    for s in stats:
+        if s.get("image_project"):
+            groups.setdefault(s["image_project"], s)
+    if groups:
+        kinds = [g.get("story") for g in groups.values() if g.get("story") in kinds_lib]
+        stats = list(groups.values())
     need = 3 if len(stats) >= 6 else 2 if len(stats) >= 3 else 1
+    if groups:
+        need = min(3, len(stats))
     if kinds and len(set(kinds)) < need:
         P.append(f"statics: {len(set(kinds))} story type(s) ({', '.join(sorted(set(kinds)))}): at least {need} in a batch of {len(stats)} "
                  f"(a moment, a problem and its fix, proof, the gift, the value, the ways to wear)")
@@ -562,6 +698,69 @@ def static_story_problems(stats, pr, P, W):
     for f in sorted(set(feats)):
         if feats.count(f) > cap:
             P.append(f"statics: {feats.count(f)} statics tell the {f} story, at most {cap}: spread the stories over the features")
+
+
+def image_project_problems(stats, P, W):
+    """IMAGE PROJECTS (Wouter 2026-12-07: 1 project = 4 variations; owner 2026-12-15: "make them unique to each other. The four
+    variations ... should feel like variations, but in the design sense, it should be different"): a statics-only batch groups its
+    statics as "image_project": "I01" (+ "image_title"); one project = ONE story (same story type, feature, idea) in 4 designs, each
+    following its own Pinterest reference ("ref_pin": the pin's file under docs/references/statics/ or $OUT/refs/); the projects of a
+    batch tell different stories."""
+    groups = {}
+    for s in stats:
+        if s.get("image_project"):
+            groups.setdefault(s["image_project"], []).append(s)
+    if not groups:
+        return
+    loose = [s.get("id") or "?" for s in stats if not s.get("image_project")]
+    if loose:
+        P.append(f"statics: {', '.join(loose)} belong to no image project: in an image-project batch every static has \"image_project\"")
+    pins = {}
+    for g, ss in sorted(groups.items()):
+        if not re.fullmatch(r"I\d{2}", g):
+            P.append(f"{g}: image_project ids are I01, I02 ...")
+        if len(ss) != 4:
+            P.append(f"{g}: {len(ss)} statics: an image project is one idea in 4 variations (Wouter 2026-12-07)")
+        if not any(isinstance(s.get("copy"), dict) and s["copy"].get("primary_text_1") for s in ss):
+            P.append(f"{g}: no \"copy\" block (primary_text_1, primary_text_2, headline_1, headline_2, description) on the project's "
+                     f"first static: the 4 designs share copy that tells THEIR story (B068 QA 2026-12-15: the template copy ran a gift "
+                     f"line over the keys picture)")
+        for s in ss:                      # the copy block meets Meta's limits here, not first at plan (B072: an emoji in primary_text_1)
+            c = s.get("copy") if isinstance(s.get("copy"), dict) else {}
+            for f, lim in (("primary_text_1", 125), ("headline_1", 40), ("headline_2", 40), ("description", 30)):
+                t = str(c.get(f) or "")
+                if len(t) > lim:
+                    P.append(f"{s.get('id')}: copy {f} is {len(t)} characters (max {lim})")
+                if re.search(r"[\U0001F300-\U0001FAFF\u2600-\u27BF]", t):
+                    P.append(f"{s.get('id')}: copy {f} has an emoji (only primary_text_2 may carry 1-2)")
+        if not any(s.get("image_title") for s in ss):
+            W.append(f"{g}: no image_title (the project's name in Drive and the tracker: 'I01 – <title>')")
+        for key in ("story", "feature"):
+            vals = {str(s.get(key) or "").upper() for s in ss}
+            if len(vals) > 1:
+                P.append(f"{g}: its variations differ in {key} ({', '.join(sorted(v or '-' for v in vals))}): one project = ONE "
+                         f"story in 4 designs; a different story is another image project")
+        designs = [(s.get("layout"), s.get("look") or s.get("format")) for s in ss]
+        for d in sorted(set(designs), key=str):
+            if designs.count(d) > 1:
+                P.append(f"{g}: {designs.count(d)} variations share the design {d[0]}/{d[1]}: each variation is a different design "
+                         f"(owner 2026-12-15: 'in the design sense, it should be different')")
+        for s in ss:
+            pin = s.get("ref_pin")
+            if not pin:
+                P.append(f"{s.get('id')}: ref_pin: the Pinterest reference this design follows (owner 2026-12-15: ideas from Pinterest)")
+            else:
+                pins.setdefault(pin, []).append(s.get("id"))
+    for pin, ids in pins.items():
+        if len(ids) > 1:
+            P.append(f"statics: {', '.join(ids)} follow the same Pinterest reference {pin}: one reference per design")
+    seen = {}
+    for g, ss in sorted(groups.items()):
+        k = (str(ss[0].get("story")), str(ss[0].get("feature") or "").upper())
+        if k in seen:
+            P.append(f"{g}: tells the same story as {seen[k]} ({k[0]}{' / ' + k[1] if k[1] else ''}): the image projects of a batch are "
+                     f"unique to each other (owner 2026-12-15)")
+        seen.setdefault(k, g)
 
 
 def story_static_problems(s, sid, pr, P, W, items):
@@ -671,10 +870,26 @@ def check(sheet, pr, n_projects=None, n_statics=None, exclude=None, day=None):
     for p in projs:
         pid = p.get("id") or "?"
         where = f"{pid}"
-        if story:
+        closer = p.get("format") == "closer"
+        if p.get("format") not in (None, "closer"):
+            P.append(f"{pid}: format {p.get('format')!r} (none = the story video, or \"closer\")")
+        if closer:
+            closer_problems(p, pid, pr, cov, keys, P, W, sheet.get("date") or day or "")
+        elif story:
             lead = story_problems(p, pid, pr, cov, keys, slib, P, W, sheet.get("date") or "")
             if lead:
                 leads.setdefault(lead, []).append(pid)
+        susan = p.get("speaker") == "susan"     # (owner 2026-12-08: "yes use susan": the client-approved maker speaks as herself)
+        if p.get("speaker") not in (None, "narrator", "susan"):
+            P.append(f"{pid}: speaker {p.get('speaker')!r} (narrator, or susan for a remake of a Susan winner)")
+        if (sheet.get("date") or day or "") >= STORY_SYSTEM_FROM and not closer:
+            wn = str(p.get("winner") or "")
+            if len(wn) < 3:
+                P.append(f"{pid}: winner: the winning ad this project remakes (a transcript id like raw123_H4 or c9_V2, or the brief's ad "
+                         f"name): docs/STORY_SYSTEM.md section 1, owner 2026-12-08 'get the winning ad ... and improve on it'")
+            if not str(p.get("winner_story") or "").strip() or len(str(p.get("winner_story"))) < 40:
+                P.append(f"{pid}: winner_story: in 1-2 sentences what the winner says (speaker, premise, promise, proof, offer place), "
+                         f"which this script keeps and improves")
         pres = p.get("presenter")
         scene_ids = []
         if pres:
@@ -718,7 +933,7 @@ def check(sheet, pr, n_projects=None, n_statics=None, exclude=None, day=None):
                 P.append(f"{where} H{k}: type {h.get('type')!r} (one of {', '.join(HOOK_TYPES)})")
             if not label or len(label.split()) > 3 or label != label.upper():
                 P.append(f"{where} H{k}: label {label!r} (UPPER CASE, at most 3 words)")
-            if U.FIRST.search(t):
+            if U.FIRST.search(t) and not susan:
                 P.append(f"{where} H{k}: first person in the hook")
             if pres and h.get("scene") and h["scene"] not in scene_ids:
                 P.append(f"{where} H{k}: scene {h['scene']!r} is not one of the project's presenter scenes {scene_ids}")
@@ -729,8 +944,9 @@ def check(sheet, pr, n_projects=None, n_statics=None, exclude=None, day=None):
                     P.append(f"{where} H{k}: show tag {tg!r} is not in the vocabulary")
             items += [dict(where=f"{where} H{k}", text=t, source="ours"), dict(where=f"{where} H{k} label", text=label, source="ours")]
         chs = p.get("chapters") or []
-        if not 5 <= len(chs) <= 11:
-            P.append(f"{where}: {len(chs)} chapters (5-11)")
+        nch = CLOSER_CHAPTERS if closer else (5, 11)
+        if not nch[0] <= len(chs) <= nch[1]:
+            P.append(f"{where}: {len(chs)} chapters ({nch[0]}-{nch[1]})")
         words = 0
         for j, c in enumerate(chs, 1):
             t, cw = c.get("text") or "", f"{where} c{j}"
@@ -745,8 +961,9 @@ def check(sheet, pr, n_projects=None, n_statics=None, exclude=None, day=None):
                 P.append(f"{cw}: {len(sents(t))} sentences / {nwords(t)} words (1-{MAX_SENTENCES} / at most {MAX_CHAPTER_WORDS}): one voice take")
             if c.get("kind") not in ("point", "proof", "objection", "offer"):
                 P.append(f"{cw}: kind {c.get('kind')!r}")
-            if U.FIRST.search(t):
-                P.append(f"{cw}: first person: the voice talks to the viewer in 'you' form, it never tells a customer's own experience")
+            if U.FIRST.search(t) and not susan:
+                P.append(f"{cw}: first person: the voice talks to the viewer in 'you' form, it never tells a customer's own experience "
+                         f"(only a project with \"speaker\": \"susan\" speaks as Susan, owner 2026-12-08)")
             if re.search(r"(?:^|\s)\d\.\s|\bnumber (?:one|two|three|four)\b", t, re.I) and c.get("number"):
                 P.append(f"{cw}: the chapter number is added by the video: do not write it in the text")
             for s in sents(t):
@@ -769,24 +986,26 @@ def check(sheet, pr, n_projects=None, n_statics=None, exclude=None, day=None):
             P.append(f"{where}: the last chapter must be kind offer and end with 'Tap the link below.'")
         if chs and sum(c.get("kind") == "offer" for c in chs) != 1:
             P.append(f"{where}: exactly one offer chapter, the last")
-        wr = PRES_WORDS if pres else WORDS
+        wr = CLOSER_WORDS if closer else PRES_WORDS if pres else WORDS
         if chs and not wr[0] <= words + nwords(hooks[0]["text"] if hooks else "") <= wr[1]:
-            P.append(f"{where}: {words} words in all: a 55-80 s video needs {wr[0]}-{wr[1]} (about {'2.5' if pres else '3.1'} words a second)")
-    if story and projs:          # the batch (owner 2026-10-27): other stories, other lead features, one presenter
+            P.append(f"{where}: {words} words in all: a {'25-35' if closer else '55-80'} s video needs {wr[0]}-{wr[1]} "
+                     f"(about {'2.5' if pres else '3.1'} words a second)")
+    stories = [p for p in projs if p.get("format") != "closer"]     # (closers: the offer videos, 190-H3; the story rules are the stories')
+    if story and stories:        # the batch (owner 2026-10-27): other stories, other lead features, one presenter
         for f, ps in leads.items():
             if len(ps) > 1:
                 P.append(f"videos: {', '.join(ps)} all lead with {f}: each video leads with a different feature")
-        stl = [p.get("structure") for p in projs]
+        stl = [p.get("structure") for p in stories]
         for x in sorted({x for x in stl if x and stl.count(x) > 1}):
             P.append(f"videos: the structure {x!r} is used {stl.count(x)} times: each video a different story shape")
         last = set(novelty.recent(pr["name"], "structure", last=1, log=nl))
-        for p in projs:
+        for p in stories:
             if p.get("structure") in last:
                 P.append(f"{p.get('id')}: the structure {p['structure']!r} was in {pr['name']}'s last batch: pick another or invent one")
-        n_pres = sum(1 for p in projs if p.get("presenter"))
-        want_pres = presenters_wanted(len(projs), sheet.get("date") or day)
+        n_pres = sum(1 for p in stories if p.get("presenter"))   # (closers never carry her)
+        want_pres = presenters_wanted(len(stories), sheet.get("date") or day)
         if n_pres < want_pres and not sheet.get("no_presenter") and not sheet.get("presenter_count"):
-            P.append(f"videos: {want_pres} project(s) of a batch of {len(projs)} carry the presenter (rulebook.json presenter.per_batch; owner "
+            P.append(f"videos: {want_pres} project(s) of a batch of {len(stories)} story videos carry the presenter (rulebook.json presenter.per_batch; owner "
                      f"2026-11-05: 'the presenter UGC videos are good, we need to make more of that'; about 225 credits each); a request "
                      f"that names another number: \"presenter_count\": <n> in the sheet; one that says no presenter: \"no_presenter\": \"<its words>\"")
         elif sheet.get("presenter_count") is not None and n_pres != int(sheet["presenter_count"]) and not sheet.get("no_presenter"):
@@ -796,6 +1015,9 @@ def check(sheet, pr, n_projects=None, n_statics=None, exclude=None, day=None):
     try:                         # the craft rules (docs/RULEBOOK.md, data/rulebook.json): hooks, banned phrases, claim words, counts
         import playbook_check
         p_, w_ = playbook_check.sheet_problems(sheet, pr, ctx=compliance.context(pr), exclude=exclude, log=nl)
+        if (sheet.get("date") or day or "9999") < DESIGNED_STATICS_FROM:      # Julian's 2026-12-07 bans (dates, US English): newer sheets
+            w_ += [x for x in p_ if re.match(r"playbook (?:dates|us_english):", x)]
+            p_ = [x for x in p_ if not re.match(r"playbook (?:dates|us_english):", x)]
         if (sheet.get("date") or day or datetime.date.today().isoformat()) >= PLAYBOOK_FROM:
             P += p_
         else:
@@ -815,6 +1037,25 @@ def check(sheet, pr, n_projects=None, n_statics=None, exclude=None, day=None):
         if offer_rule and s.get("layout") == "concept" and not s.get("pill") and \
                 not any(offer_shown(s.get(x_), pct) for x_ in ("kicker", "headline", "sub", "badge")):
             P.append(f"{sid}: no offer on the concept static (Wouter 2026-11-04): \"pill\": true (the {pct}% OFF badge) or the % in its words")
+        if (sheet.get("date") or "") < DESIGNED_STATICS_FROM:
+            pass
+        elif s.get("layout") == "native":     # owner 2026-12-07: no static is a video frame with a 50% sticker on it
+            P.append(f"{sid}: layout 'native' is a frame of a video: statics are designed ads now (layout ad / story with its own "
+                     f"scene / concept / studio)")
+        elif s.get("layout") == "story" and not s.get("scene"):
+            P.append(f"{sid}: a story static needs its own `scene` (the moment of its hook, made in Higgsfield): without one its photo "
+                     f"would be a video frame (owner 2026-12-07)")
+        if (sheet.get("date") or day or datetime.date.today().isoformat()) >= POSTER_FROM:
+            # owner 2026-12-08 on B060/B061 ('see the hand ... not even real ... these will cost us our client'): an AI static shows the
+            # bag and objects only, never a person, a hand or a body part; the bake-off's product-only ads looked real (PLAYBOOK 4v)
+            who = (ad_format(s, lib).get("people") if s.get("layout") == "ad" else
+                   ("none" if (s.get("scene") or {}).get("kind", "object") == "object" else (s.get("scene") or {}).get("kind"))
+                   if s.get("layout") == "concept" or (s.get("layout") == "story" and s.get("scene")) else "none")
+            if who != "none":
+                P.append(f"{sid}: an AI static with a person or a hand ({who}): never again (owner 2026-12-08: 'see the hand ... not even "
+                         f"real human'): the bag and objects only (people none, scene kind object), or a poster")
+        if s.get("layout") == "poster":
+            poster_problems(s, sid, P, W, items)
         if s.get("layout") not in LAYOUTS:
             P.append(f"{sid}: layout {s.get('layout')!r} (one of {', '.join(LAYOUTS)})")
         elif s.get("layout") in SALE_LAYOUTS and not (camp and camp.get({"gifts": "gifts", "bundle": "bundle_any"}[s["layout"]])):
@@ -849,6 +1090,7 @@ def check(sheet, pr, n_projects=None, n_statics=None, exclude=None, day=None):
             P.append(f"{sid}: pill is true or false (the offer's % pill); a custom text goes in badge")
     if stats and (sheet.get("date") or day or datetime.date.today().isoformat()) >= STATIC_STORY_FROM:
         static_story_problems(stats, pr, P, W)
+        image_project_problems(stats, P, W)
     ads = [s for s in stats if s.get("layout") == "ad"]
     if ads:                 # every batch new formats (owner 2026-10-26): once a batch, not the last batch's, some of the strategist's own
         fm = [s.get("format") for s in ads]
@@ -869,6 +1111,9 @@ def check(sheet, pr, n_projects=None, n_statics=None, exclude=None, day=None):
             h = re.sub(r"\W+", " ", ad_headline(s).lower()).strip()
             if h and not offer_only(ad_headline(s)) and h in old_caps and h.removeprefix("the ") != re.sub(r"\W+", " ", pr["name"].lower()).strip():   # (the name alone may repeat)
                 P.append(f"{s.get('id')}: the line {ad_headline(s)!r} was on a static of an earlier batch: new words")
+    looks = [s.get("look") for s in stats if s.get("layout") == "poster"]
+    for lk in sorted({x for x in looks if x and looks.count(x) > 2}):
+        P.append(f"statics: the poster look {lk!r} on {looks.count(lk)} statics, at most 2 a batch: vary the design")
     moving = [s for s in stats if s.get("motion") is not None]
     for s in moving:                  # motion stills (owner 2026-11-03): a concept scene as a short loop, our typography over it
         sid, mo = s.get("id") or "?", s.get("motion")
@@ -940,7 +1185,8 @@ def scripts(sheet, pr, hooks=4):
             chs.append(ch)
         sc = U.finish(ctx, dict(id=f"U{i + 1:02d}", index=i, angle=p["slug"], voice="you", product=pr.get("key"), hook=hs[0],
                                 alt_hooks=hs[1:], chapters=chs))
-        sc.update(title=p["title"], idea=p["big_idea"], from_sheet=True, **({"structure": p["structure"]} if p.get("structure") else {}))
+        sc.update(title=p["title"], idea=p["big_idea"], from_sheet=True, **({"structure": p["structure"]} if p.get("structure") else {}),
+                  **({"closer": True} if p.get("format") == "closer" else {}))
         if p.get("presenter"):
             sc["presenter"] = p["presenter"]
         out.append(sc)
@@ -1029,8 +1275,8 @@ def packet(pr, theme, n_projects, n_statics, request=""):
           "delivery, so four similar videos count as one. Never the same structure twice in a batch.",
           "- Open with a reason to buy this bag in the first 2 seconds, shown not told (a hand that can't reach the back pocket, the zip "
           "closing, what fits, two ways to carry); the sale is the close. Every brand opens with '50% off' in November: our videos don't (the statics do show it, below).",
-          "- Sell the 3-Piece Set where it fits (the Hobo Bag page offers it as the 'Best Value' upgrade; its ads ran at ROAS ~3 with a "
-          "bigger basket): three pieces for one price.",
+          "- Sell the 3-Piece Set where it fits (its ads ran at ROAS ~3 with a bigger basket): three pieces for one price. Never "
+          "'Best Value' (the Hobo Bag page dropped that label: Julian 2026-11-19).",
           "- No exact prices in new lines or statics while the owner tests a price change: say the % ('50% off', 'up to 60% off').",
           "- Statics: one idea each, few words, the bag big; most should be AI ads (the AI ads 'seem to be starting to work': owner): "
           "the `ad` formats of section 5, each batch new ones, realistic, never the same look twice.",
@@ -1038,8 +1284,7 @@ def packet(pr, theme, n_projects, n_statics, request=""):
           "work.'): every `ad` carries the offer in its words as a HERO element of the design (giant numerals behind the bag, a swing tag on "
           "the strap, a sticker burst, a window decal, neon, a stamp, a ribbon, a sale shopping bag: the offer-led formats of section 5), "
           "every `concept` has `pill: true`, every real static gets the % badge. Lead with the product's own offer stack from the site: "
-          "the Hobo Bag '50% OFF + FREE pouch wallet + free shipping', the 3-Piece Set '60% OFF, 3 bags, 1 set' (the site's 'Best Value' "
-          "upgrade), the Hobo 2.0 '50% OFF'. The check refuses an ad without it.",
+          "the Hobo Bag '50% OFF + FREE pouch wallet + free shipping', the 3-Piece Set '60% OFF, 3 bags, 1 set', the Hobo 2.0 '50% OFF'. The check refuses an ad without it.",
           "- **Scroll-stoppers, studio level, a different design every time** (the owner 2026-11-04: 'offers are nice but the design is the "
           "same every time ... studio level design with offers that increase scroll stopping'): the account's long-running image ads (Meta "
           "Ad Library, Libra's own, some live since Sep 2025) all make the offer the loudest words and the set or the bag big, on a "
@@ -1054,7 +1299,7 @@ def packet(pr, theme, n_projects, n_statics, request=""):
           "story line of 3-8 words says WHY, and the picture shows that very moment. Name it in the sheet: `story` (problem_fix, moment, "
           "proof, gift, value, ways: section 5) and, for a feature story, `feature` (one of the product's feature tags). 'Packed train. "
           "Cards on your side.' over a photo from behind on a platform, the bag worn; 'Keys at the bottom again?' / 'Two gold side zips.' "
-          "over a hand at the zip; 'For Mum. Bag + matching wallet.' on a gift tag by the ribbon; '3 bags. 1 set.' over the set lineup. "
+          "over a hand at the zip; 'For Mom. Bag + matching wallet.' on a gift tag by the ribbon; '3 bags. 1 set.' over the set lineup. "
           "Never a line that only names the bag ('The everyday hobo.', 'The hidden-pocket hobo') and never a bare sale word as the only "
           "line. Across the batch at least 3 story types, none on more than 40% of the statics, no feature on more than a third, the "
           "offer or colours layout alone at most once. Only facts of section 1; no invented reaction, no quote that is not a verbatim review.",

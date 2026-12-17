@@ -53,7 +53,7 @@ def test_the_library_and_the_fixture():
 def test_a_feature_list_is_refused():
     s = sheet()
     c = s["projects"][0]["chapters"]
-    c.insert(5, dict(kind="point", beat="second_move", text="Inside, divided compartments, and soft leather that only gets better.",
+    c.insert(5, dict(kind="point", beat="second_move", text="Inside, divided compartments, and soft leather that looks expensive.",
                      tag="SMART COMPARTMENTS", show=["inside", "worn"]))
     assert has(problems(s), "features", "at most 3")
 
@@ -64,6 +64,17 @@ def test_the_price_only_at_the_end_and_one_price_hook():
     s["projects"][0]["hooks"][0].update(text="Half price, and your card is out of sight.", type="price")
     P = problems(s)
     assert has(P, "c2", "only in the last chapter") and has(P, "H1", "H4", "one price hook"), P
+
+
+def test_no_hook_is_the_offer_or_a_cta_from_2026_11_24():
+    """(owner 2026-11-24: 'the hook should not be a CTA': the story opens, the CTA ends it.) Older sheets keep one price hook."""
+    s = sheet()
+    s["date"] = "2026-11-24"
+    P = problems(s, day="2026-11-24")
+    assert has(P, "H4", "never opens on the offer"), P
+    s["projects"][0]["hooks"][3].update(text="Tap the link before your next packed platform.", type="promise", label="TAP NOW")
+    P = problems(s, day="2026-11-24")
+    assert has(P, "H4", "ask the viewer to buy"), P
 
 
 def test_the_lead_hook_and_a_presenter_never_open_on_the_sale():
@@ -146,6 +157,30 @@ def test_new_structures_every_batch_and_old_sheets_keep_their_rules():
     for c in s["projects"][0]["chapters"]:
         c.pop("proof_shot", None)
     assert not has(problems(s, day="2026-10-26"), "proof shot")
+
+
+CLOSER = os.path.join(HERE, "closer_sheet.json")
+
+
+def test_a_closer_is_the_offer_video_with_its_own_rules():
+    """format "closer" (the 30-day winner 190-H3, 27 s): the offer may be in every line and hook, 3-6 chapters of 75-120 words, warning
+    hooks, a real deadline; never today / tonight, never a presenter, the story rules don't apply."""
+    s = json.load(open(CLOSER))
+    assert problems(s, day="2026-11-06") == [], problems(s, day="2026-11-06")
+    sc = ideas.scripts(s, pr(), 4)[0]
+    assert sc.get("closer") and sc["hook"]["type"] == "warning"
+    x = copy.deepcopy(s)
+    x["projects"][0]["chapters"][-1]["text"] = "It's fifty percent off with free shipping. Tap the link below."
+    x["projects"][0]["chapters"][0]["text"] = x["projects"][0]["chapters"][0]["text"].replace("Early Black Friday sale", "sale, ends tonight")
+    assert has(problems(x, day="2026-11-06"), "really ends")
+    x = copy.deepcopy(s)
+    x["projects"][0]["chapters"] += [dict(kind="point", text="One more line about the leather, the straps and the pocket again.",
+                                          show=["worn"])] * 4
+    assert has(problems(x, day="2026-11-06"), "chapters (3-6)")
+    x = copy.deepcopy(s)
+    x["projects"][0].pop("format")            # the same script as a story video: too short, the price in the body
+    P = problems(x, day="2026-11-06")
+    assert has(P, "chapters (5-11)") and has(P, "only in the last chapter")
 
 
 def test_scripts_carry_the_structure_the_proof_and_the_pace():

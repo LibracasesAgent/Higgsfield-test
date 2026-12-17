@@ -1,0 +1,258 @@
+{
+ "ads": [
+  {
+   "look": "bigword",
+   "headline": "Two top zips that clip together and lock.",
+   "word": "LOCK",
+   "palette": "red",
+   "layout": "poster",
+   "photo": "site_clean/hobo_2_0_colour_beige.png",
+   "name": "LC_261215_Hobo20_Christmas_B072_S01_posterbigword",
+   "pct": 50,
+   "word_colour": [
+    28,
+    20,
+    20
+   ]
+  },
+  {
+   "layout": "ad",
+   "photo": "ai/AS01.png",
+   "format": "museum_label",
+   "words": [
+    "HOBO 2.0",
+    "A handbag with lockable zips",
+    "For busy streets and trains.",
+    "50% OFF"
+   ],
+   "headline": "A handbag with lockable zips",
+   "name": "LC_261215_Hobo20_Christmas_B072_S02_museumlabel",
+   "ai": {
+    "id": "AS01",
+    "scene": "p00_s02_museum_label",
+    "colour": "Galaxy Black",
+    "format": "museum_label"
+   }
+  },
+  {
+   "look": "callout",
+   "layout": "poster",
+   "headline": "Lock the zips before the crowd.",
+   "points": [
+    {
+     "x": 0.35,
+     "y": 0.46,
+     "text": "Two top zips"
+    },
+    {
+     "x": 0.62,
+     "y": 0.47,
+     "text": "Clip together to lock"
+    }
+   ],
+   "palette": "blush",
+   "photo": "site_clean/hobo_2_0_colour_galaxy_black.png",
+   "pct": 50,
+   "margin": 215,
+   "pill_size": 68,
+   "name": "LC_261215_Hobo20_Christmas_B072_S03_postercallout"
+  },
+  {
+   "look": "poster",
+   "headline": "Could a stranger unzip your bag?",
+   "sub": "This one has lockable zips.",
+   "palette": "butter",
+   "layout": "poster",
+   "photo": "site_clean/hobo_2_0_colour_dark_sienna.png",
+   "name": "LC_261215_Hobo20_Christmas_B072_S04_posterposter",
+   "pct": 50
+  },
+  {
+   "layout": "ad",
+   "photo": "ai/AS03.png",
+   "format": "hotel_morning",
+   "words": [
+    "Traveling? Hidden pockets for your passport and cards.",
+    "50% OFF"
+   ],
+   "headline": "Traveling? Hidden pockets for your passport and cards.",
+   "name": "LC_261215_Hobo20_Christmas_B072_S05_hotelmorning",
+   "ai": {
+    "id": "AS03",
+    "scene": "p00_s05_hotel_morning",
+    "colour": "Dark Sienna",
+    "format": "hotel_morning"
+   }
+  },
+  {
+   "look": "bigpct",
+   "layout": "poster",
+   "headline": "Passport and cards, hidden away.",
+   "palette": "cream",
+   "photo": "site_clean/hobo_2_0_colour_dark_sienna.png",
+   "pct": 50,
+   "name": "LC_261215_Hobo20_Christmas_B072_S06_posterbigpct"
+  },
+  {
+   "look": "quote",
+   "hook": "Hidden pockets for every trip",
+   "review": 11,
+   "review_text": "I travel solo a lot and this bag has completely changed how safe I feel.",
+   "layout": "story",
+   "photo": "ai/AS05.png",
+   "headline": "Hidden pockets for every trip",
+   "name": "LC_261215_Hobo20_Christmas_B072_S07_quote",
+   "us": "Hobo 2.0",
+   "pct": 50,
+   "gift": "free wallet",
+   "ai": {
+    "id": "AS05",
+    "scene": "p00_s07",
+    "colour": "Galaxy Black"
+   },
+   "qsize": 56,
+   "sticker_xy": [
+    0.17,
+    0.21
+   ],
+   "ksize": 34
+  },
+  {
+   "look": "paper",
+   "headline": "Phone, cards, passport: out of sight.",
+   "palette": "sage",
+   "layout": "poster",
+   "photo": "site_clean/hobo_2_0_colour_beige.png",
+   "name": "LC_261215_Hobo20_Christmas_B072_S08_posterpaper",
+   "pct": 50
+  },
+  {
+   "look": "bigword",
+   "layout": "poster",
+   "word": "CARDS",
+   "headline": "The lining blocks contactless card scanners.",
+   "palette": "cocoa",
+   "photo": "site_clean/hobo_2_0_colour_beige.png",
+   "pct": 50,
+   "sticker_r": 130,
+   "name": "LC_261215_Hobo20_Christmas_B072_S09_posterbigword"
+  },
+  {
+   "look": "split",
+   "headline": "Card scanners? Blocked.",
+   "word": "HOBO 2.0",
+   "ticks": [
+    "RFID-blocking lining",
+    "Comes with two straps",
+    "Free pouch wallet"
+   ],
+   "palette": "snow",
+   "layout": "poster",
+   "photo": "site_clean/hobo_2_0_colour_galaxy_black.png",
+   "name": "LC_261215_Hobo20_Christmas_B072_S10_postersplit",
+   "pct": 50,
+   "hsize": 74
+  },
+  {
+   "layout": "ad",
+   "photo": "ai/AS07.png",
+   "format": "neon_offer",
+   "words": [
+    "50% OFF",
+    "Its lining blocks card scanners."
+   ],
+   "headline": "Its lining blocks card scanners.",
+   "name": "LC_261215_Hobo20_Christmas_B072_S11_neon",
+   "ai": {
+    "id": "AS07",
+    "scene": "p00_s11_neon_offer",
+    "colour": "Dark Sienna",
+    "format": "neon_offer"
+   }
+  },
+  {
+   "look": "list",
+   "hook": "Contactless cards in your bag?",
+   "highlight": [
+    "cards"
+   ],
+   "layout": "story",
+   "photo": "ai/AS08.png",
+   "headline": "Contactless cards in your bag?",
+   "name": "LC_261215_Hobo20_Christmas_B072_S12_hook",
+   "us": "Hobo 2.0",
+   "pct": 50,
+   "gift": "free wallet",
+   "ai": {
+    "id": "AS08",
+    "scene": "p00_s12",
+    "colour": "Dark Sienna"
+   },
+   "points": [
+    "Its lining blocks card scanners",
+    "Lockable top zips",
+    "A free pouch wallet"
+   ]
+  },
+  {
+   "layout": "ad",
+   "photo": "ai/AS09.png",
+   "format": "bow_hook",
+   "words": [
+    "Her gift works as a handbag or crossbody.",
+    "50% OFF + FREE WALLET"
+   ],
+   "headline": "Her gift works as a handbag or crossbody.",
+   "name": "LC_261215_Hobo20_Christmas_B072_S13_bowhook",
+   "ai": {
+    "id": "AS09",
+    "scene": "p00_s13_bow_hook",
+    "colour": "Galaxy Black",
+    "format": "bow_hook"
+   }
+  },
+  {
+   "look": "callout",
+   "headline": "Gift her the Hobo 2.0.",
+   "points": [
+    {
+     "x": 0.68,
+     "y": 0.49,
+     "text": "lockable top zips"
+    },
+    {
+     "x": 0.3,
+     "y": 0.86,
+     "text": "free pouch wallet"
+    }
+   ],
+   "palette": "cream",
+   "layout": "poster",
+   "photo": "site_clean/hobo_2_0_colour_dark_sienna.png",
+   "name": "LC_261215_Hobo20_Christmas_B072_S14_postercallout",
+   "pct": 50,
+   "margin": 180,
+   "pill_size": 72
+  },
+  {
+   "look": "poster",
+   "layout": "poster",
+   "headline": "A gift for her.",
+   "sub": "Wallet included.",
+   "palette": "pine",
+   "photo": "site_clean/hobo_2_0_colour_beige.png",
+   "pct": 50,
+   "name": "LC_261215_Hobo20_Christmas_B072_S15_posterposter"
+  },
+  {
+   "look": "bigpct",
+   "headline": "A gift she'll carry every day.",
+   "palette": "cranberry",
+   "layout": "poster",
+   "photo": "site_clean/hobo_2_0_colour_galaxy_black.png",
+   "name": "LC_261215_Hobo20_Christmas_B072_S16_posterbigpct",
+   "pct": 50
+  }
+ ],
+ "card_photos": []
+}

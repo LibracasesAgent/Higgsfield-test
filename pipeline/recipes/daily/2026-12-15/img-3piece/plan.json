@@ -1,0 +1,92 @@
+{
+ "prefix": "LC_261215_HoboBag3PieceSet_Christmas_B071",
+ "rev": 1,
+ "batch_id": {
+  "id": "B071",
+  "n": 71,
+  "rev": 1
+ },
+ "created": "2026-12-15",
+ "request": "Image ads only, all bags after the Hobo Bag test B068: Hobo Bag 3-Piece Set, 4 image projects x 4 designs.",
+ "product": "Hobo Bag 3-Piece Set",
+ "product_key": "3-piece set",
+ "product_source": "built-in",
+ "theme": "christmas",
+ "theme_name": "Christmas",
+ "offer": "60% off",
+ "statics": [
+  "LC_261215_HoboBag3PieceSet_Christmas_B071_S01_posterbigword",
+  "LC_261215_HoboBag3PieceSet_Christmas_B071_S02_galleryexhib",
+  "LC_261215_HoboBag3PieceSet_Christmas_B071_S03_postersplit",
+  "LC_261215_HoboBag3PieceSet_Christmas_B071_S04_stairtrio",
+  "LC_261215_HoboBag3PieceSet_Christmas_B071_S05_velvetstill",
+  "LC_261215_HoboBag3PieceSet_Christmas_B071_S06_postercallout",
+  "LC_261215_HoboBag3PieceSet_Christmas_B071_S07_sunlitstone",
+  "LC_261215_HoboBag3PieceSet_Christmas_B071_S08_posterbigpct",
+  "LC_261215_HoboBag3PieceSet_Christmas_B071_S09_entrywaycons",
+  "LC_261215_HoboBag3PieceSet_Christmas_B071_S10_posterpaper",
+  "LC_261215_HoboBag3PieceSet_Christmas_B071_S11_flatlay",
+  "LC_261215_HoboBag3PieceSet_Christmas_B071_S12_posterposter",
+  "LC_261215_HoboBag3PieceSet_Christmas_B071_S13_posterbigword",
+  "LC_261215_HoboBag3PieceSet_Christmas_B071_S14_ribbontrio",
+  "LC_261215_HoboBag3PieceSet_Christmas_B071_S15_giftnote",
+  "LC_261215_HoboBag3PieceSet_Christmas_B071_S16_vintagemomad"
+ ],
+ "videos": [],
+ "tts_lines": 0,
+ "tts_dupes": {},
+ "est_credits": 0.0,
+ "budget": 1000.0,
+ "colour_images": {
+  "Black": "/tmp/run/img-3piece/site/3_piece_set_colour_black.jpg",
+  "Blue": "/tmp/run/img-3piece/site/3_piece_set_colour_blue.jpg",
+  "Grey": "/tmp/run/img-3piece/site/3_piece_set_colour_grey.jpg",
+  "Purple Red": "/tmp/run/img-3piece/site/3_piece_set_colour_purple_red.jpg",
+  "Red": "/tmp/run/img-3piece/site/3_piece_set_colour_red.jpg"
+ },
+ "packshots": [
+  "/tmp/run/img-3piece/site/3_piece_set_colour_black.jpg",
+  "/tmp/run/img-3piece/site/3_piece_set_colour_blue.jpg",
+  "/tmp/run/img-3piece/site/3_piece_set_colour_grey.jpg",
+  "/tmp/run/img-3piece/site/3_piece_set_colour_purple_red.jpg",
+  "/tmp/run/img-3piece/site/3_piece_set_colour_red.jpg"
+ ],
+ "brief": null,
+ "ai": {
+  "stills": 9,
+  "clips": 0,
+  "est_credits": 18,
+  "budget": {
+   "cap": 1000.0,
+   "tts_est": 0.0,
+   "reserve": 8.0
+  },
+  "scenes": [
+   "p00_s02_gallery_exhibit",
+   "p00_s04_stair_trio",
+   "p00_s05_velvet_still",
+   "p00_s07_sunlit_stone",
+   "p00_s09_entryway_console",
+   "p00_s11_flatlay_notes",
+   "p00_s14_ribbon_trio",
+   "p00_s15_gift_note",
+   "p00_s16_vintage_mom_ad"
+  ],
+  "next": "python3 pipeline/ai_gen.py show --out /tmp/run/img-3piece"
+ },
+ "winners_source": null,
+ "winners_note": null,
+ "winners_used": [],
+ "unmatched_winners": [],
+ "warnings": [
+  "Hobo Bag 3-Piece Set: reviews [7, 8, 9, 6] left out: reviews.json does not say they are about this bag (Julian 2026-11-19: quotes only from reviews of the bag in the ad)",
+  "ideas: playbook keep_winners: no value static in this batch: a batch of 6+ statics carries the proven winners' layouts (pick your colour ROAS 2.93; set value 2.57) next to the new formats",
+  "ideas: 9 AI statics of 16 (9 designed ads, 0 studio scenes; about 9 credits plus retries)",
+  "Hobo Bag 3-Piece Set has 6 earlier batch(es) in the novelty log: the statics start 6 step(s) further in their photo / headline cycle (other photos and captions than before)"
+ ],
+ "winner_reviews": false,
+ "seed": 1,
+ "hooks": 1,
+ "pipeline": "catalog",
+ "video_format": "classic"
+}

@@ -131,7 +131,7 @@ PLAN_SECONDS = MIN_SECONDS + 2   # plan leaves a storyboard out when it estimate
 #                                  two off the words / 2.7 estimate, and a render under MIN_SECONDS is never uploaded
 QA_SECONDS = {"storyboard": (35, 95), "remix": (15, 110),    # a winner body is as long as it is: RAW + cold open, no
               "story": (60, 130),                             # padding (113-H2 runs ~18 s); never under the floor. story:
-              "ugc": (55, 85)}                                # the classic 1.5-2 min storytelling format (Julian, 2026-10-09);
+              "ugc": (55, 85), "closer": (22, 45)}                                # the classic 1.5-2 min storytelling format (Julian, 2026-10-09);
 FLOOR = {"storyboard": MIN_SECONDS, "remix": 15}                # ugc: the default storyboard format (owner 2026-10-14: 55-80 s)
 UGC_ANGLE = dict(n_things="things", demo="demo", stop_x="stop", travel="travel", value="value", day="day")   # ugc_script angle -> the name part
 BATCH_REUSE = 2.5                # ugc shots: cost of a moment another video of the batch already shows (the projects must not look alike)
@@ -203,26 +203,26 @@ THEMES = {
         close="For Cyber Week it's {off_sp}[, plus {gift_sp}]. Tap the link below.",
         sub="{P} off the {short}[ + {gift_w}].", cta="Shop the deal", lead="This is our Cyber Week deal."),
     "christmas": dict(
-        label="GIFT IDEA", hooks=["Still looking for the perfect Christmas gift?", "Most gifts end up in a drawer. Not this one."],
-        hero="The gift she'll use every day.", bold=["GIFT", "SORTED."], offer_title="{P} OFF",
-        offer_sub="[+ FREE {GIFT_W} FOR HER]",
+        label="GIFT IDEA", hooks=["Still looking for a Christmas gift she'll actually use?", "Most gifts end up in a drawer. Not this one."],
+        hero="The gift she'll use every day.", bold=["GIFT", "DONE."], offer_title="{P} OFF",
+        offer_sub="[+ FREE {GIFT_W}]",          # (not "... FOR HER": B078 QA 2026-12-16, wrong in a treat-yourself story)
         close=["[It arrives with {gift_sp}, and ]it's {off_sp} right now. Tap the link below.",
                "[It arrives with {gift_sp}. ]Tap the link below."],
-        sub="{P} off[ + {gift_sp} in the box].", cta="Shop the gift", lead="It makes the perfect Christmas gift."),
+        sub="{P} off[ + {gift_sp} in the box].", cta="Shop the gift", lead="It makes an easy Christmas gift."),
     "gift": dict(   # a gift with no Christmas word (birthday, Valentine's, Father's Day ...): no Christmas lines, no "her"
         label="GIFT IDEA", hooks=["Looking for a gift that actually gets used?", "Most gifts end up in a drawer. Not this one."],
-        hero="The gift that gets used every day.", bold=["GIFT", "SORTED."], offer_title="{P} OFF",
+        hero="The gift that gets used every day.", bold=["GIFT", "DONE."], offer_title="{P} OFF",
         offer_sub="[+ FREE {GIFT_W}]",
         close=["[It arrives with {gift_sp}, and ]it's {off_sp} right now. Tap the link below.",
                "[It arrives with {gift_sp}. ]Tap the link below."],
         sub="{P} off[ + {gift_sp} in the box].", cta="Shop the gift", lead="It makes a gift that gets used every day."),
     "mothers day": dict(
-        label="FOR MUM", hooks=["Still trying to figure out what to get your mum?", "Most gifts end up in a drawer. Not this one.",
-                                 "Here's a gift your mum will actually use every day."],
-        hero="For the mum who carries everything.", bold=["FOR", "MUM."], offer_title="{P} OFF", offer_sub="[{card}]",
+        label="FOR MOM", hooks=["Still trying to figure out what to get your mom?", "Most gifts end up in a drawer. Not this one.",
+                                 "Here's a gift your mom will actually use every day."],
+        hero="For the mom who carries everything.", bold=["FOR", "MOM."], offer_title="{P} OFF", offer_sub="[{card}]",
         close=["[It arrives with {gift_sp}, and ]it's {off_sp} right now. Tap the link below.",
                "[It arrives with {gift_sp}. ]Tap the link below."],
-        sub="{P} off[ + {gift_sp}].", cta="Shop for mum", lead="It makes the perfect gift for mum."),
+        sub="{P} off[ + {gift_sp}].", cta="Shop for mom", lead="It makes the perfect gift for mom."),
     "travel": dict(
         label="TRAVEL DAY", hooks=["Travel day is where a bottomless bag really hurts.",
                                    "Heading away soon? Here's the bag to take.", "Packing for a trip? Start with the bag."],
@@ -296,7 +296,7 @@ PRODUCTS = {
              [["hobo_bag", "black_detail", 9.5], ["hobo_bag", "black_detail", 16.0]]),               # customer's clip:
             ("Two straps, so you can wear it on the shoulder, as a handbag, or crossbody.", "3 WAYS TO WEAR",   # she talks
              [["hobo_3piece_set", "brown_room_outside", 21.0], ["hobo_3piece_set", "brown_room_outside", 84.0]]),
-            ("Soft, water-resistant leather that looks expensive and only gets better with time.", "SOFT LEATHER",
+            ("Soft, water-resistant leather that looks expensive.", "SOFT LEATHER",
              [["hobo_bag", "details_macro_4k", 0.5], ["hobo_bag", "metal_details_4k", 4.0]]),
         ],
         customer=[["hobo_bag", "testi_black", 14.16, 25.43], ["hobo_bag", "testi_black", 26.0, 40.57],   # whole sentences
@@ -332,10 +332,10 @@ PRODUCTS = {
             ("The hobo for every day. The crossbody for when you want to go light.", "HOBO + CROSSBODY",
              [["hobo_3piece_set", "brown_room_outside", 21.0], ["hobo_3piece_set", "brown_room_outside", 63.0]]),
             ("And the pouch keeps your cards and cash in one place.", "MATCHING POUCH",
-             [["hobo_bag", "black_gift", 28.6]]),
+             [["hobo_bag", "brown_pouch_counter", 1.0]]),
             ("Smart compartments and an anti-theft design keep everything secure.", "ANTI-THEFT DESIGN",
              [["hobo_3piece_set", "brown_room_outside", 111.0], ["hobo_bag", "back_pocket_4k", 3.6]]),
-            ("Soft, water-resistant, scratch-proof leather that looks beautiful season after season.", "SCRATCH-PROOF LEATHER",
+            ("Soft, water-resistant, scratch-proof leather that looks expensive.", "SCRATCH-PROOF LEATHER",
              [["hobo_3piece_set", "brown_room_outside", 101.5], ["hobo_bag", "details_macro_4k", 2.0]]),
         ],
         customer=[], broll=[["hobo_3piece_set", "brown_room_outside", 31.0], ["hobo_3piece_set", "brown_room_outside", 73.0],
@@ -362,7 +362,7 @@ PRODUCTS = {
             ("Effortlessly stylish, with a soft, slouchy silhouette.", "SOFT + SLOUCHY", [["slouchy_set", "brown_lifestyle", 11.3]]),
             ("Three pieces in every set: the bag, a crossbody, and a pouch.", "3-PIECE SET",
              [["slouchy_set", "flatlay", 1.0], ["slouchy_set", "all3_crossbody", 4.0]]),
-            ("Thoughtful pockets keep everything beautifully organised.", "STAYS ORGANISED", [["slouchy_set", "coffee_run", 11.8]]),
+            ("Thoughtful pockets keep everything beautifully organized.", "STAYS ORGANIZED", [["slouchy_set", "coffee_run", 11.8]]),
             ("Secure anti-theft zips and thoughtful pockets keep your valuables safe.", "ANTI-THEFT ZIPS",
              [["slouchy_set", "all3_crossbody", 0.5], ["slouchy_set", "flatlay", 3.5]]),
             ("A relaxed, timeless shape that goes with any outfit.", "TIMELESS LOOK",
@@ -493,8 +493,12 @@ def product(pk, files, warnings=None):
     w = warnings if warnings is not None else []
     if pk in PRODUCTS and not (pk in files and os.environ.get("LC_PRODUCT_FILE") == pk):
         d = PRODUCTS[pk]["deal"]
+        revs = [n for n in PRODUCTS[pk].get("reviews") or [] if review_of(n, pk)]
+        if revs != list(PRODUCTS[pk].get("reviews") or []):
+            w.append(f"{PRODUCTS[pk]['name']}: reviews {[n for n in PRODUCTS[pk]['reviews'] if n not in revs]} left out: reviews.json "
+                     f"does not say they are about this bag (Julian 2026-11-19: quotes only from reviews of the bag in the ad)")
         return dict(PRODUCTS[pk], key=pk, offer=builtin_offer(d["pct"], d.get("gift"), d), photos=[], clips=[],
-                    source="built-in", status="ready", site_lifestyle=[])
+                    source="built-in", status="ready", site_lifestyle=[], reviews=revs)
     d = files[pk]
     revs = [n for n in d.get("reviews") or [] if new_product.review_about(n, d)]
     if revs != list(d.get("reviews") or []):
@@ -608,6 +612,7 @@ ACRONYMS = {"RFID", "US", "UK", "USB", "ID", "PU", "XL", "XS"}
 
 
 FRAMES_PER_BATCH = 9    # real footage frames a batch of 20 statics shows (native statics: one caption each)
+STATICS_FROM_FOOTAGE = False   # owner 2026-12-07: a static is never a frame of a video (+ a 50% sticker): every static is designed
 
 
 def static_cycle(clean_mode, hobo, life, classic=False, frames=0):
@@ -710,14 +715,17 @@ def offer_texts(pr, th):
     return dict(badge=o.get("badge") or None, promo_badge=dict(o["badge"], top="SALE") if o.get("badge") else None,
                 gift_tail=f" and a {gift}." if gift else ".",
                 promo_sub=("+ " + re.sub(r"^free\b", "FREE", gift, flags=re.I)) if gift else statics_sub or (f"Now {pct}% off." if pct else ""),
-                colours_sub=f"Every colour comes with a {gift}." if gift else statics_sub or (f"Now {pct}% off." if pct else ""),
-                colours_line=f"Every colour comes with a {gift}." if gift else "Which one is yours?",
+                colours_sub=f"Every color comes with a {gift}." if gift else statics_sub or (f"Now {pct}% off." if pct else ""),
+                colours_line=f"Every color comes with a {gift}." if gift else "Which one is yours?",
                 bold_sub=(T("sub") or statics_sub or (f"Now {pct}% off." if pct else "")) if bi else statics_sub,
                 cta=T("cta") or "Shop now", offer_title=T("offer_title") or ("" if bi else o.get("offer_title") or ""),
                 offer_sub=(camp["card_sub"] if camp and camp.get("card_sub") else (T("offer_sub") or "") if bi else o.get("offer_sub") or ""),
                 offer_word=str(pct) if pct else ("free" if gift else None),
                 close=close,
-                end_title=(camp or {}).get("end_title"), end_offer=(camp or {}).get("end_pill"), campaign=(camp or {}).get("id"),
+                # the end card's offer is the PRODUCT's own % (Julian 2026-12-07: B049r3's Vintage said 'up to 60% off', the
+                # campaign's pill, while the Vintage is 50%); the campaign pill only for a product without a % of its own
+                end_title=(camp or {}).get("end_title"),
+                end_offer=(f"{pct}% OFF" if pct else (camp or {}).get("end_pill")), campaign=(camp or {}).get("id"),
                 hooks=hooks, hero=T("hero") or tpl(d["hero"], v), bold=bold,
                 keywords=([f"{pct}%"] if pct else []) + gift_words + (["hidden", "pocket"] if bi else []) + ["leather"],
                 compare_left=["Keys lost at the bottom", "One big empty space",
@@ -736,6 +744,19 @@ def bank():
 
 def clip(b, sec, key):
     return b[sec][key]["id"]
+
+
+REVIEW_OF = {"hobo bag": "hobo bag", "hobo 2.0": "hobo 2.0", "vintage": "vintage bag", "slouchy": "slouchy bag",
+             "hobo bag 3-piece set": "hobo bag 3-piece set", "slouchy set": "slouchy set"}
+
+
+def review_of(n, pk):
+    """reviews.json review n is about built-in product pk: its 'product' (colour notes in brackets and '- ...' dropped) is exactly the
+    bag. 'any' (a store review with no bag named: 6-10) is about no bag, so no ad quotes it until the owner names its bag (Julian
+    2026-11-19 on B046 S10 / B050 S07 / B053 S05: 'quotes only from reviews of the bag in the ad')."""
+    rp = re.sub(r"\s*\(.*$|\s+-.*$", "", (reviews_by_n().get(n) or {}).get("product") or "").lower().strip()
+    want = REVIEW_OF.get(pk, (PRODUCTS.get(pk) or {}).get("name", pk)).lower()
+    return bool(rp) and rp != "any" and rp == want
 
 
 def reviews_by_n():
@@ -903,6 +924,26 @@ def voice_cfg():
     return voice, speed
 
 
+def tts_engine():
+    """The voiceover engine (pipeline/data/voice.json "engine": {"model", "params", "credit_factor"}): every item of tts_needed.json
+    carries it, so whoever voices the batch calls that model with those settings. Default: text2speech_v2 / elevenlabs (owner
+    2026-12-07 picked seed_audio for the brand voice: 'more realistic')."""
+    try:
+        e = (json.load(open(VOICE_FILE)) or {}).get("engine") or {}
+    except (OSError, ValueError, AttributeError):
+        e = {}
+    model = e.get("model") or "text2speech_v2"
+    params = dict(e.get("params") or ({"variant": "elevenlabs"} if model == "text2speech_v2" else {}))
+    return dict(model=model, params=params, credit_factor=float(e.get("credit_factor") or 1.0),
+                wps=float(e.get("wps") or UGC_WPS))   # the engine's own words a second before any speed-up
+
+
+def with_engine(items):
+    """tts items + the engine's model and params (never over an item's own)."""
+    e = tts_engine()
+    return [dict({"model": e["model"], "params": e["params"]}, **t) for t in items]
+
+
 def est_ugc(spec, texts):
     """Length of a ugc board before any voiceover exists: each take's words / (UGC_WPS x voice_speed) + the silence kept at
     its ends + the pad after it (the hook's UGC_HOOK_PAD, the last take's UGC_END_PAD, else the board's pad)."""
@@ -917,7 +958,7 @@ def est_ugc(spec, texts):
             t += blk["range"][1] - blk["range"][0]
             continue
         pad = blk.get("pad", spec.get("hook_pad", UGC_HOOK_PAD) if k == 0 and last else spec.get("pad", UGC_JOIN))
-        t += len(texts.get(blk["vo"], "").split()) / (UGC_WPS * sp) + UGC_TAKE + (max(pad, UGC_END_PAD) if k == last else pad) + \
+        t += len(texts.get(blk["vo"], "").split()) / (tts_engine()["wps"] * sp) + UGC_TAKE + (max(pad, UGC_END_PAD) if k == last else pad) + \
             (blk.get("hold", 0.0) if 0 < k < last else 0.0)
     return round(t, 1)
 
@@ -1054,6 +1095,8 @@ def design_of(name):
 def clip_ok(e, sec=None):
     """False for footage of the other look of the plan's two-look product (DESIGN): a clip_bank entry of one of its bank_sections
     (sec) or a clip_index.json row of it (sec None), whose own "design" (else the product's "library" look) is not the one shown."""
+    if isinstance(e, dict) and e.get("never"):        # a clip_bank clip with a face (or another bag) in frame: never shown
+        return False
     dz = DESIGN[0]
     if not dz or not isinstance(e, dict):
         return True
@@ -1581,7 +1624,8 @@ def plan(a):
         clips.append(fetch(c, os.path.join(out, "clips", f"{i:02d}_{safe_name(c.get('name', 'clip.mp4'))}")))
     packs = packs + file_packs
     pool = list(dict.fromkeys(packs + clean_site + file_photos))
-    fits = set(file_photos) | {c for c in clips if c}    # the product file's own media: framed whole when not 9:16
+    fits = set(file_photos) | set(packs) | set(clean_site) | {c for c in clips if c}   # every photo and the product file's clips: framed
+    #     whole when not 9:16 (owner 2026-11-24: "stills are too zoomed in, the whole bag is not visible"; site photos were cropped)
     pnum, dot_rgb = {f: n for n, f in pfile.items()}, {}
     pkind = {n: pr["photos"][n].get("kind") for n in pfile}     # packshot / worn / detail / other (new_product intake)
     if need and pr["source"] != "built-in" and not colour_imgs:    # no site swatches: the client's packshots, by shade
@@ -1602,8 +1646,8 @@ def plan(a):
         if not frame_cache:
             got = []
             name_ = INDEX_PRODUCT.get(pk)
-            if need and a.statics and pr["source"] == "built-in" and name_ and not getattr(a, "classic", False) \
-                    and not getattr(a, "no_frames", False):
+            if STATICS_FROM_FOOTAGE and need and a.statics and pr["source"] == "built-in" and name_ \
+                    and not getattr(a, "classic", False) and not getattr(a, "no_frames", False):
                 try:
                     import footage_index
                     want_ = min(FRAMES_PER_BATCH, max(5, round(0.45 * a.statics) + 1))       # (20 statics: 9 frames; 5 statics: 5)
@@ -1723,7 +1767,8 @@ def plan(a):
             if camp.get("bundle_any"):
                 seq[4:5] = ["bundle"]
     if sheet is not None and sheet.get("statics"):      # the sheet's own order; an AI studio scene's stand-in is a real footage frame
-        seq = [("native" if x["layout"] in ("concept", "ad", "story") else x["layout"]) for x in sheet["statics"]]
+        seq = [("native" if x["layout"] in ("concept", "ad", "story") else "studio" if x["layout"] == "poster" else x["layout"])
+               for x in sheet["statics"]]
     if not clean_mode and a.statics and lifestyle():
         warnings.append(f"only {len(s_packs)} clean packshot(s): statics use the client's lifestyle photos and framed photo "
                         f"cards")
@@ -1827,8 +1872,8 @@ def plan(a):
                         cta=tx["cta"])
         if lay == "colours":
             ph = [dict(src=rel(f), name=n) for n, f in s_colours][:6] or [dict(src=rel(f), name="") for f in s_packs[:4]]
-            return dict(layout="colours", photos=rot(ph, hv), headline=V(ov("Pick your colour.", "colours"), "Which one is yours?",
-                                                                         "Which colour are you?"), sub=tx["colours_sub"], cta=tx["cta"])
+            return dict(layout="colours", photos=rot(ph, hv), headline=V(ov("Pick your color.", "colours"), "Which one is yours?",
+                                                                         "Which color are you?"), sub=tx["colours_sub"], cta=tx["cta"])
         if lay in ("lifestyle", "native"):
             heads = [hero, f"The {pr['short']}."] + ([". ".join(tcase(t) for t in tags[:2]) + "."] if tags else [])
             if ptag.get(photo) and not t and f"{tcase(ptag[photo])}." not in {x.get("caption") or x.get("headline") for x in statics}:
@@ -1962,8 +2007,41 @@ def plan(a):
         if fm_:                       # a real footage frame: its clip (novelty log: the next batch takes other clips)
             s["frame"] = dict(clip=fm_["id"], t=fm_["t"])
         statics.append(s)
+    def poster_spec(x_, i_, base_):
+        """The spec of a sheet's `poster` static (poster_statics.py, owner 2026-12-08: 2D, no AI): a clean white-backdrop packshot,
+        the colour the sheet names when there is one (else the next one round), the sheet's words, the product's %."""
+        packs_ = [f_ for f_ in s_packs if rel(f_) not in cards and studio_pack(f_)]
+        if not packs_:
+            return None
+        want_ = re.sub(r"[^a-z]+", "_", str(x_.get("colour") or "").lower()).strip("_")
+        alias_ = {"brown": ["dark_sienna", "sienna", "coffee", "cognac", "tan", "camel", "chocolate"], "navy": ["blue"],
+                  "gray": ["grey"], "grey": ["gray"], "wine": ["burgundy"], "burgundy": ["wine", "maroon"],
+                  "black": ["galaxy_black"]}   # (B068 2026-12-15: the sheet's "Brown" found no file and fell back to the blue bag)
+        norm_ = lambda t_: re.sub(r"[^a-z]+", "_", str(t_).lower()).strip("_")   # noqa: E731
+        pick_ = [f_ for n_, f_ in s_colours if want_ and f_ in packs_ and norm_(n_) in [want_] + alias_.get(want_, [])]
+        #        (the product's own colour -> photo map first: a new product's files are 'silhouette_09.jpg', no colour in the name)
+        for w_ in ([want_] + alias_.get(want_, []) if want_ and not pick_ else []):
+            pick_ = [f_ for f_ in packs_ if w_ in os.path.basename(f_).lower()]
+            if pick_:
+                break
+        pick_ = pick_ or [packs_[(i_ + sseed) % len(packs_)]]
+        d_ = {k_: x_[k_] for k_ in ("look", "headline", "sub", "word", "points", "ticks", "palette", "bg", "accent", "ink")
+              if x_.get(k_)}
+        d_.update(layout="poster", photo=rel(pick_[0]),
+                  name=re.sub(r"(_S\d+_).*$", lambda m_: m_.group(1) + "poster" + (x_.get("look") or ""), base_["name"]))
+        if s_pct and 5 <= s_pct <= 90:
+            d_["pct"] = s_pct
+        return d_
     if sheet is not None:             # the strategist's own words on the real-photo statics
         for i_, x_ in enumerate(sheet.get("statics") or []):
+            if i_ < len(statics) and x_["layout"] == "poster":
+                ps_ = poster_spec(x_, i_, statics[i_])
+                if ps_:
+                    statics[i_] = ps_
+                else:
+                    warnings.append(f"ideas: {x_.get('id')}: a poster needs a clean white-backdrop packshot: none, the real "
+                                    f"{statics[i_].get('layout')} static stands in its slot")
+                continue
             if i_ < len(statics) and s_pct and 5 <= s_pct <= 90 and statics[i_].get("layout") in ("studio", "native", "hero", "colours") and \
                     (sheet.get("date") or "") >= "2026-11-04":
                 statics[i_]["pct"] = s_pct          # (Wouter 2026-11-04: every static shows the offer)
@@ -1991,8 +2069,10 @@ def plan(a):
                     statics[i_].pop("headline", None)
                 else:
                     statics[i_].pop("sub", None)
-            elif i_ < len(statics) and x_["layout"] == statics[i_].get("layout") in ("gifts", "bundle") and x_.get("headline"):
-                statics[i_]["headline"] = x_["headline"]
+            elif i_ < len(statics) and x_["layout"] == statics[i_].get("layout") in ("gifts", "bundle", "colours", "value") and \
+                    x_.get("headline"):
+                statics[i_]["headline"] = x_["headline"]   # (colours / value too, 2026-11-23: the engine's 'Which colour are you?'
+                #                                              made every batch's colours static the same ad as the last one)
     if no_photo:                      # one warning, not one per static (a clips-only folder)
         bi_ = pr["source"] == "built-in"
         warnings.append(f"{no_photo} of {a.statics} statics left out: {pr['name']} has no photo a static may use (no clean "
@@ -2219,8 +2299,8 @@ def plan(a):
         # B-roll, where the features start and where the reviews start, so a later pass or another seed differs everywhere
         hooks = tx["hooks"]
         if fmt == "colours":
-            hooks = (["Be honest. Which colour are you?", "Which colour would you pick?"] if theme_key == "default" else
-                     [h + " Which colour are you?" for h in hooks])
+            hooks = (["Be honest. Which color are you?", "Which color would you pick?"] if theme_key == "default" else
+                     [h + " Which color are you?" for h in hooks])
         elif fmt in ("showcase", "story"):   # V09's hook first; the theme's hooks on a later pass
             hooks = [f"Take a closer look at the {pr['short']}."] + hooks
         elif fmt == "offer":                 # the deal first (the product's own offer: never more than it backs)
@@ -2394,7 +2474,7 @@ def plan(a):
             if cnt["colours"] or len(ns) < 2:
                 return
             cnt["colours"] = 1
-            note_block("colours", "Choose your colour: " + ", ".join(ns[:-1]) + ", or " + ns[-1] + ". " + colours_tail,
+            note_block("colours", "Choose your color: " + ", ".join(ns[:-1]) + ", or " + ns[-1] + ". " + colours_tail,
                        tag=f"{len(ns)} COLOURS")
 
         def add_recap():                  # the features' own tags in one sentence, then the product's name
@@ -2604,6 +2684,32 @@ def plan(a):
             os.makedirs(os.path.join(out, "ai", "clips"), exist_ok=True)
             json.dump(dict(ai_plan, steps=ai_gen.STEPS), open(os.path.join(out, "ai_needed.json"), "w"), indent=1, ensure_ascii=False)
             sheet_scenes = stills_
+    if sheet is not None and getattr(a, "ai", False) and not getattr(a, "no_ai", False) and a.videos and not story:
+        # --ai with a strategist sheet (2026-11-23, the Christmas batches: 'AI b-roll for this one'): the sheet makes the statics'
+        # stills; the videos get AI b-roll clips too (the theme's scenes first: data/ai_scenes.json "themes"), inside the batch cap
+        refs_c = [dict(file=f_, colour=n_) for n_, f_ in colour_imgs if (f_ in packs or "/clean/" in f_) and f_ not in no_static]
+        refs_c += [dict(file=f_, colour=None) for f_ in packs if f_ not in {r_["file"] for r_ in refs_c} and f_ not in no_static]
+        spent_ = float(ai_plan.get("est_credits") or 0)
+        try:
+            extra_ = ai_gen.plan_ai(name=pr["name"], slug=novelty.slug_of(pr["name"]), refs=refs_c, n_statics=0,
+                                    n_clips=min(ai_gen.MAX_CLIPS, 4 * a.videos), tts_est=4.5 * a.videos + spent_, seed=a.seed, out=out,
+                                    cap=getattr(a, "ai_cap", None), grade_refs=[c_ for c_ in clips if c_][:4],
+                                    theme=getattr(a, "theme", None), write=False)
+        except Exception as e:  # noqa: BLE001 - the batch runs on real footage without them
+            extra_ = dict(stills=[], clips=[], est_credits=0.0, notes=[f"AI b-roll not planned: {type(e).__name__}: {e}"])
+        if extra_.get("clips"):
+            ai_plan = dict(ai_plan, stills=list(ai_plan.get("stills") or []) + extra_["stills"],
+                           clips=list(ai_plan.get("clips") or []) + extra_["clips"],
+                           est_credits=round(spent_ + float(extra_["est_credits"]), 2),
+                           notes=list(ai_plan.get("notes") or []) + list(extra_.get("notes") or []),
+                           grade_refs=extra_.get("grade_refs") or ai_plan.get("grade_refs") or [],
+                           budget=ai_plan.get("budget") or extra_.get("budget"))
+            os.makedirs(os.path.join(out, "ai", "clips"), exist_ok=True)
+            json.dump(dict(ai_plan, steps=ai_gen.STEPS), open(os.path.join(out, "ai_needed.json"), "w"), indent=1, ensure_ascii=False)
+            warnings.append(f"AI b-roll (--ai): {len(extra_['clips'])} clips of the real bag ({', '.join(c_['scene'] for c_ in extra_['clips'])}), "
+                            f"~{extra_['est_credits']:g} credits with their start stills")
+        for n_ in extra_.get("notes") or []:
+            warnings.append(f"AI b-roll: {n_}")
     if sheet is None and need and not getattr(a, "no_ai", False) and not getattr(a, "classic", False) and (a.statics or (a.videos and not story)) \
             and (getattr(a, "ai", False) or not real_rich):
         ai_refs = [dict(file=f_, colour=n_) for n_, f_ in colour_imgs if (f_ in packs or "/clean/" in f_) and f_ not in no_static]
@@ -2615,6 +2721,7 @@ def plan(a):
                     x["layout"] for x in statics).items() if l_ in ("compare", "bold", "promo", "hero", "checklist"))),
                 n_clips=min(ai_gen.MAX_CLIPS, max(3, 2 * a.videos)) if a.videos and not story else 0,
                 tts_est=4.5 * a.videos if not story else 0, seed=a.seed, out=out, cap=getattr(a, "ai_cap", None),
+                theme=getattr(a, "theme", None),
                 grade_refs=[c_ for c_ in clips if c_][:4],
                 static_layouts=["scene", "scene_quote" if clean_mode and quote_revs else "scene", "scene",
                                 "scene_price" if value_ok else "scene", "scene", "scene_quote" if clean_mode and quote_revs else "scene",
@@ -2833,7 +2940,8 @@ def plan(a):
                     continue
                 for g in gen_moments(dur_, 5):
                     add(["drive", id_, g], (), None, "clip", pen_)
-        for c_ in ai_plan["clips"]:    # planned AI clips (ai_gen.py): scenes the client never filmed (a cafe, the street), matched on
+        for c_ in [x_ for x_ in ai_plan["clips"] if x_.get("use") != "motion" and x_.get("tags")]:   # (a motion still loops its static)
+            # planned AI clips (ai_gen.py): scenes the client never filmed (a cafe, the street), matched on
             ulib.append(dict(p=["ai", c_["id"], 0.0], kw=kw_terms(" ".join(c_["tags"])), tag=None, kind="clip",   # their scene words
                              src=ai_gen.clip_file(out, c_["id"]), pen=0.0, only=set(), hook=False, long=False, once=False,
                              tags=shotmatch.tags_of_text(" ".join(c_["tags"])), q="good"))
@@ -3059,7 +3167,7 @@ def plan(a):
                     keywords=kws, spare_broll=[x for x in gen if x],
                     music=False if getattr(a, "no_music", False) else dict(seed=(a.seed - 1) * 11 + v + 1))
         name = f"{prefix}_{vid}_{UGC_ANGLE.get(sc['angle']) or re.sub(r'[^A-Za-z0-9]', '', sc['angle'])[:14]}"
-        return name, spec, dict(name=name, id=vid, format="ugc", engine="storyboard", hook=hook,
+        return name, spec, dict(name=name, id=vid, format="ugc", engine="storyboard", hook=hook, **({"closer": True} if sc.get("closer") else {}),
                                 ugc=dict(script=sc["id"], angle=sc["angle"], words=sc["words"], **({"structure": sc["structure"]} if sc.get("structure") else {}),
                                          hook=dict(type=hk["type"], label=hk["label"],
                                          feature=hk.get("feature")), alt_hooks=alts, numbers=sc["numbers"],
@@ -3209,7 +3317,7 @@ def plan(a):
     vname = lambda v: ("P" + v["id"][1:]) if pm else v["id"]  # noqa: E731 - how the reply and Drive call this video
     for v in videos:
         v["est_seconds"] = est_seconds(specs[v["name"]], said, rw)
-        lo, hi = QA_SECONDS.get(v.get("format"), QA_SECONDS.get(v["engine"], QA_SECONDS["storyboard"]))
+        lo, hi = qa_range(v)
         if v in keep and not lo <= v["est_seconds"] <= hi and not (pm and v["est_seconds"] < lo):  # (expand: per version)
             fix = ("" if v["engine"] == "remix" or v.get("format") == "ugc" else ": add lines with --lines"
                    if pr["source"] == "built-in" else ": the product file needs more features/clips, or add lines with --lines")
@@ -3222,7 +3330,7 @@ def plan(a):
         warnings.append(f"story format asked for 1.5-2 min, but {', '.join(vname(v) + ' ~' + str(round(v['est_seconds'])) + ' s' for v in story_short)}: "
                         f"all of {pr['name']}'s real material (features, customer clips, reviews, colours) is used. Tell the "
                         "client; for longer, add narrated story lines with --lines or pick a product with more footage")
-    est = round(0.35 * len(tts_u), 1)
+    est = round(0.35 * tts_engine()["credit_factor"] * len(tts_u), 1)
     limit = a.budget if a.budget is not None else MAX_CREDITS
     pct, gift = deal_of(pr["offer"])
     warnings[:] = list(dict.fromkeys(warnings))
@@ -3257,7 +3365,7 @@ def plan(a):
     #                                                                          copy an earlier apply saved of the plan before it)
     for name, spec in specs.items():
         json.dump(spec, open(os.path.join(out, name + ".json"), "w"), indent=1)
-    json.dump(tts_u, open(os.path.join(out, "tts_needed.json"), "w"), indent=1)
+    json.dump(with_engine(tts_u), open(os.path.join(out, "tts_needed.json"), "w"), indent=1)
     brief = sel["brief"] if sel else None
     p = dict(prefix=prefix, rev=rev, batch_id=lb, created=datetime.date.today().isoformat(), request=a.request or "", product=pr["name"],
              product_key=pk, product_source=pr["source"], theme=theme_key, theme_name=tname, offer=summary["offer"],
@@ -3403,6 +3511,13 @@ def plan(a):
         pj_ = json.load(open(os.path.join(out, "plan.json")))
         pj_["warnings"] = list(dict.fromkeys(list(pj_.get("warnings") or []) + reps))
         json.dump(pj_, open(os.path.join(out, "plan.json"), "w"), indent=1)
+        s_reps = [r for r in reps if re.match(r"repeat: S\d", r)]
+        if s_reps and not getattr(a, "allow_repeats", False):      # Julian 2026-12-07: never remake a static we already ran
+            print("static repeats (a static an earlier batch of this product already ran; Julian 2026-12-07 'don't remake statics we "
+                  "already ran'): give each a new concept in ideas.json (a new picture, a new story line; a colours / value / offer / "
+                  "stars layout runs once per product: make it an `ad` or `story` static instead)\n  - " + "\n  - ".join(s_reps),
+                  file=sys.stderr)
+            sys.exit(2)
     print(json.dumps(dict(plan=os.path.join(out, "plan.json"), **summary, **({"intake": intake} if intake else {}),
                           tts_needed=os.path.join(out, "tts_needed.json"),
                           **({"presenter": pres_sum} if pres_sum else {}),
@@ -3604,6 +3719,7 @@ def footage_match(out, v):
     try:
         import shotmatch
         lf = json.load(open(os.path.join(out, f"_{v['name']}_longform.json")))
+        shotmatch.AI_TAGS = shotmatch.ai_tags(out)          # (the AI scene clips are judged by what their scene shows)
     except (OSError, ValueError, ImportError):
         return [], [], []
     rows = shotmatch.audit(lf)
@@ -3626,6 +3742,13 @@ def rules_of(section):
         return json.load(open(os.path.join(HERE, "data", "rulebook.json"))).get(section) or {}
     except (OSError, ValueError):
         return {}
+
+
+def qa_range(v):
+    """(lo, hi) seconds a video should run: its format's (a closer, the 25-35 s offer video, has its own), else its engine's."""
+    if v.get("closer"):
+        return QA_SECONDS["closer"]
+    return QA_SECONDS.get(v.get("format"), QA_SECONDS.get(v.get("engine", "storyboard"), QA_SECONDS["storyboard"]))
 
 
 SHORTENED = 0.8       # a storyboard that renders under 80% of the plan's estimate was edited shorter after plan (voice noise is ~5%)
@@ -3687,7 +3810,7 @@ def render_one(out, v):
     ok = r.returncode == 0 and os.path.exists(f)
     L = contact_sheet(f, os.path.join(out, "qa", v["id"] + ".jpg")) if ok else 0
     problems = [] if ok else ["render failed (see qa/%s.log)" % v["id"]]
-    lo, hi = QA_SECONDS.get(v.get("format"), QA_SECONDS.get(eng, QA_SECONDS["storyboard"]))
+    lo, hi = qa_range(v)
     floor = FLOOR.get(eng, MIN_SECONDS)
     if ok and L < floor:
         problems.append(f"too short: {L:.1f}s (never under {floor}s; want {lo}-{hi}s)")
@@ -3763,11 +3886,17 @@ def static_qa(out, names, failed=None):
     failed: {name: reason} from brand_statics' 'FAILED <name>: <reason>' lines (text that would overlap: not drawn)."""
     import new_product
     rep, failed = [], failed or {}
+    try:                                   # AI stills a person passed by eye after a false face alarm (ai_gen accept)
+        eye = {ad["name"] for ad in json.load(open(os.path.join(out, "statics.json"))).get("ads") or []
+               if (ad.get("ai") or {}).get("eye_ok")}
+    except (OSError, ValueError):
+        eye = set()
     for k, n in enumerate(names):
         f = os.path.join(out, "statics", n + ".png")
         faces = new_product.count_faces(f) if os.path.exists(f) else None
         problems = ([f"render failed: {failed[n]} (no PNG)"] if n in failed and not os.path.exists(f) else
                     ["file missing (render failed)"] if not os.path.exists(f) else
+                    [f"passed by eye: the face check had {faces} hit(s) on this AI still (look at it)"] if faces and n in eye else
                     [f"face detected ({faces}): never a face in statics"] if faces else
                     ["render failed: the PNG can't be read (no face check possible): re-render it"] if faces is None else [])
         rep.append(dict(name=n, id=f"S{k + 1:02d}", engine="static", format=n.rsplit("_", 1)[-1], ok=not problems,
@@ -3856,11 +3985,38 @@ def body_flags(out, p, sheets, rows):
             r["ok"] = not r["problems"]
 
 
+def render_lock(out):
+    """One render per $OUT at a time (2026-11-24: a render queued before a container restart and one started after it wrote into the
+    same files at once: every Hobo video of B055 played as one frozen frame). Exits 2 while another live render holds the folder."""
+    lk = os.path.join(out, ".render.lock")
+    try:
+        pid = int(open(lk).read().strip() or 0)
+    except (OSError, ValueError):
+        pid = 0
+    if pid and pid != os.getpid():
+        try:
+            os.kill(pid, 0)
+            sys.exit(f"render: another render (pid {pid}) is working in {out}; wait for it (one render per folder at a time)")
+        except ProcessLookupError:
+            pass                                                # (a stale lock: that process is gone)
+        except PermissionError:
+            sys.exit(f"render: another render (pid {pid}) is working in {out}")
+    open(lk, "w").write(str(os.getpid()))
+    import atexit
+    atexit.register(lambda: os.path.exists(lk) and open(lk).read().strip() == str(os.getpid()) and os.remove(lk))
+
+
 def render(a):
     out = os.path.abspath(a.out)
     p = load_plan(out)
+    render_lock(out)
     if os.path.exists(os.path.join(out, "ai_needed.json")):     # AI scenes: what failed its gate (or was never made) goes back to
         rep_ = ai_gen.apply(out)                                 # the real photo / footage it replaced (ai_gen.py)
+        try:                                                     # the shot planner and the blocker see what each AI scene shows
+            import shotmatch
+            shotmatch.AI_TAGS = shotmatch.ai_tags(out)
+        except Exception:  # noqa: BLE001
+            pass
         print("AI scenes: " + json.dumps({k: v for k, v in (rep_ or {}).items() if v not in ([], 0, False)}), file=sys.stderr, flush=True)
         if rep_ and rep_["changed"]:
             p = load_plan(out)
@@ -4002,6 +4158,7 @@ def run_report(p, report, uploaded, skipped, name, flagged=(), notes=(), pending
                 f"remix of {w.get('brief_name') or w.get('ad') or w.get('key')}" +
                 (f" (ROAS {w['roas']}, {w.get('action') or '-'})" if w.get("roas") is not None else "") +
                 (f", {nrev} narrated reviews" if nrev else ", its proven body intact") if x["engine"] == "remix" else
+                f"closer, {x['angle']} (25-35 s offer video: one voice over the real bag, the offer from the first line)" if x.get("closer") else
                 f"new ugc video, {x['angle']} angle (one voice, numbered chapters, the offer last)" if x.get("format") == "ugc" else
                 f"new storyboard video, {x.get('format') or x['angle']} angle") +
                 f" · {n_up} of its {len(x['hooks'])} versions in this upload")
@@ -4092,6 +4249,23 @@ def project_folder(x):
     return f"{x['id']} – {x['angle']}"
 
 
+def image_projects(out):
+    """{static id: 'I01 – <title>'}: an IMAGE PROJECT (Wouter 2026-12-07: 1 project = 4 variations) is one static idea in 4 designs;
+    the sheet's statics carry "image_project": "I01" (+ "image_title"), and upload files them in Statics/<I01 – title>/ so the media
+    buyer launches each idea as one ad set of 4 (owner 2026-12-15)."""
+    try:
+        sheet = json.load(open(os.path.join(out, "ideas.json")))
+    except (OSError, ValueError):
+        return {}
+    titles = {}
+    for s in sheet.get("statics") or []:
+        g = s.get("image_project")
+        if g:
+            titles.setdefault(g, re.sub(r"[/\\]", "-", (s.get("image_title") or "").strip())[:40])
+    return {s["id"]: f"{s['image_project']} – {titles[s['image_project']]}".rstrip(" –")
+            for s in sheet.get("statics") or [] if s.get("image_project")}
+
+
 OUT_FOLDERS = {"winners": ("outputs_winners_folder", "Winners"),            # pipeline -> (optional config.json drive key,
                "new-product": ("outputs_new_products_folder", "New Products")}  # else this folder in Outputs)
 
@@ -4180,6 +4354,37 @@ def folder_name(p, name_arg="", today=""):
     return f"{lbt['id']} – {date_} – {desc}"
 
 
+def whole_video(f, seconds=None):
+    """[] when the file is a whole video, else the hard problem (2026-11-19: B051 P02 H1 went to Drive at 17.6 MB of ~42 after a
+    worker restart cut its render short): ffprobe must read it to the end, and its length must be the length render reported."""
+    try:
+        r = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", f],
+                           capture_output=True, text=True, timeout=60)
+        dur = float((r.stdout or "").strip().splitlines()[0])
+    except (subprocess.SubprocessError, ValueError, IndexError, OSError):
+        return ["broken file: ffprobe cannot read it (a cut-short render): render it again"]
+    if seconds and dur < 0.97 * float(seconds):
+        return [f"broken file: {dur:.1f} s of the {float(seconds):.1f} s render reported (a cut-short render): render it again"]
+    try:          # a faststart mp4 keeps its full header when the data after it is cut: every frame it lists must be readable
+        r = subprocess.run(["ffprobe", "-v", "quiet", "-count_packets", "-select_streams", "v:0", "-show_entries",
+                            "stream=nb_frames,nb_read_packets", "-of", "csv=p=0", f], capture_output=True, text=True, timeout=180)
+        frames, read = [int(x) for x in r.stdout.strip().splitlines()[0].split(",")[:2]]
+        if read < frames:
+            return [f"broken file: only {read} of its {frames} frames are in the file (a cut-short render or copy): render it again"]
+    except (subprocess.SubprocessError, ValueError, IndexError, OSError):
+        pass
+    try:          # (2026-11-24: two renders of one folder at once wrote into the same files: whole headers, every frame counted,
+        #          but the picture data was garbage and the video played as one frozen frame) the picture must DECODE
+        r = subprocess.run(["ffmpeg", "-v", "error", "-xerror", "-i", f, "-map", "0:v:0", "-f", "null", "-"],
+                           capture_output=True, text=True, timeout=600)
+        if r.returncode != 0 or (r.stderr or "").strip():
+            first = ((r.stderr or "").strip().splitlines() or ["decoder error"])[0][:120]
+            return [f"broken file: the video does not decode ({first}): render it again (one render per folder at a time)"]
+    except (subprocess.SubprocessError, OSError):
+        pass
+    return []
+
+
 def upload(a):
     """Uploads the files plan.json lists (never leftovers in the folder). Hard QA failures (render failed, file
     missing, a face in a static, a video under its floor: 25 s storyboard, 15 s winner) stay out; length / anchor /
@@ -4222,8 +4427,15 @@ def upload(a):
             "video": run("mkdir", "Videos", "--parent", folder).splitlines()[-1]}
     sub, there = {}, {}
 
+    iproj = image_projects(out)       # an image project's 4 statics: Statics/<I01 – title>
+
     def dest_of(n, kind):             # a project's versions: Videos/<P01 – angle>, found or made once per upload
         x = vproj.get(n) if kind == "video" else None
+        if kind == "static" and iproj.get(static_id(n)):
+            g = iproj[static_id(n)]
+            if g not in sub:
+                sub[g] = run("mkdir", g, "--parent", dest["static"]).splitlines()[-1]
+            return sub[g]
         if not x:
             return dest[kind]
         if x["id"] not in sub:
@@ -4244,6 +4456,8 @@ def upload(a):
             continue
         if not os.path.exists(f):
             hard = hard or ["file missing (not rendered)"]
+        elif kind == "video":
+            hard = hard + whole_video(f, r.get("seconds"))
         if hard and not (a.include_flagged and kind == "video" and os.path.exists(f)):
             skipped.append(dict(name=n, problems=r.get("problems") or hard))
             print(f"skipped (QA hard failure): {n}: {'; '.join(r.get('problems') or hard)}", file=sys.stderr)
@@ -4283,7 +4497,9 @@ def upload(a):
 
         def sent_before(n, kind):     # an ad of an earlier upload (--only): its file is in its Drive folder (read only)
             x = vproj.get(n) if kind == "video" else None
-            d = sub.get(x["id"]) or (in_drive(dest["video"]).get(project_folder(x)) or {}).get("id") if x else dest[kind]
+            g = iproj.get(static_id(n)) if kind == "static" else None
+            d = (sub.get(x["id"]) or (in_drive(dest["video"]).get(project_folder(x)) or {}).get("id") if x else
+                 (sub.get(g) or (in_drive(dest["static"]).get(g) or {}).get("id")) if g else dest[kind])
             return bool(d) and any(f.startswith(n) for f in in_drive(d))
         sent = {n for n, _, _ in uploaded} | {n for n, kind in [(n, "static") for n in p["statics"]] +
                                               [(v["name"], "video") for v in p["videos"]]
@@ -4402,9 +4618,12 @@ def upload(a):
             import ledger
             sads = {x["name"]: x for x in json.load(open(os.path.join(out, "statics.json"))).get("ads") or []}
             vads = {v["name"]: v for v in p["videos"]}
-            ads = [dict(name=n_, kind=k_, fp=ledger.static_fp(sads[n_]), label=sads[n_].get("caption") or sads[n_].get("headline") or "")
+            qa_ = {x["name"]: x["problems"] for x in flagged}      # a QA flag (soft): the tracker lists that ad as '⚠ Check', not Ready
+            ads = [dict(name=n_, kind=k_, fp=ledger.static_fp(sads[n_]), label=sads[n_].get("caption") or sads[n_].get("headline") or "",
+                        flags=qa_.get(n_) or [])
                    for n_, k_, _ in uploaded if k_ == "static" and n_ in sads] + \
-                  [dict(name=n_, kind=k_, fp=ledger.video_fp(vads[n_].get("hook_text") or ""), label=vads[n_].get("hook_text") or "")
+                  [dict(name=n_, kind=k_, fp=ledger.video_fp(vads[n_].get("hook_text") or ""), label=vads[n_].get("hook_text") or "",
+                        flags=qa_.get(n_) or [])
                    for n_, k_, _ in uploaded if k_ == "video" and n_ in vads]
             bt = ledger.uploaded(lbt["n"], name, link, ads)
             if bt:
@@ -4557,6 +4776,7 @@ def main():
     pl.add_argument("--ai", action="store_true", help="make the AI scene statics / clips (ai_gen.py) even when the product has enough "
                     "real photos and footage (by default AI only fills what the real material cannot)")
     pl.add_argument("--no-frames", action="store_true", help="no statics from real footage frames (footage_index.frame_bank)")
+    pl.add_argument("--allow-repeats", action="store_true", help="let statics an earlier batch already ran through (only when the request asks to rerun one)")
     pl.add_argument("--no-ai", action="store_true", help="no AI scene stills / clips (ai_gen.py): real photos and footage only. "
                     "Default: about 40%% of the statics and a few video shots are the real bag placed in new scenes "
                     "(owner 2026-10-20), generated after plan (ai_needed.json) and kept only when they pass the quality gate")

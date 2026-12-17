@@ -1,0 +1,1093 @@
+{
+ "pass": false,
+ "round": 2,
+ "scope": "Part A: P01-P04 (16 videos) of B078, re-render after 15:30, /tmp/run/wk3-hobo",
+ "reviewed": "2026-12-16",
+ "summary": "12 of 16 pass (P02, P03, P04: all versions). P01 H1-H4 blocked by one shot: the Eucerin tube at ~41-42.7 s (H1).",
+ "checks_passed": [
+  "all 16 decode (ffmpeg -xerror)",
+  "none of the 12 round-1 face/brand clips is in any P01-P04 edit list; all marked unusable in clip_index.json; no B&W shot of our bag remains",
+  "own Whisper pass: every scripted word heard; captions = script; one voice (seed_audio 241459b6)",
+  "P02H3 new hook take and caption say the new line",
+  "faces: YuNet scan of all 16 videos + BR14-BR20 at 3 fps, every face-sized hit looked at; BR15-BR18 crowds frame by frame (BR17 has a passer-by ear/cheek edge only at 3.1-3.6 s, outside the 0-2.16 s P02 uses)",
+  "generic bags BR14 (canvas tote) / BR18 (black crossbody) / BR19 (worn tote) do not look like ours; BR20 is our bag back with plain cards",
+  "feature tags now over the shots that show them",
+  "no dates, US English, no hype, no offer/CTA in any hook (rulebook regexes over all text incl. the new copy)",
+  "end card 50% = the product's own %; offer card + FREE MATCHING WALLET",
+  "compliance check_out ok (420 lines, 0 problems; not written to $OUT)",
+  "ad_copy.csv P01-P04: each project's own story, true facts, within Meta limits (pt1 86-109, headlines 27-36, description 28), no em dash, no emoji, no price"
+ ],
+ "files": {
+  "LC_261216_HoboBag_Christmas_B078_P01_H1_organized.mp4": {
+   "ok": false,
+   "problems": [
+    "BLOCKING other brand's logo: 41.03-42.73s 'You hang it by the door,' clip 1r4YXR3QAVsj2CjVx2zjzAcP6TBHSzVRm st 47.0: a white 'Eucerin Advanced Repair' lotion tube sticks out of the bag's open top, mid-frame, the red 'Eucerin' wordmark readable at phone size for about 1.5 s (41.03-42.50s). This shot was already in round 1 and I missed it then. Fix: in _before_hooks/V01 spec, swap this segment for a brown-bag-on-a-hook shot with nothing branded in the opening (another moment of 1r4YXR3Q checked frame by frame, or an AI b-roll of the brown bag on a hallway hook like BR13), or crop/blur the tube; projects.py expand; render --only P01; re-check 41-43 s. Mark this moment unusable in clip_index.json.",
+    "note: ~8.6-9.0s a car key with a tiny Porsche crest goes into the side zip (about 35 px at 1080p, not legible at phone size).",
+    "note: 19.43-21.50s 'Then a coffee. When it's time to pay,' shows an empty cafe and the bag on a chair: no coffee or paying (partial).",
+    "note: scorecard speech 75-77% (<85) and 1 repeated shot (soft, as in round 1)."
+   ],
+   "blocking": [
+    "BLOCKING other brand's logo: 41.03-42.73s 'You hang it by the door,' clip 1r4YXR3QAVsj2CjVx2zjzAcP6TBHSzVRm st 47.0: a white 'Eucerin Advanced Repair' lotion tube sticks out of the bag's open top, mid-frame, the red 'Eucerin' wordmark readable at phone size for about 1.5 s (41.03-42.50s). This shot was already in round 1 and I missed it then. Fix: in _before_hooks/V01 spec, swap this segment for a brown-bag-on-a-hook shot with nothing branded in the opening (another moment of 1r4YXR3Q checked frame by frame, or an AI b-roll of the brown bag on a hallway hook like BR13), or crop/blur the tube; projects.py expand; render --only P01; re-check 41-43 s. Mark this moment unusable in clip_index.json."
+   ],
+   "notes": [
+    "note: ~8.6-9.0s a car key with a tiny Porsche crest goes into the side zip (about 35 px at 1080p, not legible at phone size).",
+    "note: 19.43-21.50s 'Then a coffee. When it's time to pay,' shows an empty cafe and the bag on a chair: no coffee or paying (partial).",
+    "note: scorecard speech 75-77% (<85) and 1 repeated shot (soft, as in round 1)."
+   ],
+   "round1_cleared": [
+    "round-1 blockers cleared (H1 times): 5.77-7.53 car-window face -> grey-blazer shot, neck only; 7.53-11.33 Damier wallet -> keys + lipstick into the side zip; 19.43-21.50 cafe faces -> empty cafe, bag on a high chair; 21.50-23.17 B&W our bag + Burberry scarf -> BR20 plain cards in the back pocket; 31.27-32.73 Smithfield/ARMOUR + profile -> BR15 gift shop from behind; 34.17-36.43 turned head -> IMG_0879 book in hand, head out of frame; 36.43-38.73 dog-walk clip -> BR07; 44.60-46.43 profile -> bag on a car seat; H2 0-3.67 face + B&W our bag -> BR14 generic canvas tote; H3 0-3.23 our bag as the pile + Aveeno/CLOROX -> Dump Bag heap, no bag, no legible label"
+   ],
+   "seconds": 58.6,
+   "decodes": true,
+   "scorecard": "59s · 197 wpm · speech 77% · longest pause 0.71s · shots 2.0s avg · -14.0 LUFS LRA 1.7 · 1 repeats · 0 held cards · 10/12 targets met",
+   "render_flags": [
+    "scorecard: speech 77% (target >= 85%); 1 repeated shots (target <= 0)"
+   ],
+   "transcript_vs_script": "match (own Whisper pass; P02H3 new hook heard word for word; extra low-confidence words at the P01 offer re-checked: clean)",
+   "shotmatch_coverage": "100% planned / 0 s label-verified (self-reported)",
+   "by_eye_coverage": "~97% by eye",
+   "end_card": "50% OFF + The Luxury Hobo Bag + right packshot; offer card + FREE MATCHING WALLET"
+  },
+  "LC_261216_HoboBag_Christmas_B078_P01_H2_organized.mp4": {
+   "ok": false,
+   "problems": [
+    "BLOCKING other brand's logo: 41.47-43.17s 'You hang it by the door,' clip 1r4YXR3QAVsj2CjVx2zjzAcP6TBHSzVRm st 47.0: a white 'Eucerin Advanced Repair' lotion tube sticks out of the bag's open top, mid-frame, the red 'Eucerin' wordmark readable at phone size for about 1.5 s (41.47-42.94s). This shot was already in round 1 and I missed it then. Fix: in _before_hooks/V01 spec, swap this segment for a brown-bag-on-a-hook shot with nothing branded in the opening (another moment of 1r4YXR3Q checked frame by frame, or an AI b-roll of the brown bag on a hallway hook like BR13), or crop/blur the tube; projects.py expand; render --only P01; re-check 41-43 s. Mark this moment unusable in clip_index.json.",
+    "note: ~8.6-9.0s a car key with a tiny Porsche crest goes into the side zip (about 35 px at 1080p, not legible at phone size).",
+    "note: 19.43-21.50s 'Then a coffee. When it's time to pay,' shows an empty cafe and the bag on a chair: no coffee or paying (partial).",
+    "note: scorecard speech 75-77% (<85) and 1 repeated shot (soft, as in round 1).",
+    "note: BR14 hook 'Coffee in one hand': the cup is on the table, not in a hand."
+   ],
+   "blocking": [
+    "BLOCKING other brand's logo: 41.47-43.17s 'You hang it by the door,' clip 1r4YXR3QAVsj2CjVx2zjzAcP6TBHSzVRm st 47.0: a white 'Eucerin Advanced Repair' lotion tube sticks out of the bag's open top, mid-frame, the red 'Eucerin' wordmark readable at phone size for about 1.5 s (41.47-42.94s). This shot was already in round 1 and I missed it then. Fix: in _before_hooks/V01 spec, swap this segment for a brown-bag-on-a-hook shot with nothing branded in the opening (another moment of 1r4YXR3Q checked frame by frame, or an AI b-roll of the brown bag on a hallway hook like BR13), or crop/blur the tube; projects.py expand; render --only P01; re-check 41-43 s. Mark this moment unusable in clip_index.json."
+   ],
+   "notes": [
+    "note: ~8.6-9.0s a car key with a tiny Porsche crest goes into the side zip (about 35 px at 1080p, not legible at phone size).",
+    "note: 19.43-21.50s 'Then a coffee. When it's time to pay,' shows an empty cafe and the bag on a chair: no coffee or paying (partial).",
+    "note: scorecard speech 75-77% (<85) and 1 repeated shot (soft, as in round 1).",
+    "note: BR14 hook 'Coffee in one hand': the cup is on the table, not in a hand."
+   ],
+   "round1_cleared": [
+    "round-1 blockers cleared (H1 times): 5.77-7.53 car-window face -> grey-blazer shot, neck only; 7.53-11.33 Damier wallet -> keys + lipstick into the side zip; 19.43-21.50 cafe faces -> empty cafe, bag on a high chair; 21.50-23.17 B&W our bag + Burberry scarf -> BR20 plain cards in the back pocket; 31.27-32.73 Smithfield/ARMOUR + profile -> BR15 gift shop from behind; 34.17-36.43 turned head -> IMG_0879 book in hand, head out of frame; 36.43-38.73 dog-walk clip -> BR07; 44.60-46.43 profile -> bag on a car seat; H2 0-3.67 face + B&W our bag -> BR14 generic canvas tote; H3 0-3.23 our bag as the pile + Aveeno/CLOROX -> Dump Bag heap, no bag, no legible label"
+   ],
+   "seconds": 59.1,
+   "decodes": true,
+   "scorecard": "59s · 196 wpm · speech 77% · longest pause 0.71s · shots 2.0s avg · -14.1 LUFS LRA 1.9 · 1 repeats · 0 held cards · 10/12 targets met",
+   "render_flags": [
+    "scorecard: speech 77% (target >= 85%); 1 repeated shots (target <= 0)",
+    "footage unverified: 3 shot(s) under a feature line come from unlabelled sources: look at qa/P01H2.jpg"
+   ],
+   "transcript_vs_script": "match (own Whisper pass; P02H3 new hook heard word for word; extra low-confidence words at the P01 offer re-checked: clean)",
+   "shotmatch_coverage": "100% planned / 0 s label-verified (self-reported)",
+   "by_eye_coverage": "~97% by eye",
+   "end_card": "50% OFF + The Luxury Hobo Bag + right packshot; offer card + FREE MATCHING WALLET"
+  },
+  "LC_261216_HoboBag_Christmas_B078_P01_H3_organized.mp4": {
+   "ok": false,
+   "problems": [
+    "BLOCKING other brand's logo: 43.17-44.87s 'You hang it by the door,' clip 1r4YXR3QAVsj2CjVx2zjzAcP6TBHSzVRm st 47.0: a white 'Eucerin Advanced Repair' lotion tube sticks out of the bag's open top, mid-frame, the red 'Eucerin' wordmark readable at phone size for about 1.5 s (43.17-44.64s). This shot was already in round 1 and I missed it then. Fix: in _before_hooks/V01 spec, swap this segment for a brown-bag-on-a-hook shot with nothing branded in the opening (another moment of 1r4YXR3Q checked frame by frame, or an AI b-roll of the brown bag on a hallway hook like BR13), or crop/blur the tube; projects.py expand; render --only P01; re-check 41-43 s. Mark this moment unusable in clip_index.json.",
+    "note: ~8.6-9.0s a car key with a tiny Porsche crest goes into the side zip (about 35 px at 1080p, not legible at phone size).",
+    "note: 19.43-21.50s 'Then a coffee. When it's time to pay,' shows an empty cafe and the bag on a chair: no coffee or paying (partial).",
+    "note: scorecard speech 75-77% (<85) and 1 repeated shot (soft, as in round 1).",
+    "note: the dumped heap (Hobo 2.0 'Dump Bag' clip, no bag in view) has a small 'Chewy' wrapper and a nail-polish label, not legible at phone size; her torso only, no face."
+   ],
+   "blocking": [
+    "BLOCKING other brand's logo: 43.17-44.87s 'You hang it by the door,' clip 1r4YXR3QAVsj2CjVx2zjzAcP6TBHSzVRm st 47.0: a white 'Eucerin Advanced Repair' lotion tube sticks out of the bag's open top, mid-frame, the red 'Eucerin' wordmark readable at phone size for about 1.5 s (43.17-44.64s). This shot was already in round 1 and I missed it then. Fix: in _before_hooks/V01 spec, swap this segment for a brown-bag-on-a-hook shot with nothing branded in the opening (another moment of 1r4YXR3Q checked frame by frame, or an AI b-roll of the brown bag on a hallway hook like BR13), or crop/blur the tube; projects.py expand; render --only P01; re-check 41-43 s. Mark this moment unusable in clip_index.json."
+   ],
+   "notes": [
+    "note: ~8.6-9.0s a car key with a tiny Porsche crest goes into the side zip (about 35 px at 1080p, not legible at phone size).",
+    "note: 19.43-21.50s 'Then a coffee. When it's time to pay,' shows an empty cafe and the bag on a chair: no coffee or paying (partial).",
+    "note: scorecard speech 75-77% (<85) and 1 repeated shot (soft, as in round 1).",
+    "note: the dumped heap (Hobo 2.0 'Dump Bag' clip, no bag in view) has a small 'Chewy' wrapper and a nail-polish label, not legible at phone size; her torso only, no face."
+   ],
+   "round1_cleared": [
+    "round-1 blockers cleared (H1 times): 5.77-7.53 car-window face -> grey-blazer shot, neck only; 7.53-11.33 Damier wallet -> keys + lipstick into the side zip; 19.43-21.50 cafe faces -> empty cafe, bag on a high chair; 21.50-23.17 B&W our bag + Burberry scarf -> BR20 plain cards in the back pocket; 31.27-32.73 Smithfield/ARMOUR + profile -> BR15 gift shop from behind; 34.17-36.43 turned head -> IMG_0879 book in hand, head out of frame; 36.43-38.73 dog-walk clip -> BR07; 44.60-46.43 profile -> bag on a car seat; H2 0-3.67 face + B&W our bag -> BR14 generic canvas tote; H3 0-3.23 our bag as the pile + Aveeno/CLOROX -> Dump Bag heap, no bag, no legible label"
+   ],
+   "seconds": 60.8,
+   "decodes": true,
+   "scorecard": "61s · 191 wpm · speech 77% · longest pause 0.70s · shots 2.0s avg · -14.0 LUFS LRA 1.8 · 1 repeats · 0 held cards · 10/12 targets met",
+   "render_flags": [
+    "scorecard: speech 77% (target >= 85%); 1 repeated shots (target <= 0)",
+    "footage unverified: 1 shot(s) under a feature line come from unlabelled sources: look at qa/P01H3.jpg"
+   ],
+   "transcript_vs_script": "match (own Whisper pass; P02H3 new hook heard word for word; extra low-confidence words at the P01 offer re-checked: clean)",
+   "shotmatch_coverage": "100% planned / 0 s label-verified (self-reported)",
+   "by_eye_coverage": "~97% by eye",
+   "end_card": "50% OFF + The Luxury Hobo Bag + right packshot; offer card + FREE MATCHING WALLET"
+  },
+  "LC_261216_HoboBag_Christmas_B078_P01_H4_organized.mp4": {
+   "ok": false,
+   "problems": [
+    "BLOCKING other brand's logo: 43.27-44.97s 'You hang it by the door,' clip 1r4YXR3QAVsj2CjVx2zjzAcP6TBHSzVRm st 47.0: a white 'Eucerin Advanced Repair' lotion tube sticks out of the bag's open top, mid-frame, the red 'Eucerin' wordmark readable at phone size for about 1.5 s (43.27-44.74s). This shot was already in round 1 and I missed it then. Fix: in _before_hooks/V01 spec, swap this segment for a brown-bag-on-a-hook shot with nothing branded in the opening (another moment of 1r4YXR3Q checked frame by frame, or an AI b-roll of the brown bag on a hallway hook like BR13), or crop/blur the tube; projects.py expand; render --only P01; re-check 41-43 s. Mark this moment unusable in clip_index.json.",
+    "note: ~8.6-9.0s a car key with a tiny Porsche crest goes into the side zip (about 35 px at 1080p, not legible at phone size).",
+    "note: 19.43-21.50s 'Then a coffee. When it's time to pay,' shows an empty cafe and the bag on a chair: no coffee or paying (partial).",
+    "note: scorecard speech 75-77% (<85) and 1 repeated shot (soft, as in round 1).",
+    "note: hook names cafe and home but shows the car and a supermarket; background shelves of branded cleaning products (small, not the subject)."
+   ],
+   "blocking": [
+    "BLOCKING other brand's logo: 43.27-44.97s 'You hang it by the door,' clip 1r4YXR3QAVsj2CjVx2zjzAcP6TBHSzVRm st 47.0: a white 'Eucerin Advanced Repair' lotion tube sticks out of the bag's open top, mid-frame, the red 'Eucerin' wordmark readable at phone size for about 1.5 s (43.27-44.74s). This shot was already in round 1 and I missed it then. Fix: in _before_hooks/V01 spec, swap this segment for a brown-bag-on-a-hook shot with nothing branded in the opening (another moment of 1r4YXR3Q checked frame by frame, or an AI b-roll of the brown bag on a hallway hook like BR13), or crop/blur the tube; projects.py expand; render --only P01; re-check 41-43 s. Mark this moment unusable in clip_index.json."
+   ],
+   "notes": [
+    "note: ~8.6-9.0s a car key with a tiny Porsche crest goes into the side zip (about 35 px at 1080p, not legible at phone size).",
+    "note: 19.43-21.50s 'Then a coffee. When it's time to pay,' shows an empty cafe and the bag on a chair: no coffee or paying (partial).",
+    "note: scorecard speech 75-77% (<85) and 1 repeated shot (soft, as in round 1).",
+    "note: hook names cafe and home but shows the car and a supermarket; background shelves of branded cleaning products (small, not the subject)."
+   ],
+   "round1_cleared": [
+    "round-1 blockers cleared (H1 times): 5.77-7.53 car-window face -> grey-blazer shot, neck only; 7.53-11.33 Damier wallet -> keys + lipstick into the side zip; 19.43-21.50 cafe faces -> empty cafe, bag on a high chair; 21.50-23.17 B&W our bag + Burberry scarf -> BR20 plain cards in the back pocket; 31.27-32.73 Smithfield/ARMOUR + profile -> BR15 gift shop from behind; 34.17-36.43 turned head -> IMG_0879 book in hand, head out of frame; 36.43-38.73 dog-walk clip -> BR07; 44.60-46.43 profile -> bag on a car seat; H2 0-3.67 face + B&W our bag -> BR14 generic canvas tote; H3 0-3.23 our bag as the pile + Aveeno/CLOROX -> Dump Bag heap, no bag, no legible label"
+   ],
+   "seconds": 60.9,
+   "decodes": true,
+   "scorecard": "61s · 191 wpm · speech 75% · longest pause 0.70s · shots 2.0s avg · -14.0 LUFS LRA 1.9 · 1 repeats · 0 held cards · 10/12 targets met",
+   "render_flags": [
+    "scorecard: speech 75% (target >= 85%); 1 repeated shots (target <= 0)",
+    "footage unverified: 1 shot(s) under a feature line come from unlabelled sources: look at qa/P01H4.jpg"
+   ],
+   "transcript_vs_script": "match (own Whisper pass; P02H3 new hook heard word for word; extra low-confidence words at the P01 offer re-checked: clean)",
+   "shotmatch_coverage": "100% planned / 0 s label-verified (self-reported)",
+   "by_eye_coverage": "~97% by eye",
+   "end_card": "50% OFF + The Luxury Hobo Bag + right packshot; offer card + FREE MATCHING WALLET"
+  },
+  "LC_261216_HoboBag_Christmas_B078_P02_H1_notgear.mp4": {
+   "ok": true,
+   "problems": [
+    "note (coverage, about 92% by eye): 15.43-19.00s 'aren't at the top of this bag' shows the top zip opening; 27.63-31.00s 'in the crowd' is an empty sunny road.",
+    "note: scorecard speech 77-79% (<85), 1 repeated shot (soft)."
+   ],
+   "blocking": [],
+   "notes": [
+    "note (coverage, about 92% by eye): 15.43-19.00s 'aren't at the top of this bag' shows the top zip opening; 27.63-31.00s 'in the crowd' is an empty sunny road.",
+    "note: scorecard speech 77-79% (<85), 1 repeated shot (soft)."
+   ],
+   "round1_cleared": [
+    "round-1 blockers cleared (H1 times): 2.83-5.47 profile -> BR16 street from behind; 10.23-15.43 B&W our bag -> BR18 generic black crossbody (not ours); 34.17-37.07 belt + mouth -> plain front of the bag on a table; H1 0-2.83 turned head -> stairwell crossbody, no head; H2 monzo card -> BR20 plain cards; H3 car-window face + untrue 'no clips and no belt' -> truck shot (mirror and windows checked: only her arm reflects) + new take 'Unlike most travel bags, this one just looks like a handbag.' (heard word for word; caption + label JUST A HANDBAG match); H4 profile + empty lot + second bag -> BR08 crowded sidewalk, hands free"
+   ],
+   "seconds": 56.2,
+   "decodes": true,
+   "scorecard": "56s · 194 wpm · speech 79% · longest pause 0.74s · shots 2.2s avg · -14.1 LUFS LRA 2.0 · 1 repeats · 0 held cards · 10/12 targets met",
+   "render_flags": [
+    "scorecard: speech 79% (target >= 85%); 1 repeated shots (target <= 0)"
+   ],
+   "transcript_vs_script": "match (own Whisper pass; P02H3 new hook heard word for word; extra low-confidence words at the P01 offer re-checked: clean)",
+   "shotmatch_coverage": "100% planned / 0 s label-verified (self-reported)",
+   "by_eye_coverage": "~92% by eye",
+   "end_card": "50% OFF + The Luxury Hobo Bag + right packshot; offer card + FREE MATCHING WALLET"
+  },
+  "LC_261216_HoboBag_Christmas_B078_P02_H2_notgear.mp4": {
+   "ok": true,
+   "problems": [
+    "note (coverage, about 92% by eye): 15.43-19.00s 'aren't at the top of this bag' shows the top zip opening; 27.63-31.00s 'in the crowd' is an empty sunny road.",
+    "note: scorecard speech 77-79% (<85), 1 repeated shot (soft)."
+   ],
+   "blocking": [],
+   "notes": [
+    "note (coverage, about 92% by eye): 15.43-19.00s 'aren't at the top of this bag' shows the top zip opening; 27.63-31.00s 'in the crowd' is an empty sunny road.",
+    "note: scorecard speech 77-79% (<85), 1 repeated shot (soft)."
+   ],
+   "round1_cleared": [
+    "round-1 blockers cleared (H1 times): 2.83-5.47 profile -> BR16 street from behind; 10.23-15.43 B&W our bag -> BR18 generic black crossbody (not ours); 34.17-37.07 belt + mouth -> plain front of the bag on a table; H1 0-2.83 turned head -> stairwell crossbody, no head; H2 monzo card -> BR20 plain cards; H3 car-window face + untrue 'no clips and no belt' -> truck shot (mirror and windows checked: only her arm reflects) + new take 'Unlike most travel bags, this one just looks like a handbag.' (heard word for word; caption + label JUST A HANDBAG match); H4 profile + empty lot + second bag -> BR08 crowded sidewalk, hands free"
+   ],
+   "seconds": 56.6,
+   "decodes": true,
+   "scorecard": "57s · 195 wpm · speech 79% · longest pause 0.74s · shots 2.2s avg · -14.1 LUFS LRA 1.9 · 1 repeats · 0 held cards · 10/12 targets met",
+   "render_flags": [
+    "scorecard: speech 79% (target >= 85%); 1 repeated shots (target <= 0)",
+    "footage unverified: 1 shot(s) under a feature line come from unlabelled sources: look at qa/P02H2.jpg"
+   ],
+   "transcript_vs_script": "match (own Whisper pass; P02H3 new hook heard word for word; extra low-confidence words at the P01 offer re-checked: clean)",
+   "shotmatch_coverage": "100% planned / 0 s label-verified (self-reported)",
+   "by_eye_coverage": "~92% by eye",
+   "end_card": "50% OFF + The Luxury Hobo Bag + right packshot; offer card + FREE MATCHING WALLET"
+  },
+  "LC_261216_HoboBag_Christmas_B078_P02_H3_notgear.mp4": {
+   "ok": true,
+   "problems": [
+    "note (coverage, about 92% by eye): 15.43-19.00s 'aren't at the top of this bag' shows the top zip opening; 27.63-31.00s 'in the crowd' is an empty sunny road.",
+    "note: scorecard speech 77-79% (<85), 1 repeated shot (soft).",
+    "note: 0-1.83s the truck's steering-wheel badge (GMC) is tiny and not legible at phone size. tts_check.json still lists the OLD transcript ('...no clips and no belt') for P02H3_hook.mp3: the take and the video say the new line; refresh tts_check before the run report is written."
+   ],
+   "blocking": [],
+   "notes": [
+    "note (coverage, about 92% by eye): 15.43-19.00s 'aren't at the top of this bag' shows the top zip opening; 27.63-31.00s 'in the crowd' is an empty sunny road.",
+    "note: scorecard speech 77-79% (<85), 1 repeated shot (soft).",
+    "note: 0-1.83s the truck's steering-wheel badge (GMC) is tiny and not legible at phone size. tts_check.json still lists the OLD transcript ('...no clips and no belt') for P02H3_hook.mp3: the take and the video say the new line; refresh tts_check before the run report is written."
+   ],
+   "round1_cleared": [
+    "round-1 blockers cleared (H1 times): 2.83-5.47 profile -> BR16 street from behind; 10.23-15.43 B&W our bag -> BR18 generic black crossbody (not ours); 34.17-37.07 belt + mouth -> plain front of the bag on a table; H1 0-2.83 turned head -> stairwell crossbody, no head; H2 monzo card -> BR20 plain cards; H3 car-window face + untrue 'no clips and no belt' -> truck shot (mirror and windows checked: only her arm reflects) + new take 'Unlike most travel bags, this one just looks like a handbag.' (heard word for word; caption + label JUST A HANDBAG match); H4 profile + empty lot + second bag -> BR08 crowded sidewalk, hands free"
+   ],
+   "seconds": 57.3,
+   "decodes": true,
+   "scorecard": "57s · 192 wpm · speech 79% · longest pause 0.74s · shots 2.2s avg · -14.1 LUFS LRA 1.9 · 1 repeats · 0 held cards · 10/12 targets met",
+   "render_flags": [
+    "scorecard: speech 79% (target >= 85%); 1 repeated shots (target <= 0)"
+   ],
+   "transcript_vs_script": "match (own Whisper pass; P02H3 new hook heard word for word; extra low-confidence words at the P01 offer re-checked: clean)",
+   "shotmatch_coverage": "100% planned / 0 s label-verified (self-reported)",
+   "by_eye_coverage": "~92% by eye",
+   "end_card": "50% OFF + The Luxury Hobo Bag + right packshot; offer card + FREE MATCHING WALLET"
+  },
+  "LC_261216_HoboBag_Christmas_B078_P02_H4_notgear.mp4": {
+   "ok": true,
+   "problems": [
+    "note (coverage, about 92% by eye): 15.43-19.00s 'aren't at the top of this bag' shows the top zip opening; 27.63-31.00s 'in the crowd' is an empty sunny road.",
+    "note: scorecard speech 77-79% (<85), 1 repeated shot (soft)."
+   ],
+   "blocking": [],
+   "notes": [
+    "note (coverage, about 92% by eye): 15.43-19.00s 'aren't at the top of this bag' shows the top zip opening; 27.63-31.00s 'in the crowd' is an empty sunny road.",
+    "note: scorecard speech 77-79% (<85), 1 repeated shot (soft)."
+   ],
+   "round1_cleared": [
+    "round-1 blockers cleared (H1 times): 2.83-5.47 profile -> BR16 street from behind; 10.23-15.43 B&W our bag -> BR18 generic black crossbody (not ours); 34.17-37.07 belt + mouth -> plain front of the bag on a table; H1 0-2.83 turned head -> stairwell crossbody, no head; H2 monzo card -> BR20 plain cards; H3 car-window face + untrue 'no clips and no belt' -> truck shot (mirror and windows checked: only her arm reflects) + new take 'Unlike most travel bags, this one just looks like a handbag.' (heard word for word; caption + label JUST A HANDBAG match); H4 profile + empty lot + second bag -> BR08 crowded sidewalk, hands free"
+   ],
+   "seconds": 58.3,
+   "decodes": true,
+   "scorecard": "58s · 189 wpm · speech 77% · longest pause 0.74s · shots 2.2s avg · -14.1 LUFS LRA 2.0 · 1 repeats · 0 held cards · 10/12 targets met",
+   "render_flags": [
+    "scorecard: speech 77% (target >= 85%); 1 repeated shots (target <= 0)",
+    "footage unverified: 1 shot(s) under a feature line come from unlabelled sources: look at qa/P02H4.jpg"
+   ],
+   "transcript_vs_script": "match (own Whisper pass; P02H3 new hook heard word for word; extra low-confidence words at the P01 offer re-checked: clean)",
+   "shotmatch_coverage": "100% planned / 0 s label-verified (self-reported)",
+   "by_eye_coverage": "~92% by eye",
+   "end_card": "50% OFF + The Luxury Hobo Bag + right packshot; offer card + FREE MATCHING WALLET"
+  },
+  "LC_261216_HoboBag_Christmas_B078_P03_H1_borrowed.mp4": {
+   "ok": true,
+   "problems": [
+    "note (coverage, about 91% by eye): 18.17-24.80s 'Her phone goes in the gold zip...her keys...never scratch her phone' shows the zips but sunglasses / no keys or phone; 26.53-29.50s is the Blue (navy) Hobo Bag in a black-bag story; a teal 'Blistex' lip balm at ~27.2-28.0s is half hidden by her fingers, not legible at phone size.",
+    "note: 38.17-40.63s shop aisle background has art-supply packs (Zebra, Daler-Rowney), small and not the subject.",
+    "note: scorecard speech 79-80%, longest pause 0.86-0.90s (soft)."
+   ],
+   "blocking": [],
+   "notes": [
+    "note (coverage, about 91% by eye): 18.17-24.80s 'Her phone goes in the gold zip...her keys...never scratch her phone' shows the zips but sunglasses / no keys or phone; 26.53-29.50s is the Blue (navy) Hobo Bag in a black-bag story; a teal 'Blistex' lip balm at ~27.2-28.0s is half hidden by her fingers, not legible at phone size.",
+    "note: 38.17-40.63s shop aisle background has art-supply packs (Zebra, Daler-Rowney), small and not the subject.",
+    "note: scorecard speech 79-80%, longest pause 0.86-0.90s (soft)."
+   ],
+   "round1_cleared": [
+    "round-1 blocker cleared: 38.17-40.63 lips/nose/chin -> 1TQniUwb shop aisle, back view only (H1 times)"
+   ],
+   "seconds": 55.4,
+   "decodes": true,
+   "scorecard": "55s · 195 wpm · speech 79% · longest pause 0.90s · shots 2.1s avg · -14.2 LUFS LRA 2.3 · 1 repeats · 0 held cards · 9/12 targets met",
+   "render_flags": [
+    "scorecard: speech 79% (target >= 85%); pause 0.90s (target <= 0.8 s); 1 repeated shots (target <= 0)"
+   ],
+   "transcript_vs_script": "match (own Whisper pass; P02H3 new hook heard word for word; extra low-confidence words at the P01 offer re-checked: clean)",
+   "shotmatch_coverage": "100% planned / 0 s label-verified (self-reported)",
+   "by_eye_coverage": "~91% by eye",
+   "end_card": "50% OFF + The Luxury Hobo Bag + right packshot; offer card + FREE MATCHING WALLET"
+  },
+  "LC_261216_HoboBag_Christmas_B078_P03_H2_borrowed.mp4": {
+   "ok": true,
+   "problems": [
+    "note (coverage, about 91% by eye): 18.17-24.80s 'Her phone goes in the gold zip...her keys...never scratch her phone' shows the zips but sunglasses / no keys or phone; 26.53-29.50s is the Blue (navy) Hobo Bag in a black-bag story; a teal 'Blistex' lip balm at ~27.2-28.0s is half hidden by her fingers, not legible at phone size.",
+    "note: 38.17-40.63s shop aisle background has art-supply packs (Zebra, Daler-Rowney), small and not the subject.",
+    "note: scorecard speech 79-80%, longest pause 0.86-0.90s (soft).",
+    "note: hook 'Is your bag missing from the hook by the door again?' shows the bag held up (present). Length 54.4s (under 55; soft flag, nothing cut)."
+   ],
+   "blocking": [],
+   "notes": [
+    "note (coverage, about 91% by eye): 18.17-24.80s 'Her phone goes in the gold zip...her keys...never scratch her phone' shows the zips but sunglasses / no keys or phone; 26.53-29.50s is the Blue (navy) Hobo Bag in a black-bag story; a teal 'Blistex' lip balm at ~27.2-28.0s is half hidden by her fingers, not legible at phone size.",
+    "note: 38.17-40.63s shop aisle background has art-supply packs (Zebra, Daler-Rowney), small and not the subject.",
+    "note: scorecard speech 79-80%, longest pause 0.86-0.90s (soft).",
+    "note: hook 'Is your bag missing from the hook by the door again?' shows the bag held up (present). Length 54.4s (under 55; soft flag, nothing cut)."
+   ],
+   "round1_cleared": [
+    "round-1 blocker cleared: 38.17-40.63 lips/nose/chin -> 1TQniUwb shop aisle, back view only (H1 times)"
+   ],
+   "seconds": 54.4,
+   "decodes": true,
+   "scorecard": "54s · 198 wpm · speech 79% · longest pause 0.86s · shots 2.2s avg · -14.1 LUFS LRA 2.1 · 1 repeats · 0 held cards · 8/12 targets met",
+   "render_flags": [
+    "length 54.4s (want 55-85s)",
+    "scorecard: speech 79% (target >= 85%); pause 0.86s (target <= 0.8 s); 1 repeated shots (target <= 0)"
+   ],
+   "transcript_vs_script": "match (own Whisper pass; P02H3 new hook heard word for word; extra low-confidence words at the P01 offer re-checked: clean)",
+   "shotmatch_coverage": "100% planned / 0 s label-verified (self-reported)",
+   "by_eye_coverage": "~91% by eye",
+   "end_card": "50% OFF + The Luxury Hobo Bag + right packshot; offer card + FREE MATCHING WALLET"
+  },
+  "LC_261216_HoboBag_Christmas_B078_P03_H3_borrowed.mp4": {
+   "ok": true,
+   "problems": [
+    "note (coverage, about 91% by eye): 18.17-24.80s 'Her phone goes in the gold zip...her keys...never scratch her phone' shows the zips but sunglasses / no keys or phone; 26.53-29.50s is the Blue (navy) Hobo Bag in a black-bag story; a teal 'Blistex' lip balm at ~27.2-28.0s is half hidden by her fingers, not legible at phone size.",
+    "note: 38.17-40.63s shop aisle background has art-supply packs (Zebra, Daler-Rowney), small and not the subject.",
+    "note: scorecard speech 79-80%, longest pause 0.86-0.90s (soft)."
+   ],
+   "blocking": [],
+   "notes": [
+    "note (coverage, about 91% by eye): 18.17-24.80s 'Her phone goes in the gold zip...her keys...never scratch her phone' shows the zips but sunglasses / no keys or phone; 26.53-29.50s is the Blue (navy) Hobo Bag in a black-bag story; a teal 'Blistex' lip balm at ~27.2-28.0s is half hidden by her fingers, not legible at phone size.",
+    "note: 38.17-40.63s shop aisle background has art-supply packs (Zebra, Daler-Rowney), small and not the subject.",
+    "note: scorecard speech 79-80%, longest pause 0.86-0.90s (soft)."
+   ],
+   "round1_cleared": [
+    "round-1 blocker cleared: 38.17-40.63 lips/nose/chin -> 1TQniUwb shop aisle, back view only (H1 times)"
+   ],
+   "seconds": 56.2,
+   "decodes": true,
+   "scorecard": "56s · 192 wpm · speech 80% · longest pause 0.86s · shots 2.2s avg · -14.1 LUFS LRA 2.2 · 1 repeats · 0 held cards · 9/12 targets met",
+   "render_flags": [
+    "scorecard: speech 80% (target >= 85%); pause 0.86s (target <= 0.8 s); 1 repeated shots (target <= 0)",
+    "body differs from H1 (body match 16.9; under 10 = the same body): look at qa/P03.jpg"
+   ],
+   "transcript_vs_script": "match (own Whisper pass; P02H3 new hook heard word for word; extra low-confidence words at the P01 offer re-checked: clean)",
+   "shotmatch_coverage": "100% planned / 0 s label-verified (self-reported)",
+   "by_eye_coverage": "~91% by eye",
+   "end_card": "50% OFF + The Luxury Hobo Bag + right packshot; offer card + FREE MATCHING WALLET"
+  },
+  "LC_261216_HoboBag_Christmas_B078_P03_H4_borrowed.mp4": {
+   "ok": true,
+   "problems": [
+    "note (coverage, about 91% by eye): 18.17-24.80s 'Her phone goes in the gold zip...her keys...never scratch her phone' shows the zips but sunglasses / no keys or phone; 26.53-29.50s is the Blue (navy) Hobo Bag in a black-bag story; a teal 'Blistex' lip balm at ~27.2-28.0s is half hidden by her fingers, not legible at phone size.",
+    "note: 38.17-40.63s shop aisle background has art-supply packs (Zebra, Daler-Rowney), small and not the subject.",
+    "note: scorecard speech 79-80%, longest pause 0.86-0.90s (soft).",
+    "note: the body opens with 'Your daughter comes over for lunch.' right after the hook's 'Your daughter comes for lunch'. Length 54.0s (soft, nothing cut)."
+   ],
+   "blocking": [],
+   "notes": [
+    "note (coverage, about 91% by eye): 18.17-24.80s 'Her phone goes in the gold zip...her keys...never scratch her phone' shows the zips but sunglasses / no keys or phone; 26.53-29.50s is the Blue (navy) Hobo Bag in a black-bag story; a teal 'Blistex' lip balm at ~27.2-28.0s is half hidden by her fingers, not legible at phone size.",
+    "note: 38.17-40.63s shop aisle background has art-supply packs (Zebra, Daler-Rowney), small and not the subject.",
+    "note: scorecard speech 79-80%, longest pause 0.86-0.90s (soft).",
+    "note: the body opens with 'Your daughter comes over for lunch.' right after the hook's 'Your daughter comes for lunch'. Length 54.0s (soft, nothing cut)."
+   ],
+   "round1_cleared": [
+    "round-1 blocker cleared: 38.17-40.63 lips/nose/chin -> 1TQniUwb shop aisle, back view only (H1 times)"
+   ],
+   "seconds": 54.0,
+   "decodes": true,
+   "scorecard": "54s · 198 wpm · speech 79% · longest pause 0.86s · shots 2.1s avg · -14.2 LUFS LRA 2.1 · 1 repeats · 0 held cards · 8/12 targets met",
+   "render_flags": [
+    "length 54.0s (want 55-85s)",
+    "scorecard: speech 79% (target >= 85%); pause 0.86s (target <= 0.8 s); 1 repeated shots (target <= 0)"
+   ],
+   "transcript_vs_script": "match (own Whisper pass; P02H3 new hook heard word for word; extra low-confidence words at the P01 offer re-checked: clean)",
+   "shotmatch_coverage": "100% planned / 0 s label-verified (self-reported)",
+   "by_eye_coverage": "~91% by eye",
+   "end_card": "50% OFF + The Luxury Hobo Bag + right packshot; offer card + FREE MATCHING WALLET"
+  },
+  "LC_261216_HoboBag_Christmas_B078_P04_H1_unboxed.mp4": {
+   "ok": true,
+   "problems": [
+    "note: length 52.1-53.0s on all four (soft 'length' flag, not 'too short'; nothing cut: every scripted word is heard).",
+    "note: 10.83-13.40s BR04 'She opens the box, lifts out the bag' is a still box shot; 9.03-10.83s 'a phone that's never where she left it' over the dumped heap (no phone clearly shown).",
+    "note: longest pause 0.89-0.93s (soft)."
+   ],
+   "blocking": [],
+   "notes": [
+    "note: length 52.1-53.0s on all four (soft 'length' flag, not 'too short'; nothing cut: every scripted word is heard).",
+    "note: 10.83-13.40s BR04 'She opens the box, lifts out the bag' is a still box shot; 9.03-10.83s 'a phone that's never where she left it' over the dumped heap (no phone clearly shown).",
+    "note: longest pause 0.89-0.93s (soft)."
+   ],
+   "round1_cleared": [
+    "round-1 blockers cleared (H1 times): 3.70-6.83 chin/lips -> BR07; 26.80-30.00 monzo card -> BR20; 30.00-31.47 B&W our bag -> she points to the back pocket (1FlWe8El); 35.00-36.97 car-window face + shoulder-not-crossbody -> stairwell crossbody; H2 0-3.17 B&W our bag + Burberry -> BR14 generic tote"
+   ],
+   "seconds": 52.7,
+   "decodes": true,
+   "scorecard": "53s · 205 wpm · speech 85% · longest pause 0.93s · shots 2.0s avg · -14.0 LUFS LRA 2.3 · 1 repeats · 0 held cards · 8/12 targets met",
+   "render_flags": [
+    "length 52.7s (want 55-85s)",
+    "scorecard: speech 85% (target >= 85%); pause 0.93s (target <= 0.8 s); 1 repeated shots (target <= 0)"
+   ],
+   "transcript_vs_script": "match (own Whisper pass; P02H3 new hook heard word for word; extra low-confidence words at the P01 offer re-checked: clean)",
+   "shotmatch_coverage": "100% planned / 0 s label-verified (self-reported)",
+   "by_eye_coverage": "~95% by eye",
+   "end_card": "50% OFF + The Luxury Hobo Bag + right packshot; offer card + FREE MATCHING WALLET"
+  },
+  "LC_261216_HoboBag_Christmas_B078_P04_H2_unboxed.mp4": {
+   "ok": true,
+   "problems": [
+    "note: length 52.1-53.0s on all four (soft 'length' flag, not 'too short'; nothing cut: every scripted word is heard).",
+    "note: 10.83-13.40s BR04 'She opens the box, lifts out the bag' is a still box shot; 9.03-10.83s 'a phone that's never where she left it' over the dumped heap (no phone clearly shown).",
+    "note: longest pause 0.89-0.93s (soft)."
+   ],
+   "blocking": [],
+   "notes": [
+    "note: length 52.1-53.0s on all four (soft 'length' flag, not 'too short'; nothing cut: every scripted word is heard).",
+    "note: 10.83-13.40s BR04 'She opens the box, lifts out the bag' is a still box shot; 9.03-10.83s 'a phone that's never where she left it' over the dumped heap (no phone clearly shown).",
+    "note: longest pause 0.89-0.93s (soft)."
+   ],
+   "round1_cleared": [
+    "round-1 blockers cleared (H1 times): 3.70-6.83 chin/lips -> BR07; 26.80-30.00 monzo card -> BR20; 30.00-31.47 B&W our bag -> she points to the back pocket (1FlWe8El); 35.00-36.97 car-window face + shoulder-not-crossbody -> stairwell crossbody; H2 0-3.17 B&W our bag + Burberry -> BR14 generic tote"
+   ],
+   "seconds": 52.1,
+   "decodes": true,
+   "scorecard": "52s · 208 wpm · speech 86% · longest pause 0.89s · shots 2.1s avg · -14.1 LUFS LRA 2.0 · 1 repeats · 0 held cards · 9/12 targets met",
+   "render_flags": [
+    "length 52.1s (want 55-85s)",
+    "scorecard: pause 0.89s (target <= 0.8 s); 1 repeated shots (target <= 0)",
+    "footage unverified: 2 shot(s) under a feature line come from unlabelled sources: look at qa/P04H2.jpg"
+   ],
+   "transcript_vs_script": "match (own Whisper pass; P02H3 new hook heard word for word; extra low-confidence words at the P01 offer re-checked: clean)",
+   "shotmatch_coverage": "100% planned / 0 s label-verified (self-reported)",
+   "by_eye_coverage": "~95% by eye",
+   "end_card": "50% OFF + The Luxury Hobo Bag + right packshot; offer card + FREE MATCHING WALLET"
+  },
+  "LC_261216_HoboBag_Christmas_B078_P04_H3_unboxed.mp4": {
+   "ok": true,
+   "problems": [
+    "note: length 52.1-53.0s on all four (soft 'length' flag, not 'too short'; nothing cut: every scripted word is heard).",
+    "note: 10.83-13.40s BR04 'She opens the box, lifts out the bag' is a still box shot; 9.03-10.83s 'a phone that's never where she left it' over the dumped heap (no phone clearly shown).",
+    "note: longest pause 0.89-0.93s (soft)."
+   ],
+   "blocking": [],
+   "notes": [
+    "note: length 52.1-53.0s on all four (soft 'length' flag, not 'too short'; nothing cut: every scripted word is heard).",
+    "note: 10.83-13.40s BR04 'She opens the box, lifts out the bag' is a still box shot; 9.03-10.83s 'a phone that's never where she left it' over the dumped heap (no phone clearly shown).",
+    "note: longest pause 0.89-0.93s (soft)."
+   ],
+   "round1_cleared": [
+    "round-1 blockers cleared (H1 times): 3.70-6.83 chin/lips -> BR07; 26.80-30.00 monzo card -> BR20; 30.00-31.47 B&W our bag -> she points to the back pocket (1FlWe8El); 35.00-36.97 car-window face + shoulder-not-crossbody -> stairwell crossbody; H2 0-3.17 B&W our bag + Burberry -> BR14 generic tote"
+   ],
+   "seconds": 53.0,
+   "decodes": true,
+   "scorecard": "53s · 206 wpm · speech 85% · longest pause 0.89s · shots 2.0s avg · -14.0 LUFS LRA 2.0 · 1 repeats · 0 held cards · 8/12 targets met",
+   "render_flags": [
+    "length 53.0s (want 55-85s)",
+    "scorecard: speech 85% (target >= 85%); pause 0.89s (target <= 0.8 s); 1 repeated shots (target <= 0)",
+    "footage unverified: 2 shot(s) under a feature line come from unlabelled sources: look at qa/P04H3.jpg",
+    "body differs from H1 (body match 10.1; under 10 = the same body): look at qa/P04.jpg"
+   ],
+   "transcript_vs_script": "match (own Whisper pass; P02H3 new hook heard word for word; extra low-confidence words at the P01 offer re-checked: clean)",
+   "shotmatch_coverage": "100% planned / 0 s label-verified (self-reported)",
+   "by_eye_coverage": "~95% by eye",
+   "end_card": "50% OFF + The Luxury Hobo Bag + right packshot; offer card + FREE MATCHING WALLET"
+  },
+  "LC_261216_HoboBag_Christmas_B078_P04_H4_unboxed.mp4": {
+   "ok": true,
+   "problems": [
+    "note: length 52.1-53.0s on all four (soft 'length' flag, not 'too short'; nothing cut: every scripted word is heard).",
+    "note: 10.83-13.40s BR04 'She opens the box, lifts out the bag' is a still box shot; 9.03-10.83s 'a phone that's never where she left it' over the dumped heap (no phone clearly shown).",
+    "note: longest pause 0.89-0.93s (soft)."
+   ],
+   "blocking": [],
+   "notes": [
+    "note: length 52.1-53.0s on all four (soft 'length' flag, not 'too short'; nothing cut: every scripted word is heard).",
+    "note: 10.83-13.40s BR04 'She opens the box, lifts out the bag' is a still box shot; 9.03-10.83s 'a phone that's never where she left it' over the dumped heap (no phone clearly shown).",
+    "note: longest pause 0.89-0.93s (soft)."
+   ],
+   "round1_cleared": [
+    "round-1 blockers cleared (H1 times): 3.70-6.83 chin/lips -> BR07; 26.80-30.00 monzo card -> BR20; 30.00-31.47 B&W our bag -> she points to the back pocket (1FlWe8El); 35.00-36.97 car-window face + shoulder-not-crossbody -> stairwell crossbody; H2 0-3.17 B&W our bag + Burberry -> BR14 generic tote"
+   ],
+   "seconds": 52.2,
+   "decodes": true,
+   "scorecard": "52s · 208 wpm · speech 86% · longest pause 0.89s · shots 2.0s avg · -14.0 LUFS LRA 2.0 · 1 repeats · 0 held cards · 9/12 targets met",
+   "render_flags": [
+    "length 52.2s (want 55-85s)",
+    "scorecard: pause 0.89s (target <= 0.8 s); 1 repeated shots (target <= 0)",
+    "footage unverified: 2 shot(s) under a feature line come from unlabelled sources: look at qa/P04H4.jpg"
+   ],
+   "transcript_vs_script": "match (own Whisper pass; P02H3 new hook heard word for word; extra low-confidence words at the P01 offer re-checked: clean)",
+   "shotmatch_coverage": "100% planned / 0 s label-verified (self-reported)",
+   "by_eye_coverage": "~95% by eye",
+   "end_card": "50% OFF + The Luxury Hobo Bag + right packshot; offer card + FREE MATCHING WALLET"
+  }
+ },
+ "round1": {
+  "pass": false,
+  "scope": "Part A: P01-P04 (16 videos) of B078, /tmp/run/wk3-hobo",
+  "reviewed": "2026-12-16",
+  "checks_passed": [
+   "all 16 decode (ffmpeg -xerror)",
+   "spoken words = script (own Whisper small.en pass)",
+   "captions = script words",
+   "one narrator voice (seed_audio 241459b6)",
+   "no dates, US English, no hype, no offer/CTA in any hook (rulebook regexes over hooks, labels, tags, chapters, overlays, captions, ad copy)",
+   "offer + Tap the link below. only in the last chapter",
+   "end card 50% = the product's own %",
+   "compliance check_out ok (420 lines, 0 problems; not written to $OUT)",
+   "every script turns to why it fits the viewer before the offer",
+   "every project remakes a named winner, no invented person",
+   "AI clips BR04/07/08/10/11/13: real-looking, bag faithful, no faces",
+   "ad_copy P01-P04 within Meta limits, true facts, US English, no em dash"
+  ],
+  "files": {
+   "LC_261216_HoboBag_Christmas_B078_P01_H1_organized.mp4": {
+    "ok": false,
+    "problems": [
+     "BLOCKING face: 5.77-7.53s 'from the minute you leave the house.' clip 1BHVZu65IFUz5QJqtY1EV3Y_4ICbh-1bJ (Brown Hobo getting in car) st 0.8: her face (eyes, nose) is reflected in the car window, clearest at ~7.0s-7.4s. Fix: in _before_hooks/V01 spec swap for a face-free leaving-home shot (e.g. 1ilZ9dqBeQvmQrSO50lfGIQB5k65aMgw8 bag on shoulder) or zoom/focus so the window (right half) is out of frame, projects.py expand, render --only P01, re-check every frame.",
+     "BLOCKING other brand's pattern: 7.53-11.33s 'Keys, phone, wallet, lipstick' clip 1JOPtTWzfttXuNFzJ7KI7ciQyfAKYu4x0 st 12.2/14.32: a Louis Vuitton Damier-check wallet lies on the table, right under the red 'wallet' caption pill. Fix: a packing shot with no branded items (e.g. 1x-9cSXeUtyq2HsuUU9p8BASaqDpzWlpi or 1no4sfl12SIUF-IWkBX4Xo2ri58deQxsx, checked frame by frame).",
+     "BLOCKING faces: 19.43-21.50s 'Then a coffee. When it's time to pay,' cafe clip 1U7B7nHcDvGaoiw5E_jTKSQ3D7oTBrq60 st 0.2: a barista faces the camera (glasses, whole face) and a seated man shows his face in profile behind the bag, ~20.0s-21.3s. Fix: zoom/focus on the bag and coffee cup so the counter is out of frame (zoom >=1.6, focus low), or a cafe shot with no people; re-check.",
+     "BLOCKING our bag as the problem + Burberry check: 21.50-23.17s 'your card isn't somewhere at the bottom.' clip 1audN6qYuCaN5d8O42kyq9HQKU7OUprGH st 14.4, fx bw: OUR Hobo Bag (brown in the source) in black-and-white with a hand digging in the main compartment and pulling out a Burberry Nova-check scarf. The picture contradicts the line (PLAYBOOK 4r). Fix: show the card in the back pocket (e.g. 1JIEAwHHQq-euKPoS9A91KQSmMEGg7EPj or 1pwD5FXA8_dLwraTdrWKc0HJ8tZzzDD06 at another start) or AI b-roll of a plain unbranded tote's jumbled inside. Never our bag in B&W.",
+     "BLOCKING other brands' logos + profile: 31.27-32.73s 'The store is busy,' clip 1AriDjPfyIVhLoq87oLqWzhn5iIpwsAQR st 3.7: 'Smithfield' and 'ARMOUR' freezer logos legible bottom-left; she turns her head at ~32.0s (glasses, nose and cheek edge). Fix: a store shot with no legible logo and no face (e.g. 1hUA6R9yjX7w2k7eDhtBKJ--WZikdycEj Mandy Shopping, back view) or crop to the bag.",
+     "BLOCKING turned head: 34.17-36.43s 'and you're not holding on to it.' clip 1n7DqtmIasEkSdk0PXJqhYF9MJSL7RTiI st 0.2: she turns her head; glasses and cheek line visible ~34.9s-35.3s (edge of a profile, no eye or mouth). Fix: start the clip after she turns back (st >=1.6) or use another back-view walking shot.",
+     "BLOCKING face (profile): 44.60-46.43s 'So if your days look like this,' clip 1mUmRSbAC9euA9r90fBIehdFwmPG1c3wA st 0.2: her profile (eye behind glasses, nose) ~45.0s-45.2s. She also carries a second black bag in a 'one bag' story. Fix: another back-view shot (start >=1.2 s into the clip shows hair only, but the second bag stays), preferably one person, one bag.",
+     "note: tags show over the wrong picture: SMART COMPARTMENTS (3.33-5.93s H1) over the parking-lot walk; HIDDEN BACK POCKET (19.53-22.13s H1) over the cafe table and the B&W shot.",
+     "note: the woman in the two parking-lot shots (3.23-5.77s, 44.60-46.43s H1) carries a second black bag in a 'one bag, everything has its place' story.",
+     "note: the mid-video offer card reads '+ FREE WALLET FOR HER' (christmas theme offer_sub, make_batch.py:208) in a 'you' self-purchase story; '+ FREE MATCHING WALLET' fits.",
+     "note: offer shot 53.17-54.93s (H1) is heavily motion-blurred.",
+     "note: ad_copy.csv P01 rows carry the GIFT copy ('Most gifts end up in a drawer. Not this one.', 'Christmas Gift, Done', 'get one for her'), which is P04's story. P04 has the self-use 'black hole' copy. Swap the two projects' primary_text_1/2 and headline_1."
+    ],
+    "blocking": [
+     "BLOCKING face: 5.77-7.53s 'from the minute you leave the house.' clip 1BHVZu65IFUz5QJqtY1EV3Y_4ICbh-1bJ (Brown Hobo getting in car) st 0.8: her face (eyes, nose) is reflected in the car window, clearest at ~7.0s-7.4s. Fix: in _before_hooks/V01 spec swap for a face-free leaving-home shot (e.g. 1ilZ9dqBeQvmQrSO50lfGIQB5k65aMgw8 bag on shoulder) or zoom/focus so the window (right half) is out of frame, projects.py expand, render --only P01, re-check every frame.",
+     "BLOCKING other brand's pattern: 7.53-11.33s 'Keys, phone, wallet, lipstick' clip 1JOPtTWzfttXuNFzJ7KI7ciQyfAKYu4x0 st 12.2/14.32: a Louis Vuitton Damier-check wallet lies on the table, right under the red 'wallet' caption pill. Fix: a packing shot with no branded items (e.g. 1x-9cSXeUtyq2HsuUU9p8BASaqDpzWlpi or 1no4sfl12SIUF-IWkBX4Xo2ri58deQxsx, checked frame by frame).",
+     "BLOCKING faces: 19.43-21.50s 'Then a coffee. When it's time to pay,' cafe clip 1U7B7nHcDvGaoiw5E_jTKSQ3D7oTBrq60 st 0.2: a barista faces the camera (glasses, whole face) and a seated man shows his face in profile behind the bag, ~20.0s-21.3s. Fix: zoom/focus on the bag and coffee cup so the counter is out of frame (zoom >=1.6, focus low), or a cafe shot with no people; re-check.",
+     "BLOCKING our bag as the problem + Burberry check: 21.50-23.17s 'your card isn't somewhere at the bottom.' clip 1audN6qYuCaN5d8O42kyq9HQKU7OUprGH st 14.4, fx bw: OUR Hobo Bag (brown in the source) in black-and-white with a hand digging in the main compartment and pulling out a Burberry Nova-check scarf. The picture contradicts the line (PLAYBOOK 4r). Fix: show the card in the back pocket (e.g. 1JIEAwHHQq-euKPoS9A91KQSmMEGg7EPj or 1pwD5FXA8_dLwraTdrWKc0HJ8tZzzDD06 at another start) or AI b-roll of a plain unbranded tote's jumbled inside. Never our bag in B&W.",
+     "BLOCKING other brands' logos + profile: 31.27-32.73s 'The store is busy,' clip 1AriDjPfyIVhLoq87oLqWzhn5iIpwsAQR st 3.7: 'Smithfield' and 'ARMOUR' freezer logos legible bottom-left; she turns her head at ~32.0s (glasses, nose and cheek edge). Fix: a store shot with no legible logo and no face (e.g. 1hUA6R9yjX7w2k7eDhtBKJ--WZikdycEj Mandy Shopping, back view) or crop to the bag.",
+     "BLOCKING turned head: 34.17-36.43s 'and you're not holding on to it.' clip 1n7DqtmIasEkSdk0PXJqhYF9MJSL7RTiI st 0.2: she turns her head; glasses and cheek line visible ~34.9s-35.3s (edge of a profile, no eye or mouth). Fix: start the clip after she turns back (st >=1.6) or use another back-view walking shot.",
+     "BLOCKING face (profile): 44.60-46.43s 'So if your days look like this,' clip 1mUmRSbAC9euA9r90fBIehdFwmPG1c3wA st 0.2: her profile (eye behind glasses, nose) ~45.0s-45.2s. She also carries a second black bag in a 'one bag' story. Fix: another back-view shot (start >=1.2 s into the clip shows hair only, but the second bag stays), preferably one person, one bag."
+    ],
+    "notes": [
+     "note: tags show over the wrong picture: SMART COMPARTMENTS (3.33-5.93s H1) over the parking-lot walk; HIDDEN BACK POCKET (19.53-22.13s H1) over the cafe table and the B&W shot.",
+     "note: the woman in the two parking-lot shots (3.23-5.77s, 44.60-46.43s H1) carries a second black bag in a 'one bag, everything has its place' story.",
+     "note: the mid-video offer card reads '+ FREE WALLET FOR HER' (christmas theme offer_sub, make_batch.py:208) in a 'you' self-purchase story; '+ FREE MATCHING WALLET' fits.",
+     "note: offer shot 53.17-54.93s (H1) is heavily motion-blurred.",
+     "note: ad_copy.csv P01 rows carry the GIFT copy ('Most gifts end up in a drawer. Not this one.', 'Christmas Gift, Done', 'get one for her'), which is P04's story. P04 has the self-use 'black hole' copy. Swap the two projects' primary_text_1/2 and headline_1."
+    ],
+    "seconds": 58.6,
+    "decodes": true,
+    "scorecard": "59s · 197 wpm · speech 77% · longest pause 0.71s · shots 2.0s avg · -14.0 LUFS LRA 1.7 · 1 repeats · 0 held cards · 10/12 targets met",
+    "render_flags": [
+     "scorecard: speech 77% (target >= 85%); 1 repeated shots (target <= 0)"
+    ],
+    "transcript_vs_script": "match (every scripted word heard; Whisper-only variants: cross body, a/the)",
+    "shotmatch_coverage": "100% planned / 0 s label-verified: every segment carries the editor's own shows_line, so the number proves nothing",
+    "by_eye_coverage": "~90% (picture shows the words; failures are faces/brands/our-bag-as-problem)",
+    "end_card": "50% OFF + The Luxury Hobo Bag + real packshot (right colour); pill y1308-1407, button y1434-1515 (button 15 px below SAFE_BOTTOM 1500, inside Stories 1536)"
+   },
+   "LC_261216_HoboBag_Christmas_B078_P01_H2_organized.mp4": {
+    "ok": false,
+    "problems": [
+     "BLOCKING face: 6.21-7.97s 'from the minute you leave the house.' clip 1BHVZu65IFUz5QJqtY1EV3Y_4ICbh-1bJ (Brown Hobo getting in car) st 0.8: her face (eyes, nose) is reflected in the car window, clearest at ~7.4s-7.8s. Fix: in _before_hooks/V01 spec swap for a face-free leaving-home shot (e.g. 1ilZ9dqBeQvmQrSO50lfGIQB5k65aMgw8 bag on shoulder) or zoom/focus so the window (right half) is out of frame, projects.py expand, render --only P01, re-check every frame.",
+     "BLOCKING other brand's pattern: 7.97-11.77s 'Keys, phone, wallet, lipstick' clip 1JOPtTWzfttXuNFzJ7KI7ciQyfAKYu4x0 st 12.2/14.32: a Louis Vuitton Damier-check wallet lies on the table, right under the red 'wallet' caption pill. Fix: a packing shot with no branded items (e.g. 1x-9cSXeUtyq2HsuUU9p8BASaqDpzWlpi or 1no4sfl12SIUF-IWkBX4Xo2ri58deQxsx, checked frame by frame).",
+     "BLOCKING faces: 19.87-21.94s 'Then a coffee. When it's time to pay,' cafe clip 1U7B7nHcDvGaoiw5E_jTKSQ3D7oTBrq60 st 0.2: a barista faces the camera (glasses, whole face) and a seated man shows his face in profile behind the bag, ~20.4s-21.7s. Fix: zoom/focus on the bag and coffee cup so the counter is out of frame (zoom >=1.6, focus low), or a cafe shot with no people; re-check.",
+     "BLOCKING our bag as the problem + Burberry check: 21.94-23.61s 'your card isn't somewhere at the bottom.' clip 1audN6qYuCaN5d8O42kyq9HQKU7OUprGH st 14.4, fx bw: OUR Hobo Bag (brown in the source) in black-and-white with a hand digging in the main compartment and pulling out a Burberry Nova-check scarf. The picture contradicts the line (PLAYBOOK 4r). Fix: show the card in the back pocket (e.g. 1JIEAwHHQq-euKPoS9A91KQSmMEGg7EPj or 1pwD5FXA8_dLwraTdrWKc0HJ8tZzzDD06 at another start) or AI b-roll of a plain unbranded tote's jumbled inside. Never our bag in B&W.",
+     "BLOCKING other brands' logos + profile: 31.71-33.17s 'The store is busy,' clip 1AriDjPfyIVhLoq87oLqWzhn5iIpwsAQR st 3.7: 'Smithfield' and 'ARMOUR' freezer logos legible bottom-left; she turns her head at ~32.4s (glasses, nose and cheek edge). Fix: a store shot with no legible logo and no face (e.g. 1hUA6R9yjX7w2k7eDhtBKJ--WZikdycEj Mandy Shopping, back view) or crop to the bag.",
+     "BLOCKING turned head: 34.61-36.87s 'and you're not holding on to it.' clip 1n7DqtmIasEkSdk0PXJqhYF9MJSL7RTiI st 0.2: she turns her head; glasses and cheek line visible ~35.3s-35.7s (edge of a profile, no eye or mouth). Fix: start the clip after she turns back (st >=1.6) or use another back-view walking shot.",
+     "BLOCKING face (profile): 45.04-46.87s 'So if your days look like this,' clip 1mUmRSbAC9euA9r90fBIehdFwmPG1c3wA st 0.2: her profile (eye behind glasses, nose) ~45.4s-45.6s. She also carries a second black bag in a 'one bag' story. Fix: another back-view shot (start >=1.2 s into the clip shows hair only, but the second bag stays), preferably one person, one bag.",
+     "BLOCKING face: 0.00-1.30s 'Coffee in one hand,' clip 1yFMCtT9SSE0_GMq6orEHoHL1JEKAJ1x9 st 3.6: her lips and chin at the top edge ~1.1-1.3s (first 1.3 s of the ad). Fix: zoom/focus on the cup and bag (lower half) or end the shot by 0.8s; re-check.",
+     "BLOCKING our bag as the problem: 1.30-3.67s 'and your card's at the bottom again?' clip 1TIc3blFRxaHvZyWpOCe6nGyPxXb88wL2 (IMG_7323) fx bw: a hand digging in OUR bag, the same bag H1 calls 'the most organized bag'. Fix: AI b-roll of a plain unbranded tote with a card lost at the bottom, no logos.",
+     "note: tags show over the wrong picture: SMART COMPARTMENTS (3.33-5.93s H1) over the parking-lot walk; HIDDEN BACK POCKET (19.53-22.13s H1) over the cafe table and the B&W shot.",
+     "note: the woman in the two parking-lot shots (3.23-5.77s, 44.60-46.43s H1) carries a second black bag in a 'one bag, everything has its place' story.",
+     "note: the mid-video offer card reads '+ FREE WALLET FOR HER' (christmas theme offer_sub, make_batch.py:208) in a 'you' self-purchase story; '+ FREE MATCHING WALLET' fits.",
+     "note: offer shot 53.17-54.93s (H1) is heavily motion-blurred.",
+     "note: ad_copy.csv P01 rows carry the GIFT copy ('Most gifts end up in a drawer. Not this one.', 'Christmas Gift, Done', 'get one for her'), which is P04's story. P04 has the self-use 'black hole' copy. Swap the two projects' primary_text_1/2 and headline_1."
+    ],
+    "blocking": [
+     "BLOCKING face: 6.21-7.97s 'from the minute you leave the house.' clip 1BHVZu65IFUz5QJqtY1EV3Y_4ICbh-1bJ (Brown Hobo getting in car) st 0.8: her face (eyes, nose) is reflected in the car window, clearest at ~7.4s-7.8s. Fix: in _before_hooks/V01 spec swap for a face-free leaving-home shot (e.g. 1ilZ9dqBeQvmQrSO50lfGIQB5k65aMgw8 bag on shoulder) or zoom/focus so the window (right half) is out of frame, projects.py expand, render --only P01, re-check every frame.",
+     "BLOCKING other brand's pattern: 7.97-11.77s 'Keys, phone, wallet, lipstick' clip 1JOPtTWzfttXuNFzJ7KI7ciQyfAKYu4x0 st 12.2/14.32: a Louis Vuitton Damier-check wallet lies on the table, right under the red 'wallet' caption pill. Fix: a packing shot with no branded items (e.g. 1x-9cSXeUtyq2HsuUU9p8BASaqDpzWlpi or 1no4sfl12SIUF-IWkBX4Xo2ri58deQxsx, checked frame by frame).",
+     "BLOCKING faces: 19.87-21.94s 'Then a coffee. When it's time to pay,' cafe clip 1U7B7nHcDvGaoiw5E_jTKSQ3D7oTBrq60 st 0.2: a barista faces the camera (glasses, whole face) and a seated man shows his face in profile behind the bag, ~20.4s-21.7s. Fix: zoom/focus on the bag and coffee cup so the counter is out of frame (zoom >=1.6, focus low), or a cafe shot with no people; re-check.",
+     "BLOCKING our bag as the problem + Burberry check: 21.94-23.61s 'your card isn't somewhere at the bottom.' clip 1audN6qYuCaN5d8O42kyq9HQKU7OUprGH st 14.4, fx bw: OUR Hobo Bag (brown in the source) in black-and-white with a hand digging in the main compartment and pulling out a Burberry Nova-check scarf. The picture contradicts the line (PLAYBOOK 4r). Fix: show the card in the back pocket (e.g. 1JIEAwHHQq-euKPoS9A91KQSmMEGg7EPj or 1pwD5FXA8_dLwraTdrWKc0HJ8tZzzDD06 at another start) or AI b-roll of a plain unbranded tote's jumbled inside. Never our bag in B&W.",
+     "BLOCKING other brands' logos + profile: 31.71-33.17s 'The store is busy,' clip 1AriDjPfyIVhLoq87oLqWzhn5iIpwsAQR st 3.7: 'Smithfield' and 'ARMOUR' freezer logos legible bottom-left; she turns her head at ~32.4s (glasses, nose and cheek edge). Fix: a store shot with no legible logo and no face (e.g. 1hUA6R9yjX7w2k7eDhtBKJ--WZikdycEj Mandy Shopping, back view) or crop to the bag.",
+     "BLOCKING turned head: 34.61-36.87s 'and you're not holding on to it.' clip 1n7DqtmIasEkSdk0PXJqhYF9MJSL7RTiI st 0.2: she turns her head; glasses and cheek line visible ~35.3s-35.7s (edge of a profile, no eye or mouth). Fix: start the clip after she turns back (st >=1.6) or use another back-view walking shot.",
+     "BLOCKING face (profile): 45.04-46.87s 'So if your days look like this,' clip 1mUmRSbAC9euA9r90fBIehdFwmPG1c3wA st 0.2: her profile (eye behind glasses, nose) ~45.4s-45.6s. She also carries a second black bag in a 'one bag' story. Fix: another back-view shot (start >=1.2 s into the clip shows hair only, but the second bag stays), preferably one person, one bag.",
+     "BLOCKING face: 0.00-1.30s 'Coffee in one hand,' clip 1yFMCtT9SSE0_GMq6orEHoHL1JEKAJ1x9 st 3.6: her lips and chin at the top edge ~1.1-1.3s (first 1.3 s of the ad). Fix: zoom/focus on the cup and bag (lower half) or end the shot by 0.8s; re-check.",
+     "BLOCKING our bag as the problem: 1.30-3.67s 'and your card's at the bottom again?' clip 1TIc3blFRxaHvZyWpOCe6nGyPxXb88wL2 (IMG_7323) fx bw: a hand digging in OUR bag, the same bag H1 calls 'the most organized bag'. Fix: AI b-roll of a plain unbranded tote with a card lost at the bottom, no logos."
+    ],
+    "notes": [
+     "note: tags show over the wrong picture: SMART COMPARTMENTS (3.33-5.93s H1) over the parking-lot walk; HIDDEN BACK POCKET (19.53-22.13s H1) over the cafe table and the B&W shot.",
+     "note: the woman in the two parking-lot shots (3.23-5.77s, 44.60-46.43s H1) carries a second black bag in a 'one bag, everything has its place' story.",
+     "note: the mid-video offer card reads '+ FREE WALLET FOR HER' (christmas theme offer_sub, make_batch.py:208) in a 'you' self-purchase story; '+ FREE MATCHING WALLET' fits.",
+     "note: offer shot 53.17-54.93s (H1) is heavily motion-blurred.",
+     "note: ad_copy.csv P01 rows carry the GIFT copy ('Most gifts end up in a drawer. Not this one.', 'Christmas Gift, Done', 'get one for her'), which is P04's story. P04 has the self-use 'black hole' copy. Swap the two projects' primary_text_1/2 and headline_1."
+    ],
+    "seconds": 59.0,
+    "decodes": true,
+    "scorecard": "59s · 196 wpm · speech 77% · longest pause 0.71s · shots 2.0s avg · -14.1 LUFS LRA 1.9 · 1 repeats · 0 held cards · 10/12 targets met",
+    "render_flags": [
+     "scorecard: speech 77% (target >= 85%); 1 repeated shots (target <= 0)"
+    ],
+    "transcript_vs_script": "match (every scripted word heard; Whisper-only variants: cross body, a/the)",
+    "shotmatch_coverage": "100% planned / 0 s label-verified: every segment carries the editor's own shows_line, so the number proves nothing",
+    "by_eye_coverage": "~90% (picture shows the words; failures are faces/brands/our-bag-as-problem)",
+    "end_card": "50% OFF + The Luxury Hobo Bag + real packshot (right colour); pill y1308-1407, button y1434-1515 (button 15 px below SAFE_BOTTOM 1500, inside Stories 1536)"
+   },
+   "LC_261216_HoboBag_Christmas_B078_P01_H3_organized.mp4": {
+    "ok": false,
+    "problems": [
+     "BLOCKING face: 7.91-9.67s 'from the minute you leave the house.' clip 1BHVZu65IFUz5QJqtY1EV3Y_4ICbh-1bJ (Brown Hobo getting in car) st 0.8: her face (eyes, nose) is reflected in the car window, clearest at ~9.1s-9.5s. Fix: in _before_hooks/V01 spec swap for a face-free leaving-home shot (e.g. 1ilZ9dqBeQvmQrSO50lfGIQB5k65aMgw8 bag on shoulder) or zoom/focus so the window (right half) is out of frame, projects.py expand, render --only P01, re-check every frame.",
+     "BLOCKING other brand's pattern: 9.67-13.47s 'Keys, phone, wallet, lipstick' clip 1JOPtTWzfttXuNFzJ7KI7ciQyfAKYu4x0 st 12.2/14.32: a Louis Vuitton Damier-check wallet lies on the table, right under the red 'wallet' caption pill. Fix: a packing shot with no branded items (e.g. 1x-9cSXeUtyq2HsuUU9p8BASaqDpzWlpi or 1no4sfl12SIUF-IWkBX4Xo2ri58deQxsx, checked frame by frame).",
+     "BLOCKING faces: 21.57-23.64s 'Then a coffee. When it's time to pay,' cafe clip 1U7B7nHcDvGaoiw5E_jTKSQ3D7oTBrq60 st 0.2: a barista faces the camera (glasses, whole face) and a seated man shows his face in profile behind the bag, ~22.1s-23.4s. Fix: zoom/focus on the bag and coffee cup so the counter is out of frame (zoom >=1.6, focus low), or a cafe shot with no people; re-check.",
+     "BLOCKING our bag as the problem + Burberry check: 23.64-25.31s 'your card isn't somewhere at the bottom.' clip 1audN6qYuCaN5d8O42kyq9HQKU7OUprGH st 14.4, fx bw: OUR Hobo Bag (brown in the source) in black-and-white with a hand digging in the main compartment and pulling out a Burberry Nova-check scarf. The picture contradicts the line (PLAYBOOK 4r). Fix: show the card in the back pocket (e.g. 1JIEAwHHQq-euKPoS9A91KQSmMEGg7EPj or 1pwD5FXA8_dLwraTdrWKc0HJ8tZzzDD06 at another start) or AI b-roll of a plain unbranded tote's jumbled inside. Never our bag in B&W.",
+     "BLOCKING other brands' logos + profile: 33.41-34.87s 'The store is busy,' clip 1AriDjPfyIVhLoq87oLqWzhn5iIpwsAQR st 3.7: 'Smithfield' and 'ARMOUR' freezer logos legible bottom-left; she turns her head at ~34.1s (glasses, nose and cheek edge). Fix: a store shot with no legible logo and no face (e.g. 1hUA6R9yjX7w2k7eDhtBKJ--WZikdycEj Mandy Shopping, back view) or crop to the bag.",
+     "BLOCKING turned head: 36.31-38.57s 'and you're not holding on to it.' clip 1n7DqtmIasEkSdk0PXJqhYF9MJSL7RTiI st 0.2: she turns her head; glasses and cheek line visible ~37.0s-37.4s (edge of a profile, no eye or mouth). Fix: start the clip after she turns back (st >=1.6) or use another back-view walking shot.",
+     "BLOCKING face (profile): 46.74-48.57s 'So if your days look like this,' clip 1mUmRSbAC9euA9r90fBIehdFwmPG1c3wA st 0.2: her profile (eye behind glasses, nose) ~47.1s-47.3s. She also carries a second black bag in a 'one bag' story. Fix: another back-view shot (start >=1.2 s into the clip shows hair only, but the second bag stays), preferably one person, one bag.",
+     "BLOCKING our bag as 'most bags' + other brands' logos: 0.00-3.23s 'Most bags turn into one big pile' clip 11CJ79tF3sbQAlDvI8JIsjJIyTbyGdVjm st 12.6/14.05 fx bw is OUR brown Hobo Bag being packed ('Brown - on table / putting items inside and in pouch'). Legible 'Aveeno' (~0.3s) and 'CLOROX' (~2.5-3.0s) labels. Fix: AI b-roll of a generic unbranded tote with a jumbled pile inside, no labels (PLAYBOOK 4r).",
+     "note: tags show over the wrong picture: SMART COMPARTMENTS (3.33-5.93s H1) over the parking-lot walk; HIDDEN BACK POCKET (19.53-22.13s H1) over the cafe table and the B&W shot.",
+     "note: the woman in the two parking-lot shots (3.23-5.77s, 44.60-46.43s H1) carries a second black bag in a 'one bag, everything has its place' story.",
+     "note: the mid-video offer card reads '+ FREE WALLET FOR HER' (christmas theme offer_sub, make_batch.py:208) in a 'you' self-purchase story; '+ FREE MATCHING WALLET' fits.",
+     "note: offer shot 53.17-54.93s (H1) is heavily motion-blurred.",
+     "note: ad_copy.csv P01 rows carry the GIFT copy ('Most gifts end up in a drawer. Not this one.', 'Christmas Gift, Done', 'get one for her'), which is P04's story. P04 has the self-use 'black hole' copy. Swap the two projects' primary_text_1/2 and headline_1."
+    ],
+    "blocking": [
+     "BLOCKING face: 7.91-9.67s 'from the minute you leave the house.' clip 1BHVZu65IFUz5QJqtY1EV3Y_4ICbh-1bJ (Brown Hobo getting in car) st 0.8: her face (eyes, nose) is reflected in the car window, clearest at ~9.1s-9.5s. Fix: in _before_hooks/V01 spec swap for a face-free leaving-home shot (e.g. 1ilZ9dqBeQvmQrSO50lfGIQB5k65aMgw8 bag on shoulder) or zoom/focus so the window (right half) is out of frame, projects.py expand, render --only P01, re-check every frame.",
+     "BLOCKING other brand's pattern: 9.67-13.47s 'Keys, phone, wallet, lipstick' clip 1JOPtTWzfttXuNFzJ7KI7ciQyfAKYu4x0 st 12.2/14.32: a Louis Vuitton Damier-check wallet lies on the table, right under the red 'wallet' caption pill. Fix: a packing shot with no branded items (e.g. 1x-9cSXeUtyq2HsuUU9p8BASaqDpzWlpi or 1no4sfl12SIUF-IWkBX4Xo2ri58deQxsx, checked frame by frame).",
+     "BLOCKING faces: 21.57-23.64s 'Then a coffee. When it's time to pay,' cafe clip 1U7B7nHcDvGaoiw5E_jTKSQ3D7oTBrq60 st 0.2: a barista faces the camera (glasses, whole face) and a seated man shows his face in profile behind the bag, ~22.1s-23.4s. Fix: zoom/focus on the bag and coffee cup so the counter is out of frame (zoom >=1.6, focus low), or a cafe shot with no people; re-check.",
+     "BLOCKING our bag as the problem + Burberry check: 23.64-25.31s 'your card isn't somewhere at the bottom.' clip 1audN6qYuCaN5d8O42kyq9HQKU7OUprGH st 14.4, fx bw: OUR Hobo Bag (brown in the source) in black-and-white with a hand digging in the main compartment and pulling out a Burberry Nova-check scarf. The picture contradicts the line (PLAYBOOK 4r). Fix: show the card in the back pocket (e.g. 1JIEAwHHQq-euKPoS9A91KQSmMEGg7EPj or 1pwD5FXA8_dLwraTdrWKc0HJ8tZzzDD06 at another start) or AI b-roll of a plain unbranded tote's jumbled inside. Never our bag in B&W.",
+     "BLOCKING other brands' logos + profile: 33.41-34.87s 'The store is busy,' clip 1AriDjPfyIVhLoq87oLqWzhn5iIpwsAQR st 3.7: 'Smithfield' and 'ARMOUR' freezer logos legible bottom-left; she turns her head at ~34.1s (glasses, nose and cheek edge). Fix: a store shot with no legible logo and no face (e.g. 1hUA6R9yjX7w2k7eDhtBKJ--WZikdycEj Mandy Shopping, back view) or crop to the bag.",
+     "BLOCKING turned head: 36.31-38.57s 'and you're not holding on to it.' clip 1n7DqtmIasEkSdk0PXJqhYF9MJSL7RTiI st 0.2: she turns her head; glasses and cheek line visible ~37.0s-37.4s (edge of a profile, no eye or mouth). Fix: start the clip after she turns back (st >=1.6) or use another back-view walking shot.",
+     "BLOCKING face (profile): 46.74-48.57s 'So if your days look like this,' clip 1mUmRSbAC9euA9r90fBIehdFwmPG1c3wA st 0.2: her profile (eye behind glasses, nose) ~47.1s-47.3s. She also carries a second black bag in a 'one bag' story. Fix: another back-view shot (start >=1.2 s into the clip shows hair only, but the second bag stays), preferably one person, one bag.",
+     "BLOCKING our bag as 'most bags' + other brands' logos: 0.00-3.23s 'Most bags turn into one big pile' clip 11CJ79tF3sbQAlDvI8JIsjJIyTbyGdVjm st 12.6/14.05 fx bw is OUR brown Hobo Bag being packed ('Brown - on table / putting items inside and in pouch'). Legible 'Aveeno' (~0.3s) and 'CLOROX' (~2.5-3.0s) labels. Fix: AI b-roll of a generic unbranded tote with a jumbled pile inside, no labels (PLAYBOOK 4r)."
+    ],
+    "notes": [
+     "note: tags show over the wrong picture: SMART COMPARTMENTS (3.33-5.93s H1) over the parking-lot walk; HIDDEN BACK POCKET (19.53-22.13s H1) over the cafe table and the B&W shot.",
+     "note: the woman in the two parking-lot shots (3.23-5.77s, 44.60-46.43s H1) carries a second black bag in a 'one bag, everything has its place' story.",
+     "note: the mid-video offer card reads '+ FREE WALLET FOR HER' (christmas theme offer_sub, make_batch.py:208) in a 'you' self-purchase story; '+ FREE MATCHING WALLET' fits.",
+     "note: offer shot 53.17-54.93s (H1) is heavily motion-blurred.",
+     "note: ad_copy.csv P01 rows carry the GIFT copy ('Most gifts end up in a drawer. Not this one.', 'Christmas Gift, Done', 'get one for her'), which is P04's story. P04 has the self-use 'black hole' copy. Swap the two projects' primary_text_1/2 and headline_1."
+    ],
+    "seconds": 60.8,
+    "decodes": true,
+    "scorecard": "61s · 191 wpm · speech 77% · longest pause 0.70s · shots 2.0s avg · -14.0 LUFS LRA 1.8 · 1 repeats · 0 held cards · 10/12 targets met",
+    "render_flags": [
+     "scorecard: speech 77% (target >= 85%); 1 repeated shots (target <= 0)",
+     "body differs from H1 (body match 24.2; under 10 = the same body): look at qa/P01.jpg"
+    ],
+    "transcript_vs_script": "match (every scripted word heard; Whisper-only variants: cross body, a/the)",
+    "shotmatch_coverage": "100% planned / 0 s label-verified: every segment carries the editor's own shows_line, so the number proves nothing",
+    "by_eye_coverage": "~90% (picture shows the words; failures are faces/brands/our-bag-as-problem)",
+    "end_card": "50% OFF + The Luxury Hobo Bag + real packshot (right colour); pill y1308-1407, button y1434-1515 (button 15 px below SAFE_BOTTOM 1500, inside Stories 1536)"
+   },
+   "LC_261216_HoboBag_Christmas_B078_P01_H4_organized.mp4": {
+    "ok": false,
+    "problems": [
+     "BLOCKING face: 8.01-9.77s 'from the minute you leave the house.' clip 1BHVZu65IFUz5QJqtY1EV3Y_4ICbh-1bJ (Brown Hobo getting in car) st 0.8: her face (eyes, nose) is reflected in the car window, clearest at ~9.2s-9.6s. Fix: in _before_hooks/V01 spec swap for a face-free leaving-home shot (e.g. 1ilZ9dqBeQvmQrSO50lfGIQB5k65aMgw8 bag on shoulder) or zoom/focus so the window (right half) is out of frame, projects.py expand, render --only P01, re-check every frame.",
+     "BLOCKING other brand's pattern: 9.77-13.57s 'Keys, phone, wallet, lipstick' clip 1JOPtTWzfttXuNFzJ7KI7ciQyfAKYu4x0 st 12.2/14.32: a Louis Vuitton Damier-check wallet lies on the table, right under the red 'wallet' caption pill. Fix: a packing shot with no branded items (e.g. 1x-9cSXeUtyq2HsuUU9p8BASaqDpzWlpi or 1no4sfl12SIUF-IWkBX4Xo2ri58deQxsx, checked frame by frame).",
+     "BLOCKING faces: 21.67-23.74s 'Then a coffee. When it's time to pay,' cafe clip 1U7B7nHcDvGaoiw5E_jTKSQ3D7oTBrq60 st 0.2: a barista faces the camera (glasses, whole face) and a seated man shows his face in profile behind the bag, ~22.2s-23.5s. Fix: zoom/focus on the bag and coffee cup so the counter is out of frame (zoom >=1.6, focus low), or a cafe shot with no people; re-check.",
+     "BLOCKING our bag as the problem + Burberry check: 23.74-25.41s 'your card isn't somewhere at the bottom.' clip 1audN6qYuCaN5d8O42kyq9HQKU7OUprGH st 14.4, fx bw: OUR Hobo Bag (brown in the source) in black-and-white with a hand digging in the main compartment and pulling out a Burberry Nova-check scarf. The picture contradicts the line (PLAYBOOK 4r). Fix: show the card in the back pocket (e.g. 1JIEAwHHQq-euKPoS9A91KQSmMEGg7EPj or 1pwD5FXA8_dLwraTdrWKc0HJ8tZzzDD06 at another start) or AI b-roll of a plain unbranded tote's jumbled inside. Never our bag in B&W.",
+     "BLOCKING other brands' logos + profile: 33.51-34.97s 'The store is busy,' clip 1AriDjPfyIVhLoq87oLqWzhn5iIpwsAQR st 3.7: 'Smithfield' and 'ARMOUR' freezer logos legible bottom-left; she turns her head at ~34.2s (glasses, nose and cheek edge). Fix: a store shot with no legible logo and no face (e.g. 1hUA6R9yjX7w2k7eDhtBKJ--WZikdycEj Mandy Shopping, back view) or crop to the bag.",
+     "BLOCKING turned head: 36.41-38.67s 'and you're not holding on to it.' clip 1n7DqtmIasEkSdk0PXJqhYF9MJSL7RTiI st 0.2: she turns her head; glasses and cheek line visible ~37.1s-37.5s (edge of a profile, no eye or mouth). Fix: start the clip after she turns back (st >=1.6) or use another back-view walking shot.",
+     "BLOCKING face (profile): 46.84-48.67s 'So if your days look like this,' clip 1mUmRSbAC9euA9r90fBIehdFwmPG1c3wA st 0.2: her profile (eye behind glasses, nose) ~47.2s-47.4s. She also carries a second black bag in a 'one bag' story. Fix: another back-view shot (start >=1.2 s into the clip shows hair only, but the second bag stays), preferably one person, one bag.",
+     "note: tags show over the wrong picture: SMART COMPARTMENTS (3.33-5.93s H1) over the parking-lot walk; HIDDEN BACK POCKET (19.53-22.13s H1) over the cafe table and the B&W shot.",
+     "note: the woman in the two parking-lot shots (3.23-5.77s, 44.60-46.43s H1) carries a second black bag in a 'one bag, everything has its place' story.",
+     "note: the mid-video offer card reads '+ FREE WALLET FOR HER' (christmas theme offer_sub, make_batch.py:208) in a 'you' self-purchase story; '+ FREE MATCHING WALLET' fits.",
+     "note: offer shot 53.17-54.93s (H1) is heavily motion-blurred.",
+     "note: ad_copy.csv P01 rows carry the GIFT copy ('Most gifts end up in a drawer. Not this one.', 'Christmas Gift, Done', 'get one for her'), which is P04's story. P04 has the self-use 'black hole' copy. Swap the two projects' primary_text_1/2 and headline_1.",
+     "note: hook 'Car, cafe, shops, home' shows only the car and a supermarket; cafe and home are not shown. Rows of branded cleaning products (Lysol, Windex) fill the background 1.33-2.73s (small, not the subject)."
+    ],
+    "blocking": [
+     "BLOCKING face: 8.01-9.77s 'from the minute you leave the house.' clip 1BHVZu65IFUz5QJqtY1EV3Y_4ICbh-1bJ (Brown Hobo getting in car) st 0.8: her face (eyes, nose) is reflected in the car window, clearest at ~9.2s-9.6s. Fix: in _before_hooks/V01 spec swap for a face-free leaving-home shot (e.g. 1ilZ9dqBeQvmQrSO50lfGIQB5k65aMgw8 bag on shoulder) or zoom/focus so the window (right half) is out of frame, projects.py expand, render --only P01, re-check every frame.",
+     "BLOCKING other brand's pattern: 9.77-13.57s 'Keys, phone, wallet, lipstick' clip 1JOPtTWzfttXuNFzJ7KI7ciQyfAKYu4x0 st 12.2/14.32: a Louis Vuitton Damier-check wallet lies on the table, right under the red 'wallet' caption pill. Fix: a packing shot with no branded items (e.g. 1x-9cSXeUtyq2HsuUU9p8BASaqDpzWlpi or 1no4sfl12SIUF-IWkBX4Xo2ri58deQxsx, checked frame by frame).",
+     "BLOCKING faces: 21.67-23.74s 'Then a coffee. When it's time to pay,' cafe clip 1U7B7nHcDvGaoiw5E_jTKSQ3D7oTBrq60 st 0.2: a barista faces the camera (glasses, whole face) and a seated man shows his face in profile behind the bag, ~22.2s-23.5s. Fix: zoom/focus on the bag and coffee cup so the counter is out of frame (zoom >=1.6, focus low), or a cafe shot with no people; re-check.",
+     "BLOCKING our bag as the problem + Burberry check: 23.74-25.41s 'your card isn't somewhere at the bottom.' clip 1audN6qYuCaN5d8O42kyq9HQKU7OUprGH st 14.4, fx bw: OUR Hobo Bag (brown in the source) in black-and-white with a hand digging in the main compartment and pulling out a Burberry Nova-check scarf. The picture contradicts the line (PLAYBOOK 4r). Fix: show the card in the back pocket (e.g. 1JIEAwHHQq-euKPoS9A91KQSmMEGg7EPj or 1pwD5FXA8_dLwraTdrWKc0HJ8tZzzDD06 at another start) or AI b-roll of a plain unbranded tote's jumbled inside. Never our bag in B&W.",
+     "BLOCKING other brands' logos + profile: 33.51-34.97s 'The store is busy,' clip 1AriDjPfyIVhLoq87oLqWzhn5iIpwsAQR st 3.7: 'Smithfield' and 'ARMOUR' freezer logos legible bottom-left; she turns her head at ~34.2s (glasses, nose and cheek edge). Fix: a store shot with no legible logo and no face (e.g. 1hUA6R9yjX7w2k7eDhtBKJ--WZikdycEj Mandy Shopping, back view) or crop to the bag.",
+     "BLOCKING turned head: 36.41-38.67s 'and you're not holding on to it.' clip 1n7DqtmIasEkSdk0PXJqhYF9MJSL7RTiI st 0.2: she turns her head; glasses and cheek line visible ~37.1s-37.5s (edge of a profile, no eye or mouth). Fix: start the clip after she turns back (st >=1.6) or use another back-view walking shot.",
+     "BLOCKING face (profile): 46.84-48.67s 'So if your days look like this,' clip 1mUmRSbAC9euA9r90fBIehdFwmPG1c3wA st 0.2: her profile (eye behind glasses, nose) ~47.2s-47.4s. She also carries a second black bag in a 'one bag' story. Fix: another back-view shot (start >=1.2 s into the clip shows hair only, but the second bag stays), preferably one person, one bag."
+    ],
+    "notes": [
+     "note: tags show over the wrong picture: SMART COMPARTMENTS (3.33-5.93s H1) over the parking-lot walk; HIDDEN BACK POCKET (19.53-22.13s H1) over the cafe table and the B&W shot.",
+     "note: the woman in the two parking-lot shots (3.23-5.77s, 44.60-46.43s H1) carries a second black bag in a 'one bag, everything has its place' story.",
+     "note: the mid-video offer card reads '+ FREE WALLET FOR HER' (christmas theme offer_sub, make_batch.py:208) in a 'you' self-purchase story; '+ FREE MATCHING WALLET' fits.",
+     "note: offer shot 53.17-54.93s (H1) is heavily motion-blurred.",
+     "note: ad_copy.csv P01 rows carry the GIFT copy ('Most gifts end up in a drawer. Not this one.', 'Christmas Gift, Done', 'get one for her'), which is P04's story. P04 has the self-use 'black hole' copy. Swap the two projects' primary_text_1/2 and headline_1.",
+     "note: hook 'Car, cafe, shops, home' shows only the car and a supermarket; cafe and home are not shown. Rows of branded cleaning products (Lysol, Windex) fill the background 1.33-2.73s (small, not the subject)."
+    ],
+    "seconds": 60.9,
+    "decodes": true,
+    "scorecard": "61s · 191 wpm · speech 75% · longest pause 0.70s · shots 2.0s avg · -14.0 LUFS LRA 1.8 · 1 repeats · 0 held cards · 10/12 targets met",
+    "render_flags": [
+     "scorecard: speech 75% (target >= 85%); 1 repeated shots (target <= 0)",
+     "body differs from H1 (body match 24.2; under 10 = the same body): look at qa/P01.jpg"
+    ],
+    "transcript_vs_script": "match (every scripted word heard; Whisper-only variants: cross body, a/the)",
+    "shotmatch_coverage": "100% planned / 0 s label-verified: every segment carries the editor's own shows_line, so the number proves nothing",
+    "by_eye_coverage": "~90% (picture shows the words; failures are faces/brands/our-bag-as-problem)",
+    "end_card": "50% OFF + The Luxury Hobo Bag + real packshot (right colour); pill y1308-1407, button y1434-1515 (button 15 px below SAFE_BOTTOM 1500, inside Stories 1536)"
+   },
+   "LC_261216_HoboBag_Christmas_B078_P02_H1_notgear.mp4": {
+    "ok": false,
+    "problems": [
+     "BLOCKING face (profile): 2.83-5.47s 'It's a busy afternoon in town.' clip 1rW8joq7MZKj_AKkX4IJJzjfgqlnMg8ph st 7.815: she turns, nose, open mouth and chin at the top edge ~4.6s-5.2s. Fix: use the face-free part P01 uses (st 5.6) or another back-view street shot; re-check.",
+     "BLOCKING our bag as the problem (PLAYBOOK 4r): 10.23-15.43s 'Usually, this is where you'd keep one hand on your bag the whole way, checking that your wallet is still there.' clips 1kwAc6Xtu3LbED3dcTHGW18raXZuzqxNj (our black Hobo Bag) + 18wOkQ9ToI66y133XanUgEZT0I4Q25Ea1 (our brown Hobo Bag at its back pocket), fx bw: our own bag is the 'usual' bag, then the line turns to 'this bag'. Fix: AI b-roll of a generic unbranded shoulder tote clutched in a crowd (from behind, no face), not our bag.",
+     "BLOCKING contradiction + face: 34.17-37.07s 'There's no clip, no belt across the front,' clip 1OQfAeietjbUlSyN2Vc0jpbwG_6-pKh-v (IMG_0787) st 0.4: she wears a white belt across the front of her dress, and her smiling mouth, nose tip and chin show ~35.9s-36.9s. Fix: a worn shot with a plain front and no face (e.g. 1U7pNA6kat0gXgGrpYE-2T7BjXkXS1eqK or 1ilZ9dqBeQvmQrSO50lfGIQB5k65aMgw8 at another start).",
+     "BLOCKING turned head: 0.00-2.83s 'Thought a safe bag had to look like travel gear?' clip 1n7DqtmIasEkSdk0PXJqhYF9MJSL7RTiI st 0.0: glasses and cheek line ~0.9-1.3s, partly under the TRAVEL GEAR? label (edge of a profile). Fix: start the clip at >=1.6 s or use another back view.",
+     "note (coverage): 17.10-19.00s 'and cash aren't at the top of this bag' shows a hand opening the top zip; 21.57-23.03s 'flat against your body' shows the pocket facing out; 27.63-31.00s 'in the crowd. You just keep walking.' is an empty sunny road.",
+     "note: EUR banknotes at 15.43-17.10s (US-first audience).",
+     "note: offer card '+ FREE WALLET FOR HER' and ad copy 'The Gift She'll Use Every Day' / 'get one for her' in a self-purchase 'you' story."
+    ],
+    "blocking": [
+     "BLOCKING face (profile): 2.83-5.47s 'It's a busy afternoon in town.' clip 1rW8joq7MZKj_AKkX4IJJzjfgqlnMg8ph st 7.815: she turns, nose, open mouth and chin at the top edge ~4.6s-5.2s. Fix: use the face-free part P01 uses (st 5.6) or another back-view street shot; re-check.",
+     "BLOCKING our bag as the problem (PLAYBOOK 4r): 10.23-15.43s 'Usually, this is where you'd keep one hand on your bag the whole way, checking that your wallet is still there.' clips 1kwAc6Xtu3LbED3dcTHGW18raXZuzqxNj (our black Hobo Bag) + 18wOkQ9ToI66y133XanUgEZT0I4Q25Ea1 (our brown Hobo Bag at its back pocket), fx bw: our own bag is the 'usual' bag, then the line turns to 'this bag'. Fix: AI b-roll of a generic unbranded shoulder tote clutched in a crowd (from behind, no face), not our bag.",
+     "BLOCKING contradiction + face: 34.17-37.07s 'There's no clip, no belt across the front,' clip 1OQfAeietjbUlSyN2Vc0jpbwG_6-pKh-v (IMG_0787) st 0.4: she wears a white belt across the front of her dress, and her smiling mouth, nose tip and chin show ~35.9s-36.9s. Fix: a worn shot with a plain front and no face (e.g. 1U7pNA6kat0gXgGrpYE-2T7BjXkXS1eqK or 1ilZ9dqBeQvmQrSO50lfGIQB5k65aMgw8 at another start).",
+     "BLOCKING turned head: 0.00-2.83s 'Thought a safe bag had to look like travel gear?' clip 1n7DqtmIasEkSdk0PXJqhYF9MJSL7RTiI st 0.0: glasses and cheek line ~0.9-1.3s, partly under the TRAVEL GEAR? label (edge of a profile). Fix: start the clip at >=1.6 s or use another back view."
+    ],
+    "notes": [
+     "note (coverage): 17.10-19.00s 'and cash aren't at the top of this bag' shows a hand opening the top zip; 21.57-23.03s 'flat against your body' shows the pocket facing out; 27.63-31.00s 'in the crowd. You just keep walking.' is an empty sunny road.",
+     "note: EUR banknotes at 15.43-17.10s (US-first audience).",
+     "note: offer card '+ FREE WALLET FOR HER' and ad copy 'The Gift She'll Use Every Day' / 'get one for her' in a self-purchase 'you' story."
+    ],
+    "seconds": 56.2,
+    "decodes": true,
+    "scorecard": "56s · 194 wpm · speech 79% · longest pause 0.74s · shots 2.2s avg · -14.1 LUFS LRA 2.0 · 1 repeats · 0 held cards · 10/12 targets met",
+    "render_flags": [
+     "scorecard: speech 79% (target >= 85%); 1 repeated shots (target <= 0)"
+    ],
+    "transcript_vs_script": "match (every scripted word heard; Whisper-only variants: cross body, a/the)",
+    "shotmatch_coverage": "100% planned / 0 s label-verified: every segment carries the editor's own shows_line, so the number proves nothing",
+    "by_eye_coverage": "~80% (problem shots on our bag, belt, empty road for crowd, top-zip, pocket facing out)",
+    "end_card": "50% OFF + The Luxury Hobo Bag + real packshot (right colour); pill y1308-1407, button y1434-1515 (button 15 px below SAFE_BOTTOM 1500, inside Stories 1536)"
+   },
+   "LC_261216_HoboBag_Christmas_B078_P02_H2_notgear.mp4": {
+    "ok": false,
+    "problems": [
+     "BLOCKING face (profile): 3.23-5.87s 'It's a busy afternoon in town.' clip 1rW8joq7MZKj_AKkX4IJJzjfgqlnMg8ph st 7.815: she turns, nose, open mouth and chin at the top edge ~5.0s-5.6s. Fix: use the face-free part P01 uses (st 5.6) or another back-view street shot; re-check.",
+     "BLOCKING our bag as the problem (PLAYBOOK 4r): 10.63-15.83s 'Usually, this is where you'd keep one hand on your bag the whole way, checking that your wallet is still there.' clips 1kwAc6Xtu3LbED3dcTHGW18raXZuzqxNj (our black Hobo Bag) + 18wOkQ9ToI66y133XanUgEZT0I4Q25Ea1 (our brown Hobo Bag at its back pocket), fx bw: our own bag is the 'usual' bag, then the line turns to 'this bag'. Fix: AI b-roll of a generic unbranded shoulder tote clutched in a crowd (from behind, no face), not our bag.",
+     "BLOCKING contradiction + face: 34.57-37.47s 'There's no clip, no belt across the front,' clip 1OQfAeietjbUlSyN2Vc0jpbwG_6-pKh-v (IMG_0787) st 0.4: she wears a white belt across the front of her dress, and her smiling mouth, nose tip and chin show ~36.3s-37.3s. Fix: a worn shot with a plain front and no face (e.g. 1U7pNA6kat0gXgGrpYE-2T7BjXkXS1eqK or 1ilZ9dqBeQvmQrSO50lfGIQB5k65aMgw8 at another start).",
+     "BLOCKING other brand's logo: 0.00-3.23s 'Your cards go in a pocket on the back that nobody sees.' clip 1ZgpbxwiYGvvWCBBIFZBfgzD7DIlOnPeD: the 'monzo' bank card is legible through the whole hook (plus EUR notes). Fix: a back-pocket shot without a bank logo (e.g. 1pwD5FXA8_dLwraTdrWKc0HJ8tZzzDD06), or crop the card out.",
+     "note (coverage): 17.10-19.00s 'and cash aren't at the top of this bag' shows a hand opening the top zip; 21.57-23.03s 'flat against your body' shows the pocket facing out; 27.63-31.00s 'in the crowd. You just keep walking.' is an empty sunny road.",
+     "note: EUR banknotes at 15.43-17.10s (US-first audience).",
+     "note: offer card '+ FREE WALLET FOR HER' and ad copy 'The Gift She'll Use Every Day' / 'get one for her' in a self-purchase 'you' story."
+    ],
+    "blocking": [
+     "BLOCKING face (profile): 3.23-5.87s 'It's a busy afternoon in town.' clip 1rW8joq7MZKj_AKkX4IJJzjfgqlnMg8ph st 7.815: she turns, nose, open mouth and chin at the top edge ~5.0s-5.6s. Fix: use the face-free part P01 uses (st 5.6) or another back-view street shot; re-check.",
+     "BLOCKING our bag as the problem (PLAYBOOK 4r): 10.63-15.83s 'Usually, this is where you'd keep one hand on your bag the whole way, checking that your wallet is still there.' clips 1kwAc6Xtu3LbED3dcTHGW18raXZuzqxNj (our black Hobo Bag) + 18wOkQ9ToI66y133XanUgEZT0I4Q25Ea1 (our brown Hobo Bag at its back pocket), fx bw: our own bag is the 'usual' bag, then the line turns to 'this bag'. Fix: AI b-roll of a generic unbranded shoulder tote clutched in a crowd (from behind, no face), not our bag.",
+     "BLOCKING contradiction + face: 34.57-37.47s 'There's no clip, no belt across the front,' clip 1OQfAeietjbUlSyN2Vc0jpbwG_6-pKh-v (IMG_0787) st 0.4: she wears a white belt across the front of her dress, and her smiling mouth, nose tip and chin show ~36.3s-37.3s. Fix: a worn shot with a plain front and no face (e.g. 1U7pNA6kat0gXgGrpYE-2T7BjXkXS1eqK or 1ilZ9dqBeQvmQrSO50lfGIQB5k65aMgw8 at another start).",
+     "BLOCKING other brand's logo: 0.00-3.23s 'Your cards go in a pocket on the back that nobody sees.' clip 1ZgpbxwiYGvvWCBBIFZBfgzD7DIlOnPeD: the 'monzo' bank card is legible through the whole hook (plus EUR notes). Fix: a back-pocket shot without a bank logo (e.g. 1pwD5FXA8_dLwraTdrWKc0HJ8tZzzDD06), or crop the card out."
+    ],
+    "notes": [
+     "note (coverage): 17.10-19.00s 'and cash aren't at the top of this bag' shows a hand opening the top zip; 21.57-23.03s 'flat against your body' shows the pocket facing out; 27.63-31.00s 'in the crowd. You just keep walking.' is an empty sunny road.",
+     "note: EUR banknotes at 15.43-17.10s (US-first audience).",
+     "note: offer card '+ FREE WALLET FOR HER' and ad copy 'The Gift She'll Use Every Day' / 'get one for her' in a self-purchase 'you' story."
+    ],
+    "seconds": 56.6,
+    "decodes": true,
+    "scorecard": "57s · 195 wpm · speech 79% · longest pause 0.74s · shots 2.1s avg · -14.1 LUFS LRA 1.9 · 1 repeats · 0 held cards · 10/12 targets met",
+    "render_flags": [
+     "scorecard: speech 79% (target >= 85%); 1 repeated shots (target <= 0)"
+    ],
+    "transcript_vs_script": "match (every scripted word heard; Whisper-only variants: cross body, a/the)",
+    "shotmatch_coverage": "100% planned / 0 s label-verified: every segment carries the editor's own shows_line, so the number proves nothing",
+    "by_eye_coverage": "~80% (problem shots on our bag, belt, empty road for crowd, top-zip, pocket facing out)",
+    "end_card": "50% OFF + The Luxury Hobo Bag + real packshot (right colour); pill y1308-1407, button y1434-1515 (button 15 px below SAFE_BOTTOM 1500, inside Stories 1536)"
+   },
+   "LC_261216_HoboBag_Christmas_B078_P02_H3_notgear.mp4": {
+    "ok": false,
+    "problems": [
+     "BLOCKING face (profile): 4.13-6.77s 'It's a busy afternoon in town.' clip 1rW8joq7MZKj_AKkX4IJJzjfgqlnMg8ph st 7.815: she turns, nose, open mouth and chin at the top edge ~5.9s-6.5s. Fix: use the face-free part P01 uses (st 5.6) or another back-view street shot; re-check.",
+     "BLOCKING our bag as the problem (PLAYBOOK 4r): 11.53-16.73s 'Usually, this is where you'd keep one hand on your bag the whole way, checking that your wallet is still there.' clips 1kwAc6Xtu3LbED3dcTHGW18raXZuzqxNj (our black Hobo Bag) + 18wOkQ9ToI66y133XanUgEZT0I4Q25Ea1 (our brown Hobo Bag at its back pocket), fx bw: our own bag is the 'usual' bag, then the line turns to 'this bag'. Fix: AI b-roll of a generic unbranded shoulder tote clutched in a crowd (from behind, no face), not our bag.",
+     "BLOCKING contradiction + face: 35.47-38.37s 'There's no clip, no belt across the front,' clip 1OQfAeietjbUlSyN2Vc0jpbwG_6-pKh-v (IMG_0787) st 0.4: she wears a white belt across the front of her dress, and her smiling mouth, nose tip and chin show ~37.2s-38.2s. Fix: a worn shot with a plain front and no face (e.g. 1U7pNA6kat0gXgGrpYE-2T7BjXkXS1eqK or 1ilZ9dqBeQvmQrSO50lfGIQB5k65aMgw8 at another start).",
+     "BLOCKING face: 0.00-1.77s 'Unlike most travel bags,' clip 1BHVZu65IFUz5QJqtY1EV3Y_4ICbh-1bJ st 0.7: her face is reflected in the car window ~0.9-1.4s. Fix: another opening shot.",
+     "BLOCKING untrue line, picture contradicts: 1.77-4.13s 'this one has no clips and no belt.' The Hobo Bag's straps attach with gold clip hooks (P03: 'She clips on the long strap'), and this shot shows those clips. Fix: rewrite the hook (e.g. 'Unlike most travel bags, this one has no belt across the front.'), new TTS take, then re-render P02H3.",
+     "note (coverage): 17.10-19.00s 'and cash aren't at the top of this bag' shows a hand opening the top zip; 21.57-23.03s 'flat against your body' shows the pocket facing out; 27.63-31.00s 'in the crowd. You just keep walking.' is an empty sunny road.",
+     "note: EUR banknotes at 15.43-17.10s (US-first audience).",
+     "note: offer card '+ FREE WALLET FOR HER' and ad copy 'The Gift She'll Use Every Day' / 'get one for her' in a self-purchase 'you' story."
+    ],
+    "blocking": [
+     "BLOCKING face (profile): 4.13-6.77s 'It's a busy afternoon in town.' clip 1rW8joq7MZKj_AKkX4IJJzjfgqlnMg8ph st 7.815: she turns, nose, open mouth and chin at the top edge ~5.9s-6.5s. Fix: use the face-free part P01 uses (st 5.6) or another back-view street shot; re-check.",
+     "BLOCKING our bag as the problem (PLAYBOOK 4r): 11.53-16.73s 'Usually, this is where you'd keep one hand on your bag the whole way, checking that your wallet is still there.' clips 1kwAc6Xtu3LbED3dcTHGW18raXZuzqxNj (our black Hobo Bag) + 18wOkQ9ToI66y133XanUgEZT0I4Q25Ea1 (our brown Hobo Bag at its back pocket), fx bw: our own bag is the 'usual' bag, then the line turns to 'this bag'. Fix: AI b-roll of a generic unbranded shoulder tote clutched in a crowd (from behind, no face), not our bag.",
+     "BLOCKING contradiction + face: 35.47-38.37s 'There's no clip, no belt across the front,' clip 1OQfAeietjbUlSyN2Vc0jpbwG_6-pKh-v (IMG_0787) st 0.4: she wears a white belt across the front of her dress, and her smiling mouth, nose tip and chin show ~37.2s-38.2s. Fix: a worn shot with a plain front and no face (e.g. 1U7pNA6kat0gXgGrpYE-2T7BjXkXS1eqK or 1ilZ9dqBeQvmQrSO50lfGIQB5k65aMgw8 at another start).",
+     "BLOCKING face: 0.00-1.77s 'Unlike most travel bags,' clip 1BHVZu65IFUz5QJqtY1EV3Y_4ICbh-1bJ st 0.7: her face is reflected in the car window ~0.9-1.4s. Fix: another opening shot.",
+     "BLOCKING untrue line, picture contradicts: 1.77-4.13s 'this one has no clips and no belt.' The Hobo Bag's straps attach with gold clip hooks (P03: 'She clips on the long strap'), and this shot shows those clips. Fix: rewrite the hook (e.g. 'Unlike most travel bags, this one has no belt across the front.'), new TTS take, then re-render P02H3."
+    ],
+    "notes": [
+     "note (coverage): 17.10-19.00s 'and cash aren't at the top of this bag' shows a hand opening the top zip; 21.57-23.03s 'flat against your body' shows the pocket facing out; 27.63-31.00s 'in the crowd. You just keep walking.' is an empty sunny road.",
+     "note: EUR banknotes at 15.43-17.10s (US-first audience).",
+     "note: offer card '+ FREE WALLET FOR HER' and ad copy 'The Gift She'll Use Every Day' / 'get one for her' in a self-purchase 'you' story."
+    ],
+    "seconds": 57.5,
+    "decodes": true,
+    "scorecard": "57s · 192 wpm · speech 79% · longest pause 0.74s · shots 2.1s avg · -14.1 LUFS LRA 2.0 · 1 repeats · 0 held cards · 10/12 targets met",
+    "render_flags": [
+     "scorecard: speech 79% (target >= 85%); 1 repeated shots (target <= 0)"
+    ],
+    "transcript_vs_script": "match (every scripted word heard; Whisper-only variants: cross body, a/the)",
+    "shotmatch_coverage": "100% planned / 0 s label-verified: every segment carries the editor's own shows_line, so the number proves nothing",
+    "by_eye_coverage": "~80% (problem shots on our bag, belt, empty road for crowd, top-zip, pocket facing out)",
+    "end_card": "50% OFF + The Luxury Hobo Bag + real packshot (right colour); pill y1308-1407, button y1434-1515 (button 15 px below SAFE_BOTTOM 1500, inside Stories 1536)"
+   },
+   "LC_261216_HoboBag_Christmas_B078_P02_H4_notgear.mp4": {
+    "ok": false,
+    "problems": [
+     "BLOCKING face (profile): 4.90-7.54s 'It's a busy afternoon in town.' clip 1rW8joq7MZKj_AKkX4IJJzjfgqlnMg8ph st 7.815: she turns, nose, open mouth and chin at the top edge ~6.7s-7.3s. Fix: use the face-free part P01 uses (st 5.6) or another back-view street shot; re-check.",
+     "BLOCKING our bag as the problem (PLAYBOOK 4r): 12.30-17.50s 'Usually, this is where you'd keep one hand on your bag the whole way, checking that your wallet is still there.' clips 1kwAc6Xtu3LbED3dcTHGW18raXZuzqxNj (our black Hobo Bag) + 18wOkQ9ToI66y133XanUgEZT0I4Q25Ea1 (our brown Hobo Bag at its back pocket), fx bw: our own bag is the 'usual' bag, then the line turns to 'this bag'. Fix: AI b-roll of a generic unbranded shoulder tote clutched in a crowd (from behind, no face), not our bag.",
+     "BLOCKING contradiction + face: 36.24-39.14s 'There's no clip, no belt across the front,' clip 1OQfAeietjbUlSyN2Vc0jpbwG_6-pKh-v (IMG_0787) st 0.4: she wears a white belt across the front of her dress, and her smiling mouth, nose tip and chin show ~38.0s-39.0s. Fix: a worn shot with a plain front and no face (e.g. 1U7pNA6kat0gXgGrpYE-2T7BjXkXS1eqK or 1ilZ9dqBeQvmQrSO50lfGIQB5k65aMgw8 at another start).",
+     "BLOCKING face + contradiction: 0.00-2.37s 'Crowded sidewalk, both hands free,' clip 1mUmRSbAC9euA9r90fBIehdFwmPG1c3wA st 0.1: her profile (glasses, nose) ~0.5-0.7s; an empty parking lot, not a crowded sidewalk; she carries a second black bag in her hand, so her hands are not free. Fix: BR08 (the AI crowded sidewalk, crossbody, hands free, no face) for 0-2.37s.",
+     "note (coverage): 17.10-19.00s 'and cash aren't at the top of this bag' shows a hand opening the top zip; 21.57-23.03s 'flat against your body' shows the pocket facing out; 27.63-31.00s 'in the crowd. You just keep walking.' is an empty sunny road.",
+     "note: EUR banknotes at 15.43-17.10s (US-first audience).",
+     "note: offer card '+ FREE WALLET FOR HER' and ad copy 'The Gift She'll Use Every Day' / 'get one for her' in a self-purchase 'you' story."
+    ],
+    "blocking": [
+     "BLOCKING face (profile): 4.90-7.54s 'It's a busy afternoon in town.' clip 1rW8joq7MZKj_AKkX4IJJzjfgqlnMg8ph st 7.815: she turns, nose, open mouth and chin at the top edge ~6.7s-7.3s. Fix: use the face-free part P01 uses (st 5.6) or another back-view street shot; re-check.",
+     "BLOCKING our bag as the problem (PLAYBOOK 4r): 12.30-17.50s 'Usually, this is where you'd keep one hand on your bag the whole way, checking that your wallet is still there.' clips 1kwAc6Xtu3LbED3dcTHGW18raXZuzqxNj (our black Hobo Bag) + 18wOkQ9ToI66y133XanUgEZT0I4Q25Ea1 (our brown Hobo Bag at its back pocket), fx bw: our own bag is the 'usual' bag, then the line turns to 'this bag'. Fix: AI b-roll of a generic unbranded shoulder tote clutched in a crowd (from behind, no face), not our bag.",
+     "BLOCKING contradiction + face: 36.24-39.14s 'There's no clip, no belt across the front,' clip 1OQfAeietjbUlSyN2Vc0jpbwG_6-pKh-v (IMG_0787) st 0.4: she wears a white belt across the front of her dress, and her smiling mouth, nose tip and chin show ~38.0s-39.0s. Fix: a worn shot with a plain front and no face (e.g. 1U7pNA6kat0gXgGrpYE-2T7BjXkXS1eqK or 1ilZ9dqBeQvmQrSO50lfGIQB5k65aMgw8 at another start).",
+     "BLOCKING face + contradiction: 0.00-2.37s 'Crowded sidewalk, both hands free,' clip 1mUmRSbAC9euA9r90fBIehdFwmPG1c3wA st 0.1: her profile (glasses, nose) ~0.5-0.7s; an empty parking lot, not a crowded sidewalk; she carries a second black bag in her hand, so her hands are not free. Fix: BR08 (the AI crowded sidewalk, crossbody, hands free, no face) for 0-2.37s."
+    ],
+    "notes": [
+     "note (coverage): 17.10-19.00s 'and cash aren't at the top of this bag' shows a hand opening the top zip; 21.57-23.03s 'flat against your body' shows the pocket facing out; 27.63-31.00s 'in the crowd. You just keep walking.' is an empty sunny road.",
+     "note: EUR banknotes at 15.43-17.10s (US-first audience).",
+     "note: offer card '+ FREE WALLET FOR HER' and ad copy 'The Gift She'll Use Every Day' / 'get one for her' in a self-purchase 'you' story."
+    ],
+    "seconds": 58.3,
+    "decodes": true,
+    "scorecard": "58s · 189 wpm · speech 78% · longest pause 0.74s · shots 2.2s avg · -14.1 LUFS LRA 2.0 · 1 repeats · 0 held cards · 10/12 targets met",
+    "render_flags": [
+     "scorecard: speech 78% (target >= 85%); 1 repeated shots (target <= 0)"
+    ],
+    "transcript_vs_script": "match (every scripted word heard; Whisper-only variants: cross body, a/the)",
+    "shotmatch_coverage": "100% planned / 0 s label-verified: every segment carries the editor's own shows_line, so the number proves nothing",
+    "by_eye_coverage": "~80% (problem shots on our bag, belt, empty road for crowd, top-zip, pocket facing out)",
+    "end_card": "50% OFF + The Luxury Hobo Bag + real packshot (right colour); pill y1308-1407, button y1434-1515 (button 15 px below SAFE_BOTTOM 1500, inside Stories 1536)"
+   },
+   "LC_261216_HoboBag_Christmas_B078_P03_H1_borrowed.mp4": {
+    "ok": false,
+    "problems": [
+     "BLOCKING face: 38.17-40.63s 'It isn't too young or too old.' clip 1yFMCtT9SSE0_GMq6orEHoHL1JEKAJ1x9 (IMG_1459) st 3.695: her smiling lips, nose tip and chin at the top edge ~39.3s-39.9s. Fix: zoom/focus on the lower half (bag + cup) so the head is out, or a source window before the head enters (st <=4.9 for <=1.2 s), or another worn shot; re-check.",
+     "note (coverage): 18.17-20.50s 'Her phone goes in the gold zip' shows sunglasses going in, not a phone; 20.50-24.80s 'her keys in the zip on the other side / keys never scratch her phone' shows the other zip but no keys or phone; 5.77-8.23s 'You hang your bag by the door' shows the bag held up by hand.",
+     "note: 26.53-29.50s is the Blue (navy) Hobo Bag (clip 'Taylor Bag Packing 2', the Hobo in Blue) in an otherwise black-bag story: it reads as a second bag.",
+     "note: scorecard speech 79-80% (<85) and longest pause 0.86-0.90s (>0.8)."
+    ],
+    "blocking": [
+     "BLOCKING face: 38.17-40.63s 'It isn't too young or too old.' clip 1yFMCtT9SSE0_GMq6orEHoHL1JEKAJ1x9 (IMG_1459) st 3.695: her smiling lips, nose tip and chin at the top edge ~39.3s-39.9s. Fix: zoom/focus on the lower half (bag + cup) so the head is out, or a source window before the head enters (st <=4.9 for <=1.2 s), or another worn shot; re-check."
+    ],
+    "notes": [
+     "note (coverage): 18.17-20.50s 'Her phone goes in the gold zip' shows sunglasses going in, not a phone; 20.50-24.80s 'her keys in the zip on the other side / keys never scratch her phone' shows the other zip but no keys or phone; 5.77-8.23s 'You hang your bag by the door' shows the bag held up by hand.",
+     "note: 26.53-29.50s is the Blue (navy) Hobo Bag (clip 'Taylor Bag Packing 2', the Hobo in Blue) in an otherwise black-bag story: it reads as a second bag.",
+     "note: scorecard speech 79-80% (<85) and longest pause 0.86-0.90s (>0.8)."
+    ],
+    "seconds": 55.4,
+    "decodes": true,
+    "scorecard": "55s · 195 wpm · speech 79% · longest pause 0.90s · shots 2.1s avg · -14.2 LUFS LRA 2.3 · 1 repeats · 0 held cards · 9/12 targets met",
+    "render_flags": [
+     "scorecard: speech 79% (target >= 85%); pause 0.90s (target <= 0.8 s); 1 repeated shots (target <= 0)"
+    ],
+    "transcript_vs_script": "match (every scripted word heard; Whisper-only variants: cross body, a/the)",
+    "shotmatch_coverage": "100% planned / 0 s label-verified: every segment carries the editor's own shows_line, so the number proves nothing",
+    "by_eye_coverage": "~85% (phone/keys lines show glasses and an empty zip)",
+    "end_card": "50% OFF + The Luxury Hobo Bag + real packshot (right colour); pill y1308-1407, button y1434-1515 (button 15 px below SAFE_BOTTOM 1500, inside Stories 1536)"
+   },
+   "LC_261216_HoboBag_Christmas_B078_P03_H2_borrowed.mp4": {
+    "ok": false,
+    "problems": [
+     "BLOCKING face: 37.20-39.66s 'It isn't too young or too old.' clip 1yFMCtT9SSE0_GMq6orEHoHL1JEKAJ1x9 (IMG_1459) st 3.695: her smiling lips, nose tip and chin at the top edge ~38.3s-38.9s. Fix: zoom/focus on the lower half (bag + cup) so the head is out, or a source window before the head enters (st <=4.9 for <=1.2 s), or another worn shot; re-check.",
+     "note (coverage): 18.17-20.50s 'Her phone goes in the gold zip' shows sunglasses going in, not a phone; 20.50-24.80s 'her keys in the zip on the other side / keys never scratch her phone' shows the other zip but no keys or phone; 5.77-8.23s 'You hang your bag by the door' shows the bag held up by hand.",
+     "note: 26.53-29.50s is the Blue (navy) Hobo Bag (clip 'Taylor Bag Packing 2', the Hobo in Blue) in an otherwise black-bag story: it reads as a second bag.",
+     "note: scorecard speech 79-80% (<85) and longest pause 0.86-0.90s (>0.8).",
+     "note: hook 'Is your bag missing from the hook by the door again?' shows the bag present and held against a wall; BR13's bag on the hook by the door would fit. Length 54.4s (under 55; soft flag, nothing cut)."
+    ],
+    "blocking": [
+     "BLOCKING face: 37.20-39.66s 'It isn't too young or too old.' clip 1yFMCtT9SSE0_GMq6orEHoHL1JEKAJ1x9 (IMG_1459) st 3.695: her smiling lips, nose tip and chin at the top edge ~38.3s-38.9s. Fix: zoom/focus on the lower half (bag + cup) so the head is out, or a source window before the head enters (st <=4.9 for <=1.2 s), or another worn shot; re-check."
+    ],
+    "notes": [
+     "note (coverage): 18.17-20.50s 'Her phone goes in the gold zip' shows sunglasses going in, not a phone; 20.50-24.80s 'her keys in the zip on the other side / keys never scratch her phone' shows the other zip but no keys or phone; 5.77-8.23s 'You hang your bag by the door' shows the bag held up by hand.",
+     "note: 26.53-29.50s is the Blue (navy) Hobo Bag (clip 'Taylor Bag Packing 2', the Hobo in Blue) in an otherwise black-bag story: it reads as a second bag.",
+     "note: scorecard speech 79-80% (<85) and longest pause 0.86-0.90s (>0.8).",
+     "note: hook 'Is your bag missing from the hook by the door again?' shows the bag present and held against a wall; BR13's bag on the hook by the door would fit. Length 54.4s (under 55; soft flag, nothing cut)."
+    ],
+    "seconds": 54.4,
+    "decodes": true,
+    "scorecard": "54s · 198 wpm · speech 79% · longest pause 0.86s · shots 2.2s avg · -14.1 LUFS LRA 2.1 · 1 repeats · 0 held cards · 8/12 targets met",
+    "render_flags": [
+     "length 54.4s (want 55-85s)",
+     "scorecard: speech 79% (target >= 85%); pause 0.86s (target <= 0.8 s); 1 repeated shots (target <= 0)"
+    ],
+    "transcript_vs_script": "match (every scripted word heard; Whisper-only variants: cross body, a/the)",
+    "shotmatch_coverage": "100% planned / 0 s label-verified: every segment carries the editor's own shows_line, so the number proves nothing",
+    "by_eye_coverage": "~85% (phone/keys lines show glasses and an empty zip)",
+    "end_card": "50% OFF + The Luxury Hobo Bag + real packshot (right colour); pill y1308-1407, button y1434-1515 (button 15 px below SAFE_BOTTOM 1500, inside Stories 1536)"
+   },
+   "LC_261216_HoboBag_Christmas_B078_P03_H3_borrowed.mp4": {
+    "ok": false,
+    "problems": [
+     "BLOCKING face: 39.00-41.46s 'It isn't too young or too old.' clip 1yFMCtT9SSE0_GMq6orEHoHL1JEKAJ1x9 (IMG_1459) st 3.695: her smiling lips, nose tip and chin at the top edge ~40.1s-40.7s. Fix: zoom/focus on the lower half (bag + cup) so the head is out, or a source window before the head enters (st <=4.9 for <=1.2 s), or another worn shot; re-check.",
+     "note (coverage): 18.17-20.50s 'Her phone goes in the gold zip' shows sunglasses going in, not a phone; 20.50-24.80s 'her keys in the zip on the other side / keys never scratch her phone' shows the other zip but no keys or phone; 5.77-8.23s 'You hang your bag by the door' shows the bag held up by hand.",
+     "note: 26.53-29.50s is the Blue (navy) Hobo Bag (clip 'Taylor Bag Packing 2', the Hobo in Blue) in an otherwise black-bag story: it reads as a second bag.",
+     "note: scorecard speech 79-80% (<85) and longest pause 0.86-0.90s (>0.8)."
+    ],
+    "blocking": [
+     "BLOCKING face: 39.00-41.46s 'It isn't too young or too old.' clip 1yFMCtT9SSE0_GMq6orEHoHL1JEKAJ1x9 (IMG_1459) st 3.695: her smiling lips, nose tip and chin at the top edge ~40.1s-40.7s. Fix: zoom/focus on the lower half (bag + cup) so the head is out, or a source window before the head enters (st <=4.9 for <=1.2 s), or another worn shot; re-check."
+    ],
+    "notes": [
+     "note (coverage): 18.17-20.50s 'Her phone goes in the gold zip' shows sunglasses going in, not a phone; 20.50-24.80s 'her keys in the zip on the other side / keys never scratch her phone' shows the other zip but no keys or phone; 5.77-8.23s 'You hang your bag by the door' shows the bag held up by hand.",
+     "note: 26.53-29.50s is the Blue (navy) Hobo Bag (clip 'Taylor Bag Packing 2', the Hobo in Blue) in an otherwise black-bag story: it reads as a second bag.",
+     "note: scorecard speech 79-80% (<85) and longest pause 0.86-0.90s (>0.8)."
+    ],
+    "seconds": 56.2,
+    "decodes": true,
+    "scorecard": "56s · 192 wpm · speech 80% · longest pause 0.86s · shots 2.2s avg · -14.1 LUFS LRA 2.2 · 1 repeats · 0 held cards · 9/12 targets met",
+    "render_flags": [
+     "scorecard: speech 80% (target >= 85%); pause 0.86s (target <= 0.8 s); 1 repeated shots (target <= 0)",
+     "body differs from H1 (body match 16.9; under 10 = the same body): look at qa/P03.jpg"
+    ],
+    "transcript_vs_script": "match (every scripted word heard; Whisper-only variants: cross body, a/the)",
+    "shotmatch_coverage": "100% planned / 0 s label-verified: every segment carries the editor's own shows_line, so the number proves nothing",
+    "by_eye_coverage": "~85% (phone/keys lines show glasses and an empty zip)",
+    "end_card": "50% OFF + The Luxury Hobo Bag + real packshot (right colour); pill y1308-1407, button y1434-1515 (button 15 px below SAFE_BOTTOM 1500, inside Stories 1536)"
+   },
+   "LC_261216_HoboBag_Christmas_B078_P03_H4_borrowed.mp4": {
+    "ok": false,
+    "problems": [
+     "BLOCKING face: 36.80-39.26s 'It isn't too young or too old.' clip 1yFMCtT9SSE0_GMq6orEHoHL1JEKAJ1x9 (IMG_1459) st 3.695: her smiling lips, nose tip and chin at the top edge ~37.9s-38.5s. Fix: zoom/focus on the lower half (bag + cup) so the head is out, or a source window before the head enters (st <=4.9 for <=1.2 s), or another worn shot; re-check.",
+     "note (coverage): 18.17-20.50s 'Her phone goes in the gold zip' shows sunglasses going in, not a phone; 20.50-24.80s 'her keys in the zip on the other side / keys never scratch her phone' shows the other zip but no keys or phone; 5.77-8.23s 'You hang your bag by the door' shows the bag held up by hand.",
+     "note: 26.53-29.50s is the Blue (navy) Hobo Bag (clip 'Taylor Bag Packing 2', the Hobo in Blue) in an otherwise black-bag story: it reads as a second bag.",
+     "note: scorecard speech 79-80% (<85) and longest pause 0.86-0.90s (>0.8).",
+     "note: the hook 'Your daughter comes for lunch...' is followed straight away by the body's 'Your daughter comes over for lunch.' (2.60s). Length 54.0s (under 55; soft flag, nothing cut)."
+    ],
+    "blocking": [
+     "BLOCKING face: 36.80-39.26s 'It isn't too young or too old.' clip 1yFMCtT9SSE0_GMq6orEHoHL1JEKAJ1x9 (IMG_1459) st 3.695: her smiling lips, nose tip and chin at the top edge ~37.9s-38.5s. Fix: zoom/focus on the lower half (bag + cup) so the head is out, or a source window before the head enters (st <=4.9 for <=1.2 s), or another worn shot; re-check."
+    ],
+    "notes": [
+     "note (coverage): 18.17-20.50s 'Her phone goes in the gold zip' shows sunglasses going in, not a phone; 20.50-24.80s 'her keys in the zip on the other side / keys never scratch her phone' shows the other zip but no keys or phone; 5.77-8.23s 'You hang your bag by the door' shows the bag held up by hand.",
+     "note: 26.53-29.50s is the Blue (navy) Hobo Bag (clip 'Taylor Bag Packing 2', the Hobo in Blue) in an otherwise black-bag story: it reads as a second bag.",
+     "note: scorecard speech 79-80% (<85) and longest pause 0.86-0.90s (>0.8).",
+     "note: the hook 'Your daughter comes for lunch...' is followed straight away by the body's 'Your daughter comes over for lunch.' (2.60s). Length 54.0s (under 55; soft flag, nothing cut)."
+    ],
+    "seconds": 54.0,
+    "decodes": true,
+    "scorecard": "54s · 198 wpm · speech 79% · longest pause 0.86s · shots 2.1s avg · -14.2 LUFS LRA 2.1 · 1 repeats · 0 held cards · 8/12 targets met",
+    "render_flags": [
+     "length 54.0s (want 55-85s)",
+     "scorecard: speech 79% (target >= 85%); pause 0.86s (target <= 0.8 s); 1 repeated shots (target <= 0)"
+    ],
+    "transcript_vs_script": "match (every scripted word heard; Whisper-only variants: cross body, a/the)",
+    "shotmatch_coverage": "100% planned / 0 s label-verified: every segment carries the editor's own shows_line, so the number proves nothing",
+    "by_eye_coverage": "~85% (phone/keys lines show glasses and an empty zip)",
+    "end_card": "50% OFF + The Luxury Hobo Bag + real packshot (right colour); pill y1308-1407, button y1434-1515 (button 15 px below SAFE_BOTTOM 1500, inside Stories 1536)"
+   },
+   "LC_261216_HoboBag_Christmas_B078_P04_H1_unboxed.mp4": {
+    "ok": false,
+    "problems": [
+     "BLOCKING face (chin/lips): 3.70-6.83s 'There's someone on your Christmas list who's always on the move.' clip 1rW8joq7MZKj_AKkX4IJJzjfgqlnMg8ph st 0.8: she turns toward camera, chin and lips at the top edge ~6.5s-6.8s. Fix: end the shot before the turn (source <=3.3 s) and fill with another back-view shot, or use st 5.6 as P01 does.",
+     "BLOCKING other brand's logo: 26.80-30.00s 'On a trip, her cards ride right next to her body,' clip 1ZgpbxwiYGvvWCBBIFZBfgzD7DIlOnPeD (IMG_7392) st 0.2: a 'monzo' bank card is legible (with EUR 10 notes) for ~3 s. Fix: a card/back-pocket shot with no bank logo (e.g. 1pwD5FXA8_dLwraTdrWKc0HJ8tZzzDD06 or 1JIEAwHHQq-euKPoS9A91KQSmMEGg7EPj), or crop the card out.",
+     "BLOCKING our bag as the problem (PLAYBOOK 4r): 30.00-31.47s 'not at the bottom of the bag.' clip 1TIc3blFRxaHvZyWpOCe6nGyPxXb88wL2 (IMG_7323) st 2.2, fx bw: a hand digs at the bottom of our own bag in B&W, the opposite of the line. Fix: keep a colour shot of the card going into the back pocket, or AI b-roll of a generic unbranded bag; no B&W of our bag.",
+     "BLOCKING face + mismatch: 35.00-36.97s 'so she can wear it crossbody when she travels,' clip 1BHVZu65IFUz5QJqtY1EV3Y_4ICbh-1bJ st 0.7: her face is reflected in the car window ~36.3s-36.8s, and the bag hangs from one shoulder, not crossbody. Fix: a real crossbody shot with no face (e.g. 10m2gHpPZMFdNRw-dvpfU5naaGde5LOCY at an earlier start, or 1NyzIbBW2CLLzo3Wr2z3co67-jV6V9-Lj).",
+     "note: length 52.1-53.0s on all four (under 55; soft 'length' flag, not 'too short'; nothing cut: every script word is in the transcript; the 181-word script runs at 205-208 wpm vs plan est 55.8-56.5s).",
+     "note: 10.83-13.40s BR04 'She opens the box, lifts out the bag' is a still box shot (nobody opens or lifts it); the AI clip itself is clean and real-looking.",
+     "note: tag 3 WAYS TO WEAR (31.55-34.15s H1) sits over the inside shot 'Inside, it's soft and roomy'.",
+     "note: longest pause 0.89-0.93s (>0.8).",
+     "note: ad_copy P04: headline_1 'Gold Side Zips + Hidden Back Pocket' only names features (RULEBOOK 7); 'scratch-proof' is an absolute (the site's word; 'scratch-resistant' is safer); primary_text_1 'If your bag is one big black hole' belongs to P01's story (swap, see P01)."
+    ],
+    "blocking": [
+     "BLOCKING face (chin/lips): 3.70-6.83s 'There's someone on your Christmas list who's always on the move.' clip 1rW8joq7MZKj_AKkX4IJJzjfgqlnMg8ph st 0.8: she turns toward camera, chin and lips at the top edge ~6.5s-6.8s. Fix: end the shot before the turn (source <=3.3 s) and fill with another back-view shot, or use st 5.6 as P01 does.",
+     "BLOCKING other brand's logo: 26.80-30.00s 'On a trip, her cards ride right next to her body,' clip 1ZgpbxwiYGvvWCBBIFZBfgzD7DIlOnPeD (IMG_7392) st 0.2: a 'monzo' bank card is legible (with EUR 10 notes) for ~3 s. Fix: a card/back-pocket shot with no bank logo (e.g. 1pwD5FXA8_dLwraTdrWKc0HJ8tZzzDD06 or 1JIEAwHHQq-euKPoS9A91KQSmMEGg7EPj), or crop the card out.",
+     "BLOCKING our bag as the problem (PLAYBOOK 4r): 30.00-31.47s 'not at the bottom of the bag.' clip 1TIc3blFRxaHvZyWpOCe6nGyPxXb88wL2 (IMG_7323) st 2.2, fx bw: a hand digs at the bottom of our own bag in B&W, the opposite of the line. Fix: keep a colour shot of the card going into the back pocket, or AI b-roll of a generic unbranded bag; no B&W of our bag.",
+     "BLOCKING face + mismatch: 35.00-36.97s 'so she can wear it crossbody when she travels,' clip 1BHVZu65IFUz5QJqtY1EV3Y_4ICbh-1bJ st 0.7: her face is reflected in the car window ~36.3s-36.8s, and the bag hangs from one shoulder, not crossbody. Fix: a real crossbody shot with no face (e.g. 10m2gHpPZMFdNRw-dvpfU5naaGde5LOCY at an earlier start, or 1NyzIbBW2CLLzo3Wr2z3co67-jV6V9-Lj)."
+    ],
+    "notes": [
+     "note: length 52.1-53.0s on all four (under 55; soft 'length' flag, not 'too short'; nothing cut: every script word is in the transcript; the 181-word script runs at 205-208 wpm vs plan est 55.8-56.5s).",
+     "note: 10.83-13.40s BR04 'She opens the box, lifts out the bag' is a still box shot (nobody opens or lifts it); the AI clip itself is clean and real-looking.",
+     "note: tag 3 WAYS TO WEAR (31.55-34.15s H1) sits over the inside shot 'Inside, it's soft and roomy'.",
+     "note: longest pause 0.89-0.93s (>0.8).",
+     "note: ad_copy P04: headline_1 'Gold Side Zips + Hidden Back Pocket' only names features (RULEBOOK 7); 'scratch-proof' is an absolute (the site's word; 'scratch-resistant' is safer); primary_text_1 'If your bag is one big black hole' belongs to P01's story (swap, see P01)."
+    ],
+    "seconds": 52.7,
+    "decodes": true,
+    "scorecard": "53s · 205 wpm · speech 85% · longest pause 0.93s · shots 2.0s avg · -14.0 LUFS LRA 2.3 · 1 repeats · 0 held cards · 8/12 targets met",
+    "render_flags": [
+     "length 52.7s (want 55-85s)",
+     "scorecard: speech 85% (target >= 85%); pause 0.93s (target <= 0.8 s); 1 repeated shots (target <= 0)"
+    ],
+    "transcript_vs_script": "match (every scripted word heard; Whisper-only variants: cross body, a/the)",
+    "shotmatch_coverage": "100% planned / 0 s label-verified: every segment carries the editor's own shows_line, so the number proves nothing",
+    "by_eye_coverage": "~88% (shoulder for crossbody, B&W our bag, box not opened)",
+    "end_card": "50% OFF + The Luxury Hobo Bag + real packshot (right colour); pill y1308-1407, button y1434-1515 (button 15 px below SAFE_BOTTOM 1500, inside Stories 1536)"
+   },
+   "LC_261216_HoboBag_Christmas_B078_P04_H2_unboxed.mp4": {
+    "ok": false,
+    "problems": [
+     "BLOCKING face (chin/lips): 3.17-6.30s 'There's someone on your Christmas list who's always on the move.' clip 1rW8joq7MZKj_AKkX4IJJzjfgqlnMg8ph st 0.8: she turns toward camera, chin and lips at the top edge ~6.0s-6.3s. Fix: end the shot before the turn (source <=3.3 s) and fill with another back-view shot, or use st 5.6 as P01 does.",
+     "BLOCKING other brand's logo: 26.27-29.47s 'On a trip, her cards ride right next to her body,' clip 1ZgpbxwiYGvvWCBBIFZBfgzD7DIlOnPeD (IMG_7392) st 0.2: a 'monzo' bank card is legible (with EUR 10 notes) for ~3 s. Fix: a card/back-pocket shot with no bank logo (e.g. 1pwD5FXA8_dLwraTdrWKc0HJ8tZzzDD06 or 1JIEAwHHQq-euKPoS9A91KQSmMEGg7EPj), or crop the card out.",
+     "BLOCKING our bag as the problem (PLAYBOOK 4r): 29.47-30.94s 'not at the bottom of the bag.' clip 1TIc3blFRxaHvZyWpOCe6nGyPxXb88wL2 (IMG_7323) st 2.2, fx bw: a hand digs at the bottom of our own bag in B&W, the opposite of the line. Fix: keep a colour shot of the card going into the back pocket, or AI b-roll of a generic unbranded bag; no B&W of our bag.",
+     "BLOCKING face + mismatch: 34.47-36.44s 'so she can wear it crossbody when she travels,' clip 1BHVZu65IFUz5QJqtY1EV3Y_4ICbh-1bJ st 0.7: her face is reflected in the car window ~35.8s-36.3s, and the bag hangs from one shoulder, not crossbody. Fix: a real crossbody shot with no face (e.g. 10m2gHpPZMFdNRw-dvpfU5naaGde5LOCY at an earlier start, or 1NyzIbBW2CLLzo3Wr2z3co67-jV6V9-Lj).",
+     "BLOCKING our bag as the problem + Burberry check: 0.00-3.17s 'Know someone whose phone always sinks to the bottom of her bag?' clip 1audN6qYuCaN5d8O42kyq9HQKU7OUprGH st 14.2 fx bw: OUR Hobo Bag in B&W, and a Burberry Nova-check scarf is pulled out and laid in front ~2.0-3.17s. No phone is shown. Fix: AI b-roll of a plain unbranded tote with a phone sunk at the bottom, or another hook picture.",
+     "note: length 52.1-53.0s on all four (under 55; soft 'length' flag, not 'too short'; nothing cut: every script word is in the transcript; the 181-word script runs at 205-208 wpm vs plan est 55.8-56.5s).",
+     "note: 10.83-13.40s BR04 'She opens the box, lifts out the bag' is a still box shot (nobody opens or lifts it); the AI clip itself is clean and real-looking.",
+     "note: tag 3 WAYS TO WEAR (31.55-34.15s H1) sits over the inside shot 'Inside, it's soft and roomy'.",
+     "note: longest pause 0.89-0.93s (>0.8).",
+     "note: ad_copy P04: headline_1 'Gold Side Zips + Hidden Back Pocket' only names features (RULEBOOK 7); 'scratch-proof' is an absolute (the site's word; 'scratch-resistant' is safer); primary_text_1 'If your bag is one big black hole' belongs to P01's story (swap, see P01)."
+    ],
+    "blocking": [
+     "BLOCKING face (chin/lips): 3.17-6.30s 'There's someone on your Christmas list who's always on the move.' clip 1rW8joq7MZKj_AKkX4IJJzjfgqlnMg8ph st 0.8: she turns toward camera, chin and lips at the top edge ~6.0s-6.3s. Fix: end the shot before the turn (source <=3.3 s) and fill with another back-view shot, or use st 5.6 as P01 does.",
+     "BLOCKING other brand's logo: 26.27-29.47s 'On a trip, her cards ride right next to her body,' clip 1ZgpbxwiYGvvWCBBIFZBfgzD7DIlOnPeD (IMG_7392) st 0.2: a 'monzo' bank card is legible (with EUR 10 notes) for ~3 s. Fix: a card/back-pocket shot with no bank logo (e.g. 1pwD5FXA8_dLwraTdrWKc0HJ8tZzzDD06 or 1JIEAwHHQq-euKPoS9A91KQSmMEGg7EPj), or crop the card out.",
+     "BLOCKING our bag as the problem (PLAYBOOK 4r): 29.47-30.94s 'not at the bottom of the bag.' clip 1TIc3blFRxaHvZyWpOCe6nGyPxXb88wL2 (IMG_7323) st 2.2, fx bw: a hand digs at the bottom of our own bag in B&W, the opposite of the line. Fix: keep a colour shot of the card going into the back pocket, or AI b-roll of a generic unbranded bag; no B&W of our bag.",
+     "BLOCKING face + mismatch: 34.47-36.44s 'so she can wear it crossbody when she travels,' clip 1BHVZu65IFUz5QJqtY1EV3Y_4ICbh-1bJ st 0.7: her face is reflected in the car window ~35.8s-36.3s, and the bag hangs from one shoulder, not crossbody. Fix: a real crossbody shot with no face (e.g. 10m2gHpPZMFdNRw-dvpfU5naaGde5LOCY at an earlier start, or 1NyzIbBW2CLLzo3Wr2z3co67-jV6V9-Lj).",
+     "BLOCKING our bag as the problem + Burberry check: 0.00-3.17s 'Know someone whose phone always sinks to the bottom of her bag?' clip 1audN6qYuCaN5d8O42kyq9HQKU7OUprGH st 14.2 fx bw: OUR Hobo Bag in B&W, and a Burberry Nova-check scarf is pulled out and laid in front ~2.0-3.17s. No phone is shown. Fix: AI b-roll of a plain unbranded tote with a phone sunk at the bottom, or another hook picture."
+    ],
+    "notes": [
+     "note: length 52.1-53.0s on all four (under 55; soft 'length' flag, not 'too short'; nothing cut: every script word is in the transcript; the 181-word script runs at 205-208 wpm vs plan est 55.8-56.5s).",
+     "note: 10.83-13.40s BR04 'She opens the box, lifts out the bag' is a still box shot (nobody opens or lifts it); the AI clip itself is clean and real-looking.",
+     "note: tag 3 WAYS TO WEAR (31.55-34.15s H1) sits over the inside shot 'Inside, it's soft and roomy'.",
+     "note: longest pause 0.89-0.93s (>0.8).",
+     "note: ad_copy P04: headline_1 'Gold Side Zips + Hidden Back Pocket' only names features (RULEBOOK 7); 'scratch-proof' is an absolute (the site's word; 'scratch-resistant' is safer); primary_text_1 'If your bag is one big black hole' belongs to P01's story (swap, see P01)."
+    ],
+    "seconds": 52.1,
+    "decodes": true,
+    "scorecard": "52s · 208 wpm · speech 86% · longest pause 0.89s · shots 2.1s avg · -14.1 LUFS LRA 2.0 · 1 repeats · 0 held cards · 9/12 targets met",
+    "render_flags": [
+     "length 52.1s (want 55-85s)",
+     "scorecard: pause 0.89s (target <= 0.8 s); 1 repeated shots (target <= 0)"
+    ],
+    "transcript_vs_script": "match (every scripted word heard; Whisper-only variants: cross body, a/the)",
+    "shotmatch_coverage": "100% planned / 0 s label-verified: every segment carries the editor's own shows_line, so the number proves nothing",
+    "by_eye_coverage": "~88% (shoulder for crossbody, B&W our bag, box not opened)",
+    "end_card": "50% OFF + The Luxury Hobo Bag + real packshot (right colour); pill y1308-1407, button y1434-1515 (button 15 px below SAFE_BOTTOM 1500, inside Stories 1536)"
+   },
+   "LC_261216_HoboBag_Christmas_B078_P04_H3_unboxed.mp4": {
+    "ok": false,
+    "problems": [
+     "BLOCKING face (chin/lips): 4.00-7.13s 'There's someone on your Christmas list who's always on the move.' clip 1rW8joq7MZKj_AKkX4IJJzjfgqlnMg8ph st 0.8: she turns toward camera, chin and lips at the top edge ~6.8s-7.1s. Fix: end the shot before the turn (source <=3.3 s) and fill with another back-view shot, or use st 5.6 as P01 does.",
+     "BLOCKING other brand's logo: 27.10-30.30s 'On a trip, her cards ride right next to her body,' clip 1ZgpbxwiYGvvWCBBIFZBfgzD7DIlOnPeD (IMG_7392) st 0.2: a 'monzo' bank card is legible (with EUR 10 notes) for ~3 s. Fix: a card/back-pocket shot with no bank logo (e.g. 1pwD5FXA8_dLwraTdrWKc0HJ8tZzzDD06 or 1JIEAwHHQq-euKPoS9A91KQSmMEGg7EPj), or crop the card out.",
+     "BLOCKING our bag as the problem (PLAYBOOK 4r): 30.30-31.77s 'not at the bottom of the bag.' clip 1TIc3blFRxaHvZyWpOCe6nGyPxXb88wL2 (IMG_7323) st 2.2, fx bw: a hand digs at the bottom of our own bag in B&W, the opposite of the line. Fix: keep a colour shot of the card going into the back pocket, or AI b-roll of a generic unbranded bag; no B&W of our bag.",
+     "BLOCKING face + mismatch: 35.30-37.27s 'so she can wear it crossbody when she travels,' clip 1BHVZu65IFUz5QJqtY1EV3Y_4ICbh-1bJ st 0.7: her face is reflected in the car window ~36.6s-37.1s, and the bag hangs from one shoulder, not crossbody. Fix: a real crossbody shot with no face (e.g. 10m2gHpPZMFdNRw-dvpfU5naaGde5LOCY at an earlier start, or 1NyzIbBW2CLLzo3Wr2z3co67-jV6V9-Lj).",
+     "note: length 52.1-53.0s on all four (under 55; soft 'length' flag, not 'too short'; nothing cut: every script word is in the transcript; the 181-word script runs at 205-208 wpm vs plan est 55.8-56.5s).",
+     "note: 10.83-13.40s BR04 'She opens the box, lifts out the bag' is a still box shot (nobody opens or lifts it); the AI clip itself is clean and real-looking.",
+     "note: tag 3 WAYS TO WEAR (31.55-34.15s H1) sits over the inside shot 'Inside, it's soft and roomy'.",
+     "note: longest pause 0.89-0.93s (>0.8).",
+     "note: ad_copy P04: headline_1 'Gold Side Zips + Hidden Back Pocket' only names features (RULEBOOK 7); 'scratch-proof' is an absolute (the site's word; 'scratch-resistant' is safer); primary_text_1 'If your bag is one big black hole' belongs to P01's story (swap, see P01)."
+    ],
+    "blocking": [
+     "BLOCKING face (chin/lips): 4.00-7.13s 'There's someone on your Christmas list who's always on the move.' clip 1rW8joq7MZKj_AKkX4IJJzjfgqlnMg8ph st 0.8: she turns toward camera, chin and lips at the top edge ~6.8s-7.1s. Fix: end the shot before the turn (source <=3.3 s) and fill with another back-view shot, or use st 5.6 as P01 does.",
+     "BLOCKING other brand's logo: 27.10-30.30s 'On a trip, her cards ride right next to her body,' clip 1ZgpbxwiYGvvWCBBIFZBfgzD7DIlOnPeD (IMG_7392) st 0.2: a 'monzo' bank card is legible (with EUR 10 notes) for ~3 s. Fix: a card/back-pocket shot with no bank logo (e.g. 1pwD5FXA8_dLwraTdrWKc0HJ8tZzzDD06 or 1JIEAwHHQq-euKPoS9A91KQSmMEGg7EPj), or crop the card out.",
+     "BLOCKING our bag as the problem (PLAYBOOK 4r): 30.30-31.77s 'not at the bottom of the bag.' clip 1TIc3blFRxaHvZyWpOCe6nGyPxXb88wL2 (IMG_7323) st 2.2, fx bw: a hand digs at the bottom of our own bag in B&W, the opposite of the line. Fix: keep a colour shot of the card going into the back pocket, or AI b-roll of a generic unbranded bag; no B&W of our bag.",
+     "BLOCKING face + mismatch: 35.30-37.27s 'so she can wear it crossbody when she travels,' clip 1BHVZu65IFUz5QJqtY1EV3Y_4ICbh-1bJ st 0.7: her face is reflected in the car window ~36.6s-37.1s, and the bag hangs from one shoulder, not crossbody. Fix: a real crossbody shot with no face (e.g. 10m2gHpPZMFdNRw-dvpfU5naaGde5LOCY at an earlier start, or 1NyzIbBW2CLLzo3Wr2z3co67-jV6V9-Lj)."
+    ],
+    "notes": [
+     "note: length 52.1-53.0s on all four (under 55; soft 'length' flag, not 'too short'; nothing cut: every script word is in the transcript; the 181-word script runs at 205-208 wpm vs plan est 55.8-56.5s).",
+     "note: 10.83-13.40s BR04 'She opens the box, lifts out the bag' is a still box shot (nobody opens or lifts it); the AI clip itself is clean and real-looking.",
+     "note: tag 3 WAYS TO WEAR (31.55-34.15s H1) sits over the inside shot 'Inside, it's soft and roomy'.",
+     "note: longest pause 0.89-0.93s (>0.8).",
+     "note: ad_copy P04: headline_1 'Gold Side Zips + Hidden Back Pocket' only names features (RULEBOOK 7); 'scratch-proof' is an absolute (the site's word; 'scratch-resistant' is safer); primary_text_1 'If your bag is one big black hole' belongs to P01's story (swap, see P01)."
+    ],
+    "seconds": 53.0,
+    "decodes": true,
+    "scorecard": "53s · 206 wpm · speech 85% · longest pause 0.89s · shots 2.0s avg · -14.0 LUFS LRA 2.1 · 1 repeats · 0 held cards · 8/12 targets met",
+    "render_flags": [
+     "length 53.0s (want 55-85s)",
+     "scorecard: speech 85% (target >= 85%); pause 0.89s (target <= 0.8 s); 1 repeated shots (target <= 0)",
+     "body differs from H1 (body match 10.1; under 10 = the same body): look at qa/P04.jpg"
+    ],
+    "transcript_vs_script": "match (every scripted word heard; Whisper-only variants: cross body, a/the)",
+    "shotmatch_coverage": "100% planned / 0 s label-verified: every segment carries the editor's own shows_line, so the number proves nothing",
+    "by_eye_coverage": "~88% (shoulder for crossbody, B&W our bag, box not opened)",
+    "end_card": "50% OFF + The Luxury Hobo Bag + real packshot (right colour); pill y1308-1407, button y1434-1515 (button 15 px below SAFE_BOTTOM 1500, inside Stories 1536)"
+   },
+   "LC_261216_HoboBag_Christmas_B078_P04_H4_unboxed.mp4": {
+    "ok": false,
+    "problems": [
+     "BLOCKING face (chin/lips): 3.20-6.33s 'There's someone on your Christmas list who's always on the move.' clip 1rW8joq7MZKj_AKkX4IJJzjfgqlnMg8ph st 0.8: she turns toward camera, chin and lips at the top edge ~6.0s-6.3s. Fix: end the shot before the turn (source <=3.3 s) and fill with another back-view shot, or use st 5.6 as P01 does.",
+     "BLOCKING other brand's logo: 26.30-29.50s 'On a trip, her cards ride right next to her body,' clip 1ZgpbxwiYGvvWCBBIFZBfgzD7DIlOnPeD (IMG_7392) st 0.2: a 'monzo' bank card is legible (with EUR 10 notes) for ~3 s. Fix: a card/back-pocket shot with no bank logo (e.g. 1pwD5FXA8_dLwraTdrWKc0HJ8tZzzDD06 or 1JIEAwHHQq-euKPoS9A91KQSmMEGg7EPj), or crop the card out.",
+     "BLOCKING our bag as the problem (PLAYBOOK 4r): 29.50-30.97s 'not at the bottom of the bag.' clip 1TIc3blFRxaHvZyWpOCe6nGyPxXb88wL2 (IMG_7323) st 2.2, fx bw: a hand digs at the bottom of our own bag in B&W, the opposite of the line. Fix: keep a colour shot of the card going into the back pocket, or AI b-roll of a generic unbranded bag; no B&W of our bag.",
+     "BLOCKING face + mismatch: 34.50-36.47s 'so she can wear it crossbody when she travels,' clip 1BHVZu65IFUz5QJqtY1EV3Y_4ICbh-1bJ st 0.7: her face is reflected in the car window ~35.8s-36.3s, and the bag hangs from one shoulder, not crossbody. Fix: a real crossbody shot with no face (e.g. 10m2gHpPZMFdNRw-dvpfU5naaGde5LOCY at an earlier start, or 1NyzIbBW2CLLzo3Wr2z3co67-jV6V9-Lj).",
+     "note: length 52.1-53.0s on all four (under 55; soft 'length' flag, not 'too short'; nothing cut: every script word is in the transcript; the 181-word script runs at 205-208 wpm vs plan est 55.8-56.5s).",
+     "note: 10.83-13.40s BR04 'She opens the box, lifts out the bag' is a still box shot (nobody opens or lifts it); the AI clip itself is clean and real-looking.",
+     "note: tag 3 WAYS TO WEAR (31.55-34.15s H1) sits over the inside shot 'Inside, it's soft and roomy'.",
+     "note: longest pause 0.89-0.93s (>0.8).",
+     "note: ad_copy P04: headline_1 'Gold Side Zips + Hidden Back Pocket' only names features (RULEBOOK 7); 'scratch-proof' is an absolute (the site's word; 'scratch-resistant' is safer); primary_text_1 'If your bag is one big black hole' belongs to P01's story (swap, see P01)."
+    ],
+    "blocking": [
+     "BLOCKING face (chin/lips): 3.20-6.33s 'There's someone on your Christmas list who's always on the move.' clip 1rW8joq7MZKj_AKkX4IJJzjfgqlnMg8ph st 0.8: she turns toward camera, chin and lips at the top edge ~6.0s-6.3s. Fix: end the shot before the turn (source <=3.3 s) and fill with another back-view shot, or use st 5.6 as P01 does.",
+     "BLOCKING other brand's logo: 26.30-29.50s 'On a trip, her cards ride right next to her body,' clip 1ZgpbxwiYGvvWCBBIFZBfgzD7DIlOnPeD (IMG_7392) st 0.2: a 'monzo' bank card is legible (with EUR 10 notes) for ~3 s. Fix: a card/back-pocket shot with no bank logo (e.g. 1pwD5FXA8_dLwraTdrWKc0HJ8tZzzDD06 or 1JIEAwHHQq-euKPoS9A91KQSmMEGg7EPj), or crop the card out.",
+     "BLOCKING our bag as the problem (PLAYBOOK 4r): 29.50-30.97s 'not at the bottom of the bag.' clip 1TIc3blFRxaHvZyWpOCe6nGyPxXb88wL2 (IMG_7323) st 2.2, fx bw: a hand digs at the bottom of our own bag in B&W, the opposite of the line. Fix: keep a colour shot of the card going into the back pocket, or AI b-roll of a generic unbranded bag; no B&W of our bag.",
+     "BLOCKING face + mismatch: 34.50-36.47s 'so she can wear it crossbody when she travels,' clip 1BHVZu65IFUz5QJqtY1EV3Y_4ICbh-1bJ st 0.7: her face is reflected in the car window ~35.8s-36.3s, and the bag hangs from one shoulder, not crossbody. Fix: a real crossbody shot with no face (e.g. 10m2gHpPZMFdNRw-dvpfU5naaGde5LOCY at an earlier start, or 1NyzIbBW2CLLzo3Wr2z3co67-jV6V9-Lj)."
+    ],
+    "notes": [
+     "note: length 52.1-53.0s on all four (under 55; soft 'length' flag, not 'too short'; nothing cut: every script word is in the transcript; the 181-word script runs at 205-208 wpm vs plan est 55.8-56.5s).",
+     "note: 10.83-13.40s BR04 'She opens the box, lifts out the bag' is a still box shot (nobody opens or lifts it); the AI clip itself is clean and real-looking.",
+     "note: tag 3 WAYS TO WEAR (31.55-34.15s H1) sits over the inside shot 'Inside, it's soft and roomy'.",
+     "note: longest pause 0.89-0.93s (>0.8).",
+     "note: ad_copy P04: headline_1 'Gold Side Zips + Hidden Back Pocket' only names features (RULEBOOK 7); 'scratch-proof' is an absolute (the site's word; 'scratch-resistant' is safer); primary_text_1 'If your bag is one big black hole' belongs to P01's story (swap, see P01)."
+    ],
+    "seconds": 52.2,
+    "decodes": true,
+    "scorecard": "52s · 208 wpm · speech 86% · longest pause 0.89s · shots 2.0s avg · -14.0 LUFS LRA 2.0 · 1 repeats · 0 held cards · 9/12 targets met",
+    "render_flags": [
+     "length 52.2s (want 55-85s)",
+     "scorecard: pause 0.89s (target <= 0.8 s); 1 repeated shots (target <= 0)"
+    ],
+    "transcript_vs_script": "match (every scripted word heard; Whisper-only variants: cross body, a/the)",
+    "shotmatch_coverage": "100% planned / 0 s label-verified: every segment carries the editor's own shows_line, so the number proves nothing",
+    "by_eye_coverage": "~88% (shoulder for crossbody, B&W our bag, box not opened)",
+    "end_card": "50% OFF + The Luxury Hobo Bag + real packshot (right colour); pill y1308-1407, button y1434-1515 (button 15 px below SAFE_BOTTOM 1500, inside Stories 1536)"
+   }
+  }
+ }
+}

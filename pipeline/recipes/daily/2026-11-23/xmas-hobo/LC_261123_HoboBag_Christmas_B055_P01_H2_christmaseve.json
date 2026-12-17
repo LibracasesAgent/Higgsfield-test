@@ -1,0 +1,415 @@
+{
+ "mode": "ugc",
+ "voice_speed": 1.12,
+ "blocks": [
+  {
+   "vo": "P01H2_hook.mp3",
+   "broll": [
+    [
+     "1JOPtTWzfttXuNFzJ7KI7ciQyfAKYu4x0",
+     12.8,
+     1.0,
+     {
+      "at": 0
+     }
+    ],
+    [
+     "ai/clips/AC21_c.mp4",
+     0,
+     1.0,
+     {
+      "at": 5
+     }
+    ]
+   ],
+   "spare": [
+    [
+     "1JOPtTWzfttXuNFzJ7KI7ciQyfAKYu4x0",
+     14.4,
+     1.0
+    ],
+    [
+     "ai/clips/AC21_c.mp4",
+     1.6,
+     1.0
+    ]
+   ]
+  },
+  {
+   "vo": "V01_c1.mp3",
+   "broll": [
+    [
+     "ai/clips/AC21_c.mp4",
+     0,
+     1.0,
+     {
+      "at": 0
+     }
+    ],
+    [
+     "ai/clips/AC07_c.mp4",
+     0.5,
+     1.0,
+     {
+      "at": 9
+     }
+    ],
+    [
+     "ai/clips/AC20_c.mp4",
+     0,
+     1.0,
+     {
+      "at": 12
+     }
+    ],
+    [
+     "1JOPtTWzfttXuNFzJ7KI7ciQyfAKYu4x0",
+     12.8,
+     1.0,
+     {
+      "at": 19
+     }
+    ],
+    [
+     "1pvfDGeb5u1umKgTKeBxI18dXDGkCTSeF",
+     1.0,
+     1.0,
+     {
+      "at": 28
+     }
+    ],
+    [
+     "ai/clips/AC07_c.mp4",
+     1.6,
+     1.0,
+     {
+      "at": 33
+     }
+    ]
+   ],
+   "spare": [
+    [
+     "ai/clips/AC21_c.mp4",
+     1.6,
+     1.0
+    ],
+    [
+     "ai/clips/AC20_c.mp4",
+     1.6,
+     1.0
+    ],
+    [
+     "1JOPtTWzfttXuNFzJ7KI7ciQyfAKYu4x0",
+     14.4,
+     1.0
+    ]
+   ],
+   "pace": "slow"
+  },
+  {
+   "vo": "V01_c2.mp3",
+   "broll": [
+    [
+     "1pwD5FXA8_dLwraTdrWKc0HJ8tZzzDD06",
+     4.6,
+     1.0,
+     {
+      "at": 0
+     }
+    ],
+    [
+     "18wOkQ9ToI66y133XanUgEZT0I4Q25Ea1",
+     5.5,
+     1.0,
+     {
+      "at": 11
+     }
+    ],
+    [
+     "ai/clips/AC23_c.mp4",
+     0,
+     1.0,
+     {
+      "at": 16
+     }
+    ],
+    [
+     "1SCQdB1Bi9TpZSHUCsI3PLZvoyzXtbxHZ",
+     2.5,
+     1.0,
+     {
+      "at": 26
+     }
+    ],
+    [
+     "10uhhKdeKztcGarl-uoLMO4kJk8phF54N",
+     7.0,
+     1.0,
+     {
+      "at": 32
+     }
+    ]
+   ],
+   "spare": [
+    [
+     "1pwD5FXA8_dLwraTdrWKc0HJ8tZzzDD06",
+     6.2,
+     1.0
+    ],
+    [
+     "18wOkQ9ToI66y133XanUgEZT0I4Q25Ea1",
+     7.1,
+     1.0
+    ],
+    [
+     "ai/clips/AC23_c.mp4",
+     1.6,
+     1.0
+    ],
+    [
+     "1SCQdB1Bi9TpZSHUCsI3PLZvoyzXtbxHZ",
+     4.1,
+     1.0
+    ],
+    [
+     "10uhhKdeKztcGarl-uoLMO4kJk8phF54N",
+     8.6,
+     1.0
+    ]
+   ],
+   "pace": "fast"
+  },
+  {
+   "vo": "V01_c3.mp3",
+   "broll": [
+    [
+     "1BWNNnVSL__dnRh4_fjj0yEGkGUPyoCQ9",
+     0.4,
+     1.0,
+     {
+      "at": 0
+     }
+    ],
+    [
+     "1NuCVbKCrAGKgLyGpaVgNohAbss7I4zMS",
+     10.9,
+     1.0,
+     {
+      "at": 5
+     }
+    ],
+    [
+     "12qiyl7FV85hnSYait8tRRCuxovMyad1L",
+     12.0,
+     1.0,
+     {
+      "at": 14
+     }
+    ],
+    [
+     "ai/clips/AC24_c.mp4",
+     0,
+     1.0,
+     {
+      "at": 20
+     }
+    ]
+   ],
+   "spare": [
+    [
+     "1BWNNnVSL__dnRh4_fjj0yEGkGUPyoCQ9",
+     2.0,
+     1.0
+    ],
+    [
+     "12qiyl7FV85hnSYait8tRRCuxovMyad1L",
+     13.6,
+     1.0
+    ],
+    [
+     "ai/clips/AC24_c.mp4",
+     1.6,
+     1.0
+    ]
+   ],
+   "proof": true
+  },
+  {
+   "vo": "V01_c4.mp3",
+   "broll": [
+    [
+     "ai/clips/AC25_c.mp4",
+     0,
+     1.0,
+     {
+      "at": 0
+     }
+    ],
+    [
+     "ai/clips/AC22_c.mp4",
+     0,
+     1.0,
+     {
+      "at": 11
+     }
+    ],
+    [
+     "1JIEAwHHQq-euKPoS9A91KQSmMEGg7EPj",
+     4.0,
+     1.0,
+     {
+      "at": 19
+     }
+    ],
+    [
+     "1Rj3QE3QSg73kbPB1qCg7qo7az2SvQEPb",
+     5.4,
+     1.0,
+     {
+      "at": 24
+     }
+    ]
+   ],
+   "spare": [
+    [
+     "ai/clips/AC25_c.mp4",
+     1.6,
+     1.0
+    ],
+    [
+     "ai/clips/AC22_c.mp4",
+     1.6,
+     1.0
+    ],
+    [
+     "1Rj3QE3QSg73kbPB1qCg7qo7az2SvQEPb",
+     7.0,
+     1.0
+    ]
+   ],
+   "pace": "slow"
+  },
+  {
+   "vo": "V01_c5.mp3",
+   "broll": [
+    [
+     "1hUA6R9yjX7w2k7eDhtBKJ--WZikdycEj",
+     14.0,
+     1.0,
+     {
+      "at": 0
+     }
+    ],
+    [
+     "1v8gKfP9ZYsuh7w5yBwlInmv_-U-pY2x_",
+     4.6,
+     1.0,
+     {
+      "at": 9
+     }
+    ],
+    [
+     "ai/clips/AC26_c.mp4",
+     0,
+     1.0,
+     {
+      "at": 18
+     }
+    ],
+    [
+     "1JOPtTWzfttXuNFzJ7KI7ciQyfAKYu4x0",
+     18.0,
+     1.0,
+     {
+      "at": 23
+     }
+    ],
+    [
+     "site/hobo_bag_11.jpg",
+     0,
+     1.0,
+     {
+      "at": 29,
+      "fit": "auto"
+     }
+    ]
+   ],
+   "spare": [
+    [
+     "1hUA6R9yjX7w2k7eDhtBKJ--WZikdycEj",
+     15.6,
+     1.0
+    ],
+    [
+     "1v8gKfP9ZYsuh7w5yBwlInmv_-U-pY2x_",
+     6.2,
+     1.0
+    ],
+    [
+     "ai/clips/AC26_c.mp4",
+     1.6,
+     1.0
+    ],
+    [
+     "1JOPtTWzfttXuNFzJ7KI7ciQyfAKYu4x0",
+     19.6,
+     1.0
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "label",
+   "text": "PACK IT RIGHT",
+   "block": 0,
+   "at": 0.1,
+   "dur": 1.8
+  },
+  {
+   "type": "tag",
+   "text": "HIDDEN BACK POCKET",
+   "block": 2,
+   "at": 0.15,
+   "dur": 2.6
+  },
+  {
+   "type": "tag",
+   "text": "SMART COMPARTMENTS",
+   "block": 3,
+   "at": 0.15,
+   "dur": 2.6
+  },
+  {
+   "type": "tag",
+   "text": "GOLD SIDE ZIPS",
+   "block": 4,
+   "at": 0.15,
+   "dur": 2.6
+  }
+ ],
+ "end_title": "The Luxury Hobo Bag",
+ "offer": {
+  "block": 5,
+  "word": "50",
+  "title": "50% OFF",
+  "sub": "+ FREE WALLET FOR HER"
+ },
+ "end_photo": "site/hobo_bag_colour_galaxy_black.jpg",
+ "end_offer": "50% OFF",
+ "keywords": [
+  "50%",
+  "free",
+  "pouch",
+  "wallet",
+  "hidden",
+  "pocket",
+  "leather",
+  "gift",
+  "christmas"
+ ],
+ "spare_broll": [],
+ "music": {
+  "seed": 1
+ }
+}

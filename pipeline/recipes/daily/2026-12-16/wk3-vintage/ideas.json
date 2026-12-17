@@ -1,0 +1,443 @@
+{
+  "product": "Vintage Bag",
+  "theme": "christmas",
+  "date": "2026-12-16",
+  "no_presenter": "presenter paused until a better lip-sync model is tested (CLAUDE.md)",
+  "research": [
+    "STORY_SYSTEM.md + strategist rules 2026-12-08: every project remakes one named winner, told simply, one bag, a picture for every phrase. Read in full: raw123_H4, raw198_H5, raw33_H5, raw158_H2, raw147_H1, raw86_2, raw139_H4, raw172_H4, c9_V2, vin_becky_testimony.",
+    "Meta Ad Library (libracases.com, active, captured 2026-12-16 from the Higgsfield sandbox): 'This is the most organized bag I've ever owned' (49 s, since Oct 19) -> P02; Susan 'instead of letting my remaining bags sit in boxes collecting dust' (1:21, since Oct 14, = raw123_H4) -> P01; the Vintage's own long runners are Susan '3 reasons' (since May 18) and 'I'm 61 ... I've rarely been so wrong' (since Sep 30).",
+    "Weekly brief 2026-11-30..12-06 (8.9 days old, stale; no newer brief): no Vintage Bag ad in it; 198-H5 / 147-H1 / 113-H2 keep. B064 already remade 33-H5, 198-H5 and c9_V2 for the Vintage, so this batch takes three winners it did not use.",
+    "Our own numbers (performance.json, Oct 6 - Nov 4): V09_vintage_showcase is the Vintage video with the most spend ($1,360, ROAS 2.00, hook rate 45%), and its middle is the real customer Becky (vin_becky_testimony) -> P03.",
+    "This week's Vintage statics (B073, 2026-12-15) already say 'phone, wallet and keys fit', 'too dressy for every day', 'a classic, not a trend' and 'snaps shut': the videos tell three different moments (the maker's boxes, the cafe line, the winter coat).",
+    "Compliance: vegan leather (no grade, patina or 'better with age'), no health words (no arthritis), the Vintage Bag has no gift, no hidden pocket and no zips in the facts; no price words before the last chapter, no dates, US English."
+  ],
+  "projects": [
+    {
+      "id": "P01",
+      "slug": "susanboxes",
+      "speaker": "susan",
+      "winner": "raw123_H4",
+      "winner_story": "Susan, the maker, in first person (123-H4: 205 orders, CTR 8.3%; its copy still runs in the Ad Library since Oct 14): she is closing her workshop, and instead of letting her last bags sit in boxes collecting dust she would rather see them carried by women who will actually use them; nothing about the bag has changed, only the price; 'if you've been waiting for the right bag, now is the time'; the offer is the payoff of that reason.",
+      "title": "Susan's last bags, out of the boxes",
+      "big_idea": "Susan is closing her workshop and would rather her last vintage bags get carried every day than sit in boxes, so she is letting them go.",
+      "why_new": "Remakes 123-H4, the account's creator winner with the most orders (205), for the Vintage Bag for the first time: same speaker, same reason for the deal (boxes vs carried) and same 'nothing has changed' payoff; the hook opens on the boxes instead of the offer (no offer hooks), arthritis and the six-feature list are out, two features are shown as moments (the click of the snap held with its own sound, the strap let out), and the one Christmas touch is the gift under the tree. B064's Susan videos were reasons and an honest promise; this is her motive.",
+      "structure": "maker_letgo",
+      "structure_name": "Why the maker lets them go",
+      "shape": "The maker says why her last bags are leaving the shelf (she would rather they were carried than kept in boxes), shows what you would be carrying in two small moments, turns it to the viewer, then the offer lands as the answer to 'why now'.",
+      "hooks": [
+        {
+          "text": "My last bags are sitting in boxes instead of being worn.",
+          "type": "problem",
+          "label": "STILL IN BOXES",
+          "show": [
+            "worn",
+            "walking"
+          ],
+          "shot": "The bag worn crossbody on a woman walking away (from behind, library worn); on 'boxes' a 1 s AI b-roll cut: the closed bag in an open cardboard box on a workshop shelf, objects only."
+        },
+        {
+          "text": "Who's going to wear my last bags when I stop making them?",
+          "type": "question",
+          "label": "WHO'LL WEAR THEM?",
+          "show": [
+            "walking",
+            "worn"
+          ],
+          "shot": "A woman from behind walking down a street with the bag crossbody (library walking / worn)."
+        },
+        {
+          "text": "Ever wonder who makes the bag you carry every day?",
+          "type": "question",
+          "label": "WHO MAKES IT?",
+          "show": [
+            "strap",
+            "handheld"
+          ],
+          "shot": "Close-up: hands hook the strap clip onto the bag's ring and lift it by the strap (library strap), a maker's gesture before 'I'm Susan'."
+        },
+        {
+          "text": "Listen: I made this flap to snap shut with one hand.",
+          "type": "promise",
+          "label": "LISTEN",
+          "show": [
+            "snap",
+            "handheld"
+          ],
+          "shot": "Close-up: one hand brings the flap down and presses the brass snap shut, the clip's own click audible (library snap)."
+        }
+      ],
+      "chapters": [
+        {
+          "kind": "point",
+          "text": "I'm Susan. I've made bags by hand for decades, and now I'm retiring. The workshop is nearly empty, and the last ones are boxed up on a shelf.",
+          "tag": null,
+          "number": null,
+          "show": [
+            "leather",
+            "placed"
+          ],
+          "beat": "why_now",
+          "shot": "AI b-roll, objects only (never a face or hands): a wooden workbench in warm window light, cleared, an awl and spools of thread laid down in a row; then a shelf of plain cardboard boxes, one open with the closed bag inside, the whole bag in frame."
+        },
+        {
+          "kind": "point",
+          "text": "And I don't want that. A bag is made to be carried, not kept in a box. I'd rather see every last one out in the world, with a woman who'll actually use it every day. So I'm letting them go.",
+          "tag": null,
+          "number": null,
+          "show": [
+            "worn",
+            "walking"
+          ],
+          "beat": "motive",
+          "shot": "'not kept in a box': the box lid closing on the shelf (AI, objects only); 'out in the world': the bag worn crossbody, a woman from behind on a street (library worn / walking); 'every day': a second woman from behind, another color."
+        },
+        {
+          "kind": "proof",
+          "text": "It's the Vintage Bag, made the way I've always made it. One hand brings the flap down, and you hear the click, so you know it's shut. You don't have to put anything down to close it.",
+          "tag": "ONE-HAND CLASP",
+          "number": null,
+          "show": [
+            "snap",
+            "handheld"
+          ],
+          "beat": "proof",
+          "proof_shot": true,
+          "shot": "Proof, held 2-3 s with the clip's own click: one hand brings the flap down and presses the brass snap shut (library snap); the bag's name is on the caption with this line."
+        },
+        {
+          "kind": "point",
+          "text": "And the strap adjusts. Keep it short to carry it as a handbag to lunch, or let it out and wear it across your body on a busy street, hands-free.",
+          "tag": "ADJUSTABLE STRAP",
+          "number": null,
+          "show": [
+            "strap",
+            "worn"
+          ],
+          "beat": "second",
+          "proof_shot": true,
+          "shot": "Proof: fingers let the strap out at the buckle / hook the clip on (library strap); then the bag worn crossbody from behind on a street, both hands free (library worn)."
+        },
+        {
+          "kind": "point",
+          "text": "So if you've been waiting for one good bag you'll carry every day, this is it. Keep it for yourself, or wrap it up and put it under the tree for someone you love.",
+          "tag": null,
+          "number": null,
+          "show": [
+            "worn",
+            "placed"
+          ],
+          "beat": "fits_you",
+          "shot": "'carry every day': the bag worn, a woman from behind walking (library worn); 'under the tree': AI b-roll, objects only, the closed Vintage Bag with a thin ribbon under a lit Christmas tree, the whole bag in frame."
+        },
+        {
+          "kind": "offer",
+          "text": "That's why every one of them is fifty percent off, with free shipping. Tap the link below.",
+          "tag": null,
+          "number": null,
+          "show": [
+            "snap",
+            "worn"
+          ],
+          "beat": "offer",
+          "shot": "The bag in its four colors, one after another, then the end card."
+        }
+      ]
+    },
+    {
+      "id": "P02",
+      "slug": "cafeline",
+      "speaker": "narrator",
+      "winner": "Ad Library: 'This is the most organized bag I've ever owned' (The Most Organized Bag Yet, 0:49, active since 2026-10-19)",
+      "winner_story": "A creator's verdict to camera: 'the most organized bag I've ever owned'; she is always on the go, the compartments keep her daily essentials organized, it looks more expensive than it is and goes with everything (jeans, dresses); then the reason for the deal and 50% off at the end. The offer sits only at the end.",
+      "title": "Next in line, wallet right there",
+      "big_idea": "This small bag gives your phone, wallet and keys each their own spot, so at the front of the cafe line you lift the flap and your wallet is right there.",
+      "why_new": "Remakes the account's biggest video ad (the ~50 s 'most organized bag', ~$150k spent) for the Vintage Bag, which no batch has done: the same verdict hook, the same 'always on the go' person, the same organized promise and the same 'it doesn't look practical' turn; the claim becomes one real moment the footage can prove (next in line at the cafe, the flap lifted, the wallet in its own spot), told in 'you' form instead of a customer's first person. No earlier Vintage video was set in a cafe line.",
+      "structure": "organized_verdict",
+      "structure_name": "The everyday verdict",
+      "shape": "The hook gives the verdict (an organized small bag); the body proves it in one real moment at the front of a cafe line, takes the doubt away (it does not look like an organizer), turns it to the viewer, then the offer.",
+      "hooks": [
+        {
+          "text": "Here's why this small bag feels so organized inside.",
+          "type": "promise",
+          "label": "SO ORGANIZED",
+          "show": [
+            "inside",
+            "packing"
+          ],
+          "shot": "Top view: a hand unsnaps the flap and the open bag shows the phone, the wallet and the keys each in their own spot (library inside / packing)."
+        },
+        {
+          "text": "If your wallet always sinks to the bottom, look at this bag.",
+          "type": "problem",
+          "label": "AT THE BOTTOM?",
+          "show": [
+            "packing",
+            "inside"
+          ],
+          "shot": "A hand reaches into the open bag and takes the wallet straight out of its own spot (library packing)."
+        },
+        {
+          "text": "Most bags are one big pile inside. This one isn't.",
+          "type": "promise",
+          "label": "NOT A PILE",
+          "show": [
+            "pocket",
+            "inside"
+          ],
+          "shot": "Hands hold the bag open, the lining and its pockets in view (library pocket / inside)."
+        },
+        {
+          "text": "Before you pick a small bag, look where the wallet goes.",
+          "type": "warning",
+          "label": "LOOK INSIDE",
+          "show": [
+            "snap",
+            "inside"
+          ],
+          "shot": "One hand pops the snap and lifts the flap; the wallet sits in its spot (library snap, then inside)."
+        }
+      ],
+      "chapters": [
+        {
+          "kind": "point",
+          "text": "You're next in line at the cafe. There's someone right behind you, your coffee's nearly ready, and you need your wallet now.",
+          "tag": null,
+          "number": null,
+          "show": [
+            "cafe",
+            "worn"
+          ],
+          "beat": "moment",
+          "shot": "AI b-roll from behind: a woman at a cafe counter, the Vintage Bag crossbody at her hip, a soft blur of a line behind her, no face; then the library cafe shot (hand holds the bag by a restaurant wall)."
+        },
+        {
+          "kind": "proof",
+          "text": "With this bag, you unsnap the flap and your wallet is right there, in its own spot. Your phone has its own spot, and so do your keys.",
+          "tag": "ROOM FOR EVERYTHING",
+          "number": null,
+          "show": [
+            "inside",
+            "packing"
+          ],
+          "beat": "proof",
+          "proof_shot": true,
+          "shot": "Proof, held 2-3 s: a hand unsnaps the flap (its click), top view, the wallet in its section, then the phone, then the keys (library snap, inside / packing)."
+        },
+        {
+          "kind": "point",
+          "text": "Your keys aren't scratching your phone, and you're not holding up the line. You pay, and the line keeps moving.",
+          "tag": null,
+          "number": null,
+          "show": [
+            "pocket",
+            "packing"
+          ],
+          "beat": "second_proof",
+          "shot": "The phone in its own pocket, the keys in theirs (library pocket); a hand takes the wallet out in one move (library packing)."
+        },
+        {
+          "kind": "proof",
+          "text": "The flap comes down, and it snaps shut with one hand. Coffee in the other, and you're out the door before the next name is called.",
+          "tag": null,
+          "number": null,
+          "show": [
+            "snap",
+            "walking"
+          ],
+          "beat": "second_proof",
+          "proof_shot": true,
+          "shot": "Proof with its own click: one hand presses the flap's brass snap shut (library snap); then from behind, the bag on her hip, a coffee cup in her hand, walking out (library worn + coffee, 'black crossbody bag on hip, hand with coffee')."
+        },
+        {
+          "kind": "point",
+          "text": "And it doesn't look like an organizer at all. It looks like a pretty little handbag, with a soft flap and a gold snap. It goes with jeans for errands, and with a dress at a Christmas party, and nobody would guess how tidy it is inside.",
+          "tag": null,
+          "number": null,
+          "show": [
+            "worn",
+            "hero"
+          ],
+          "beat": "look",
+          "shot": "Slow push-in on the closed bag, the flap and the brass snap (library hero); 'jeans': worn at the hip over jeans (library worn, 'scarf and jeans'); 'Christmas party': AI b-roll from behind, a woman in a dress walking into a warmly lit room with string lights, the bag crossbody, no face."
+        },
+        {
+          "kind": "point",
+          "text": "So if you're always on the go and your bag is a mess by lunchtime, this is the one that keeps your phone, wallet and keys where you can see them.",
+          "tag": null,
+          "number": null,
+          "show": [
+            "worn",
+            "inside"
+          ],
+          "beat": "fits_you",
+          "shot": "The bag worn, a woman from behind on a street (library worn); the open bag from above, everything in its place (library inside)."
+        },
+        {
+          "kind": "offer",
+          "text": "And right now, the Vintage Bag is fifty percent off, with free shipping. Tap the link below.",
+          "tag": null,
+          "number": null,
+          "show": [
+            "snap",
+            "worn"
+          ],
+          "beat": "offer",
+          "shot": "The bag in its four colors, then the end card."
+        }
+      ]
+    },
+    {
+      "id": "P03",
+      "slug": "wintercoat",
+      "speaker": "narrator",
+      "winner": "vin_becky_testimony",
+      "winner_story": "Becky, a real customer with a red Vintage Bag (the middle of V09_vintage_showcase, our Vintage video with the most spend: $1,360, ROAS 2.00, hook rate 45%), shows it on camera: it has become her new go-to, all her stuff fits, it clasps, the strap lets her carry it as a handbag or across her body, and 'it actually fit over top of my winter coat'. There is no offer in her part; V09 puts it at the end.",
+      "title": "Big coat, full hands, one small bag",
+      "big_idea": "On a cold morning with a big coat on and both hands full, you let the strap out and wear the small handbag across your body, right over the coat.",
+      "why_new": "Remakes the only real-customer Vintage testimony (Becky, the core of V09, our best-spending Vintage video) in 'you' form: her lived detail, the bag going over a winter coat, becomes the whole story, told as one cold morning the footage can show (coffee, car keys, the strap let out, the car seat, the snap). No Vintage batch has told a winter-coat or a car-and-coffee morning story; B064 only named the coat in one line.",
+      "structure": "one_moment",
+      "hooks": [
+        {
+          "text": "How to wear a small handbag over a big winter coat.",
+          "type": "promise",
+          "label": "OVER YOUR COAT",
+          "show": [
+            "strap",
+            "worn"
+          ],
+          "shot": "Fingers let the strap out at the buckle (library strap), then the bag goes on across the body over a winter coat (AI b-roll from behind, or library worn)."
+        },
+        {
+          "text": "Is your winter coat too bulky for a crossbody bag?",
+          "type": "question",
+          "label": "TOO BULKY?",
+          "show": [
+            "walking",
+            "worn"
+          ],
+          "shot": "A woman from behind walking in a thick winter coat on a cold street, the bag crossbody (AI b-roll; library walking 'misty path, small orange crossbody bag' as the fallback)."
+        },
+        {
+          "text": "Both hands full, and your bag still needs carrying?",
+          "type": "problem",
+          "label": "HANDS FULL?",
+          "show": [
+            "worn",
+            "walking"
+          ],
+          "shot": "From behind: a woman with a coffee in one hand and keys in the other, the bag at her hip (library worn + coffee, 'black crossbody bag on hip, hand with coffee')."
+        },
+        {
+          "text": "Don't leave your handbag at home just because it's coat weather.",
+          "type": "warning",
+          "label": "COAT WEATHER",
+          "show": [
+            "snap",
+            "home"
+          ],
+          "shot": "At home: hands fasten the flap's brass snap (library home + snap, 'hands fasten the red bag's snap flap'), then the bag lifted off the hallway table."
+        }
+      ],
+      "chapters": [
+        {
+          "kind": "point",
+          "text": "It's one of those really cold mornings. Big coat on, coffee in one hand, car keys in the other, and you still have to grab your bag.",
+          "tag": null,
+          "number": null,
+          "show": [
+            "walking",
+            "car"
+          ],
+          "beat": "scene",
+          "shot": "AI b-roll from behind: a woman in a long winter coat on a frosty driveway, a coffee cup in one hand (no face, no close-up of hands); then the library car shot, a cup in the console."
+        },
+        {
+          "kind": "point",
+          "text": "Carry it by hand, and you're out of hands. The coffee ends up on the car roof while you open the door.",
+          "tag": null,
+          "number": null,
+          "show": [
+            "handheld",
+            "car"
+          ],
+          "beat": "friction",
+          "shot": "The bag carried by hand, the other hand holding a coffee (library handheld); then from behind at a car, the coffee cup set on the car roof while the door opens (AI b-roll, a figure from behind, no face, no close-up of hands)."
+        },
+        {
+          "kind": "proof",
+          "text": "Let the strap out, and the same handbag goes across your body, right over the coat.",
+          "tag": "ADJUSTABLE STRAP",
+          "number": null,
+          "show": [
+            "strap",
+            "worn"
+          ],
+          "beat": "move",
+          "proof_shot": true,
+          "shot": "Proof, held 2-3 s: fingers let the strap out at the buckle and hook the clip on (library strap); then the bag across the body over a winter coat, from behind (AI b-roll of the real bag; library worn as the fallback)."
+        },
+        {
+          "kind": "point",
+          "text": "Now you've got both hands back. Coffee in one, keys in the other, and the bag stays right at your hip while you walk.",
+          "tag": null,
+          "number": null,
+          "show": [
+            "worn",
+            "walking"
+          ],
+          "beat": "second_move",
+          "shot": "From behind: the bag crossbody at her hip, a coffee cup in her hand, walking to the stairs (library worn + coffee)."
+        },
+        {
+          "kind": "point",
+          "text": "In the car, you toss it on the passenger seat. Your phone, wallet and keys each have their own spot inside, and the flap stays snapped, so nothing slides out.",
+          "tag": null,
+          "number": null,
+          "show": [
+            "car",
+            "snap"
+          ],
+          "beat": "second_move",
+          "shot": "A hand sets the bag on the car seat / console, the snap tab fastened (library car 1PqOCKXP); then a top view of the open bag, phone, wallet and keys in their spots (library inside / packing)."
+        },
+        {
+          "kind": "point",
+          "text": "Then at dinner, you take the strap back in and carry it as a handbag again. It's dressed up enough for Christmas, and easy enough for every cold morning after.",
+          "tag": null,
+          "number": null,
+          "show": [
+            "handheld",
+            "strap"
+          ],
+          "beat": "payoff",
+          "shot": "The strap shortened (library strap); the bag carried by hand (library handheld); 'Christmas': AI b-roll, objects only, the closed bag on a dinner table set with candles and a small wreath."
+        },
+        {
+          "kind": "point",
+          "text": "So if your winter is coats, coffee and full hands, this is the bag that keeps up with all of it.",
+          "tag": null,
+          "number": null,
+          "show": [
+            "worn",
+            "walking"
+          ],
+          "beat": "payoff",
+          "shot": "From behind: the bag crossbody over a coat on a cold street (AI b-roll of the real bag or library worn), walking away."
+        },
+        {
+          "kind": "offer",
+          "text": "Right now you can get the Vintage Bag at fifty percent off, with free shipping. Tap the link below.",
+          "tag": null,
+          "number": null,
+          "show": [
+            "snap",
+            "worn"
+          ],
+          "beat": "offer",
+          "shot": "The bag in its four colors, then the end card."
+        }
+      ]
+    }
+  ],
+  "statics": []
+}

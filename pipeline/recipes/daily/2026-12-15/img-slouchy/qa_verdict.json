@@ -1,0 +1,159 @@
+{
+ "pass": false,
+ "batch": "B075",
+ "product": "Slouchy Soft 3-Piece Set",
+ "checked": "2026-12-15",
+ "summary": "16 statics: all ok (words exact, real bag in the named color, 60% = the product's own %, no gift claimed, no person/hand/face, no dates, US English, not video frames, no repeat of B035 by the ledger). Blocking: ad_copy.csv names 11 ads that do not exist (stale from the 14:31 fallback plan). make_batch.py check: ok (168 texts, 0 problems); ideas.py check: 0 problems, 2 warnings (keep_winners: no value static; 11 AI statics); batch_repeats: [].",
+ "files": {
+  "LC_261215_SlouchySoft3PieceSet_Christmas_B075_S01_museumexhibi.png": {
+   "ok": true,
+   "problems": [],
+   "notes": [
+    "Words exact (LIBRA CASES / Three bags in one set. / Bag, crossbody and pouch / 60% OFF); green set matches the green packshot (strap rings, top tassel, side zips, crossbody front zip, wristlet pouch); no person; real gallery photo look.",
+    "Near-twin of B071 S02 (Hobo Bag 3-Piece Set, uploaded today): the same idea, a set on a white gallery plinth under track spotlights with a 'three in one set' label. Not a repeat by the ledger (other product), but in one account on the same day they read as one ad. Consider another I01 design if B071 and B075 run side by side.",
+    "The plinth and floor take the lower 40%; the set fills about half the width."
+   ]
+  },
+  "LC_261215_SlouchySoft3PieceSet_Christmas_B075_S02_postersplit.png": {
+   "ok": true,
+   "problems": [],
+   "notes": [
+    "Words exact; real brown packshot, clean cut-out.",
+    "Near-twin of B071 S03: the same split-poster look with a vertical set name, a three-tick list and '60% OFF' (B071: 'THREE BAGS, ONE PRICE', B075: 'THREE BAGS, ONE SET'). Recommended: another poster look for S02 (2D, no credits). The headline also nearly restates this product's own B035 S01 'Three pieces, one set.' (different layout, so the ledger passes it).",
+    "The set sits in the lower-right corner and leaves an empty band mid-left (about x 0-390, y 620-1030). Julian: empty space is bad. The tick lines (~28 px) are small on a phone."
+   ]
+  },
+  "LC_261215_SlouchySoft3PieceSet_Christmas_B075_S03_lineup.png": {
+   "ok": true,
+   "problems": [],
+   "notes": [
+    "Words exact; black set matches the black packshot; real studio look.",
+    "Same hierarchy as S04 in the same project: a giant offer at the top, the set in the middle, one line naming the three pieces at the bottom ('Big bag, crossbody, pouch: one set.' vs 'Big bag + crossbody + pouch in one set.'). The two are the least distinct pair in I01."
+   ]
+  },
+  "LC_261215_SlouchySoft3PieceSet_Christmas_B075_S04_posterbigpct.png": {
+   "ok": true,
+   "problems": [],
+   "notes": [
+    "Words exact; real brown packshot, clean cut-out; the strap crosses the '%' by design and the 60% still reads.",
+    "See S03: near-same structure and line. The '+' glyphs are thin and light next to the bold serif."
+   ]
+  },
+  "LC_261215_SlouchySoft3PieceSet_Christmas_B075_S05_wardroberail.png": {
+   "ok": true,
+   "problems": [],
+   "notes": [
+    "Words exact; the Apricot (greige) set matches its packshot; red bow is the one Christmas touch; no person; real interior look.",
+    "The hobo is one of four things on the rail (~330 px wide): it reads, but it is not the dominant object."
+   ]
+  },
+  "LC_261215_SlouchySoft3PieceSet_Christmas_B075_S06_ribbon.png": {
+   "ok": true,
+   "problems": [],
+   "notes": [
+    "Words exact; blue set is a close match to the blue packshot (checked side by side).",
+    "The back ribbon floats mid-air behind the bag: slightly staged, acceptable as a styled still life."
+   ]
+  },
+  "LC_261215_SlouchySoft3PieceSet_Christmas_B075_S07_window.png": {
+   "ok": true,
+   "problems": [],
+   "notes": [
+    "Words exact, gold sign-writing on the glass; black set matches; nobody in the shop or street; real dusk window look."
+   ]
+  },
+  "LC_261215_SlouchySoft3PieceSet_Christmas_B075_S08_note.png": {
+   "ok": true,
+   "problems": [],
+   "notes": [
+    "Words exact, note handwriting large and readable; pink set matches the pink packshot.",
+    "The note card covers about half of the pouch and the bottom edge of the hobo; the 60% tag hangs over the hobo's right side (a prop tied to the handle). Acceptable, but the whole set is not in view."
+   ]
+  },
+  "LC_261215_SlouchySoft3PieceSet_Christmas_B075_S09_posterbigword.png": {
+   "ok": true,
+   "problems": [],
+   "notes": [
+    "Words exact; 'zips shut on top' is true (the top zip is visible in the brown packshot).",
+    "The offer is a ~210 px sticker (about 19% of the width), the smallest offer in the batch; B068 used the same sticker and was approved.",
+    "Same brown cut-out, same size and position and sticker corner as S10 (and as S02/S04): within I03, S09 and S10 differ by palette and type only.",
+    "The brown packshot is used in 4 of 16 statics (S02, S04, S09, S10)."
+   ]
+  },
+  "LC_261215_SlouchySoft3PieceSet_Christmas_B075_S10_posterposter.png": {
+   "ok": true,
+   "problems": [],
+   "notes": [
+    "Words exact; claim true.",
+    "See S09 (same cut-out layout). The line restates B035 P02's hook 'Soft bags usually hang open at the top. This one zips.' (a video hook, not a static: no rule broken)."
+   ]
+  },
+  "LC_261215_SlouchySoft3PieceSet_Christmas_B075_S11_spotlightsti.png": {
+   "ok": true,
+   "problems": [],
+   "notes": [
+    "Words exact; White set matches its packshot; 'Zips keep valuables safe' is the packet fact.",
+    "'+ crossbody + pouch' is a bit cryptic for a stranger ('Comes with a crossbody and a pouch' would read plainer)."
+   ]
+  },
+  "LC_261215_SlouchySoft3PieceSet_Christmas_B075_S12_cafechairsti.png": {
+   "ok": true,
+   "problems": [],
+   "notes": [
+    "Words exact; green bag hangs closed from a believable bentwood chair; no person.",
+    "Headline ends 19 px from the right edge: not clipped, but tight."
+   ]
+  },
+  "LC_261215_SlouchySoft3PieceSet_Christmas_B075_S13_posterpaper.png": {
+   "ok": true,
+   "problems": [],
+   "notes": [
+    "Words exact; the polaroid is the real pink packshot (its small orange spot is in the source too); 'Pockets inside' is true (labelled footage shows the inner lining pockets).",
+    "The sticky-note line is the story but its handwriting is ~40 px caps, small at feed size; the 450 px pink packshot is soft when enlarged (passes as a polaroid)."
+   ]
+  },
+  "LC_261215_SlouchySoft3PieceSet_Christmas_B075_S14_labeltape.png": {
+   "ok": true,
+   "problems": [],
+   "notes": [
+    "Words exact (one strip instead of the two the art asked for); Apricot set matches; US 'ORGANIZED'.",
+    "Tape strip ends 18 px from the right edge."
+   ]
+  },
+  "LC_261215_SlouchySoft3PieceSet_Christmas_B075_S15_entryconsole.png": {
+   "ok": true,
+   "problems": [],
+   "notes": [
+    "Words exact; brown set matches (crossbody added beyond the sheet's prompt: fine).",
+    "Scene is close to B071 S09 (oak console by the front door, keys in a dish, olive branches): a sister set's ad from today. Headline 23 px from the right edge."
+   ]
+  },
+  "LC_261215_SlouchySoft3PieceSet_Christmas_B075_S16_knollinggrid.png": {
+   "ok": true,
+   "problems": [],
+   "notes": [
+    "Words exact; blue set matches; props unbranded; no fourth matching piece.",
+    "The shipped still ai/AS11.png was pixel-edited at 17:27:58, after the gate run at 17:20: the card holder was recolored from set-blue to tan (original kept as ai/AS11_orig_bluecardholder.png). The diff touches only the card holder (bbox 1290-1628 x 562-802 of 1792x2240), not the bag, and the edit looks natural. It also removes a false 'fourth set piece'. Noted for transparency."
+   ]
+  },
+  "ad_copy.csv": {
+   "ok": false,
+   "problems": [
+    "11 of 16 ad_name values are stale: LC_261215_SlouchySoft3PieceSet_Christmas_B075_S01_studio, LC_261215_SlouchySoft3PieceSet_Christmas_B075_S03_studio, LC_261215_SlouchySoft3PieceSet_Christmas_B075_S05_studio, LC_261215_SlouchySoft3PieceSet_Christmas_B075_S06_hero, LC_261215_SlouchySoft3PieceSet_Christmas_B075_S07_hero, LC_261215_SlouchySoft3PieceSet_Christmas_B075_S08_hero, LC_261215_SlouchySoft3PieceSet_Christmas_B075_S11_hero, LC_261215_SlouchySoft3PieceSet_Christmas_B075_S12_hero, LC_261215_SlouchySoft3PieceSet_Christmas_B075_S14_hero, LC_261215_SlouchySoft3PieceSet_Christmas_B075_S15_hero, LC_261215_SlouchySoft3PieceSet_Christmas_B075_S16_hero. They are the 14:31 fallback-plan names (those PNGs are in _preview_fallbacks/). ad_copy.csv and ad_copy.json were written at 14:31; plan.json and statics.json were remade at 17:20 with the AI ad names (S01_museumexhibi, S03_lineup, S05_wardroberail, S06_ribbon, S07_window, S08_note, S11_spotlightsti, S12_cafechairsti, S14_labeltape, S15_entryconsole, S16_knollinggrid). upload keeps only copy rows whose ad_name was uploaded, so 11 of the 16 statics would reach Drive with no Meta copy. Only S02, S04, S09, S10 and S13 match. Fix: python3 pipeline/ad_copy.py --out /tmp/run/img-slouchy (seed 1: it takes the names from plan.json and each project's copy from ideas.json), then python3 pipeline/make_batch.py check --out /tmp/run/img-slouchy, and confirm the 16 ad_name values equal the 16 files in statics/."
+   ],
+   "notes": [
+    "The text itself is fine: true to the packet (60% off, three pieces, anti-theft zips, thoughtful pockets, goes with any outfit, free shipping), US English, no dates, no prices, no em dashes or emojis. Primary text 1 is 61-78 chars, headlines 24-34, descriptions 24-28. Each image project shares one copy block, and every block fits its four pictures.",
+    "RULEBOOK 8 asks primary text 1 to carry the product with its offer; none of the four do (the % is in headline_1/2 and primary text 2). Not enforced by the check: soft."
+   ]
+  }
+ },
+ "resolved_before_upload": [
+  "ad_copy regenerated after the AI names replaced the fallback names: 16 rows = 16 files",
+  "S02 split (twin of B071 S03) -> callout poster, pink set on pine, the three pieces labelled",
+  "S04 bigpct (twin of S03's layout) -> bigword SET on cranberry",
+  "S09 sticker 106 -> 140 px radius",
+  "S10 brown cut-out (same as S09) -> black set on butter",
+  "primary text 1 of every project now carries the offer (RULEBOOK 8)",
+  "S16 card holder recoloured from set blue to tan before QA (AS11_orig kept in the run folder)"
+ ]
+}

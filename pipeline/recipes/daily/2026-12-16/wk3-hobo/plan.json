@@ -1,0 +1,3549 @@
+{
+ "prefix": "LC_261216_HoboBag_Christmas_B078",
+ "rev": 1,
+ "batch_id": {
+  "id": "B078",
+  "n": 78,
+  "rev": 1
+ },
+ "created": "2026-12-16",
+ "request": "Weekly batch Hobo Bag: 7 video projects, Christmas as a light touch, videos only (this week's image ads were made on 2026-12-15 as B070-B075)",
+ "product": "Hobo Bag",
+ "product_key": "hobo bag",
+ "product_source": "built-in",
+ "theme": "christmas",
+ "theme_name": "Christmas",
+ "offer": "50% off + free matching pouch wallet",
+ "statics": [],
+ "videos": [
+  {
+   "name": "LC_261216_HoboBag_Christmas_B078_P01_H1_organized",
+   "id": "P01H1",
+   "format": "ugc",
+   "engine": "storyboard",
+   "hook": "H1",
+   "ugc": {
+    "script": "U01",
+    "angle": "organized",
+    "words": 193,
+    "structure": "four_places",
+    "hook": {
+     "type": "superlative",
+     "label": "MOST ORGANIZED",
+     "feature": null
+    },
+    "alt_hooks": [
+     {
+      "text": "Coffee in one hand, and your card's at the bottom again?",
+      "type": "question",
+      "label": "CARD LOST?",
+      "feature": null,
+      "show": [
+       "pocket",
+       "cafe"
+      ]
+     },
+     {
+      "text": "Most bags turn into one big pile by lunch. Watch this one.",
+      "type": "problem",
+      "label": "NO MORE PILE",
+      "feature": null,
+      "show": [
+       "zip_hand",
+       "inside"
+      ]
+     },
+     {
+      "text": "Car, cafe, shops, home: one bag, and everything stays in its place.",
+      "type": "promise",
+      "label": "ALL IN PLACE",
+      "feature": null,
+      "show": [
+       "worn",
+       "car"
+      ]
+     }
+    ],
+    "numbers": [],
+    "alt_shots": {
+     "Coffee in one hand, and your card's at the bottom again?": [
+      [
+       "1yFMCtT9SSE0_GMq6orEHoHL1JEKAJ1x9",
+       3.2,
+       1.0,
+       {
+        "shows_line": "Coffee in one hand,"
+       }
+      ],
+      [
+       "1TIc3blFRxaHvZyWpOCe6nGyPxXb88wL2",
+       2.2,
+       1.0,
+       {
+        "fx": "bw",
+        "shows_line": "and your card's at the bottom again?"
+       }
+      ]
+     ],
+     "Most bags turn into one big pile by lunch. Watch this one.": [
+      [
+       "11CJ79tF3sbQAlDvI8JIsjJIyTbyGdVjm",
+       12.6,
+       1.0,
+       {
+        "fx": "bw",
+        "shows_line": "Most bags turn into one big pile"
+       }
+      ],
+      [
+       "1M8Wa96GbYXrc25pTXwLCudGwYneQTrFJ",
+       28.2,
+       1.0,
+       {
+        "shows_line": "by lunch. Watch this one."
+       }
+      ]
+     ],
+     "Car, cafe, shops, home: one bag, and everything stays in its place.": [
+      [
+       "1uaFFQN2BDs_Mx3G9QUtl2_B2LRLtGd1R",
+       0.9,
+       1.0,
+       {
+        "shows_line": "Car, cafe,"
+       }
+      ],
+      [
+       "1hUA6R9yjX7w2k7eDhtBKJ--WZikdycEj",
+       19.3,
+       1.0,
+       {
+        "shows_line": "shops, home:"
+       }
+      ],
+      [
+       "1wUQMlHgMYsSS3gEfCx8MoN11ptS3lRWN",
+       0.4,
+       1.0,
+       {
+        "shows_line": "one bag, and everything stays in its place."
+       }
+      ]
+     ]
+    }
+   },
+   "est_seconds": 59.3,
+   "project": "P01",
+   "hook_text": "This might be the most organized bag you'll ever carry.",
+   "hook_label": "MOST ORGANIZED",
+   "hook_type": "superlative",
+   "opening_shot": [
+    "1f7GnzS0MEhMODNOxh34xkeJ28bjzWR9x",
+    0.3
+   ]
+  },
+  {
+   "name": "LC_261216_HoboBag_Christmas_B078_P01_H2_organized",
+   "id": "P01H2",
+   "format": "ugc",
+   "engine": "storyboard",
+   "hook": "H2",
+   "ugc": {
+    "script": "U01",
+    "angle": "organized",
+    "words": 193,
+    "structure": "four_places",
+    "hook": {
+     "type": "superlative",
+     "label": "MOST ORGANIZED",
+     "feature": null
+    },
+    "alt_hooks": [
+     {
+      "text": "Coffee in one hand, and your card's at the bottom again?",
+      "type": "question",
+      "label": "CARD LOST?",
+      "feature": null,
+      "show": [
+       "pocket",
+       "cafe"
+      ]
+     },
+     {
+      "text": "Most bags turn into one big pile by lunch. Watch this one.",
+      "type": "problem",
+      "label": "NO MORE PILE",
+      "feature": null,
+      "show": [
+       "zip_hand",
+       "inside"
+      ]
+     },
+     {
+      "text": "Car, cafe, shops, home: one bag, and everything stays in its place.",
+      "type": "promise",
+      "label": "ALL IN PLACE",
+      "feature": null,
+      "show": [
+       "worn",
+       "car"
+      ]
+     }
+    ],
+    "numbers": [],
+    "alt_shots": {
+     "Coffee in one hand, and your card's at the bottom again?": [
+      [
+       "1yFMCtT9SSE0_GMq6orEHoHL1JEKAJ1x9",
+       3.2,
+       1.0,
+       {
+        "shows_line": "Coffee in one hand,"
+       }
+      ],
+      [
+       "1TIc3blFRxaHvZyWpOCe6nGyPxXb88wL2",
+       2.2,
+       1.0,
+       {
+        "fx": "bw",
+        "shows_line": "and your card's at the bottom again?"
+       }
+      ]
+     ],
+     "Most bags turn into one big pile by lunch. Watch this one.": [
+      [
+       "11CJ79tF3sbQAlDvI8JIsjJIyTbyGdVjm",
+       12.6,
+       1.0,
+       {
+        "fx": "bw",
+        "shows_line": "Most bags turn into one big pile"
+       }
+      ],
+      [
+       "1M8Wa96GbYXrc25pTXwLCudGwYneQTrFJ",
+       28.2,
+       1.0,
+       {
+        "shows_line": "by lunch. Watch this one."
+       }
+      ]
+     ],
+     "Car, cafe, shops, home: one bag, and everything stays in its place.": [
+      [
+       "1uaFFQN2BDs_Mx3G9QUtl2_B2LRLtGd1R",
+       0.9,
+       1.0,
+       {
+        "shows_line": "Car, cafe,"
+       }
+      ],
+      [
+       "1hUA6R9yjX7w2k7eDhtBKJ--WZikdycEj",
+       19.3,
+       1.0,
+       {
+        "shows_line": "shops, home:"
+       }
+      ],
+      [
+       "1wUQMlHgMYsSS3gEfCx8MoN11ptS3lRWN",
+       0.4,
+       1.0,
+       {
+        "shows_line": "one bag, and everything stays in its place."
+       }
+      ]
+     ]
+    }
+   },
+   "est_seconds": 59.7,
+   "project": "P01",
+   "hook_text": "Coffee in one hand, and your card's at the bottom again?",
+   "hook_label": "CARD LOST?",
+   "hook_type": "question",
+   "opening_shot": [
+    "ai/clips/BR14.mp4",
+    0.0
+   ],
+   "hook_source": "script"
+  },
+  {
+   "name": "LC_261216_HoboBag_Christmas_B078_P01_H3_organized",
+   "id": "P01H3",
+   "format": "ugc",
+   "engine": "storyboard",
+   "hook": "H3",
+   "ugc": {
+    "script": "U01",
+    "angle": "organized",
+    "words": 193,
+    "structure": "four_places",
+    "hook": {
+     "type": "superlative",
+     "label": "MOST ORGANIZED",
+     "feature": null
+    },
+    "alt_hooks": [
+     {
+      "text": "Coffee in one hand, and your card's at the bottom again?",
+      "type": "question",
+      "label": "CARD LOST?",
+      "feature": null,
+      "show": [
+       "pocket",
+       "cafe"
+      ]
+     },
+     {
+      "text": "Most bags turn into one big pile by lunch. Watch this one.",
+      "type": "problem",
+      "label": "NO MORE PILE",
+      "feature": null,
+      "show": [
+       "zip_hand",
+       "inside"
+      ]
+     },
+     {
+      "text": "Car, cafe, shops, home: one bag, and everything stays in its place.",
+      "type": "promise",
+      "label": "ALL IN PLACE",
+      "feature": null,
+      "show": [
+       "worn",
+       "car"
+      ]
+     }
+    ],
+    "numbers": [],
+    "alt_shots": {
+     "Coffee in one hand, and your card's at the bottom again?": [
+      [
+       "1yFMCtT9SSE0_GMq6orEHoHL1JEKAJ1x9",
+       3.2,
+       1.0,
+       {
+        "shows_line": "Coffee in one hand,"
+       }
+      ],
+      [
+       "1TIc3blFRxaHvZyWpOCe6nGyPxXb88wL2",
+       2.2,
+       1.0,
+       {
+        "fx": "bw",
+        "shows_line": "and your card's at the bottom again?"
+       }
+      ]
+     ],
+     "Most bags turn into one big pile by lunch. Watch this one.": [
+      [
+       "11CJ79tF3sbQAlDvI8JIsjJIyTbyGdVjm",
+       12.6,
+       1.0,
+       {
+        "fx": "bw",
+        "shows_line": "Most bags turn into one big pile"
+       }
+      ],
+      [
+       "1M8Wa96GbYXrc25pTXwLCudGwYneQTrFJ",
+       28.2,
+       1.0,
+       {
+        "shows_line": "by lunch. Watch this one."
+       }
+      ]
+     ],
+     "Car, cafe, shops, home: one bag, and everything stays in its place.": [
+      [
+       "1uaFFQN2BDs_Mx3G9QUtl2_B2LRLtGd1R",
+       0.9,
+       1.0,
+       {
+        "shows_line": "Car, cafe,"
+       }
+      ],
+      [
+       "1hUA6R9yjX7w2k7eDhtBKJ--WZikdycEj",
+       19.3,
+       1.0,
+       {
+        "shows_line": "shops, home:"
+       }
+      ],
+      [
+       "1wUQMlHgMYsSS3gEfCx8MoN11ptS3lRWN",
+       0.4,
+       1.0,
+       {
+        "shows_line": "one bag, and everything stays in its place."
+       }
+      ]
+     ]
+    }
+   },
+   "est_seconds": 60.0,
+   "project": "P01",
+   "hook_text": "Most bags turn into one big pile by lunch. Watch this one.",
+   "hook_label": "NO MORE PILE",
+   "hook_type": "problem",
+   "opening_shot": [
+    "1VF6To_3AghBd5m9_tk8bUcqzzrr85PrA",
+    30.0
+   ],
+   "hook_source": "script"
+  },
+  {
+   "name": "LC_261216_HoboBag_Christmas_B078_P01_H4_organized",
+   "id": "P01H4",
+   "format": "ugc",
+   "engine": "storyboard",
+   "hook": "H4",
+   "ugc": {
+    "script": "U01",
+    "angle": "organized",
+    "words": 193,
+    "structure": "four_places",
+    "hook": {
+     "type": "superlative",
+     "label": "MOST ORGANIZED",
+     "feature": null
+    },
+    "alt_hooks": [
+     {
+      "text": "Coffee in one hand, and your card's at the bottom again?",
+      "type": "question",
+      "label": "CARD LOST?",
+      "feature": null,
+      "show": [
+       "pocket",
+       "cafe"
+      ]
+     },
+     {
+      "text": "Most bags turn into one big pile by lunch. Watch this one.",
+      "type": "problem",
+      "label": "NO MORE PILE",
+      "feature": null,
+      "show": [
+       "zip_hand",
+       "inside"
+      ]
+     },
+     {
+      "text": "Car, cafe, shops, home: one bag, and everything stays in its place.",
+      "type": "promise",
+      "label": "ALL IN PLACE",
+      "feature": null,
+      "show": [
+       "worn",
+       "car"
+      ]
+     }
+    ],
+    "numbers": [],
+    "alt_shots": {
+     "Coffee in one hand, and your card's at the bottom again?": [
+      [
+       "1yFMCtT9SSE0_GMq6orEHoHL1JEKAJ1x9",
+       3.2,
+       1.0,
+       {
+        "shows_line": "Coffee in one hand,"
+       }
+      ],
+      [
+       "1TIc3blFRxaHvZyWpOCe6nGyPxXb88wL2",
+       2.2,
+       1.0,
+       {
+        "fx": "bw",
+        "shows_line": "and your card's at the bottom again?"
+       }
+      ]
+     ],
+     "Most bags turn into one big pile by lunch. Watch this one.": [
+      [
+       "11CJ79tF3sbQAlDvI8JIsjJIyTbyGdVjm",
+       12.6,
+       1.0,
+       {
+        "fx": "bw",
+        "shows_line": "Most bags turn into one big pile"
+       }
+      ],
+      [
+       "1M8Wa96GbYXrc25pTXwLCudGwYneQTrFJ",
+       28.2,
+       1.0,
+       {
+        "shows_line": "by lunch. Watch this one."
+       }
+      ]
+     ],
+     "Car, cafe, shops, home: one bag, and everything stays in its place.": [
+      [
+       "1uaFFQN2BDs_Mx3G9QUtl2_B2LRLtGd1R",
+       0.9,
+       1.0,
+       {
+        "shows_line": "Car, cafe,"
+       }
+      ],
+      [
+       "1hUA6R9yjX7w2k7eDhtBKJ--WZikdycEj",
+       19.3,
+       1.0,
+       {
+        "shows_line": "shops, home:"
+       }
+      ],
+      [
+       "1wUQMlHgMYsSS3gEfCx8MoN11ptS3lRWN",
+       0.4,
+       1.0,
+       {
+        "shows_line": "one bag, and everything stays in its place."
+       }
+      ]
+     ]
+    }
+   },
+   "est_seconds": 60.0,
+   "project": "P01",
+   "hook_text": "Car, cafe, shops, home: one bag, and everything stays in its place.",
+   "hook_label": "ALL IN PLACE",
+   "hook_type": "promise",
+   "opening_shot": [
+    "1uaFFQN2BDs_Mx3G9QUtl2_B2LRLtGd1R",
+    0.9
+   ],
+   "hook_source": "script"
+  },
+  {
+   "name": "LC_261216_HoboBag_Christmas_B078_P02_H1_notgear",
+   "id": "P02H1",
+   "format": "ugc",
+   "engine": "storyboard",
+   "hook": "H1",
+   "ugc": {
+    "script": "U02",
+    "angle": "notgear",
+    "words": 183,
+    "structure": "one_moment",
+    "hook": {
+     "type": "question",
+     "label": "TRAVEL GEAR?",
+     "feature": null
+    },
+    "alt_hooks": [
+     {
+      "text": "Your cards go in a pocket on the back that nobody sees.",
+      "type": "promise",
+      "label": "ON THE BACK",
+      "feature": null,
+      "show": [
+       "pocket",
+       "zip_hand"
+      ]
+     },
+     {
+      "text": "Unlike most travel bags, this one just looks like a handbag.",
+      "type": "problem",
+      "label": "JUST A HANDBAG",
+      "feature": null,
+      "show": [
+       "strap",
+       "worn"
+      ]
+     },
+     {
+      "text": "Crowded sidewalk, both hands free, and your cards sit flat against you.",
+      "type": "promise",
+      "label": "HANDS FREE",
+      "feature": null,
+      "show": [
+       "walking",
+       "street"
+      ]
+     }
+    ],
+    "numbers": [],
+    "alt_shots": {
+     "Your cards go in a pocket on the back that nobody sees.": [
+      [
+       "1ZgpbxwiYGvvWCBBIFZBfgzD7DIlOnPeD",
+       0.2,
+       1.0,
+       {
+        "shows_line": "Your cards go in a pocket on the back that nobody sees."
+       }
+      ]
+     ],
+     "Unlike most travel bags, this one just looks like a handbag.": [
+      [
+       "1BHVZu65IFUz5QJqtY1EV3Y_4ICbh-1bJ",
+       0.7,
+       1.0,
+       {
+        "shows_line": "Unlike most travel bags,"
+       }
+      ],
+      [
+       "14wUeiCVzT-0GnaUPOqy3L3AMjzRa32Zb",
+       0.3,
+       1.0,
+       {
+        "shows_line": "this one just looks like a handbag."
+       }
+      ]
+     ],
+     "Crowded sidewalk, both hands free, and your cards sit flat against you.": [
+      [
+       "1mUmRSbAC9euA9r90fBIehdFwmPG1c3wA",
+       0.1,
+       1.0,
+       {
+        "shows_line": "Crowded sidewalk, both hands free,"
+       }
+      ],
+      [
+       "1cDI6dnwlwz-ARmQQ3PfOahefAEy2JYbx",
+       1.0,
+       1.0,
+       {
+        "shows_line": "and your cards sit flat against you."
+       }
+      ]
+     ]
+    }
+   },
+   "est_seconds": 56.5,
+   "project": "P02",
+   "hook_text": "Thought a safe bag had to look like travel gear?",
+   "hook_label": "TRAVEL GEAR?",
+   "hook_type": "question",
+   "opening_shot": [
+    "10m2gHpPZMFdNRw-dvpfU5naaGde5LOCY",
+    0.1
+   ]
+  },
+  {
+   "name": "LC_261216_HoboBag_Christmas_B078_P02_H2_notgear",
+   "id": "P02H2",
+   "format": "ugc",
+   "engine": "storyboard",
+   "hook": "H2",
+   "ugc": {
+    "script": "U02",
+    "angle": "notgear",
+    "words": 183,
+    "structure": "one_moment",
+    "hook": {
+     "type": "question",
+     "label": "TRAVEL GEAR?",
+     "feature": null
+    },
+    "alt_hooks": [
+     {
+      "text": "Your cards go in a pocket on the back that nobody sees.",
+      "type": "promise",
+      "label": "ON THE BACK",
+      "feature": null,
+      "show": [
+       "pocket",
+       "zip_hand"
+      ]
+     },
+     {
+      "text": "Unlike most travel bags, this one just looks like a handbag.",
+      "type": "problem",
+      "label": "JUST A HANDBAG",
+      "feature": null,
+      "show": [
+       "strap",
+       "worn"
+      ]
+     },
+     {
+      "text": "Crowded sidewalk, both hands free, and your cards sit flat against you.",
+      "type": "promise",
+      "label": "HANDS FREE",
+      "feature": null,
+      "show": [
+       "walking",
+       "street"
+      ]
+     }
+    ],
+    "numbers": [],
+    "alt_shots": {
+     "Your cards go in a pocket on the back that nobody sees.": [
+      [
+       "1ZgpbxwiYGvvWCBBIFZBfgzD7DIlOnPeD",
+       0.2,
+       1.0,
+       {
+        "shows_line": "Your cards go in a pocket on the back that nobody sees."
+       }
+      ]
+     ],
+     "Unlike most travel bags, this one just looks like a handbag.": [
+      [
+       "1BHVZu65IFUz5QJqtY1EV3Y_4ICbh-1bJ",
+       0.7,
+       1.0,
+       {
+        "shows_line": "Unlike most travel bags,"
+       }
+      ],
+      [
+       "14wUeiCVzT-0GnaUPOqy3L3AMjzRa32Zb",
+       0.3,
+       1.0,
+       {
+        "shows_line": "this one just looks like a handbag."
+       }
+      ]
+     ],
+     "Crowded sidewalk, both hands free, and your cards sit flat against you.": [
+      [
+       "1mUmRSbAC9euA9r90fBIehdFwmPG1c3wA",
+       0.1,
+       1.0,
+       {
+        "shows_line": "Crowded sidewalk, both hands free,"
+       }
+      ],
+      [
+       "1cDI6dnwlwz-ARmQQ3PfOahefAEy2JYbx",
+       1.0,
+       1.0,
+       {
+        "shows_line": "and your cards sit flat against you."
+       }
+      ]
+     ]
+    }
+   },
+   "est_seconds": 57.2,
+   "project": "P02",
+   "hook_text": "Your cards go in a pocket on the back that nobody sees.",
+   "hook_label": "ON THE BACK",
+   "hook_type": "promise",
+   "opening_shot": [
+    "ai/clips/BR20.mp4",
+    0.0
+   ],
+   "hook_source": "script"
+  },
+  {
+   "name": "LC_261216_HoboBag_Christmas_B078_P02_H3_notgear",
+   "id": "P02H3",
+   "format": "ugc",
+   "engine": "storyboard",
+   "hook": "H3",
+   "ugc": {
+    "script": "U02",
+    "angle": "notgear",
+    "words": 183,
+    "structure": "one_moment",
+    "hook": {
+     "type": "question",
+     "label": "TRAVEL GEAR?",
+     "feature": null
+    },
+    "alt_hooks": [
+     {
+      "text": "Your cards go in a pocket on the back that nobody sees.",
+      "type": "promise",
+      "label": "ON THE BACK",
+      "feature": null,
+      "show": [
+       "pocket",
+       "zip_hand"
+      ]
+     },
+     {
+      "text": "Unlike most travel bags, this one just looks like a handbag.",
+      "type": "problem",
+      "label": "JUST A HANDBAG",
+      "feature": null,
+      "show": [
+       "strap",
+       "worn"
+      ]
+     },
+     {
+      "text": "Crowded sidewalk, both hands free, and your cards sit flat against you.",
+      "type": "promise",
+      "label": "HANDS FREE",
+      "feature": null,
+      "show": [
+       "walking",
+       "street"
+      ]
+     }
+    ],
+    "numbers": [],
+    "alt_shots": {
+     "Your cards go in a pocket on the back that nobody sees.": [
+      [
+       "1ZgpbxwiYGvvWCBBIFZBfgzD7DIlOnPeD",
+       0.2,
+       1.0,
+       {
+        "shows_line": "Your cards go in a pocket on the back that nobody sees."
+       }
+      ]
+     ],
+     "Unlike most travel bags, this one just looks like a handbag.": [
+      [
+       "1BHVZu65IFUz5QJqtY1EV3Y_4ICbh-1bJ",
+       0.7,
+       1.0,
+       {
+        "shows_line": "Unlike most travel bags,"
+       }
+      ],
+      [
+       "14wUeiCVzT-0GnaUPOqy3L3AMjzRa32Zb",
+       0.3,
+       1.0,
+       {
+        "shows_line": "this one just looks like a handbag."
+       }
+      ]
+     ],
+     "Crowded sidewalk, both hands free, and your cards sit flat against you.": [
+      [
+       "1mUmRSbAC9euA9r90fBIehdFwmPG1c3wA",
+       0.1,
+       1.0,
+       {
+        "shows_line": "Crowded sidewalk, both hands free,"
+       }
+      ],
+      [
+       "1cDI6dnwlwz-ARmQQ3PfOahefAEy2JYbx",
+       1.0,
+       1.0,
+       {
+        "shows_line": "and your cards sit flat against you."
+       }
+      ]
+     ]
+    }
+   },
+   "est_seconds": 57.2,
+   "project": "P02",
+   "hook_text": "Unlike most travel bags, this one just looks like a handbag.",
+   "hook_label": "JUST A HANDBAG",
+   "hook_type": "problem",
+   "opening_shot": [
+    "1VtaFz7jQyakUR_5wqqodMvkI-Nu5GbiW",
+    15.8
+   ],
+   "hook_source": "script"
+  },
+  {
+   "name": "LC_261216_HoboBag_Christmas_B078_P02_H4_notgear",
+   "id": "P02H4",
+   "format": "ugc",
+   "engine": "storyboard",
+   "hook": "H4",
+   "ugc": {
+    "script": "U02",
+    "angle": "notgear",
+    "words": 183,
+    "structure": "one_moment",
+    "hook": {
+     "type": "question",
+     "label": "TRAVEL GEAR?",
+     "feature": null
+    },
+    "alt_hooks": [
+     {
+      "text": "Your cards go in a pocket on the back that nobody sees.",
+      "type": "promise",
+      "label": "ON THE BACK",
+      "feature": null,
+      "show": [
+       "pocket",
+       "zip_hand"
+      ]
+     },
+     {
+      "text": "Unlike most travel bags, this one just looks like a handbag.",
+      "type": "problem",
+      "label": "JUST A HANDBAG",
+      "feature": null,
+      "show": [
+       "strap",
+       "worn"
+      ]
+     },
+     {
+      "text": "Crowded sidewalk, both hands free, and your cards sit flat against you.",
+      "type": "promise",
+      "label": "HANDS FREE",
+      "feature": null,
+      "show": [
+       "walking",
+       "street"
+      ]
+     }
+    ],
+    "numbers": [],
+    "alt_shots": {
+     "Your cards go in a pocket on the back that nobody sees.": [
+      [
+       "1ZgpbxwiYGvvWCBBIFZBfgzD7DIlOnPeD",
+       0.2,
+       1.0,
+       {
+        "shows_line": "Your cards go in a pocket on the back that nobody sees."
+       }
+      ]
+     ],
+     "Unlike most travel bags, this one just looks like a handbag.": [
+      [
+       "1BHVZu65IFUz5QJqtY1EV3Y_4ICbh-1bJ",
+       0.7,
+       1.0,
+       {
+        "shows_line": "Unlike most travel bags,"
+       }
+      ],
+      [
+       "14wUeiCVzT-0GnaUPOqy3L3AMjzRa32Zb",
+       0.3,
+       1.0,
+       {
+        "shows_line": "this one just looks like a handbag."
+       }
+      ]
+     ],
+     "Crowded sidewalk, both hands free, and your cards sit flat against you.": [
+      [
+       "1mUmRSbAC9euA9r90fBIehdFwmPG1c3wA",
+       0.1,
+       1.0,
+       {
+        "shows_line": "Crowded sidewalk, both hands free,"
+       }
+      ],
+      [
+       "1cDI6dnwlwz-ARmQQ3PfOahefAEy2JYbx",
+       1.0,
+       1.0,
+       {
+        "shows_line": "and your cards sit flat against you."
+       }
+      ]
+     ]
+    }
+   },
+   "est_seconds": 57.2,
+   "project": "P02",
+   "hook_text": "Crowded sidewalk, both hands free, and your cards sit flat against you.",
+   "hook_label": "HANDS FREE",
+   "hook_type": "promise",
+   "opening_shot": [
+    "ai/clips/BR08.mp4",
+    0.0
+   ],
+   "hook_source": "script"
+  },
+  {
+   "name": "LC_261216_HoboBag_Christmas_B078_P03_H1_borrowed",
+   "id": "P03H1",
+   "format": "ugc",
+   "engine": "storyboard",
+   "hook": "H1",
+   "ugc": {
+    "script": "U03",
+    "angle": "borrowed",
+    "words": 181,
+    "structure": "borrowed",
+    "hook": {
+     "type": "warning",
+     "label": "SHE TOOK IT",
+     "feature": null
+    },
+    "alt_hooks": [
+     {
+      "text": "Is your bag missing from the hook by the door again?",
+      "type": "question",
+      "label": "MISSING AGAIN?",
+      "feature": null,
+      "show": [
+       "strap",
+       "home"
+      ]
+     },
+     {
+      "text": "Watch how your daughter wears the bag she called a mom bag.",
+      "type": "promise",
+      "label": "MOM BAG?",
+      "feature": null,
+      "show": [
+       "worn",
+       "outdoor"
+      ]
+     },
+     {
+      "text": "Your daughter comes for lunch and leaves wearing your bag.",
+      "type": "problem",
+      "label": "GONE AGAIN",
+      "feature": null,
+      "show": [
+       "walking",
+       "street"
+      ]
+     }
+    ],
+    "numbers": [],
+    "alt_shots": {
+     "Is your bag missing from the hook by the door again?": [
+      [
+       "16bugUA13UINTh8mGcl237pNZ8KnnVjjA",
+       2.4,
+       1.0,
+       {
+        "shows_line": "Is your bag missing from the hook by the door again?"
+       }
+      ]
+     ],
+     "Watch how your daughter wears the bag she called a mom bag.": [
+      [
+       "13WPNZDUpQdyDm4VKoJezn1StKDv4ixu4",
+       8.2,
+       1.0,
+       {
+        "shows_line": "Watch how your daughter wears the bag she called a mom bag."
+       }
+      ]
+     ],
+     "Your daughter comes for lunch and leaves wearing your bag.": [
+      [
+       "1h07xUSP4fnoUiJXeMRd4Rvr6BHKMIb5m",
+       1.0,
+       1.0,
+       {
+        "shows_line": "Your daughter comes for lunch"
+       }
+      ],
+      [
+       "1JHZhA2ED91gbFlyzXLo7xEHKvjFPGphi",
+       0.3,
+       1.0,
+       {
+        "shows_line": "and leaves wearing your bag."
+       }
+      ]
+     ]
+    }
+   },
+   "est_seconds": 55.9,
+   "project": "P03",
+   "hook_text": "Warning: your daughter will borrow this bag and never give it back.",
+   "hook_label": "SHE TOOK IT",
+   "hook_type": "warning",
+   "opening_shot": [
+    "1OAhxGNCBriMQlQ-0Fc-u_OJViU8yCRfC",
+    0.4
+   ]
+  },
+  {
+   "name": "LC_261216_HoboBag_Christmas_B078_P03_H2_borrowed",
+   "id": "P03H2",
+   "format": "ugc",
+   "engine": "storyboard",
+   "hook": "H2",
+   "ugc": {
+    "script": "U03",
+    "angle": "borrowed",
+    "words": 181,
+    "structure": "borrowed",
+    "hook": {
+     "type": "warning",
+     "label": "SHE TOOK IT",
+     "feature": null
+    },
+    "alt_hooks": [
+     {
+      "text": "Is your bag missing from the hook by the door again?",
+      "type": "question",
+      "label": "MISSING AGAIN?",
+      "feature": null,
+      "show": [
+       "strap",
+       "home"
+      ]
+     },
+     {
+      "text": "Watch how your daughter wears the bag she called a mom bag.",
+      "type": "promise",
+      "label": "MOM BAG?",
+      "feature": null,
+      "show": [
+       "worn",
+       "outdoor"
+      ]
+     },
+     {
+      "text": "Your daughter comes for lunch and leaves wearing your bag.",
+      "type": "problem",
+      "label": "GONE AGAIN",
+      "feature": null,
+      "show": [
+       "walking",
+       "street"
+      ]
+     }
+    ],
+    "numbers": [],
+    "alt_shots": {
+     "Is your bag missing from the hook by the door again?": [
+      [
+       "16bugUA13UINTh8mGcl237pNZ8KnnVjjA",
+       2.4,
+       1.0,
+       {
+        "shows_line": "Is your bag missing from the hook by the door again?"
+       }
+      ]
+     ],
+     "Watch how your daughter wears the bag she called a mom bag.": [
+      [
+       "13WPNZDUpQdyDm4VKoJezn1StKDv4ixu4",
+       8.2,
+       1.0,
+       {
+        "shows_line": "Watch how your daughter wears the bag she called a mom bag."
+       }
+      ]
+     ],
+     "Your daughter comes for lunch and leaves wearing your bag.": [
+      [
+       "1h07xUSP4fnoUiJXeMRd4Rvr6BHKMIb5m",
+       1.0,
+       1.0,
+       {
+        "shows_line": "Your daughter comes for lunch"
+       }
+      ],
+      [
+       "1JHZhA2ED91gbFlyzXLo7xEHKvjFPGphi",
+       0.3,
+       1.0,
+       {
+        "shows_line": "and leaves wearing your bag."
+       }
+      ]
+     ]
+    }
+   },
+   "est_seconds": 55.5,
+   "project": "P03",
+   "hook_text": "Is your bag missing from the hook by the door again?",
+   "hook_label": "MISSING AGAIN?",
+   "hook_type": "question",
+   "opening_shot": [
+    "16bugUA13UINTh8mGcl237pNZ8KnnVjjA",
+    2.4
+   ],
+   "hook_source": "script"
+  },
+  {
+   "name": "LC_261216_HoboBag_Christmas_B078_P03_H3_borrowed",
+   "id": "P03H3",
+   "format": "ugc",
+   "engine": "storyboard",
+   "hook": "H3",
+   "ugc": {
+    "script": "U03",
+    "angle": "borrowed",
+    "words": 181,
+    "structure": "borrowed",
+    "hook": {
+     "type": "warning",
+     "label": "SHE TOOK IT",
+     "feature": null
+    },
+    "alt_hooks": [
+     {
+      "text": "Is your bag missing from the hook by the door again?",
+      "type": "question",
+      "label": "MISSING AGAIN?",
+      "feature": null,
+      "show": [
+       "strap",
+       "home"
+      ]
+     },
+     {
+      "text": "Watch how your daughter wears the bag she called a mom bag.",
+      "type": "promise",
+      "label": "MOM BAG?",
+      "feature": null,
+      "show": [
+       "worn",
+       "outdoor"
+      ]
+     },
+     {
+      "text": "Your daughter comes for lunch and leaves wearing your bag.",
+      "type": "problem",
+      "label": "GONE AGAIN",
+      "feature": null,
+      "show": [
+       "walking",
+       "street"
+      ]
+     }
+    ],
+    "numbers": [],
+    "alt_shots": {
+     "Is your bag missing from the hook by the door again?": [
+      [
+       "16bugUA13UINTh8mGcl237pNZ8KnnVjjA",
+       2.4,
+       1.0,
+       {
+        "shows_line": "Is your bag missing from the hook by the door again?"
+       }
+      ]
+     ],
+     "Watch how your daughter wears the bag she called a mom bag.": [
+      [
+       "13WPNZDUpQdyDm4VKoJezn1StKDv4ixu4",
+       8.2,
+       1.0,
+       {
+        "shows_line": "Watch how your daughter wears the bag she called a mom bag."
+       }
+      ]
+     ],
+     "Your daughter comes for lunch and leaves wearing your bag.": [
+      [
+       "1h07xUSP4fnoUiJXeMRd4Rvr6BHKMIb5m",
+       1.0,
+       1.0,
+       {
+        "shows_line": "Your daughter comes for lunch"
+       }
+      ],
+      [
+       "1JHZhA2ED91gbFlyzXLo7xEHKvjFPGphi",
+       0.3,
+       1.0,
+       {
+        "shows_line": "and leaves wearing your bag."
+       }
+      ]
+     ]
+    }
+   },
+   "est_seconds": 55.9,
+   "project": "P03",
+   "hook_text": "Watch how your daughter wears the bag she called a mom bag.",
+   "hook_label": "MOM BAG?",
+   "hook_type": "promise",
+   "opening_shot": [
+    "13WPNZDUpQdyDm4VKoJezn1StKDv4ixu4",
+    8.2
+   ],
+   "hook_source": "script"
+  },
+  {
+   "name": "LC_261216_HoboBag_Christmas_B078_P03_H4_borrowed",
+   "id": "P03H4",
+   "format": "ugc",
+   "engine": "storyboard",
+   "hook": "H4",
+   "ugc": {
+    "script": "U03",
+    "angle": "borrowed",
+    "words": 181,
+    "structure": "borrowed",
+    "hook": {
+     "type": "warning",
+     "label": "SHE TOOK IT",
+     "feature": null
+    },
+    "alt_hooks": [
+     {
+      "text": "Is your bag missing from the hook by the door again?",
+      "type": "question",
+      "label": "MISSING AGAIN?",
+      "feature": null,
+      "show": [
+       "strap",
+       "home"
+      ]
+     },
+     {
+      "text": "Watch how your daughter wears the bag she called a mom bag.",
+      "type": "promise",
+      "label": "MOM BAG?",
+      "feature": null,
+      "show": [
+       "worn",
+       "outdoor"
+      ]
+     },
+     {
+      "text": "Your daughter comes for lunch and leaves wearing your bag.",
+      "type": "problem",
+      "label": "GONE AGAIN",
+      "feature": null,
+      "show": [
+       "walking",
+       "street"
+      ]
+     }
+    ],
+    "numbers": [],
+    "alt_shots": {
+     "Is your bag missing from the hook by the door again?": [
+      [
+       "16bugUA13UINTh8mGcl237pNZ8KnnVjjA",
+       2.4,
+       1.0,
+       {
+        "shows_line": "Is your bag missing from the hook by the door again?"
+       }
+      ]
+     ],
+     "Watch how your daughter wears the bag she called a mom bag.": [
+      [
+       "13WPNZDUpQdyDm4VKoJezn1StKDv4ixu4",
+       8.2,
+       1.0,
+       {
+        "shows_line": "Watch how your daughter wears the bag she called a mom bag."
+       }
+      ]
+     ],
+     "Your daughter comes for lunch and leaves wearing your bag.": [
+      [
+       "1h07xUSP4fnoUiJXeMRd4Rvr6BHKMIb5m",
+       1.0,
+       1.0,
+       {
+        "shows_line": "Your daughter comes for lunch"
+       }
+      ],
+      [
+       "1JHZhA2ED91gbFlyzXLo7xEHKvjFPGphi",
+       0.3,
+       1.0,
+       {
+        "shows_line": "and leaves wearing your bag."
+       }
+      ]
+     ]
+    }
+   },
+   "est_seconds": 55.2,
+   "project": "P03",
+   "hook_text": "Your daughter comes for lunch and leaves wearing your bag.",
+   "hook_label": "GONE AGAIN",
+   "hook_type": "problem",
+   "opening_shot": [
+    "1h07xUSP4fnoUiJXeMRd4Rvr6BHKMIb5m",
+    1.0
+   ],
+   "hook_source": "script"
+  },
+  {
+   "name": "LC_261216_HoboBag_Christmas_B078_P04_H1_unboxed",
+   "id": "P04H1",
+   "format": "ugc",
+   "engine": "storyboard",
+   "hook": "H1",
+   "ugc": {
+    "script": "U04",
+    "angle": "unboxed",
+    "words": 181,
+    "structure": "gift_reveal",
+    "hook": {
+     "type": "promise",
+     "label": "TWO GOLD ZIPS",
+     "feature": null
+    },
+    "alt_hooks": [
+     {
+      "text": "Know someone whose phone always sinks to the bottom of her bag?",
+      "type": "question",
+      "label": "PHONE SINKS?",
+      "feature": null,
+      "show": [
+       "packing",
+       "inside"
+      ]
+     },
+     {
+      "text": "Most gifts end up in a drawer. This one rides on her shoulder.",
+      "type": "problem",
+      "label": "ON HER SHOULDER",
+      "feature": null,
+      "show": [
+       "walking",
+       "street"
+      ]
+     },
+     {
+      "text": "She'll turn it around and find a hidden pocket on the back.",
+      "type": "promise",
+      "label": "TURN IT AROUND",
+      "feature": null,
+      "show": [
+       "pocket",
+       "zip_hand"
+      ]
+     }
+    ],
+    "numbers": [],
+    "alt_shots": {
+     "Know someone whose phone always sinks to the bottom of her bag?": [
+      [
+       "1audN6qYuCaN5d8O42kyq9HQKU7OUprGH",
+       14.2,
+       1.0,
+       {
+        "fx": "bw",
+        "shows_line": "Know someone whose phone always sinks to the bottom of her bag?"
+       }
+      ]
+     ],
+     "Most gifts end up in a drawer. This one rides on her shoulder.": [
+      [
+       "ai/clips/BR10.mp4",
+       0.0,
+       1.0,
+       {
+        "shows_line": "Most gifts end up in a drawer.",
+        "ai_request": "BR10"
+       }
+      ],
+      [
+       "1lJsFt50wgto7Fv61KsjqKZsPVp-Q80UZ",
+       0.3,
+       1.0,
+       {
+        "shows_line": "This one rides on her shoulder."
+       }
+      ]
+     ],
+     "She'll turn it around and find a hidden pocket on the back.": [
+      [
+       "1f_9Fjvv6B2cnF8Z0lFf__xn_RJEvpLQ0",
+       4.8,
+       1.0,
+       {
+        "shows_line": "She'll turn it around"
+       }
+      ],
+      [
+       "1pwD5FXA8_dLwraTdrWKc0HJ8tZzzDD06",
+       1.0,
+       1.0,
+       {
+        "shows_line": "and find a hidden pocket on the back."
+       }
+      ]
+     ]
+    }
+   },
+   "est_seconds": 55.8,
+   "project": "P04",
+   "hook_text": "She'll open this and find a gold zip on each side.",
+   "hook_label": "TWO GOLD ZIPS",
+   "hook_type": "promise",
+   "opening_shot": [
+    "10uhhKdeKztcGarl-uoLMO4kJk8phF54N",
+    0.9
+   ]
+  },
+  {
+   "name": "LC_261216_HoboBag_Christmas_B078_P04_H2_unboxed",
+   "id": "P04H2",
+   "format": "ugc",
+   "engine": "storyboard",
+   "hook": "H2",
+   "ugc": {
+    "script": "U04",
+    "angle": "unboxed",
+    "words": 181,
+    "structure": "gift_reveal",
+    "hook": {
+     "type": "promise",
+     "label": "TWO GOLD ZIPS",
+     "feature": null
+    },
+    "alt_hooks": [
+     {
+      "text": "Know someone whose phone always sinks to the bottom of her bag?",
+      "type": "question",
+      "label": "PHONE SINKS?",
+      "feature": null,
+      "show": [
+       "packing",
+       "inside"
+      ]
+     },
+     {
+      "text": "Most gifts end up in a drawer. This one rides on her shoulder.",
+      "type": "problem",
+      "label": "ON HER SHOULDER",
+      "feature": null,
+      "show": [
+       "walking",
+       "street"
+      ]
+     },
+     {
+      "text": "She'll turn it around and find a hidden pocket on the back.",
+      "type": "promise",
+      "label": "TURN IT AROUND",
+      "feature": null,
+      "show": [
+       "pocket",
+       "zip_hand"
+      ]
+     }
+    ],
+    "numbers": [],
+    "alt_shots": {
+     "Know someone whose phone always sinks to the bottom of her bag?": [
+      [
+       "1audN6qYuCaN5d8O42kyq9HQKU7OUprGH",
+       14.2,
+       1.0,
+       {
+        "fx": "bw",
+        "shows_line": "Know someone whose phone always sinks to the bottom of her bag?"
+       }
+      ]
+     ],
+     "Most gifts end up in a drawer. This one rides on her shoulder.": [
+      [
+       "ai/clips/BR10.mp4",
+       0.0,
+       1.0,
+       {
+        "shows_line": "Most gifts end up in a drawer.",
+        "ai_request": "BR10"
+       }
+      ],
+      [
+       "1lJsFt50wgto7Fv61KsjqKZsPVp-Q80UZ",
+       0.3,
+       1.0,
+       {
+        "shows_line": "This one rides on her shoulder."
+       }
+      ]
+     ],
+     "She'll turn it around and find a hidden pocket on the back.": [
+      [
+       "1f_9Fjvv6B2cnF8Z0lFf__xn_RJEvpLQ0",
+       4.8,
+       1.0,
+       {
+        "shows_line": "She'll turn it around"
+       }
+      ],
+      [
+       "1pwD5FXA8_dLwraTdrWKc0HJ8tZzzDD06",
+       1.0,
+       1.0,
+       {
+        "shows_line": "and find a hidden pocket on the back."
+       }
+      ]
+     ]
+    }
+   },
+   "est_seconds": 56.2,
+   "project": "P04",
+   "hook_text": "Know someone whose phone always sinks to the bottom of her bag?",
+   "hook_label": "PHONE SINKS?",
+   "hook_type": "question",
+   "opening_shot": [
+    "ai/clips/BR14.mp4",
+    0.0
+   ],
+   "hook_source": "script"
+  },
+  {
+   "name": "LC_261216_HoboBag_Christmas_B078_P04_H3_unboxed",
+   "id": "P04H3",
+   "format": "ugc",
+   "engine": "storyboard",
+   "hook": "H3",
+   "ugc": {
+    "script": "U04",
+    "angle": "unboxed",
+    "words": 181,
+    "structure": "gift_reveal",
+    "hook": {
+     "type": "promise",
+     "label": "TWO GOLD ZIPS",
+     "feature": null
+    },
+    "alt_hooks": [
+     {
+      "text": "Know someone whose phone always sinks to the bottom of her bag?",
+      "type": "question",
+      "label": "PHONE SINKS?",
+      "feature": null,
+      "show": [
+       "packing",
+       "inside"
+      ]
+     },
+     {
+      "text": "Most gifts end up in a drawer. This one rides on her shoulder.",
+      "type": "problem",
+      "label": "ON HER SHOULDER",
+      "feature": null,
+      "show": [
+       "walking",
+       "street"
+      ]
+     },
+     {
+      "text": "She'll turn it around and find a hidden pocket on the back.",
+      "type": "promise",
+      "label": "TURN IT AROUND",
+      "feature": null,
+      "show": [
+       "pocket",
+       "zip_hand"
+      ]
+     }
+    ],
+    "numbers": [],
+    "alt_shots": {
+     "Know someone whose phone always sinks to the bottom of her bag?": [
+      [
+       "1audN6qYuCaN5d8O42kyq9HQKU7OUprGH",
+       14.2,
+       1.0,
+       {
+        "fx": "bw",
+        "shows_line": "Know someone whose phone always sinks to the bottom of her bag?"
+       }
+      ]
+     ],
+     "Most gifts end up in a drawer. This one rides on her shoulder.": [
+      [
+       "ai/clips/BR10.mp4",
+       0.0,
+       1.0,
+       {
+        "shows_line": "Most gifts end up in a drawer.",
+        "ai_request": "BR10"
+       }
+      ],
+      [
+       "1lJsFt50wgto7Fv61KsjqKZsPVp-Q80UZ",
+       0.3,
+       1.0,
+       {
+        "shows_line": "This one rides on her shoulder."
+       }
+      ]
+     ],
+     "She'll turn it around and find a hidden pocket on the back.": [
+      [
+       "1f_9Fjvv6B2cnF8Z0lFf__xn_RJEvpLQ0",
+       4.8,
+       1.0,
+       {
+        "shows_line": "She'll turn it around"
+       }
+      ],
+      [
+       "1pwD5FXA8_dLwraTdrWKc0HJ8tZzzDD06",
+       1.0,
+       1.0,
+       {
+        "shows_line": "and find a hidden pocket on the back."
+       }
+      ]
+     ]
+    }
+   },
+   "est_seconds": 56.5,
+   "project": "P04",
+   "hook_text": "Most gifts end up in a drawer. This one rides on her shoulder.",
+   "hook_label": "ON HER SHOULDER",
+   "hook_type": "problem",
+   "opening_shot": [
+    "ai/clips/BR10.mp4",
+    0.0
+   ],
+   "hook_source": "script"
+  },
+  {
+   "name": "LC_261216_HoboBag_Christmas_B078_P04_H4_unboxed",
+   "id": "P04H4",
+   "format": "ugc",
+   "engine": "storyboard",
+   "hook": "H4",
+   "ugc": {
+    "script": "U04",
+    "angle": "unboxed",
+    "words": 181,
+    "structure": "gift_reveal",
+    "hook": {
+     "type": "promise",
+     "label": "TWO GOLD ZIPS",
+     "feature": null
+    },
+    "alt_hooks": [
+     {
+      "text": "Know someone whose phone always sinks to the bottom of her bag?",
+      "type": "question",
+      "label": "PHONE SINKS?",
+      "feature": null,
+      "show": [
+       "packing",
+       "inside"
+      ]
+     },
+     {
+      "text": "Most gifts end up in a drawer. This one rides on her shoulder.",
+      "type": "problem",
+      "label": "ON HER SHOULDER",
+      "feature": null,
+      "show": [
+       "walking",
+       "street"
+      ]
+     },
+     {
+      "text": "She'll turn it around and find a hidden pocket on the back.",
+      "type": "promise",
+      "label": "TURN IT AROUND",
+      "feature": null,
+      "show": [
+       "pocket",
+       "zip_hand"
+      ]
+     }
+    ],
+    "numbers": [],
+    "alt_shots": {
+     "Know someone whose phone always sinks to the bottom of her bag?": [
+      [
+       "1audN6qYuCaN5d8O42kyq9HQKU7OUprGH",
+       14.2,
+       1.0,
+       {
+        "fx": "bw",
+        "shows_line": "Know someone whose phone always sinks to the bottom of her bag?"
+       }
+      ]
+     ],
+     "Most gifts end up in a drawer. This one rides on her shoulder.": [
+      [
+       "ai/clips/BR10.mp4",
+       0.0,
+       1.0,
+       {
+        "shows_line": "Most gifts end up in a drawer.",
+        "ai_request": "BR10"
+       }
+      ],
+      [
+       "1lJsFt50wgto7Fv61KsjqKZsPVp-Q80UZ",
+       0.3,
+       1.0,
+       {
+        "shows_line": "This one rides on her shoulder."
+       }
+      ]
+     ],
+     "She'll turn it around and find a hidden pocket on the back.": [
+      [
+       "1f_9Fjvv6B2cnF8Z0lFf__xn_RJEvpLQ0",
+       4.8,
+       1.0,
+       {
+        "shows_line": "She'll turn it around"
+       }
+      ],
+      [
+       "1pwD5FXA8_dLwraTdrWKc0HJ8tZzzDD06",
+       1.0,
+       1.0,
+       {
+        "shows_line": "and find a hidden pocket on the back."
+       }
+      ]
+     ]
+    }
+   },
+   "est_seconds": 56.2,
+   "project": "P04",
+   "hook_text": "She'll turn it around and find a hidden pocket on the back.",
+   "hook_label": "TURN IT AROUND",
+   "hook_type": "promise",
+   "opening_shot": [
+    "1f_9Fjvv6B2cnF8Z0lFf__xn_RJEvpLQ0",
+    4.8
+   ],
+   "hook_source": "script"
+  },
+  {
+   "name": "LC_261216_HoboBag_Christmas_B078_P05_H1_designer",
+   "id": "P05H1",
+   "format": "ugc",
+   "engine": "storyboard",
+   "hook": "H1",
+   "ugc": {
+    "script": "U05",
+    "angle": "designer",
+    "words": 204,
+    "structure": "myth_fact",
+    "hook": {
+     "type": "promise",
+     "label": "LOOKS EXPENSIVE",
+     "feature": null
+    },
+    "alt_hooks": [
+     {
+      "text": "Think a bag needs a designer name to look expensive?",
+      "type": "question",
+      "label": "DESIGNER NAME?",
+      "feature": null,
+      "show": [
+       "worn",
+       "walking"
+      ]
+     },
+     {
+      "text": "Before you spend on a designer bag, hold this one first.",
+      "type": "warning",
+      "label": "BEFORE YOU SPEND",
+      "feature": null,
+      "show": [
+       "strap",
+       "leather"
+      ]
+     },
+     {
+      "text": "Soft leather, gold zips, even seams: no designer name needed.",
+      "type": "promise",
+      "label": "NO NAME NEEDED",
+      "feature": null,
+      "show": [
+       "side_zip",
+       "worn"
+      ]
+     }
+    ],
+    "numbers": [],
+    "alt_shots": {
+     "Think a bag needs a designer name to look expensive?": [
+      [
+       "1J6TLYwW_SOJEzXCD09Doaw7w5n_WDVnx",
+       1.6,
+       1.0,
+       {
+        "shows_line": "Think a bag needs a designer name to look expensive?"
+       }
+      ]
+     ],
+     "Before you spend on a designer bag, hold this one first.": [
+      [
+       "19-PoZr5P0ig7n-K8ebaMqOTshi6XbaW9",
+       6.0,
+       1.0,
+       {
+        "shows_line": "Before you spend on a designer bag, hold this one first."
+       }
+      ]
+     ],
+     "Soft leather, gold zips, even seams: no designer name needed.": [
+      [
+       "10P7VEuWg8XrzZjwgFEFYSX8AAAX9Khdj",
+       24.4,
+       1.0,
+       {
+        "shows_line": "Soft leather,"
+       }
+      ],
+      [
+       "1CcakagPN5oiWEneKORpvJblnPYnQvWHI",
+       0.8,
+       1.0,
+       {
+        "shows_line": "gold zips,"
+       }
+      ],
+      [
+       "1w_YUX_1q2U8qOkxfWZHWEn2P-xlJRwZe",
+       7.2,
+       1.0,
+       {
+        "shows_line": "even seams:"
+       }
+      ],
+      [
+       "1lJsFt50wgto7Fv61KsjqKZsPVp-Q80UZ",
+       0.3,
+       1.0,
+       {
+        "shows_line": "no designer name needed."
+       }
+      ]
+     ]
+    }
+   },
+   "est_seconds": 62.6,
+   "project": "P05",
+   "hook_text": "The truth about looking expensive: soft leather and gold zips.",
+   "hook_label": "LOOKS EXPENSIVE",
+   "hook_type": "promise",
+   "opening_shot": [
+    "1GQ2ZD0p_Gjpu6vmjXYAxMCOEJqfX1IL-",
+    2.4
+   ]
+  },
+  {
+   "name": "LC_261216_HoboBag_Christmas_B078_P05_H2_designer",
+   "id": "P05H2",
+   "format": "ugc",
+   "engine": "storyboard",
+   "hook": "H2",
+   "ugc": {
+    "script": "U05",
+    "angle": "designer",
+    "words": 204,
+    "structure": "myth_fact",
+    "hook": {
+     "type": "promise",
+     "label": "LOOKS EXPENSIVE",
+     "feature": null
+    },
+    "alt_hooks": [
+     {
+      "text": "Think a bag needs a designer name to look expensive?",
+      "type": "question",
+      "label": "DESIGNER NAME?",
+      "feature": null,
+      "show": [
+       "worn",
+       "walking"
+      ]
+     },
+     {
+      "text": "Before you spend on a designer bag, hold this one first.",
+      "type": "warning",
+      "label": "BEFORE YOU SPEND",
+      "feature": null,
+      "show": [
+       "strap",
+       "leather"
+      ]
+     },
+     {
+      "text": "Soft leather, gold zips, even seams: no designer name needed.",
+      "type": "promise",
+      "label": "NO NAME NEEDED",
+      "feature": null,
+      "show": [
+       "side_zip",
+       "worn"
+      ]
+     }
+    ],
+    "numbers": [],
+    "alt_shots": {
+     "Think a bag needs a designer name to look expensive?": [
+      [
+       "1J6TLYwW_SOJEzXCD09Doaw7w5n_WDVnx",
+       1.6,
+       1.0,
+       {
+        "shows_line": "Think a bag needs a designer name to look expensive?"
+       }
+      ]
+     ],
+     "Before you spend on a designer bag, hold this one first.": [
+      [
+       "19-PoZr5P0ig7n-K8ebaMqOTshi6XbaW9",
+       6.0,
+       1.0,
+       {
+        "shows_line": "Before you spend on a designer bag, hold this one first."
+       }
+      ]
+     ],
+     "Soft leather, gold zips, even seams: no designer name needed.": [
+      [
+       "10P7VEuWg8XrzZjwgFEFYSX8AAAX9Khdj",
+       24.4,
+       1.0,
+       {
+        "shows_line": "Soft leather,"
+       }
+      ],
+      [
+       "1CcakagPN5oiWEneKORpvJblnPYnQvWHI",
+       0.8,
+       1.0,
+       {
+        "shows_line": "gold zips,"
+       }
+      ],
+      [
+       "1w_YUX_1q2U8qOkxfWZHWEn2P-xlJRwZe",
+       7.2,
+       1.0,
+       {
+        "shows_line": "even seams:"
+       }
+      ],
+      [
+       "1lJsFt50wgto7Fv61KsjqKZsPVp-Q80UZ",
+       0.3,
+       1.0,
+       {
+        "shows_line": "no designer name needed."
+       }
+      ]
+     ]
+    }
+   },
+   "est_seconds": 62.6,
+   "project": "P05",
+   "hook_text": "Think a bag needs a designer name to look expensive?",
+   "hook_label": "DESIGNER NAME?",
+   "hook_type": "question",
+   "opening_shot": [
+    "1J6TLYwW_SOJEzXCD09Doaw7w5n_WDVnx",
+    1.6
+   ],
+   "hook_source": "script"
+  },
+  {
+   "name": "LC_261216_HoboBag_Christmas_B078_P05_H3_designer",
+   "id": "P05H3",
+   "format": "ugc",
+   "engine": "storyboard",
+   "hook": "H3",
+   "ugc": {
+    "script": "U05",
+    "angle": "designer",
+    "words": 204,
+    "structure": "myth_fact",
+    "hook": {
+     "type": "promise",
+     "label": "LOOKS EXPENSIVE",
+     "feature": null
+    },
+    "alt_hooks": [
+     {
+      "text": "Think a bag needs a designer name to look expensive?",
+      "type": "question",
+      "label": "DESIGNER NAME?",
+      "feature": null,
+      "show": [
+       "worn",
+       "walking"
+      ]
+     },
+     {
+      "text": "Before you spend on a designer bag, hold this one first.",
+      "type": "warning",
+      "label": "BEFORE YOU SPEND",
+      "feature": null,
+      "show": [
+       "strap",
+       "leather"
+      ]
+     },
+     {
+      "text": "Soft leather, gold zips, even seams: no designer name needed.",
+      "type": "promise",
+      "label": "NO NAME NEEDED",
+      "feature": null,
+      "show": [
+       "side_zip",
+       "worn"
+      ]
+     }
+    ],
+    "numbers": [],
+    "alt_shots": {
+     "Think a bag needs a designer name to look expensive?": [
+      [
+       "1J6TLYwW_SOJEzXCD09Doaw7w5n_WDVnx",
+       1.6,
+       1.0,
+       {
+        "shows_line": "Think a bag needs a designer name to look expensive?"
+       }
+      ]
+     ],
+     "Before you spend on a designer bag, hold this one first.": [
+      [
+       "19-PoZr5P0ig7n-K8ebaMqOTshi6XbaW9",
+       6.0,
+       1.0,
+       {
+        "shows_line": "Before you spend on a designer bag, hold this one first."
+       }
+      ]
+     ],
+     "Soft leather, gold zips, even seams: no designer name needed.": [
+      [
+       "10P7VEuWg8XrzZjwgFEFYSX8AAAX9Khdj",
+       24.4,
+       1.0,
+       {
+        "shows_line": "Soft leather,"
+       }
+      ],
+      [
+       "1CcakagPN5oiWEneKORpvJblnPYnQvWHI",
+       0.8,
+       1.0,
+       {
+        "shows_line": "gold zips,"
+       }
+      ],
+      [
+       "1w_YUX_1q2U8qOkxfWZHWEn2P-xlJRwZe",
+       7.2,
+       1.0,
+       {
+        "shows_line": "even seams:"
+       }
+      ],
+      [
+       "1lJsFt50wgto7Fv61KsjqKZsPVp-Q80UZ",
+       0.3,
+       1.0,
+       {
+        "shows_line": "no designer name needed."
+       }
+      ]
+     ]
+    }
+   },
+   "est_seconds": 63.0,
+   "project": "P05",
+   "hook_text": "Before you spend on a designer bag, hold this one first.",
+   "hook_label": "BEFORE YOU SPEND",
+   "hook_type": "warning",
+   "opening_shot": [
+    "1zg2CRMvlkQjNlfLzjdEzt-hJG5uwdh6s",
+    3.0
+   ],
+   "hook_source": "script"
+  },
+  {
+   "name": "LC_261216_HoboBag_Christmas_B078_P05_H4_designer",
+   "id": "P05H4",
+   "format": "ugc",
+   "engine": "storyboard",
+   "hook": "H4",
+   "ugc": {
+    "script": "U05",
+    "angle": "designer",
+    "words": 204,
+    "structure": "myth_fact",
+    "hook": {
+     "type": "promise",
+     "label": "LOOKS EXPENSIVE",
+     "feature": null
+    },
+    "alt_hooks": [
+     {
+      "text": "Think a bag needs a designer name to look expensive?",
+      "type": "question",
+      "label": "DESIGNER NAME?",
+      "feature": null,
+      "show": [
+       "worn",
+       "walking"
+      ]
+     },
+     {
+      "text": "Before you spend on a designer bag, hold this one first.",
+      "type": "warning",
+      "label": "BEFORE YOU SPEND",
+      "feature": null,
+      "show": [
+       "strap",
+       "leather"
+      ]
+     },
+     {
+      "text": "Soft leather, gold zips, even seams: no designer name needed.",
+      "type": "promise",
+      "label": "NO NAME NEEDED",
+      "feature": null,
+      "show": [
+       "side_zip",
+       "worn"
+      ]
+     }
+    ],
+    "numbers": [],
+    "alt_shots": {
+     "Think a bag needs a designer name to look expensive?": [
+      [
+       "1J6TLYwW_SOJEzXCD09Doaw7w5n_WDVnx",
+       1.6,
+       1.0,
+       {
+        "shows_line": "Think a bag needs a designer name to look expensive?"
+       }
+      ]
+     ],
+     "Before you spend on a designer bag, hold this one first.": [
+      [
+       "19-PoZr5P0ig7n-K8ebaMqOTshi6XbaW9",
+       6.0,
+       1.0,
+       {
+        "shows_line": "Before you spend on a designer bag, hold this one first."
+       }
+      ]
+     ],
+     "Soft leather, gold zips, even seams: no designer name needed.": [
+      [
+       "10P7VEuWg8XrzZjwgFEFYSX8AAAX9Khdj",
+       24.4,
+       1.0,
+       {
+        "shows_line": "Soft leather,"
+       }
+      ],
+      [
+       "1CcakagPN5oiWEneKORpvJblnPYnQvWHI",
+       0.8,
+       1.0,
+       {
+        "shows_line": "gold zips,"
+       }
+      ],
+      [
+       "1w_YUX_1q2U8qOkxfWZHWEn2P-xlJRwZe",
+       7.2,
+       1.0,
+       {
+        "shows_line": "even seams:"
+       }
+      ],
+      [
+       "1lJsFt50wgto7Fv61KsjqKZsPVp-Q80UZ",
+       0.3,
+       1.0,
+       {
+        "shows_line": "no designer name needed."
+       }
+      ]
+     ]
+    }
+   },
+   "est_seconds": 62.6,
+   "project": "P05",
+   "hook_text": "Soft leather, gold zips, even seams: no designer name needed.",
+   "hook_label": "NO NAME NEEDED",
+   "hook_type": "promise",
+   "opening_shot": [
+    "10P7VEuWg8XrzZjwgFEFYSX8AAAX9Khdj",
+    24.4
+   ],
+   "hook_source": "script"
+  },
+  {
+   "name": "LC_261216_HoboBag_Christmas_B078_P06_H1_yourturn",
+   "id": "P06H1",
+   "format": "ugc",
+   "engine": "storyboard",
+   "hook": "H1",
+   "ugc": {
+    "script": "U06",
+    "angle": "yourturn",
+    "words": 190,
+    "structure": "your_turn",
+    "hook": {
+     "type": "question",
+     "label": "JUST FOR YOU",
+     "feature": null
+    },
+    "alt_hooks": [
+     {
+      "text": "To the woman who buys the nice things for everyone else.",
+      "type": "promise",
+      "label": "YOUR TURN",
+      "feature": null,
+      "show": [
+       "walking",
+       "shop"
+      ]
+     },
+     {
+      "text": "How to put yourself on your own Christmas list.",
+      "type": "promise",
+      "label": "YOUR LIST TOO",
+      "feature": null,
+      "show": [
+       "zip_hand",
+       "packing"
+      ]
+     },
+     {
+      "text": "Presents for everyone on your list, and nothing for you?",
+      "type": "problem",
+      "label": "NOTHING FOR YOU?",
+      "feature": null,
+      "show": [
+       "strap",
+       "home"
+      ]
+     }
+    ],
+    "numbers": [],
+    "alt_shots": {
+     "To the woman who buys the nice things for everyone else.": [
+      [
+       "1NyzIbBW2CLLzo3Wr2z3co67-jV6V9-Lj",
+       3.6,
+       1.0,
+       {
+        "shows_line": "To the woman who buys the nice things for everyone else."
+       }
+      ]
+     ],
+     "How to put yourself on your own Christmas list.": [
+      [
+       "ai/clips/BR12.mp4",
+       0.0,
+       1.0,
+       {
+        "shows_line": "How to put yourself on your own Christmas list.",
+        "ai_request": "BR12"
+       }
+      ]
+     ],
+     "Presents for everyone on your list, and nothing for you?": [
+      [
+       "ai/clips/BR05.mp4",
+       0.0,
+       1.0,
+       {
+        "shows_line": "Presents for everyone on your list, and nothing for you?",
+        "ai_request": "BR05"
+       }
+      ]
+     ]
+    }
+   },
+   "est_seconds": 58.4,
+   "project": "P06",
+   "hook_text": "When did you last buy something nice just for you?",
+   "hook_label": "JUST FOR YOU",
+   "hook_type": "question",
+   "opening_shot": [
+    "1Ud2dhrP5f_E0z2WRMS7yxXJmhTda91-t",
+    17.3
+   ]
+  },
+  {
+   "name": "LC_261216_HoboBag_Christmas_B078_P06_H2_yourturn",
+   "id": "P06H2",
+   "format": "ugc",
+   "engine": "storyboard",
+   "hook": "H2",
+   "ugc": {
+    "script": "U06",
+    "angle": "yourturn",
+    "words": 190,
+    "structure": "your_turn",
+    "hook": {
+     "type": "question",
+     "label": "JUST FOR YOU",
+     "feature": null
+    },
+    "alt_hooks": [
+     {
+      "text": "To the woman who buys the nice things for everyone else.",
+      "type": "promise",
+      "label": "YOUR TURN",
+      "feature": null,
+      "show": [
+       "walking",
+       "shop"
+      ]
+     },
+     {
+      "text": "How to put yourself on your own Christmas list.",
+      "type": "promise",
+      "label": "YOUR LIST TOO",
+      "feature": null,
+      "show": [
+       "zip_hand",
+       "packing"
+      ]
+     },
+     {
+      "text": "Presents for everyone on your list, and nothing for you?",
+      "type": "problem",
+      "label": "NOTHING FOR YOU?",
+      "feature": null,
+      "show": [
+       "strap",
+       "home"
+      ]
+     }
+    ],
+    "numbers": [],
+    "alt_shots": {
+     "To the woman who buys the nice things for everyone else.": [
+      [
+       "1NyzIbBW2CLLzo3Wr2z3co67-jV6V9-Lj",
+       3.6,
+       1.0,
+       {
+        "shows_line": "To the woman who buys the nice things for everyone else."
+       }
+      ]
+     ],
+     "How to put yourself on your own Christmas list.": [
+      [
+       "ai/clips/BR12.mp4",
+       0.0,
+       1.0,
+       {
+        "shows_line": "How to put yourself on your own Christmas list.",
+        "ai_request": "BR12"
+       }
+      ]
+     ],
+     "Presents for everyone on your list, and nothing for you?": [
+      [
+       "ai/clips/BR05.mp4",
+       0.0,
+       1.0,
+       {
+        "shows_line": "Presents for everyone on your list, and nothing for you?",
+        "ai_request": "BR05"
+       }
+      ]
+     ]
+    }
+   },
+   "est_seconds": 58.8,
+   "project": "P06",
+   "hook_text": "To the woman who buys the nice things for everyone else.",
+   "hook_label": "YOUR TURN",
+   "hook_type": "promise",
+   "opening_shot": [
+    "ai/clips/BR15.mp4",
+    0.0
+   ],
+   "hook_source": "script"
+  },
+  {
+   "name": "LC_261216_HoboBag_Christmas_B078_P06_H3_yourturn",
+   "id": "P06H3",
+   "format": "ugc",
+   "engine": "storyboard",
+   "hook": "H3",
+   "ugc": {
+    "script": "U06",
+    "angle": "yourturn",
+    "words": 190,
+    "structure": "your_turn",
+    "hook": {
+     "type": "question",
+     "label": "JUST FOR YOU",
+     "feature": null
+    },
+    "alt_hooks": [
+     {
+      "text": "To the woman who buys the nice things for everyone else.",
+      "type": "promise",
+      "label": "YOUR TURN",
+      "feature": null,
+      "show": [
+       "walking",
+       "shop"
+      ]
+     },
+     {
+      "text": "How to put yourself on your own Christmas list.",
+      "type": "promise",
+      "label": "YOUR LIST TOO",
+      "feature": null,
+      "show": [
+       "zip_hand",
+       "packing"
+      ]
+     },
+     {
+      "text": "Presents for everyone on your list, and nothing for you?",
+      "type": "problem",
+      "label": "NOTHING FOR YOU?",
+      "feature": null,
+      "show": [
+       "strap",
+       "home"
+      ]
+     }
+    ],
+    "numbers": [],
+    "alt_shots": {
+     "To the woman who buys the nice things for everyone else.": [
+      [
+       "1NyzIbBW2CLLzo3Wr2z3co67-jV6V9-Lj",
+       3.6,
+       1.0,
+       {
+        "shows_line": "To the woman who buys the nice things for everyone else."
+       }
+      ]
+     ],
+     "How to put yourself on your own Christmas list.": [
+      [
+       "ai/clips/BR12.mp4",
+       0.0,
+       1.0,
+       {
+        "shows_line": "How to put yourself on your own Christmas list.",
+        "ai_request": "BR12"
+       }
+      ]
+     ],
+     "Presents for everyone on your list, and nothing for you?": [
+      [
+       "ai/clips/BR05.mp4",
+       0.0,
+       1.0,
+       {
+        "shows_line": "Presents for everyone on your list, and nothing for you?",
+        "ai_request": "BR05"
+       }
+      ]
+     ]
+    }
+   },
+   "est_seconds": 58.4,
+   "project": "P06",
+   "hook_text": "Presents for everyone on your list, and nothing for you?",
+   "hook_label": "NOTHING FOR YOU?",
+   "hook_type": "problem",
+   "opening_shot": [
+    "ai/clips/BR05.mp4",
+    0.0
+   ],
+   "hook_source": "script"
+  },
+  {
+   "name": "LC_261216_HoboBag_Christmas_B078_P06_H4_yourturn",
+   "id": "P06H4",
+   "format": "ugc",
+   "engine": "storyboard",
+   "hook": "H4",
+   "ugc": {
+    "script": "U06",
+    "angle": "yourturn",
+    "words": 190,
+    "structure": "your_turn",
+    "hook": {
+     "type": "question",
+     "label": "JUST FOR YOU",
+     "feature": null
+    },
+    "alt_hooks": [
+     {
+      "text": "To the woman who buys the nice things for everyone else.",
+      "type": "promise",
+      "label": "YOUR TURN",
+      "feature": null,
+      "show": [
+       "walking",
+       "shop"
+      ]
+     },
+     {
+      "text": "How to put yourself on your own Christmas list.",
+      "type": "promise",
+      "label": "YOUR LIST TOO",
+      "feature": null,
+      "show": [
+       "zip_hand",
+       "packing"
+      ]
+     },
+     {
+      "text": "Presents for everyone on your list, and nothing for you?",
+      "type": "problem",
+      "label": "NOTHING FOR YOU?",
+      "feature": null,
+      "show": [
+       "strap",
+       "home"
+      ]
+     }
+    ],
+    "numbers": [],
+    "alt_shots": {
+     "To the woman who buys the nice things for everyone else.": [
+      [
+       "1NyzIbBW2CLLzo3Wr2z3co67-jV6V9-Lj",
+       3.6,
+       1.0,
+       {
+        "shows_line": "To the woman who buys the nice things for everyone else."
+       }
+      ]
+     ],
+     "How to put yourself on your own Christmas list.": [
+      [
+       "ai/clips/BR12.mp4",
+       0.0,
+       1.0,
+       {
+        "shows_line": "How to put yourself on your own Christmas list.",
+        "ai_request": "BR12"
+       }
+      ]
+     ],
+     "Presents for everyone on your list, and nothing for you?": [
+      [
+       "ai/clips/BR05.mp4",
+       0.0,
+       1.0,
+       {
+        "shows_line": "Presents for everyone on your list, and nothing for you?",
+        "ai_request": "BR05"
+       }
+      ]
+     ]
+    }
+   },
+   "est_seconds": 58.0,
+   "project": "P06",
+   "hook_text": "How to put yourself on your own Christmas list.",
+   "hook_label": "YOUR LIST TOO",
+   "hook_type": "promise",
+   "opening_shot": [
+    "ai/clips/BR12.mp4",
+    0.0
+   ],
+   "hook_source": "script"
+  },
+  {
+   "name": "LC_261216_HoboBag_Christmas_B078_P07_H1_everyday",
+   "id": "P07H1",
+   "format": "ugc",
+   "engine": "storyboard",
+   "hook": "H1",
+   "ugc": {
+    "script": "U07",
+    "angle": "everyday",
+    "words": 189,
+    "structure": "one_thing",
+    "hook": {
+     "type": "promise",
+     "label": "ONE THING",
+     "feature": null
+    },
+    "alt_hooks": [
+     {
+      "text": "Saving your nicest things for a special day that never comes?",
+      "type": "question",
+      "label": "SAVED FOR LATER?",
+      "feature": null,
+      "show": [
+       "worn",
+       "walking"
+      ]
+     },
+     {
+      "text": "This hobo bag belongs on your shoulder, not in your closet.",
+      "type": "promise",
+      "label": "NOT THE CLOSET",
+      "feature": null,
+      "show": [
+       "strap",
+       "worn"
+      ]
+     },
+     {
+      "text": "Keys sinking at the front door? I gave them their own zip.",
+      "type": "problem",
+      "label": "ZIP FOR KEYS",
+      "feature": null,
+      "show": [
+       "side_zip",
+       "door"
+      ]
+     }
+    ],
+    "numbers": [],
+    "alt_shots": {
+     "Saving your nicest things for a special day that never comes?": [
+      [
+       "1Ud2dhrP5f_E0z2WRMS7yxXJmhTda91-t",
+       17.3,
+       1.0,
+       {
+        "shows_line": "Saving your nicest things for a special day that never comes?"
+       }
+      ]
+     ],
+     "This hobo bag belongs on your shoulder, not in your closet.": [
+      [
+       "1HnsDPkkZX-lOWpGopf_hxxNmC_sMXx6g",
+       0.3,
+       1.0,
+       {
+        "shows_line": "This hobo bag belongs on your shoulder, not in your closet."
+       }
+      ]
+     ],
+     "Keys sinking at the front door? I gave them their own zip.": [
+      [
+       "1JlS7-GlKLkqklk0xTO2jwXZ2VezE4us4",
+       2.0,
+       1.0,
+       {
+        "fx": "bw",
+        "shows_line": "Keys sinking at the front door?"
+       }
+      ],
+      [
+       "10uhhKdeKztcGarl-uoLMO4kJk8phF54N",
+       6.6,
+       1.0,
+       {
+        "shows_line": "I gave them their own zip."
+       }
+      ]
+     ]
+    }
+   },
+   "est_seconds": 58.1,
+   "project": "P07",
+   "hook_text": "One thing I ask of everyone who buys this bag: carry it.",
+   "hook_label": "ONE THING",
+   "hook_type": "promise",
+   "opening_shot": [
+    "1Ud2dhrP5f_E0z2WRMS7yxXJmhTda91-t",
+    17.3
+   ]
+  },
+  {
+   "name": "LC_261216_HoboBag_Christmas_B078_P07_H2_everyday",
+   "id": "P07H2",
+   "format": "ugc",
+   "engine": "storyboard",
+   "hook": "H2",
+   "ugc": {
+    "script": "U07",
+    "angle": "everyday",
+    "words": 189,
+    "structure": "one_thing",
+    "hook": {
+     "type": "promise",
+     "label": "ONE THING",
+     "feature": null
+    },
+    "alt_hooks": [
+     {
+      "text": "Saving your nicest things for a special day that never comes?",
+      "type": "question",
+      "label": "SAVED FOR LATER?",
+      "feature": null,
+      "show": [
+       "worn",
+       "walking"
+      ]
+     },
+     {
+      "text": "This hobo bag belongs on your shoulder, not in your closet.",
+      "type": "promise",
+      "label": "NOT THE CLOSET",
+      "feature": null,
+      "show": [
+       "strap",
+       "worn"
+      ]
+     },
+     {
+      "text": "Keys sinking at the front door? I gave them their own zip.",
+      "type": "problem",
+      "label": "ZIP FOR KEYS",
+      "feature": null,
+      "show": [
+       "side_zip",
+       "door"
+      ]
+     }
+    ],
+    "numbers": [],
+    "alt_shots": {
+     "Saving your nicest things for a special day that never comes?": [
+      [
+       "1Ud2dhrP5f_E0z2WRMS7yxXJmhTda91-t",
+       17.3,
+       1.0,
+       {
+        "shows_line": "Saving your nicest things for a special day that never comes?"
+       }
+      ]
+     ],
+     "This hobo bag belongs on your shoulder, not in your closet.": [
+      [
+       "1HnsDPkkZX-lOWpGopf_hxxNmC_sMXx6g",
+       0.3,
+       1.0,
+       {
+        "shows_line": "This hobo bag belongs on your shoulder, not in your closet."
+       }
+      ]
+     ],
+     "Keys sinking at the front door? I gave them their own zip.": [
+      [
+       "1JlS7-GlKLkqklk0xTO2jwXZ2VezE4us4",
+       2.0,
+       1.0,
+       {
+        "fx": "bw",
+        "shows_line": "Keys sinking at the front door?"
+       }
+      ],
+      [
+       "10uhhKdeKztcGarl-uoLMO4kJk8phF54N",
+       6.6,
+       1.0,
+       {
+        "shows_line": "I gave them their own zip."
+       }
+      ]
+     ]
+    }
+   },
+   "est_seconds": 57.7,
+   "project": "P07",
+   "hook_text": "Saving your nicest things for a special day that never comes?",
+   "hook_label": "SAVED FOR LATER?",
+   "hook_type": "question",
+   "opening_shot": [
+    "1dDMmLhBkEZ8RBxyM7Wy-1m-6fdKPzpet",
+    1.0
+   ],
+   "hook_source": "script"
+  },
+  {
+   "name": "LC_261216_HoboBag_Christmas_B078_P07_H3_everyday",
+   "id": "P07H3",
+   "format": "ugc",
+   "engine": "storyboard",
+   "hook": "H3",
+   "ugc": {
+    "script": "U07",
+    "angle": "everyday",
+    "words": 189,
+    "structure": "one_thing",
+    "hook": {
+     "type": "promise",
+     "label": "ONE THING",
+     "feature": null
+    },
+    "alt_hooks": [
+     {
+      "text": "Saving your nicest things for a special day that never comes?",
+      "type": "question",
+      "label": "SAVED FOR LATER?",
+      "feature": null,
+      "show": [
+       "worn",
+       "walking"
+      ]
+     },
+     {
+      "text": "This hobo bag belongs on your shoulder, not in your closet.",
+      "type": "promise",
+      "label": "NOT THE CLOSET",
+      "feature": null,
+      "show": [
+       "strap",
+       "worn"
+      ]
+     },
+     {
+      "text": "Keys sinking at the front door? I gave them their own zip.",
+      "type": "problem",
+      "label": "ZIP FOR KEYS",
+      "feature": null,
+      "show": [
+       "side_zip",
+       "door"
+      ]
+     }
+    ],
+    "numbers": [],
+    "alt_shots": {
+     "Saving your nicest things for a special day that never comes?": [
+      [
+       "1Ud2dhrP5f_E0z2WRMS7yxXJmhTda91-t",
+       17.3,
+       1.0,
+       {
+        "shows_line": "Saving your nicest things for a special day that never comes?"
+       }
+      ]
+     ],
+     "This hobo bag belongs on your shoulder, not in your closet.": [
+      [
+       "1HnsDPkkZX-lOWpGopf_hxxNmC_sMXx6g",
+       0.3,
+       1.0,
+       {
+        "shows_line": "This hobo bag belongs on your shoulder, not in your closet."
+       }
+      ]
+     ],
+     "Keys sinking at the front door? I gave them their own zip.": [
+      [
+       "1JlS7-GlKLkqklk0xTO2jwXZ2VezE4us4",
+       2.0,
+       1.0,
+       {
+        "fx": "bw",
+        "shows_line": "Keys sinking at the front door?"
+       }
+      ],
+      [
+       "10uhhKdeKztcGarl-uoLMO4kJk8phF54N",
+       6.6,
+       1.0,
+       {
+        "shows_line": "I gave them their own zip."
+       }
+      ]
+     ]
+    }
+   },
+   "est_seconds": 58.1,
+   "project": "P07",
+   "hook_text": "Keys sinking at the front door? I gave them their own zip.",
+   "hook_label": "ZIP FOR KEYS",
+   "hook_type": "problem",
+   "opening_shot": [
+    "ai/clips/BR14.mp4",
+    0.0
+   ],
+   "hook_source": "script"
+  },
+  {
+   "name": "LC_261216_HoboBag_Christmas_B078_P07_H4_everyday",
+   "id": "P07H4",
+   "format": "ugc",
+   "engine": "storyboard",
+   "hook": "H4",
+   "ugc": {
+    "script": "U07",
+    "angle": "everyday",
+    "words": 189,
+    "structure": "one_thing",
+    "hook": {
+     "type": "promise",
+     "label": "ONE THING",
+     "feature": null
+    },
+    "alt_hooks": [
+     {
+      "text": "Saving your nicest things for a special day that never comes?",
+      "type": "question",
+      "label": "SAVED FOR LATER?",
+      "feature": null,
+      "show": [
+       "worn",
+       "walking"
+      ]
+     },
+     {
+      "text": "This hobo bag belongs on your shoulder, not in your closet.",
+      "type": "promise",
+      "label": "NOT THE CLOSET",
+      "feature": null,
+      "show": [
+       "strap",
+       "worn"
+      ]
+     },
+     {
+      "text": "Keys sinking at the front door? I gave them their own zip.",
+      "type": "problem",
+      "label": "ZIP FOR KEYS",
+      "feature": null,
+      "show": [
+       "side_zip",
+       "door"
+      ]
+     }
+    ],
+    "numbers": [],
+    "alt_shots": {
+     "Saving your nicest things for a special day that never comes?": [
+      [
+       "1Ud2dhrP5f_E0z2WRMS7yxXJmhTda91-t",
+       17.3,
+       1.0,
+       {
+        "shows_line": "Saving your nicest things for a special day that never comes?"
+       }
+      ]
+     ],
+     "This hobo bag belongs on your shoulder, not in your closet.": [
+      [
+       "1HnsDPkkZX-lOWpGopf_hxxNmC_sMXx6g",
+       0.3,
+       1.0,
+       {
+        "shows_line": "This hobo bag belongs on your shoulder, not in your closet."
+       }
+      ]
+     ],
+     "Keys sinking at the front door? I gave them their own zip.": [
+      [
+       "1JlS7-GlKLkqklk0xTO2jwXZ2VezE4us4",
+       2.0,
+       1.0,
+       {
+        "fx": "bw",
+        "shows_line": "Keys sinking at the front door?"
+       }
+      ],
+      [
+       "10uhhKdeKztcGarl-uoLMO4kJk8phF54N",
+       6.6,
+       1.0,
+       {
+        "shows_line": "I gave them their own zip."
+       }
+      ]
+     ]
+    }
+   },
+   "est_seconds": 57.7,
+   "project": "P07",
+   "hook_text": "This hobo bag belongs on your shoulder, not in your closet.",
+   "hook_label": "NOT THE CLOSET",
+   "hook_type": "promise",
+   "opening_shot": [
+    "1HnsDPkkZX-lOWpGopf_hxxNmC_sMXx6g",
+    0.3
+   ],
+   "hook_source": "script"
+  }
+ ],
+ "tts_lines": 72,
+ "tts_dupes": {},
+ "est_credits": 93.2,
+ "budget": 1000.0,
+ "colour_images": {
+  "Dark Sienna": "/tmp/run/wk3-hobo/site/hobo_bag_colour_dark_sienna.jpg",
+  "Galaxy Black": "/tmp/run/wk3-hobo/site/hobo_bag_colour_galaxy_black.jpg",
+  "Blue": "/tmp/run/wk3-hobo/site/hobo_bag_colour_blue.jpg",
+  "Grey": "/tmp/run/wk3-hobo/site/hobo_bag_colour_grey.jpg",
+  "Burgundy": "/tmp/run/wk3-hobo/site/hobo_bag_colour_burgundy.jpg",
+  "Red": "/tmp/run/wk3-hobo/site/hobo_bag_colour_red.jpg"
+ },
+ "packshots": [
+  "/tmp/run/wk3-hobo/site/hobo_bag_colour_dark_sienna.jpg",
+  "/tmp/run/wk3-hobo/site/hobo_bag_colour_galaxy_black.jpg",
+  "/tmp/run/wk3-hobo/site/hobo_bag_colour_blue.jpg",
+  "/tmp/run/wk3-hobo/site/hobo_bag_colour_grey.jpg",
+  "/tmp/run/wk3-hobo/site/hobo_bag_colour_burgundy.jpg",
+  "/tmp/run/wk3-hobo/site/hobo_bag_colour_red.jpg"
+ ],
+ "brief": null,
+ "winners_source": null,
+ "winners_note": null,
+ "winners_used": [],
+ "unmatched_winners": [],
+ "warnings": [
+  "Hobo Bag: reviews [7, 8, 9, 10, 6] left out: reviews.json does not say they are about this bag (Julian 2026-11-19: quotes only from reviews of the bag in the ad)",
+  "ideas: playbook hook_formula: P01 H1: \"This might be the most organized bag you'll ever carry.\" follows none of the rulebook's hook formulas (how to, a question, a number, a warning, a contrast, watch, a moment, at last, the truth about, imagine, if you, who else, hidden, the offer)",
+  "ideas: playbook hook_concrete: P03 H1: 'Warning: your daughter will borrow this bag and never give it back.' names nothing a picture can show and no number: the opening shot cannot prove it",
+  "ideas: playbook hook_third_person: P03 H3: 'Watch how your daughter wears the bag she called a mom bag.' talks about 'her' / 'him': the viewer is 'you'",
+  "ideas: playbook hook_formula: P03 H4: 'Your daughter comes for lunch and leaves wearing your bag.' follows none of the rulebook's hook formulas (how to, a question, a number, a warning, a contrast, watch, a moment, at last, the truth about, imagine, if you, who else, hidden, the offer)",
+  "ideas: playbook hook_formula: P04 H1: \"She'll open this and find a gold zip on each side.\" follows none of the rulebook's hook formulas (how to, a question, a number, a warning, a contrast, watch, a moment, at last, the truth about, imagine, if you, who else, hidden, the offer)",
+  "ideas: playbook hook_3s: P04 H3: 13 words: about 3.9 s spoken; the hook should land inside the first 3 s (about 12 words)",
+  "ideas: playbook hook_formula: P04 H3: 'Most gifts end up in a drawer. This one rides on her shoulder.' follows none of the rulebook's hook formulas (how to, a question, a number, a warning, a contrast, watch, a moment, at last, the truth about, imagine, if you, who else, hidden, the offer)",
+  "ideas: playbook hook_concrete: P05 H2: 'Think a bag needs a designer name to look expensive?' names nothing a picture can show and no number: the opening shot cannot prove it",
+  "ideas: playbook hook_concrete: P05 H3: 'Before you spend on a designer bag, hold this one first.' names nothing a picture can show and no number: the opening shot cannot prove it",
+  "ideas: playbook hook_formula: P05 H4: 'Soft leather, gold zips, even seams: no designer name needed.' follows none of the rulebook's hook formulas (how to, a question, a number, a warning, a contrast, watch, a moment, at last, the truth about, imagine, if you, who else, hidden, the offer)",
+  "ideas: playbook hook_concrete: P06 H1: 'When did you last buy something nice just for you?' names nothing a picture can show and no number: the opening shot cannot prove it",
+  "ideas: playbook hook_concrete: P06 H3: 'How to put yourself on your own Christmas list.' names nothing a picture can show and no number: the opening shot cannot prove it",
+  "ideas: playbook hook_formula: P07 H3: 'This hobo bag belongs on your shoulder, not in your closet.' follows none of the rulebook's hook formulas (how to, a question, a number, a warning, a contrast, watch, a moment, at last, the truth about, imagine, if you, who else, hidden, the offer)",
+  "Hobo Bag has 12 earlier batch(es) in the novelty log: the statics start 12 step(s) further in their photo / headline cycle (other photos and captions than before)",
+  "P02: hook types repeat (question, promise, problem, promise)",
+  "P04: hook types repeat (promise, question, problem, promise)",
+  "P05: hook types repeat (promise, question, warning, promise)",
+  "P06: hook types repeat (question, promise, problem, promise)",
+  "P07: hook types repeat (promise, question, problem, promise)"
+ ],
+ "winner_reviews": false,
+ "seed": 1,
+ "hooks": 4,
+ "pipeline": "catalog",
+ "video_format": "ugc",
+ "ugc_numbers": [],
+ "voice": {
+  "voice_type": "element",
+  "voice_id": "241459b6-b4e8-4a2a-9868-da8bcdcd0558",
+  "speed": 1.0
+ },
+ "projects": [
+  {
+   "id": "P01",
+   "from_id": "V01",
+   "angle": "organized",
+   "engine": "storyboard",
+   "format": "ugc",
+   "hooks": [
+    {
+     "hook": "H1",
+     "id": "P01H1",
+     "name": "LC_261216_HoboBag_Christmas_B078_P01_H1_organized",
+     "hook_text": "This might be the most organized bag you'll ever carry.",
+     "label": "MOST ORGANIZED",
+     "type": "superlative",
+     "shot": [
+      "1f7GnzS0MEhMODNOxh34xkeJ28bjzWR9x",
+      0.3
+     ],
+     "est_seconds": 59.3
+    },
+    {
+     "hook": "H2",
+     "id": "P01H2",
+     "name": "LC_261216_HoboBag_Christmas_B078_P01_H2_organized",
+     "hook_text": "Coffee in one hand, and your card's at the bottom again?",
+     "label": "CARD LOST?",
+     "type": "question",
+     "shot": [
+      "1yFMCtT9SSE0_GMq6orEHoHL1JEKAJ1x9",
+      3.2
+     ],
+     "est_seconds": 59.7
+    },
+    {
+     "hook": "H3",
+     "id": "P01H3",
+     "name": "LC_261216_HoboBag_Christmas_B078_P01_H3_organized",
+     "hook_text": "Most bags turn into one big pile by lunch. Watch this one.",
+     "label": "NO MORE PILE",
+     "type": "problem",
+     "shot": [
+      "11CJ79tF3sbQAlDvI8JIsjJIyTbyGdVjm",
+      12.6
+     ],
+     "est_seconds": 60.0
+    },
+    {
+     "hook": "H4",
+     "id": "P01H4",
+     "name": "LC_261216_HoboBag_Christmas_B078_P01_H4_organized",
+     "hook_text": "Car, cafe, shops, home: one bag, and everything stays in its place.",
+     "label": "ALL IN PLACE",
+     "type": "promise",
+     "shot": [
+      "1uaFFQN2BDs_Mx3G9QUtl2_B2LRLtGd1R",
+      0.9
+     ],
+     "est_seconds": 60.0
+    }
+   ]
+  },
+  {
+   "id": "P02",
+   "from_id": "V02",
+   "angle": "notgear",
+   "engine": "storyboard",
+   "format": "ugc",
+   "hooks": [
+    {
+     "hook": "H1",
+     "id": "P02H1",
+     "name": "LC_261216_HoboBag_Christmas_B078_P02_H1_notgear",
+     "hook_text": "Thought a safe bag had to look like travel gear?",
+     "label": "TRAVEL GEAR?",
+     "type": "question",
+     "shot": [
+      "1n7DqtmIasEkSdk0PXJqhYF9MJSL7RTiI",
+      0.0
+     ],
+     "est_seconds": 56.5
+    },
+    {
+     "hook": "H2",
+     "id": "P02H2",
+     "name": "LC_261216_HoboBag_Christmas_B078_P02_H2_notgear",
+     "hook_text": "Your cards go in a pocket on the back that nobody sees.",
+     "label": "ON THE BACK",
+     "type": "promise",
+     "shot": [
+      "1ZgpbxwiYGvvWCBBIFZBfgzD7DIlOnPeD",
+      0.2
+     ],
+     "est_seconds": 57.2
+    },
+    {
+     "hook": "H3",
+     "id": "P02H3",
+     "name": "LC_261216_HoboBag_Christmas_B078_P02_H3_notgear",
+     "hook_text": "Unlike most travel bags, this one just looks like a handbag.",
+     "label": "JUST A HANDBAG",
+     "type": "problem",
+     "shot": [
+      "1BHVZu65IFUz5QJqtY1EV3Y_4ICbh-1bJ",
+      0.7
+     ],
+     "est_seconds": 57.2
+    },
+    {
+     "hook": "H4",
+     "id": "P02H4",
+     "name": "LC_261216_HoboBag_Christmas_B078_P02_H4_notgear",
+     "hook_text": "Crowded sidewalk, both hands free, and your cards sit flat against you.",
+     "label": "HANDS FREE",
+     "type": "promise",
+     "shot": [
+      "1mUmRSbAC9euA9r90fBIehdFwmPG1c3wA",
+      0.1
+     ],
+     "est_seconds": 57.2
+    }
+   ]
+  },
+  {
+   "id": "P03",
+   "from_id": "V03",
+   "angle": "borrowed",
+   "engine": "storyboard",
+   "format": "ugc",
+   "hooks": [
+    {
+     "hook": "H1",
+     "id": "P03H1",
+     "name": "LC_261216_HoboBag_Christmas_B078_P03_H1_borrowed",
+     "hook_text": "Warning: your daughter will borrow this bag and never give it back.",
+     "label": "SHE TOOK IT",
+     "type": "warning",
+     "shot": [
+      "1OAhxGNCBriMQlQ-0Fc-u_OJViU8yCRfC",
+      0.4
+     ],
+     "est_seconds": 55.9
+    },
+    {
+     "hook": "H2",
+     "id": "P03H2",
+     "name": "LC_261216_HoboBag_Christmas_B078_P03_H2_borrowed",
+     "hook_text": "Is your bag missing from the hook by the door again?",
+     "label": "MISSING AGAIN?",
+     "type": "question",
+     "shot": [
+      "16bugUA13UINTh8mGcl237pNZ8KnnVjjA",
+      2.4
+     ],
+     "est_seconds": 55.5
+    },
+    {
+     "hook": "H3",
+     "id": "P03H3",
+     "name": "LC_261216_HoboBag_Christmas_B078_P03_H3_borrowed",
+     "hook_text": "Watch how your daughter wears the bag she called a mom bag.",
+     "label": "MOM BAG?",
+     "type": "promise",
+     "shot": [
+      "13WPNZDUpQdyDm4VKoJezn1StKDv4ixu4",
+      8.2
+     ],
+     "est_seconds": 55.9
+    },
+    {
+     "hook": "H4",
+     "id": "P03H4",
+     "name": "LC_261216_HoboBag_Christmas_B078_P03_H4_borrowed",
+     "hook_text": "Your daughter comes for lunch and leaves wearing your bag.",
+     "label": "GONE AGAIN",
+     "type": "problem",
+     "shot": [
+      "1h07xUSP4fnoUiJXeMRd4Rvr6BHKMIb5m",
+      1.0
+     ],
+     "est_seconds": 55.2
+    }
+   ]
+  },
+  {
+   "id": "P04",
+   "from_id": "V04",
+   "angle": "unboxed",
+   "engine": "storyboard",
+   "format": "ugc",
+   "hooks": [
+    {
+     "hook": "H1",
+     "id": "P04H1",
+     "name": "LC_261216_HoboBag_Christmas_B078_P04_H1_unboxed",
+     "hook_text": "She'll open this and find a gold zip on each side.",
+     "label": "TWO GOLD ZIPS",
+     "type": "promise",
+     "shot": [
+      "10uhhKdeKztcGarl-uoLMO4kJk8phF54N",
+      0.9
+     ],
+     "est_seconds": 55.8
+    },
+    {
+     "hook": "H2",
+     "id": "P04H2",
+     "name": "LC_261216_HoboBag_Christmas_B078_P04_H2_unboxed",
+     "hook_text": "Know someone whose phone always sinks to the bottom of her bag?",
+     "label": "PHONE SINKS?",
+     "type": "question",
+     "shot": [
+      "1audN6qYuCaN5d8O42kyq9HQKU7OUprGH",
+      14.2
+     ],
+     "est_seconds": 56.2
+    },
+    {
+     "hook": "H3",
+     "id": "P04H3",
+     "name": "LC_261216_HoboBag_Christmas_B078_P04_H3_unboxed",
+     "hook_text": "Most gifts end up in a drawer. This one rides on her shoulder.",
+     "label": "ON HER SHOULDER",
+     "type": "problem",
+     "shot": [
+      "ai/clips/BR10.mp4",
+      0.0
+     ],
+     "est_seconds": 56.5
+    },
+    {
+     "hook": "H4",
+     "id": "P04H4",
+     "name": "LC_261216_HoboBag_Christmas_B078_P04_H4_unboxed",
+     "hook_text": "She'll turn it around and find a hidden pocket on the back.",
+     "label": "TURN IT AROUND",
+     "type": "promise",
+     "shot": [
+      "1f_9Fjvv6B2cnF8Z0lFf__xn_RJEvpLQ0",
+      4.8
+     ],
+     "est_seconds": 56.2
+    }
+   ]
+  },
+  {
+   "id": "P05",
+   "from_id": "V05",
+   "angle": "designer",
+   "engine": "storyboard",
+   "format": "ugc",
+   "hooks": [
+    {
+     "hook": "H1",
+     "id": "P05H1",
+     "name": "LC_261216_HoboBag_Christmas_B078_P05_H1_designer",
+     "hook_text": "The truth about looking expensive: soft leather and gold zips.",
+     "label": "LOOKS EXPENSIVE",
+     "type": "promise",
+     "shot": [
+      "1GQ2ZD0p_Gjpu6vmjXYAxMCOEJqfX1IL-",
+      2.4
+     ],
+     "est_seconds": 62.6
+    },
+    {
+     "hook": "H2",
+     "id": "P05H2",
+     "name": "LC_261216_HoboBag_Christmas_B078_P05_H2_designer",
+     "hook_text": "Think a bag needs a designer name to look expensive?",
+     "label": "DESIGNER NAME?",
+     "type": "question",
+     "shot": [
+      "1J6TLYwW_SOJEzXCD09Doaw7w5n_WDVnx",
+      1.6
+     ],
+     "est_seconds": 62.6
+    },
+    {
+     "hook": "H3",
+     "id": "P05H3",
+     "name": "LC_261216_HoboBag_Christmas_B078_P05_H3_designer",
+     "hook_text": "Before you spend on a designer bag, hold this one first.",
+     "label": "BEFORE YOU SPEND",
+     "type": "warning",
+     "shot": [
+      "19-PoZr5P0ig7n-K8ebaMqOTshi6XbaW9",
+      6.0
+     ],
+     "est_seconds": 63.0
+    },
+    {
+     "hook": "H4",
+     "id": "P05H4",
+     "name": "LC_261216_HoboBag_Christmas_B078_P05_H4_designer",
+     "hook_text": "Soft leather, gold zips, even seams: no designer name needed.",
+     "label": "NO NAME NEEDED",
+     "type": "promise",
+     "shot": [
+      "10P7VEuWg8XrzZjwgFEFYSX8AAAX9Khdj",
+      24.4
+     ],
+     "est_seconds": 62.6
+    }
+   ]
+  },
+  {
+   "id": "P06",
+   "from_id": "V06",
+   "angle": "yourturn",
+   "engine": "storyboard",
+   "format": "ugc",
+   "hooks": [
+    {
+     "hook": "H1",
+     "id": "P06H1",
+     "name": "LC_261216_HoboBag_Christmas_B078_P06_H1_yourturn",
+     "hook_text": "When did you last buy something nice just for you?",
+     "label": "JUST FOR YOU",
+     "type": "question",
+     "shot": [
+      "1NyzIbBW2CLLzo3Wr2z3co67-jV6V9-Lj",
+      1.0
+     ],
+     "est_seconds": 58.4
+    },
+    {
+     "hook": "H2",
+     "id": "P06H2",
+     "name": "LC_261216_HoboBag_Christmas_B078_P06_H2_yourturn",
+     "hook_text": "To the woman who buys the nice things for everyone else.",
+     "label": "YOUR TURN",
+     "type": "promise",
+     "shot": [
+      "1NyzIbBW2CLLzo3Wr2z3co67-jV6V9-Lj",
+      3.6
+     ],
+     "est_seconds": 58.8
+    },
+    {
+     "hook": "H3",
+     "id": "P06H3",
+     "name": "LC_261216_HoboBag_Christmas_B078_P06_H3_yourturn",
+     "hook_text": "Presents for everyone on your list, and nothing for you?",
+     "label": "NOTHING FOR YOU?",
+     "type": "problem",
+     "shot": [
+      "ai/clips/BR05.mp4",
+      0.0
+     ],
+     "est_seconds": 58.4
+    },
+    {
+     "hook": "H4",
+     "id": "P06H4",
+     "name": "LC_261216_HoboBag_Christmas_B078_P06_H4_yourturn",
+     "hook_text": "How to put yourself on your own Christmas list.",
+     "label": "YOUR LIST TOO",
+     "type": "promise",
+     "shot": [
+      "ai/clips/BR12.mp4",
+      0.0
+     ],
+     "est_seconds": 58.0
+    }
+   ]
+  },
+  {
+   "id": "P07",
+   "from_id": "V07",
+   "angle": "everyday",
+   "engine": "storyboard",
+   "format": "ugc",
+   "hooks": [
+    {
+     "hook": "H1",
+     "id": "P07H1",
+     "name": "LC_261216_HoboBag_Christmas_B078_P07_H1_everyday",
+     "hook_text": "One thing I ask of everyone who buys this bag: carry it.",
+     "label": "ONE THING",
+     "type": "promise",
+     "shot": [
+      "1Ud2dhrP5f_E0z2WRMS7yxXJmhTda91-t",
+      17.3
+     ],
+     "est_seconds": 58.1
+    },
+    {
+     "hook": "H2",
+     "id": "P07H2",
+     "name": "LC_261216_HoboBag_Christmas_B078_P07_H2_everyday",
+     "hook_text": "Saving your nicest things for a special day that never comes?",
+     "label": "SAVED FOR LATER?",
+     "type": "question",
+     "shot": [
+      "1pwD5FXA8_dLwraTdrWKc0HJ8tZzzDD06",
+      1.0
+     ],
+     "est_seconds": 57.7
+    },
+    {
+     "hook": "H3",
+     "id": "P07H3",
+     "name": "LC_261216_HoboBag_Christmas_B078_P07_H3_everyday",
+     "hook_text": "Keys sinking at the front door? I gave them their own zip.",
+     "label": "ZIP FOR KEYS",
+     "type": "problem",
+     "shot": [
+      "1JlS7-GlKLkqklk0xTO2jwXZ2VezE4us4",
+      2.0
+     ],
+     "est_seconds": 58.1
+    },
+    {
+     "hook": "H4",
+     "id": "P07H4",
+     "name": "LC_261216_HoboBag_Christmas_B078_P07_H4_everyday",
+     "hook_text": "This hobo bag belongs on your shoulder, not in your closet.",
+     "label": "NOT THE CLOSET",
+     "type": "promise",
+     "shot": [
+      "1HnsDPkkZX-lOWpGopf_hxxNmC_sMXx6g",
+      0.3
+     ],
+     "est_seconds": 57.7
+    }
+   ]
+  }
+ ],
+ "hooks_seed": 1
+}

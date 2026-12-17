@@ -1725,7 +1725,8 @@ def scene_photo(a, sd, who):
     if not os.path.isfile(os.path.join(sd, a["photo"])):
         raise ValueError(f"{who}: photo {a['photo']} not found")
     im = load(sd, a["photo"])
-    no_face(os.path.join(sd, a["photo"]), who, strict=False)
+    if not (a.get("ai") or {}).get("eye_ok"):     # (an AI still a person passed by eye after a false face alarm: ai_gen accept)
+        no_face(os.path.join(sd, a["photo"]), who, strict=False)
     return im
 
 
@@ -2152,7 +2153,7 @@ def l_story(a, sd):
     if look == "quote" and not rv:          # (the hook look's review card is optional since Julian 2026-11-05: "I would not put a review here")
         raise ValueError(f"story {look}: needs a review (reviews.json number)")
     M = SCENE_M
-    fk = SANS(24, "SemiBold")
+    fk = SANS(int(a.get("ksize", 24)), "SemiBold")     # (ksize: B072 QA 2026-12-16, the small kicker read as 8 px on a phone)
 
     def wordmark(d, y, ink, x=None):
         t = "L I B R A   C A S E S"
@@ -2214,7 +2215,9 @@ def l_story(a, sd):
             scrim(c, 0, 240, 0.42, rise=False)       # (the brand mark and the sticker read on a bright photo too)
             d = ImageDraw.Draw(c)
             wordmark(d, M, WHITE, x=M)
-            offer_sticker(c, W - M - 118, M + 118, 108, a, angle=10)
+            sxy = a.get("sticker_xy")                  # (B072 QA 2026-12-15: a spec can move the sticker off a bag's strap)
+            offer_sticker(c, sxy[0] * W if sxy else W - M - 118, sxy[1] * H if sxy else M + 118, 108, a,
+                          angle=-10 if sxy and sxy[0] < 0.5 else 10)
             small = kicker or hook                     # (the small spaced line over the customer's words)
             if small:
                 put(d, [spaced(small)], fk, (232, 205, 150), k_top, W - 2 * M, x=M)
@@ -2228,11 +2231,32 @@ def l_story(a, sd):
 
     # ---- the panel looks: the photo above, a panel with the story below
     share = {"list": 0.55, "versus": 0.50, "stack": 0.54}[look]
+    if look in ("stack", "list") and (a.get("scene") or a.get("ai")):   # (a whole-bag scene needs the room; the panel keeps its words)
+        share = {"stack": 0.70, "list": 0.64}[look]
     ph_h = int(H * share)
     if not a.get("focus"):                     # (the part of the photo that holds the picture: the bag, not the floor)
         full = ImageOps.fit(im, (W, int(im.height * W / im.width)), Image.LANCZOS)
         a = dict(a, focus=[0.5, concept_crop_y(full, ph_h)])
     ph = cover_photo(im, a, (W, ph_h), 1.0)
+    if look in ("stack", "list") and (a.get("scene") or a.get("ai")):
+        # (owner 2026-11-24 / B059 S04: 'the whole bag visible': an AI scene is a tall 4:5 picture of the whole bag; cropping it to
+        #  the short photo band cut the bag's top and put the hook over it. The whole scene, scaled under the hook band, over a soft
+        #  blurred copy of itself)
+        d_ = ImageDraw.Draw(Image.new("RGB", (W, H)))
+        band = 110
+        if look == "stack":
+            fh_ = fit(d_, hook, XB, a.get("hsize", 70), W - 2 * M, 2, 48)
+            band = int(M + 52 + marked(None, d_, hook, fh_, M, 0, W - 2 * M, WHITE, hl, dry=True) + 24)
+        ih = max(200, ph_h - band - 24)
+        iw = min(W - 2 * M, int(im.width * ih / im.height))
+        ih = int(im.height * iw / im.width)
+        back = ph.filter(ImageFilter.GaussianBlur(28))
+        back = Image.blend(back, Image.new(back.mode, back.size, (40, 34, 30) if back.mode == "RGB" else (40, 34, 30, 255)), 0.25)
+        fg = im.convert(back.mode).resize((iw, ih), Image.LANCZOS)
+        mask = Image.new("L", (iw, ih), 0)
+        ImageDraw.Draw(mask).rounded_rectangle([0, 0, iw - 1, ih - 1], radius=18, fill=255)
+        back.paste(fg, ((W - iw) // 2, band + (ph_h - band - ih) // 2), mask.filter(ImageFilter.GaussianBlur(2)))
+        ph = back
     if look == "versus" and (a.get("scene") or a.get("ai")) and a.get("them_look", True):
         ph = them_half(ph, float(a.get("them_share", 0.48)))   # (Julian 2026-11-05: 'them' = the old tote, grey, a bit green, low quality; 'us' = ours, warm)
     calm = calm_of(ph)
@@ -2256,8 +2280,9 @@ def l_story(a, sd):
     right_calm = calm((W // 2, 0, W, ph_h // 2)) <= calm((0, 0, W // 2, ph_h // 2))
     if look == "list":                         # (the sticker in the photo's calmer top corner, the mark in the other)
         wordmark(d, M, WHITE, x=M if right_calm else None)
-        offer_sticker(c, W - M - 116 if right_calm else M + 116, M + 116, 106, a, angle=10 if right_calm else -10,
-                      side="right" if right_calm else "left")
+        sxy = a.get("sticker_xy")              # (a spec can move the sticker off a bag's strap)
+        offer_sticker(c, sxy[0] * W if sxy else (W - M - 116 if right_calm else M + 116), sxy[1] * H if sxy else M + 116, 106, a,
+                      angle=10 if right_calm else -10, side="right" if right_calm else "left")
     else:
         wordmark(d, M, WHITE)
     if kicker and look != "list":
@@ -2321,6 +2346,13 @@ def l_ad(a, sd):
     return ImageOps.fit(im, (W, H), Image.LANCZOS, centering=(0.5, 0.5)).convert("RGBA")
 
 
+def l_poster(a, sd):
+    """A 2D poster static (owner 2026-12-08: no 3D / AI scenes): the real packshot cut out on a designed flat page, the type and
+    the graphics doing the work. poster_statics.py has the looks."""
+    import poster_statics
+    return poster_statics.render(a, sd)
+
+
 LAYOUTS = {k[2:]: v for k, v in globals().items() if k.startswith("l_")}
 
 MOTION_FPS = 30
@@ -2377,9 +2409,25 @@ def render_motion(ad, sd, clip, dest, seconds=None):
         shutil.rmtree(tmp, ignore_errors=True)
 
 
+DOLLAR = re.compile(r"[$€£]\s?\d")
+
+
+def pct_only(ad):
+    """% only, never $ (Julian 2026-11-19 on B046 S15 / B050 S10: the media buyer's rule while prices move): every static drops its
+    price and was price (the value layout then shows the % as its red plate); any other text with a $ figure is refused."""
+    for k in ("price", "was"):          # (in place: the callers read what the layout writes back into the spec)
+        ad.pop(k, None)
+    for k, v in ad.items():
+        for t in ([v] if isinstance(v, str) else v if isinstance(v, list) else []):
+            if isinstance(t, str) and DOLLAR.search(t) and k not in ("photo", "name", "src"):
+                raise ValueError(f"{ad.get('layout')}: '{k}' prints a price ({t!r}): % only, never $ (Julian 2026-11-19)")
+    return ad
+
+
 def render(ad, sd, tries=6):
     """The static as an RGB image, checked for overlaps and off-canvas elements; retried with 5% smaller type while
     anything collides. Raises LayoutError when the last attempt still does."""
+    ad = pct_only(ad)
     TRACK[0] = True
     try:
         for k in range(tries):

@@ -59,7 +59,7 @@ OFFER_LINE = {
     "gifting": ["[It arrives with {gift_sp}, and ]it's {P} off right now.", "Now {P} off[, with {gift_sp} in the box]."],
     "default": ["Now {P} off[, with {gift_sp}].", "It's {P} off right now[, with {gift_sp}]."],
     "gift_only": ["It comes with {gift_sp}.", "Every order comes with {gift_sp}."],
-    "none": ["Free shipping.", "Available in {N} colours."],
+    "none": ["Free shipping.", "Available in {N} colors."],
 }
 SHORT_OFFER = {
     "sale": ["{TH}: {P} off the {short}[ + {gift_w}].", "{TH} deal: the {short} is {P} off[ + {gift_w}]."],
@@ -71,18 +71,18 @@ SHORT_OFFER = {
 CTA_LINE = {
     "Get Offer": ["Tap Get Offer to claim the deal.", "Tap Get Offer while the sale is on."],
     "Shop Now": ["Tap Shop Now to get yours.", "Tap Shop Now to find yours."],
-    "her": ["Tap Shop Now to get one for her."], "mum": ["Tap Shop Now to get one for mum."],
-    "colours": ["Tap Shop Now to pick your colour."],
+    "her": ["Tap Shop Now to get one for her."], "mum": ["Tap Shop Now to get one for mom."],
+    "colours": ["Tap Shop Now to pick your color."],
 }
 HEADLINES = {
     "offer": ["{short}: {P} Off[ + Free {GIFT_Wt}]", "{P} Off the {short}[ + Free {GIFT_Wt}]", "Now {P} Off: The {short}"],
     "sale": ["{TH}: {P} Off the {short}", "{TH} Deal: {P} Off[ + Free {GIFT_Wt}]", "{TH}: {P} Off"],
-    "christmas": ["The Gift She'll Use Every Day", "Christmas Gift Sorted: The {short}", "Christmas Gift Sorted"],
-    "gift": ["The Gift That Gets Used Every Day", "Gift Sorted: The {short}", "Gift Sorted"],
-    "mothers day": ["For the Mum Who Carries Everything", "The Gift for Mum: The {short}", "A Gift for Mum"],
+    "christmas": ["The Gift She'll Use Every Day", "Her Christmas Gift, Done: The {short}", "Christmas Gift, Done"],   # (not "Sorted": British, B076 QA)
+    "gift": ["The Gift That Gets Used Every Day", "Her Gift, Done: The {short}", "Gift, Done"],
+    "mothers day": ["For the Mom Who Carries Everything", "The Gift for Mom: The {short}", "A Gift for Mom"],
     "travel": ["Made for Travel Day", "Pack Smarter With the {short}", "Pack Smarter"],
     "feature": ["{t1} + {t2}", "Meet the {short}: {t1}", "The {short}: {t1}"],
-    "colours": ["{N} Colours. Which One Is Yours?", "Pick Your Colour: {N} to Choose From", "Which Colour Are You?"],
+    "colours": ["{N} Colors. Which One Is Yours?", "Pick Your Color: {N} to Choose From", "Which Color Are You?"],
     "review": ["\"{hq}\""],
     "gift_item": ["{Gift_t} Included"],
     "generic": ["Meet the {short}", "Shop the {short}"],
@@ -91,7 +91,7 @@ DESCRIPTIONS = {
     "sale": ["{TH}: {P} off", "{TH} deal: {P} off"],
     "offer": ["{P} off + free shipping", "Now {P} off"],
     "gift_item": ["{Gift_s}", "{Gift_s} included"],
-    "colours": ["{N} colours + free shipping", "{N} colours to choose from"],
+    "colours": ["{N} colors + free shipping", "{N} colors to choose from"],
     "trust": ["1-year warranty + easy returns", "Free shipping"],
     "generic": ["Free shipping", "Shop the {short}", "Meet the {short}", "Tap the link to see it"],
 }
@@ -338,11 +338,23 @@ def hook_lines(prod, w, angle, k, avoid=()):
 CAMP = [None]    # the plan's store-wide sale campaign (campaign.py): its offer lines, headlines and description come first
 
 
-def camp_lines(field):
-    """The campaign's own copy for a field (primary / headline / description), [] without a campaign."""
+BUNDLE_WORDS = re.compile(r"\bbundles?\b|\bup to (?:60|sixty)|\b(?:60|sixty) ?(?:%|percent)", re.I)
+
+
+def is_bundle(prod):
+    """A set / bundle product (the 3-Piece Set): the sale's 'up to 60% off bundles' is its own offer."""
+    return bool(re.search(r"\bset\b|\bbundle|piece", f"{getattr(prod, 'pk', '')} {(getattr(prod, 'pr', None) or {}).get('name', '')}", re.I))
+
+
+def camp_lines(field, prod=None):
+    """The campaign's own copy for a field (primary / headline / description), [] without a campaign. A single bag (Hobo Bag,
+    Vintage Bag ...) never gets the bundle lines ('Up to 60% Off Bundles'): its ad sells its own % (Julian 2026-11-19 on B046-B053)."""
     c = CAMP[0] or {}
     x = (c.get("copy") or {}).get(field)
-    return [x] if isinstance(x, str) else list(x or [])
+    out = [x] if isinstance(x, str) else list(x or [])
+    if prod is not None and not is_bundle(prod):
+        out = [y for y in out if not BUNDLE_WORDS.search(y)]
+    return out
 
 
 def offer_lines(prod):
@@ -352,7 +364,8 @@ def offer_lines(prod):
         own = [x for x in (fill(t, v) for t in prod.tpls(OFFER_LINE[key])) if x]
         gift2 = __import__("campaign").gift_line(CAMP[0], 2)
         upto = CAMP[0].get("upto_pct") or CAMP[0].get("bundle_pct")
-        return list(dict.fromkeys([f"{SALE_NAME.get(th, 'Black Friday')} Sale: up to {upto}% off" + (" + free gifts." if CAMP[0].get("gifts") else ".")] +
+        first = f"up to {upto}% off" if is_bundle(prod) or not prod.pct else f"{prod.pct}% off"   # (a single bag: its own %)
+        return list(dict.fromkeys([f"{SALE_NAME.get(th, 'Black Friday')} Sale: {first}" + (" + free gifts." if CAMP[0].get("gifts") else ".")] +
                                   ([f"Buy 2 bags, get {gift2}."] if gift2 else []) + own))
     if prod.pct:
         key = th if th in mb.SALE_THEMES else "gifting" if th in ("christmas", "gift", "mothers day") else "default"
@@ -465,7 +478,7 @@ def copy_set(prod, w, gid, angle, k, tag_order=None, review_n=None, avoid_hooks=
     first_f, second_f = HEADLINE_PREFS[hk]
 
     def heads(fams):
-        out = [x for x in camp_lines("headline") if "sale" in fams or "themed" in fams or "offer" in fams]
+        out = [x for x in camp_lines("headline", prod) if "sale" in fams or "themed" in fams or "offer" in fams]
         for f in fams:
             if f == "themed":
                 f = "sale" if prod.theme in mb.SALE_THEMES and prod.pct else prod.theme if prod.theme in HEADLINES else ""
@@ -482,7 +495,7 @@ def copy_set(prod, w, gid, angle, k, tag_order=None, review_n=None, avoid_hooks=
         (["gift_item"] if prod.gift and prod.theme in ("christmas", "gift", "mothers day") else []) + \
         (["colours"] if fam == "colours" else []) + (["offer"] if prod.pct else []) + \
         rot(["gift_item", "colours", "trust"], num(w.seed, f"d{k}"))
-    descs = [x for x in camp_lines("description") if len(x) <= LIMITS["description"]] + \
+    descs = [x for x in camp_lines("description", prod) if len(x) <= LIMITS["description"]] + \
         [x for f in dfam for x in (fill(t, v) for t in prod.tpls(DESCRIPTIONS[f])) if x]
     if (CAMP[0] or {}).get("final_sale"):     # sale items can't be returned: '1-year warranty' without 'easy returns'
         descs = [re.sub(r"\s*\+\s*easy returns", " included", x) for x in descs]
@@ -540,6 +553,33 @@ def winner_product(out, x, spec, main, cache):
     return cache[name]
 
 
+COPY_FIELDS = ("primary_text_1", "primary_text_2", "headline_1", "headline_2", "description")
+
+
+def sheet_copy(out):
+    """{static id: {field: text}} from $OUT/ideas.json: a static's own "copy" block, else its image project's (the first static of
+    the project that has one: the 4 designs of one story share their copy, so the test is the design). The template lines rotate
+    stories and ran a gift line over a keys picture (B068 QA, 2026-12-15): a sheet's copy tells the picture's own story."""
+    try:
+        sheet = json.load(open(os.path.join(out, "ideas.json")))
+    except (OSError, ValueError):
+        return {}
+    stats = sheet.get("statics") or []
+    group = {}
+    for x in stats:
+        if x.get("image_project") and isinstance(x.get("copy"), dict):
+            group.setdefault(x["image_project"], x["copy"])
+    res = {}
+    for x in stats:
+        c = x.get("copy") if isinstance(x.get("copy"), dict) else group.get(x.get("image_project"))
+        if c:
+            res[x["id"]] = {f: str(c[f]).strip() for f in COPY_FIELDS if c.get(f)}
+    for x in sheet.get("projects") or []:   # a video project's own copy for its 4 hook versions (B078 QA 2026-12-16: the template
+        if isinstance(x.get("copy"), dict) and x.get("id"):    # gave a self-purchase story gift copy and swapped two projects')
+            res[x["id"]] = {f: str(x["copy"][f]).strip() for f in COPY_FIELDS if x["copy"].get(f)}
+    return res
+
+
 def write(out, seed=1):
     out = os.path.abspath(out)
     p = json.load(open(os.path.join(out, "plan.json")))
@@ -554,6 +594,7 @@ def write(out, seed=1):
         w.notes.append(f"theme {p['theme_name']!r} is not built in: the copy uses the evergreen lines; refine it with the "
                        f"theme's words (true claims only) and re-run compliance.py")
     rows, js_statics, js_projects = [], [], []
+    own = sheet_copy(out)             # the strategist's own copy per static / image project (B068 QA 2026-12-15)
     for k, name in enumerate(p.get("statics") or []):
         s = statics.get(name, {})
         sid = mb.static_id(name)
@@ -563,7 +604,15 @@ def write(out, seed=1):
         order = [f.upper() for f in s.get("features") or s.get("ticks") or []] or None     # the static's own tags first
         rn = s.get("review_n") or next((r if isinstance(r, int) else r.get("n") for r in s.get("reviews") or []
                                         if isinstance(r, int) or (isinstance(r, dict) and r.get("n"))), None)   # stars
+        n_prob = len(w.problems)
         c = copy_set(main, w, sid, angle, k, tag_order=order, review_n=rn)
+        if own.get(sid):              # a template line the sheet's own copy replaces is no problem (B075: a British 'organised')
+            w.problems[n_prob:] = [x for x in w.problems[n_prob:] if x.get("field") not in own[sid]]
+        for f_, t_ in (own.get(sid) or {}).items():
+            why = w.why_not(t_, f_, main)
+            if why:
+                w.problems.append(dict(where=sid, field=f_, why=f"the sheet's copy {t_!r}: {'; '.join(why)}"))
+            c[f_] = t_
         rows.append(dict(ad_name=name, placement_group=sid, hook_first_line="", **c))
         js_statics.append(dict(id=sid, ad_name=name, angle=angle, **c))
     wcache = {}
@@ -584,6 +633,12 @@ def write(out, seed=1):
         c = copy_set(prod, w, x["id"], angle, 100 + k, tag_order=tag_order,
                      review_n=rev if ANGLES.get(angle) == "review" else None,
                      avoid_hooks=[h.get("hook_text") for h in hs], only_tags=only)
+        if own.get(x["id"]):           # the sheet's own copy for this project (its story, not the template's)
+            for f_, t_ in own[x["id"]].items():
+                why = w.why_not(t_, f_, prod)
+                if why:
+                    w.problems.append(dict(where=x["id"], field=f_, why=f"the sheet's copy {t_!r}: {'; '.join(why)}"))
+                c[f_] = t_
         raw = compliance.raw_text((x.get("winner") or {}).get("key") or "") if eng == "remix" else ""
         versions = []
         for h in hs:

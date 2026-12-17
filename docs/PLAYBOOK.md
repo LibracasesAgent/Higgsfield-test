@@ -253,6 +253,68 @@ wallet" (during the 2026 sale also the campaign: 4f), urgency lines ("ends tonig
 accent). Never "our biggest sale (of the year)": the same % runs all year (site banner), so it is unprovable
 (compliance flags it). Christmas/Mother's Day: gift angle (V13 recipe).
 
+
+### 4s. Julian on the launched Christmas batches (2026-12-07) + the owner: statics are designed, never video frames
+
+Julian launched B054, B055, B056, B058 and B049r3 in the AI Agent Test campaign; what he had to work around:
+- **No dates, ever** (videos, statics, copy): "Sale ends 30 Nov", "order by 14 Dec", "Christmas Eve is tomorrow" get old fast; he skipped
+  3 BF videos and B058 P01. Rulebook ban `dates` (hard, sheets from 2026-12-07): month + day, "the fourteenth of", tomorrow / tonight /
+  this weekend / last day / order by / ends ..., weekdays (not "Black Friday" / "Cyber Monday"). A closer no longer needs an end date:
+  its urgency is the offer itself. A story's premise is never a day that passes (not "the night before Christmas Eve").
+- **US English**: Mom, color, favorite, organized, cozy ... (most spend is in the US). Ban `us_english` (hard); the engine's own lines
+  (ad copy, the colours static, mother's day) are US now. The product's colour NAMES stay as on the site ("Grey").
+- **Never remake a static we already ran**: B058 S11 (pick your colour) was B050's again. `ledger.repeats` counts a fixed-design static
+  (colours / value / offer / stars) as the same ad whatever its headline; `plan` exits 2 on a static repeat (`--allow-repeats` only when
+  the request asks to rerun one). A proven layout comes back as a NEW design (an `ad` / `story` static with that idea).
+- **The end card's offer is the product's own %**: B049r3's Vintage said "UP TO 60% OFF" (the Black Friday pill). `offer_texts` now sets
+  `end_offer` from the product's %; the campaign pill only for a product without one.
+- **The owner: no static is a video frame with a 50% sticker on it**: `STATICS_FROM_FOOTAGE = False` (make_batch), the `native` layout
+  is refused in sheets from 2026-12-07 and a `story` static needs its own `scene` (made in Higgsfield). Every static is a designed, full
+  story: picture of the moment + one story line + the offer.
+
+
+### 4t. The voice and the script (owner 2026-12-07, after the voice test)
+
+- **Voice:** the brand voice (`element 241459b6...`, "Libra persona 3") on **Seed Audio 1.0** (`seed_audio`), speech_rate 15 (~203 wpm on
+  a real chapter, no time-stretch: render speed 1.0). Tested against 6 female presets on ElevenLabs and on Seed Audio: "current one is
+  really good ... Seed Audio, it's more realistic". `pipeline/data/voice.json` "engine"; every tts_needed item carries `model` + `params`;
+  ~2x the credits of ElevenLabs. A Seed take with a dead pause (one test take had 4 s) is made again.
+- **The script must be believable:** "Where are your keys right now? Yeah..." read as "some AI generated script made into a video".
+  One continuous story told like a voice note to a friend, every sentence following from the last, concrete true details, no
+  self-answered questions or filler openers (rulebook `ai_script_tics`, soft), modelled on the real creators' winning transcripts
+  (`pipeline/data/transcripts/`). The strategist agent (`.claude/agents/strategist.md`) reads them before writing.
+- **How the account's converting ads tell it** (Ad Library 2026-12-07, docs/research/2026-12-converting-stories.md): a person with a
+  reason to speak, a confession / doubt / warning hook, lived specifics, annoyance -> feature -> consequence, an identity turn, the deal
+  as an open loop's payoff. Ours (owner: "you decide"): a narrator's character story about a named woman (not a testimonial), at least
+  half the projects; Susan's claims only once the owner confirms them.
+
+
+### 4u. Simple scripts, one bag (Wouter + owner, 2026-12-08, on B059)
+
+Wouter on B059 P02 ("Why does Rita carry two bags?"): "Very confused ... doesn't make sense at all. Why would anyone carry 2 bags. It
+looks like you try to sell 2 bags." and "the 3 bags is a bit odd". P02 is not launched. The owner: "make the script simple ... like a
+conversation between two friends ... so people can understand what this thing is saying." Rules (`.claude/agents/strategist.md`):
+the idea in one sentence a 12-year-old gets, plain words, short sentences, no decoding; ONE bag on screen and in the story (never a
+premise of two or more bags, except the 3-Piece Set); what it is and what it fixes within 5 s; novelty in the moment, not the setup.
+The owner, same day: "the story should make sense for a person other than us looking at it": every script and static's words pass a
+cold read (CLAUDE.md section A step 1b) by a fresh agent that sees only the text, before anything is planned or voiced.
+Wouter on B059 P01 ("Joanne checks three things before a bag becomes her mom's gift"): "3 checks is kinda odd". Not launched. No
+checklist dressed as a story (a character checking / testing / counting N things about the bag); the cold read also asks "would a
+real person do or say this? does anything sound staged or like an ad?".
+
+### 4v. Statics: real-looking or nothing (owner, 2026-12-08, on the weekly batches)
+
+Morning: "the statics are fully AI generated and they look really bad ... go to Pinterest ... not 3D, use 2D": built 2D posters
+(`pipeline/poster_statics.py`, layout `poster`: the real packshot cut out on a flat designed page). Then, on a B060/B061 static of a woman
+holding the bag by a shop window: "see the hand. It's like not even real human ... these will cost us our client ... use the best possible
+model you can using Higgsfield ... Take like hundreds of references from Pinterest." The bake-off (same 4 ads, 4 models,
+docs/research/2026-12-static-model-bakeoff.jpg): **GPT Image 2.6 high** kept the bag and the words exactly and looked like a real
+studio shoot; the faults were people / hands, GPT Image 2.5 at medium and invented street scenes. Rules: every AI static on
+gpt_image_2_6 high 2k (ai_gen.IMG), the bag and objects only (no person, hand or face: ideas.check refuses; formats with people are
+retired), one idea from the reference library (`docs/references/statics/`: the playbook, hundreds of numbered Pinterest pins as contact
+sheets, the full pins in Drive `Static References (Pinterest)`), few words set big, every still looked at full size, a poster where one
+is off. Christmas is one line or one prop, never the whole picture.
+
 ## 6. Quality checklist (each item was a real bug once)
 
 | Check | Bug we had | Fix in place |
@@ -719,6 +781,93 @@ The owner on B017: "the bag is not in the correct dimensions. It's not the corre
   photos and the footage show two different bags: the client should know.
 - **A new product with two looks:** add it to `designs.json` (`site`, `library`, `bank_sections`, `designs`), tag the clips.
 
+### 4q. Julian's review of B046-B053 (2026-11-19): one problem holds the whole batch or project
+
+Julian launched B053 P01, B051 P01, B051 P03 and B049 P02 and held the rest. What each was and the rule it became:
+- **Material claims** (B049 P01, the MAX-33 RAW: "full grain leather", "develops a gorgeous patina", "looks better every year";
+  B053 S02's copy "only gets better with time"): the site's Our Leather page says premium vegan leather, not animal leather. Wouter:
+  "We can say leather". `compliance.MATERIAL` is a HARD category: full / top grain, genuine / real / animal leather, cowhide, patina,
+  "gets better with age / time", "only gets better", "looks better every year", ages beautifully: refused in our lines, labels,
+  reviews and the winner RAW audio (`edit.claim_cuts`). raw33_H5 now cuts 22.12-33.9 ("Reason 2. High quality leather.") and keeps
+  2 clean openings with a second label each.
+- **"Best Value"** (B052 P01 + P02): true on 26 Oct, gone from the Hobo page now. Out of `campaign.json` facts, and banned there.
+- **% only, never $** on statics: `brand_statics.pct_only` drops `price` / `was` from every spec (the value layout shows the % plate)
+  and refuses any other $ figure.
+- **Quotes only from reviews of the bag in the ad**: reviews 6-10 are `"product": "any"` (store reviews): `make_batch.review_of`
+  keeps a built-in bag's review only when reviews.json names that bag. Until Wouter names their bags the Vintage Bag and the 3-Piece
+  Set have no quotable review (no quote statics; the engine's quotes slots take the next layout).
+- **No "Up to 60% Off Bundles" on a single bag's copy** (Hobo, Vintage): `ad_copy.camp_lines(field, prod)` drops the bundle lines
+  for a product that is not a set; the offer line says the bag's own %.
+- **QA flags come in as Check, not Ready**: upload records each ad's soft flags in the ledger (`flags`) and the tracker gives the row
+  `⚠ Check` (never over a status people set).
+- **A cut-short file never uploads** (B051 P02 H1 went up at 17.6 MB of ~42 after a worker restart): `make_batch.whole_video` compares
+  the frames the mp4 header lists with the frames ffprobe can read and the length render reported: a hard failure, upload skips it.
+- My own misses: B052 S03's headline was set by hand over a fallback packshot (the line must describe the picture it is on); B046 S14
+  repeated B025 although `plan` warned `repeat:` (a repeat warning means change or drop the static before render).
+- **A QA fix in a spec survives the next render** (B054 P02, 2026-11-23: a card-pocket line over a snap shot, fixed in `_before_hooks`,
+  came back on every render): `ai_gen.apply` rebuilt the specs from its pristine copy (`_ai_before/`) in a batch with AI clips. It
+  now records what it wrote (`_ai_before/applied.json`); a spec edited since becomes the new pristine copy (`hand_edited` in its report).
+- **A still passed by eye stays passed** (B055 S04: a door wreath the face detector read as a face, `ai_gen accept`ed, then failed the
+  static render's own face check): apply marks it `eye_ok`, the scene layouts skip the second look and `static_qa` lists it as the soft
+  flag `passed by eye: ...` (never hard). Only for stills a person accepted; every other static keeps the hard face check.
+- **Faces the detector missed in the b-roll** (B055 / B056, all caught on the contact sheets): `clip_bank` `brown_room_outside` is a
+  talking head (`never`), `black_door` shows her profile before 0.6 s (`good` 0.7); Hobo clip `1NyzIbBW` turns to camera at 3.3 s.
+  `clip_index` 1PqOCKXP (Vintage in the car) now carries `coffee` (the cup is in every frame; the check called it a mismatch).
+
+### 4r. The owner on the Christmas batches B054-B056 (2026-11-24): the footage must match the voiceover, every time
+
+"Our main issue is footage not matching the voiceovers. Julian said it multiple times ... every time you make a batch, focus more on
+matching the footage than generating beautiful footage." Seen in B054-B056: "a packed station" over the bag's lining at home,
+"one big tote" over OUR bag, "at the till" over a kitchen table, "presents in both arms" over a lipstick.
+- **Why it happened:** `shotmatch` judged only lines naming a FEATURE (pocket, zip, strap); a line about a place or a thing was "free"
+  and took any packing shot; AI clips carried no labels; and a phrase longer than its shot was filled with the NEXT spares in the
+  block's list (pictures meant for later words), so even a correct shot list slid a phrase early.
+- **Fixed in the engine:** scene / thing words are wants now (`shotmatch.WANT`: station, market, till, party, tree, gift, tote, night,
+  crowd, cafe; `SCENES`); an AI scene clip shows what its scene text says (`shotmatch.ai_tags`, `scene_text` in ai_needed.json), for the
+  planner and the blocker; in a block whose shots are pinned to words (`{"at": n}`), a long phrase keeps ITS shot (the same clip on in a
+  closer framing, or one shot slowed / held when the clip is short) instead of taking the next spare (`storyboard.plan_block`).
+- **How a batch is cut now:** every line gets a shot that shows exactly what it says. Feature lines: the real footage of that action
+  (clip_index `desc`). Scene lines the library cannot show (Christmas market, station, till, office party, a box under the tree, a
+  plain tote): an AI scene clip of the real bag in that scene (people from behind, no face; a tote is a generic unbranded tote).
+  Scene words in the script are fine (ideas.check no longer refuses them for low real coverage) but each needs its scene clip.
+  After render, `scratchpad audit` style check: shot / words / what the clip shows, line by line, before upload.
+- **The whole bag in every picture:** "stills are too zoomed in, the whole bag is not visible": every photo in a video is framed whole
+  (`fit: auto` for site photos and packshots too, make_batch `fits`); AI prompts say "the whole bag fully in the frame, never cut off".
+- **Hooks are never the offer or a CTA** ("the hook should not be a CTA"; the research: docs/research/2026-11-story-and-cta.md):
+  `rulebook hooks.offer_hooks_max = 0` for sheets from 2026-11-24 (ideas.check: a % / sale / price hook or a tap / link / shop hook
+  is a problem); the offer and "Tap the link below." close the story. Story videos tell a real story (situation, tension, turn,
+  payoff); the owner: "it should feel like, yo, I want to buy this".
+- **Presenter paused:** "the presenter videos look very fake ... the mouth movement is not good enough": `presenter.per_batch` = 0
+  until a better lip-sync model is tested; B054 P01 stays in Drive, marked not to launch.
+- **Frozen videos (B055, 2026-11-24):** a render queued before a container restart and a second one started after it rendered the
+  same folder at once; the Hobo videos had whole headers and every frame counted, but the picture did not decode and played as one
+  frozen frame. `make_batch.whole_video` now DECODES every video before upload (hard: not uploaded), and `render` holds a lock on its
+  $OUT (`.render.lock`: a second render of the same folder exits). Never queue two renders of one folder.
+- **No packshot slideshows:** the Set videos held white-background site photos 2-4.5 s each (14 s a video): they read as static.
+  Product lines show moving footage (a real clip or an AI scene clip of the product); a photo only as the end card.
+- **Christmas statics:** research docs/research/2026-11-christmas-statics.md: the bag AS the gift (tissue box, under the tree, a
+  wish list, a shop window with frost), one or two Christmas touches, the offer big, one short line; 10 new AI-designed statics a bag
+  (B054-B056 S11-S20) replace the templated ones.
+
+### 4i. Closers: the 25-35 s offer video (Lalith 2026-11-06, from the 30-day winners)
+
+The account's biggest ad of the last 30 days (Nov 2026) is ACH-SVIT-190-H3: $19.9k, ROAS 2.36, **27 s** (docs/research/2026-11-winners-30d.md).
+It tells no story and names no feature: a warning line ("Once this is gone, I promise you it's gone"), why now, "here's the secret" (how
+to get the offer), the free wallet, why it ends, "don't wait", over real footage of the bag. 113-H2 (16 s, one shot) is the same idea.
+Asked for "3 more like this winner, improved": B043, three closers of the Hobo Bag (`"format": "closer"` in ideas.json):
+- `ideas.closer_problems` replaces the story rules for such a project: 3-6 chapters, 75-120 words (`CLOSER_WORDS`), the price may be in
+  every line and hook, a `warning` hook type (all ten openings of 190 and 198 are warnings), the sale's real end date said (30 November;
+  for a gift the order-by date, 14 December), at most 3 features, the bag on a person once, one proof shot at most, no presenter.
+- make_batch / projects: the version carries `"closer": true`; `qa_range` gives it 22-45 s (the 25 s floor still holds); the report
+  calls it a closer. Everything else is the ugc board (voice, word-anchored B-roll, the label, the offer card, the end card).
+- What the three improve on 190-H3 (each a different lever): **nocode** turns "here's the secret" into a true one (no code: the half
+  price is already on the page, the wallet comes with the bag) and adds a proof shot of the hidden back pocket; **whatyouget** says both
+  prices ($109.90 -> $54.95) and stacks the offer (two straps, pocket, leather, wallet, free shipping, 1-year warranty); **giftby14**
+  gives gift buyers their real deadline (order by 14 December for the best chance before Christmas).
+- The rulebook (docs/RULEBOOK.md, merged 2026-11-09) judges closer hooks like any other: concrete or on a formula (the warning formula holds 190/198's openers), no price figure in a hook (B043 P02 H2 "A $109.90 bag for $54.95" predates it: pause it if the price changes), the question type ends with "?".
+- Never copied: 190's "today is the absolute last day" said daily (campaign `banned` until 30 Nov), "Susan's closing sale", a returns
+  promise (Black Friday orders are final sale).
+
 ### 4h. The ad tracker sheet (owner 2026-10-25; one simple tab in the media buyer's format, Julian 2026-11-04)
 
 `pipeline/tracker.py`, `data/tracker.json`: the Google Sheet "Libra Cases – Ad Tracker" in Drive / Ad Creative Pipeline. Since
@@ -739,6 +888,10 @@ Holiday | Link | Drive | Script | Status | Launched (Meta) | Meta status | Insig
   edit typed during the seconds of a sync can be lost.
 - **Fix by hand:** `python3 pipeline/tracker.py sync --batch B045` (or `--all` to refresh every batch); `show` counts.
 - B001's files sit in the Outputs folder "oct 3 test" (`folder_overrides`), whose subfolder of B012 statics is skipped.
+- **Sharing:** the tracker sheet and the Drive `Outputs` folder are both "anyone with the link can edit" (2026-11-05: Julian could open
+  the sheet but not one file it links to, because Outputs was private to agent@libracases.com; the team chose link sharing with edit).
+  Every batch folder inherits it. Links are not searchable, but anyone who has one can rename, move or delete in Outputs. Drive keeps
+  deleted files 30 days in the owner's trash.
 - The old detailed tabs (Read me, Batches, Ads with spend / impressions / ROAS formulas, Summary, Data Sources) were replaced on
   2026-11-05: nobody had typed in them, and Julian keeps the numbers in Ads Manager.
 

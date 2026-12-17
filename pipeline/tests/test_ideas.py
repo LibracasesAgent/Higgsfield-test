@@ -45,6 +45,7 @@ def test_the_committed_sheet_passes_its_own_check():
         P, W = ideas.check(sheet(), pr, 4, 20, day="2026-10-21")
     finally:
         novelty.load, ideas.sale_campaign = real, real_camp
+    P = [x for x in P if "compliance material" not in x]     # (the vegan-leather rule of 2026-11-19 came after this sheet)
     assert not P, P
 
 
@@ -56,7 +57,18 @@ def test_the_same_sheet_fails_while_the_sale_is_final_sale():
         P, W = ideas.check(sheet(), ideas.product_of("Hobo Bag"), 4, 20, day="2026-10-25")
     finally:
         novelty.load, ideas.sale_campaign = real, real_camp
+    P = [x for x in P if "compliance material" not in x]     # (2026-11-19's rule, checked in test_compliance_material)
     assert P and all("easy returns" in x for x in P), P
+
+
+def test_compliance_material():
+    """Julian + Wouter 2026-11-19: the bags are premium vegan leather: no leather grade, no ageing claim, whatever the source."""
+    import compliance
+    for bad in ("I use full grain leather, the strongest grade.", "It develops a gorgeous patina the longer you carry it.",
+                "Soft leather that only gets better.", "Quality leather that gets better with age.", "It looks better every year."):
+        assert any(p["category"] == "material" for p in compliance.check(bad, product="Hobo Bag")), bad
+    for ok in ("Soft, water-resistant leather that looks expensive.", "The Hobo Bag in your cart gets better with a second one."):
+        assert not any(p["category"] == "material" for p in compliance.check(ok, product="Hobo Bag")), ok
 
 
 def test_check_stops_a_first_person_script_a_missing_picture_and_a_face():
@@ -113,6 +125,37 @@ def test_concept_layout_puts_the_words_in_a_footer_never_on_the_photo():
         assert bs.render(a2, d).size == (1080, 1350)
         bare = dict(layout="concept", photo="s.png", size=[1080, 1350])
         assert bs.render(bare, d).size == (1080, 1350)                                   # no words: the photo alone
+
+
+def test_image_projects():
+    """owner 2026-12-15: an image project = one story in 4 different designs, each from its own Pinterest pin; projects unique."""
+    import ideas as I
+    def st(i, g, look, pin, story="moment", feat="SIDE ZIP"):
+        return dict(id=f"S{i:02d}", image_project=g, image_title="t", layout="poster", look=look, ref_pin=pin, story=story, feature=feat,
+                    copy=dict(primary_text_1="x"))
+    good = [st(1, "I01", "bigword", "a"), st(2, "I01", "letter", "b"), st(3, "I01", "callout", "c"), st(4, "I01", "split", "d"),
+            st(5, "I02", "bigword", "e", "gift", ""), st(6, "I02", "paper", "f", "gift", ""), st(7, "I02", "poster", "g", "gift", ""),
+            st(8, "I02", "bigpct", "h", "gift", "")]
+    P, W = [], []
+    I.image_project_problems(good, P, W)
+    assert P == [], P
+    bad = [dict(x) for x in good]
+    bad[1]["look"] = "bigword"                 # two variations with one design
+    bad[5]["ref_pin"] = "a"                    # one pin twice
+    bad[6]["story"] = "value"                  # a variation with another story
+    P = []
+    I.image_project_problems(bad, P, [])
+    txt = " | ".join(P)
+    assert "share the design" in txt and "same Pinterest reference" in txt and "differ in story" in txt, P
+    same = [dict(x) for x in good]
+    for x in same[4:]:
+        x.update(story="moment", feature="SIDE ZIP")
+    P = []
+    I.image_project_problems(same, P, [])
+    assert any("same story as I01" in x for x in P), P
+    P = []
+    I.image_project_problems(good[:7], P, [])
+    assert any("3 statics" in x for x in P), P
 
 
 if __name__ == "__main__":

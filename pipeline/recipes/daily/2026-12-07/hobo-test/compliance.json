@@ -1,0 +1,16 @@
+{
+ "ok": true,
+ "product": "Hobo Bag",
+ "offer": "50% off + free matching pouch wallet",
+ "checked": 173,
+ "problems": [],
+ "allowed": [],
+ "raw_story": [],
+ "raw_cuts": [],
+ "playbook_warnings": [
+  "LC_261207_HoboBag_Christmas_B059_S01_letterboard primary_text_2: hype_soft: 'perfect': Halbert's hype words date the copy and Meta's ranking reads them as low quality; show the thing instead",
+  "LC_261207_HoboBag_Christmas_B059_P01_H3_threechecks hook_first_line: hook_third_person: \"Joanne checks three things before a bag becomes her mom's gift.\" talks about 'her' / 'him': the viewer is 'you'",
+  "LC_261207_HoboBag_Christmas_B059_P02_H1_twobags hook_first_line: hook_third_person: 'Her daughter said it in the car: Mom, why two bags?' talks about 'her' / 'him': the viewer is 'you'"
+ ],
+ "report": "/tmp/run/hobo-test/compliance.json"
+}

@@ -1,0 +1,410 @@
+[
+ {
+  "model": "seed_audio",
+  "params": {
+   "format": "mp3",
+   "sample_rate": 44100,
+   "speech_rate": 15
+  },
+  "file": "V01_hook.mp3",
+  "text": "I'm closing my workshop, and my last bags shouldn't sit in boxes.",
+  "voice_type": "element",
+  "voice_id": "241459b6-b4e8-4a2a-9868-da8bcdcd0558"
+ },
+ {
+  "model": "seed_audio",
+  "params": {
+   "format": "mp3",
+   "sample_rate": 44100,
+   "speech_rate": 15
+  },
+  "file": "V01_c1.mp3",
+  "text": "I'm Susan, and I've made bags most of my life. Now my workshop is done for good, and these are the last bags I'll ever make.",
+  "voice_type": "element",
+  "voice_id": "241459b6-b4e8-4a2a-9868-da8bcdcd0558"
+ },
+ {
+  "model": "seed_audio",
+  "params": {
+   "format": "mp3",
+   "sample_rate": 44100,
+   "speech_rate": 15
+  },
+  "file": "V01_c2.mp3",
+  "text": "Right now they're sitting in boxes, and that bothers me. A bag isn't made for a shelf. It's made to go out with you every day.",
+  "voice_type": "element",
+  "voice_id": "241459b6-b4e8-4a2a-9868-da8bcdcd0558"
+ },
+ {
+  "model": "seed_audio",
+  "params": {
+   "format": "mp3",
+   "sample_rate": 44100,
+   "speech_rate": 15
+  },
+  "file": "V01_c3.mp3",
+  "text": "So picture this one on a busy street. You pull the two gold zips to the middle and clip them together. The top stays shut, so a quick hand in a crowd can't just unzip it.",
+  "voice_type": "element",
+  "voice_id": "241459b6-b4e8-4a2a-9868-da8bcdcd0558"
+ },
+ {
+  "model": "seed_audio",
+  "params": {
+   "format": "mp3",
+   "sample_rate": 44100,
+   "speech_rate": 15
+  },
+  "file": "V01_c4.mp3",
+  "text": "It comes with two straps. The wide one goes across your body for a long day out. The handbag strap is for when you'd rather carry it in your hand.",
+  "voice_type": "element",
+  "voice_id": "241459b6-b4e8-4a2a-9868-da8bcdcd0558"
+ },
+ {
+  "model": "seed_audio",
+  "params": {
+   "format": "mp3",
+   "sample_rate": 44100,
+   "speech_rate": 15
+  },
+  "file": "V01_c5.mp3",
+  "text": "My last bags are all the same soft hobo, with the same gold zips and both straps.",
+  "voice_type": "element",
+  "voice_id": "241459b6-b4e8-4a2a-9868-da8bcdcd0558"
+ },
+ {
+  "model": "seed_audio",
+  "params": {
+   "format": "mp3",
+   "sample_rate": 44100,
+   "speech_rate": 15
+  },
+  "file": "V01_c6.mp3",
+  "text": "So if you've been waiting for the right bag, or a gift someone will carry every day, this is it. I'd much rather see it wrapped under a tree than sitting in my workshop.",
+  "voice_type": "element",
+  "voice_id": "241459b6-b4e8-4a2a-9868-da8bcdcd0558"
+ },
+ {
+  "model": "seed_audio",
+  "params": {
+   "format": "mp3",
+   "sample_rate": 44100,
+   "speech_rate": 15
+  },
+  "file": "V01_c7.mp3",
+  "text": "So every one of them is 50% off right now, with a free pouch wallet and free shipping. Tap the link below.",
+  "voice_type": "element",
+  "voice_id": "241459b6-b4e8-4a2a-9868-da8bcdcd0558"
+ },
+ {
+  "model": "seed_audio",
+  "params": {
+   "format": "mp3",
+   "sample_rate": 44100,
+   "speech_rate": 15
+  },
+  "file": "V02_hook.mp3",
+  "text": "Unlike most security bags, this one looks good at dinner.",
+  "voice_type": "element",
+  "voice_id": "241459b6-b4e8-4a2a-9868-da8bcdcd0558"
+ },
+ {
+  "model": "seed_audio",
+  "params": {
+   "format": "mp3",
+   "sample_rate": 44100,
+   "speech_rate": 15
+  },
+  "file": "V02_c1.mp3",
+  "text": "When you hear security bag, you probably picture a bulky tourist crossbody. Not something you'd wear to a nice dinner.",
+  "voice_type": "element",
+  "voice_id": "241459b6-b4e8-4a2a-9868-da8bcdcd0558"
+ },
+ {
+  "model": "seed_audio",
+  "params": {
+   "format": "mp3",
+   "sample_rate": 44100,
+   "speech_rate": 15
+  },
+  "file": "V02_c2.mp3",
+  "text": "But this one is a security bag. It's a soft, slouchy hobo with gold zips, and nobody at the table would ever guess what it does.",
+  "voice_type": "element",
+  "voice_id": "241459b6-b4e8-4a2a-9868-da8bcdcd0558"
+ },
+ {
+  "model": "seed_audio",
+  "params": {
+   "format": "mp3",
+   "sample_rate": 44100,
+   "speech_rate": 15
+  },
+  "file": "V02_c3.mp3",
+  "text": "On the walk over, it sits across your body on the wide strap. With your good coat on, it just looks like a nice handbag.",
+  "voice_type": "element",
+  "voice_id": "241459b6-b4e8-4a2a-9868-da8bcdcd0558"
+ },
+ {
+  "model": "seed_audio",
+  "params": {
+   "format": "mp3",
+   "sample_rate": 44100,
+   "speech_rate": 15
+  },
+  "file": "V02_c4.mp3",
+  "text": "Then you sit down, and a little strap loops around your chair. So your bag stays right next to you, not on the floor behind your seat where you can't see it.",
+  "voice_type": "element",
+  "voice_id": "241459b6-b4e8-4a2a-9868-da8bcdcd0558"
+ },
+ {
+  "model": "seed_audio",
+  "params": {
+   "format": "mp3",
+   "sample_rate": 44100,
+   "speech_rate": 15
+  },
+  "file": "V02_c5.mp3",
+  "text": "And while it sits there, the RFID lining blocks card scanners, so the cards inside stay private.",
+  "voice_type": "element",
+  "voice_id": "241459b6-b4e8-4a2a-9868-da8bcdcd0558"
+ },
+ {
+  "model": "seed_audio",
+  "params": {
+   "format": "mp3",
+   "sample_rate": 44100,
+   "speech_rate": 15
+  },
+  "file": "V02_c6.mp3",
+  "text": "That's the whole point. You shouldn't have to look like a tourist to keep your things safe. Not on the walk home, not at a holiday dinner, not anywhere.",
+  "voice_type": "element",
+  "voice_id": "241459b6-b4e8-4a2a-9868-da8bcdcd0558"
+ },
+ {
+  "model": "seed_audio",
+  "params": {
+   "format": "mp3",
+   "sample_rate": 44100,
+   "speech_rate": 15
+  },
+  "file": "V02_c7.mp3",
+  "text": "The Hobo 2.0 is 50% off right now, with a free pouch wallet and free shipping. Tap the link below.",
+  "voice_type": "element",
+  "voice_id": "241459b6-b4e8-4a2a-9868-da8bcdcd0558"
+ },
+ {
+  "model": "seed_audio",
+  "params": {
+   "format": "mp3",
+   "sample_rate": 44100,
+   "speech_rate": 15
+  },
+  "file": "V03_hook.mp3",
+  "text": "Flying home for the holidays? Watch how to pack this bag.",
+  "voice_type": "element",
+  "voice_id": "241459b6-b4e8-4a2a-9868-da8bcdcd0558"
+ },
+ {
+  "model": "seed_audio",
+  "params": {
+   "format": "mp3",
+   "sample_rate": 44100,
+   "speech_rate": 15
+  },
+  "file": "V03_c1.mp3",
+  "text": "You're flying home for the holidays first thing in the morning. Your bag is open on the bed, and half your life is spread out next to it.",
+  "voice_type": "element",
+  "voice_id": "241459b6-b4e8-4a2a-9868-da8bcdcd0558"
+ },
+ {
+  "model": "seed_audio",
+  "params": {
+   "format": "mp3",
+   "sample_rate": 44100,
+   "speech_rate": 15
+  },
+  "file": "V03_c2.mp3",
+  "text": "So you give everything a place. Your ID and your cards go in the hidden zip pocket on the back, out of sight.",
+  "voice_type": "element",
+  "voice_id": "241459b6-b4e8-4a2a-9868-da8bcdcd0558"
+ },
+ {
+  "model": "seed_audio",
+  "params": {
+   "format": "mp3",
+   "sample_rate": 44100,
+   "speech_rate": 15
+  },
+  "file": "V03_c3.mp3",
+  "text": "Your keys go in the side zip, right where your hand finds them. Your phone goes in a pocket inside, so nothing ends up at the bottom.",
+  "voice_type": "element",
+  "voice_id": "241459b6-b4e8-4a2a-9868-da8bcdcd0558"
+ },
+ {
+  "model": "seed_audio",
+  "params": {
+   "format": "mp3",
+   "sample_rate": 44100,
+   "speech_rate": 15
+  },
+  "file": "V03_c4.mp3",
+  "text": "Then you zip it up and clip the two gold pulls together, so the top stays zipped for the whole trip.",
+  "voice_type": "element",
+  "voice_id": "241459b6-b4e8-4a2a-9868-da8bcdcd0558"
+ },
+ {
+  "model": "seed_audio",
+  "params": {
+   "format": "mp3",
+   "sample_rate": 44100,
+   "speech_rate": 15
+  },
+  "file": "V03_c5.mp3",
+  "text": "In the morning, you just grab it and go. The wide strap goes across your body, so one hand has your coffee and the other has your suitcase.",
+  "voice_type": "element",
+  "voice_id": "241459b6-b4e8-4a2a-9868-da8bcdcd0558"
+ },
+ {
+  "model": "seed_audio",
+  "params": {
+   "format": "mp3",
+   "sample_rate": 44100,
+   "speech_rate": 15
+  },
+  "file": "V03_c6.mp3",
+  "text": "At the airport, your ID is right where you put it. One pull on the back zip, and it's in your hand.",
+  "voice_type": "element",
+  "voice_id": "241459b6-b4e8-4a2a-9868-da8bcdcd0558"
+ },
+ {
+  "model": "seed_audio",
+  "params": {
+   "format": "mp3",
+   "sample_rate": 44100,
+   "speech_rate": 15
+  },
+  "file": "V03_c7.mp3",
+  "text": "So if your trips always start with a messy bag, this one keeps everything in its place, from your front door to your seat.",
+  "voice_type": "element",
+  "voice_id": "241459b6-b4e8-4a2a-9868-da8bcdcd0558"
+ },
+ {
+  "model": "seed_audio",
+  "params": {
+   "format": "mp3",
+   "sample_rate": 44100,
+   "speech_rate": 15
+  },
+  "file": "V03_c8.mp3",
+  "text": "The Hobo 2.0 is 50% off right now, and it comes with a free pouch wallet and free shipping. Tap the link below.",
+  "voice_type": "element",
+  "voice_id": "241459b6-b4e8-4a2a-9868-da8bcdcd0558"
+ },
+ {
+  "model": "seed_audio",
+  "params": {
+   "format": "mp3",
+   "sample_rate": 44100,
+   "speech_rate": 15
+  },
+  "file": "P01H2_hook.mp3",
+  "text": "What happens to my last bags when my workshop closes?",
+  "voice_type": "element",
+  "voice_id": "241459b6-b4e8-4a2a-9868-da8bcdcd0558"
+ },
+ {
+  "model": "seed_audio",
+  "params": {
+   "format": "mp3",
+   "sample_rate": 44100,
+   "speech_rate": 15
+  },
+  "file": "P01H3_hook.mp3",
+  "text": "Before you buy a Christmas gift, hear why my workshop is closing.",
+  "voice_type": "element",
+  "voice_id": "241459b6-b4e8-4a2a-9868-da8bcdcd0558"
+ },
+ {
+  "model": "seed_audio",
+  "params": {
+   "format": "mp3",
+   "sample_rate": 44100,
+   "speech_rate": 15
+  },
+  "file": "P01H4_hook.mp3",
+  "text": "Watch two gold zips clip together on one of my last bags.",
+  "voice_type": "element",
+  "voice_id": "241459b6-b4e8-4a2a-9868-da8bcdcd0558"
+ },
+ {
+  "model": "seed_audio",
+  "params": {
+   "format": "mp3",
+   "sample_rate": 44100,
+   "speech_rate": 15
+  },
+  "file": "P02H2_hook.mp3",
+  "text": "Would you guess this soft handbag has a strap for your chair?",
+  "voice_type": "element",
+  "voice_id": "241459b6-b4e8-4a2a-9868-da8bcdcd0558"
+ },
+ {
+  "model": "seed_audio",
+  "params": {
+   "format": "mp3",
+   "sample_rate": 44100,
+   "speech_rate": 15
+  },
+  "file": "P02H3_hook.mp3",
+  "text": "Before you write off security bags, look at this one.",
+  "voice_type": "element",
+  "voice_id": "241459b6-b4e8-4a2a-9868-da8bcdcd0558"
+ },
+ {
+  "model": "seed_audio",
+  "params": {
+   "format": "mp3",
+   "sample_rate": 44100,
+   "speech_rate": 15
+  },
+  "file": "P02H4_hook.mp3",
+  "text": "Watch your cards slip into a lining that blocks card scanners.",
+  "voice_type": "element",
+  "voice_id": "241459b6-b4e8-4a2a-9868-da8bcdcd0558"
+ },
+ {
+  "model": "seed_audio",
+  "params": {
+   "format": "mp3",
+   "sample_rate": 44100,
+   "speech_rate": 15
+  },
+  "file": "P03H2_hook.mp3",
+  "text": "Before you fly home, check the back of this bag.",
+  "voice_type": "element",
+  "voice_id": "241459b6-b4e8-4a2a-9868-da8bcdcd0558"
+ },
+ {
+  "model": "seed_audio",
+  "params": {
+   "format": "mp3",
+   "sample_rate": 44100,
+   "speech_rate": 15
+  },
+  "file": "P03H3_hook.mp3",
+  "text": "Still digging for your ID at the bottom of your bag?",
+  "voice_type": "element",
+  "voice_id": "241459b6-b4e8-4a2a-9868-da8bcdcd0558"
+ },
+ {
+  "model": "seed_audio",
+  "params": {
+   "format": "mp3",
+   "sample_rate": 44100,
+   "speech_rate": 15
+  },
+  "file": "P03H4_hook.mp3",
+  "text": "Watch where your ID, cards and keys go in this bag.",
+  "voice_type": "element",
+  "voice_id": "241459b6-b4e8-4a2a-9868-da8bcdcd0558"
+ }
+]

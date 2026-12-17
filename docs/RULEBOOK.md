@@ -56,7 +56,7 @@ refuses it when it also names nothing to see):
 | A question only the target says yes to | "Are You Ever Tongue-Tied At A Party?" | "Still digging for your keys at the front door?" |
 | A number of specific things | "7 Ways To Collect Your Unpaid Bills" | "Three things this bag does that yours doesn't." (three numbered chapters) |
 | The costly mistake | "The 5 Most Costly Mistakes In Business" | "The mistake that leaves your phone at the bottom of your bag." |
-| A warning / before you buy | "Using A Lawyer May Be Dangerous To Your Wealth" + winner 158-H2 | "Before you buy another handbag, look at its back." |
+| A warning / before you buy | "Using A Lawyer May Be Dangerous To Your Wealth" + winners 158-H2, 190-H3, 198-H1/H5 | "Before you buy another handbag, look at its back." · closers: "Once this is gone, it's gone." "Don't pay full price for a handbag this month." |
 | Contrast | "Don't Try This With Any Other Copier" + our winner B017 | "Most bags hang open in a crowd. Watch this one." |
 | Watch / look (a demo command) | "Throw Away Your Oars!" | "Watch what one pull of this zip does." |
 | A specific moment | "Suppose This Happened On Your Wedding Day!" | "Packed train, both hands on the rail. Where's your phone?" |
@@ -89,6 +89,8 @@ What the money says (docs/research/2026-11-all-time-best-ad.md):
 - **A person beats a faceless voiceover**: the bag worn in two chapters, the presenter in about half the projects (section 6).
 - 55-80 s, 185-215 wpm, the price only in the last chapter, ending "Tap the link below."
 - Every chapter names the picture it needs (`show` tags) **from the tags the packet says the footage has** (4+ good moments).
+
+**Closers** (`"format": "closer"`, 25-35 s, docs/PLAYBOOK.md 4i): the offer video of the account's biggest ad (190-H3, $19.9k: all ten openings of 190 and 198 are warnings). They open on a warning or the offer, say how to get it and the sale's real end date, and obey every hook rule above (concrete or on a formula, no price figures in a hook, no urgency the campaign does not date). They never count toward the presenter quota.
 
 ## 5. The footage must show what the words say (the blocker)
 
@@ -185,3 +187,4 @@ pipeline/tests/test_playbook.py` checks it still reads.
 - 2026-11-05 (Julian's call + the Oct 6 - Nov 4 export): KPIs (hook 40-50%, hold 10-15%, ROAS 2.1 / 2.5, CPA 30 AUD), 12 statics a
   batch, presenter rules (no sale hook, no label, footage on the words, no pauses), statics rules (offer once, benefit headlines, no
   review card, us vs them, the bag big), "free shipping", keep the colours + value winners in every batch.
+- 2026-11-09 (the 30-day winners check): the warning formula takes the proven closer openers of 190/198; closers (25-35 s offer videos) live next to the 55-80 s stories and never count toward the presenter quota.

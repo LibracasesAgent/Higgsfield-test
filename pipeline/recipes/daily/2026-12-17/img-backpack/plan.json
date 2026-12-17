@@ -1,0 +1,88 @@
+{
+ "prefix": "LC_261217_2In1ConvertibleBackpack_Christmas_B079",
+ "rev": 1,
+ "batch_id": {
+  "id": "B079",
+  "n": 79,
+  "rev": 1
+ },
+ "created": "2026-12-17",
+ "request": "Image ads only for the 2-in-1 Convertible Backpack: 4 image projects x 4 designs, like B070-B075.",
+ "product": "2-in-1 Convertible Backpack",
+ "product_key": "2-in-1 convertible backpack",
+ "product_source": "/home/user/Higgsfield-test/pipeline/data/products/2-in-1-convertible-backpack.json",
+ "theme": "christmas",
+ "theme_name": "Christmas",
+ "offer": "50% off + free matching pouch",
+ "statics": [
+  "LC_261217_2In1ConvertibleBackpack_Christmas_B079_S01_trainseat",
+  "LC_261217_2In1ConvertibleBackpack_Christmas_B079_S02_posterposter",
+  "LC_261217_2In1ConvertibleBackpack_Christmas_B079_S03_sunledge",
+  "LC_261217_2In1ConvertibleBackpack_Christmas_B079_S04_posterbigpct",
+  "LC_261217_2In1ConvertibleBackpack_Christmas_B079_S05_windowdesk",
+  "LC_261217_2In1ConvertibleBackpack_Christmas_B079_S06_postercallout",
+  "LC_261217_2In1ConvertibleBackpack_Christmas_B079_S07_posterposter",
+  "LC_261217_2In1ConvertibleBackpack_Christmas_B079_S08_posterpaper",
+  "LC_261217_2In1ConvertibleBackpack_Christmas_B079_S09_rainwindow",
+  "LC_261217_2In1ConvertibleBackpack_Christmas_B079_S10_postersplit",
+  "LC_261217_2In1ConvertibleBackpack_Christmas_B079_S11_postercallout",
+  "LC_261217_2In1ConvertibleBackpack_Christmas_B079_S12_posterbigword",
+  "LC_261217_2In1ConvertibleBackpack_Christmas_B079_S13_posterbigpct",
+  "LC_261217_2In1ConvertibleBackpack_Christmas_B079_S14_postersplit",
+  "LC_261217_2In1ConvertibleBackpack_Christmas_B079_S15_posterpaper",
+  "LC_261217_2In1ConvertibleBackpack_Christmas_B079_S16_posterbigword"
+ ],
+ "videos": [],
+ "tts_lines": 0,
+ "tts_dupes": {},
+ "est_credits": 0.0,
+ "budget": 100.0,
+ "colour_images": {
+  "Brown": "/tmp/run/img-backpack/site/2_in_1_convertible_backp_colour_brown.jpg",
+  "Black": "/tmp/run/img-backpack/site/2_in_1_convertible_backp_colour_black.jpg",
+  "Blue Green": "/tmp/run/img-backpack/site/2_in_1_convertible_backp_colour_blue_green.jpg",
+  "Wine Red": "/tmp/run/img-backpack/site/2_in_1_convertible_backp_colour_wine_red.jpg"
+ },
+ "packshots": [
+  "/tmp/run/img-backpack/site/2_in_1_convertible_backp_colour_brown.jpg",
+  "/tmp/run/img-backpack/site/2_in_1_convertible_backp_colour_black.jpg",
+  "/tmp/run/img-backpack/site/2_in_1_convertible_backp_colour_blue_green.jpg",
+  "/tmp/run/img-backpack/site/2_in_1_convertible_backp_colour_wine_red.jpg"
+ ],
+ "brief": null,
+ "ai": {
+  "stills": 9,
+  "clips": 0,
+  "est_credits": 18,
+  "budget": {
+   "cap": 100.0,
+   "tts_est": 0.0,
+   "reserve": 8.0
+  },
+  "scenes": [
+   "p00_s01_train_seat",
+   "p00_s03_sun_ledge",
+   "p00_s05_window_desk",
+   "p00_s06_flat_lay",
+   "p00_s09_rain_window",
+   "p00_s10_cafe_awning",
+   "p00_s11_macro_detail",
+   "p00_s13_bow_chair",
+   "p00_s14_gift_moment"
+  ],
+  "next": "python3 pipeline/ai_gen.py show --out /tmp/run/img-backpack"
+ },
+ "winners_source": null,
+ "winners_note": null,
+ "winners_used": [],
+ "unmatched_winners": [],
+ "warnings": [
+  "ideas: playbook keep_winners: no value static in this batch: a batch of 6+ statics carries the proven winners' layouts (pick your colour ROAS 2.93; set value 2.57) next to the new formats",
+  "ideas: 9 AI statics of 16 (9 designed ads, 0 studio scenes; about 9 credits plus retries)"
+ ],
+ "winner_reviews": false,
+ "seed": 1,
+ "hooks": 1,
+ "pipeline": "catalog",
+ "video_format": "classic"
+}

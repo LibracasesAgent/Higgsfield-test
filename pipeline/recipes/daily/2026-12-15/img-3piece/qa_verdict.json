@@ -1,0 +1,158 @@
+{
+ "pass": true,
+ "batch": "B071",
+ "product": "Hobo Bag 3-Piece Set",
+ "checked": "2026-12-15",
+ "summary": "16 of 16 statics pass. Every word matches the sheet and the offer is 60% on all 16 (the plan's offer; no gift claimed). Each static shows the real 3-Piece Set in the colour the sheet names, closed. There is no person, hand or face, no date, no UK spelling, and no claim beyond the packet. Nothing is clipped or over the bag, and no static repeats an earlier batch. ad_copy.csv passes. Nothing blocks the upload. Non-blocking: S10 is the weakest static (small bag, empty page, no crossbody moment); S06 has a small offer and an empty band; I01 and I02 read alike.",
+ "checks": {
+  "make_batch_check": "ok (173 texts, 0 problems)",
+  "batch_repeats": "[] (also ledger.repeats called directly: no exception, no hit across the 6 earlier set batches)",
+  "ideas_check": "0 problems, 2 warnings (keep_winners: no fixed value static; 9 AI statics)",
+  "qa_report": "16/16 ok, no hard flags",
+  "faces": "YuNet 0 on all 16; Haar strict hits are leather/linen texture only (looked at full size: no person, hand or face)",
+  "decode": "all 16 PNGs decode, 1080x1350 RGB",
+  "ocr": "tesseract read every plain AI line exactly; the stylised words (script, handwriting, big numerals) were read by eye at full size",
+  "videos": "none in this batch (videos/ empty, plan videos [])"
+ },
+ "batch_notes": [
+  "I01 (three bags, one set) and I02 (soft leather) read close. 6 of the 16 statics open on 'Three ...' and 4 say 'one set'. I02 differs only by 'soft (leather)', so a stranger may take S02 and S07 for the same ad.",
+  "I03's errands/crossbody story has run on the set before (B046 S03, B052 S03, B056 S03 and S18, B038 S11). The words are new; none is a ledger repeat.",
+  "Christmas is a light touch only in I04 (ribbons, pine, snow, a bow) and S11 (a small wrapped gift); I01-I03 carry none, which fits 'light touch'.",
+  "There is no fixed value or colours static (the keep_winners warning). This follows PLAYBOOK 4s: I01 is the value idea in 4 new designs."
+ ],
+ "files": {
+  "LC_261215_HoboBag3PieceSet_Christmas_B071_S01_posterbigword.png": {
+   "ok": true,
+   "problems": [],
+   "notes": [
+    "The words match the sheet: SET, 'Three matching bags.', 60% OFF sticker, LIBRA CASES. Real Black packshot, cut out cleanly.",
+    "This is the same poster look (bigword) as S13 in the same batch (SET on red, MOM on blush), so the two read as sibling ads in the feed. 'Three matching bags.' describes the set more than it tells a moment."
+   ]
+  },
+  "LC_261215_HoboBag3PieceSet_Christmas_B071_S02_galleryexhib.png": {
+   "ok": true,
+   "problems": [],
+   "notes": [
+    "The wall label 'Hobo bag · Crossbody · Pouch' (x 585-1025, y 350-428, about 22 px type) is about 8 pt on a phone: readable but small.",
+    "The Red renders a bit more saturated than the packshot (dE about 9). It still reads as Red, and the red dot does not touch the hobo's hardware."
+   ]
+  },
+  "LC_261215_HoboBag3PieceSet_Christmas_B071_S03_postersplit.png": {
+   "ok": true,
+   "problems": [],
+   "notes": [
+    "'Three bags, one price.' is close to B025's concept static 'Three pieces. One price.' (Black, 2026-10-25). The words and design differ, so the ledger does not count it as a repeat.",
+    "The cream page between the ticks and the 60% is mostly empty (x 60-330, y 620-1050). The vertical '3-PIECE SET' is tone on tone and low contrast (decorative)."
+   ]
+  },
+  "LC_261215_HoboBag3PieceSet_Christmas_B071_S04_stairtrio.png": {
+   "ok": true,
+   "problems": [],
+   "notes": [
+    "Real-looking stairs; the Blue pieces are whole and closed. The crossbody keeps its long diagonal zip and tassel, like the real one. 'All three are yours.' is the vaguest line in I01, but the picture carries it."
+   ]
+  },
+  "LC_261215_HoboBag3PieceSet_Christmas_B071_S05_velvetstill.png": {
+   "ok": true,
+   "problems": [],
+   "notes": [
+    "The Black set's hardware is silver, as on the black packshot. The hobo handle tops out about 15 px under the headline, so nothing overlaps."
+   ]
+  },
+  "LC_261215_HoboBag3PieceSet_Christmas_B071_S06_postercallout.png": {
+   "ok": true,
+   "problems": [],
+   "notes": [
+    "This static has the smallest offer in the batch: the 60% OFF pill is about 320x95 px (y 1230-1325), about 2% of the page. There is also an empty sage band between 'One matching set.' and the hobo handle (y about 450-650), and the bag fills about 25% of the page. Julian's rule is that the offer is big and there is no empty space. Possible fix if wanted: re-render with a larger pill_size (about 90) and a smaller margin (about 120) in statics.json.",
+    "The 'matching pouch' leader line (y about 1079, x 205-443) crosses the crossbody's body to reach the pouch."
+   ]
+  },
+  "LC_261215_HoboBag3PieceSet_Christmas_B071_S07_sunlitstone.png": {
+   "ok": true,
+   "problems": [],
+   "notes": [
+    "Real-looking stone and sun. The Brown matches the 00 packshot (brighter in the sun), and the 60% OFF label clears the hobo handle."
+   ]
+  },
+  "LC_261215_HoboBag3PieceSet_Christmas_B071_S08_posterbigpct.png": {
+   "ok": true,
+   "problems": [],
+   "notes": [
+    "The 60% is the hero, as intended. The line 'Soft, water-resistant leather on all three.' is a feature statement (true per the packet) rather than a moment."
+   ]
+  },
+  "LC_261215_HoboBag3PieceSet_Christmas_B071_S09_entrywaycons.png": {
+   "ok": true,
+   "problems": [],
+   "notes": [
+    "The picture tells the line: the crossbody hangs by the door and the hobo stays on the console.",
+    "The hobo is shown without its detachable long strap; a loose swivel clip hangs at its right ring (x about 620, y about 750). The Grey reads slightly warm in the morning light."
+   ]
+  },
+  "LC_261215_HoboBag3PieceSet_Christmas_B071_S10_posterpaper.png": {
+   "ok": true,
+   "problems": [],
+   "notes": [
+    "This is the weakest static of the batch. The set is the smallest bag in the batch: about 480x370 px inside the polaroid, about 12% of the page (5.9% dark pixels against 15% for S01). The grey page at the top right is empty (x 700-1080, y 100-650). Julian's rule is that the bag is big and centred, with no empty space.",
+    "The picture shows all three bags with the hobo largest, not the crossbody alone. 'Coffee run? Just grab the crossbody.' has no picture of that moment, and a stranger may not know which bag is the crossbody.",
+    "There is no batch-level fix: the polaroid size is fixed in poster_statics.paper (pw = 0.56 W). A bigger photo needs a code change, or another poster look. Consider holding it at launch (tracker Review)."
+   ]
+  },
+  "LC_261215_HoboBag3PieceSet_Christmas_B071_S11_flatlay.png": {
+   "ok": true,
+   "problems": [],
+   "notes": [
+    "The notes 'workdays' and 'quick errands' point at the right pieces, and the crossbody's strap is long (an S-curve). There is no hand or face; the sunglasses are a prop.",
+    "The look (a top-down oatmeal-linen flat lay of the set) resembles B034 S01 (flat_lay 'Hobo. Crossbody. Pouch.', Black, 2026-11-02). Its jobs story resembles B034 S02 (job_tags 'Every day. Go light. Quick stops.'). The words, colour and notes are new, so the ledger does not count it as a repeat."
+   ]
+  },
+  "LC_261215_HoboBag3PieceSet_Christmas_B071_S12_posterposter.png": {
+   "ok": true,
+   "problems": [],
+   "notes": [
+    "The 60% sticker (x 815-1065, y 450-700) is tucked behind the hobo's right handle tab and ring (x about 800-840, y about 580-650). The bag is drawn over the sticker, so nothing covers the bag.",
+    "The picture is the packshot of all three. Nothing shows a stranger which bag is 'the crossbody' or 'the hobo'."
+   ]
+  },
+  "LC_261215_HoboBag3PieceSet_Christmas_B071_S13_posterbigword.png": {
+   "ok": true,
+   "problems": [],
+   "notes": [
+    "The payoff line 'Give her a set of her own.' (y about 1225-1262, grey #70605e on blush, about 26 px caps) is about 9 pt on a phone. The line that turns the story into a gift is the hardest text on the page to read. MOM still reads under the sticker and the handle."
+   ]
+  },
+  "LC_261215_HoboBag3PieceSet_Christmas_B071_S14_ribbontrio.png": {
+   "ok": true,
+   "problems": [],
+   "notes": [
+    "The ribbons are the one Christmas touch; the pieces are whole and closed.",
+    "The pouch's wrist-strap clip is at its top right (x about 915, y about 520); on the real pouch the clip loop is on the left side. This shows only when zoomed in. The crossbody hangs on its strap at about the short setting (the strap adjusts down to a 31 cm drop)."
+   ]
+  },
+  "LC_261215_HoboBag3PieceSet_Christmas_B071_S15_giftnote.png": {
+   "ok": true,
+   "problems": [],
+   "notes": [
+    "The 'For Mom' card in front covers the hobo's base (x about 410-920, y about 970-1045, about 14% of the hobo) and the pouch's lower-right corner (about 15%). All 3 candidates have the same composition. The set still reads whole.",
+    "The idea is close to B038 S19 (gift_moment 'For Mum') and S21 (note_card leaning against the set, 2026-11-04). The words and design are new, so the ledger does not count it as a repeat."
+   ]
+  },
+  "LC_261215_HoboBag3PieceSet_Christmas_B071_S16_vintagemomad.png": {
+   "ok": true,
+   "problems": [],
+   "notes": [
+    "The yellowed-paper tint warms the Purple Red to a wine red (Lab a 27 b 12 against a 16 b 2 on the packshot, dE about 16). It still reads as the plum/burgundy colour, not the Red set.",
+    "The red seal's top edge (y about 945) overlaps the hobo's bottom edge by about 10 px at x about 700-900. This is a printed-seal look and minor. The handle clears 'else.'."
+   ]
+  },
+  "ad_copy.csv": {
+   "ok": true,
+   "problems": [],
+   "notes": [
+    "16 rows, one copy set per project shared by its 4 statics, by design. Each set tells its project's story. Limits hold: primary_text_1 is at most 83 characters, headlines at most 39, descriptions at most 29; no em dashes; one emoji (I04); no prices; 'free shipping'; US English; every claim is in packet section 1.",
+    "The I03 primary_text_1 'Quick errand? Leave the big bag home and grab the crossbody.' keeps the 'leave the big bag home' framing that the cold read flagged as making the hobo a burden (it was removed from the statics). An optional rewrite is 'Quick errand? Grab the crossbody and go.'",
+    "No primary_text_1 carries the offer: it is in primary_text_2. Meta rotates the primary texts, so a viewer shown text 1 sees the 60% only on the image. This is the same as B068's uploaded copy."
+   ]
+  }
+ }
+}

@@ -1,0 +1,185 @@
+{
+ "ads": [
+  {
+   "layout": "ad",
+   "photo": "ai/AS40.png",
+   "format": "tissue_box",
+   "words": [
+    "Her bag + wallet, wrapped.",
+    "50% OFF"
+   ],
+   "headline": "Her bag + wallet, wrapped.",
+   "name": "LC_261123_HoboBag_Christmas_B055_S11_tissuebox",
+   "ai": {
+    "id": "AS40",
+    "scene": "xmas2_tissue_box",
+    "colour": "Burgundy",
+    "format": "tissue_box",
+    "kind": "object"
+   }
+  },
+  {
+   "layout": "ad",
+   "photo": "ai/AS41.png",
+   "format": "red_studio",
+   "words": [
+    "Christmas, sorted.",
+    "50% OFF"
+   ],
+   "headline": "Christmas, sorted.",
+   "name": "LC_261123_HoboBag_Christmas_B055_S12_redstudio",
+   "ai": {
+    "id": "AS41",
+    "scene": "xmas2_red_studio",
+    "colour": "Galaxy Black",
+    "format": "red_studio",
+    "kind": "object"
+   }
+  },
+  {
+   "layout": "ad",
+   "photo": "ai/AS42.png",
+   "format": "snowy_street",
+   "words": [
+    "Cards close in the Christmas crowd.",
+    "50% OFF"
+   ],
+   "headline": "Cards close in the Christmas crowd.",
+   "name": "LC_261123_HoboBag_Christmas_B055_S13_snowystreet",
+   "ai": {
+    "id": "AS42",
+    "scene": "xmas2_snowy_street",
+    "colour": "Dark Sienna",
+    "format": "snowy_street",
+    "kind": "behind"
+   }
+  },
+  {
+   "layout": "ad",
+   "photo": "ai/AS43.png",
+   "format": "under_tree",
+   "words": [
+    "Bag and wallet under the tree.",
+    "50% OFF"
+   ],
+   "headline": "Bag and wallet under the tree.",
+   "name": "LC_261123_HoboBag_Christmas_B055_S14_undertree",
+   "ai": {
+    "id": "AS43",
+    "scene": "xmas2_under_tree",
+    "colour": "Grey",
+    "format": "under_tree",
+    "kind": "object"
+   }
+  },
+  {
+   "layout": "ad",
+   "photo": "ai/AS44.png",
+   "format": "platform_behind",
+   "words": [
+    "Packed for Christmas.",
+    "50% OFF"
+   ],
+   "headline": "Packed for Christmas.",
+   "name": "LC_261123_HoboBag_Christmas_B055_S15_platformbehind",
+   "ai": {
+    "id": "AS44",
+    "scene": "xmas2_platform_behind",
+    "colour": "Dark Sienna",
+    "format": "platform_behind",
+    "kind": "behind"
+   }
+  },
+  {
+   "layout": "ad",
+   "photo": "ai/AS45.png",
+   "format": "wishlist",
+   "words": [
+    "Top of her list.",
+    "50% OFF"
+   ],
+   "headline": "Top of her list.",
+   "name": "LC_261123_HoboBag_Christmas_B055_S16_wishlist",
+   "ai": {
+    "id": "AS45",
+    "scene": "xmas2_wishlist",
+    "colour": "Red",
+    "format": "wishlist",
+    "kind": "object"
+   }
+  },
+  {
+   "layout": "ad",
+   "photo": "ai/AS46.png",
+   "format": "window_decal",
+   "words": [
+    "50% OFF",
+    "+ matching wallet"
+   ],
+   "headline": "+ matching wallet",
+   "name": "LC_261123_HoboBag_Christmas_B055_S17_windowdecal",
+   "ai": {
+    "id": "AS46",
+    "scene": "xmas2_window_decal",
+    "colour": "Blue",
+    "format": "window_decal",
+    "kind": "object"
+   }
+  },
+  {
+   "layout": "ad",
+   "photo": "ai/AS47.png",
+   "format": "kraft_flatlay",
+   "words": [
+    "Wrap it for her.",
+    "50% OFF"
+   ],
+   "headline": "Wrap it for her.",
+   "name": "LC_261123_HoboBag_Christmas_B055_S18_kraftflatlay",
+   "ai": {
+    "id": "AS47",
+    "scene": "xmas2_kraft_flatlay",
+    "colour": "Dark Sienna",
+    "format": "kraft_flatlay",
+    "kind": "object"
+   }
+  },
+  {
+   "layout": "ad",
+   "photo": "ai/AS48.png",
+   "format": "hands_unwrap",
+   "words": [
+    "The gift she'll use every day.",
+    "50% OFF"
+   ],
+   "headline": "The gift she'll use every day.",
+   "name": "LC_261123_HoboBag_Christmas_B055_S19_handsunwrap",
+   "ai": {
+    "id": "AS48",
+    "scene": "xmas2_hands_unwrap",
+    "colour": "Burgundy",
+    "format": "hands_unwrap",
+    "kind": "hand"
+   }
+  },
+  {
+   "layout": "ad",
+   "photo": "ai/AS49.png",
+   "format": "cafe_window",
+   "words": [
+    "Shopping done. Hot chocolate time.",
+    "50% OFF"
+   ],
+   "headline": "Shopping done. Hot chocolate time.",
+   "name": "LC_261123_HoboBag_Christmas_B055_S20_cafewindow",
+   "ai": {
+    "id": "AS49",
+    "scene": "xmas2_cafe_window",
+    "colour": "Galaxy Black",
+    "format": "cafe_window",
+    "kind": "object"
+   }
+  }
+ ],
+ "card_photos": []
+}

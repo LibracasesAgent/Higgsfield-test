@@ -84,15 +84,15 @@
      {"range": [55.34, 61.46], "label": "NO NEXT BATCH", "line": "There's no next batch, and no one is taking over my workshop. As sad as it may sound, this really is the end.", "type": "offer"}],
     "review_intro": ["Don't just take her word for it.", "And customers agree.", "Here's what customers are saying."], "min_reviews": 2}},
   "raw33_H5": {"id": "1yvkXUyJ-2BP6c-tK8ofH8tT21oal14pC", "dur": 60.2, "ad": "MAX-33-H5", "product": "Vintage Bag", "concept": "33", "hook": "H5",
-   "notes": "Cold open 29.9-33.9 'Most bags look worse every month...'. Reviews (--winner-reviews) at 34.12, between reason 2 and 3. Labels words 1/2/3. '60 years and counting' and 'After 30 years' dropped as cold opens (no sentence end). Cadence audit 2026-10-10: every cold open, cut and insert point starts at a sentence start and ends at a sentence end (final punctuation and >= 0.3 s before the next word in the transcript, or the RAW's end).",
-   "edit": {"start": 0.0, "end": null, "cut": [], "insert_at": 34.02, "offer_word": "50", "offer_after": null, "burned_captions": false,
+   "notes": "Cold open 29.9-33.9 'Most bags look worse every month...'. Reviews (--winner-reviews) at 34.12, between reason 2 and 3. Labels words 1/2/3. '60 years and counting' and 'After 30 years' dropped as cold opens (no sentence end). Cadence audit 2026-10-10: every cold open, cut and insert point starts at a sentence start and ends at a sentence end (final punctuation and >= 0.3 s before the next word in the transcript, or the RAW's end). 2026-11-19 (Julian on B049 P01; the site's Our Leather page: premium vegan leather, not animal leather): claim_cuts drops 'that gets more beautiful with age ... looks better every year.' (22.12-33.9: full grain, patina, better with age), so Reason 2 is 'High quality leather.'; the cold opens 'looks better every year' and 'gets more beautiful with age' are dropped; no other sentence of the RAW ends with a 0.3 s pause (or fits 4-14 words), so the 2 clean openings each carry a second on-screen label (variant: label), as c9_V2.",
+   "edit": {"start": 0.0, "end": null, "cut": [], "claim_cuts": [{"range": [22.12, 33.9], "said": "that gets more beautiful with age. I use full grain leather, the strongest grade. It develops a gorgeous patina the longer you carry it. Most bags look worse every month, while the vintage bag looks better every year."}], "insert_at": 34.02, "offer_word": "50", "offer_after": null, "burned_captions": false,
     "labels": [{"text": "REASON 1", "word": "1", "after": 7}, {"text": "REASON 2", "word": "2", "after": 7}, {"text": "REASON 3", "word": "3", "after": 7}],
     "end_title": "The Vintage Bag",
     "cold_opens": [
-     {"range": [29.8, 33.9], "label": "BETTER EVERY YEAR", "line": "Most bags look worse every month, while the vintage bag looks better every year.", "type": "curiosity"},
-     {"range": [16.01, 20.13], "label": "10 YEARS FROM NOW", "line": "You won't be embarrassed by this bag in 10 years like you will be with trendy ones.", "type": "problem"},
      {"range": [42.18, 45.68], "label": "3 WAYS TO WEAR", "line": "Three ways to wear it. Handbag, shoulder bag, crossbody.", "type": "feature"},
-     {"range": [55.38, 58.9], "label": "YOUR LAST CHANCE", "line": "This is your last chance to own one before I close my workshop forever.", "type": "offer"}],
+     {"range": [55.38, 58.9], "label": "BEFORE I CLOSE", "line": "This is your last chance to own one before I close my workshop forever.", "type": "offer"},
+     {"range": [42.18, 45.68], "label": "HANDBAG OR CROSSBODY?", "line": "Three ways to wear it. Handbag, shoulder bag, crossbody.", "type": "question", "variant": "label"},
+     {"range": [55.38, 58.9], "label": "HER GOODBYE SALE", "line": "This is your last chance to own one before I close my workshop forever.", "type": "story", "variant": "label"}],
     "review_intro": ["Don't just take her word for it.", "And customers agree.", "Here's what customers are saying."], "min_reviews": 2}},
   "raw113_H2": {"id": "1uyGfb81M5nKpoV13GS70UFVo0KH1YW2l", "dur": 16.0, "ad": "113-H2", "product": "Hobo Bag", "concept": "113", "hook": "H2",
    "notes": "'This crazy deal ends tonight' talking head. Insert reviews at 10.72. Great for urgency / Black Friday. Cadence audit 2026-10-10: every cold open, cut and insert point starts at a sentence start and ends at a sentence end (final punctuation and >= 0.3 s before the next word in the transcript, or the RAW's end). 2026-10-13: cold open 'YOU'LL REGRET MISSING THIS' 10.70-15.93 (the RAW's close as an opener). 16 s give only 3 clean spoken openings ('This type of sale...' runs on into 'These are the last few hours' after 0.18 s), so 'STILL THINKING ABOUT IT?' is a text-hook variant (\"variant\": \"label\"): the RAW from the top like 'ENDS TONIGHT', under another on-screen hook.",
@@ -133,11 +133,22 @@
     "labels": [],
     "end_title": "The Vintage Bag",
     "cold_opens": [
-     {"range": null, "label": "HAPPY TO BE WRONG", "line": "", "type": "story"},
-     {"range": [9.02, 14.25], "label": "NO MORE SAGGING", "line": "The leather is thick, sturdy, and it actually holds its shape instead of sagging like most bags.", "type": "problem"},
+     {"range": [4.05, 6.25], "label": "HAPPY TO BE WRONG", "line": "I've never been so happy to be wrong.", "type": "story"},
      {"range": [14.38, 16.63], "label": "LOOK INSIDE", "line": "Inside, it's all about these divided sections.", "type": "feature"},
-     {"range": [30.34, 33.09], "label": "DON'T MISS YOUR CHANCE", "line": "Don't miss your chance, grab yours before they sell out again.", "type": "offer"}],
-    "offer_sub": "", "review_intro": ["Don't just take her word for it.", "And customers agree.", "Here's what customers are saying."], "min_reviews": 3}}
+     {"range": [30.34, 33.09], "label": "DON'T MISS YOUR CHANCE", "line": "Don't miss your chance, grab yours before they sell out again.", "type": "warning"},
+     {"range": [14.38, 16.63], "label": "WHAT'S INSIDE?", "line": "Inside, it's all about these divided sections.", "type": "question", "variant": "label"}],
+    "offer_sub": "", "review_intro": ["Don't just take her word for it.", "And customers agree.", "Here's what customers are saying."], "min_reviews": 3}},
+  "raw198_H5": {"id": "1sb0ZqFuhnHtj57f4WoWbjUngmi52rB_C", "dur": 72.47, "ad": "ACH-SVIT-198-H5", "product": "Hobo Bag", "concept": "198", "hook": "H5",
+   "notes": "Prepared 2026-11-15 from the RAW of ACH-YURA-198-H5 (the brief names it ACH-SVIT-198-H5: ROAS 3.29 / 3.22, 36 + 58 purchases, 26 Oct - 8 Nov). Susan's workshop story (client-approved, PLAYBOOK 1). Body intact (its own warning opener 'Before you click buy'). Cold opens only on sentence ends with a 0.3 s pause (the speaker runs sentences together: 'It actually gets more beautiful', 'Women have carried mine', 'I'm telling you all of this first' have none or a shot change inside the first word).",
+   "edit": {"start": 0.0, "end": null, "cut": [], "insert_at": 66.04, "offer_word": "50", "offer_after": null, "burned_captions": false,
+    "labels": [],
+    "end_title": "The Luxury Hobo Bag",
+    "cold_opens": [
+     {"range": [14.4, 17.72], "label": "WHAT I PROMISE YOU", "line": "So before you spend a dollar, here's what I promise you about mine.", "type": "warning"},
+     {"range": [31.46, 37.07], "label": "SAFE IN ANY CROWD", "line": "There's a hidden pocket in the back flush against your body, so your cash and cards are safe in any crowd.", "type": "problem"},
+     {"range": [39.93, 43.85], "label": "NEVER DIGGING FOR KEYS", "line": "Inside, real divided compartments so you're never digging for your keys again.", "type": "feature"},
+     {"range": [57.9, 60.4], "label": "SAME BAG, EVERY DAY", "line": "Same bag, every day, still going strong.", "type": "curiosity"}],
+    "review_intro": ["Don't just take her word for it.", "And customers agree.", "Here's what customers are saying."], "min_reviews": 2}}
  },
 
  "hobo_bag": {
@@ -150,25 +161,26 @@
   "walking_113H3":    {"id": "1MtOonVbf-pqmrcU5DUgY6995LObDfwn7", "dur": 16.8, "good": [3.0, 8.0, 12.0], "notes": "walking with bag"},
   "packing_113H1":    {"id": "1StPro8S4b5_LUICHyivAkrFna1M1k3ao", "dur": 17.3, "good": [0.3, 5.0, 8.5, 11.5, 14.0], "mute": true, "notes": "packing the bag; her voice is a different script, keep shots short (<=1.8 s) so lips don't read"},
   "black_detail":     {"id": "1no4sfl12SIUF-IWkBX4Xo2ri58deQxsx", "dur": 29.4, "good": [5.0, 9.5, 12.0, 16.0], "notes": "black hobo interior/detail (16.0: hand inside the compartments)"},
-  "black_gift":       {"id": "18all7GUEBLsxxS0JCAl8t-yEOsC6r52T", "dur": 36.0, "good": [19.0, 28.6], "notes": "gift reveal; 28.6 shows the pouch wallet", "text": "a birthday gift bag printed HAPPY BIRTHDAY fills the lower third (not for the ugc videos: a caption sits on it)"},
-  "kate_gift":        {"id": "1U5e0VpcAFm07iWXfWFMPe8jiYRd5LmhZ", "dur": 22.4, "notes": "gift reaction"},
-  "unbox_novoice":    {"id": "1rRkDw8UM4ZlQpO3c6Bv3_gT1_1-n8qYH", "dur": 66.5, "good": [2.0, 12.0, 30.0, 40.0], "notes": "unboxing, no voice"},
-  "unbox_brown":      {"id": "1wE0AQvyBkxmh0-_ftpXmjG4v-pHMMPfG", "dur": 194.9, "notes": "long unboxing brown"},
+  "brown_pouch_counter": {"id": "1v8gKfP9ZYsuh7w5yBwlInmv_-U-pY2x_", "dur": 12.67, "good": [1.0, 4.5, 8.0], "notes": "brown hobo and its matching pouch on a kitchen counter, hands only (2026-11-19: replaces black_gift)"},
+  "black_gift":       {"id": "18all7GUEBLsxxS0JCAl8t-yEOsC6r52T", "dur": 36.0, "never": true, "good": [], "notes": "NEVER: a woman's face is in frame (clip_index faces: full; B052 2026-11-19); gift reveal", "text": "a birthday gift bag printed HAPPY BIRTHDAY fills the lower third (not for the ugc videos: a caption sits on it)"},
+  "kate_gift":        {"id": "1U5e0VpcAFm07iWXfWFMPe8jiYRd5LmhZ", "dur": 22.4, "never": true, "good": [], "notes": "NEVER: a woman's face and a Vintage Bag in frame (B052 P02 H2, 2026-11-19); gift reaction"},
+  "unbox_novoice":    {"id": "1rRkDw8UM4ZlQpO3c6Bv3_gT1_1-n8qYH", "dur": 66.5, "never": true, "good": [], "notes": "NEVER until re-checked: a man's chin and mouth in frame at 30 s (B052 P02 H3, 2026-11-19); unboxing, no voice"},
+  "unbox_brown":      {"id": "1wE0AQvyBkxmh0-_ftpXmjG4v-pHMMPfG", "never": true, "dur": 194.9, "notes": "long unboxing brown"},
   "testi_black":      {"id": "11yX8EI6ZI6Ewyc-Io7PfrwC12vTVUEGY", "dur": 86.3, "notes": "REAL CUSTOMER unboxing, own audio. Ranges (whole sentences, cadence-checked 2026-10-10): 14.16-25.43 (anti-theft, travel, phone in the back zipper), 26.0-40.57 (next to my body, pickpockets, zips both sides, keys), 41.1-52.73 (inside: soft, lots of room), 78.3-82.4 (this is awesome, exactly what I wanted). Silent spans (no word in the transcript, 0.3 s margins): 2.5-10.8 (opening the gift bag) and 82.4-85.8 only; she talks almost all the time from 14 s on (54.0 and 63.3, once listed as silent, are her own words), so make_batch never uses this clip as muted B-roll: it is her scene, introduced by the narrator.", "intros": ["Here's a real customer opening hers.", "Don't just take our word for it. Here's a real customer unboxing hers."]},
   "testi_blue":       {"id": "1B_A8E6o9m6B4sNNiDeSS81TdU_oEeu9i", "dur": 6.2, "notes": "REAL CUSTOMER, own audio 0.6-6.0: 'If you're looking for a thoughtful gift, this is such a beautiful and elegant choice.'", "intros": ["Here's what one customer says about giving it as a gift."]}
  },
 
  "hobo_3piece_set": {
-  "brown_room_outside": {"id": "1DbVATxAeMvr_FnP999-dnJymLQ7pn9H8", "dur": 126.6, "good": [0.5, 21.0, 31.0, 42.0, 52.0, 63.0, 73.0, 84.0, 98.0, 105.0, 113.0], "mute": true, "notes": "woman with brown hobo, porch / street / home; many usable moments"},
+  "brown_room_outside": {"id": "1DbVATxAeMvr_FnP999-dnJymLQ7pn9H8", "dur": 126.6, "good": [0.5, 21.0, 31.0, 42.0, 52.0, 63.0, 73.0, 84.0, 98.0, 105.0, 113.0], "mute": true, "never": true, "notes": "woman with brown hobo, porch / street / home; NEVER as b-roll: a talking head, her face is in every moment (B056 P02 H4, 2026-11-23)"},
   "black_hanging":      {"id": "1KrT_V2zVfWbAJ_QciTDEhWMundQHepPY", "dur": 6.7, "good": [1.0], "notes": "black hobo hanging on a hook"},
-  "black_door":         {"id": "1XnGy8b5SEh634ZaranWYRHLwOQQrtgXd", "dur": 4.6, "good": [0.0], "notes": "walking into a cafe with black set"}
+  "black_door":         {"id": "1XnGy8b5SEh634ZaranWYRHLwOQQrtgXd", "dur": 4.6, "good": [0.7], "notes": "walking into a cafe with black set (her profile shows before 0.6 s)"}
  },
 
  "slouchy_set": {
   "flatlay":          {"id": "1BQxRGh_Sqno6MqEBabVBpaCT0bLXQ8pw", "dur": 16.4, "notes": "brown slouchy set flatlay"},
   "all3_crossbody":   {"id": "1h2OlHfArKnmuzQRP-gdEeIcVg6vDNLEB", "dur": 12.3, "notes": "pink set, all 3 pieces"},
-  "brown_lifestyle":  {"id": "1JYB-5m6zU71bzzE8KgBeDvr0eEzimWb0", "dur": 19.4, "notes": "brown slouchy worn outdoors"},
-  "coffee_run":       {"id": "1AERMmWiNKyEvkgDEHUXcMvoq8cgQZbdg", "dur": 15.7, "notes": "pink slouchy, street coffee run"}
+  "brown_lifestyle":  {"id": "1JYB-5m6zU71bzzE8KgBeDvr0eEzimWb0", "never": true, "dur": 19.4, "notes": "brown slouchy worn outdoors"},
+  "coffee_run":       {"id": "1AERMmWiNKyEvkgDEHUXcMvoq8cgQZbdg", "never": true, "dur": 15.7, "notes": "pink slouchy, street coffee run"}
  },
 
  "hobo_2_0": {
@@ -183,9 +195,9 @@
   "open_inside_brown": {"id": "10aSieQA3Lb3YEflOG3dXN2sIgckqMv4f", "dur": 15.9, "good": [2.0, 6.6, 9.3], "notes": "opening, interior"},
   "clasp_brown":       {"id": "1zWksUIjdI39dANvjXlGZoTaY11CJrBRZ", "dur": 6.4, "good": [0.0], "notes": "clasp snapping"},
   "details_brown":     {"id": "1RvlXOQ5hCCqLQm-paz6wpMtJaH_gT5FG", "dur": 14.1, "good": [3.5, 4.0], "notes": "hardware details"},
-  "compare_black_brown": {"id": "1MZAWlWRBKJG8JFCvqC_wl8NPm8LyN8ZE", "dur": 4.3, "good": [0.0], "notes": "both colours worn"},
+  "compare_black_brown": {"id": "1MZAWlWRBKJG8JFCvqC_wl8NPm8LyN8ZE", "never": true, "dur": 4.3, "good": [0.0], "notes": "both colours worn"},
   "flatlay":           {"id": "1dth2GGvV8qdLLg4SGXId1S_m09SCj9vw", "dur": 5.9, "good": [1.0], "notes": "black + brown flatlay"},
-  "tryon_brown":       {"id": "1fOAl6lU85JwItepfKYB6gm4m_6S5vXVW", "dur": 16.6, "good": [0.0, 9.6, 12.4], "notes": "try-on, face visible"},
+  "tryon_brown":       {"id": "1fOAl6lU85JwItepfKYB6gm4m_6S5vXVW", "never": true, "dur": 16.6, "good": [0.0, 9.6, 12.4], "notes": "try-on, face visible"},
   "strap_brown":       {"id": "1-rzfYRYKmmUocjp-CfJnrVDnsUBGq_t-", "dur": 6.4, "good": [0.5, 1.0], "notes": "strap adjust"},
   "becky_testimony":   {"id": "1c6sVRtKd9c3J3jtLicNjBoh96EdmGVcb", "dur": 89.1, "transcript": "vin_becky_testimony", "notes": "REAL CUSTOMER Becky (red Vintage bag), own audio. Ranges (whole sentences, cadence-checked 2026-10-10): 4.76-13.3 'So I have this great new purse ... It's become a new go-to.', 15.32-21.5 'It opens up and all of my stuff ... I've got my wallet.', 31.98-38.85 'There is pockets. My keys are in there. Everything fits ... it buttons.', 39.1-47.8 'these come off ... handbag or ... across.' (the old 5.8 / 39.6 starts cut into a sentence, 30.4 cut 'zippers' and 48.6 ran into 'It also').", "intros": ["Here's Becky with her new Vintage Bag.", "Don't just take our word for it. Here's Becky.", "Becky got hers in red. Here's what she thinks."]}
  },

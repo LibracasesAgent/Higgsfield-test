@@ -1,0 +1,86 @@
+{
+ "prefix": "LC_261217_ToteBag_Christmas_B081",
+ "rev": 1,
+ "batch_id": {
+  "id": "B081",
+  "n": 81,
+  "rev": 1
+ },
+ "created": "2026-12-17",
+ "request": "Image ads only for the PU Leather Tote Bag: 4 image projects x 4 designs, like B070-B075.",
+ "product": "Tote Bag",
+ "product_key": "tote bag",
+ "product_source": "/home/user/Higgsfield-test/pipeline/data/products/tote-bag.json",
+ "theme": "christmas",
+ "theme_name": "Christmas",
+ "offer": "50% off",
+ "statics": [
+  "LC_261217_ToteBag_Christmas_B081_S01_posterbigword",
+  "LC_261217_ToteBag_Christmas_B081_S02_posterbigword",
+  "LC_261217_ToteBag_Christmas_B081_S03_posterbigword",
+  "LC_261217_ToteBag_Christmas_B081_S04_posterpaper",
+  "LC_261217_ToteBag_Christmas_B081_S05_compare",
+  "LC_261217_ToteBag_Christmas_B081_S06_posterbigpct",
+  "LC_261217_ToteBag_Christmas_B081_S07_wallpegstill",
+  "LC_261217_ToteBag_Christmas_B081_S08_postercallout",
+  "LC_261217_ToteBag_Christmas_B081_S09_posterbigpct",
+  "LC_261217_ToteBag_Christmas_B081_S10_posterbigword",
+  "LC_261217_ToteBag_Christmas_B081_S11_posterbigpct",
+  "LC_261217_ToteBag_Christmas_B081_S12_posterpaper",
+  "LC_261217_ToteBag_Christmas_B081_S13_postersplit",
+  "LC_261217_ToteBag_Christmas_B081_S14_colorcard",
+  "LC_261217_ToteBag_Christmas_B081_S15_numerals",
+  "LC_261217_ToteBag_Christmas_B081_S16_posterbigword"
+ ],
+ "videos": [],
+ "tts_lines": 0,
+ "tts_dupes": {},
+ "est_credits": 0.0,
+ "budget": 100.0,
+ "colour_images": {
+  "Black": "/tmp/run/img-tote/site/libra_classy_tote_bag_colour_black.jpg",
+  "White": "/tmp/run/img-tote/site/libra_classy_tote_bag_colour_white.jpg",
+  "Brown": "/tmp/run/img-tote/site/libra_classy_tote_bag_colour_brown.jpg"
+ },
+ "packshots": [
+  "/tmp/run/img-tote/site/libra_classy_tote_bag_colour_black.jpg",
+  "/tmp/run/img-tote/site/libra_classy_tote_bag_colour_white.jpg",
+  "/tmp/run/img-tote/site/libra_classy_tote_bag_colour_brown.jpg"
+ ],
+ "brief": null,
+ "ai": {
+  "stills": 9,
+  "clips": 0,
+  "est_credits": 18,
+  "budget": {
+   "cap": 100.0,
+   "tts_est": 0.0,
+   "reserve": 8.0
+  },
+  "scenes": [
+   "p00_s01_stack_still",
+   "p00_s02_tote_flatlay",
+   "p00_s05_split_compare",
+   "p00_s07_wall_peg_still",
+   "p00_s09_library_table",
+   "p00_s10_dinner_chair",
+   "p00_s13_wrapping_table",
+   "p00_s14_color_card",
+   "p00_s15_giant_numerals"
+  ],
+  "next": "python3 pipeline/ai_gen.py show --out /tmp/run/img-tote"
+ },
+ "winners_source": null,
+ "winners_note": null,
+ "winners_used": [],
+ "unmatched_winners": [],
+ "warnings": [
+  "ideas: playbook keep_winners: no value static in this batch: a batch of 6+ statics carries the proven winners' layouts (pick your colour ROAS 2.93; set value 2.57) next to the new formats",
+  "ideas: 9 AI statics of 16 (9 designed ads, 0 studio scenes; about 9 credits plus retries)"
+ ],
+ "winner_reviews": false,
+ "seed": 1,
+ "hooks": 1,
+ "pipeline": "catalog",
+ "video_format": "classic"
+}

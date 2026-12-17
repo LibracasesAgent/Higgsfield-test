@@ -1,0 +1,264 @@
+{
+ "ads": [
+  {
+   "layout": "ad",
+   "photo": "ai/AS01.png",
+   "format": "back_view_still",
+   "words": [
+    "A hidden back pocket for your cards.",
+    "50% OFF"
+   ],
+   "headline": "A hidden back pocket for your cards.",
+   "name": "LC_261215_HoboBag_Christmas_B074_S01_backviewstil",
+   "ai": {
+    "id": "AS01",
+    "scene": "p00_s01_back_view_still",
+    "colour": "Dark Sienna",
+    "format": "back_view_still"
+   }
+  },
+  {
+   "look": "callout",
+   "layout": "poster",
+   "headline": "The pocket the crowd can't see.",
+   "points": [
+    {
+     "x": 0.42,
+     "y": 0.64,
+     "text": "Hidden back pocket"
+    },
+    {
+     "x": 0.72,
+     "y": 0.64,
+     "text": "Your cards go here"
+    }
+   ],
+   "palette": "snow",
+   "photo": "site/hobo_bag_05.jpg",
+   "pct": 50,
+   "margin": 215,
+   "pill_size": 68,
+   "name": "LC_261215_HoboBag_Christmas_B074_S02_postercallout"
+  },
+  {
+   "look": "paper",
+   "headline": "Your cards ride on the back, against you.",
+   "palette": "blush",
+   "layout": "poster",
+   "photo": "site/hobo_bag_05.jpg",
+   "name": "LC_261215_HoboBag_Christmas_B074_S03_posterpaper",
+   "pct": 50
+  },
+  {
+   "layout": "ad",
+   "photo": "ai/AS03.png",
+   "format": "bold_poster",
+   "words": [
+    "Your cards sit against your body.",
+    "50% OFF"
+   ],
+   "headline": "Your cards sit against your body.",
+   "name": "LC_261215_HoboBag_Christmas_B074_S04_poster",
+   "ai": {
+    "id": "AS03",
+    "scene": "p00_s04_bold_poster",
+    "colour": "Dark Sienna",
+    "format": "bold_poster"
+   }
+  },
+  {
+   "layout": "ad",
+   "photo": "ai/AS04.png",
+   "format": "entry_bench",
+   "words": [
+    "Hands full? Wear it crossbody.",
+    "50% OFF"
+   ],
+   "headline": "Hands full? Wear it crossbody.",
+   "name": "LC_261215_HoboBag_Christmas_B074_S05_entrybench",
+   "ai": {
+    "id": "AS04",
+    "scene": "p00_s05_entry_bench",
+    "colour": "Blue",
+    "format": "entry_bench"
+   }
+  },
+  {
+   "layout": "ad",
+   "photo": "ai/AS05.png",
+   "format": "flat_lay",
+   "words": [
+    "Hands free.",
+    "The long strap goes crossbody.",
+    "50% OFF"
+   ],
+   "headline": "Hands free. The long strap goes crossbody.",
+   "name": "LC_261215_HoboBag_Christmas_B074_S06_flatlay",
+   "ai": {
+    "id": "AS05",
+    "scene": "p00_s06_flat_lay",
+    "colour": "Dark Sienna",
+    "format": "flat_lay"
+   }
+  },
+  {
+   "look": "callout",
+   "headline": "Which strap today?",
+   "sub": "Both come with the bag.",
+   "points": [
+    {
+     "x": 0.45,
+     "y": 0.06,
+     "text": "short strap: shoulder or hand"
+    },
+    {
+     "x": 0.93,
+     "y": 0.76,
+     "text": "long strap: crossbody, hands free"
+    }
+   ],
+   "palette": "cream",
+   "layout": "poster",
+   "photo": "site/hobo_bag_colour_burgundy.jpg",
+   "name": "LC_261215_HoboBag_Christmas_B074_S07_postercallout",
+   "pct": 50,
+   "pill_size": 56
+  },
+  {
+   "look": "split",
+   "headline": "Clip on. Go hands-free.",
+   "ticks": [
+    "On your shoulder",
+    "In your hand",
+    "Crossbody, hands free"
+   ],
+   "palette": "butter",
+   "layout": "poster",
+   "photo": "site/hobo_bag_colour_grey.jpg",
+   "name": "LC_261215_HoboBag_Christmas_B074_S08_postersplit",
+   "pct": 50
+  },
+  {
+   "layout": "ad",
+   "photo": "ai/AS06.png",
+   "format": "museum_label",
+   "words": [
+    "THE HOBO BAG",
+    "Looks expensive.",
+    "Only you know the price.",
+    "50% OFF + FREE WALLET"
+   ],
+   "headline": "Looks expensive. Only you know the price.",
+   "name": "LC_261215_HoboBag_Christmas_B074_S09_museumlabel",
+   "ai": {
+    "id": "AS06",
+    "scene": "p00_s09_museum_label",
+    "colour": "Dark Sienna",
+    "format": "museum_label"
+   }
+  },
+  {
+   "layout": "ad",
+   "photo": "ai/AS07.png",
+   "format": "spotlight_still",
+   "words": [
+    "Looks like a splurge. It wasn't.",
+    "50% OFF + FREE WALLET"
+   ],
+   "headline": "Looks like a splurge. It wasn't.",
+   "name": "LC_261215_HoboBag_Christmas_B074_S10_spotlightsti",
+   "ai": {
+    "id": "AS07",
+    "scene": "p00_s10_spotlight_still",
+    "colour": "Burgundy",
+    "format": "spotlight_still"
+   }
+  },
+  {
+   "look": "letter",
+   "layout": "poster",
+   "word": "LOOKS",
+   "headline": "\u201cLooks expensive but price was so nice.\u201d",
+   "sub": "Beverly D., verified buyer",
+   "palette": "butter",
+   "photo": "site/hobo_bag_colour_galaxy_black.jpg",
+   "pct": 50,
+   "pill_size": 68,
+   "name": "LC_261215_HoboBag_Christmas_B074_S11_posterletter"
+  },
+  {
+   "layout": "ad",
+   "photo": "ai/AS09.png",
+   "format": "raindrop_still",
+   "words": [
+    "Looks expensive. Isn't.",
+    "Soft, water-resistant leather.",
+    "50% OFF + FREE WALLET"
+   ],
+   "headline": "Looks expensive. Isn't.",
+   "name": "LC_261215_HoboBag_Christmas_B074_S12_raindropstil",
+   "ai": {
+    "id": "AS09",
+    "scene": "p00_s12_raindrop_still",
+    "colour": "Grey",
+    "format": "raindrop_still"
+   }
+  },
+  {
+   "layout": "ad",
+   "photo": "ai/AS10.png",
+   "format": "ribbon_spools",
+   "words": [
+    "A gift in her favorite color.",
+    "50% OFF"
+   ],
+   "headline": "A gift in her favorite color.",
+   "name": "LC_261215_HoboBag_Christmas_B074_S13_ribbonspools",
+   "ai": {
+    "id": "AS10",
+    "scene": "p00_s13_ribbon_spools",
+    "colour": "Blue",
+    "format": "ribbon_spools"
+   }
+  },
+  {
+   "layout": "ad",
+   "photo": "ai/AS11.png",
+   "format": "closet_shelf",
+   "words": [
+    "Loves burgundy? Here's her gift.",
+    "50% OFF"
+   ],
+   "headline": "Loves burgundy? Here's her gift.",
+   "name": "LC_261215_HoboBag_Christmas_B074_S14_closetshelf",
+   "ai": {
+    "id": "AS11",
+    "scene": "p00_s14_closet_shelf",
+    "colour": "Burgundy",
+    "format": "closet_shelf"
+   }
+  },
+  {
+   "look": "letter",
+   "headline": "Gift her favorite color.",
+   "sub": "The Hobo Bag comes in six colors.",
+   "word": "COLOR",
+   "palette": "snow",
+   "layout": "poster",
+   "photo": "site/hobo_bag_colour_red.jpg",
+   "name": "LC_261215_HoboBag_Christmas_B074_S15_posterletter",
+   "pct": 50,
+   "pill_size": 84
+  },
+  {
+   "look": "paper",
+   "headline": "Loves brown? Gift her this one.",
+   "palette": "pine",
+   "layout": "poster",
+   "photo": "site/hobo_bag_colour_dark_sienna.jpg",
+   "name": "LC_261215_HoboBag_Christmas_B074_S16_posterpaper",
+   "pct": 50
+  }
+ ],
+ "card_photos": []
+}

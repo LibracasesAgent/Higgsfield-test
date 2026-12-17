@@ -1,0 +1,268 @@
+{
+ "ads": [
+  {
+   "layout": "ad",
+   "photo": "ai/AS01.png",
+   "format": "museum_exhibit",
+   "words": [
+    "LIBRA CASES",
+    "Three bags in one set.",
+    "Bag, crossbody and pouch",
+    "60% OFF"
+   ],
+   "headline": "Three bags in one set.",
+   "name": "LC_261215_SlouchySoft3PieceSet_Christmas_B075_S01_museumexhibi",
+   "ai": {
+    "id": "AS01",
+    "scene": "p00_s01_museum_exhibit",
+    "colour": "Green",
+    "format": "museum_exhibit"
+   }
+  },
+  {
+   "look": "callout",
+   "layout": "poster",
+   "headline": "Three bags, one set.",
+   "points": [
+    {
+     "x": 0.78,
+     "y": 0.45,
+     "text": "The big soft bag"
+    },
+    {
+     "x": 0.17,
+     "y": 0.62,
+     "text": "The crossbody"
+    },
+    {
+     "x": 0.44,
+     "y": 0.9,
+     "text": "The pouch"
+    }
+   ],
+   "palette": "pine",
+   "photo": "site_clean/slouchy_colour_pink.png",
+   "pct": 60,
+   "margin": 230,
+   "pill_size": 64,
+   "name": "LC_261215_SlouchySoft3PieceSet_Christmas_B075_S02_postercallout"
+  },
+  {
+   "layout": "ad",
+   "photo": "ai/AS02.png",
+   "format": "set_lineup",
+   "words": [
+    "60% OFF",
+    "Big bag, crossbody, pouch: one set."
+   ],
+   "headline": "Big bag, crossbody, pouch: one set.",
+   "name": "LC_261215_SlouchySoft3PieceSet_Christmas_B075_S03_lineup",
+   "ai": {
+    "id": "AS02",
+    "scene": "p00_s03_set_lineup",
+    "colour": "Black",
+    "format": "set_lineup"
+   }
+  },
+  {
+   "look": "bigword",
+   "layout": "poster",
+   "word": "SET",
+   "headline": "Big bag + crossbody + pouch in one set.",
+   "palette": "cranberry",
+   "photo": "site_clean/slouchy_colour_brown.png",
+   "pct": 60,
+   "sticker_r": 140,
+   "name": "LC_261215_SlouchySoft3PieceSet_Christmas_B075_S04_posterbigword"
+  },
+  {
+   "layout": "ad",
+   "photo": "ai/AS03.png",
+   "format": "wardrobe_rail",
+   "words": [
+    "Not sure of her style?",
+    "This set matches any outfit.",
+    "60% OFF"
+   ],
+   "headline": "Not sure of her style?",
+   "name": "LC_261215_SlouchySoft3PieceSet_Christmas_B075_S05_wardroberail",
+   "ai": {
+    "id": "AS03",
+    "scene": "p00_s05_wardrobe_rail",
+    "colour": "Apricot",
+    "format": "wardrobe_rail"
+   }
+  },
+  {
+   "layout": "ad",
+   "photo": "ai/AS04.png",
+   "format": "ribbon_banner",
+   "words": [
+    "60% OFF",
+    "Gift for her? Easy to wear with anything."
+   ],
+   "headline": "Gift for her? Easy to wear with anything.",
+   "name": "LC_261215_SlouchySoft3PieceSet_Christmas_B075_S06_ribbon",
+   "ai": {
+    "id": "AS04",
+    "scene": "p00_s06_ribbon_banner",
+    "colour": "Blue",
+    "format": "ribbon_banner"
+   }
+  },
+  {
+   "layout": "ad",
+   "photo": "ai/AS05.png",
+   "format": "window_display",
+   "words": [
+    "The gift that fits her style.",
+    "60% OFF"
+   ],
+   "headline": "The gift that fits her style.",
+   "name": "LC_261215_SlouchySoft3PieceSet_Christmas_B075_S07_window",
+   "ai": {
+    "id": "AS05",
+    "scene": "p00_s07_window_display",
+    "colour": "Black",
+    "format": "window_display"
+   }
+  },
+  {
+   "layout": "ad",
+   "photo": "ai/AS06.png",
+   "format": "note_card",
+   "words": [
+    "A gift that goes with any outfit.",
+    "60% OFF"
+   ],
+   "headline": "A gift that goes with any outfit.",
+   "name": "LC_261215_SlouchySoft3PieceSet_Christmas_B075_S08_note",
+   "ai": {
+    "id": "AS06",
+    "scene": "p00_s08_note_card",
+    "colour": "Pink",
+    "format": "note_card"
+   }
+  },
+  {
+   "look": "bigword",
+   "headline": "A soft bag that zips shut on top.",
+   "sub": "Comes as a set: bag, crossbody, pouch.",
+   "word": "ZIP",
+   "palette": "pine",
+   "layout": "poster",
+   "photo": "site_clean/slouchy_colour_brown.png",
+   "name": "LC_261215_SlouchySoft3PieceSet_Christmas_B075_S09_posterbigword",
+   "pct": 60,
+   "sticker_r": 140
+  },
+  {
+   "look": "poster",
+   "headline": "Soft bags flop open, right?",
+   "sub": "This one zips shut.",
+   "palette": "butter",
+   "layout": "poster",
+   "photo": "site_clean/slouchy_colour_black_up.jpg",
+   "name": "LC_261215_SlouchySoft3PieceSet_Christmas_B075_S10_posterposter",
+   "pct": 60
+  },
+  {
+   "layout": "ad",
+   "photo": "ai/AS07.png",
+   "format": "spotlight_still",
+   "words": [
+    "Soft and slouchy. Zips keep valuables safe.",
+    "+ crossbody + pouch",
+    "60% OFF"
+   ],
+   "headline": "Soft and slouchy. Zips keep valuables safe.",
+   "name": "LC_261215_SlouchySoft3PieceSet_Christmas_B075_S11_spotlightsti",
+   "ai": {
+    "id": "AS07",
+    "scene": "p00_s11_spotlight_still",
+    "colour": "White",
+    "format": "spotlight_still"
+   }
+  },
+  {
+   "layout": "ad",
+   "photo": "ai/AS08.png",
+   "format": "cafe_chair_still",
+   "words": [
+    "Hang it on a chair. It stays shut.",
+    "+ crossbody + pouch",
+    "60% OFF"
+   ],
+   "headline": "Hang it on a chair. It stays shut.",
+   "name": "LC_261215_SlouchySoft3PieceSet_Christmas_B075_S12_cafechairsti",
+   "ai": {
+    "id": "AS08",
+    "scene": "p00_s12_cafe_chair_still",
+    "colour": "Green",
+    "format": "cafe_chair_still"
+   }
+  },
+  {
+   "look": "paper",
+   "headline": "Love big bags? Pockets inside, plus a pouch.",
+   "palette": "cream",
+   "layout": "poster",
+   "photo": "site_clean/slouchy_colour_pink.png",
+   "name": "LC_261215_SlouchySoft3PieceSet_Christmas_B075_S13_posterpaper",
+   "pct": 60
+  },
+  {
+   "layout": "ad",
+   "photo": "ai/AS09.png",
+   "format": "label_tape",
+   "words": [
+    "SLOUCHY OUTSIDE. ORGANIZED INSIDE.",
+    "60% OFF"
+   ],
+   "headline": "Slouchy outside. Organized inside.",
+   "name": "LC_261215_SlouchySoft3PieceSet_Christmas_B075_S14_labeltape",
+   "ai": {
+    "id": "AS09",
+    "scene": "p00_s14_label_tape",
+    "colour": "Apricot",
+    "format": "label_tape"
+   }
+  },
+  {
+   "layout": "ad",
+   "photo": "ai/AS10.png",
+   "format": "entry_console",
+   "words": [
+    "Love big bags, hate the digging?",
+    "This one stays organized.",
+    "60% OFF"
+   ],
+   "headline": "Love big bags, hate the digging?",
+   "name": "LC_261215_SlouchySoft3PieceSet_Christmas_B075_S15_entryconsole",
+   "ai": {
+    "id": "AS10",
+    "scene": "p00_s15_entry_console",
+    "colour": "Brown",
+    "format": "entry_console"
+   }
+  },
+  {
+   "layout": "ad",
+   "photo": "ai/AS11.png",
+   "format": "knolling_grid",
+   "words": [
+    "The small things finally have a place.",
+    "60% OFF"
+   ],
+   "headline": "The small things finally have a place.",
+   "name": "LC_261215_SlouchySoft3PieceSet_Christmas_B075_S16_knollinggrid",
+   "ai": {
+    "id": "AS11",
+    "scene": "p00_s16_knolling_grid",
+    "colour": "Blue",
+    "format": "knolling_grid"
+   }
+  }
+ ],
+ "card_photos": []
+}

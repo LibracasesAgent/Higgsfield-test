@@ -1,0 +1,97 @@
+{
+ "prefix": "LC_261215_HoboBag_Christmas_B074",
+ "rev": 1,
+ "batch_id": {
+  "id": "B074",
+  "n": 74,
+  "rev": 1
+ },
+ "created": "2026-12-15",
+ "request": "Image ads only, all bags after the Hobo Bag test B068: Hobo Bag, its remaining 4 image projects x 4 designs.",
+ "product": "Hobo Bag",
+ "product_key": "hobo bag",
+ "product_source": "built-in",
+ "theme": "christmas",
+ "theme_name": "Christmas",
+ "offer": "50% off + free matching pouch wallet",
+ "statics": [
+  "LC_261215_HoboBag_Christmas_B074_S01_backviewstil",
+  "LC_261215_HoboBag_Christmas_B074_S02_postercallout",
+  "LC_261215_HoboBag_Christmas_B074_S03_posterpaper",
+  "LC_261215_HoboBag_Christmas_B074_S04_poster",
+  "LC_261215_HoboBag_Christmas_B074_S05_entrybench",
+  "LC_261215_HoboBag_Christmas_B074_S06_flatlay",
+  "LC_261215_HoboBag_Christmas_B074_S07_postercallout",
+  "LC_261215_HoboBag_Christmas_B074_S08_postersplit",
+  "LC_261215_HoboBag_Christmas_B074_S09_museumlabel",
+  "LC_261215_HoboBag_Christmas_B074_S10_spotlightsti",
+  "LC_261215_HoboBag_Christmas_B074_S11_posterletter",
+  "LC_261215_HoboBag_Christmas_B074_S12_raindropstil",
+  "LC_261215_HoboBag_Christmas_B074_S13_ribbonspools",
+  "LC_261215_HoboBag_Christmas_B074_S14_closetshelf",
+  "LC_261215_HoboBag_Christmas_B074_S15_posterletter",
+  "LC_261215_HoboBag_Christmas_B074_S16_posterpaper"
+ ],
+ "videos": [],
+ "tts_lines": 0,
+ "tts_dupes": {},
+ "est_credits": 0.0,
+ "budget": 1000.0,
+ "colour_images": {
+  "Dark Sienna": "/tmp/run/img-hobo/site/hobo_bag_colour_dark_sienna.jpg",
+  "Galaxy Black": "/tmp/run/img-hobo/site/hobo_bag_colour_galaxy_black.jpg",
+  "Blue": "/tmp/run/img-hobo/site/hobo_bag_colour_blue.jpg",
+  "Grey": "/tmp/run/img-hobo/site/hobo_bag_colour_grey.jpg",
+  "Burgundy": "/tmp/run/img-hobo/site/hobo_bag_colour_burgundy.jpg",
+  "Red": "/tmp/run/img-hobo/site/hobo_bag_colour_red.jpg"
+ },
+ "packshots": [
+  "/tmp/run/img-hobo/site/hobo_bag_colour_dark_sienna.jpg",
+  "/tmp/run/img-hobo/site/hobo_bag_colour_galaxy_black.jpg",
+  "/tmp/run/img-hobo/site/hobo_bag_colour_blue.jpg",
+  "/tmp/run/img-hobo/site/hobo_bag_colour_grey.jpg",
+  "/tmp/run/img-hobo/site/hobo_bag_colour_burgundy.jpg",
+  "/tmp/run/img-hobo/site/hobo_bag_colour_red.jpg"
+ ],
+ "brief": null,
+ "ai": {
+  "stills": 11,
+  "clips": 0,
+  "est_credits": 22,
+  "budget": {
+   "cap": 1000.0,
+   "tts_est": 0.0,
+   "reserve": 8.0
+  },
+  "scenes": [
+   "p00_s01_back_view_still",
+   "p00_s02_station_poster",
+   "p00_s04_bold_poster",
+   "p00_s05_entry_bench",
+   "p00_s06_flat_lay",
+   "p00_s09_museum_label",
+   "p00_s10_spotlight_still",
+   "p00_s11",
+   "p00_s12_raindrop_still",
+   "p00_s13_ribbon_spools",
+   "p00_s14_closet_shelf"
+  ],
+  "next": "python3 pipeline/ai_gen.py show --out /tmp/run/img-hobo"
+ },
+ "winners_source": null,
+ "winners_note": null,
+ "winners_used": [],
+ "unmatched_winners": [],
+ "warnings": [
+  "Hobo Bag: reviews [7, 8, 9, 10, 6] left out: reviews.json does not say they are about this bag (Julian 2026-11-19: quotes only from reviews of the bag in the ad)",
+  "ideas: playbook keep_winners: no value static in this batch: a batch of 6+ statics carries the proven winners' layouts (pick your colour ROAS 2.93; set value 2.57) next to the new formats",
+  "ideas: 11 AI statics of 16 (10 designed ads, 1 studio scenes; about 11 credits plus retries)",
+  "re-plan: keeps batch number B074 (planned in this --out, not uploaded yet)",
+  "Hobo Bag has 12 earlier batch(es) in the novelty log: the statics start 12 step(s) further in their photo / headline cycle (other photos and captions than before)"
+ ],
+ "winner_reviews": false,
+ "seed": 1,
+ "hooks": 1,
+ "pipeline": "catalog",
+ "video_format": "classic"
+}

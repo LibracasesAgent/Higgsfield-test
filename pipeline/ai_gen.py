@@ -9,7 +9,7 @@ Higgsfield is reached through the agent's MCP tools, not from Python, so the flo
   1. plan (make_batch.py) calls plan_ai(): picks scenes the product has not shown in its last 3 batches (novelty.py), writes
      $OUT/ai_needed.json: the stills (reference photo, prompt, model, ~1 credit each) and the clips (start still, motion prompt,
      model, 4.5-6 credits each), inside the budget (100 - voiceover - a retry reserve).
-  2. the agent generates the stills (generate_image_batch, model gpt_image_2_5, medium, 2k), downloads each to its `file`;
+  2. the agent generates the stills (generate_image_batch, model gpt_image_2_6, high, 2k), downloads each to its `file`;
   3. `python3 pipeline/ai_gen.py gate --out $OUT`: face check (a worn still is cropped below the chin first), colour and
      sharpness checks, a contact sheet qa/ai_stills.jpg (reference | still) the agent LOOKS AT; `reject AS03 ...` drops any
      that morph the bag or look AI;
@@ -27,10 +27,13 @@ Everything an AI asset cost is in $OUT/ai_needed.json (est_credits); the agent r
   python3 pipeline/ai_gen.py gate --out $OUT       steps 3
   python3 pipeline/ai_gen.py clips --out $OUT      step 5
   python3 pipeline/ai_gen.py reject --out $OUT AS03 AC02 ...
+  python3 pipeline/ai_gen.py accept --out $OUT AS04 ...    a still the gate failed on a false alarm you LOOKED at, with the
+                                                          requester's OK (dark leather, a wreath read as a face, 50% read as 90%)
 """
 import argparse
 import datetime
 import glob
+import hashlib
 import json
 import os
 import random
@@ -44,9 +47,13 @@ if HERE not in sys.path:
     sys.path.insert(0, HERE)
 import novelty  # noqa: E402
 
-IMG = dict(model="gpt_image_2_5", params=dict(quality="medium", resolution="2k"), cost=1.0)   # tested 2026-10-20: keeps the bag
-CLIP_MODELS = {                      # tested 2026-10-20 on the same two stills (cafe push-in, walking on the street)
+IMG = dict(model="gpt_image_2_6", params=dict(quality="high", resolution="2k"), cost=2)   # owner 2026-12-08 bake-off: GPT Image 2.6 high beat Nano Banana Pro, Seedream 5.5, FLUX 3.1 (bag kept, words exact, real studio look); 2 credits a still
+CLIP_MODELS = {                      # tested 2026-10-20 on the same two stills (cafe push-in, walking on the street); kling4_0: the owner's
+    #                                  pick of the 2026-12-08 b-roll bake-off (docs/research/2026-12-broll-bakeoff), every AI b-roll clip since
+    "kling4_0": dict(model="kling4_0", params=dict(mode="image-to-video", resolution="1080p", duration=5), cost=18.75, trim=5.0),
     "kling3_0": dict(model="kling3_0", params=dict(mode="std", sound="off", duration=3), cost=4.5, trim=3.0),
+    "kling3_0_pro": dict(model="kling3_0", params=dict(mode="pro", sound="off", duration=5), cost=8.75, trim=5.0),   # b-roll since
+    #                                  2026-12-17 (owner: the weekly batch is capped at 250 credits; Kling 4.0 was 18.75 a clip)
     "minimax_hailuo": dict(model="minimax_hailuo", params=dict(variant="minimax-2.3", duration=6, resolution="768"),
                            cost=6.0, trim=3.2)}
 MOTION = dict(model="kling3_0", params=dict(mode="pro", sound="off", duration=5, aspect_ratio="1:1"), cost=8.75, seconds=5.0)
@@ -78,11 +85,15 @@ def noun_of(name):
 
 
 # ------------------------------------------------------------------ planning
-def pick_scenes(lib, noun, n, kinds, recent, rng):
+def pick_scenes(lib, noun, n, kinds, recent, rng, theme=None):
     """n scene dicts, kinds cycling through `kinds` (object / worn / hand), each scene once. `recent`: the product's earlier
     scenes, newest first (novelty.recent): a scene never shown comes first, then the one shown longest ago, so every batch
-    shows other scenes until the library is used up (22+ scenes, ~16 per batch)."""
-    pool = [s for s in lib["scenes"] if noun in (s.get("nouns") or [noun])]
+    shows other scenes until the library is used up (22+ scenes, ~16 per batch). A themed scene ("themes": ["christmas"]) is only
+    in the pool of a batch of that theme, and there it comes first."""
+    th = (theme or "").lower().strip()
+    pool = [s for s in lib["scenes"] if noun in (s.get("nouns") or [noun]) and (not s.get("themes") or th in s["themes"])]
+    if th and any(th in (s.get("themes") or ()) for s in pool):
+        pool = [s for s in pool if th in (s.get("themes") or ())] + [s for s in pool if th not in (s.get("themes") or ())]
     age = {sid: i for i, sid in enumerate(recent)}                    # 0 = the newest batch's
     out, used = [], set()
     for i in range(n):
@@ -90,6 +101,8 @@ def pick_scenes(lib, noun, n, kinds, recent, rng):
         cand = [s for s in pool if s["id"] not in used and s["kind"] == want] or [s for s in pool if s["id"] not in used]
         if not cand:
             break
+        themed = [c for c in cand if th and th in (c.get("themes") or ())]
+        cand = themed or ([c for c in pool if c["id"] not in used and th and th in (c.get("themes") or ())] if th else []) or cand
         oldest = max(age.get(s["id"], 10 ** 6) for s in cand)
         s = rng.choice([c for c in cand if age.get(c["id"], 10 ** 6) == oldest])
         used.add(s["id"])
@@ -224,11 +237,11 @@ def motion_still_prompt(what, noun):
 
 
 def clip_model_for(scene):
-    return "kling3_0" if scene["kind"] == "object" else "minimax_hailuo"
+    return "kling3_0_pro"      # (owner 2026-12-17: 250 credits a weekly batch; Kling 4.0, the 2026-12-08 bake-off pick, cost 18.75 a clip)
 
 
 def plan_ai(*, name, slug, refs, n_statics, n_clips, tts_est, seed, out, grade_refs=(), cap=None, reserve=RESERVE,
-            static_layouts=None, log_path=None, boost=0):
+            static_layouts=None, log_path=None, boost=0, theme=None, write=True, id_from=1):
     """The AI part of a batch: {"stills": [...], "clips": [...], "est_credits", "budget", "notes"} (also written to
     $OUT/ai_needed.json). refs: [{"file", "colour"}] real packshots (one per colour when the product has them).
     static_layouts: the layouts the AI statics may take (scene / scene_quote / scene_price), in order of use. boost: extra AI
@@ -249,7 +262,7 @@ def plan_ai(*, name, slug, refs, n_statics, n_clips, tts_est, seed, out, grade_r
     def cost(ns, nc):                # statics: a 4:5 still each; clips: a 9:16 start still + the clip
         return ns * IMG["cost"] + nc * IMG["cost"] + sum(CLIP_MODELS[clip_model_for(s)]["cost"] for s in kinds_for_clips[:nc])
     avoid_s = novelty.recent(slug, "scene", last=6, log=novelty.load(log_path))        # newest first
-    kinds_for_clips = pick_scenes(lib, noun, MAX_CLIPS, ["object", "worn", "object", "hand"], avoid_s, rng)
+    kinds_for_clips = pick_scenes(lib, noun, MAX_CLIPS, ["object", "worn", "object", "hand"], avoid_s, rng, theme)
     while n_c > 0 and cost(n_s, n_c) > budget:
         n_c -= 1
     while n_s > 0 and cost(n_s, n_c) > budget:
@@ -263,7 +276,7 @@ def plan_ai(*, name, slug, refs, n_statics, n_clips, tts_est, seed, out, grade_r
     def ref_for(k):
         return refs[order[k % len(order)]]
     stills, clips = [], []
-    s_scenes = pick_scenes(lib, noun, n_s, ["worn", "object", "hand", "object", "worn", "object"], avoid_s, rng)
+    s_scenes = pick_scenes(lib, noun, n_s, ["worn", "object", "hand", "object", "worn", "object"], avoid_s, rng, theme)
     layouts = list(static_layouts or ["scene"])
     for k, sc in enumerate(s_scenes):
         r = ref_for(k)
@@ -272,11 +285,11 @@ def plan_ai(*, name, slug, refs, n_statics, n_clips, tts_est, seed, out, grade_r
                            model=IMG["model"], params=dict(IMG["params"], aspect_ratio="4:5"),
                            prompt=build_prompt(lib, sc, noun, r.get("colour"), False), est_credits=IMG["cost"]))
     avoid_c = [s["scene"] for s in stills] + list(avoid_s)             # (this batch's static scenes count as the newest)
-    c_scenes = pick_scenes(lib, noun, n_c, ["object", "worn", "object", "hand"], avoid_c, rng)
+    c_scenes = pick_scenes(lib, noun, n_c, ["object", "worn", "object", "hand"], avoid_c, rng, theme)
     for k, sc in enumerate(c_scenes):
         r = ref_for(k + 3)
         cm = CLIP_MODELS[clip_model_for(sc)]
-        sid, cid = f"AV{k + 1:02d}", f"AC{k + 1:02d}"
+        sid, cid = f"AV{k + id_from:02d}", f"AC{k + id_from:02d}"
         stills.append(dict(id=sid, use="clip", scene=sc["id"], kind=sc["kind"], colour=r.get("colour"), ref=r["file"],
                            aspect="9:16", file=f"ai/{sid}.png", model=IMG["model"], params=dict(IMG["params"], aspect_ratio="9:16"),
                            prompt=build_prompt(lib, sc, noun, r.get("colour"), True), est_credits=IMG["cost"]))
@@ -286,7 +299,7 @@ def plan_ai(*, name, slug, refs, n_statics, n_clips, tts_est, seed, out, grade_r
     est = round(sum(x["est_credits"] for x in stills + clips), 2)
     plan = dict(stills=stills, clips=clips, est_credits=est, notes=notes, grade_refs=list(grade_refs),
                 budget=dict(cap=cap, tts_est=round(float(tts_est), 2), reserve=reserve, ai_budget=round(budget, 2)))
-    if stills or clips:
+    if (stills or clips) and write:
         os.makedirs(os.path.join(out, "ai", "clips"), exist_ok=True)
         json.dump(dict(plan, steps=STEPS), open(os.path.join(out, "ai_needed.json"), "w"), indent=1, ensure_ascii=False)
     return plan
@@ -543,6 +556,8 @@ def cmd_gate(out):
         r = gate_still(f, s["ref"], s["kind"], crop=s.get("layout") != "ad", words=s.get("words"))
         if prev.get("rejected"):
             r.update(ok=False, rejected=True, problems=r["problems"] + ["rejected by eye"])
+        elif prev.get("accepted") and prev.get("mtime") == os.path.getmtime(f) and not r["ok"]:
+            r.update(ok=True, accepted=True, mtime=prev["mtime"], problems=r["problems"] + ["passed by eye"])
         g["stills"][s["id"]] = r
         rows.append((f"{s['id']} {s['scene']} ({s['use']}) {'OK' if r['ok'] else 'FAIL ' + '; '.join(r['problems'])}", [s["ref"], f]))
     save_gate(out, g)
@@ -738,6 +753,8 @@ def cmd_clips(out):
             continue
         r = gate_clip(done, tmp, c["kind"])
         r.update(grade=dict(saturation=sat, contrast=con))
+        if was.get("accepted") and was.get("mtime") == os.path.getmtime(raw) and not r["ok"]:
+            r.update(ok=True, accepted=True, mtime=was["mtime"], problems=r["problems"] + ["passed by eye"])
         if was.get("rejected"):
             r.update(ok=False, rejected=True, problems=r["problems"] + ["rejected by eye"])
         g["clips"][c["id"]] = r
@@ -767,6 +784,28 @@ def cmd_reject(out, ids):
                     g.setdefault("clips", {}).setdefault(c["id"], {}).update(ok=False, problems=["its start still was rejected"])
     save_gate(out, g)
     print(f"rejected: {', '.join(ids)}")
+
+
+def cmd_accept(out, ids):
+    """Pass stills the automatic gate failed on a false alarm that the agent LOOKED at on the contact sheet and the person who
+    asked for the batch approved (2026-11-23: the colour check misses dark leather, the face check fires on a wreath or an empty
+    chair, OCR reads 50% as 90%). Only for a still that shows the real bag, the right words and no face; a new file at that id (a
+    remake) is gated afresh. Clips too (2026-11-24, owner-approved: the face check fires on hair seen from behind and on scenes
+    with nobody in them), after their 4 frames on qa/ai_clips.jpg were looked at."""
+    g = load_gate(out)
+    nd = load_needed(out) or {}
+    need = {s["id"]: s for s in (nd.get("stills") or []) + (nd.get("clips") or [])}
+    for i in ids:
+        if i not in need or not os.path.exists(os.path.join(out, need[i]["file"])):
+            sys.exit(f"{i}: no generated still or clip with this id in ai_needed.json")
+        sec = "clips" if i.startswith(("AC", "AM")) else "stills"
+        if sec == "clips" and not os.path.exists(os.path.join(out, need[i]["file"])[:-4] + "_c.mp4"):
+            sys.exit(f"{i}: run `clips` first (a clip is passed by eye after its 4 frames were looked at)")
+        e = g.setdefault(sec, {}).setdefault(i, {})
+        e.update(ok=True, accepted=True, rejected=False, mtime=os.path.getmtime(os.path.join(out, need[i]["file"])))
+        e["problems"] = list(dict.fromkeys((e.get("problems") or []) + ["passed by eye"]))
+    save_gate(out, g)
+    print(f"accepted: {', '.join(ids)}")
 
 
 def available(out, kind, i):
@@ -822,6 +861,8 @@ def apply(out):
                 continue
             if ai["id"] in ok_s:
                 rep["statics_ai"].append(ad["name"])
+                if (g.get("stills") or {}).get(ai["id"], {}).get("accepted"):
+                    ai["eye_ok"] = True       # passed by eye (cmd_accept): the static render's face check takes the person's look
                 if fb:
                     rename[fb["name"]] = ad["name"]
                 mo = ad.get("motion")
@@ -850,8 +891,18 @@ def apply(out):
     files = [f for f in glob.glob(os.path.join(out, "*.json")) + glob.glob(os.path.join(out, "_before_hooks", "*.json"))
              if os.path.basename(f) not in ("plan.json", "statics.json", "ai_needed.json", "compliance.json", "ad_copy.json",
                                             "tts_needed.json", "tts_said.json")]
+    hp = os.path.join(out, PRISTINE, "applied.json")     # md5 of every spec this apply wrote: a spec that differs from it was
+    try:                                                    # hand-edited since (a QA fix, CLAUDE.md 5.4): it becomes the new
+        wrote = json.load(open(hp))                         # pristine copy, so the next render keeps the fix
+    except (OSError, ValueError):
+        wrote = {}
+    md5 = lambda f: hashlib.md5(open(f, "rb").read()).hexdigest()  # noqa: E731
     for f in files:
         rel = os.path.relpath(f, out)
+        pz = os.path.join(out, PRISTINE, rel)
+        if rel in wrote and os.path.exists(pz) and md5(f) != wrote[rel]:
+            shutil.copy(f, pz)
+            rep.setdefault("hand_edited", []).append(rel)
         try:
             spec = json.load(open(_pristine(out, rel)))
         except (OSError, ValueError):
@@ -883,6 +934,10 @@ def apply(out):
         if json.dumps(spec, sort_keys=True) != json.dumps(json.load(open(f)), sort_keys=True):
             json.dump(spec, open(f, "w"), indent=1)
             rep["changed"] = True
+        wrote[rel] = md5(f)
+    if wrote:
+        os.makedirs(os.path.dirname(hp), exist_ok=True)
+        json.dump(wrote, open(hp, "w"), indent=1)
     return rep
 
 
@@ -896,7 +951,7 @@ def summary(out):
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("cmd", choices=["show", "gate", "clips", "reject"])
+    ap.add_argument("cmd", choices=["show", "gate", "clips", "reject", "accept"])
     ap.add_argument("ids", nargs="*")
     ap.add_argument("--out", required=True)
     a = ap.parse_args()
@@ -907,6 +962,8 @@ def main():
         return cmd_clips(out)
     if a.cmd == "reject":
         return cmd_reject(out, a.ids)
+    if a.cmd == "accept":
+        return cmd_accept(out, a.ids)
     need = load_needed(out)
     if not need:
         sys.exit("no ai_needed.json in " + out)

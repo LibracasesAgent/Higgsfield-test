@@ -1,0 +1,166 @@
+{
+ "pass": false,
+ "batch": "B070",
+ "product": "Silhouette Bag",
+ "checked": "2026-12-15",
+ "summary": "14 of 16 statics pass and 2 things block the upload. (1) ad_copy.csv / ad_copy.json still use the pre-fix names S07_studio, S09_studio and S13_hero. Upload keeps only the copy rows whose ad_name matches a shipped file, so S07, S09 and S13 would go to Drive with no Meta copy, and nothing would warn about it. (2) S13_posterletter: the bag is about 3% of the frame and half the page is empty. 'JOY' is not in the sheet, and with this long bag in place of the O it reads 'J [bag] Y'. The offer is a small pill. On the other statics every word matches the sheet, the offer is 50% (the plan's, no gift claimed), and the bag is the real Silhouette Bag in the color the sheet names, closed. There is no person, hand or face, no date, no UK spelling, no claim beyond the notes, and no repeat of B010.",
+ "checks": {
+  "make_batch_check": "ok (162 texts, 0 problems). It does not compare the ad copy's ad_name values with plan.json, so it missed blocker (1).",
+  "batch_repeats": "[] (B010 is the only earlier Silhouette batch; no caption, layout or scene comes back)",
+  "ideas_check": "0 problems, 2 warnings (keep_winners: no value static; 10 AI statics). The sheet still describes S07/S09/S13 as the AI ads that were replaced.",
+  "qa_report": "16/16 ok, no hard flags (report.json also still lists the 3 old fallbacks S07_studio / S09_studio / S13_hero; their PNGs are only in _old_fallbacks/)",
+  "faces": "ai_gen.faces / face_boxes: 0 on all 16. Looked at full size: no person, hand, arm, face or mannequin.",
+  "decode": "all 16 PNGs decode fully (PIL load + ffmpeg -xerror), 1080x1350 RGB",
+  "colour": "median body RGB vs packshot: Coffee S06 63,29,17 / S02 63,31,21 vs 62,31,22; Wine Red S04 84,15,18 / S10 88,8,16 vs 81,4,16; Beige S01 222,193,162 / S14 219,194,171 vs 235,217,195; Apricot S16 193,132,82 vs 192,144,101; Black S05 18 vs 4",
+  "ocr": "tesseract read every plain line exactly (S01, S04, S05, S06, S09, S10, S11 line, S12, S14, S15 line, S16 line). The stylised words (big numerals, handwriting, tone-on-tone words) I read by eye at full size. Tesseract reads S16's heavy '50%' as '90%': at 3x zoom it is plainly 50%.",
+  "videos": "none in this batch (videos/ empty, plan videos [], tts_needed [])"
+ },
+ "batch_notes": [
+  "The 4 projects tell 4 different stories: I01 slim but it all fits; I02 desk to dinner; I03 sleek and it zips shut; I04 a gift for the woman with taste. Within each project the 4 designs are clearly different.",
+  "Two poster looks appear twice in the batch, in different projects: poster (S02 butter/Coffee, S07 sage/Wine Red) and bigword (S03 SLIM blush/Black, S15 HERS pine/Wine Red). Different words, colors and palettes, but siblings in the feed.",
+  "The Drive strategy sheet (strategy_sheet.md / ideas.json) still describes S07 as the banquette AI ad, S09 as the zip macro and S13 as the gallery wall. Say in the reply that those three shipped as 2D posters.",
+  "No value or colours static (the keep_winners warning). This fits PLAYBOOK 4s: no fixed-design static is remade.",
+  "Primary text 1 carries the story without the product name or the % (the offer is in primary text 2 and headline 2). This is the same pattern as the owner-approved B068 copy.",
+  "The 7 AI ads carry no LIBRA CASES wordmark (the 9 posters do). Not a rule."
+ ],
+ "files": {
+  "LC_261215_SilhouetteBag_Christmas_B070_S01_knollinggrid.png": {
+   "ok": true,
+   "problems": [],
+   "notes": [
+    "Words exact: 'Slim outside. Fits all this.' + '50% OFF'. The real Beige bag (diamond strap tabs, two diamond zip pulls, the leaf charm on the left strap, the strap keeper) lies above a phone with no logo, a plain bifold wallet, three keys and a gold lipstick. These are exactly the notes' 'phone, wallet, keys and touch-up essentials'. It looks like a real flat lay."
+   ]
+  },
+  "LC_261215_SilhouetteBag_Christmas_B070_S02_posterposter.png": {
+   "ok": true,
+   "problems": [],
+   "notes": [
+    "Words exact: 'WILL YOUR PHONE FIT?' / 'YES. WALLET AND KEYS TOO.' + 50% OFF sticker + LIBRA CASES. The Coffee packshot cutout is big. The cutout edge on the flared ends is slightly stepped at 3x zoom; it cannot be seen at phone size."
+   ]
+  },
+  "LC_261215_SilhouetteBag_Christmas_B070_S03_posterbigword.png": {
+   "ok": true,
+   "problems": [],
+   "notes": [
+    "SLIM tone on tone on blush, the Black packshot, 'Fits what you need, without bulging.' (the notes' own fact), 50% sticker over the M. SLIM is low-contrast decoration. The line carries the story."
+   ]
+  },
+  "LC_261215_SilhouetteBag_Christmas_B070_S04_hallconsole.png": {
+   "ok": true,
+   "problems": [],
+   "notes": [
+    "Words exact. The Wine Red bag is real and whole on a real-looking console. The headline runs x 161-1050, 30 px from the right edge: not clipped, but tight. The empty key dish only carries 'keys already in' if the viewer notices it. The line works on its own."
+   ]
+  },
+  "LC_261215_SilhouetteBag_Christmas_B070_S05_garmentrail.png": {
+   "ok": true,
+   "problems": [],
+   "notes": [
+    "Words exact. The Black bag is big and sharp on an oak stool. The camel blazer and black slip dress match the notes' 'blazers and slip dresses'. No labels, no mannequin."
+   ]
+  },
+  "LC_261215_SilhouetteBag_Christmas_B070_S06_deskdusk.png": {
+   "ok": true,
+   "problems": [],
+   "notes": [
+    "Words exact. The Coffee bag is whole and its color matches the packshot. The architect lamp, the closed laptop with no logo and the lipstick all look real. A chair back is cropped at the bottom left."
+   ]
+  },
+  "LC_261215_SilhouetteBag_Christmas_B070_S07_posterposter.png": {
+   "ok": true,
+   "problems": [],
+   "notes": [
+    "Poster in place of AS05: 'DESK TO DINNER.' / 'ONE BAG.' are the sheet's words, with a 50% sticker and LIBRA CASES. The Wine Red packshot is big. It is the same look as S02 (I01)."
+   ]
+  },
+  "LC_261215_SilhouetteBag_Christmas_B070_S08_posterpaper.png": {
+   "ok": true,
+   "problems": [],
+   "notes": [
+    "The Apricot packshot is in a taped polaroid. The handwritten note says 'Work, then dinner? One bag.' and the torn strip says '50% OFF'. The note starts at x 680, just clear of the bag's right end (about x 668)."
+   ]
+  },
+  "LC_261215_SilhouetteBag_Christmas_B070_S09_postersplit.png": {
+   "ok": true,
+   "problems": [],
+   "notes": [
+    "Poster in place of AS06: 'DUAL ZIPPER.' / 'Your things stay secure.' are the sheet's words, with 50% OFF, LIBRA CASES and the Coffee packshot across the split.",
+    "The vertical 'SILHOUETTE' is not in the sheet's words. It is the split template's product name, tone on tone (as '3-PIECE SET' in B071 S03), so it is not counted as a problem.",
+    "The big line is a feature name. The benefit is in the small italic sub (about 9 pt on a phone), and 'OFF' is small under the big '50%'."
+   ]
+  },
+  "LC_261215_SilhouetteBag_Christmas_B070_S10_compare.png": {
+   "ok": true,
+   "problems": [],
+   "notes": [
+    "Words exact: 'Sleek, and zipped shut.' / 'OPEN TOP' / 'DUAL ZIPPER' / '50% OFF'. 'Them' is a plain unbranded grey open tote. The Wine Red bag is whole but tight: 9 px from the split and 14 px from the right edge."
+   ]
+  },
+  "LC_261215_SilhouetteBag_Christmas_B070_S11_posterbigpct.png": {
+   "ok": true,
+   "problems": [],
+   "notes": [
+    "A giant cream 50% on red, the Black packshot over it, 'Sleek outside. Secure zip on top.' The straps cross the 0. It still reads at phone size."
+   ]
+  },
+  "LC_261215_SilhouetteBag_Christmas_B070_S12_postercallout.png": {
+   "ok": true,
+   "problems": [],
+   "notes": [
+    "'Sleek, and your things stay put.' plus the handwritten 'dual zipper' (dot on the zip pull) and 'zips across the top' (dot on the zip track). Both match the sheet and are true.",
+    "The two leader lines run along the zip line (y about 985) across both straps. That is the callout look. The 50% OFF pill (318x99 px, text about 60 px) is the second-smallest offer in the batch, after S13."
+   ]
+  },
+  "LC_261215_SilhouetteBag_Christmas_B070_S13_posterletter.png": {
+   "ok": false,
+   "problems": [
+    "The bag is too small and the page mostly empty. The whole bag is about 3% of the frame (body 392x145 px at x 347-739, y 640-785). Above it (y 90-340) and below the line (y 920-1150) there is nothing but LIBRA CASES. This breaks rulebook 7 ('the bag big and centred, no empty space'). The batch's own research note dropped the letter look for this bag for exactly this reason ('its long straps make the bag body small in letter / callout').",
+    "'JOY' is not one of the sheet's words for S13 ('A gift for the woman with taste.' + 50% OFF) and never went through the cold read. With a long baguette bag standing in for the O it reads 'J [bag] Y' (tesseract reads only 'J').",
+    "The offer is a small pill at the bottom (x 381-699, y 1152-1251), not a hero element.",
+    "Fix: re-render S13 as a 2D look that keeps the bag big, with the sheet's words only. For example, set S13 in statics.json to \"look\": \"poster\", \"headline\": \"A gift for the woman with taste.\" (no sub, or none the notes don't back), the Black site_clean/04 packshot, a palette not already used by S02/S07 (e.g. blush or cream), and drop \"word\": \"JOY\" and \"pill_size\". (paper is the other look that keeps the bag big; I04 already uses bigword in S15.) Then make_batch.py render --out /tmp/run/img-silhouette --only S13, look at it at full size, and regenerate the ad copy (the file name changes)."
+   ],
+   "notes": [
+    "The Black packshot itself is real and clean. The line is true and US English."
+   ]
+  },
+  "LC_261215_SilhouetteBag_Christmas_B070_S14_ribbondresse.png": {
+   "ok": true,
+   "problems": [],
+   "notes": [
+    "Words exact: 'For her. Quietly luxe.' + 50% OFF. The Beige bag is real and whole, with a believable red satin bow on the right strap. The books are plain, the vase is real. Christmas is one prop."
+   ]
+  },
+  "LC_261215_SilhouetteBag_Christmas_B070_S15_posterbigword.png": {
+   "ok": true,
+   "problems": [],
+   "notes": [
+    "HERS tone on tone on pine, the Wine Red packshot big, 'A gift with taste.', a gold 50% sticker over the S (HERS still reads). It is the same look as S03 (I01)."
+   ]
+  },
+  "LC_261215_SilhouetteBag_Christmas_B070_S16_swingtag.png": {
+   "ok": true,
+   "problems": [],
+   "notes": [
+    "Words exact: '50% OFF' / 'A quiet-luxury gift for her.', printed on a real-looking kraft tag on red-and-white twine. The Apricot bag is real and closed.",
+    "The tag stands in front of the lower-left third of the bag's front (about x 148-655, y 880-1080 of the body) and hides the left strap tab. The bag's whole outline, both ends, the zip and the straps stay in view, and the words sit on the tag, not on the bag. The sheet put the line in a band under the bag. If the team wants the whole front clear, a candidate with the tag hanging beside the bag would fix it."
+   ]
+  },
+  "ad_copy.csv": {
+   "ok": false,
+   "problems": [
+    "Stale ad names. ad_copy.csv and ad_copy.json (written 17:24, before the 17:30-17:32 poster fix) have rows for LC_261215_SilhouetteBag_Christmas_B070_S07_studio, ..._S09_studio and ..._S13_hero. The shipped files are ..._S07_posterposter, ..._S09_postersplit and ..._S13_posterletter. make_batch.upload keeps only rows whose ad_name is an uploaded file (rows = [r for r in all_ if r['ad_name'] in sent]), so the Drive copy file would have 13 rows and S07, S09 and S13 would have no Meta copy. make_batch check passes because it does not compare names.",
+    "Fix: once S13 is re-rendered, run python3 pipeline/ad_copy.py --out /tmp/run/img-silhouette --seed 2 (the plan's seed), then python3 pipeline/make_batch.py check --out /tmp/run/img-silhouette. Confirm the 16 ad_name values equal plan.json 'statics' exactly. The S07 row must carry I02's copy, S09 I03's and S13 I04's."
+   ],
+   "notes": [
+    "The text itself passes. Each project's copy tells its own story (fits / desk to dinner / secure zip / quiet-luxury gift) and every fact is in the notes (phone, wallet, keys, touch-up essentials; under-arm, office to nights out; blazers and slip dresses; dual zipper secure and easy to access; smooth, structured, glossy, clean stitching; five colors). 50% only, no price figures, no gift claim, no free shipping, US 'colors'.",
+    "Limits hold: primary text 1 is 55-69 characters, headlines 21-34, descriptions 19-29, at most 1 emoji (\ud83c\udf81 in the I04 primary text 2), no em dashes, no dates. 'right now' is not a date."
+   ]
+  }
+ },
+ "resolved_before_upload": [
+  "ad_copy regenerated after S07/S09/S13 became posters: 16 rows = 16 files",
+  "S13 letter JOY (bag 3% of the frame, extra word) -> paper poster, the black bag in a polaroid, the sheet's line on the note",
+  "S07 poster sticker made readable (wine red bag on sage); S09 split given three ticks from the notes",
+  "primary text 1 of every project now carries the offer (RULEBOOK 8); ideas.json + strategy sheet describe the posters that shipped"
+ ]
+}

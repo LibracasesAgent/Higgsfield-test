@@ -1,0 +1,94 @@
+{
+ "prefix": "LC_261217_MediumHoboCrossbodyBag_Christmas_B080",
+ "rev": 1,
+ "batch_id": {
+  "id": "B080",
+  "n": 80,
+  "rev": 1
+ },
+ "created": "2026-12-17",
+ "request": "Image ads only for the Medium Hobo Crossbody Bag: 4 image projects x 4 designs, like B070-B075.",
+ "product": "Medium Hobo Crossbody Bag",
+ "product_key": "medium hobo crossbody bag",
+ "product_source": "/home/user/Higgsfield-test/pipeline/data/products/medium-hobo-crossbody-bag.json",
+ "theme": "christmas",
+ "theme_name": "Christmas",
+ "offer": "50% off",
+ "statics": [
+  "LC_261217_MediumHoboCrossbodyBag_Christmas_B080_S01_studio",
+  "LC_261217_MediumHoboCrossbodyBag_Christmas_B080_S02_sizetag",
+  "LC_261217_MediumHoboCrossbodyBag_Christmas_B080_S03_postersplit",
+  "LC_261217_MediumHoboCrossbodyBag_Christmas_B080_S04_posterbigword",
+  "LC_261217_MediumHoboCrossbodyBag_Christmas_B080_S05_countermomen",
+  "LC_261217_MediumHoboCrossbodyBag_Christmas_B080_S06_postercallout",
+  "LC_261217_MediumHoboCrossbodyBag_Christmas_B080_S07_posterposter",
+  "LC_261217_MediumHoboCrossbodyBag_Christmas_B080_S08_posterbigpct",
+  "LC_261217_MediumHoboCrossbodyBag_Christmas_B080_S09_studio",
+  "LC_261217_MediumHoboCrossbodyBag_Christmas_B080_S10_swatchstack",
+  "LC_261217_MediumHoboCrossbodyBag_Christmas_B080_S11_posterbigword",
+  "LC_261217_MediumHoboCrossbodyBag_Christmas_B080_S12_posterposter",
+  "LC_261217_MediumHoboCrossbodyBag_Christmas_B080_S13_posterbigword",
+  "LC_261217_MediumHoboCrossbodyBag_Christmas_B080_S14_wraptable",
+  "LC_261217_MediumHoboCrossbodyBag_Christmas_B080_S15_postersplit",
+  "LC_261217_MediumHoboCrossbodyBag_Christmas_B080_S16_posterpaper"
+ ],
+ "videos": [],
+ "tts_lines": 0,
+ "tts_dupes": {},
+ "est_credits": 0.0,
+ "budget": 100.0,
+ "colour_images": {
+  "Brown": "/tmp/run/img-crossbody/site/medium_hobo_crossbody_ba_colour_brown.jpg",
+  "Black": "/tmp/run/img-crossbody/site/medium_hobo_crossbody_ba_colour_black.jpg",
+  "Red": "/tmp/run/img-crossbody/site/medium_hobo_crossbody_ba_colour_red.jpg",
+  "Dusty Rose": "/tmp/run/img-crossbody/site/medium_hobo_crossbody_ba_colour_dusty_rose.jpg",
+  "Burgundy": "/tmp/run/img-crossbody/site/medium_hobo_crossbody_ba_colour_burgundy.jpg",
+  "Dark Grey": "/tmp/run/img-crossbody/site/medium_hobo_crossbody_ba_colour_dark_grey.jpg",
+  "Dark Blue": "/tmp/run/img-crossbody/site/medium_hobo_crossbody_ba_colour_dark_blue.jpg"
+ },
+ "packshots": [
+  "/tmp/run/img-crossbody/site/medium_hobo_crossbody_ba_colour_brown.jpg",
+  "/tmp/run/img-crossbody/site/medium_hobo_crossbody_ba_colour_black.jpg",
+  "/tmp/run/img-crossbody/site/medium_hobo_crossbody_ba_colour_red.jpg",
+  "/tmp/run/img-crossbody/site/medium_hobo_crossbody_ba_colour_dusty_rose.jpg",
+  "/tmp/run/img-crossbody/site/medium_hobo_crossbody_ba_colour_burgundy.jpg",
+  "/tmp/run/img-crossbody/site/medium_hobo_crossbody_ba_colour_dark_grey.jpg",
+  "/tmp/run/img-crossbody/site/medium_hobo_crossbody_ba_colour_dark_blue.jpg"
+ ],
+ "brief": null,
+ "ai": {
+  "stills": 9,
+  "clips": 0,
+  "est_credits": 18,
+  "budget": {
+   "cap": 100.0,
+   "tts_est": 0.0,
+   "reserve": 8.0
+  },
+  "scenes": [
+   "p00_s01_catchall_tray",
+   "p00_s02_size_tag",
+   "p00_s05_counter_moment",
+   "p00_s06_macro_detail",
+   "p00_s09_outfit_grid",
+   "p00_s10_swatch_stack",
+   "p00_s13_hook_bow",
+   "p00_s14_wrap_table",
+   "p00_s15_note_card"
+  ],
+  "next": "python3 pipeline/ai_gen.py show --out /tmp/run/img-crossbody"
+ },
+ "winners_source": null,
+ "winners_note": null,
+ "winners_used": [],
+ "unmatched_winners": [],
+ "warnings": [
+  "ideas: playbook keep_winners: no value static in this batch: a batch of 6+ statics carries the proven winners' layouts (pick your colour ROAS 2.93; set value 2.57) next to the new formats",
+  "ideas: 9 AI statics of 16 (9 designed ads, 0 studio scenes; about 9 credits plus retries)"
+ ],
+ "winner_reviews": false,
+ "seed": 1,
+ "hooks": 1,
+ "pipeline": "catalog",
+ "video_format": "classic"
+}

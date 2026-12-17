@@ -1,0 +1,79 @@
+{
+ "ads": [
+  {
+   "layout": "ad",
+   "photo": "ai/AS01.png",
+   "format": "claw_machine",
+   "words": [
+    "50% OFF",
+    "MOM'S TOP PRIZE",
+    "She'd never buy it herself."
+   ],
+   "headline": "Mom's top prize. She'd never buy it herself.",
+   "name": "LC_261207_HoboBag_Christmas_B059r2_S01_clawmachine",
+   "ai": {
+    "id": "AS01",
+    "scene": "p01_s01_claw_machine",
+    "colour": "Red",
+    "format": "claw_machine",
+    "eye_ok": true
+   }
+  },
+  {
+   "layout": "ad",
+   "photo": "ai/AS02.png",
+   "format": "toy_village",
+   "words": [
+    "50% OFF",
+    "Mom's gift + free matching wallet"
+   ],
+   "headline": "Mom's gift + free matching wallet",
+   "name": "LC_261207_HoboBag_Christmas_B059r2_S02_toyvillage",
+   "ai": {
+    "id": "AS02",
+    "scene": "p01_s02_toy_village",
+    "colour": "Burgundy",
+    "format": "toy_village"
+   }
+  },
+  {
+   "layout": "ad",
+   "photo": "ai/AS03.png",
+   "format": "word_search_wrap",
+   "words": [
+    "50% OFF",
+    "No more hunting for her keys.",
+    "KEYS",
+    "SIDE ZIP"
+   ],
+   "headline": "No more hunting for her keys.",
+   "name": "LC_261207_HoboBag_Christmas_B059r2_S03_wordsearchwr",
+   "ai": {
+    "id": "AS03",
+    "scene": "p01_s03_word_search_wrap",
+    "colour": "Dark Sienna",
+    "format": "word_search_wrap"
+   }
+  },
+  {
+   "layout": "ad",
+   "photo": "ai/AS04.png",
+   "format": "snow_globe",
+   "words": [
+    "50% OFF",
+    "Let it snow: water-resistant leather.",
+    "FOR MOM"
+   ],
+   "headline": "Let it snow: water-resistant leather.",
+   "name": "LC_261207_HoboBag_Christmas_B059r2_S04_snowglobe",
+   "ai": {
+    "id": "AS04",
+    "scene": "p01_s04_snow_globe",
+    "colour": "Galaxy Black",
+    "format": "snow_globe",
+    "eye_ok": true
+   }
+  }
+ ],
+ "card_photos": []
+}

@@ -1,0 +1,239 @@
+{
+ "ads": [
+  {
+   "layout": "studio",
+   "photo": "site/medium_hobo_crossbody_ba_colour_brown.jpg",
+   "headline": "Your daily essentials fit. No bulk.",
+   "pct": 50,
+   "name": "LC_261217_MediumHoboCrossbodyBag_Christmas_B080_S01_studio"
+  },
+  {
+   "layout": "ad",
+   "photo": "ai/AS02.png",
+   "format": "size_tag",
+   "words": [
+    "Not a tote. Not a clutch. Just right.",
+    "MEDIUM",
+    "50% OFF"
+   ],
+   "headline": "Not a tote. Not a clutch. Just right.",
+   "name": "LC_261217_MediumHoboCrossbodyBag_Christmas_B080_S02_sizetag",
+   "ai": {
+    "id": "AS02",
+    "scene": "p00_s02_size_tag",
+    "colour": "Dark Grey",
+    "format": "size_tag"
+   }
+  },
+  {
+   "look": "split",
+   "headline": "Made for every day.",
+   "sub": "Your daily essentials, without the bulk.",
+   "word": "CROSSBODY",
+   "ticks": [
+    "Errands",
+    "Outings",
+    "Travel days"
+   ],
+   "palette": "cream",
+   "layout": "poster",
+   "photo": "site/medium_hobo_crossbody_ba_colour_black.jpg",
+   "name": "LC_261217_MediumHoboCrossbodyBag_Christmas_B080_S03_postersplit",
+   "pct": 50
+  },
+  {
+   "look": "bigword",
+   "headline": "Not too big. Not too small.",
+   "word": "MEDIUM",
+   "palette": "butter",
+   "layout": "poster",
+   "photo": "site/medium_hobo_crossbody_ba_colour_brown.jpg",
+   "name": "LC_261217_MediumHoboCrossbodyBag_Christmas_B080_S04_posterbigword",
+   "pct": 50,
+   "bag_scale": 0.9,
+   "sticker_r": 112,
+   "sticker_xy": [
+    0.874,
+    0.31
+   ]
+  },
+  {
+   "layout": "ad",
+   "photo": "ai/AS03.png",
+   "format": "counter_moment",
+   "words": [
+    "Card in the front pocket. Pay and go.",
+    "50% OFF"
+   ],
+   "headline": "Card in the front pocket. Pay and go.",
+   "name": "LC_261217_MediumHoboCrossbodyBag_Christmas_B080_S05_countermomen",
+   "ai": {
+    "id": "AS03",
+    "scene": "p00_s05_counter_moment",
+    "colour": "Burgundy",
+    "format": "counter_moment"
+   }
+  },
+  {
+   "look": "callout",
+   "headline": "Keys and card, right in front.",
+   "palette": "snow",
+   "layout": "poster",
+   "photo": "site/medium_hobo_crossbody_ba_colour_brown.jpg",
+   "points": [
+    {
+     "x": 0.24,
+     "y": 0.24,
+     "text": "Front pocket",
+     "side": "left"
+    },
+    {
+     "x": 0.72,
+     "y": 0.03,
+     "text": "Top zip",
+     "side": "right"
+    }
+   ],
+   "name": "LC_261217_MediumHoboCrossbodyBag_Christmas_B080_S06_postercallout",
+   "pct": 50,
+   "margin": 175,
+   "pill_size": 72
+  },
+  {
+   "look": "poster",
+   "headline": "Digging for your card again?",
+   "sub": "It's in the front pocket.",
+   "palette": "blush",
+   "layout": "poster",
+   "photo": "site/medium_hobo_crossbody_ba_colour_red.jpg",
+   "name": "LC_261217_MediumHoboCrossbodyBag_Christmas_B080_S07_posterposter",
+   "pct": 50,
+   "bag_scale": 0.95,
+   "sticker_r": 88,
+   "sticker_xy": [
+    0.9019,
+    0.27
+   ]
+  },
+  {
+   "look": "bigpct",
+   "headline": "At the register? Card's in the front pocket.",
+   "palette": "sage",
+   "layout": "poster",
+   "photo": "site/medium_hobo_crossbody_ba_colour_red.jpg",
+   "name": "LC_261217_MediumHoboCrossbodyBag_Christmas_B080_S08_posterbigpct",
+   "pct": 50
+  },
+  {
+   "layout": "studio",
+   "photo": "site/medium_hobo_crossbody_ba_colour_black.jpg",
+   "headline": "Goes with whatever you wear.",
+   "pct": 50,
+   "name": "LC_261217_MediumHoboCrossbodyBag_Christmas_B080_S09_studio"
+  },
+  {
+   "layout": "ad",
+   "photo": "ai/AS06.png",
+   "format": "swatch_stack",
+   "words": [
+    "Seven colors. Which one is you?",
+    "50% OFF"
+   ],
+   "headline": "Seven colors. Which one is you?",
+   "name": "LC_261217_MediumHoboCrossbodyBag_Christmas_B080_S10_swatchstack",
+   "ai": {
+    "id": "AS06",
+    "scene": "p00_s10_swatch_stack",
+    "colour": "Red",
+    "format": "swatch_stack"
+   }
+  },
+  {
+   "look": "bigword",
+   "headline": "Soft pink, easy to wear.",
+   "sub": "Dusty Rose, one of seven colors.",
+   "word": "PINK",
+   "palette": "cream",
+   "layout": "poster",
+   "photo": "site/medium_hobo_crossbody_ba_colour_dusty_rose.jpg",
+   "name": "LC_261217_MediumHoboCrossbodyBag_Christmas_B080_S11_posterbigword",
+   "pct": 50,
+   "bag_scale": 0.9,
+   "sticker_r": 112,
+   "sticker_xy": [
+    0.874,
+    0.2585
+   ]
+  },
+  {
+   "look": "poster",
+   "headline": "Black goes with everything.",
+   "sub": "So does Dark Blue.",
+   "palette": "snow",
+   "layout": "poster",
+   "photo": "site/medium_hobo_crossbody_ba_colour_dark_blue.jpg",
+   "name": "LC_261217_MediumHoboCrossbodyBag_Christmas_B080_S12_posterposter",
+   "pct": 50,
+   "bag_scale": 0.95,
+   "sticker_r": 96,
+   "sticker_xy": [
+    0.8944,
+    0.27
+   ]
+  },
+  {
+   "look": "bigword",
+   "headline": "Needs nothing, she says? Give her this anyway.",
+   "word": "GIFT",
+   "palette": "sage",
+   "layout": "poster",
+   "photo": "site/medium_hobo_crossbody_ba_colour_dark_grey.jpg",
+   "name": "LC_261217_MediumHoboCrossbodyBag_Christmas_B080_S13_posterbigword",
+   "pct": 50,
+   "bag_scale": 0.88,
+   "sticker_r": 112,
+   "sticker_xy": [
+    0.874,
+    0.266
+   ]
+  },
+  {
+   "layout": "ad",
+   "photo": "ai/AS08.png",
+   "format": "wrap_table",
+   "words": [
+    "She needs nothing? Wrap this anyway.",
+    "50% OFF"
+   ],
+   "headline": "She needs nothing? Wrap this anyway.",
+   "name": "LC_261217_MediumHoboCrossbodyBag_Christmas_B080_S14_wraptable",
+   "ai": {
+    "id": "AS08",
+    "scene": "p00_s14_wrap_table",
+    "colour": "Burgundy",
+    "format": "wrap_table"
+   }
+  },
+  {
+   "look": "split",
+   "headline": "For Mom, who asks for nothing.",
+   "word": "MOM",
+   "palette": "snow",
+   "hsize": 72,
+   "layout": "poster",
+   "photo": "site/medium_hobo_crossbody_ba_colour_dusty_rose.jpg",
+   "name": "LC_261217_MediumHoboCrossbodyBag_Christmas_B080_S15_postersplit",
+   "pct": 50
+  },
+  {
+   "look": "paper",
+   "headline": "Mom needs nothing? Get her this.",
+   "palette": "cranberry",
+   "layout": "poster",
+   "photo": "site/medium_hobo_crossbody_ba_colour_brown.jpg",
+   "name": "LC_261217_MediumHoboCrossbodyBag_Christmas_B080_S16_posterpaper",
+   "pct": 50
+  }
+ ],
+ "card_photos": []
+}

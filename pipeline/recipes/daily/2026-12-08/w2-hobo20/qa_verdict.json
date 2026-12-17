@@ -1,0 +1,186 @@
+{
+ "pass": false,
+ "files": {
+  "LC_261208_Hobo20_Christmas_B065_P01_H1_susanhonest.mp4": {
+   "ok": false,
+   "problems": [
+    "BLOCK length 50.1s: under the ugc 55-80 s floor (rule 6 / RULEBOOK 4). Cause: Susan's takes (Seed preset Nora) at speech_rate 25 instead of 15-22 (voice_notes.md). Fix: re-voice V01_c1..c7 + hooks at speech_rate ~20-22 (183 wpm at 22) and re-render; never cut or pad by hand",
+    "soft: scorecard 213-218 wpm, speech 84-85%, 1 repeated shot (qa/report.json)",
+    "soft: 30.0-31.5 s and 38.7-39.9 s the client's lifestyle clip shows a navy-looking bag (Galaxy Black in that light?) next to tan/black elsewhere",
+    "soft: offer card 45 s reads '+ FREE WALLET FOR HER' in a video spoken to the buyer herself",
+    "soft: H1 'Before you click buy' (and the body 'When they're gone, my workshop is done for good') is the approved Susan winner wording (198-H5), noted only because 'buy' sits in a hook"
+   ]
+  },
+  "LC_261208_Hobo20_Christmas_B065_P01_H2_susanhonest.mp4": {
+   "ok": false,
+   "problems": [
+    "BLOCK length 51.0s: under the ugc 55-80 s floor (rule 6 / RULEBOOK 4). Cause: Susan's takes (Seed preset Nora) at speech_rate 25 instead of 15-22 (voice_notes.md). Fix: re-voice V01_c1..c7 + hooks at speech_rate ~20-22 (183 wpm at 22) and re-render; never cut or pad by hand",
+    "soft: scorecard 213-218 wpm, speech 84-85%, 1 repeated shot (qa/report.json)",
+    "soft: 30.0-31.5 s and 38.7-39.9 s the client's lifestyle clip shows a navy-looking bag (Galaxy Black in that light?) next to tan/black elsewhere",
+    "soft: offer card 45 s reads '+ FREE WALLET FOR HER' in a video spoken to the buyer herself",
+    "soft: H1 'Before you click buy' (and the body 'When they're gone, my workshop is done for good') is the approved Susan winner wording (198-H5), noted only because 'buy' sits in a hook"
+   ]
+  },
+  "LC_261208_Hobo20_Christmas_B065_P01_H3_susanhonest.mp4": {
+   "ok": false,
+   "problems": [
+    "BLOCK length 49.8s: under the ugc 55-80 s floor (rule 6 / RULEBOOK 4). Cause: Susan's takes (Seed preset Nora) at speech_rate 25 instead of 15-22 (voice_notes.md). Fix: re-voice V01_c1..c7 + hooks at speech_rate ~20-22 (183 wpm at 22) and re-render; never cut or pad by hand",
+    "soft: scorecard 213-218 wpm, speech 84-85%, 1 repeated shot (qa/report.json)",
+    "soft: 30.0-31.5 s and 38.7-39.9 s the client's lifestyle clip shows a navy-looking bag (Galaxy Black in that light?) next to tan/black elsewhere",
+    "soft: offer card 45 s reads '+ FREE WALLET FOR HER' in a video spoken to the buyer herself",
+    "soft: H1 'Before you click buy' (and the body 'When they're gone, my workshop is done for good') is the approved Susan winner wording (198-H5), noted only because 'buy' sits in a hook"
+   ]
+  },
+  "LC_261208_Hobo20_Christmas_B065_P01_H4_susanhonest.mp4": {
+   "ok": false,
+   "problems": [
+    "BLOCK length 50.4s: under the ugc 55-80 s floor (rule 6 / RULEBOOK 4). Cause: Susan's takes (Seed preset Nora) at speech_rate 25 instead of 15-22 (voice_notes.md). Fix: re-voice V01_c1..c7 + hooks at speech_rate ~20-22 (183 wpm at 22) and re-render; never cut or pad by hand",
+    "soft: scorecard 213-218 wpm, speech 84-85%, 1 repeated shot (qa/report.json)",
+    "soft: 30.0-31.5 s and 38.7-39.9 s the client's lifestyle clip shows a navy-looking bag (Galaxy Black in that light?) next to tan/black elsewhere",
+    "soft: offer card 45 s reads '+ FREE WALLET FOR HER' in a video spoken to the buyer herself",
+    "soft: H1 'Before you click buy' (and the body 'When they're gone, my workshop is done for good') is the approved Susan winner wording (198-H5), noted only because 'buy' sits in a hook"
+   ]
+  },
+  "LC_261208_Hobo20_Christmas_B065_P02_H1_letgo.mp4": {
+   "ok": true,
+   "problems": [
+    "soft: scorecard speech 83-84%, longest pause 0.82 s; 'footage unverified' 5 AI shots looked at: they show the words (crowd, train, market, crossing, snowy street; people from behind)",
+    "soft: 29.7 s 'it's cut-resistant' shows a knife sawing at the strap (the client's demo clip): fine as a demo, flag if Meta reviews it as a weapon",
+    "soft: 11.7 s / H3 0-1.2 s 'one hand stays/stuck on your bag': the AI market woman's hands are not on the bag (13.7 s cuts to the hand)",
+    "soft: 32.9-34.1 s navy-looking bag (client footage)"
+   ]
+  },
+  "LC_261208_Hobo20_Christmas_B065_P02_H2_letgo.mp4": {
+   "ok": true,
+   "problems": [
+    "soft: scorecard speech 83-84%, longest pause 0.82 s; 'footage unverified' 5 AI shots looked at: they show the words (crowd, train, market, crossing, snowy street; people from behind)",
+    "soft: 29.7 s 'it's cut-resistant' shows a knife sawing at the strap (the client's demo clip): fine as a demo, flag if Meta reviews it as a weapon",
+    "soft: 11.7 s / H3 0-1.2 s 'one hand stays/stuck on your bag': the AI market woman's hands are not on the bag (13.7 s cuts to the hand)",
+    "soft: 32.9-34.1 s navy-looking bag (client footage)"
+   ]
+  },
+  "LC_261208_Hobo20_Christmas_B065_P02_H3_letgo.mp4": {
+   "ok": true,
+   "problems": [
+    "soft: scorecard speech 83-84%, longest pause 0.82 s; 'footage unverified' 5 AI shots looked at: they show the words (crowd, train, market, crossing, snowy street; people from behind)",
+    "soft: 29.7 s 'it's cut-resistant' shows a knife sawing at the strap (the client's demo clip): fine as a demo, flag if Meta reviews it as a weapon",
+    "soft: 11.7 s / H3 0-1.2 s 'one hand stays/stuck on your bag': the AI market woman's hands are not on the bag (13.7 s cuts to the hand)",
+    "soft: 32.9-34.1 s navy-looking bag (client footage)"
+   ]
+  },
+  "LC_261208_Hobo20_Christmas_B065_P02_H4_letgo.mp4": {
+   "ok": true,
+   "problems": [
+    "soft: scorecard speech 83-84%, longest pause 0.82 s; 'footage unverified' 5 AI shots looked at: they show the words (crowd, train, market, crossing, snowy street; people from behind)",
+    "soft: 29.7 s 'it's cut-resistant' shows a knife sawing at the strap (the client's demo clip): fine as a demo, flag if Meta reviews it as a weapon",
+    "soft: 11.7 s / H3 0-1.2 s 'one hand stays/stuck on your bag': the AI market woman's hands are not on the bag (13.7 s cuts to the hand)",
+    "soft: 32.9-34.1 s navy-looking bag (client footage)"
+   ]
+  },
+  "LC_261208_Hobo20_Christmas_B065_P03_H1_momgift.mp4": {
+   "ok": false,
+   "problems": [
+    "BLOCK length 54.4s: under the ugc 55 s floor by 0.6 s (marginal; the take itself is fine). Fix: a slightly slower take of the closing chapter or end-card hold per render defaults, re-render; or the orchestrator accepts it as a listed QA flag",
+    "soft: scorecard pause 0.88 s, 2 repeated shots",
+    "soft: 23.5 s 'her glasses in a third' shows a bottle in the bag, no glasses; 46.9 s 'Her keys finally have a home' shows no keys",
+    "soft: 11.0 s 'when you're out together, her cards' AI street: two women far away, the bag not readable"
+   ]
+  },
+  "LC_261208_Hobo20_Christmas_B065_P03_H2_momgift.mp4": {
+   "ok": true,
+   "problems": [
+    "soft: scorecard pause 0.88 s, 2 repeated shots",
+    "soft: 23.5 s 'her glasses in a third' shows a bottle in the bag, no glasses; 46.9 s 'Her keys finally have a home' shows no keys",
+    "soft: 11.0 s 'when you're out together, her cards' AI street: two women far away, the bag not readable"
+   ]
+  },
+  "LC_261208_Hobo20_Christmas_B065_P03_H3_momgift.mp4": {
+   "ok": false,
+   "problems": [
+    "BLOCK length 54.5s: under the ugc 55 s floor by 0.5 s (marginal; the take itself is fine). Fix: a slightly slower take of the closing chapter or end-card hold per render defaults, re-render; or the orchestrator accepts it as a listed QA flag",
+    "soft: scorecard pause 0.88 s, 2 repeated shots",
+    "soft: 23.5 s 'her glasses in a third' shows a bottle in the bag, no glasses; 46.9 s 'Her keys finally have a home' shows no keys",
+    "soft: 11.0 s 'when you're out together, her cards' AI street: two women far away, the bag not readable"
+   ]
+  },
+  "LC_261208_Hobo20_Christmas_B065_P03_H4_momgift.mp4": {
+   "ok": false,
+   "problems": [
+    "BLOCK length 54.6s: under the ugc 55 s floor by 0.4 s (marginal; the take itself is fine). Fix: a slightly slower take of the closing chapter or end-card hold per render defaults, re-render; or the orchestrator accepts it as a listed QA flag",
+    "soft: scorecard pause 0.88 s, 2 repeated shots",
+    "soft: 23.5 s 'her glasses in a third' shows a bottle in the bag, no glasses; 46.9 s 'Her keys finally have a home' shows no keys",
+    "soft: 11.0 s 'when you're out together, her cards' AI street: two women far away, the bag not readable"
+   ]
+  },
+  "LC_261208_Hobo20_Christmas_B065_S01_cafechairsti.png": {
+   "ok": true,
+   "problems": []
+  },
+  "LC_261208_Hobo20_Christmas_B065_S02_terracechair.png": {
+   "ok": true,
+   "problems": []
+  },
+  "LC_261208_Hobo20_Christmas_B065_S03_concept.png": {
+   "ok": true,
+   "problems": []
+  },
+  "LC_261208_Hobo20_Christmas_B065_S03_concept_motion.mp4": {
+   "ok": true,
+   "problems": [
+    "decodes, 5.0 s; frames: only steam/light move, words and bag still"
+   ]
+  },
+  "LC_261208_Hobo20_Christmas_B065_S04_hook.png": {
+   "ok": false,
+   "problems": [
+    "BLOCK words over the strap: the sub line 'Hang it on your chair, right by you.' (y~305) crosses the bag's strap at x~470-560 and 'table?' touches the strap top (rulebook statics.art: words never over the bag or its strap). Also the 50% sticker sits on the bag body (lower right). Fix: re-render the story layout with the scene lower / text band clear of the strap (or a scene whose strap stays below y~360)"
+   ]
+  },
+  "LC_261208_Hobo20_Christmas_B065_S05_studio.png": {
+   "ok": true,
+   "problems": [
+    "fallback (real packshot); words right; soft: the picture does not show the lock the line names ('Locks shut.'); ship the AI still AS05 if the human accepts it"
+   ]
+  },
+  "LC_261208_Hobo20_Christmas_B065_S06_frostwindowh.png": {
+   "ok": true,
+   "problems": [
+    "soft: headline runs to ~38 px from both edges; the lock it names is not visible"
+   ]
+  },
+  "LC_261208_Hobo20_Christmas_B065_S07_postercallout.png": {
+   "ok": false,
+   "problems": [
+    "BLOCK the callout 'Top zips that lock' points into empty air inside the handle loop (dot at ~540,673), not at the zip (~y 830); the bag is small in the lower half with a large empty top-middle, and the 50% pill is small (rulebook: bag big, offer once and big). Already in Drive: do not launch; fix the callout point to the zip and scale the packshot up, re-render"
+   ]
+  },
+  "LC_261208_Hobo20_Christmas_B065_S08_hook.png": {
+   "ok": false,
+   "problems": [
+    "BLOCK headline 'Packed Christmas market? This bag locks shut.' and the sub 'Two top zips clip together.' are set across the strap (strap runs behind 'This', 'locks', 'clip' from y~100 to ~480); 50% sticker overlaps the bag body. Fix: scene with the bag lower / strap clear of the text band, re-render"
+   ]
+  },
+  "LC_261208_Hobo20_Christmas_B065_S09_hero.png": {
+   "ok": false,
+   "problems": [
+    "BLOCK fallback: 'Meet the Hobo 2.0.' is the banned meet_intro opener (hard), the sub is a feature list, 'Shop the gift' is a fake button. Not shippable: ship AS08 only if the human accepts it"
+   ]
+  },
+  "LC_261208_Hobo20_Christmas_B065_S10_posterletter.png": {
+   "ok": true,
+   "problems": [
+    "soft: the 50% pill is small for 'offer as hero', lower third empty; the keys the line names are not in the picture"
+   ]
+  },
+  "LC_261208_Hobo20_Christmas_B065_S11_giftboxnest.png": {
+   "ok": true,
+   "problems": []
+  },
+  "LC_261208_Hobo20_Christmas_B065_S12_concept.png": {
+   "ok": true,
+   "problems": [
+    "soft: kicker 'FOR MOM' gold on taupe is hard to read at phone size; the hook/handle top touches the frame edge"
+   ]
+  }
+ }
+}

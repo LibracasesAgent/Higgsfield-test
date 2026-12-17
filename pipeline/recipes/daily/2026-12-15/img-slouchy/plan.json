@@ -1,0 +1,99 @@
+{
+ "prefix": "LC_261215_SlouchySoft3PieceSet_Christmas_B075",
+ "rev": 1,
+ "batch_id": {
+  "id": "B075",
+  "n": 75,
+  "rev": 1
+ },
+ "created": "2026-12-15",
+ "request": "Image ads only, all bags after the Hobo Bag test B068: Slouchy Soft 3-Piece Set, 4 image projects x 4 designs.",
+ "product": "Slouchy Soft 3-Piece Set",
+ "product_key": "slouchy",
+ "product_source": "built-in",
+ "theme": "christmas",
+ "theme_name": "Christmas",
+ "offer": "60% off",
+ "statics": [
+  "LC_261215_SlouchySoft3PieceSet_Christmas_B075_S01_museumexhibi",
+  "LC_261215_SlouchySoft3PieceSet_Christmas_B075_S02_postercallout",
+  "LC_261215_SlouchySoft3PieceSet_Christmas_B075_S03_lineup",
+  "LC_261215_SlouchySoft3PieceSet_Christmas_B075_S04_posterbigword",
+  "LC_261215_SlouchySoft3PieceSet_Christmas_B075_S05_wardroberail",
+  "LC_261215_SlouchySoft3PieceSet_Christmas_B075_S06_ribbon",
+  "LC_261215_SlouchySoft3PieceSet_Christmas_B075_S07_window",
+  "LC_261215_SlouchySoft3PieceSet_Christmas_B075_S08_note",
+  "LC_261215_SlouchySoft3PieceSet_Christmas_B075_S09_posterbigword",
+  "LC_261215_SlouchySoft3PieceSet_Christmas_B075_S10_posterposter",
+  "LC_261215_SlouchySoft3PieceSet_Christmas_B075_S11_spotlightsti",
+  "LC_261215_SlouchySoft3PieceSet_Christmas_B075_S12_cafechairsti",
+  "LC_261215_SlouchySoft3PieceSet_Christmas_B075_S13_posterpaper",
+  "LC_261215_SlouchySoft3PieceSet_Christmas_B075_S14_labeltape",
+  "LC_261215_SlouchySoft3PieceSet_Christmas_B075_S15_entryconsole",
+  "LC_261215_SlouchySoft3PieceSet_Christmas_B075_S16_knollinggrid"
+ ],
+ "videos": [],
+ "tts_lines": 0,
+ "tts_dupes": {},
+ "est_credits": 0.0,
+ "budget": 1000.0,
+ "colour_images": {
+  "Brown": "/tmp/run/img-slouchy/site/slouchy_colour_brown.jpg",
+  "Apricot": "/tmp/run/img-slouchy/site/slouchy_colour_apricot.jpg",
+  "White": "/tmp/run/img-slouchy/site/slouchy_colour_white.jpg",
+  "Pink": "/tmp/run/img-slouchy/site/slouchy_colour_pink.jpg",
+  "Black": "/tmp/run/img-slouchy/site/slouchy_colour_black.jpg",
+  "Blue": "/tmp/run/img-slouchy/site/slouchy_colour_blue.jpg",
+  "Green": "/tmp/run/img-slouchy/site/slouchy_colour_green.jpg"
+ },
+ "packshots": [
+  "/tmp/run/img-slouchy/site/slouchy_colour_brown.jpg",
+  "/tmp/run/img-slouchy/site/slouchy_colour_apricot.jpg",
+  "/tmp/run/img-slouchy/site/slouchy_colour_white.jpg",
+  "/tmp/run/img-slouchy/site/slouchy_colour_pink.jpg",
+  "/tmp/run/img-slouchy/site/slouchy_colour_black.jpg",
+  "/tmp/run/img-slouchy/site/slouchy_colour_blue.jpg",
+  "/tmp/run/img-slouchy/site/slouchy_colour_green.jpg"
+ ],
+ "brief": null,
+ "ai": {
+  "stills": 11,
+  "clips": 0,
+  "est_credits": 22,
+  "budget": {
+   "cap": 1000.0,
+   "tts_est": 0.0,
+   "reserve": 8.0
+  },
+  "scenes": [
+   "p00_s01_museum_exhibit",
+   "p00_s03_set_lineup",
+   "p00_s05_wardrobe_rail",
+   "p00_s06_ribbon_banner",
+   "p00_s07_window_display",
+   "p00_s08_note_card",
+   "p00_s11_spotlight_still",
+   "p00_s12_cafe_chair_still",
+   "p00_s14_label_tape",
+   "p00_s15_entry_console",
+   "p00_s16_knolling_grid"
+  ],
+  "next": "python3 pipeline/ai_gen.py show --out /tmp/run/img-slouchy"
+ },
+ "winners_source": null,
+ "winners_note": null,
+ "winners_used": [],
+ "unmatched_winners": [],
+ "warnings": [
+  "Slouchy Soft 3-Piece Set: reviews [7, 8, 6] left out: reviews.json does not say they are about this bag (Julian 2026-11-19: quotes only from reviews of the bag in the ad)",
+  "ideas: playbook keep_winners: no value static in this batch: a batch of 6+ statics carries the proven winners' layouts (pick your colour ROAS 2.93; set value 2.57) next to the new formats",
+  "ideas: 11 AI statics of 16 (11 designed ads, 0 studio scenes; about 11 credits plus retries)",
+  "re-plan: keeps batch number B075 (planned in this --out, not uploaded yet)",
+  "Slouchy Soft 3-Piece Set has 1 earlier batch(es) in the novelty log: the statics start 1 step(s) further in their photo / headline cycle (other photos and captions than before)"
+ ],
+ "winner_reviews": false,
+ "seed": 1,
+ "hooks": 1,
+ "pipeline": "catalog",
+ "video_format": "classic"
+}

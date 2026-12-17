@@ -242,8 +242,12 @@ def sheet_items(sheet):
         for k, w in enumerate(s.get("words") or [], 1):
             if norm(w) != "libra":
                 st.append(dict(where=f"{sid} words[{k}]", text=w, role="static"))
-        for k, w in enumerate(s.get("points") or [], 1):
-            st.append(dict(where=f"{sid} points[{k}]", text=w, role="static"))
+        for k, w in enumerate(s.get("points") or [], 1):       # (a poster callout's point is {x, y, text}: only its words)
+            st.append(dict(where=f"{sid} points[{k}]", text=w.get("text", "") if isinstance(w, dict) else w, role="static"))
+        for k, w in enumerate(s.get("ticks") or [], 1):
+            st.append(dict(where=f"{sid} ticks[{k}]", text=w, role="static"))
+        if s.get("word"):
+            st.append(dict(where=f"{sid} word", text=s["word"], role="static"))
     groups.append((st, None))
     return groups
 
@@ -272,7 +276,8 @@ def static_problems(sheet, pr):
             W.append(f"playbook keep_winners: no {' / '.join(miss)} static in this batch: {kw.get('why')}")
     for st in sts:
         sid = st.get("id") or "?"
-        lines = [st.get(k) for k in ("kicker", "headline", "hook", "sub") if st.get(k)] + list(st.get("words") or []) + list(st.get("points") or [])
+        lines = [st.get(k) for k in ("kicker", "headline", "hook", "sub") if st.get(k)] + list(st.get("words") or []) + \
+            [p.get("text", "") if isinstance(p, dict) else p for p in st.get("points") or []] + list(st.get("ticks") or [])
         n_off = sum(1 for x in lines if OFFER_RX.search(str(x)))
         if n_off > 1:
             P.append(f"playbook offer_once: {sid}: the offer is said in {n_off} lines ({'; '.join(str(x) for x in lines if OFFER_RX.search(str(x)))}): "

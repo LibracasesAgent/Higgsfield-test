@@ -1,0 +1,450 @@
+{
+ "mode": "ugc",
+ "voice_speed": 1.0,
+ "blocks": [
+  {
+   "vo": "P04H4_hook.mp3",
+   "broll": [
+    [
+     "1f_9Fjvv6B2cnF8Z0lFf__xn_RJEvpLQ0",
+     4.8,
+     1.0,
+     {
+      "at": 0,
+      "shows_line": "She'll turn it around"
+     }
+    ],
+    [
+     "1pwD5FXA8_dLwraTdrWKc0HJ8tZzzDD06",
+     1.0,
+     1.0,
+     {
+      "at": 4,
+      "shows_line": "and find a hidden pocket on the back."
+     }
+    ]
+   ],
+   "spare": []
+  },
+  {
+   "vo": "V04_c1.mp3",
+   "broll": [
+    [
+     "ai/clips/BR07.mp4",
+     0.0,
+     1.0,
+     {
+      "at": 0,
+      "shows_line": "There's someone on your Christmas list who's always on the move.",
+      "ai_request": "BR07"
+     }
+    ],
+    [
+     "1VtaFz7jQyakUR_5wqqodMvkI-Nu5GbiW",
+     15.8,
+     1.0,
+     {
+      "at": 11,
+      "shows_line": "Trips, errands, a weekend away,"
+     }
+    ],
+    [
+     "1VF6To_3AghBd5m9_tk8bUcqzzrr85PrA",
+     30.4,
+     1.0,
+     {
+      "at": 16,
+      "shows_line": "and a phone that's never where she left it."
+     }
+    ]
+   ],
+   "spare": [
+    [
+     "15q1hE40jrwuLEweI2mKNCM4HSgeGqAOS",
+     5.46,
+     1.0
+    ],
+    [
+     "1SFyH5GX8_D2KC-VwVyqsKBOUi39tLaHi",
+     3.71,
+     1.0
+    ],
+    [
+     "17ZMWNTpSHUFgoFAy80lrXRhNHnNjhZ-a",
+     7.19,
+     1.0
+    ],
+    [
+     "1XUq4X9KNfcT1jLhcO6Ghe8HJfYp7cy3R",
+     2.84,
+     1.0
+    ]
+   ],
+   "pace": "slow"
+  },
+  {
+   "vo": "V04_c2.mp3",
+   "broll": [
+    [
+     "ai/clips/BR04.mp4",
+     0.0,
+     1.0,
+     {
+      "at": 0,
+      "shows_line": "She opens the box, lifts out the bag,",
+      "ai_request": "BR04"
+     }
+    ],
+    [
+     "1ftNQdXFnvgYmcLhN12OdbC0R3YQur16X",
+     4.3,
+     1.0,
+     {
+      "natural": true,
+      "at": 8,
+      "shows_line": "and finds a gold zip on the side."
+     }
+    ],
+    [
+     "1Ud2dhrP5f_E0z2WRMS7yxXJmhTda91-t",
+     17.3,
+     1.0,
+     {
+      "at": 16,
+      "shows_line": "Then she turns it,"
+     }
+    ],
+    [
+     "19KflxLMLDqPW8uiEwYaV0npPpPWEPnfI",
+     7.8,
+     1.0,
+     {
+      "at": 20,
+      "shows_line": "and there's another one on the other side."
+     }
+    ],
+    [
+     "1Rj3QE3QSg73kbPB1qCg7qo7az2SvQEPb",
+     4.9,
+     1.0,
+     {
+      "at": 28,
+      "shows_line": "One for her phone, one for her keys."
+     }
+    ]
+   ],
+   "spare": [
+    [
+     "1w_YUX_1q2U8qOkxfWZHWEn2P-xlJRwZe",
+     11.84,
+     1.0
+    ],
+    [
+     "1mnZ266w4JTvXOnLeuzhOhtTBQM-8dYiF",
+     14.54,
+     1.0
+    ]
+   ],
+   "proof": true
+  },
+  {
+   "vo": "V04_c3.mp3",
+   "broll": [
+    [
+     "1BidTuA7vhnKJ0W923VLBYlXX0LIIueg5",
+     0.2,
+     1.0,
+     {
+      "at": 0,
+      "shows_line": "On the back,"
+     }
+    ],
+    [
+     "18wOkQ9ToI66y133XanUgEZT0I4Q25Ea1",
+     7.0,
+     1.0,
+     {
+      "at": 3,
+      "shows_line": "there's a hidden pocket that sits flat against her."
+     }
+    ],
+    [
+     "ai/clips/BR20.mp4",
+     0.0,
+     1.0,
+     {
+      "at": 12,
+      "shows_line": "On a trip, her cards ride right next to her body,",
+      "ai_request": "BR20"
+     }
+    ],
+    [
+     "1FlWe8ElZtZXmU6mPai0vuswsoVWqjhh4",
+     0.4,
+     1.0,
+     {
+      "at": 23,
+      "shows_line": "not at the bottom of the bag."
+     }
+    ]
+   ],
+   "spare": [
+    [
+     "1XTfJnV-s9YVXmsv30f29mYqy5yV38n96",
+     1.69,
+     1.0
+    ]
+   ]
+  },
+  {
+   "vo": "V04_c4.mp3",
+   "broll": [
+    [
+     "1x-9cSXeUtyq2HsuUU9p8BASaqDpzWlpi",
+     7.8,
+     1.0,
+     {
+      "at": 0,
+      "shows_line": "Inside, it's soft and roomy."
+     }
+    ],
+    [
+     "1JWa0uaB2tihKsVO4NghfMVAvqJxYXGbC",
+     0.2,
+     1.0,
+     {
+      "at": 5,
+      "shows_line": "And there's a long strap,"
+     }
+    ],
+    [
+     "10m2gHpPZMFdNRw-dvpfU5naaGde5LOCY",
+     0.8,
+     1.0,
+     {
+      "at": 10,
+      "shows_line": "so she can wear it crossbody when she travels,"
+     }
+    ],
+    [
+     "ai/clips/BR08.mp4",
+     0.0,
+     1.0,
+     {
+      "at": 19,
+      "shows_line": "with both hands free.",
+      "ai_request": "BR08"
+     }
+    ]
+   ],
+   "spare": [
+    [
+     "1PVkO22H9kksbsI49gtx_m9_qbdmB8S5W",
+     0.83,
+     1.0
+    ],
+    [
+     "1f_uobOObpjWFcDK1U8yedlh19SJbAzZB",
+     16.44,
+     1.0
+    ],
+    [
+     "15AFGw3XpH8pQ7HL4epI2uzoFrT-8c69s",
+     4.58,
+     1.0
+    ]
+   ]
+  },
+  {
+   "vo": "V04_c5.mp3",
+   "broll": [
+    [
+     "1HnsDPkkZX-lOWpGopf_hxxNmC_sMXx6g",
+     0.4,
+     1.0,
+     {
+      "at": 0,
+      "shows_line": "That's the kind of gift she'll actually use, every day"
+     }
+    ],
+    [
+     "1n_n64uSzJxegasRwW_1cRTo1dYNuzy3G",
+     5.2,
+     1.0,
+     {
+      "at": 10,
+      "shows_line": "and on every trip,"
+     }
+    ],
+    [
+     "ai/clips/BR11.mp4",
+     0.0,
+     1.0,
+     {
+      "at": 14,
+      "shows_line": "not one that ends up in a drawer.",
+      "ai_request": "BR11"
+     }
+    ],
+    [
+     "ai/clips/BR15.mp4",
+     0.0,
+     1.0,
+     {
+      "at": 22,
+      "shows_line": "So if you're stuck on what to get her,",
+      "ai_request": "BR15"
+     }
+    ],
+    [
+     "1Xj54eAB-FmwD5BYTrnrZDBHDk1rS7gmB",
+     0.3,
+     1.0,
+     {
+      "at": 31,
+      "shows_line": "this is the one she'll carry everywhere."
+     }
+    ]
+   ],
+   "spare": [
+    [
+     "15AFGw3XpH8pQ7HL4epI2uzoFrT-8c69s",
+     12.01,
+     1.0
+    ],
+    [
+     "1hUA6R9yjX7w2k7eDhtBKJ--WZikdycEj",
+     7.58,
+     1.0
+    ],
+    [
+     "11nXYAzAyigFbEf3y1D543JU73p-BBgmu",
+     0.3,
+     1.0
+    ]
+   ]
+  },
+  {
+   "vo": "V04_c6.mp3",
+   "broll": [
+    [
+     "1v8gKfP9ZYsuh7w5yBwlInmv_-U-pY2x_",
+     6.8,
+     1.0,
+     {
+      "at": 0,
+      "shows_line": "It's fifty percent off right now,"
+     }
+    ],
+    [
+     "1Y2oMC5e85phr54mvZG21xJhEj0dTaI2J",
+     6.4,
+     1.0,
+     {
+      "at": 6,
+      "shows_line": "and a little matching wallet comes with it."
+     }
+    ],
+    [
+     "site/hobo_bag_colour_dark_sienna.jpg",
+     0,
+     1.0,
+     {
+      "zoom": [
+       1.0,
+       1.06
+      ],
+      "fit": "auto",
+      "fit_y": 0.3,
+      "at": 13,
+      "shows_line": "Tap the link below."
+     }
+    ]
+   ],
+   "spare": [
+    [
+     "1NuCVbKCrAGKgLyGpaVgNohAbss7I4zMS",
+     10.1,
+     1.0
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "label",
+   "text": "TURN IT AROUND",
+   "block": 0,
+   "at": 0.1,
+   "dur": 1.8
+  },
+  {
+   "type": "tag",
+   "text": "GOLD SIDE ZIPS",
+   "block": 2,
+   "dur": 2.6,
+   "word": "gold"
+  },
+  {
+   "type": "tag",
+   "text": "HIDDEN BACK POCKET",
+   "block": 3,
+   "at": 0.15,
+   "dur": 2.6
+  },
+  {
+   "type": "tag",
+   "text": "3 WAYS TO WEAR",
+   "block": 4,
+   "dur": 2.6,
+   "word": "strap"
+  }
+ ],
+ "end_title": "The Luxury Hobo Bag",
+ "offer": {
+  "block": 6,
+  "word": "50",
+  "title": "50% OFF",
+  "sub": "+ FREE MATCHING WALLET"
+ },
+ "end_photo": "site/hobo_bag_colour_dark_sienna.jpg",
+ "end_offer": "50% OFF",
+ "keywords": [
+  "50%",
+  "free",
+  "pouch",
+  "wallet",
+  "hidden",
+  "pocket",
+  "leather",
+  "gift",
+  "christmas",
+  "gold zip",
+  "hidden pocket"
+ ],
+ "spare_broll": [
+  [
+   "1f_uobOObpjWFcDK1U8yedlh19SJbAzZB",
+   1.49,
+   1.0
+  ],
+  [
+   "1zg2CRMvlkQjNlfLzjdEzt-hJG5uwdh6s",
+   2.99,
+   1.0
+  ],
+  [
+   "1ew4LpLFUTvH1qO52xwOpzLblWLFdr9y4",
+   1.49,
+   1.0
+  ],
+  [
+   "1G6B5yfeTUCh6NAy_fq7kc37qoSOgVmKE",
+   2.65,
+   1.0
+  ]
+ ],
+ "music": {
+  "seed": 4
+ }
+}

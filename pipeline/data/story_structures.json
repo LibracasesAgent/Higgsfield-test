@@ -5,7 +5,7 @@
   "Set the story where the footage is: the packet's place tags with many moments (street, home, car, cafe, office ...). A place the library never filmed (a train platform, an airport) only reads as a street, so say it lightly or pick another.",
   "The price, the %, the sale and the bundle are said only in the last chapter (and in at most one hook).",
   "Every video has one proof shot (two at most): a chapter with `proof_shot: true` whose `show` tags are a movement (zip, side_zip, zip_hand, snap, lock, pocket, packing, strap, tie).",
-  "The four hooks open on four different pictures of the bag doing something (their first `show` tag a movement or a person, never hero / placed / colours), and they raise a question or show a moment; the price hook at most once.",
+  "The four hooks open on four different pictures of the bag doing something (their first `show` tag a movement or a person, never hero / placed / colors), and they raise a question or show a moment; the price hook at most once.",
   "People: a project without the presenter shows the bag on a person (worn / walking) in at least two chapters; the voice talks like a friend, in 'you' form.",
   "No invented customer, no first person, no claim the packet's facts do not hold."
  ],
@@ -123,7 +123,7 @@
   {
    "id": "gift_reveal",
    "name": "Gift reveal",
-   "shape": "The moment a gift is opened, for one named person (mum, a sister, a best friend), and the two reasons it suits her. Warm, slow.",
+   "shape": "The moment a gift is opened, for one named person (mom, a sister, a best friend), and the two reasons it suits her. Warm, slow.",
    "beats": [
     {
      "id": "who",
@@ -152,7 +152,7 @@
      "required": true
     }
    ],
-   "example": "For the mum who carries everyone's things. -> Out of the tissue paper, soft and zipped. -> Room for all of it, and it still looks good at dinner."
+   "example": "For the mom who carries everyone's things. -> Out of the tissue paper, soft and zipped. -> Room for all of it, and it still looks good at dinner."
   },
   {
    "id": "friend_advice",

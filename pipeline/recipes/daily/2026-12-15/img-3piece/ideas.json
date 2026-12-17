@@ -1,0 +1,384 @@
+{
+ "product": "Hobo Bag 3-Piece Set",
+ "theme": "christmas",
+ "date": "2026-12-15",
+ "request": "Image ads only, all bags after the Hobo Bag test B068 (owner 2026-12-15: 'these are not bad, do for all remaining'): 4 image projects x 4 variations. Ideas from Pinterest, each project unique, the 4 variations of a project are the same story in clearly different designs.",
+ "research": [
+  "Weekly brief 30 Nov - 6 Dec (8.2 days old, stale): the account's top ad is the 3-Piece Set static '5' ($2,862 at ROAS 3.35, 94 purchases, CTR 7.27%, increase budget); the set statics '2' (4.68) and LIBRA DEC08_1 - Copy (3.20, $1,884) also scale. The set's images carry the account; I01 and I02 build on them.",
+  "performance.json (Oct 6 - Nov 4): S07_set3_value 2,638 AUD at ROAS 2.57 (70 purchases), S06_set3_card3 4.17; B017 S04 'Yes, the zip locks.' 2.46 (a doubt answered with Yes). I01 answers the set's own doubt (all three?) the same way.",
+  "docs/research/2026-12-converting-stories.md (Ad Library 2026-12-07): the set statics have run 458 / 386 / 306 days with 'Carry Elegance, Save 60%' and a customer line; the 3-piece 'times three' creator ad ran 44 days x2 ('she has to be cute and she has to actually do her job'). C9_V2: 'I honestly didn't expect this quality for the price.' I02 = elegance at 60% off told with the packet's fact; I03 = a job only the set does (the crossbody for quick errands). No fresh Ad Library read (blocked last time; the brief said use the research file).",
+  "Julian 2026-11-05 'I like gifting angle for Christmas'; B017 giftask hook 53% hook rate; the owner-liked static 'The gift she'll carry every day.' The set's last gift statics (B056) were box puzzles ('Wrap one. Gift three.', 'Three gifts in one box', 'Lift the lid: all three'): I04 says one plain truth about Mom instead, the bag itself the gift, one ribbon or a pine sprig, no box.",
+  "Novelty log (65 earlier set statics, B025-B056): '3 bags. 1 set.', 'Three pieces. One price.', 'Three bags, one checkout.', the crossbody for errands / Christmas shopping (4x), the pouch for cards (4x), scratch-proof as a feature name (3x), Mum gift lines (5x). New words for every line; none of B056's 14 ad formats.",
+  "Site (libracases.com, read today): $69.95 was $174.88 (60%), colors Brown, Black, Blue, Grey, Purple Red, Red; clean white-backdrop set packshots for all six (Brown only as image 00, which the poster renderer skips: posters use the five colored packshots, the two Brown AI ads name scene.ref 3_piece_set_00.jpg).",
+  "Design: 250 fresh pins from 14 idea-specific searches ($OUT/refs/sheet_0-10.jpg: giant-word posters, museum labels, luxury still lifes, scrapbook notes, flat lays, entryway consoles, ribbon gifts, product-as-letter, split posters, handwritten callouts, 1960s print ads, staircases, boutique shelves) + the library (poster looks, sale_offer). 16 designs, 16 pins, none of B068's: $OUT/refs/chosen.jpg.",
+  "B068 cold read / QA lessons applied: no answer that reads two ways (the crossbody is named, never 'the small one', which could be the pouch); the bag itself is the gift (no wrapped box); LIBRA CASES never LIBRA alone; no % on the gift note (the offer is an ad label in the corner); no sad lines; packet facts only (looks expensive, soft, scratch-proof, water-resistant, the crossbody for going light).",
+  "Cold read 2026-12-15 (a fresh reader, 2 s per ad): three 'Yes' replies in I01 read like answers to an unseen comment (now none); 'looks expensive' read as 'it isn't' and I02 never said it was a set (now every I02 line names the three bags); 'scratch-proof' too absolute for a skeptic (compliance refuses 'scratch-resistant': the facts say scratch-proof; so no scratch word on any image or in the copy, the leather story says soft and water-resistant, both packet facts); 'Crossbody only' read as 'only the crossbody is sold'; 'the big bag stays home' made the hobo a burden; M[set]M did not read as MOM (now the bigword look); the S15 note had no clear speaker; 'everyone's stuff' 3x; 60% with no anchor (every primary_text_2 now says 60% off its full price). Old sheet: ideas.before_coldread.json."
+ ],
+ "projects": [],
+ "statics": [
+  {
+   "id": "S01",
+   "image_project": "I01",
+   "image_title": "Three bags in one set",
+   "ref_pin": "/tmp/run/img-3piece/refs/img/167.jpg",
+   "layout": "poster",
+   "look": "bigword",
+   "story": "value",
+   "feature": "3 BAGS, 1 PRICE",
+   "palette": "red",
+   "colour": "Black",
+   "word": "SET",
+   "headline": "Three matching bags.",
+   "idea": "Big-word poster after pin 167 (CRAZY: one giant word filling the page, the subject standing over it): SET set giant tone on tone on a bright red page, the real Black set over it, one short line under it: three matching bags, 60% off on the sticker.",
+   "copy": {
+    "primary_text_1": "All three of these come in one set: the hobo bag, a crossbody and a matching pouch.",
+    "primary_text_2": "The hobo for every day. The crossbody for when you want to go light.\nThe pouch keeps your cards and cash in one place.\nSoft, water-resistant leather.\nThe whole set is 60% off its full price, with free shipping.",
+    "headline_1": "Three Matching Bags, One Set",
+    "headline_2": "The 3-Piece Set, 60% Off",
+    "description": "Hobo, crossbody and pouch"
+   }
+  },
+  {
+   "id": "S02",
+   "image_project": "I01",
+   "image_title": "Three bags in one set",
+   "ref_pin": "/tmp/run/img-3piece/refs/img/021.jpg",
+   "layout": "ad",
+   "format": "gallery_exhibit",
+   "format_name": "Gallery exhibit",
+   "people": "none",
+   "art": "A real photograph of a quiet, modern art gallery room: smooth white walls, a pale polished concrete floor, soft even gallery light from above with gentle real shadows; the bag set displayed alone on a low white plinth in the middle like an exhibit; the main line set as large black vinyl wall lettering in a clean modern sans-serif on the white wall above the plinth, a small white museum wall label beside it carrying the second line in black type, the offer as a large round solid red sticker dot (about a quarter of the picture's width) stuck on the wall next to the label, bold white type on it; no other artworks, no visitors, no brand names.",
+   "words": [
+    "All three come in one set.",
+    "Hobo bag · Crossbody · Pouch",
+    "60% OFF"
+   ],
+   "headline": "All three come in one set.",
+   "story": "value",
+   "feature": "3 BAGS, 1 PRICE",
+   "idea": "A gallery exhibit after pin 021 (an object on a museum plinth with its wall label): the Red set shown like a work of art on a white plinth, the wall says it plainly: all three come in one set; the label names the three pieces, a red 60% OFF dot beside it.",
+   "scene": {
+    "colour": "Red",
+    "prompt": "The red bag set stands on a low, wide, matte white plinth in the middle of an empty white gallery room: the hobo bag upright at the back, the crossbody standing beside it on the left, the pouch lying in front; soft overhead gallery light, a faint shadow on the plinth top; the white wall above the plinth and to its right calm and clear for the lettering, the label and the red dot."
+   }
+  },
+  {
+   "id": "S03",
+   "image_project": "I01",
+   "image_title": "Three bags in one set",
+   "ref_pin": "/tmp/run/img-3piece/refs/img/160.jpg",
+   "layout": "poster",
+   "look": "split",
+   "story": "value",
+   "feature": "3 BAGS, 1 PRICE",
+   "palette": "cream",
+   "colour": "Grey",
+   "word": "3-PIECE SET",
+   "headline": "Three bags, one price.",
+   "ticks": [
+    "Hobo bag",
+    "Crossbody",
+    "Pouch"
+   ],
+   "idea": "Two-tone split poster after pin 160 (a light page and a dark strip, the name set vertical, a bold headline block): THREE BAGS, ONE PRICE in bold caps, the three pieces as one-word ticks, 3-PIECE SET vertical in the red strip, the real Grey set across the split, 60% big; no sub line (the cold read: fewer lines)."
+  },
+  {
+   "id": "S04",
+   "image_project": "I01",
+   "image_title": "Three bags in one set",
+   "ref_pin": "/tmp/run/img-3piece/refs/img/232.jpg",
+   "layout": "ad",
+   "format": "stair_trio",
+   "format_name": "Three on the stairs",
+   "people": "none",
+   "art": "A real architectural still-life photograph: a pale travertine staircase lit by hard late-afternoon sun from a tall window, crisp diagonal shadows across the steps, true stone and plaster texture; the three pieces of the bag set placed one per step, rising from the smallest at the bottom to the largest at the top like a count of one, two, three; the line set large in an elegant dark serif on the calm wall above the stairs, the offer in a solid deep-red rounded label with cream type under it; nobody on the stairs.",
+   "words": [
+    "All three are yours.",
+    "60% OFF"
+   ],
+   "headline": "All three are yours.",
+   "story": "value",
+   "feature": "3 BAGS, 1 PRICE",
+   "idea": "Three pieces on three steps after pin 232 (three bags placed one per step on a curved stone stair): the Blue pouch, crossbody and hobo climb the stairs smallest to largest, so the eye counts them; the line says it: all three are yours.",
+   "scene": {
+    "colour": "Blue",
+    "prompt": "On a staircase of pale travertine steps against a warm plaster wall: the blue pouch lies on the lowest step at the left, the blue crossbody stands on the next step up in the middle, the blue hobo bag stands upright on the third step at the right, each piece whole and clearly visible; hard warm sunlight from the right casts long diagonal stair shadows; the upper third of the wall calm and clear for the words."
+   }
+  },
+  {
+   "id": "S05",
+   "image_project": "I02",
+   "image_title": "Three bags in soft leather",
+   "ref_pin": "/tmp/run/img-3piece/refs/img/072.jpg",
+   "layout": "ad",
+   "format": "velvet_still",
+   "format_name": "Velvet campaign still",
+   "people": "none",
+   "art": "A real luxury campaign photograph: the bag set resting on a low slab of dark marble in front of deep burgundy velvet drapery falling in soft heavy folds, one warm spotlight from the upper left with a soft falloff into shadow, real velvet sheen and true leather grain, rich and quiet like a fine-jewelry ad; a small LIBRA CASES wordmark in widely spaced cream caps at the top, the line set large in an elegant cream serif across the upper part over the dark drapery, the offer in a solid cream rounded label with deep burgundy type near the bottom edge.",
+   "words": [
+    "LIBRA CASES",
+    "Three soft leather bags, one set.",
+    "60% OFF"
+   ],
+   "headline": "Three soft leather bags, one set.",
+   "story": "proof",
+   "feature": "SCRATCH-PROOF LEATHER",
+   "idea": "A velvet campaign still after pin 072 (a leather bag on deep red velvet under one warm light): the Black set lit like a jewelry ad, so the picture shows the soft leather of all three pieces; the line says what it is: three soft leather bags, one set.",
+   "scene": {
+    "colour": "Black",
+    "prompt": "The black bag set sits on a low slab of dark green-veined marble: the hobo bag upright in the center, the crossbody beside it on the left with its strap curving across the marble, the pouch lying in front; deep burgundy velvet drapery fills the background in soft folds; one warm spotlight from the upper left; the upper third over the drapery calm and dark for the words."
+   },
+   "copy": {
+    "primary_text_1": "Three bags in soft, water-resistant leather, and all three come in one set.",
+    "primary_text_2": "The set: the hobo bag, a crossbody and a matching pouch.\nThe leather is soft and water-resistant.\nThe hobo for every day, the crossbody for when you want to go light.\nThe whole set is 60% off its full price, with free shipping.",
+    "headline_1": "Soft Leather, Three Matching Bags",
+    "headline_2": "3 Bags, 1 Set, 60% Off",
+    "description": "Soft, water-resistant leather"
+   }
+  },
+  {
+   "id": "S06",
+   "image_project": "I02",
+   "image_title": "Three bags in soft leather",
+   "ref_pin": "/tmp/run/img-3piece/refs/img/178.jpg",
+   "layout": "poster",
+   "look": "callout",
+   "story": "proof",
+   "feature": "SCRATCH-PROOF LEATHER",
+   "palette": "sage",
+   "colour": "Purple Red",
+   "headline": "Three bags in soft leather.",
+   "sub": "One matching set.",
+   "points": [
+    {
+     "x": 0.75,
+     "y": 0.5,
+     "text": "soft leather"
+    },
+    {
+     "x": 0.15,
+     "y": 0.45,
+     "text": "water-resistant"
+    },
+    {
+     "x": 0.36,
+     "y": 0.78,
+     "text": "matching pouch"
+    }
+   ],
+   "idea": "Handwritten-notes poster after pin 178 (pen notes scribbled around one product): the real Purple Red set on sage, a big serif line (three bags in soft leather), one matching set in italic, three pen notes on thin lines to the pieces."
+  },
+  {
+   "id": "S07",
+   "image_project": "I02",
+   "image_title": "Three bags in soft leather",
+   "ref_pin": "/tmp/run/img-3piece/refs/img/056.jpg",
+   "layout": "ad",
+   "format": "sunlit_stone",
+   "format_name": "Sunlit stone still life",
+   "people": "none",
+   "art": "A real editorial still-life photograph in hard midday sun: the bag set arranged on and against a large rough pale limestone rock in front of a smooth sage-green painted wall, crisp graphic shadows, true stone grain next to soft leather texture; the line set large in a clean dark-green modern serif on the calm wall in the upper part, the offer as a solid terracotta-red rectangular label with cream type under the line; nothing else in the frame.",
+   "words": [
+    "Three soft bags. One set.",
+    "60% OFF"
+   ],
+   "headline": "Three soft bags. One set.",
+   "story": "proof",
+   "feature": "SCRATCH-PROOF LEATHER",
+   "idea": "A sunlit stone still life after pin 056 (a soft leather bag resting on a rough rock in hard light): the Brown set on pale limestone, rough stone next to soft leather so the eye feels the difference; the line says what you see and that it is one set.",
+   "scene": {
+    "colour": "Brown",
+    "ref": "3_piece_set_00.jpg",
+    "prompt": "The brown bag set on a large rough pale limestone rock against a sage-green wall: the hobo bag standing on the flat top of the rock, the crossbody leaning against the rock's side with its strap draped over the stone, the pouch resting at the foot of the rock; hard sun from the upper right throws one crisp shadow of the set onto the wall; the upper third of the wall calm and clear for the words."
+   }
+  },
+  {
+   "id": "S08",
+   "image_project": "I02",
+   "image_title": "Three bags in soft leather",
+   "ref_pin": "/tmp/run/img-3piece/refs/img/182.jpg",
+   "layout": "poster",
+   "look": "bigpct",
+   "story": "proof",
+   "feature": "SCRATCH-PROOF LEATHER",
+   "palette": "cocoa",
+   "colour": "Blue",
+   "headline": "Soft, water-resistant leather on all three.",
+   "idea": "Giant-numeral poster after pin 182 (GLOW: huge letters filling the page, the product standing in front, one small line): 60% in giant cream numerals on cocoa brown, the real Blue set over them, one serif line: soft, water-resistant leather on all three."
+  },
+  {
+   "id": "S09",
+   "image_project": "I03",
+   "image_title": "Quick errand? Grab the crossbody",
+   "ref_pin": "/tmp/run/img-3piece/refs/img/124.jpg",
+   "layout": "ad",
+   "format": "entryway_console",
+   "format_name": "Entryway console",
+   "people": "none",
+   "art": "A real interior photograph of a calm home entryway: a warm oak console table against a cream wall next to the front door, a ceramic vase with olive branches, a small dish for keys, soft morning daylight from the door's side window, real wood grain and gentle shadows; the line set large in an elegant dark serif on the calm wall space, the offer in a solid deep-red rounded label with cream type under it; nobody in the hallway, no mirror.",
+   "words": [
+    "Quick errand? Grab the crossbody.",
+    "60% OFF"
+   ],
+   "headline": "Quick errand? Grab the crossbody.",
+   "story": "problem_fix",
+   "feature": "HOBO + CROSSBODY",
+   "idea": "An entryway still after pin 124 (a console by the front door, a bag on the wall hook, a serif line set over the photo): the big Grey hobo stays on the console, the crossbody hangs by the door ready for a quick coffee run; the line is the fix.",
+   "scene": {
+    "colour": "Grey",
+    "prompt": "In a warm entryway: the grey hobo bag sits on an oak console table beside a ceramic vase of olive branches, the grey pouch lies in front of it next to a small dish with a ring of house keys; the grey crossbody hangs by its long strap from a brass wall hook beside the front door, ready to go; soft morning light from the door's side window; the upper part of the wall above the console calm and clear for the words."
+   },
+   "copy": {
+    "primary_text_1": "Quick errand? Grab the crossbody and go.",
+    "primary_text_2": "The 3-Piece Set gives you both: the hobo for every day, the crossbody for when you want to go light.\nThe matching pouch keeps your cards and cash in one place.\nAll three come in one set, 60% off its full price.\nFree shipping on every order.",
+    "headline_1": "Big Bag for Work, Crossbody for Errands",
+    "headline_2": "The 3-Piece Set: 60% Off",
+    "description": "Go light on quick errands"
+   }
+  },
+  {
+   "id": "S10",
+   "image_project": "I03",
+   "image_title": "Quick errand? Grab the crossbody",
+   "ref_pin": "/tmp/run/img-3piece/refs/img/074.jpg",
+   "layout": "poster",
+   "look": "paper",
+   "story": "problem_fix",
+   "feature": "HOBO + CROSSBODY",
+   "palette": "snow",
+   "colour": "Black",
+   "headline": "Coffee run? Just grab the crossbody.",
+   "idea": "A scrapbook note after pin 074 (polaroids with yellow sticky notes in handwriting): the real Black set in a taped polaroid, the note-to-self on a sticky note (coffee run? just grab the crossbody), 60% OFF on a torn red strip."
+  },
+  {
+   "id": "S11",
+   "image_project": "I03",
+   "image_title": "Quick errand? Grab the crossbody",
+   "ref_pin": "/tmp/run/img-3piece/refs/img/107.jpg",
+   "layout": "ad",
+   "format": "flatlay_notes",
+   "words": [
+    "Big bag for work. Crossbody for errands.",
+    "workdays",
+    "quick errands",
+    "60% OFF"
+   ],
+   "headline": "Big bag for work. Crossbody for errands.",
+   "story": "problem_fix",
+   "feature": "HOBO + CROSSBODY",
+   "idea": "A planner flat lay after pin 107 (notebooks, clips and handwritten notes on cream linen, seen from above): the Purple Red set laid out with two handwritten notes, workdays by the hobo and quick errands by the crossbody; the headline gives each piece its job.",
+   "scene": {
+    "colour": "Purple Red",
+    "prompt": "Seen from directly above on an oatmeal linen cloth: the purple red hobo bag lying flat on the left, the purple red crossbody lying flat on the right with its long strap in a loose curve, the purple red pouch lying below them in the middle; a torn paper note beside the hobo bag and another beside the crossbody, a pen, a ring of keys and a small cup of coffee at the edges; soft daylight from the left with gentle shadows; the top quarter of the linen calm and clear for the headline."
+   }
+  },
+  {
+   "id": "S12",
+   "image_project": "I03",
+   "image_title": "Quick errand? Grab the crossbody",
+   "ref_pin": "/tmp/run/img-3piece/refs/img/008.jpg",
+   "layout": "poster",
+   "look": "poster",
+   "story": "problem_fix",
+   "feature": "HOBO + CROSSBODY",
+   "palette": "butter",
+   "colour": "Red",
+   "headline": "Just one errand? Take the crossbody.",
+   "sub": "The hobo waits for workdays.",
+   "idea": "A printed street poster after pin 008 (JOIN THE FIGHT: huge condensed caps stacked over the page): the question and its answer in big black caps on butter yellow, the real Red set, the hobo waits for workdays, the 60% sticker."
+  },
+  {
+   "id": "S13",
+   "image_project": "I04",
+   "image_title": "A set of her own, for Mom",
+   "ref_pin": "/tmp/run/img-3piece/refs/img/001.jpg",
+   "layout": "poster",
+   "look": "bigword",
+   "story": "gift",
+   "palette": "blush",
+   "colour": "Blue",
+   "word": "MOM",
+   "headline": "She carries everyone's stuff.",
+   "sub": "Give her a set of her own.",
+   "idea": "Big-word poster after pin 001 (DESIGNERS: one word set huge in heavy black type filling the page): MOM set giant on blush, the real Blue set standing over the lower half of the word, she carries everyone's stuff, give her a set of her own, the 60% sticker.",
+   "copy": {
+    "primary_text_1": "Mom carries everyone's stuff. Give her a set of bags that are all her own.",
+    "primary_text_2": "The 3-Piece Set: the hobo bag, a crossbody and a matching pouch.\nThe hobo for every day, the crossbody for when she wants to go light.\nSoft, water-resistant leather.\nThe whole set is 60% off its full price, with free shipping. 🎁",
+    "headline_1": "A Set of Her Own, for Mom",
+    "headline_2": "3 Matching Bags for Mom, 60% Off",
+    "description": "A gift she'll carry every day"
+   }
+  },
+  {
+   "id": "S14",
+   "image_project": "I04",
+   "image_title": "A set of her own, for Mom",
+   "ref_pin": "/tmp/run/img-3piece/refs/img/132.jpg",
+   "layout": "ad",
+   "format": "ribbon_trio",
+   "format_name": "Hung on ribbons",
+   "people": "none",
+   "art": "A real studio photograph: the three pieces of the bag set hang in a row at slightly different heights, each from its own long red satin ribbon tied in a bow and rising out of the top of the frame, against a seamless warm cocoa-brown backdrop, soft directional studio light with gentle shadows on the backdrop and real satin sheen; the line set large in an elegant cream serif in the calm lower band of the backdrop, the offer in a solid cream rounded label with red type; no boxes, no wrapping paper, no other props.",
+   "words": [
+    "Three new bags, all for Mom.",
+    "60% OFF"
+   ],
+   "headline": "Three new bags, all for Mom.",
+   "story": "gift",
+   "idea": "Three gifts on ribbons after pin 132 (three bags hanging from red satin ribbons on brown): the Black hobo, crossbody and pouch each hang from a red bow; the ribbons are the one Christmas touch, the three bags themselves are the gift.",
+   "scene": {
+    "colour": "Black",
+    "prompt": "Against a seamless cocoa-brown studio backdrop: the black hobo bag hangs by its handle from a long red satin ribbon tied in a bow on the left, the black crossbody hangs by its strap from a second red ribbon in the middle, a little higher, the black pouch hangs by its wrist strap from a third red ribbon on the right; soft light from the left; the lower third of the backdrop calm and clear for the words."
+   }
+  },
+  {
+   "id": "S15",
+   "image_project": "I04",
+   "image_title": "A set of her own, for Mom",
+   "ref_pin": "/tmp/run/img-3piece/refs/img/110.jpg",
+   "layout": "ad",
+   "format": "gift_note",
+   "format_name": "Gift card on the table",
+   "people": "none",
+   "art": "A real close photograph on a warm oak table by a window: a large cream gift card leaning upright in the foreground, close to the camera, handwritten in dark ink in a natural, neat hand with only the words For Mom, big enough to read on a phone; the bag set stands just behind it; soft winter window light, real paper texture and wood grain, card and set both sharp; the two story lines printed in an elegant dark serif across the calm top of the ad as the ad's own headline, never on the card; the offer as a solid deep-red rounded label in the top right corner of the ad, never on the card.",
+   "words": [
+    "She carries everyone's stuff.",
+    "This set is hers.",
+    "For Mom",
+    "60% OFF"
+   ],
+   "headline": "She carries everyone's stuff. This set is hers.",
+   "story": "gift",
+   "idea": "A gift card on the table after pin 110 (a handwritten card propped on a desk, a few warm objects around it): the card only says For Mom (the giver's voice), the ad itself says the story above it (she carries everyone's stuff, this set is hers); a pine sprig is the one Christmas touch.",
+   "scene": {
+    "colour": "Brown",
+    "ref": "3_piece_set_00.jpg",
+    "prompt": "On a warm oak table by a window: a large cream gift card handwritten For Mom leans upright in the foreground; just behind it the brown bag set: the hobo bag upright, the crossbody standing beside it, the pouch lying in front at the side; a small sprig of fresh pine lies on the table by the card; soft daylight from the left with gentle shadows; the top band of the picture calm for the headline and the offer label."
+   }
+  },
+  {
+   "id": "S16",
+   "image_project": "I04",
+   "image_title": "A set of her own, for Mom",
+   "ref_pin": "/tmp/run/img-3piece/refs/img/199.jpg",
+   "layout": "ad",
+   "format": "vintage_mom_ad",
+   "format_name": "1960s Mother's print ad",
+   "people": "none",
+   "art": "A real scanned page of a 1960s magazine print ad on slightly yellowed cream paper with fine halftone print grain and soft period color: the bag set photographed large in soft, flat studio light on the page, a sprig of white flowers beside it; the first line set big in a flowing period script at the upper left, the second line under it in an elegant old-style serif, the offer printed as a bold red round seal with cream type in the lower right; a small LIBRA CASES wordmark in a printed box at the bottom left; no body copy, no prices, no other text.",
+   "words": [
+    "For Mom,",
+    "who buys for everyone else.",
+    "60% OFF",
+    "LIBRA CASES"
+   ],
+   "headline": "For Mom, who buys for everyone else.",
+   "story": "gift",
+   "idea": "A 1960s Mother's ad after pin 199 (a vintage gift ad for mothers: a big bag and a small one with white flowers, a script line): the Purple Red set printed on old cream paper with a thin red bow on the hobo's handle, for Mom, who buys for everyone else.",
+   "scene": {
+    "colour": "Purple Red",
+    "prompt": "On the printed page: the purple red bag set stands large in the center right, the hobo bag upright with a thin red satin ribbon tied in a small bow on its handle, the crossbody beside it, the pouch in front; a sprig of white flowers lies at its foot; the upper left of the page calm and clear for the lines."
+   }
+  }
+ ]
+}

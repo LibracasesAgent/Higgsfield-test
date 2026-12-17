@@ -1,0 +1,176 @@
+{
+ "mode": "ugc",
+ "voice_speed": 1.0,
+ "presenter": "maya",
+ "overlay_y": 960,
+ "blocks": [
+  {
+   "talk": "talk/hook.mp4",
+   "text": "Okay, turn your handbag around. Could someone behind you get in?",
+   "broll": [
+    [
+     "TALK",
+     0,
+     1.0,
+     {
+      "at": 0
+     }
+    ]
+   ]
+  },
+  {
+   "talk": "talk/c1.mp4",
+   "text": "This one has a zip pocket on the back, so your phone sits against your body.",
+   "broll": [
+    [
+     "TALK",
+     0,
+     1.0,
+     {
+      "at": 0
+     }
+    ],
+    [
+     "1pwD5FXA8_dLwraTdrWKc0HJ8tZzzDD06",
+     4.6,
+     1.0,
+     {
+      "at": 9
+     }
+    ]
+   ]
+  },
+  {
+   "talk": "talk/c2.mp4",
+   "text": "Inside, everything has its own spot. No more digging for your keys.",
+   "broll": [
+    [
+     "1f7GnzS0MEhMODNOxh34xkeJ28bjzWR9x",
+     0.3,
+     1.0,
+     {
+      "at": 0
+     }
+    ],
+    [
+     "1ftNQdXFnvgYmcLhN12OdbC0R3YQur16X",
+     7.0,
+     1.0,
+     {
+      "at": 6
+     }
+    ]
+   ]
+  },
+  {
+   "talk": "talk/c3.mp4",
+   "text": "Soft, water-resistant leather, and two straps, so you can wear it crossbody.",
+   "broll": [
+    [
+     "1BidTuA7vhnKJ0W923VLBYlXX0LIIueg5",
+     0.3,
+     1.0,
+     {
+      "at": 0
+     }
+    ],
+    [
+     "TALK",
+     0,
+     1.0,
+     {
+      "at": 3
+     }
+    ],
+    [
+     "1NyzIbBW2CLLzo3Wr2z3co67-jV6V9-Lj",
+     5.0,
+     1.0,
+     {
+      "at": 6
+     }
+    ]
+   ]
+  },
+  {
+   "talk": "talk/c4.mp4",
+   "text": "It's fifty percent off right now, and the matching pouch wallet comes free. Tap the link below.",
+   "broll": [
+    [
+     "TALK",
+     0,
+     1.0,
+     {
+      "at": 0
+     }
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "tag",
+   "text": "HIDDEN BACK POCKET",
+   "block": 1,
+   "word": "zip",
+   "dur": 2.6,
+   "y": 960
+  },
+  {
+   "type": "tag",
+   "text": "SMART COMPARTMENTS",
+   "block": 2,
+   "word": "inside",
+   "dur": 2.4,
+   "y": 960
+  },
+  {
+   "type": "tag",
+   "text": "2 STRAPS",
+   "block": 3,
+   "word": "two",
+   "dur": 2.2,
+   "y": 960
+  }
+ ],
+ "offer": {
+  "block": 4,
+  "word": "50",
+  "title": "50% OFF",
+  "sub": "+ FREE MATCHING WALLET"
+ },
+ "end_title": "The Luxury Hobo Bag",
+ "end_photo": "site/hobo_bag_colour_dark_sienna.jpg",
+ "end_offer": "50% OFF",
+ "keywords": [
+  "50%",
+  "free",
+  "pouch",
+  "wallet",
+  "back",
+  "pocket",
+  "leather",
+  "crossbody",
+  "keys"
+ ],
+ "spare_broll": [
+  [
+   "1pwD5FXA8_dLwraTdrWKc0HJ8tZzzDD06",
+   8.0,
+   1.0
+  ],
+  [
+   "1pvfDGeb5u1umKgTKeBxI18dXDGkCTSeF",
+   0.5,
+   1.0
+  ],
+  [
+   "1nnsvEIfgqziYdrmeUrrtgL3Qo3YHV7Sw",
+   9.5,
+   1.0
+  ]
+ ],
+ "music": {
+  "seed": 1
+ }
+}

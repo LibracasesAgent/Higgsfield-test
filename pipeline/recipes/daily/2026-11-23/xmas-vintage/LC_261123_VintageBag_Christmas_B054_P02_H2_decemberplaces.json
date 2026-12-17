@@ -1,0 +1,423 @@
+{
+ "mode": "ugc",
+ "voice_speed": 1.12,
+ "blocks": [
+  {
+   "vo": "P02H2_hook.mp3",
+   "broll": [
+    [
+     "10aSieQA3Lb3YEflOG3dXN2sIgckqMv4f",
+     13.5,
+     1.0,
+     {
+      "at": 0
+     }
+    ],
+    [
+     "ai/clips/AC22_c.mp4",
+     0,
+     1.0,
+     {
+      "at": 7
+     }
+    ]
+   ],
+   "spare": [
+    [
+     "ai/clips/AC22_c.mp4",
+     1.6,
+     1.0
+    ]
+   ]
+  },
+  {
+   "vo": "V02_c1.mp3",
+   "broll": [
+    [
+     "ai/clips/AC07_c.mp4",
+     0,
+     1.0,
+     {
+      "at": 0
+     }
+    ],
+    [
+     "ai/clips/AC20_c.mp4",
+     0,
+     1.0,
+     {
+      "at": 6
+     }
+    ],
+    [
+     "ai/clips/AC21_c.mp4",
+     1.5,
+     1.0,
+     {
+      "zoom": [
+       1.3,
+       1.36
+      ],
+      "focus": [
+       0.5,
+       0.55
+      ],
+      "at": 10
+     }
+    ],
+    [
+     "1-rzfYRYKmmUocjp-CfJnrVDnsUBGq_t-",
+     2.0,
+     1.0,
+     {
+      "at": 15
+     }
+    ],
+    [
+     "1yjKHIr6LOVpOrPFMQHasYMjttUsFd2uW",
+     1.0,
+     1.0,
+     {
+      "at": 22
+     }
+    ],
+    [
+     "1LyryrXa2Haxk8f1x29x3jDkEn8Y3Dh-A",
+     2.0,
+     1.0,
+     {
+      "at": 30
+     }
+    ]
+   ],
+   "spare": [
+    [
+     "ai/clips/AC07_c.mp4",
+     1.6,
+     1.0
+    ],
+    [
+     "ai/clips/AC20_c.mp4",
+     1.6,
+     1.0
+    ],
+    [
+     "1-rzfYRYKmmUocjp-CfJnrVDnsUBGq_t-",
+     3.6,
+     1.0
+    ],
+    [
+     "1yjKHIr6LOVpOrPFMQHasYMjttUsFd2uW",
+     2.6,
+     1.0
+    ],
+    [
+     "1LyryrXa2Haxk8f1x29x3jDkEn8Y3Dh-A",
+     3.6,
+     1.0
+    ]
+   ],
+   "number": 1
+  },
+  {
+   "vo": "V02_c2.mp3",
+   "broll": [
+    [
+     "ai/clips/AC22_c.mp4",
+     0,
+     1.0,
+     {
+      "at": 0
+     }
+    ],
+    [
+     "1u_BcAe6ont2BTbyK5uSi7-QFbgZ8sgML",
+     15.6,
+     1.0,
+     {
+      "at": 10
+     }
+    ],
+    [
+     "1jgkCse4uMTSToBBDAFFpF0gx_6qI4Zo6",
+     7.0,
+     1.0,
+     {
+      "at": 14
+     }
+    ],
+    [
+     "10aSieQA3Lb3YEflOG3dXN2sIgckqMv4f",
+     13.5,
+     1.0,
+     {
+      "at": 19
+     }
+    ]
+   ],
+   "spare": [
+    [
+     "ai/clips/AC22_c.mp4",
+     1.6,
+     1.0
+    ],
+    [
+     "1u_BcAe6ont2BTbyK5uSi7-QFbgZ8sgML",
+     17.2,
+     1.0
+    ],
+    [
+     "1jgkCse4uMTSToBBDAFFpF0gx_6qI4Zo6",
+     8.6,
+     1.0
+    ]
+   ],
+   "number": 2,
+   "proof": true
+  },
+  {
+   "vo": "V02_c3.mp3",
+   "broll": [
+    [
+     "ai/clips/AC23_c.mp4",
+     0,
+     1.0,
+     {
+      "at": 0
+     }
+    ],
+    [
+     "1VYOz6vWCsY5iQ6DuiIrqaCkR7HsDLrM6",
+     0.6,
+     1.0,
+     {
+      "at": 12
+     }
+    ],
+    [
+     "1qNOv5frbrbN4JAtBuqHDqxjXb15gEeuc",
+     5.0,
+     1.0,
+     {
+      "at": 16
+     }
+    ],
+    [
+     "ai/clips/AC26_c.mp4",
+     0,
+     1.0,
+     {
+      "at": 19
+     }
+    ],
+    [
+     "19ppUzbQeGxUQvZWpmf6HN9Bj8P_MC_t4",
+     2.5,
+     1.0,
+     {
+      "at": 26
+     }
+    ]
+   ],
+   "spare": [
+    [
+     "ai/clips/AC23_c.mp4",
+     1.6,
+     1.0
+    ],
+    [
+     "1VYOz6vWCsY5iQ6DuiIrqaCkR7HsDLrM6",
+     2.2,
+     1.0
+    ],
+    [
+     "1qNOv5frbrbN4JAtBuqHDqxjXb15gEeuc",
+     6.6,
+     1.0
+    ],
+    [
+     "ai/clips/AC26_c.mp4",
+     1.6,
+     1.0
+    ]
+   ],
+   "number": 3
+  },
+  {
+   "vo": "V02_c4.mp3",
+   "broll": [
+    [
+     "ai/clips/AC24_c.mp4",
+     0,
+     1.0,
+     {
+      "at": 0
+     }
+    ],
+    [
+     "1-rzfYRYKmmUocjp-CfJnrVDnsUBGq_t-",
+     3.6,
+     1.0,
+     {
+      "at": 4
+     }
+    ],
+    [
+     "1aJoixN_KNw1NiTQ8YYlPlWFzVv5aKnVn",
+     2.2,
+     1.0,
+     {
+      "at": 10
+     }
+    ],
+    [
+     "ai/clips/AC20_c.mp4",
+     1.2,
+     1.0,
+     {
+      "zoom": [
+       1.3,
+       1.36
+      ],
+      "focus": [
+       0.5,
+       0.55
+      ],
+      "at": 14
+     }
+    ],
+    [
+     "ai/clips/AC26_c.mp4",
+     0.8,
+     1.0,
+     {
+      "zoom": [
+       1.3,
+       1.36
+      ],
+      "focus": [
+       0.5,
+       0.55
+      ],
+      "at": 23
+     }
+    ]
+   ],
+   "spare": [
+    [
+     "ai/clips/AC24_c.mp4",
+     1.6,
+     1.0
+    ],
+    [
+     "1aJoixN_KNw1NiTQ8YYlPlWFzVv5aKnVn",
+     3.8,
+     1.0
+    ]
+   ],
+   "number": 4,
+   "pace": "slow"
+  },
+  {
+   "vo": "V02_c5.mp3",
+   "broll": [
+    [
+     "14oOeN39Y0BC0tL1c5RgNLhfX9fOWUxnR",
+     2.9,
+     1.0,
+     {
+      "at": 0
+     }
+    ],
+    [
+     "ai/clips/AC06_c.mp4",
+     0,
+     1.0,
+     {
+      "at": 12
+     }
+    ],
+    [
+     "ai/clips/AC25_c.mp4",
+     0,
+     1.0,
+     {
+      "at": 20
+     }
+    ],
+    [
+     "site/vintage_colour_black.jpg",
+     0,
+     1.0,
+     {
+      "fit": "auto",
+      "at": 27
+     }
+    ]
+   ],
+   "spare": [
+    [
+     "ai/clips/AC06_c.mp4",
+     1.6,
+     1.0
+    ],
+    [
+     "ai/clips/AC25_c.mp4",
+     1.6,
+     1.0
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "label",
+   "text": "ONE HAND",
+   "block": 0,
+   "at": 0.1,
+   "dur": 1.8
+  },
+  {
+   "type": "tag",
+   "text": "ADJUSTABLE STRAP",
+   "block": 1,
+   "at": 0.15,
+   "dur": 2.6
+  },
+  {
+   "type": "tag",
+   "text": "ONE-HAND CLASP",
+   "block": 2,
+   "at": 0.15,
+   "dur": 2.6
+  },
+  {
+   "type": "tag",
+   "text": "ROOM FOR EVERYTHING",
+   "block": 3,
+   "at": 0.15,
+   "dur": 2.6
+  }
+ ],
+ "end_title": "The Vintage Bag",
+ "offer": {
+  "block": 5,
+  "word": "50",
+  "title": "50% OFF",
+  "sub": ""
+ },
+ "end_photo": "site/vintage_colour_chocolate.jpg",
+ "end_offer": "50% OFF",
+ "keywords": [
+  "50%",
+  "hidden",
+  "pocket",
+  "leather",
+  "gift",
+  "christmas"
+ ],
+ "spare_broll": [],
+ "music": {
+  "seed": 2
+ }
+}

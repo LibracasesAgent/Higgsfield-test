@@ -10,6 +10,20 @@ and reply once at the end.
 The rulebook is the system: `playbook_check.py` runs it inside `ideas.py check`, `ad_copy.py` and `make_batch.py check`, and a weekly
 performance review changes it (`pipeline/weekly_review.py`, section W). When a message names a rule the rulebook does not have yet
 (a meeting's decision), add it with `weekly_review.py add/set` in the same commit as the batch.
+**Julian 2026-12-07 (hard rules, PLAYBOOK 4s): no dates anywhere (no "ends 30 Nov", "order by", "tomorrow", a premise that is a day);
+US English (Mom, color, favorite); never remake a static an earlier batch ran (plan exits 2); the end card shows the product's own %;
+and (owner) no static is a video frame: every static is a designed ad.**
+**Owner 2026-12-08: statics look real or they don't ship** ("see the hand ... not even real ... these will cost us our client"):
+read `docs/references/statics/README.md` (the static playbook + the Pinterest reference library, hundreds of pins) before writing statics.
+An AI static is made on **GPT Image 2.6, quality high, 2k** (the 2026-12-08 bake-off winner; ai_gen.IMG) and shows **the bag and objects
+only: never a person, a hand or a face** (`ideas.py check` refuses it); each takes one idea from the references (big word, still life on a
+plinth / chair / stone, flat lay with notes, printed poster, colour sale poster). 2D posters (`poster`, `pipeline/poster_statics.py`)
+stand in for any still that is off. Every batch the strategist also pulls fresh pins (`python3 pipeline/pinterest_refs.py --out $OUT
+--theme ...`); PLAYBOOK 4v. Where this file still says gpt_image_2_5 / medium or allows people in an AI static, this rule wins.
+**Owner 2026-12-08: the story system (`docs/STORY_SYSTEM.md`, read it before every batch, it ranks above older lines here):** every
+video remakes ONE named winner (its story improved, never a made-up person), ends on why the bag fits the viewer before the offer, and
+has a picture for every phrase (shot list; library moment or AI b-roll made for that line from a Pinterest reference; `shotmatch.py
+--coverage` 90%+); every static is one moment + one line that tells it + the offer. Quality over credits.
 You are the creative strategist of every batch (owner 2026-10-21: "the first step of every batch is the scripts, writing, new ideas,
 full scripts and everything ... each batch should contain something new or unique"): before anything is planned or generated you read the
 strategy packet (`ideas.py packet`: the product's true facts, what the footage library can SHOW, everything the earlier batches
@@ -61,11 +75,12 @@ The repo's default branch is `claude/loving-meitner-4amjii`. Read `docs/PLAYBOOK
    **Never ask a model for "pores / fine lines / unretouched / no smoothing"** (owner 2026-10-21: that wording gave etched wrinkles and orange shiny
    skin, "totally fake"): the prompts in `presenter.py` ask for soft, even, natural phone-photo skin; a new host is made the same way.
    The usual AI statics rules stay (the statics have no faces).
-2. **The only Higgsfield calls:** `generate_audio_batch` (text2speech_v2) for the lines in `tts_needed.json`;
+2. **The only Higgsfield calls:** `generate_audio_batch` for the lines in `tts_needed.json`, with the model and params each item carries
+   (`pipeline/data/voice.json` "engine": the brand voice on **Seed Audio 1.0** `seed_audio`, speech_rate 15, since owner 2026-12-07: "more realistic"; ~2x the credits of text2speech_v2);
    for the AI assets `media_upload` + `media_confirm`, `generate_image_batch`, `generate_video_batch`; and `jobs_wait`,
    `balance`, `transactions`; for a NEW presenter (not a batch): `generate_image_batch` with `soul_2`, `show_characters`
    (train a Soul ID) and `show_reference_elements`. One ugc project (one voice take per chapter + 4 hook lines) costs about 4-5 credits, a full
-   batch (5 projects) about 22; a scene still ~1, a clip 4.5-6, a motion still ~8.75 (+ its still); the one presenter project of a batch of 2+ about 225 (section 4). **A batch is capped at 100 credits, voiceover + AI together** (a batch with a presenter adds her stills and takes on top:
+   batch (5 projects) about 22; a scene still ~2.5 (GPT Image 2.5 cost 2-3 a still in Dec 2026), a clip 4.5-6, a motion still ~8.75 (+ its still); the one presenter project of a batch of 2+ about 225 (section 4). **A batch is capped at 100 credits, voiceover + AI together** (a batch with a presenter adds her stills and takes on top:
    ~2.5 credits per second of her talking, a 4-project batch ~900; `plan` caps that part at 1000 (`--presenter-cap X` when the request names
    more) and prints it as `presenter`)
    (`plan` plans the AI part inside it: 100 - voiceover - a reserve of 8 for one re-make of a failed asset; `plan` refuses more
@@ -155,6 +170,44 @@ Drive folder fills while the next bag renders; 9 projects + 15 statics keep a se
 do this by themselves; catalog needs `--batch`). Numbers given = exactly
 those, and a count not named is 0 ("6 statics" = 6 statics and no videos). "N videos" = "N projects" =
 `--projects N` (4N files; `--hooks 1`: N single videos).
+
+**Weekly plan (Wouter 2026-12-07, `rulebook.json batch.weekly`; 1 project = 4 variations):** Hobo Bag 7 video projects + 3 image
+projects a week, Hobo 2.0 3 + 3, Vintage Bag 3 + 3. A video project = one body x 4 hooks (as always); an image project = one static idea
+in 4 variations = 4 statics (`--statics 4` per image project). "The weekly batches" = one batch per bag with those numbers.
+**A weekly batch is capped at 250 credits, everything included** (owner 2026-12-17, replacing the 2026-12-08 "no cap": four weekly
+batches must last on 1,400 credits until the renewal; the 2026-12-14 week cost 2,096, 84% of it Kling 4.0 b-roll). `rulebook.json
+batch.weekly`: credit_cap 250, budget_split voice 100 / statics 30 / AI b-roll 90 / fixes 30, max_broll_clips 8, ai_static_candidates
+1. Plan with `--budget 250`; ONE candidate per AI static (a remake only when it fails); AI b-roll on Kling 3.0 pro 5 s (8.75 credits +
+a 2-credit start frame; `ai_gen.clip_model_for`), at most 8 clips a weekly batch, so the strategist writes the lines around what the
+footage library shows and saves AI for the one scene a project cannot do without; a voice take is remade only for a misread (dead air
+and noise are trimmed, not re-generated). Note the balance before each step; when the next step would pass 250, stop and ask the owner.
+
+## A. The agent team (owner 2026-12-07: every batch from now on)
+
+The session that gets the request is the **orchestrator**: it never writes the scripts or makes the media itself; it runs the team in
+`.claude/agents/` with the Agent tool (`subagent_type` = the file's name), gives each one the request, the product, the theme, the
+counts and `$OUT`, checks what comes back, and sends the one reply. Same pipeline (`ideas.py` → `make_batch.py plan` → Higgsfield →
+render → upload), same rules; the agents only split the work so each part gets full attention.
+
+| # | Agent | Does | Gate before the next step |
+|---|---|---|---|
+| 1 | `strategist` | studies the winners (weekly brief, Ad Library, performance, research) and writes `$OUT/ideas.json` + `strategy_notes.md` | `ideas.py check` passes; the orchestrator reads the sheet: a story per video, built on a named winner, no dates, US English |
+| 1b | a FRESH general-purpose agent (the cold read) | gets ONLY each script's text and each static's words, reads them as a stranger in the feed: what is this about, what is sold, what problem it fixes, anything confusing, would a real person do or say this (no checklist premise: Wouter 2026-12-08)? | its answers match the idea, one bag, nothing confusing (owner 2026-12-08: "the story should make sense for a person other than us"); else the strategist rewrites simpler and it reads again |
+| 2 | orchestrator | `make_batch.py plan --ideas ...` (section 5 step 1), Higgsfield `balance` | plan exit 0 (static repeats, compliance, credits) |
+| 3 | `voice-director` and `statics-designer` (in parallel) | every voiceover line / every static (AI stills, gate, look, render `--only S`) | voices all downloaded; statics sheet looked at; stills that failed only the gate's OCR go to the user for `ai_gen.py accept` |
+| 4 | `edit-director` | the shot under every word, pacing, proof shots; `projects.py expand` | every chapter's shots show its words |
+| 5 | `video-producer` | AI scene clips, render `--only V`, scorecards, decode check | no `shot mismatch`, no `too short`, every file decodes |
+| 6 | `edit-director` (again) | reviews every contact sheet and footage row; fixes go back to 4-5 | |
+| 7 | `qa-reviewer` (fresh, only `$OUT`) | checks every file: transcript vs script, the hard rules, footage vs words, statics' words and bag, repeats | `qa_verdict.json` pass; a blocked file goes back to the agent that made it, once; still blocked: left out of the upload and named in the reply |
+| 8 | orchestrator | upload, tracker, specs commit, reply (section 5 steps 5-7) | |
+
+Run agents in the background where nothing waits on them, and keep their job ids in `$OUT` (container restarts happen). Winner
+remixes (section 1) keep their proven RAW: the strategist only writes their fill projects. A message for several bags: one team run per
+bag. Credits: the batch cap (rule 2) covers every agent together.
+
+**The weekly brief** (the strategist's input) comes from n8n today: the newest Doc in Drive `Research Briefs` (`pipeline/brief.py`). When
+the Libra Cases ad account is connected to Higgsfield (Wouter, Higgsfield Meta Ads login), a scheduled Claude task will write the same
+brief into the same folder from `meta_ads_read` (read only) and n8n is switched off: `brief.py` and the agents need no change.
 
 ## 0. Setup (fresh container, about a minute)
 
@@ -294,6 +347,7 @@ then `--product "<key>"`. No folder, no photos, not on the site: make nothing an
 | a product (catalog) | `--product "<name>"`: Hobo Bag (default), Hobo 2.0, 3-piece set, vintage, slouchy, or any product file in `pipeline/data/products/` |
 | a theme | `--theme "<words>"`: black friday, cyber monday, christmas, gift, mother's day, travel are built in; any other theme: `--theme "<words>"` plus your own short lines with `--lines` (keys `hero`, `bold`, `colours`, `P01_hook` / `V01_hook`, `P01_close` …) |
 | "Black Friday" / "Cyber Monday" / "Cyber Week" while the sale runs (23 Oct - 30 Nov 2026) | `--theme "black friday"` (or `cyber monday`): plan adds the campaign by itself (`data/campaign.json`, warning `campaign: ...`): end card "Black Friday Sale" + "UP TO 60% OFF", a sale sentence in the close. No free gifts (removed 2026-10-26), "60% off" only of the 3-Piece Set / named bundles, no returns promise (final sale); each bag keeps its own %; PLAYBOOK 4f |
+| "closers" / "short offer videos" / "ads like 190-H3" / "like this winner" naming 190-H3 or 113-H2 | no flag: in the strategist's `ideas.json` those projects carry `"format": "closer"` (the 30-day winner 190-H3, 27 s: a warning hook, the offer from the first line, how to get it, the offer itself as the urgency (no end date: Julian 2026-12-07); 3-6 chapters, 75-120 words, 25-35 s; `ideas.py --help`). Only when the request asks for them: every other video stays 55-80 s (rule 6). Never "today" / "tonight" before the sale's last day; docs/PLAYBOOK.md 4i |
 | "story" / "long video" / "storytelling" | add `--story` (the classic story format, 1.5-2 min where the product has the footage; plan warns when it runs shorter: say so) |
 | "presenter" / "a woman talking" / "someone talking to camera" / "like the mom videos" / "with a model" | no flag: in the strategist's `ideas.json` the named number of projects carry `"presenter": {"id": "maya", ...}` (all of them when no number is named; "mix" = about half, the rest normal ugc voiceover projects, each with a different idea). `plan` prints the `presenter` credits (~2.5 per second of her talking: a presenter project ~225, four ~900; cap 1000). Say the cost in the reply. **No presenter words = about half the projects carry the presenter** (owner 2026-11-05: "the presenter UGC videos are good, we need to make more of that"; `rulebook.json presenter.per_batch`: 2 projects → 1, 3-4 → 2, 5 → 3; a named number: `"presenter_count": <n>` in the sheet), the rest ugc voiceover; "no presenter" / "no model" in the message: none, and the sheet says `"no_presenter": "<the request's words>"` |
 | "the old format" / "classic videos" | add `--classic` (the pre-2026-10-14 output: classic video formats showcase / features / reviews / colours, 40-60 s, and the old static cycle). Only when the request asks for it |
@@ -362,7 +416,11 @@ python3 pipeline/ideas.py packet --product "<name>" [--theme "<words>"] --projec
 3. `python3 pipeline/ideas.py check $OUT/ideas.json --product "<name>" --projects M --statics N`: fix every PROBLEM (warnings: read them;
    a `playbook <rule>:` line is the rulebook: docs/RULEBOOK.md says why and how to rewrite: a hook on a formula of section 3, a claim word the
    facts back, a line the footage can show (`the words name ... has only N good moments`: write it around a packet section 2 tag),
-   check again. Then `plan --ideas $OUT/ideas.json ...` (section 5); `plan` copies the sheet and makes `strategy_sheet.md/.csv`, which
+   check again. **Footage first (owner 2026-11-24, PLAYBOOK 4r):** every line's picture shows exactly what the line says; a place or
+   thing the library cannot show (a station, a market stall, a till, a box under the tree, a plain tote) gets an AI scene clip of that
+   scene, never a stand-in packing shot. **No hook is the offer or a CTA** (no %, sale, price, tap / link / shop in a hook: the story
+   opens, the offer and "Tap the link below." close it; docs/research/2026-11-story-and-cta.md). **Presenter paused** (her takes look
+   fake): no presenter projects until a better lip-sync model is tested. Then `plan --ideas $OUT/ideas.json ...` (section 5); `plan` copies the sheet and makes `strategy_sheet.md/.csv`, which
    `upload` puts in the Drive batch folder.
 4. The reply names the ideas (one line per project: title, structure, why it is new) and links the strategy sheet.
 5. **A request that names a blueprint sheet** (`docs/research/blueprints/<name>.json`, from `docs/research/2026-11-all-time-best-ad.md`):
@@ -384,9 +442,9 @@ python3 pipeline/make_batch.py plan <flags> --ideas $OUT/ideas.json --request "<
    The batch number is claimed in Drive (`pipeline/batch_lock.py`), so runs started at the same time never share one; the warnings
    `batch number: another run took ...` and `another batch of <product> is being made right now` go into the reply (two batches of
    one bag made at once can share a hook or a static).
-2. **Voiceovers:** for every item in `$OUT/tts_needed.json` call `generate_audio_batch` (model
-   `text2speech_v2`, variant `elevenlabs`, `use_unlim: false`, `voice_type` + `voice_id` from the item,
-   prompt = item `text`; max 12 per call; resubmit any that fail with 429), `jobs_wait`, then download each
+2. **Voiceovers:** for every item in `$OUT/tts_needed.json` call `generate_audio_batch` (model = the item's `model` with
+   its `params` spread in (today `seed_audio`, `format` mp3, `sample_rate` 44100, `speech_rate` 15), `use_unlim: false`, `voice_type` +
+   `voice_id` from the item, prompt = item `text`; max 12 per call; resubmit any that fail with 429), `jobs_wait`, then download each
    result url to `$OUT/<item file>` (`curl -sSL -o`). Identical lines are listed once; render copies them.
    Winner projects need none (only fill projects are listed). A ugc project's lines are one take per chapter
    (`V01_c1.mp3` ... the 4 hook versions share them) + one short line per hook (`P01H2_hook.mp3` ...): read the take as

@@ -1,0 +1,185 @@
+{
+ "ads": [
+  {
+   "layout": "ad",
+   "photo": "ai/AS40.png",
+   "format": "tissue_box",
+   "words": [
+    "Three gifts in one box.",
+    "60% OFF"
+   ],
+   "headline": "Three gifts in one box.",
+   "name": "LC_261123_HoboBag3PieceSet_Christmas_B056_S11_tissuebox",
+   "ai": {
+    "id": "AS40",
+    "scene": "xmas2_tissue_box",
+    "colour": "Red",
+    "format": "tissue_box",
+    "kind": "object"
+   }
+  },
+  {
+   "layout": "ad",
+   "photo": "ai/AS41.png",
+   "format": "red_studio",
+   "words": [
+    "3 bags. 1 gift.",
+    "60% OFF"
+   ],
+   "headline": "3 bags. 1 gift.",
+   "name": "LC_261123_HoboBag3PieceSet_Christmas_B056_S12_redstudio",
+   "ai": {
+    "id": "AS41",
+    "scene": "xmas2_red_studio",
+    "colour": "Black",
+    "format": "red_studio",
+    "kind": "object"
+   }
+  },
+  {
+   "layout": "ad",
+   "photo": "ai/AS42.png",
+   "format": "under_tree",
+   "words": [
+    "Three bags under the tree.",
+    "60% OFF"
+   ],
+   "headline": "Three bags under the tree.",
+   "name": "LC_261123_HoboBag3PieceSet_Christmas_B056_S13_undertree",
+   "ai": {
+    "id": "AS42",
+    "scene": "xmas2_under_tree",
+    "colour": "Grey",
+    "format": "under_tree",
+    "kind": "object"
+   }
+  },
+  {
+   "layout": "ad",
+   "photo": "ai/AS43.png",
+   "format": "hands_unwrap",
+   "words": [
+    "Lift the lid: all three.",
+    "60% OFF"
+   ],
+   "headline": "Lift the lid: all three.",
+   "name": "LC_261123_HoboBag3PieceSet_Christmas_B056_S14_handsunwrap",
+   "ai": {
+    "id": "AS43",
+    "scene": "xmas2_hands_unwrap",
+    "colour": "Blue",
+    "format": "hands_unwrap",
+    "kind": "hand"
+   }
+  },
+  {
+   "layout": "ad",
+   "photo": "ai/AS44.png",
+   "format": "wishlist",
+   "words": [
+    "Her whole list, one set.",
+    "60% OFF"
+   ],
+   "headline": "Her whole list, one set.",
+   "name": "LC_261123_HoboBag3PieceSet_Christmas_B056_S15_wishlist",
+   "ai": {
+    "id": "AS44",
+    "scene": "xmas2_wishlist",
+    "colour": "Purple Red",
+    "format": "wishlist",
+    "kind": "object"
+   }
+  },
+  {
+   "layout": "ad",
+   "photo": "ai/AS45.png",
+   "format": "window_decal",
+   "words": [
+    "60% OFF",
+    "The Christmas set."
+   ],
+   "headline": "The Christmas set.",
+   "name": "LC_261123_HoboBag3PieceSet_Christmas_B056_S16_windowdecal",
+   "ai": {
+    "id": "AS45",
+    "scene": "xmas2_window_decal",
+    "colour": "Red",
+    "format": "window_decal",
+    "kind": "object"
+   }
+  },
+  {
+   "layout": "ad",
+   "photo": "ai/AS46.png",
+   "format": "kraft_flatlay",
+   "words": [
+    "Wrap one. Gift three.",
+    "60% OFF"
+   ],
+   "headline": "Wrap one. Gift three.",
+   "name": "LC_261123_HoboBag3PieceSet_Christmas_B056_S17_kraftflatlay",
+   "ai": {
+    "id": "AS46",
+    "scene": "xmas2_kraft_flatlay",
+    "colour": "Grey",
+    "format": "kraft_flatlay",
+    "kind": "object"
+   }
+  },
+  {
+   "layout": "ad",
+   "photo": "ai/AS47.png",
+   "format": "snowy_street",
+   "words": [
+    "The crossbody for Christmas shopping.",
+    "60% OFF"
+   ],
+   "headline": "The crossbody for Christmas shopping.",
+   "name": "LC_261123_HoboBag3PieceSet_Christmas_B056_S18_snowystreet",
+   "ai": {
+    "id": "AS47",
+    "scene": "xmas2_snowy_street",
+    "colour": "Black",
+    "format": "snowy_street",
+    "kind": "behind"
+   }
+  },
+  {
+   "layout": "ad",
+   "photo": "ai/AS48.png",
+   "format": "car_presents",
+   "words": [
+    "One for every plan.",
+    "60% OFF"
+   ],
+   "headline": "One for every plan.",
+   "name": "LC_261123_HoboBag3PieceSet_Christmas_B056_S19_carpresents",
+   "ai": {
+    "id": "AS48",
+    "scene": "xmas2_car_presents",
+    "colour": "Blue",
+    "format": "car_presents",
+    "kind": "object"
+   }
+  },
+  {
+   "layout": "ad",
+   "photo": "ai/AS49.png",
+   "format": "cafe_window",
+   "words": [
+    "Shopping day, sorted.",
+    "60% OFF"
+   ],
+   "headline": "Shopping day, sorted.",
+   "name": "LC_261123_HoboBag3PieceSet_Christmas_B056_S20_cafewindow",
+   "ai": {
+    "id": "AS49",
+    "scene": "xmas2_cafe_window",
+    "colour": "Purple Red",
+    "format": "cafe_window",
+    "kind": "object"
+   }
+  }
+ ],
+ "card_photos": []
+}

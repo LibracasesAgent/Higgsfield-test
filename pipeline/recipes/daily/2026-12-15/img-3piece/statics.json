@@ -1,0 +1,264 @@
+{
+ "ads": [
+  {
+   "look": "bigword",
+   "headline": "Three matching bags.",
+   "word": "SET",
+   "palette": "red",
+   "layout": "poster",
+   "photo": "site_clean/3_piece_set_colour_black_x5.jpg",
+   "name": "LC_261215_HoboBag3PieceSet_Christmas_B071_S01_posterbigword",
+   "pct": 60
+  },
+  {
+   "layout": "ad",
+   "photo": "ai/AS01.png",
+   "format": "gallery_exhibit",
+   "words": [
+    "All three come in one set.",
+    "Hobo bag \u00b7 Crossbody \u00b7 Pouch",
+    "60% OFF"
+   ],
+   "headline": "All three come in one set.",
+   "name": "LC_261215_HoboBag3PieceSet_Christmas_B071_S02_galleryexhib",
+   "ai": {
+    "id": "AS01",
+    "scene": "p00_s02_gallery_exhibit",
+    "colour": "Red",
+    "format": "gallery_exhibit"
+   }
+  },
+  {
+   "look": "split",
+   "headline": "Three bags, one price.",
+   "word": "3-PIECE SET",
+   "ticks": [
+    "Hobo bag",
+    "Crossbody",
+    "Pouch"
+   ],
+   "palette": "cream",
+   "layout": "poster",
+   "photo": "site_clean/3_piece_set_colour_grey_x5.jpg",
+   "name": "LC_261215_HoboBag3PieceSet_Christmas_B071_S03_postersplit",
+   "pct": 60
+  },
+  {
+   "layout": "ad",
+   "photo": "ai/AS02.png",
+   "format": "stair_trio",
+   "words": [
+    "All three are yours.",
+    "60% OFF"
+   ],
+   "headline": "All three are yours.",
+   "name": "LC_261215_HoboBag3PieceSet_Christmas_B071_S04_stairtrio",
+   "ai": {
+    "id": "AS02",
+    "scene": "p00_s04_stair_trio",
+    "colour": "Blue",
+    "format": "stair_trio"
+   }
+  },
+  {
+   "layout": "ad",
+   "photo": "ai/AS03.png",
+   "format": "velvet_still",
+   "words": [
+    "LIBRA CASES",
+    "Three soft leather bags, one set.",
+    "60% OFF"
+   ],
+   "headline": "Three soft leather bags, one set.",
+   "name": "LC_261215_HoboBag3PieceSet_Christmas_B071_S05_velvetstill",
+   "ai": {
+    "id": "AS03",
+    "scene": "p00_s05_velvet_still",
+    "colour": "Black",
+    "format": "velvet_still"
+   }
+  },
+  {
+   "look": "callout",
+   "headline": "Three bags in soft leather.",
+   "sub": "One matching set.",
+   "points": [
+    {
+     "x": 0.75,
+     "y": 0.5,
+     "text": "soft leather"
+    },
+    {
+     "x": 0.36,
+     "y": 0.385,
+     "text": "water-resistant"
+    },
+    {
+     "x": 0.36,
+     "y": 0.78,
+     "text": "matching pouch"
+    }
+   ],
+   "palette": "sage",
+   "layout": "poster",
+   "photo": "site_clean/3_piece_set_colour_purple_red_x5.jpg",
+   "name": "LC_261215_HoboBag3PieceSet_Christmas_B071_S06_postercallout",
+   "pct": 60,
+   "margin": 190,
+   "pill_size": 64
+  },
+  {
+   "layout": "ad",
+   "photo": "ai/AS04.png",
+   "format": "sunlit_stone",
+   "words": [
+    "Three soft bags. One set.",
+    "60% OFF"
+   ],
+   "headline": "Three soft bags. One set.",
+   "name": "LC_261215_HoboBag3PieceSet_Christmas_B071_S07_sunlitstone",
+   "ai": {
+    "id": "AS04",
+    "scene": "p00_s07_sunlit_stone",
+    "colour": "Brown",
+    "format": "sunlit_stone"
+   }
+  },
+  {
+   "look": "bigpct",
+   "headline": "Soft, water-resistant leather on all three.",
+   "palette": "cocoa",
+   "layout": "poster",
+   "photo": "site_clean/3_piece_set_colour_blue_x5.jpg",
+   "name": "LC_261215_HoboBag3PieceSet_Christmas_B071_S08_posterbigpct",
+   "pct": 60
+  },
+  {
+   "layout": "ad",
+   "photo": "ai/AS05.png",
+   "format": "entryway_console",
+   "words": [
+    "Quick errand? Grab the crossbody.",
+    "60% OFF"
+   ],
+   "headline": "Quick errand? Grab the crossbody.",
+   "name": "LC_261215_HoboBag3PieceSet_Christmas_B071_S09_entrywaycons",
+   "ai": {
+    "id": "AS05",
+    "scene": "p00_s09_entryway_console",
+    "colour": "Grey",
+    "format": "entryway_console"
+   }
+  },
+  {
+   "look": "paper",
+   "headline": "Coffee run? Just grab the crossbody.",
+   "palette": "snow",
+   "layout": "poster",
+   "photo": "site_clean/3_piece_set_colour_black_x5.jpg",
+   "name": "LC_261215_HoboBag3PieceSet_Christmas_B071_S10_posterpaper",
+   "pct": 60
+  },
+  {
+   "layout": "ad",
+   "photo": "ai/AS06.png",
+   "format": "flatlay_notes",
+   "words": [
+    "Big bag for work. Crossbody for errands.",
+    "workdays",
+    "quick errands",
+    "60% OFF"
+   ],
+   "headline": "Big bag for work. Crossbody for errands.",
+   "name": "LC_261215_HoboBag3PieceSet_Christmas_B071_S11_flatlay",
+   "ai": {
+    "id": "AS06",
+    "scene": "p00_s11_flatlay_notes",
+    "colour": "Purple Red",
+    "format": "flatlay_notes"
+   }
+  },
+  {
+   "look": "poster",
+   "headline": "Just one errand? Take the crossbody.",
+   "sub": "The hobo waits for workdays.",
+   "palette": "butter",
+   "layout": "poster",
+   "photo": "site_clean/3_piece_set_colour_red_x5.jpg",
+   "name": "LC_261215_HoboBag3PieceSet_Christmas_B071_S12_posterposter",
+   "pct": 60
+  },
+  {
+   "look": "bigword",
+   "headline": "She carries everyone's stuff.",
+   "sub": "Give her a set of her own.",
+   "word": "MOM",
+   "palette": "blush",
+   "layout": "poster",
+   "photo": "site_clean/3_piece_set_colour_blue_x5.jpg",
+   "name": "LC_261215_HoboBag3PieceSet_Christmas_B071_S13_posterbigword",
+   "pct": 60,
+   "word_colour": [
+    164,
+    104,
+    108
+   ]
+  },
+  {
+   "layout": "ad",
+   "photo": "ai/AS07.png",
+   "format": "ribbon_trio",
+   "words": [
+    "Three new bags, all for Mom.",
+    "60% OFF"
+   ],
+   "headline": "Three new bags, all for Mom.",
+   "name": "LC_261215_HoboBag3PieceSet_Christmas_B071_S14_ribbontrio",
+   "ai": {
+    "id": "AS07",
+    "scene": "p00_s14_ribbon_trio",
+    "colour": "Black",
+    "format": "ribbon_trio"
+   }
+  },
+  {
+   "layout": "ad",
+   "photo": "ai/AS08.png",
+   "format": "gift_note",
+   "words": [
+    "She carries everyone's stuff.",
+    "This set is hers.",
+    "For Mom",
+    "60% OFF"
+   ],
+   "headline": "She carries everyone's stuff. This set is hers.",
+   "name": "LC_261215_HoboBag3PieceSet_Christmas_B071_S15_giftnote",
+   "ai": {
+    "id": "AS08",
+    "scene": "p00_s15_gift_note",
+    "colour": "Brown",
+    "format": "gift_note"
+   }
+  },
+  {
+   "layout": "ad",
+   "photo": "ai/AS09.png",
+   "format": "vintage_mom_ad",
+   "words": [
+    "For Mom,",
+    "who buys for everyone else.",
+    "60% OFF",
+    "LIBRA CASES"
+   ],
+   "headline": "For Mom, who buys for everyone else.",
+   "name": "LC_261215_HoboBag3PieceSet_Christmas_B071_S16_vintagemomad",
+   "ai": {
+    "id": "AS09",
+    "scene": "p00_s16_vintage_mom_ad",
+    "colour": "Purple Red",
+    "format": "vintage_mom_ad"
+   }
+  }
+ ],
+ "card_photos": []
+}

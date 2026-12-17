@@ -44,7 +44,9 @@ LEGACY = ("Read me", "Batches", "Ads", "Summary", "Data Sources")     # the old 
 # (header, kind): d = details we fill (refreshed from Drive / the ledger), in = typed by people (kept), k = the hidden row key
 COLS = [("Date", "d"), ("Project", "d"), ("Holiday", "d"), ("Link", "d"), ("Drive", "d"), ("Script", "d"), ("Status", "in"),
         ("Launched (Meta)", "in"), ("Meta status", "in"), ("Insights", "in"), ("Key", "k")]
-STATUS = {"✅ Ready": "D9EAD3", "🔍 Review": "FFF2CC", "🛠 Needs fix": "F4CCCC", "⛔ Skip": "E7E6E6"}
+STATUS = {"✅ Ready": "D9EAD3", "🔍 Review": "FFF2CC", "⚠ Check": "FCE5CD", "🛠 Needs fix": "F4CCCC", "⛔ Skip": "E7E6E6"}
+CHECK = "⚠ Check"               # an ad with a QA flag (render's soft flags: scorecard, footage unverified ...): Julian 2026-11-19,
+#                                 "QA flags come in as Check not Ready": never Ready by default, look at it first
 LAUNCHED = {"✅ Launched": "D9EAD3", "Not launched": "E7E6E6"}
 META = {"✅ Winner": "D9EAD3", "⏸ Winner (paused)": "D9EAD3", "🔵 Promising": "CFE2F3", "▶ Running": "FFF2CC", "❌ No hit": "F4CCCC",
         "⚪ No delivery": "EFEFEF"}
@@ -149,7 +151,9 @@ def crawl(du, tok, folder, skip=()):
         if n not in newest or (f.get("createdTime") or "") > (newest[n].get("createdTime") or ""):
             newest[n] = f
     files = [dict(name=n, path=f["path"], kind="Video" if f["mimeType"].startswith("video") else "Static",
-                  link=f.get("webViewLink") or f"https://drive.google.com/file/d/{f['id']}/view")
+                  link=f.get("webViewLink") or f"https://drive.google.com/file/d/{f['id']}/view",
+                  upd=(re.search(r"_upd(\d{4,6})$", os.path.splitext(f["name"])[0]) or [None, None])[1],
+                  created=(f.get("createdTime") or "")[:10])
              for n, f in sorted(newest.items(), key=lambda kv: (kv[1]["path"].count("/") > 1, kv[0]))]
     return files, folders, docs.get("md") or docs.get("csv") or ""
 
@@ -203,6 +207,26 @@ def hlink(url, label):
     return f'=HYPERLINK("{url}","{str(label).replace(chr(34), chr(39))}")' if url else ""
 
 
+FIXED = "🔧 fixed"
+
+
+def fixed_mark(fs):
+    """' · 🔧 fixed 19 Nov: H1, H2 (use the _upd0355 files)' when files of this row were re-uploaded after a fix (Julian 2026-11-20:
+    the sheet must show where the fixed versions are; the old file stays in Drive next to it), else ''."""
+    up = [f for f in fs if f.get("upd")]
+    if not up:
+        return ""
+    day = max(f.get("created") or "" for f in up)
+    try:
+        when = datetime.date.fromisoformat(day).strftime("%d %b") if day else ""
+    except ValueError:
+        when = ""
+    which = "" if len(up) == len(fs) or len(fs) == 1 else ": " + ", ".join(
+        (re.search(r"_(H\d+)(?:_|$)", f["name"]) or [None, f["name"]])[1] for f in up)
+    tags = sorted({f["upd"] for f in up})
+    return f" · {FIXED} {when}{which} (use the _upd{'/_upd'.join(tags)} file{'s' * (len(up) > 1)})"
+
+
 def rows_of(bid, meta, files, folders, script, labels):
     """The Tracker rows of one batch: a static (or a motion still's video) per file, a video project per P-number (its versions'
     folder), a single video (V01 ...) per file -> {key: row}."""
@@ -220,14 +244,18 @@ def rows_of(bid, meta, files, folders, script, labels):
         motion = kind == "Video" and n.endswith("_motion")
         if motion:
             what = re.sub(r"\s*motion$", "", what) + " · motion video"
-        out[f"{bid}|{n}"] = dict(base, Project=f"{bid} {sm.group(1)} · {what}" if sm else f"{bid} · {n}", Link=hlink(f["link"], "Open"),
+        ip = re.search(r"Statics/(I\d+) – [^/]*/", f["path"])     # an image project's static: 'B068 S01 · I01 · posterbigword'
+        if ip and sm:
+            what = f"{ip.group(1)} · {what}"
+        out[f"{bid}|{n}"] = dict(base, Project=(f"{bid} {sm.group(1)} · {what}" if sm else f"{bid} · {n}") + fixed_mark([f]),
+                                 Link=hlink(f["link"], "Open fixed" if f.get("upd") else "Open"),
                                  Script=labels.get(n) or labels.get(re.sub(r"_motion$", "", n)) or "")
     for pid, fs in projects.items():
         fs = sorted(fs, key=lambda x: x["name"])
         d = os.path.dirname(fs[0]["path"])
         link = folders.get(d) if d and os.path.basename(d).startswith(pid) else fs[0]["link"]
         what = angle_of(fs[0]["name"], fs[0]["path"], "Video")
-        out[f"{bid}|{pid}"] = dict(base, Project=f"{bid} {pid} · {what} · {len(fs)} hook{'s' * (len(fs) > 1)}",
+        out[f"{bid}|{pid}"] = dict(base, Project=f"{bid} {pid} · {what} · {len(fs)} hook{'s' * (len(fs) > 1)}" + fixed_mark(fs),
                                    Link=hlink(link, "Open"), Script=hlink(script, f"Script ({pid})") if script else labels.get(fs[0]["name"], ""))
     return out
 
@@ -275,7 +303,7 @@ def build(head, groups, hand, other_tabs, synced_at):
     ws.row_dimensions[1].height = 30
     ws["B1"].comment = Comment(
         "One row per static and per video project (its 4 hook versions), under its batch. We fill Date to Script and Status "
-        "(🔍 Review = look at it first, ✅ Ready = may go live, 🛠 Needs fix, ⛔ Skip). You fill Launched (Meta), Meta status and Insights: "
+        "(🔍 Review = look at it first, ⚠ Check = it has a QA flag (the run report says which), ✅ Ready = may go live, 🛠 Needs fix, ⛔ Skip). You fill Launched (Meta), Meta status and Insights: "
         f"kept at every update. Updated by the pipeline (tracker.py) at each batch upload; last update {synced_at}.", "Claude")
     r = 2
     for title, rows in list(groups) + ([(HAND, hand)] if hand else []):
@@ -336,7 +364,7 @@ def replace(du, tok, sid, wb):
 
 
 # ---------------------------------------------------------------- sync
-def sync(batches=(), refresh_all=False, notes=None, dry=False, quiet=False, status=None):
+def sync(batches=(), refresh_all=False, notes=None, dry=False, quiet=False, status=None, prune=False):
     """Add / refresh the given batch ids (and every batch folder in Drive the sheet lacks) -> summary dict. (notes: accepted for
     the callers of the old format; the run report carries them.) status = {batch: Status} sets our Status column of every row of that
     batch (a batch replaced by a new version: '⛔ Skip')."""
@@ -357,6 +385,7 @@ def sync(batches=(), refresh_all=False, notes=None, dry=False, quiet=False, stat
     import ledger
     led = {ledger.bid(b["n"], b.get("rev")): b for b in ledger.load()["batches"]}
     labels = {a["name"]: a.get("label") or "" for b in led.values() for a in b.get("ads") or []}
+    flags = {a["name"] for b in led.values() for a in b.get("ads") or [] if a.get("flags")}
     dfold = drive_batches(du, tok, outputs)
     have = {k.split("|", 1)[0] for k in keyed}
     today = datetime.date.today()
@@ -364,6 +393,10 @@ def sync(batches=(), refresh_all=False, notes=None, dry=False, quiet=False, stat
     todo = {b for b in batches if b} | {b for b in dfold if b not in have} | recent    # (recent: re-renders and late uploads)
     if refresh_all or first:
         todo |= have | set(dfold) | {b for b in led if (led[b].get("link") or "")}
+    hidden = set(cfg.get("hidden_batches") or {})          # (owner 2026-12-08: whole batches the owner rejected: off the sheet, never re-added;
+    todo -= hidden                                          #  their files stay in Drive)
+    for k in [k for k in keyed if k.split("|", 1)[0] in hidden]:
+        del keyed[k]
     say(f"tracker: syncing {', '.join(sorted(todo, key=batch_order)) or 'nothing new'}")
     kind = dict(COLS)
     added_b, added, refreshed = [], 0, 0
@@ -386,12 +419,27 @@ def sync(batches=(), refresh_all=False, notes=None, dry=False, quiet=False, stat
         if new and bid not in have:
             added_b.append(bid)
         day = meta.get("Delivered")
+        if prune and bid in {b for b in batches if b}:   # (owner 2026-11-24: "only put the updated ones"; 2026-12-08: a batch whose every
+            #                                                  ad was trashed leaves the sheet too): rows of this batch
+            gone = [k for k in keyed if k.split("|", 1)[0] == bid and k not in new]   # whose file left Drive (trashed old versions)
+            for k in gone:
+                del keyed[k]
+            if gone:
+                say(f"tracker: {bid}: {len(gone)} row(s) whose file is no longer in Drive removed")
         for k, x in new.items():
             o = keyed.get(k)
+            ad = k.split("|", 1)[1]
+            flagged = ad in flags
+            flagged = flagged or bool(re.fullmatch(r"P\d+", ad) and any(re.search(rf"_{bid}_{ad}_H\d", f) for f in flags))
             if o is None:
-                keyed[k] = dict(x, Key=k, Status="🔍 Review" if day and day.isoformat() >= REVIEW_FROM else "✅ Ready")
+                keyed[k] = dict(x, Key=k, Status=CHECK if flagged else "🔍 Review" if day and day.isoformat() >= REVIEW_FROM
+                                else "✅ Ready")
                 added += 1
             else:
+                if flagged and (o.get("Status") or "🔍 Review") == "🔍 Review":   # never over a status people set
+                    o["Status"] = CHECK
+                if FIXED in (x.get("Project") or "") and FIXED not in (o.get("Project") or ""):
+                    o["Status"] = "🔍 Review"         # a fixed version is new: look at it once more (whatever the old status was)
                 for h, v in x.items():
                     if kind.get(h) == "d" and v not in (None, ""):
                         o[h] = v
@@ -424,6 +472,8 @@ def main():
     s.add_argument("--batch", action="append", default=[], help="a batch id to add / refresh (repeatable)")
     s.add_argument("--all", action="store_true", help="refresh the file details of every batch")
     s.add_argument("--dry-run", action="store_true")
+    s.add_argument("--prune", action="store_true", help="for the --batch batches: remove the rows whose file is no longer in Drive "
+                   "(old versions moved to the trash)")
     s.add_argument("--status", help="set our Status column of every row of the --batch batches (e.g. '⛔ Skip' for a batch a new version "
                    "replaces): " + ", ".join(STATUS))
     sub.add_parser("show")
@@ -436,8 +486,9 @@ def main():
         print(json.dumps(dict(link=cfg["link"], batches=len({k.split("|", 1)[0] for k in keyed}), rows=len(keyed), by_hand=len(hand),
                               tabs=wb.sheetnames), indent=1))
         return 0
-    st = {x.upper(): a.status for x in a.batch} if a.status else None
-    print(json.dumps(sync([x.upper() for x in a.batch], refresh_all=a.all, dry=a.dry_run, status=st), indent=1, default=str))
+    bids = [re.sub(r"R(\d+)$", r"r\1", x.upper()) for x in a.batch]     # (B059r2: the revision keeps its small r)
+    st = {x: a.status for x in bids} if a.status else None
+    print(json.dumps(sync(bids, refresh_all=a.all, dry=a.dry_run, status=st, prune=a.prune), indent=1, default=str))
     return 0
 
 

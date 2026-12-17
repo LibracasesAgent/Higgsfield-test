@@ -90,14 +90,14 @@ BANK = os.path.join(HERE, "data", "clip_bank.json")
 TRANS = os.path.join(HERE, "data", "transcripts")
 FONT = os.path.join(HERE, "assets", "fonts", "Montserrat.ttf")
 BK = "_before_hooks"
-TYPES = ("problem", "curiosity", "question", "feature", "offer", "gift", "travel", "POV", "story")
+TYPES = ("problem", "curiosity", "question", "feature", "offer", "gift", "travel", "POV", "story", "warning")   # warning: 190 / 198 openers
 DRIVE_ID = re.compile(r"^[A-Za-z0-9_-]{20,}$")
 STILL = (".png", ".jpg", ".jpeg", ".webp")
 CREDITS_PER_LINE = 0.35            # as make_batch.plan's estimate
 SAME_SHOT = 2.5                     # two picks of one clip closer than this (s) are the same shot
 MAX_SHOT = 4.0                      # longest B-roll shot (remix.MAX_SHOT / storyboard)
 MAX_VISUAL = 5.0                    # longest picture without a cut, a customer's clip included (storyboard reframes it)
-COLOUR_Q = "Which colour are you?"
+COLOUR_Q = "Which color are you?"
 MAX_WORDS = 15                      # longest hook line (~5.5 s at make_batch.WPS)
 B1_SCENE = 8.0                      # an opener this close (s) to block 1's first shot in the same clip is the same scene
 OVERLAP = 0.3                       # two cold opens sharing more than this (s) of the RAW say the same words twice
@@ -136,12 +136,17 @@ OFFERY = re.compile(r"%|\bpercent\b|half price|\bdeals?\b|\bsales?\b|\boff\b(?! 
                     r"last (?:few|call|chance)|almost gone|sell out|selling", re.I)
 
 
+WARNING = re.compile(r"^(?:before you|don't buy|do not buy|whatever you do|this is your (?:final|last) warning|once (?:this|it)(?:'s| is) gone|don't (?:miss|pay full price|say (?:i|nobody) (?:didn't )?warn))\b|\bbefore you (?:buy|click)\b", re.I)
+
+
 def classify(text):
     """Hook type of a line nobody typed (a theme hook missing from hooks.json, a cold open, a --lines hook)."""
     t = (text or "").strip()
     low = t.lower()
     if low.startswith("pov"):
         return "POV"
+    if WARNING.search(t):          # the 30-day winners 190 / 198: "Once this is gone ...", "Do not buy my ...", "Before you click buy ..."
+        return "warning"
     if re.search(r"\bgift|\bpresent\b|christmas|\bmum\b|\bmom\b|mother", low):
         return "gift"
     if OFFERY.search(t):
@@ -984,7 +989,8 @@ def expand(out, hooks=4, seed=1, only=None, budget=None, quiet=False):
                     est = round((v.get("est_seconds") or 0) - mb().pres_secs(h1_text) + mb().pres_secs(c["text"]), 1)
                     hooks_out.append((hid, s, dict(hook_text=c["text"], hook_label=c["label"], hook_type=c["type"],
                                                    opening_shot=None, est_seconds=est, hook_source=c["source"])))
-        proj = dict(id=pid, from_id=vid, angle=angle_of(v), engine=eng, format=v.get("format"), hooks=[])
+        proj = dict(id=pid, from_id=vid, angle=angle_of(v), engine=eng, format=v.get("format"), hooks=[],
+                    **({"closer": True} if v.get("closer") else {}))
         if eng == "remix":
             proj["winner"] = {x: (v.get("winner") or {}).get(x) for x in ("key", "ad", "brief_name", "roas", "action", "product")}
         for hid, s, fields in hooks_out:
@@ -1001,7 +1007,8 @@ def expand(out, hooks=4, seed=1, only=None, budget=None, quiet=False):
                                       type=fields["hook_type"], **({"cold_open": fields["cold_open"]} if eng == "remix" else
                                                                     {"shot": fields["opening_shot"]}),
                                       est_seconds=fields["est_seconds"]))
-        floor = 15 if eng == "remix" else 60 if v.get("format") == "story" else mb().QA_SECONDS["ugc"][0] if v.get("ugc") else 35
+        floor = 15 if eng == "remix" else 60 if v.get("format") == "story" else mb().QA_SECONDS["closer"][0] if v.get("closer") else \
+            mb().QA_SECONDS["ugc"][0] if v.get("ugc") else 35
         #                                       (make_batch QA_SECONDS: a winner body is as long as it is; the story format runs
         #                                        1.5-2 min; the ugc format 55-80 s: a thin product's script runs shorter)
         short = [(h["hook"], h["est_seconds"]) for h in proj["hooks"] if (h["est_seconds"] or 99) < floor]
@@ -1085,7 +1092,8 @@ def expand(out, hooks=4, seed=1, only=None, budget=None, quiet=False):
         need_src = need | {dupes_all[f] for f in need if f in dupes_all}
         tts_all = [t for t in tts_all if t["file"] in need_src]
         dupes_all = {d: s_ for d, s_ in dupes_all.items() if d in need}
-    est = round(CREDITS_PER_LINE * len(tts_all), 1)
+    import make_batch as _mb
+    est = round(CREDITS_PER_LINE * _mb.tts_engine()["credit_factor"] * len(tts_all), 1)
     limit = budget if budget is not None else p.get("budget") or float(
         (json.load(open(os.path.join(HERE, "config.json"))).get("budget") or {}).get("max_credits_per_batch") or 100)
     if est > limit:
@@ -1128,7 +1136,8 @@ def expand(out, hooks=4, seed=1, only=None, budget=None, quiet=False):
                 if os.path.exists(os.path.join(out, x)):
                     os.remove(os.path.join(out, x))
     dump({**said_before, **now}, sp)
-    dump(tts_all, os.path.join(out, "tts_needed.json"))
+    import make_batch as _mb
+    dump(_mb.with_engine(tts_all), os.path.join(out, "tts_needed.json"))
     p.update(videos=entries, projects=projects, hooks=n, hooks_seed=seed, tts_lines=len(tts_all), tts_dupes=dupes_all,
              est_credits=est, warnings=list(dict.fromkeys((p.get("warnings") or []) + warnings)))
     dump(p, os.path.join(out, "plan.json"))

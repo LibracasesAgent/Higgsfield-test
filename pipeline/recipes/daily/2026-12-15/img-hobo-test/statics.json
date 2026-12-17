@@ -1,0 +1,131 @@
+{
+ "ads": [
+  {
+   "look": "bigword",
+   "headline": "Never at the bottom of this bag.",
+   "sub": "Divided compartments. Nothing sinks to the bottom.",
+   "word": "KEYS",
+   "palette": "butter",
+   "layout": "poster",
+   "photo": "site_clean/hobo_bag_colour_dark_sienna.jpg",
+   "name": "LC_261215_HoboBag_Christmas_B068_S01_posterbigword",
+   "pct": 50,
+   "word_colour": [
+    28,
+    72,
+    160
+   ]
+  },
+  {
+   "layout": "ad",
+   "photo": "ai/AS01.png",
+   "format": "howto_print",
+   "words": [
+    "How to never dig for your keys.",
+    "Divided compartments inside.",
+    "50% OFF"
+   ],
+   "headline": "How to never dig for your keys.",
+   "name": "LC_261215_HoboBag_Christmas_B068_S02_howtoprint",
+   "ai": {
+    "id": "AS01",
+    "scene": "p00_s02_howto_print",
+    "colour": "Burgundy",
+    "format": "howto_print"
+   }
+  },
+  {
+   "layout": "ad",
+   "photo": "ai/AS02.png",
+   "format": "bookstack_still",
+   "words": [
+    "This bag won't swallow your keys.",
+    "50% OFF"
+   ],
+   "headline": "This bag won't swallow your keys.",
+   "name": "LC_261215_HoboBag_Christmas_B068_S03_bookstacksti",
+   "ai": {
+    "id": "AS02",
+    "scene": "p00_s03_bookstack_still",
+    "colour": "Grey",
+    "format": "bookstack_still"
+   }
+  },
+  {
+   "look": "poster",
+   "headline": "Still digging for your keys?",
+   "sub": "Not with this bag.",
+   "palette": "snow",
+   "layout": "poster",
+   "photo": "site/hobo_bag_colour_galaxy_black.jpg",
+   "name": "LC_261215_HoboBag_Christmas_B068_S04_posterposter",
+   "pct": 50
+  },
+  {
+   "layout": "ad",
+   "photo": "ai/AS03.png",
+   "format": "magazine_cover",
+   "words": [
+    "LIBRA CASES",
+    "THE GIFT ISSUE",
+    "The bag Mom won't buy herself",
+    "50% OFF + FREE WALLET"
+   ],
+   "headline": "The bag Mom won't buy herself",
+   "name": "LC_261215_HoboBag_Christmas_B068_S05_magazine",
+   "ai": {
+    "id": "AS03",
+    "scene": "p00_s05_magazine_cover",
+    "colour": "Blue",
+    "format": "magazine_cover"
+   }
+  },
+  {
+   "layout": "ad",
+   "photo": "ai/AS04.png",
+   "format": "armchair_still",
+   "words": [
+    "LIBRA CASES",
+    "Mom would never buy this for herself.",
+    "50% OFF"
+   ],
+   "headline": "Mom would never buy this for herself.",
+   "name": "LC_261215_HoboBag_Christmas_B068_S06_armchairstil",
+   "ai": {
+    "id": "AS04",
+    "scene": "p00_s06_armchair_still",
+    "colour": "Red",
+    "format": "armchair_still"
+   }
+  },
+  {
+   "look": "bigpct",
+   "headline": "Mom never treats herself. So treat her.",
+   "palette": "pine",
+   "layout": "poster",
+   "photo": "site_clean/hobo_bag_colour_dark_sienna.jpg",
+   "name": "LC_261215_HoboBag_Christmas_B068_S07_posterbigpct",
+   "pct": 50
+  },
+  {
+   "layout": "ad",
+   "photo": "ai/AS05.png",
+   "format": "gift_receipt",
+   "words": [
+    "GIFT RECEIPT",
+    "For Mom. Something just for her.",
+    "Bag + matching wallet",
+    "50% OFF"
+   ],
+   "headline": "For Mom. Something just for her.",
+   "name": "LC_261215_HoboBag_Christmas_B068_S08_giftreceipt",
+   "ai": {
+    "id": "AS05",
+    "scene": "p00_s08_gift_receipt",
+    "colour": "Galaxy Black",
+    "format": "gift_receipt"
+   }
+  }
+ ],
+ "card_photos": []
+}

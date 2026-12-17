@@ -1,0 +1,1600 @@
+{
+ "prefix": "LC_261208_VintageBag_Christmas_B064",
+ "rev": 1,
+ "batch_id": {
+  "id": "B064",
+  "n": 64,
+  "rev": 1
+ },
+ "created": "2026-12-08",
+ "request": "Weekly batch Vintage Bag: 3 video projects + 3 image projects, Christmas, remade on the story system",
+ "product": "Vintage Bag",
+ "product_key": "vintage",
+ "product_source": "built-in",
+ "theme": "christmas",
+ "theme_name": "Christmas",
+ "offer": "50% off",
+ "statics": [
+  "LC_261208_VintageBag_Christmas_B064_S01_vinworkbench",
+  "LC_261208_VintageBag_Christmas_B064_S02_studio",
+  "LC_261208_VintageBag_Christmas_B064_S03_vinstoneplin",
+  "LC_261208_VintageBag_Christmas_B064_S04_vinwallhook",
+  "LC_261208_VintageBag_Christmas_B064_S05_vinthrowgift",
+  "LC_261208_VintageBag_Christmas_B064_S06_studio",
+  "LC_261208_VintageBag_Christmas_B064_S07_hero",
+  "LC_261208_VintageBag_Christmas_B064_S08_hero",
+  "LC_261208_VintageBag_Christmas_B064_S09_vinconsoleke",
+  "LC_261208_VintageBag_Christmas_B064_S10_vincarseatke",
+  "LC_261208_VintageBag_Christmas_B064_S11_vincafekeys",
+  "LC_261208_VintageBag_Christmas_B064_S12_vindoorhook"
+ ],
+ "videos": [
+  {
+   "name": "LC_261208_VintageBag_Christmas_B064_P01_H1_susanreasons",
+   "id": "P01H1",
+   "format": "ugc",
+   "engine": "storyboard",
+   "hook": "H1",
+   "ugc": {
+    "script": "U01",
+    "angle": "susanreasons",
+    "words": 225,
+    "structure": "maker_reasons",
+    "hook": {
+     "type": "promise",
+     "label": "3 REASONS",
+     "feature": null
+    },
+    "alt_hooks": [
+     {
+      "text": "Before you spend designer money on a bag, look at this one.",
+      "type": "warning",
+      "label": "HEAR ME OUT",
+      "feature": null,
+      "show": [
+       "snap",
+       "hero"
+      ]
+     },
+     {
+      "text": "Still buying trendy bags that look dated a year later?",
+      "type": "question",
+      "label": "STILL BUYING TRENDS?",
+      "feature": null,
+      "show": [
+       "walking",
+       "worn"
+      ]
+     },
+     {
+      "text": "For the woman who wants one bag that goes with everything.",
+      "type": "promise",
+      "label": "ONE BAG",
+      "feature": null,
+      "show": [
+       "strap",
+       "hero"
+      ]
+     }
+    ],
+    "numbers": [
+     3
+    ],
+    "alt_shots": {
+     "Before you spend designer money on a bag, look at this one.": [
+      [
+       "10aSieQA3Lb3YEflOG3dXN2sIgckqMv4f",
+       13.0,
+       1.0,
+       {
+        "at": 0,
+        "shows_line": "Before you spend designer money on a bag"
+       }
+      ],
+      [
+       "1QjuuSmdJghJjax9FAFoC7_FOql87OB0A",
+       7.8,
+       1.0,
+       {
+        "at": 8,
+        "shows_line": "look at this one."
+       }
+      ]
+     ],
+     "Still buying trendy bags that look dated a year later?": [
+      [
+       "1LyryrXa2Haxk8f1x29x3jDkEn8Y3Dh-A",
+       0.2,
+       1.0,
+       {
+        "at": 0,
+        "shows_line": "Still buying trendy bags"
+       }
+      ],
+      [
+       "17IANSBGhFFCg5SQhFlzuG63ONmYPJppj",
+       15.4,
+       1.0,
+       {
+        "at": 4,
+        "shows_line": "that look dated a year later?"
+       }
+      ]
+     ],
+     "For the woman who wants one bag that goes with everything.": [
+      [
+       "1o8rPE2AJd2ShdhbCpZh5ki9D4cobHHNZ",
+       0.0,
+       1.0,
+       {
+        "at": 0,
+        "shows_line": "For the woman who wants"
+       }
+      ],
+      [
+       "1aJoixN_KNw1NiTQ8YYlPlWFzVv5aKnVn",
+       11.6,
+       1.0,
+       {
+        "at": 5,
+        "shows_line": "one bag that goes with everything."
+       }
+      ]
+     ]
+    }
+   },
+   "est_seconds": 69.0,
+   "project": "P01",
+   "hook_text": "",
+   "hook_label": "3 REASONS",
+   "hook_type": "promise",
+   "opening_shot": [
+    "1ADfvEWAKMrFQiOui9z0_DXf_SQoGOEzc",
+    0.3
+   ]
+  },
+  {
+   "name": "LC_261208_VintageBag_Christmas_B064_P01_H2_susanreasons",
+   "id": "P01H2",
+   "format": "ugc",
+   "engine": "storyboard",
+   "hook": "H2",
+   "ugc": {
+    "script": "U01",
+    "angle": "susanreasons",
+    "words": 225,
+    "structure": "maker_reasons",
+    "hook": {
+     "type": "promise",
+     "label": "3 REASONS",
+     "feature": null
+    },
+    "alt_hooks": [
+     {
+      "text": "Before you spend designer money on a bag, look at this one.",
+      "type": "warning",
+      "label": "HEAR ME OUT",
+      "feature": null,
+      "show": [
+       "snap",
+       "hero"
+      ]
+     },
+     {
+      "text": "Still buying trendy bags that look dated a year later?",
+      "type": "question",
+      "label": "STILL BUYING TRENDS?",
+      "feature": null,
+      "show": [
+       "walking",
+       "worn"
+      ]
+     },
+     {
+      "text": "For the woman who wants one bag that goes with everything.",
+      "type": "promise",
+      "label": "ONE BAG",
+      "feature": null,
+      "show": [
+       "strap",
+       "hero"
+      ]
+     }
+    ],
+    "numbers": [
+     3
+    ],
+    "alt_shots": {
+     "Before you spend designer money on a bag, look at this one.": [
+      [
+       "10aSieQA3Lb3YEflOG3dXN2sIgckqMv4f",
+       13.0,
+       1.0,
+       {
+        "at": 0,
+        "shows_line": "Before you spend designer money on a bag"
+       }
+      ],
+      [
+       "1QjuuSmdJghJjax9FAFoC7_FOql87OB0A",
+       7.8,
+       1.0,
+       {
+        "at": 8,
+        "shows_line": "look at this one."
+       }
+      ]
+     ],
+     "Still buying trendy bags that look dated a year later?": [
+      [
+       "1LyryrXa2Haxk8f1x29x3jDkEn8Y3Dh-A",
+       0.2,
+       1.0,
+       {
+        "at": 0,
+        "shows_line": "Still buying trendy bags"
+       }
+      ],
+      [
+       "17IANSBGhFFCg5SQhFlzuG63ONmYPJppj",
+       15.4,
+       1.0,
+       {
+        "at": 4,
+        "shows_line": "that look dated a year later?"
+       }
+      ]
+     ],
+     "For the woman who wants one bag that goes with everything.": [
+      [
+       "1o8rPE2AJd2ShdhbCpZh5ki9D4cobHHNZ",
+       0.0,
+       1.0,
+       {
+        "at": 0,
+        "shows_line": "For the woman who wants"
+       }
+      ],
+      [
+       "1aJoixN_KNw1NiTQ8YYlPlWFzVv5aKnVn",
+       11.6,
+       1.0,
+       {
+        "at": 5,
+        "shows_line": "one bag that goes with everything."
+       }
+      ]
+     ]
+    }
+   },
+   "est_seconds": 73.4,
+   "project": "P01",
+   "hook_text": "Before you spend designer money on a bag, look at this one.",
+   "hook_label": "HEAR ME OUT",
+   "hook_type": "warning",
+   "opening_shot": [
+    "10aSieQA3Lb3YEflOG3dXN2sIgckqMv4f",
+    13.0
+   ],
+   "hook_source": "script"
+  },
+  {
+   "name": "LC_261208_VintageBag_Christmas_B064_P01_H3_susanreasons",
+   "id": "P01H3",
+   "format": "ugc",
+   "engine": "storyboard",
+   "hook": "H3",
+   "ugc": {
+    "script": "U01",
+    "angle": "susanreasons",
+    "words": 225,
+    "structure": "maker_reasons",
+    "hook": {
+     "type": "promise",
+     "label": "3 REASONS",
+     "feature": null
+    },
+    "alt_hooks": [
+     {
+      "text": "Before you spend designer money on a bag, look at this one.",
+      "type": "warning",
+      "label": "HEAR ME OUT",
+      "feature": null,
+      "show": [
+       "snap",
+       "hero"
+      ]
+     },
+     {
+      "text": "Still buying trendy bags that look dated a year later?",
+      "type": "question",
+      "label": "STILL BUYING TRENDS?",
+      "feature": null,
+      "show": [
+       "walking",
+       "worn"
+      ]
+     },
+     {
+      "text": "For the woman who wants one bag that goes with everything.",
+      "type": "promise",
+      "label": "ONE BAG",
+      "feature": null,
+      "show": [
+       "strap",
+       "hero"
+      ]
+     }
+    ],
+    "numbers": [
+     3
+    ],
+    "alt_shots": {
+     "Before you spend designer money on a bag, look at this one.": [
+      [
+       "10aSieQA3Lb3YEflOG3dXN2sIgckqMv4f",
+       13.0,
+       1.0,
+       {
+        "at": 0,
+        "shows_line": "Before you spend designer money on a bag"
+       }
+      ],
+      [
+       "1QjuuSmdJghJjax9FAFoC7_FOql87OB0A",
+       7.8,
+       1.0,
+       {
+        "at": 8,
+        "shows_line": "look at this one."
+       }
+      ]
+     ],
+     "Still buying trendy bags that look dated a year later?": [
+      [
+       "1LyryrXa2Haxk8f1x29x3jDkEn8Y3Dh-A",
+       0.2,
+       1.0,
+       {
+        "at": 0,
+        "shows_line": "Still buying trendy bags"
+       }
+      ],
+      [
+       "17IANSBGhFFCg5SQhFlzuG63ONmYPJppj",
+       15.4,
+       1.0,
+       {
+        "at": 4,
+        "shows_line": "that look dated a year later?"
+       }
+      ]
+     ],
+     "For the woman who wants one bag that goes with everything.": [
+      [
+       "1o8rPE2AJd2ShdhbCpZh5ki9D4cobHHNZ",
+       0.0,
+       1.0,
+       {
+        "at": 0,
+        "shows_line": "For the woman who wants"
+       }
+      ],
+      [
+       "1aJoixN_KNw1NiTQ8YYlPlWFzVv5aKnVn",
+       11.6,
+       1.0,
+       {
+        "at": 5,
+        "shows_line": "one bag that goes with everything."
+       }
+      ]
+     ]
+    }
+   },
+   "est_seconds": 72.6,
+   "project": "P01",
+   "hook_text": "Still buying trendy bags that look dated a year later?",
+   "hook_label": "STILL BUYING TRENDS?",
+   "hook_type": "question",
+   "opening_shot": [
+    "1LyryrXa2Haxk8f1x29x3jDkEn8Y3Dh-A",
+    0.2
+   ],
+   "hook_source": "script"
+  },
+  {
+   "name": "LC_261208_VintageBag_Christmas_B064_P01_H4_susanreasons",
+   "id": "P01H4",
+   "format": "ugc",
+   "engine": "storyboard",
+   "hook": "H4",
+   "ugc": {
+    "script": "U01",
+    "angle": "susanreasons",
+    "words": 225,
+    "structure": "maker_reasons",
+    "hook": {
+     "type": "promise",
+     "label": "3 REASONS",
+     "feature": null
+    },
+    "alt_hooks": [
+     {
+      "text": "Before you spend designer money on a bag, look at this one.",
+      "type": "warning",
+      "label": "HEAR ME OUT",
+      "feature": null,
+      "show": [
+       "snap",
+       "hero"
+      ]
+     },
+     {
+      "text": "Still buying trendy bags that look dated a year later?",
+      "type": "question",
+      "label": "STILL BUYING TRENDS?",
+      "feature": null,
+      "show": [
+       "walking",
+       "worn"
+      ]
+     },
+     {
+      "text": "For the woman who wants one bag that goes with everything.",
+      "type": "promise",
+      "label": "ONE BAG",
+      "feature": null,
+      "show": [
+       "strap",
+       "hero"
+      ]
+     }
+    ],
+    "numbers": [
+     3
+    ],
+    "alt_shots": {
+     "Before you spend designer money on a bag, look at this one.": [
+      [
+       "10aSieQA3Lb3YEflOG3dXN2sIgckqMv4f",
+       13.0,
+       1.0,
+       {
+        "at": 0,
+        "shows_line": "Before you spend designer money on a bag"
+       }
+      ],
+      [
+       "1QjuuSmdJghJjax9FAFoC7_FOql87OB0A",
+       7.8,
+       1.0,
+       {
+        "at": 8,
+        "shows_line": "look at this one."
+       }
+      ]
+     ],
+     "Still buying trendy bags that look dated a year later?": [
+      [
+       "1LyryrXa2Haxk8f1x29x3jDkEn8Y3Dh-A",
+       0.2,
+       1.0,
+       {
+        "at": 0,
+        "shows_line": "Still buying trendy bags"
+       }
+      ],
+      [
+       "17IANSBGhFFCg5SQhFlzuG63ONmYPJppj",
+       15.4,
+       1.0,
+       {
+        "at": 4,
+        "shows_line": "that look dated a year later?"
+       }
+      ]
+     ],
+     "For the woman who wants one bag that goes with everything.": [
+      [
+       "1o8rPE2AJd2ShdhbCpZh5ki9D4cobHHNZ",
+       0.0,
+       1.0,
+       {
+        "at": 0,
+        "shows_line": "For the woman who wants"
+       }
+      ],
+      [
+       "1aJoixN_KNw1NiTQ8YYlPlWFzVv5aKnVn",
+       11.6,
+       1.0,
+       {
+        "at": 5,
+        "shows_line": "one bag that goes with everything."
+       }
+      ]
+     ]
+    }
+   },
+   "est_seconds": 73.0,
+   "project": "P01",
+   "hook_text": "For the woman who wants one bag that goes with everything.",
+   "hook_label": "ONE BAG",
+   "hook_type": "promise",
+   "opening_shot": [
+    "1o8rPE2AJd2ShdhbCpZh5ki9D4cobHHNZ",
+    0.0
+   ],
+   "hook_source": "script"
+  },
+  {
+   "name": "LC_261208_VintageBag_Christmas_B064_P02_H1_susanhonest",
+   "id": "P02H1",
+   "format": "ugc",
+   "engine": "storyboard",
+   "hook": "H1",
+   "ugc": {
+    "script": "U02",
+    "angle": "susanhonest",
+    "words": 209,
+    "structure": "honest_promise",
+    "hook": {
+     "type": "warning",
+     "label": "HEAR THIS FIRST",
+     "feature": null
+    },
+    "alt_hooks": [
+     {
+      "text": "Why would a bag maker tell you not to buy yet?",
+      "type": "question",
+      "label": "DON'T BUY YET",
+      "feature": null,
+      "show": [
+       "inside",
+       "packing"
+      ]
+     },
+     {
+      "text": "How to know a handbag is worth it before you buy.",
+      "type": "promise",
+      "label": "WORTH IT?",
+      "feature": null,
+      "show": [
+       "worn",
+       "walking"
+      ]
+     },
+     {
+      "text": "Most bags look fine online and disappoint at your door.",
+      "type": "problem",
+      "label": "BEFORE YOU BUY",
+      "feature": null,
+      "show": [
+       "strap",
+       "handheld"
+      ]
+     }
+    ],
+    "numbers": [],
+    "alt_shots": {
+     "Why would a bag maker tell you not to buy yet?": [
+      [
+       "19ppUzbQeGxUQvZWpmf6HN9Bj8P_MC_t4",
+       0.9,
+       1.0,
+       {
+        "at": 0,
+        "shows_line": "Why would a bag maker tell you not to buy yet?"
+       }
+      ]
+     ],
+     "How to know a handbag is worth it before you buy.": [
+      [
+       "1ViQ_U6AhkuQz8RRi2q8Q0Bg_2X_oifXE",
+       2.0,
+       1.0,
+       {
+        "at": 0,
+        "shows_line": "How to know a handbag is worth it before you buy."
+       }
+      ]
+     ],
+     "Most bags look fine online and disappoint at your door.": [
+      [
+       "1lK1opuMdsqZd7C-4QKlUCeiFcP4MS7BB",
+       7.6,
+       1.0,
+       {
+        "at": 0,
+        "shows_line": "Most bags look fine online and disappoint at your door."
+       }
+      ]
+     ]
+    }
+   },
+   "est_seconds": 64.3,
+   "project": "P02",
+   "hook_text": "Don't buy one of my bags until you hear this.",
+   "hook_label": "HEAR THIS FIRST",
+   "hook_type": "warning",
+   "opening_shot": [
+    "1n_iVN9Lf1dKnL9Mo1ixhZiHX-MBBv7gp",
+    9.6
+   ]
+  },
+  {
+   "name": "LC_261208_VintageBag_Christmas_B064_P02_H2_susanhonest",
+   "id": "P02H2",
+   "format": "ugc",
+   "engine": "storyboard",
+   "hook": "H2",
+   "ugc": {
+    "script": "U02",
+    "angle": "susanhonest",
+    "words": 209,
+    "structure": "honest_promise",
+    "hook": {
+     "type": "warning",
+     "label": "HEAR THIS FIRST",
+     "feature": null
+    },
+    "alt_hooks": [
+     {
+      "text": "Why would a bag maker tell you not to buy yet?",
+      "type": "question",
+      "label": "DON'T BUY YET",
+      "feature": null,
+      "show": [
+       "inside",
+       "packing"
+      ]
+     },
+     {
+      "text": "How to know a handbag is worth it before you buy.",
+      "type": "promise",
+      "label": "WORTH IT?",
+      "feature": null,
+      "show": [
+       "worn",
+       "walking"
+      ]
+     },
+     {
+      "text": "Most bags look fine online and disappoint at your door.",
+      "type": "problem",
+      "label": "BEFORE YOU BUY",
+      "feature": null,
+      "show": [
+       "strap",
+       "handheld"
+      ]
+     }
+    ],
+    "numbers": [],
+    "alt_shots": {
+     "Why would a bag maker tell you not to buy yet?": [
+      [
+       "19ppUzbQeGxUQvZWpmf6HN9Bj8P_MC_t4",
+       0.9,
+       1.0,
+       {
+        "at": 0,
+        "shows_line": "Why would a bag maker tell you not to buy yet?"
+       }
+      ]
+     ],
+     "How to know a handbag is worth it before you buy.": [
+      [
+       "1ViQ_U6AhkuQz8RRi2q8Q0Bg_2X_oifXE",
+       2.0,
+       1.0,
+       {
+        "at": 0,
+        "shows_line": "How to know a handbag is worth it before you buy."
+       }
+      ]
+     ],
+     "Most bags look fine online and disappoint at your door.": [
+      [
+       "1lK1opuMdsqZd7C-4QKlUCeiFcP4MS7BB",
+       7.6,
+       1.0,
+       {
+        "at": 0,
+        "shows_line": "Most bags look fine online and disappoint at your door."
+       }
+      ]
+     ]
+    }
+   },
+   "est_seconds": 64.7,
+   "project": "P02",
+   "hook_text": "Why would a bag maker tell you not to buy yet?",
+   "hook_label": "DON'T BUY YET",
+   "hook_type": "question",
+   "opening_shot": [
+    "19ppUzbQeGxUQvZWpmf6HN9Bj8P_MC_t4",
+    0.9
+   ],
+   "hook_source": "script"
+  },
+  {
+   "name": "LC_261208_VintageBag_Christmas_B064_P02_H3_susanhonest",
+   "id": "P02H3",
+   "format": "ugc",
+   "engine": "storyboard",
+   "hook": "H3",
+   "ugc": {
+    "script": "U02",
+    "angle": "susanhonest",
+    "words": 209,
+    "structure": "honest_promise",
+    "hook": {
+     "type": "warning",
+     "label": "HEAR THIS FIRST",
+     "feature": null
+    },
+    "alt_hooks": [
+     {
+      "text": "Why would a bag maker tell you not to buy yet?",
+      "type": "question",
+      "label": "DON'T BUY YET",
+      "feature": null,
+      "show": [
+       "inside",
+       "packing"
+      ]
+     },
+     {
+      "text": "How to know a handbag is worth it before you buy.",
+      "type": "promise",
+      "label": "WORTH IT?",
+      "feature": null,
+      "show": [
+       "worn",
+       "walking"
+      ]
+     },
+     {
+      "text": "Most bags look fine online and disappoint at your door.",
+      "type": "problem",
+      "label": "BEFORE YOU BUY",
+      "feature": null,
+      "show": [
+       "strap",
+       "handheld"
+      ]
+     }
+    ],
+    "numbers": [],
+    "alt_shots": {
+     "Why would a bag maker tell you not to buy yet?": [
+      [
+       "19ppUzbQeGxUQvZWpmf6HN9Bj8P_MC_t4",
+       0.9,
+       1.0,
+       {
+        "at": 0,
+        "shows_line": "Why would a bag maker tell you not to buy yet?"
+       }
+      ]
+     ],
+     "How to know a handbag is worth it before you buy.": [
+      [
+       "1ViQ_U6AhkuQz8RRi2q8Q0Bg_2X_oifXE",
+       2.0,
+       1.0,
+       {
+        "at": 0,
+        "shows_line": "How to know a handbag is worth it before you buy."
+       }
+      ]
+     ],
+     "Most bags look fine online and disappoint at your door.": [
+      [
+       "1lK1opuMdsqZd7C-4QKlUCeiFcP4MS7BB",
+       7.6,
+       1.0,
+       {
+        "at": 0,
+        "shows_line": "Most bags look fine online and disappoint at your door."
+       }
+      ]
+     ]
+    }
+   },
+   "est_seconds": 64.7,
+   "project": "P02",
+   "hook_text": "How to know a handbag is worth it before you buy.",
+   "hook_label": "WORTH IT?",
+   "hook_type": "promise",
+   "opening_shot": [
+    "1ViQ_U6AhkuQz8RRi2q8Q0Bg_2X_oifXE",
+    2.0
+   ],
+   "hook_source": "script"
+  },
+  {
+   "name": "LC_261208_VintageBag_Christmas_B064_P02_H4_susanhonest",
+   "id": "P02H4",
+   "format": "ugc",
+   "engine": "storyboard",
+   "hook": "H4",
+   "ugc": {
+    "script": "U02",
+    "angle": "susanhonest",
+    "words": 209,
+    "structure": "honest_promise",
+    "hook": {
+     "type": "warning",
+     "label": "HEAR THIS FIRST",
+     "feature": null
+    },
+    "alt_hooks": [
+     {
+      "text": "Why would a bag maker tell you not to buy yet?",
+      "type": "question",
+      "label": "DON'T BUY YET",
+      "feature": null,
+      "show": [
+       "inside",
+       "packing"
+      ]
+     },
+     {
+      "text": "How to know a handbag is worth it before you buy.",
+      "type": "promise",
+      "label": "WORTH IT?",
+      "feature": null,
+      "show": [
+       "worn",
+       "walking"
+      ]
+     },
+     {
+      "text": "Most bags look fine online and disappoint at your door.",
+      "type": "problem",
+      "label": "BEFORE YOU BUY",
+      "feature": null,
+      "show": [
+       "strap",
+       "handheld"
+      ]
+     }
+    ],
+    "numbers": [],
+    "alt_shots": {
+     "Why would a bag maker tell you not to buy yet?": [
+      [
+       "19ppUzbQeGxUQvZWpmf6HN9Bj8P_MC_t4",
+       0.9,
+       1.0,
+       {
+        "at": 0,
+        "shows_line": "Why would a bag maker tell you not to buy yet?"
+       }
+      ]
+     ],
+     "How to know a handbag is worth it before you buy.": [
+      [
+       "1ViQ_U6AhkuQz8RRi2q8Q0Bg_2X_oifXE",
+       2.0,
+       1.0,
+       {
+        "at": 0,
+        "shows_line": "How to know a handbag is worth it before you buy."
+       }
+      ]
+     ],
+     "Most bags look fine online and disappoint at your door.": [
+      [
+       "1lK1opuMdsqZd7C-4QKlUCeiFcP4MS7BB",
+       7.6,
+       1.0,
+       {
+        "at": 0,
+        "shows_line": "Most bags look fine online and disappoint at your door."
+       }
+      ]
+     ]
+    }
+   },
+   "est_seconds": 64.3,
+   "project": "P02",
+   "hook_text": "Most bags look fine online and disappoint at your door.",
+   "hook_label": "BEFORE YOU BUY",
+   "hook_type": "problem",
+   "opening_shot": [
+    "1lK1opuMdsqZd7C-4QKlUCeiFcP4MS7BB",
+    7.6
+   ],
+   "hook_source": "script"
+  },
+  {
+   "name": "LC_261208_VintageBag_Christmas_B064_P03_H1_tooflashy",
+   "id": "P03H1",
+   "format": "ugc",
+   "engine": "storyboard",
+   "hook": "H1",
+   "ugc": {
+    "script": "U03",
+    "angle": "tooflashy",
+    "words": 179,
+    "structure": "doubt_turn",
+    "hook": {
+     "type": "problem",
+     "label": "TOO FLASHY?",
+     "feature": null
+    },
+    "alt_hooks": [
+     {
+      "text": "Before you skip this bag as too flashy, see it crossbody.",
+      "type": "warning",
+      "label": "DON'T SKIP IT",
+      "feature": null,
+      "show": [
+       "worn",
+       "walking"
+      ]
+     },
+     {
+      "text": "Watch the strap turn this flashy bag into an everyday crossbody.",
+      "type": "promise",
+      "label": "WATCH THIS",
+      "feature": null,
+      "show": [
+       "strap",
+       "worn"
+      ]
+     },
+     {
+      "text": "Worried this bag is a bit much for your everyday?",
+      "type": "question",
+      "label": "A BIT MUCH?",
+      "feature": null,
+      "show": [
+       "walking",
+       "worn"
+      ]
+     }
+    ],
+    "numbers": [],
+    "alt_shots": {
+     "Before you skip this bag as too flashy, see it crossbody.": [
+      [
+       "1xWaBIVn543CxSr0WmqHEuasUJJGPcb55",
+       24.4,
+       1.0,
+       {
+        "at": 0,
+        "shows_line": "Before you skip this bag as too flashy, see it crossbody."
+       }
+      ]
+     ],
+     "Watch the strap turn this flashy bag into an everyday crossbody.": [
+      [
+       "1RvlXOQ5hCCqLQm-paz6wpMtJaH_gT5FG",
+       4.8,
+       1.0,
+       {
+        "at": 0,
+        "shows_line": "Watch the strap turn this flashy"
+       }
+      ],
+      [
+       "1ni45Zrqs01boihMG9jmX7TP95mIh9WvJ",
+       4.6,
+       1.0,
+       {
+        "at": 6,
+        "shows_line": "bag into an everyday crossbody."
+       }
+      ]
+     ],
+     "Worried this bag is a bit much for your everyday?": [
+      [
+       "195deHD_NpwLsKGYpFQBlO3Nlqd9nvt4E",
+       0.2,
+       1.0,
+       {
+        "at": 0,
+        "shows_line": "Worried this bag is a bit much for your everyday?"
+       }
+      ]
+     ]
+    }
+   },
+   "est_seconds": 55.3,
+   "project": "P03",
+   "hook_text": "Think this bag is too flashy? Watch it close with one hand.",
+   "hook_label": "TOO FLASHY?",
+   "hook_type": "problem",
+   "opening_shot": [
+    "1HNUEQK0mMmDiVbvsG41nEmwlON-IFoU9",
+    11.0
+   ]
+  },
+  {
+   "name": "LC_261208_VintageBag_Christmas_B064_P03_H2_tooflashy",
+   "id": "P03H2",
+   "format": "ugc",
+   "engine": "storyboard",
+   "hook": "H2",
+   "ugc": {
+    "script": "U03",
+    "angle": "tooflashy",
+    "words": 179,
+    "structure": "doubt_turn",
+    "hook": {
+     "type": "problem",
+     "label": "TOO FLASHY?",
+     "feature": null
+    },
+    "alt_hooks": [
+     {
+      "text": "Before you skip this bag as too flashy, see it crossbody.",
+      "type": "warning",
+      "label": "DON'T SKIP IT",
+      "feature": null,
+      "show": [
+       "worn",
+       "walking"
+      ]
+     },
+     {
+      "text": "Watch the strap turn this flashy bag into an everyday crossbody.",
+      "type": "promise",
+      "label": "WATCH THIS",
+      "feature": null,
+      "show": [
+       "strap",
+       "worn"
+      ]
+     },
+     {
+      "text": "Worried this bag is a bit much for your everyday?",
+      "type": "question",
+      "label": "A BIT MUCH?",
+      "feature": null,
+      "show": [
+       "walking",
+       "worn"
+      ]
+     }
+    ],
+    "numbers": [],
+    "alt_shots": {
+     "Before you skip this bag as too flashy, see it crossbody.": [
+      [
+       "1xWaBIVn543CxSr0WmqHEuasUJJGPcb55",
+       24.4,
+       1.0,
+       {
+        "at": 0,
+        "shows_line": "Before you skip this bag as too flashy, see it crossbody."
+       }
+      ]
+     ],
+     "Watch the strap turn this flashy bag into an everyday crossbody.": [
+      [
+       "1RvlXOQ5hCCqLQm-paz6wpMtJaH_gT5FG",
+       4.8,
+       1.0,
+       {
+        "at": 0,
+        "shows_line": "Watch the strap turn this flashy"
+       }
+      ],
+      [
+       "1ni45Zrqs01boihMG9jmX7TP95mIh9WvJ",
+       4.6,
+       1.0,
+       {
+        "at": 6,
+        "shows_line": "bag into an everyday crossbody."
+       }
+      ]
+     ],
+     "Worried this bag is a bit much for your everyday?": [
+      [
+       "195deHD_NpwLsKGYpFQBlO3Nlqd9nvt4E",
+       0.2,
+       1.0,
+       {
+        "at": 0,
+        "shows_line": "Worried this bag is a bit much for your everyday?"
+       }
+      ]
+     ]
+    }
+   },
+   "est_seconds": 54.9,
+   "project": "P03",
+   "hook_text": "Before you skip this bag as too flashy, see it crossbody.",
+   "hook_label": "DON'T SKIP IT",
+   "hook_type": "warning",
+   "opening_shot": [
+    "1xWaBIVn543CxSr0WmqHEuasUJJGPcb55",
+    24.4
+   ],
+   "hook_source": "script",
+   "thin_script": true
+  },
+  {
+   "name": "LC_261208_VintageBag_Christmas_B064_P03_H3_tooflashy",
+   "id": "P03H3",
+   "format": "ugc",
+   "engine": "storyboard",
+   "hook": "H3",
+   "ugc": {
+    "script": "U03",
+    "angle": "tooflashy",
+    "words": 179,
+    "structure": "doubt_turn",
+    "hook": {
+     "type": "problem",
+     "label": "TOO FLASHY?",
+     "feature": null
+    },
+    "alt_hooks": [
+     {
+      "text": "Before you skip this bag as too flashy, see it crossbody.",
+      "type": "warning",
+      "label": "DON'T SKIP IT",
+      "feature": null,
+      "show": [
+       "worn",
+       "walking"
+      ]
+     },
+     {
+      "text": "Watch the strap turn this flashy bag into an everyday crossbody.",
+      "type": "promise",
+      "label": "WATCH THIS",
+      "feature": null,
+      "show": [
+       "strap",
+       "worn"
+      ]
+     },
+     {
+      "text": "Worried this bag is a bit much for your everyday?",
+      "type": "question",
+      "label": "A BIT MUCH?",
+      "feature": null,
+      "show": [
+       "walking",
+       "worn"
+      ]
+     }
+    ],
+    "numbers": [],
+    "alt_shots": {
+     "Before you skip this bag as too flashy, see it crossbody.": [
+      [
+       "1xWaBIVn543CxSr0WmqHEuasUJJGPcb55",
+       24.4,
+       1.0,
+       {
+        "at": 0,
+        "shows_line": "Before you skip this bag as too flashy, see it crossbody."
+       }
+      ]
+     ],
+     "Watch the strap turn this flashy bag into an everyday crossbody.": [
+      [
+       "1RvlXOQ5hCCqLQm-paz6wpMtJaH_gT5FG",
+       4.8,
+       1.0,
+       {
+        "at": 0,
+        "shows_line": "Watch the strap turn this flashy"
+       }
+      ],
+      [
+       "1ni45Zrqs01boihMG9jmX7TP95mIh9WvJ",
+       4.6,
+       1.0,
+       {
+        "at": 6,
+        "shows_line": "bag into an everyday crossbody."
+       }
+      ]
+     ],
+     "Worried this bag is a bit much for your everyday?": [
+      [
+       "195deHD_NpwLsKGYpFQBlO3Nlqd9nvt4E",
+       0.2,
+       1.0,
+       {
+        "at": 0,
+        "shows_line": "Worried this bag is a bit much for your everyday?"
+       }
+      ]
+     ]
+    }
+   },
+   "est_seconds": 54.9,
+   "project": "P03",
+   "hook_text": "Watch the strap turn this flashy bag into an everyday crossbody.",
+   "hook_label": "WATCH THIS",
+   "hook_type": "promise",
+   "opening_shot": [
+    "1RvlXOQ5hCCqLQm-paz6wpMtJaH_gT5FG",
+    4.8
+   ],
+   "hook_source": "script",
+   "thin_script": true
+  },
+  {
+   "name": "LC_261208_VintageBag_Christmas_B064_P03_H4_tooflashy",
+   "id": "P03H4",
+   "format": "ugc",
+   "engine": "storyboard",
+   "hook": "H4",
+   "ugc": {
+    "script": "U03",
+    "angle": "tooflashy",
+    "words": 179,
+    "structure": "doubt_turn",
+    "hook": {
+     "type": "problem",
+     "label": "TOO FLASHY?",
+     "feature": null
+    },
+    "alt_hooks": [
+     {
+      "text": "Before you skip this bag as too flashy, see it crossbody.",
+      "type": "warning",
+      "label": "DON'T SKIP IT",
+      "feature": null,
+      "show": [
+       "worn",
+       "walking"
+      ]
+     },
+     {
+      "text": "Watch the strap turn this flashy bag into an everyday crossbody.",
+      "type": "promise",
+      "label": "WATCH THIS",
+      "feature": null,
+      "show": [
+       "strap",
+       "worn"
+      ]
+     },
+     {
+      "text": "Worried this bag is a bit much for your everyday?",
+      "type": "question",
+      "label": "A BIT MUCH?",
+      "feature": null,
+      "show": [
+       "walking",
+       "worn"
+      ]
+     }
+    ],
+    "numbers": [],
+    "alt_shots": {
+     "Before you skip this bag as too flashy, see it crossbody.": [
+      [
+       "1xWaBIVn543CxSr0WmqHEuasUJJGPcb55",
+       24.4,
+       1.0,
+       {
+        "at": 0,
+        "shows_line": "Before you skip this bag as too flashy, see it crossbody."
+       }
+      ]
+     ],
+     "Watch the strap turn this flashy bag into an everyday crossbody.": [
+      [
+       "1RvlXOQ5hCCqLQm-paz6wpMtJaH_gT5FG",
+       4.8,
+       1.0,
+       {
+        "at": 0,
+        "shows_line": "Watch the strap turn this flashy"
+       }
+      ],
+      [
+       "1ni45Zrqs01boihMG9jmX7TP95mIh9WvJ",
+       4.6,
+       1.0,
+       {
+        "at": 6,
+        "shows_line": "bag into an everyday crossbody."
+       }
+      ]
+     ],
+     "Worried this bag is a bit much for your everyday?": [
+      [
+       "195deHD_NpwLsKGYpFQBlO3Nlqd9nvt4E",
+       0.2,
+       1.0,
+       {
+        "at": 0,
+        "shows_line": "Worried this bag is a bit much for your everyday?"
+       }
+      ]
+     ]
+    }
+   },
+   "est_seconds": 54.6,
+   "project": "P03",
+   "hook_text": "Worried this bag is a bit much for your everyday?",
+   "hook_label": "A BIT MUCH?",
+   "hook_type": "question",
+   "opening_shot": [
+    "195deHD_NpwLsKGYpFQBlO3Nlqd9nvt4E",
+    0.2
+   ],
+   "hook_source": "script",
+   "thin_script": true
+  }
+ ],
+ "tts_lines": 33,
+ "tts_dupes": {},
+ "est_credits": 42.7,
+ "budget": 1000.0,
+ "colour_images": {
+  "Ginger Brown": "/tmp/run/vin1208/site/vintage_colour_ginger_brown.jpg",
+  "Black": "/tmp/run/vin1208/site/vintage_colour_black.jpg",
+  "Chocolate": "/tmp/run/vin1208/site/vintage_colour_chocolate.jpg",
+  "Red": "/tmp/run/vin1208/site/vintage_colour_red.jpg"
+ },
+ "packshots": [
+  "/tmp/run/vin1208/site/vintage_colour_ginger_brown.jpg",
+  "/tmp/run/vin1208/site/vintage_colour_black.jpg",
+  "/tmp/run/vin1208/site/vintage_colour_chocolate.jpg",
+  "/tmp/run/vin1208/site/vintage_colour_red.jpg"
+ ],
+ "brief": null,
+ "ai": {
+  "stills": 12,
+  "clips": 0,
+  "est_credits": 24,
+  "budget": {
+   "cap": 1000.0,
+   "tts_est": 13.5,
+   "reserve": 8.0
+  },
+  "scenes": [
+   "p01_s01_vin_workbench",
+   "p01_s02_vin_bookstack",
+   "p01_s03_vin_stone_plinth",
+   "p01_s04_vin_wall_hook",
+   "p02_s05_vin_throw_gift",
+   "p02_s06_vin_lamp_table",
+   "p02_s07_vin_ribbon_hang",
+   "p02_s08_vin_armchair_gift",
+   "p03_s09_vin_console_keys",
+   "p03_s10_vin_carseat_keys",
+   "p03_s11_vin_cafe_keys",
+   "p03_s12_vin_door_hook"
+  ],
+  "next": "python3 pipeline/ai_gen.py show --out /tmp/run/vin1208"
+ },
+ "winners_source": null,
+ "winners_note": null,
+ "winners_used": [],
+ "unmatched_winners": [],
+ "warnings": [
+  "Vintage Bag: reviews [6, 7, 9] left out: reviews.json does not say they are about this bag (Julian 2026-11-19: quotes only from reviews of the bag in the ad)",
+  "ideas: playbook keep_winners: no value static in this batch: a batch of 6+ statics carries the proven winners' layouts (pick your colour ROAS 2.93; set value 2.57) next to the new formats",
+  "ideas: playbook hook_concrete: P01 H2: 'Before you spend designer money on a bag, look at this one.' names nothing a picture can show and no number: the opening shot cannot prove it",
+  "ideas: playbook hook_concrete: P01 H3: 'Still buying trendy bags that look dated a year later?' names nothing a picture can show and no number: the opening shot cannot prove it",
+  "ideas: playbook hook_concrete: P02 H1: \"Don't buy one of my bags until you hear this.\" names nothing a picture can show and no number: the opening shot cannot prove it",
+  "ideas: playbook hook_concrete: P02 H2: 'Why would a bag maker tell you not to buy yet?' names nothing a picture can show and no number: the opening shot cannot prove it",
+  "ideas: playbook hook_concrete: P02 H3: 'How to know a handbag is worth it before you buy.' names nothing a picture can show and no number: the opening shot cannot prove it",
+  "ideas: playbook hook_formula: P03 H1: 'Think this bag is too flashy? Watch it close with one hand.' follows none of the rulebook's hook formulas (how to, a question, a number, a warning, a contrast, watch, a moment, at last, the truth about, imagine, if you, who else, hidden, the offer)",
+  "ideas: playbook hook_concrete: P03 H4: 'Worried this bag is a bit much for your everyday?' names nothing a picture can show and no number: the opening shot cannot prove it",
+  "ideas: 12 AI statics of 12 (12 designed ads, 0 studio scenes; about 12 credits plus retries)",
+  "another batch of Vintage Bag is being made right now (B063, not in Drive yet): its hooks and statics are not in the novelty log yet, so the two batches may share some; say so in the reply",
+  "Vintage Bag has 12 earlier batch(es) in the novelty log: the statics start 12 step(s) further in their photo / headline cycle (other photos and captions than before)",
+  "P01: hook types repeat (promise, warning, question, promise)",
+  "P03 (H2, H3, H4) thin script: about 55 s (the ugc format runs 55-80 s; Vintage Bag has few feature lines, reviews or colours to talk about: it runs as it is; more feature lines or reviews in its notes make it longer)",
+  "voiceover files used by the specs but not in tts_needed.json: ['V01_hook_full.wav']",
+  "P01H1, P01H2, P01H3, P01H4, P02H2, P02H3, P02H4, P03H2, P03H3, P03H4: edited by hand after the last expand; the new versions are built from _before_hooks/ without those edits (copies in _before_hooks/edited/). Body fixes go into _before_hooks/<Vnn spec>.json (then expand again), hook fixes into the P..H.. spec after the last expand"
+ ],
+ "winner_reviews": false,
+ "seed": 1,
+ "hooks": 4,
+ "pipeline": "catalog",
+ "video_format": "ugc",
+ "ugc_numbers": [
+  3
+ ],
+ "voice": {
+  "voice_type": "element",
+  "voice_id": "241459b6-b4e8-4a2a-9868-da8bcdcd0558",
+  "speed": 1.0
+ },
+ "projects": [
+  {
+   "id": "P01",
+   "from_id": "V01",
+   "angle": "susanreasons",
+   "engine": "storyboard",
+   "format": "ugc",
+   "hooks": [
+    {
+     "hook": "H1",
+     "id": "P01H1",
+     "name": "LC_261208_VintageBag_Christmas_B064_P01_H1_susanreasons",
+     "hook_text": "",
+     "label": "3 REASONS",
+     "type": "promise",
+     "shot": [
+      "1ADfvEWAKMrFQiOui9z0_DXf_SQoGOEzc",
+      0.3
+     ],
+     "est_seconds": 69.0
+    },
+    {
+     "hook": "H2",
+     "id": "P01H2",
+     "name": "LC_261208_VintageBag_Christmas_B064_P01_H2_susanreasons",
+     "hook_text": "Before you spend designer money on a bag, look at this one.",
+     "label": "HEAR ME OUT",
+     "type": "warning",
+     "shot": [
+      "10aSieQA3Lb3YEflOG3dXN2sIgckqMv4f",
+      13.0
+     ],
+     "est_seconds": 73.4
+    },
+    {
+     "hook": "H3",
+     "id": "P01H3",
+     "name": "LC_261208_VintageBag_Christmas_B064_P01_H3_susanreasons",
+     "hook_text": "Still buying trendy bags that look dated a year later?",
+     "label": "STILL BUYING TRENDS?",
+     "type": "question",
+     "shot": [
+      "1LyryrXa2Haxk8f1x29x3jDkEn8Y3Dh-A",
+      0.2
+     ],
+     "est_seconds": 72.6
+    },
+    {
+     "hook": "H4",
+     "id": "P01H4",
+     "name": "LC_261208_VintageBag_Christmas_B064_P01_H4_susanreasons",
+     "hook_text": "For the woman who wants one bag that goes with everything.",
+     "label": "ONE BAG",
+     "type": "promise",
+     "shot": [
+      "1o8rPE2AJd2ShdhbCpZh5ki9D4cobHHNZ",
+      0.0
+     ],
+     "est_seconds": 73.0
+    }
+   ]
+  },
+  {
+   "id": "P02",
+   "from_id": "V02",
+   "angle": "susanhonest",
+   "engine": "storyboard",
+   "format": "ugc",
+   "hooks": [
+    {
+     "hook": "H1",
+     "id": "P02H1",
+     "name": "LC_261208_VintageBag_Christmas_B064_P02_H1_susanhonest",
+     "hook_text": "Don't buy one of my bags until you hear this.",
+     "label": "HEAR THIS FIRST",
+     "type": "warning",
+     "shot": [
+      "1n_iVN9Lf1dKnL9Mo1ixhZiHX-MBBv7gp",
+      9.6
+     ],
+     "est_seconds": 64.3
+    },
+    {
+     "hook": "H2",
+     "id": "P02H2",
+     "name": "LC_261208_VintageBag_Christmas_B064_P02_H2_susanhonest",
+     "hook_text": "Why would a bag maker tell you not to buy yet?",
+     "label": "DON'T BUY YET",
+     "type": "question",
+     "shot": [
+      "19ppUzbQeGxUQvZWpmf6HN9Bj8P_MC_t4",
+      0.9
+     ],
+     "est_seconds": 64.7
+    },
+    {
+     "hook": "H3",
+     "id": "P02H3",
+     "name": "LC_261208_VintageBag_Christmas_B064_P02_H3_susanhonest",
+     "hook_text": "How to know a handbag is worth it before you buy.",
+     "label": "WORTH IT?",
+     "type": "promise",
+     "shot": [
+      "1ViQ_U6AhkuQz8RRi2q8Q0Bg_2X_oifXE",
+      2.0
+     ],
+     "est_seconds": 64.7
+    },
+    {
+     "hook": "H4",
+     "id": "P02H4",
+     "name": "LC_261208_VintageBag_Christmas_B064_P02_H4_susanhonest",
+     "hook_text": "Most bags look fine online and disappoint at your door.",
+     "label": "BEFORE YOU BUY",
+     "type": "problem",
+     "shot": [
+      "1lK1opuMdsqZd7C-4QKlUCeiFcP4MS7BB",
+      7.6
+     ],
+     "est_seconds": 64.3
+    }
+   ]
+  },
+  {
+   "id": "P03",
+   "from_id": "V03",
+   "angle": "tooflashy",
+   "engine": "storyboard",
+   "format": "ugc",
+   "hooks": [
+    {
+     "hook": "H1",
+     "id": "P03H1",
+     "name": "LC_261208_VintageBag_Christmas_B064_P03_H1_tooflashy",
+     "hook_text": "Think this bag is too flashy? Watch it close with one hand.",
+     "label": "TOO FLASHY?",
+     "type": "problem",
+     "shot": [
+      "1HNUEQK0mMmDiVbvsG41nEmwlON-IFoU9",
+      11.0
+     ],
+     "est_seconds": 55.3
+    },
+    {
+     "hook": "H2",
+     "id": "P03H2",
+     "name": "LC_261208_VintageBag_Christmas_B064_P03_H2_tooflashy",
+     "hook_text": "Before you skip this bag as too flashy, see it crossbody.",
+     "label": "DON'T SKIP IT",
+     "type": "warning",
+     "shot": [
+      "1xWaBIVn543CxSr0WmqHEuasUJJGPcb55",
+      24.4
+     ],
+     "est_seconds": 54.9
+    },
+    {
+     "hook": "H3",
+     "id": "P03H3",
+     "name": "LC_261208_VintageBag_Christmas_B064_P03_H3_tooflashy",
+     "hook_text": "Watch the strap turn this flashy bag into an everyday crossbody.",
+     "label": "WATCH THIS",
+     "type": "promise",
+     "shot": [
+      "1RvlXOQ5hCCqLQm-paz6wpMtJaH_gT5FG",
+      4.8
+     ],
+     "est_seconds": 54.9
+    },
+    {
+     "hook": "H4",
+     "id": "P03H4",
+     "name": "LC_261208_VintageBag_Christmas_B064_P03_H4_tooflashy",
+     "hook_text": "Worried this bag is a bit much for your everyday?",
+     "label": "A BIT MUCH?",
+     "type": "question",
+     "shot": [
+      "195deHD_NpwLsKGYpFQBlO3Nlqd9nvt4E",
+      0.2
+     ],
+     "est_seconds": 54.6
+    }
+   ]
+  }
+ ],
+ "hooks_seed": 1
+}

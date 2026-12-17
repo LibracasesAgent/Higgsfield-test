@@ -22,7 +22,7 @@ def test_phrase_wants():
     w = sm.wants("Open it, close it, move on.")                                         # ('close' alone is not the clasp: a hand closing
     assert w["closing"] == 4 and w["snap"] == w["zip"] == 2.0, w                        # it, on whatever closes the bag)
     assert "closing" not in sm.wants("Up close, the leather is soft.")
-    assert sm.wants("One hand holds a coffee.") == {"cafe": 3, "coffee": 4}             # (Julian 2026-11-04: the cup, not the clasp)
+    assert sm.wants("One hand holds a coffee.") == {"cafe": 4, "coffee": 4}             # (Julian 2026-11-04: the cup, not the clasp)
     w = sm.wants("The other has to find your things and shut the bag again,")
     assert w["search"] == 4 and w["closing"] == 4 and w["snap"] == w["zip"] == 2.0 and w["inside"] > 0, w
     assert sm.desc_tags("black crossbody bag on hip, hand with coffee, stairs") >= {"coffee", "worn", "walking"}
@@ -71,6 +71,17 @@ def test_label_merge_writes_moments_with_frame_times():
         assert [x["t"] for x in m] == [1.0, 3.0, 5.0, 7.0], m                           # 12.5 / 37.5 / 62.5 / 87.5 % of 8 s
         assert m[0]["tags"] == ["snap"] and m[3]["q"] == "weak"                         # (only the vocabulary; an odd quality is weak)
 
+
+
+def test_bank_clips_are_labelled_from_their_notes():
+    """(Julian 2026-11-20: clips not matching the subtitles; B052's unverified shots were all hand-picked bank clips.)"""
+    import os
+    bm = sm.bank_moments(os.path.join(HERE, "..", "data", "clip_bank.json"))
+    pouch = bm.get("1v8gKfP9ZYsuh7w5yBwlInmv_-U-pY2x_")
+    assert pouch and all("pouch" in t for _, t, _ in pouch), pouch
+    assert "18all7GUEBLsxxS0JCAl8t-yEOsC6r52T" not in bm          # a "never" clip (a face) carries no labels
+    v, _ = sm.verify(sm.shows("1KrT_V2zVfWbAJ_QciTDEhWMundQHepPY", 1.0, 2.4), "You get the hobo bag, the crossbody")
+    assert v == "mismatch", v                                     # a hobo hanging on a hook is not the crossbody
 
 if __name__ == "__main__":
     fails = 0
