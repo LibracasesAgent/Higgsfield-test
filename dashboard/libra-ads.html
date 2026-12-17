@@ -150,11 +150,13 @@ a { color: var(--accent); }
           <label class="note"><input type="checkbox" id="overrideWeek"> start even if it passes the weekly ceiling</label>
           <span class="note" id="runMsg"></span>
         </div>
-        <div id="copyFallback" hidden>
-          <p class="note">Starting a session from this page isn't available for your account. Copy this and paste it into a new Claude Code session on the Higgsfield-test repository:</p>
+        <p class="note">Run puts the request in the queue. The dispatcher checks it every hour and starts a cloud session for each queued run.</p>
+        <details id="copyFallback">
+          <summary class="note">Can't wait an hour? Copy the run's instructions instead</summary>
+          <p class="note">Paste this into a new Claude Code session on the Higgsfield-test repository. Don't also press Run, or it runs twice.</p>
           <textarea class="copybox" id="copyText" readonly></textarea>
           <button class="btn" type="button" id="copyBtn">Copy</button>
-        </div>
+        </details>
       </div>
       <form class="composer" id="composer">
         <label for="input" hidden>Request</label>
@@ -172,7 +174,7 @@ a { color: var(--accent); }
         <div class="err" id="creditErr" hidden></div>
       </section>
       <section class="panel card">
-        <h3>Runs <button class="btn" type="button" id="refreshRuns">Refresh</button></h3>
+        <h3>Runs <span class="pill" id="queueCount"></span></h3>
         <div class="runs" id="runs"><p class="note">No runs started from the dashboard yet. Type a request and press Run.</p></div>
         <div class="err" id="runsErr" hidden></div>
       </section>
@@ -259,7 +261,7 @@ a { color: var(--accent); }
 
   function reservedThisWeek() {
     const since = Date.now() - 7 * 864e5;
-    return state.runs.filter(r => (r.startedAt || 0) >= since && r.status !== "failed").reduce((s, r) => s + (Number(r.cap) || 0), 0);
+    return state.runs.filter(r => (r.startedAt || 0) >= since && r.status !== "failed" && r.status !== "cancelled").reduce((s, r) => s + (Number(r.cap) || 0), 0);
   }
 
   function guardFor(laneId) {
@@ -290,6 +292,7 @@ a { color: var(--accent); }
     const blocked = g.block || (g.weekly && !$("overrideWeek").checked) || state.busy || (plan && plan.ready === false) || !!plan?.out_of_lane;
     $("runBtn").disabled = blocked;
     $("overrideWeek").parentElement.hidden = !g.weekly;
+    $("copyText").value = buildPrompt(state.lane);
   }
 
   function renderRuns() {
@@ -299,13 +302,21 @@ a { color: var(--accent); }
     else box.replaceChildren(...list.map(r => {
       const d = el("div", "run"), top = el("div", "top");
       const left = el("b", null, `${laneOf(r.lane)?.name || r.lane}`);
-      const pill = el("span", "pill " + (r.status || ""), ({ working: "running", done: "finished", failed: "failed", blocked: "needs you" })[r.status] || r.status || "started");
+      const pill = el("span", "pill " + (r.status === "running" ? "working" : r.status || ""), ({ queued: "queued", running: "running", working: "running", done: "finished", failed: "failed", blocked: "needs you", cancelled: "cancelled" })[r.status] || r.status || "queued");
       top.append(left, pill); d.append(top, el("span", "req", r.request || ""));
       const meta = el("span", "note", new Date(r.startedAt || 0).toLocaleString([], { dateStyle: "medium", timeStyle: "short" }) + ` · cap ${r.cap ?? "?"}`);
       d.append(meta);
+      if (r.error) d.append(el("span", "err", String(r.error).slice(0, 200)));
       if (r.sessionId && /^session_[A-Za-z0-9]+$/.test(r.sessionId)) { const a = el("a", null, "Open the session"); a.href = "https://claude.ai/code/" + r.sessionId; a.target = "_blank"; a.rel = "noopener"; d.append(a); }
+      if (r.status === "queued" && r._id && db) {
+        const c = el("button", "btn", "Cancel"); c.type = "button";
+        c.addEventListener("click", () => { c.disabled = true; db.doc("runs/" + r._id).update({ status: "cancelled" }).catch(() => { c.disabled = false; }); });
+        d.append(c);
+      }
       return d;
     }));
+    const q = state.runs.filter(r => r.status === "queued").length;
+    $("queueCount").textContent = q ? `${q} queued` : ""; $("queueCount").hidden = !q;
     $("weekChip").textContent = `${fmt(reservedThisWeek())} / ${state.settings.weekCeiling}`;
   }
 
@@ -398,27 +409,18 @@ Finish as CLAUDE.md section 5 says: upload with make_batch.py upload, commit the
     if (g.block || (g.weekly && !$("overrideWeek").checked)) return;
     const prompt = buildPrompt(laneId);
     const request = chat(laneId).filter(m => m.role === "user").map(m => m.text).join(" / ").slice(0, 300);
-    $("copyText").value = prompt;
-    if (!mcp || canCreate === false) { $("copyFallback").hidden = false; $("runMsg").textContent = ""; return; }
-    state.busy = true; renderPlan(); $("runMsg").textContent = "Starting the cloud session…";
+    if (!db) { $("runMsg").textContent = "The queue isn't available in this view. Use “Copy the run's instructions” below."; $("copyFallback").open = true; return; }
+    state.busy = true; renderPlan(); $("runMsg").textContent = "Adding to the queue…";
     try {
       const s = state.settings;
-      const input = { prompt, source_url: REPO, environment_id: s.envId, title: `Dashboard · ${l.name} · ${request.slice(0, 60)}`, tags: ["dashboard", "lane:" + laneId], permission_mode: s.permMode };
-      if (s.branch) input.source_revision = s.branch;
-      const res = await mcp.callTool(CCR, "create_session", input, { cache: false });
-      const blob = JSON.stringify(res?.payload ?? res?.content ?? "");
-      const sessionId = (blob.match(/session_[A-Za-z0-9]{8,}/) || [])[0] || null;
-      const run = { lane: laneId, request, cap: laneId === "review" ? 0 : capOf(laneId), startedAt: Date.now(), sessionId, status: "working" };
-      if (db) { try { await db.collection("runs").add(run); } catch { state.runs.unshift(run); } } else state.runs.unshift(run);
-      chat(laneId).push({ role: "sys", text: `Run started${sessionId ? "" : " (session id not returned: check claude.ai/code)"}. It reports back in its own session when done.` });
+      const run = { lane: laneId, request, cap: laneId === "review" ? 0 : capOf(laneId), startedAt: Date.now(), status: "queued", prompt,
+        title: `Dashboard · ${l.name} · ${request.slice(0, 60)}`, branch: s.branch || "", envId: s.envId, permMode: s.permMode };
+      await db.collection("runs").add(run);
+      chat(laneId).push({ role: "sys", text: "Queued. The dispatcher starts it within the hour; the Runs list shows when it starts and when it's done." });
       delete state.plans[laneId]; state.chats[laneId] = chat(laneId).filter(m => m.role === "sys").slice(-1);
       saveChats(); $("runMsg").textContent = ""; renderAll();
     } catch (err) {
-      const code = err?.code;
-      if (code === "not_in_manifest" || code === "blocked_by_policy" || code === "server_not_connected" || code === "held_export") { canCreate = false; $("copyFallback").hidden = false; $("runMsg").textContent = ""; }
-      else if (code === "approval_required") $("runMsg").textContent = "Starting a session needs your approval. Press Run again and allow it.";
-      else if (code === "needs_reauth") $("runMsg").textContent = "Reconnect Claude Code Remote in claude.ai Settings → Connectors, then press Run.";
-      else $("runMsg").textContent = "The session may or may not have started (" + (code || "error") + "). Check claude.ai/code before pressing Run again.";
+      $("runMsg").textContent = err?.code === "permission_denied" || err?.code === "not_granted" ? "Only editors of this dashboard can queue runs." : "Couldn't add it to the queue. Press Run again.";
     } finally { state.busy = false; renderPlan(); }
   });
 
@@ -458,22 +460,6 @@ Finish as CLAUDE.md section 5 says: upload with make_batch.py upload, commit the
     if (c === "server_not_connected" || c === "needs_reauth" || c === "not_in_manifest") { state.balance = null; $("balBig").textContent = "–"; $("balChip").textContent = "–"; }
   }
 
-  // ---------- runs ----------
-  async function refreshStatuses() {
-    if (!mcp) return;
-    $("runsErr").hidden = true;
-    const open = state.runs.filter(r => r.sessionId && r.status !== "done" && r.status !== "failed").slice(0, 8);
-    for (const r of open) {
-      try {
-        const p = JSON.stringify((await mcp.callTool(CCR, "get_session", { session_id: r.sessionId }, { cache: false })).payload || "");
-        const b = (p.match(/STATUS_BUCKET_([A-Z_]+)/) || [])[1] || "";
-        const st = { WORKING: "working", BLOCKED: "blocked", REVIEW_READY: "done", COMPLETED: "done", FAILED: "failed" }[b];
-        if (st && st !== r.status) { r.status = st; if (db && r._id) db.doc("runs/" + r._id).update({ status: st }).catch(() => {}); }
-      } catch (err) { if (err?.code === "not_in_manifest" || err?.code === "blocked_by_policy") { $("runsErr").hidden = false; $("runsErr").textContent = "Run status isn't available on this page for your account; open each session to see it."; break; } }
-    }
-    renderRuns();
-  }
-  $("refreshRuns").addEventListener("click", refreshStatuses);
   $("refreshCredits").addEventListener("click", loadCredits);
 
   // ---------- settings ----------
@@ -505,13 +491,8 @@ Finish as CLAUDE.md section 5 says: upload with make_batch.py upload, commit the
   });
   claude.use("mcp").then(m => {
     mcp = m;
-    if (!mcp) { $("balSub").textContent = "Connectors aren't available in this view."; canCreate = false; return; }
-    mcp.listTools().then(r => {
-      const ccr = (r.servers || []).find(s => s.server === CCR);
-      if (!ccr || (ccr.tools && ccr.tools.length && !ccr.tools.some(t => t.name === "create_session"))) canCreate = false;
-    }).catch(() => {});
+    if (!mcp) { $("balSub").textContent = "Connectors aren't available in this view."; return; }
     loadCredits();
-    setTimeout(refreshStatuses, 1500);
   });
 })();
 </script>
