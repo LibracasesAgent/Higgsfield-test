@@ -14,7 +14,9 @@ callout lines, paper and stickers do the work. Layout "poster" in brand_statics 
   poster    a printed street poster: a big bold question, the bag, one line, the % sticker
 
 Spec keys: look, photo (a white-backdrop packshot), word (bigword / letter), headline, sub, points [{x, y, text}] (callout: x, y are
-fractions of the bag's box), ticks [3 short lines] (split), pct, bg / accent / ink (RGB) or palette (name in PALETTES), brand.
+fractions of the bag's box), ticks [3 short lines] (split), pct, bg / accent / ink (RGB) or palette (name in PALETTES), brand;
+bigword / poster also take sticker_r, sticker_xy [x, y] (the sticker's centre as fractions of the page: set where it clears the
+bag and its strap) and bag_scale (a smaller bag box, default 1.0) (B080 QA 2026-12-17: stickers sat on the strap ring).
 """
 import math
 import os
@@ -328,13 +330,16 @@ def bigword(a, bag, W, H):
     sh_ = len(l2) * int(sum(f2.getmetrics()) * 1.2) + 14 if l2 else 0
     bottom = H - 80 - hh - sh_ - 40
     top = y0 + 0.40 * (word_bottom - y0)
-    box = place(c, bag, W / 2, bottom, W - 220, bottom - top)
+    k_ = float(a.get("bag_scale") or 1.0)           # (B080 QA 2026-12-17: a smaller bag leaves room for the sticker off its strap)
+    box = place(c, bag, W / 2, bottom, (W - 220) * k_, (bottom - top) * k_)
     y = draw_lines(d, ls, fh, ink, W / 2, H - 80 - hh - sh_, align="center")
     if l2:                                          # (QA 2026-12-08: the sub was dropped)
         draw_lines(d, l2, f2, tone(ink, -0.15) if sum(ink) > 380 else tone(ink, 0.3), W / 2, y + 14, align="center", lh=1.2)
     if offer(a):                                    # (beside the strap at the bag's upper corner: never on its handle rings)
         r_ = int(a.get("sticker_r", 106))           # (B075 QA 2026-12-15: 106 was the batch's smallest offer)
-        sticker(c, min(box[2] + 10, W - 24 - r_), box[1] + 0.12 * (box[3] - box[1]), r_, offer(a), acc, bg, angle=-12)
+        sx_, sy_ = ((a["sticker_xy"][0] * W, a["sticker_xy"][1] * H) if a.get("sticker_xy") else   # (B080 QA: never over the bag)
+                    (min(box[2] + 10, W - 24 - r_), box[1] + 0.12 * (box[3] - box[1])))
+        sticker(c, sx_, sy_, r_, offer(a), acc, bg, angle=-12)
     return c
 
 
@@ -618,16 +623,19 @@ def poster(a, bag, W, H):
     sub = (a.get("sub") or "").upper()
     f2 = fit_one(d, sub, ANTON, 84, W - 160) if sub else None
     bottom = H - 105 - (f2.size * 1.2 if f2 else 0) - 14
-    gap = (bottom - y - 12) - fit_h(bag, W - 220, bottom - y - 12).height   # (B073 QA 2026-12-15: a wide bag under a one-line
-    box = place(c, bag, W / 2, bottom - 0.5 * max(0, gap), W - 220, bottom - y - 12)  # headline left a third of the page empty above it)
+    k_ = float(a.get("bag_scale") or 1.0)           # (B080 QA 2026-12-17: a smaller bag leaves room for the sticker off its strap)
+    gap = (bottom - y - 12) - fit_h(bag, (W - 220) * k_, (bottom - y - 12) * k_).height   # (B073 QA 2026-12-15: a wide bag under a one-line
+    box = place(c, bag, W / 2, bottom - 0.5 * max(0, gap), (W - 220) * k_, (bottom - y - 12) * k_)  # headline left a third of the page empty above it)
     if f2:
         xy = ((W - tw(d, sub, f2)) / 2, H - 105 - f2.size * 1.05)
         d.text(xy, sub, font=f2, fill=ink)
         if bs.TRACK[0]:
             bs.note("text", d.textbbox(xy, sub, font=f2), label=sub)
     if offer(a):
-        cx, cy = clear_spot(bag, box, 128, W, top=y + 4, bottom=H - 105 - (f2.size * 1.2 if f2 else 0))
-        sticker(c, cx, cy, 128, offer(a), acc, (255, 255, 255) if sum(acc) < 450 else bg, angle=12)   # (B070: white on a cream accent was unreadable)
+        r_ = int(a.get("sticker_r", 128))
+        cx, cy = ((a["sticker_xy"][0] * W, a["sticker_xy"][1] * H) if a.get("sticker_xy") else   # (B080 QA: never over the bag)
+                  clear_spot(bag, box, r_, W, top=y + 4, bottom=H - 105 - (f2.size * 1.2 if f2 else 0)))
+        sticker(c, cx, cy, r_, offer(a), acc, (255, 255, 255) if sum(acc) < 450 else bg, angle=12)   # (B070: white on a cream accent was unreadable)
     brand(d, W, H - 64, ink)
     return c
 
