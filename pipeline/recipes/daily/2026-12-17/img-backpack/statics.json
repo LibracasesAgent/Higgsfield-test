@@ -1,0 +1,196 @@
+{
+ "ads": [
+  {
+   "layout": "ad",
+   "photo": "ai/AS01.png",
+   "format": "train_seat",
+   "words": [
+    "Backpack on the train. Tote at your desk.",
+    "50% OFF"
+   ],
+   "headline": "Backpack on the train. Tote at your desk.",
+   "name": "LC_261217_2In1ConvertibleBackpack_Christmas_B079_S01_trainseat",
+   "ai": {
+    "id": "AS01",
+    "scene": "p00_s01_train_seat",
+    "colour": "Brown",
+    "format": "train_seat"
+   }
+  },
+  {
+   "look": "poster",
+   "headline": "Backpack or tote?",
+   "sub": "Both. Crossbody too.",
+   "palette": "cream",
+   "layout": "poster",
+   "photo": "site/2_in_1_convertible_backp_colour_wine_red.jpg",
+   "name": "LC_261217_2In1ConvertibleBackpack_Christmas_B079_S02_posterposter",
+   "pct": 50
+  },
+  {
+   "layout": "ad",
+   "photo": "ai/AS02.png",
+   "format": "sun_ledge",
+   "words": [
+    "One bag. Backpack, tote or crossbody.",
+    "50% OFF"
+   ],
+   "headline": "One bag. Backpack, tote or crossbody.",
+   "name": "LC_261217_2In1ConvertibleBackpack_Christmas_B079_S03_sunledge",
+   "ai": {
+    "id": "AS02",
+    "scene": "p00_s03_sun_ledge",
+    "colour": "Blue Green",
+    "format": "sun_ledge"
+   }
+  },
+  {
+   "look": "bigpct",
+   "headline": "On your back. In hand. Or crossbody.",
+   "palette": "red",
+   "layout": "poster",
+   "photo": "site/2_in_1_convertible_backp_colour_black.jpg",
+   "name": "LC_261217_2In1ConvertibleBackpack_Christmas_B079_S04_posterbigpct",
+   "pct": 50
+  },
+  {
+   "layout": "ad",
+   "photo": "ai/AS03.png",
+   "format": "window_desk",
+   "words": [
+    "Your laptop fits. It still looks this good.",
+    "50% OFF"
+   ],
+   "headline": "Your laptop fits. It still looks this good.",
+   "name": "LC_261217_2In1ConvertibleBackpack_Christmas_B079_S05_windowdesk",
+   "ai": {
+    "id": "AS03",
+    "scene": "p00_s05_window_desk",
+    "colour": "Brown",
+    "format": "window_desk"
+   }
+  },
+  {
+   "layout": "poster",
+   "look": "callout",
+   "photo": "site/2_in_1_convertible_backp_colour_black.jpg",
+   "headline": "Laptop, phone and keys?",
+   "sub": "All in one bag.",
+   "palette": "cream",
+   "pct": 50,
+   "margin": 140,
+   "pill_size": 64,
+   "name": "LC_261217_2In1ConvertibleBackpack_Christmas_B079_S06_postercallout"
+  },
+  {
+   "look": "poster",
+   "headline": "Will your laptop fit?",
+   "sub": "Yes. Phone and keys too.",
+   "palette": "butter",
+   "layout": "poster",
+   "photo": "site/2_in_1_convertible_backp_colour_blue_green.jpg",
+   "name": "LC_261217_2In1ConvertibleBackpack_Christmas_B079_S07_posterposter",
+   "pct": 50
+  },
+  {
+   "look": "paper",
+   "headline": "Work laptop? It fits.",
+   "palette": "snow",
+   "layout": "poster",
+   "photo": "site/2_in_1_convertible_backp_colour_wine_red.jpg",
+   "name": "LC_261217_2In1ConvertibleBackpack_Christmas_B079_S08_posterpaper",
+   "pct": 50
+  },
+  {
+   "layout": "ad",
+   "photo": "ai/AS05.png",
+   "format": "rain_window",
+   "words": [
+    "Rainy day? This leather is water-resistant.",
+    "50% OFF"
+   ],
+   "headline": "Rainy day? This leather is water-resistant.",
+   "name": "LC_261217_2In1ConvertibleBackpack_Christmas_B079_S09_rainwindow",
+   "ai": {
+    "id": "AS05",
+    "scene": "p00_s09_rain_window",
+    "colour": "Black",
+    "format": "rain_window"
+   }
+  },
+  {
+   "layout": "poster",
+   "look": "split",
+   "photo": "site/2_in_1_convertible_backp_colour_wine_red.jpg",
+   "headline": "Caught in the rain?",
+   "sub": "It's water-resistant.",
+   "word": "BACKPACK",
+   "palette": "cream",
+   "pct": 50,
+   "name": "LC_261217_2In1ConvertibleBackpack_Christmas_B079_S10_postersplit"
+  },
+  {
+   "layout": "poster",
+   "look": "callout",
+   "photo": "site/2_in_1_convertible_backp_colour_brown.jpg",
+   "headline": "Rainy commute?",
+   "sub": "It's water-resistant.",
+   "palette": "snow",
+   "pct": 50,
+   "margin": 140,
+   "pill_size": 64,
+   "name": "LC_261217_2In1ConvertibleBackpack_Christmas_B079_S11_postercallout"
+  },
+  {
+   "look": "bigword",
+   "headline": "Rain on the way? This leather is water-resistant.",
+   "sub": "A soft leather backpack.",
+   "word": "RAIN",
+   "palette": "sage",
+   "layout": "poster",
+   "photo": "site/2_in_1_convertible_backp_colour_blue_green.jpg",
+   "name": "LC_261217_2In1ConvertibleBackpack_Christmas_B079_S12_posterbigword",
+   "pct": 50
+  },
+  {
+   "layout": "poster",
+   "look": "bigpct",
+   "photo": "site/2_in_1_convertible_backp_colour_blue_green.jpg",
+   "headline": "Gift for her? The matching pouch is free.",
+   "palette": "cranberry",
+   "pct": 50,
+   "name": "LC_261217_2In1ConvertibleBackpack_Christmas_B079_S13_posterbigpct"
+  },
+  {
+   "layout": "poster",
+   "look": "split",
+   "photo": "site/2_in_1_convertible_backp_colour_wine_red.jpg",
+   "headline": "For her.",
+   "sub": "Free matching pouch included.",
+   "word": "BACKPACK",
+   "palette": "butter",
+   "pct": 50,
+   "name": "LC_261217_2In1ConvertibleBackpack_Christmas_B079_S14_postersplit"
+  },
+  {
+   "look": "paper",
+   "headline": "For her. Free pouch included.",
+   "palette": "blush",
+   "layout": "poster",
+   "photo": "site/2_in_1_convertible_backp_colour_brown.jpg",
+   "name": "LC_261217_2In1ConvertibleBackpack_Christmas_B079_S15_posterpaper",
+   "pct": 50
+  },
+  {
+   "look": "bigword",
+   "headline": "A gift for her. Free matching pouch.",
+   "word": "GIFT",
+   "palette": "pine",
+   "layout": "poster",
+   "photo": "site/2_in_1_convertible_backp_colour_wine_red.jpg",
+   "name": "LC_261217_2In1ConvertibleBackpack_Christmas_B079_S16_posterbigword",
+   "pct": 50
+  }
+ ],
+ "card_photos": []
+}

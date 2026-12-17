@@ -1,0 +1,128 @@
+{
+ "pass": false,
+ "batch": "B081",
+ "product": "PU Leather Tote Bag",
+ "checks": "make_batch.py check: ok (0 problems); batch_repeats: [] (first batch of this product, no earlier statics); every word read by eye + tesseract; every bag compared with the site packshots in site/; ad_copy.csv: lengths, US English, no dates, no prices, no urgency checked",
+ "blocking": [
+  "S01: 'This whole stack fits inside.' (headline) points at a stack the picture does not show: the poster shows only the bag, so a stranger can't tell what 'this stack' is. The line was written for the AS01 still (pending accept, and AS01 has the same canvas problem as S07). Fix: reword the poster line, e.g. 'Notebooks, headphones, makeup bag. All inside.', then render --only S01.",
+  "S07: the AI white tote (AS04) reads as a matte woven canvas/cotton tote, not the product's smooth, slightly glossy cream PU leather (compare site/libra_classy_tote_bag_04.jpg; the gate also found 0 feature inliers). That makes it look like another product, and S05 in this same batch labels a canvas tote 'BULKY TOTE'. Fix: remake AS04 once from the White packshot with the scene asking for smooth cream PU leather with a soft sheen (or a Black packshot), look at it at full size, or ship the poster fallback; then render --only S07."
+ ],
+ "batch_notes": [
+  "12 of 16 statics are the same brown packshot in near-identical poster layouts (bigword x5: S01 S02 S03 S10 S16; bigpct x3: S06 S09 S11; paper x2: S04 S12). Not a rule break, but Meta may group them as one ad; the Black and White packshots are unused on posters.",
+  "AI scenes S05, S14, S15 (Black) are faithful to the real tote (one strap, patch-pocket seam, blank leather tab).",
+  "Ad copy matches each project's story; 'free shipping' (S01-S04, S13-S16) is the store-wide policy in PLAYBOOK section 1, so it is backed.",
+  "qa/report.json still has 4 rows for files that no longer exist (S01_postersplit, S02_postersplit, S02_postercallout, S13_posterpaper); harmless, because upload reads plan.json.",
+  "Plan warning stands: no value static in this batch (keep_winners)."
+ ],
+ "files": {
+  "LC_261217_ToteBag_Christmas_B081_S01_posterbigword": {
+   "ok": false,
+   "problems": [
+    "'This whole stack fits inside.' (headline) points at a stack the picture does not show: the poster shows only the bag, so a stranger can't tell what 'this stack' is. The line was written for the AS01 still (pending accept, and AS01 has the same canvas problem as S07). Fix: reword the poster line, e.g. 'Notebooks, headphones, makeup bag. All inside.', then render --only S01."
+   ],
+   "soft": [
+    "the sticker hides part of the 'D' of the decorative INSIDE"
+   ]
+  },
+  "LC_261217_ToteBag_Christmas_B081_S02_posterbigword": {
+   "ok": true,
+   "problems": [],
+   "soft": []
+  },
+  "LC_261217_ToteBag_Christmas_B081_S03_posterbigword": {
+   "ok": true,
+   "problems": [],
+   "soft": []
+  },
+  "LC_261217_ToteBag_Christmas_B081_S04_posterpaper": {
+   "ok": true,
+   "problems": [],
+   "soft": []
+  },
+  "LC_261217_ToteBag_Christmas_B081_S05_compare": {
+   "ok": true,
+   "problems": [],
+   "soft": [
+    "no LIBRA CASES wordmark on the AI ad"
+   ]
+  },
+  "LC_261217_ToteBag_Christmas_B081_S06_posterbigpct": {
+   "ok": true,
+   "problems": [],
+   "soft": [
+    "same bigpct layout and brown packshot as S09 and S11"
+   ]
+  },
+  "LC_261217_ToteBag_Christmas_B081_S07_wallpegstill": {
+   "ok": false,
+   "problems": [
+    "the AI white tote (AS04) reads as a matte woven canvas/cotton tote, not the product's smooth, slightly glossy cream PU leather (compare site/libra_classy_tote_bag_04.jpg; the gate also found 0 feature inliers). That makes it look like another product, and S05 in this same batch labels a canvas tote 'BULKY TOTE'. Fix: remake AS04 once from the White packshot with the scene asking for smooth cream PU leather with a soft sheen (or a Black packshot), look at it at full size, or ship the poster fallback; then render --only S07."
+   ],
+   "soft": []
+  },
+  "LC_261217_ToteBag_Christmas_B081_S08_postercallout": {
+   "ok": true,
+   "problems": [],
+   "soft": [
+    "handwritten callouts 'soft PU leather' / 'a timeless shape' are small at phone size"
+   ]
+  },
+  "LC_261217_ToteBag_Christmas_B081_S09_posterbigpct": {
+   "ok": true,
+   "problems": [],
+   "soft": [
+    "same bigpct layout and brown packshot as S06 and S11"
+   ]
+  },
+  "LC_261217_ToteBag_Christmas_B081_S10_posterbigword": {
+   "ok": true,
+   "problems": [],
+   "soft": [
+    "brown bag on dark red is low contrast; faint grey cutout line under the bag"
+   ]
+  },
+  "LC_261217_ToteBag_Christmas_B081_S11_posterbigpct": {
+   "ok": true,
+   "problems": [],
+   "soft": [
+    "same bigpct layout and brown packshot as S06 and S09"
+   ]
+  },
+  "LC_261217_ToteBag_Christmas_B081_S12_posterpaper": {
+   "ok": true,
+   "problems": [],
+   "soft": []
+  },
+  "LC_261217_ToteBag_Christmas_B081_S13_postersplit": {
+   "ok": true,
+   "problems": [],
+   "soft": []
+  },
+  "LC_261217_ToteBag_Christmas_B081_S14_colorcard": {
+   "ok": true,
+   "problems": [],
+   "soft": [
+    "no LIBRA CASES wordmark"
+   ]
+  },
+  "LC_261217_ToteBag_Christmas_B081_S15_numerals": {
+   "ok": true,
+   "problems": [],
+   "soft": [
+    "the bag hides most of the giant '0'; 50% still reads with OFF beside it",
+    "no LIBRA CASES wordmark"
+   ]
+  },
+  "LC_261217_ToteBag_Christmas_B081_S16_posterbigword": {
+   "ok": true,
+   "problems": [],
+   "soft": [
+    "faint grey cutout line under the bag on the green"
+   ]
+  }
+ },
+ "pending_owner_accept_heads_up": {
+  "AS01 (S01), AS06 (S10), AS07 (S13) - white totes": "do NOT accept as they are: all three show the same matte canvas look as AS04 (and AS06 also failed the color check). Keep the posters, or remake one with smooth PU leather.",
+  "AS02 (S02 flat lay), AS05 (S09 library)": "Black tote, look fine on qa/ai_stills.jpg; OK to accept if the owner agrees"
+ }
+}

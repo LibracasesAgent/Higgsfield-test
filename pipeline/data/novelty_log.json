@@ -1,5 +1,105 @@
 {
  "products": {
+  "2-in-1-convertible-backpack": {
+   "batches": [
+    {
+     "clips": [],
+     "date": "2026-12-17",
+     "name": "B079 – 2026-12-17 – 2-in-1 Convertible Backpack Christmas – 16 statics",
+     "statics": [
+      {
+       "caption": "Backpack on the train. Tote at your desk.",
+       "colour": "Brown",
+       "format": "train_seat",
+       "layout": "ad",
+       "scene": "p00_s01_train_seat"
+      },
+      {
+       "caption": "Backpack or tote?",
+       "layout": "poster",
+       "photo": "2_in_1_convertible_backp_colour_wine_red.jpg"
+      },
+      {
+       "caption": "One bag. Backpack, tote or crossbody.",
+       "colour": "Blue Green",
+       "format": "sun_ledge",
+       "layout": "ad",
+       "scene": "p00_s03_sun_ledge"
+      },
+      {
+       "caption": "On your back. In hand. Or crossbody.",
+       "layout": "poster",
+       "photo": "2_in_1_convertible_backp_colour_black.jpg"
+      },
+      {
+       "caption": "Your laptop fits. It still looks this good.",
+       "colour": "Brown",
+       "format": "window_desk",
+       "layout": "ad",
+       "scene": "p00_s05_window_desk"
+      },
+      {
+       "caption": "Laptop, phone and keys?",
+       "layout": "poster",
+       "photo": "2_in_1_convertible_backp_colour_black.jpg"
+      },
+      {
+       "caption": "Will your laptop fit?",
+       "layout": "poster",
+       "photo": "2_in_1_convertible_backp_colour_blue_green.jpg"
+      },
+      {
+       "caption": "Work laptop? It fits.",
+       "layout": "poster",
+       "photo": "2_in_1_convertible_backp_colour_wine_red.jpg"
+      },
+      {
+       "caption": "Rainy day? This leather is water-resistant.",
+       "colour": "Black",
+       "format": "rain_window",
+       "layout": "ad",
+       "scene": "p00_s09_rain_window"
+      },
+      {
+       "caption": "Caught in the rain?",
+       "layout": "poster",
+       "photo": "2_in_1_convertible_backp_colour_wine_red.jpg"
+      },
+      {
+       "caption": "Rainy commute?",
+       "layout": "poster",
+       "photo": "2_in_1_convertible_backp_colour_brown.jpg"
+      },
+      {
+       "caption": "Rain on the way? This leather is water-resistant.",
+       "layout": "poster",
+       "photo": "2_in_1_convertible_backp_colour_blue_green.jpg"
+      },
+      {
+       "caption": "Gift for her? The matching pouch is free.",
+       "layout": "poster",
+       "photo": "2_in_1_convertible_backp_colour_blue_green.jpg"
+      },
+      {
+       "caption": "For her.",
+       "layout": "poster",
+       "photo": "2_in_1_convertible_backp_colour_wine_red.jpg"
+      },
+      {
+       "caption": "For her. Free pouch included.",
+       "layout": "poster",
+       "photo": "2_in_1_convertible_backp_colour_brown.jpg"
+      },
+      {
+       "caption": "A gift for her. Free matching pouch.",
+       "layout": "poster",
+       "photo": "2_in_1_convertible_backp_colour_wine_red.jpg"
+      }
+     ],
+     "videos": []
+    }
+   ]
+  },
   "hobo-2-0": {
    "batches": [
     {
@@ -6890,6 +6990,99 @@
     }
    ]
   },
+  "medium-hobo-crossbody-bag": {
+   "batches": [
+    {
+     "clips": [],
+     "date": "2026-12-17",
+     "name": "B080 – 2026-12-17 – Medium Hobo Crossbody Bag Christmas – 16 statics",
+     "statics": [
+      {
+       "caption": "Your daily essentials fit. No bulk.",
+       "layout": "studio",
+       "photo": "medium_hobo_crossbody_ba_colour_brown.jpg"
+      },
+      {
+       "caption": "Not a tote. Not a clutch. Just right.",
+       "colour": "Dark Grey",
+       "format": "size_tag",
+       "layout": "ad",
+       "scene": "p00_s02_size_tag"
+      },
+      {
+       "caption": "Made for every day.",
+       "layout": "poster",
+       "photo": "medium_hobo_crossbody_ba_colour_black.jpg"
+      },
+      {
+       "caption": "Not too big. Not too small.",
+       "layout": "poster",
+       "photo": "medium_hobo_crossbody_ba_colour_brown.jpg"
+      },
+      {
+       "caption": "Keys and card, right in front.",
+       "layout": "poster",
+       "photo": "medium_hobo_crossbody_ba_colour_brown.jpg"
+      },
+      {
+       "caption": "Digging for your card again?",
+       "layout": "poster",
+       "photo": "medium_hobo_crossbody_ba_colour_red.jpg"
+      },
+      {
+       "caption": "At the register? Card's in the front pocket.",
+       "layout": "poster",
+       "photo": "medium_hobo_crossbody_ba_colour_red.jpg"
+      },
+      {
+       "caption": "Goes with whatever you wear.",
+       "layout": "studio",
+       "photo": "medium_hobo_crossbody_ba_colour_black.jpg"
+      },
+      {
+       "caption": "Seven colors. Which one is you?",
+       "colour": "Red",
+       "format": "swatch_stack",
+       "layout": "ad",
+       "scene": "p00_s10_swatch_stack"
+      },
+      {
+       "caption": "Soft pink, easy to wear.",
+       "layout": "poster",
+       "photo": "medium_hobo_crossbody_ba_colour_dusty_rose.jpg"
+      },
+      {
+       "caption": "Black goes with everything.",
+       "layout": "poster",
+       "photo": "medium_hobo_crossbody_ba_colour_dark_blue.jpg"
+      },
+      {
+       "caption": "Needs nothing, she says? Give her this anyway.",
+       "layout": "poster",
+       "photo": "medium_hobo_crossbody_ba_colour_dark_grey.jpg"
+      },
+      {
+       "caption": "She needs nothing? Wrap this anyway.",
+       "colour": "Burgundy",
+       "format": "wrap_table",
+       "layout": "ad",
+       "scene": "p00_s14_wrap_table"
+      },
+      {
+       "caption": "For Mom, who asks for nothing.",
+       "layout": "poster",
+       "photo": "medium_hobo_crossbody_ba_colour_dusty_rose.jpg"
+      },
+      {
+       "caption": "Mom needs nothing? Get her this.",
+       "layout": "poster",
+       "photo": "medium_hobo_crossbody_ba_colour_brown.jpg"
+      }
+     ],
+     "videos": []
+    }
+   ]
+  },
   "silhouette-bag": {
    "batches": [
     {
@@ -7447,6 +7640,106 @@
        "format": "knolling_grid",
        "layout": "ad",
        "scene": "p00_s16_knolling_grid"
+      }
+     ],
+     "videos": []
+    }
+   ]
+  },
+  "tote-bag": {
+   "batches": [
+    {
+     "clips": [],
+     "date": "2026-12-17",
+     "name": "B081 – 2026-12-17 – Tote Bag Christmas – 16 statics",
+     "statics": [
+      {
+       "caption": "Notebooks, headphones, makeup bag. All inside.",
+       "layout": "poster",
+       "photo": "libra_classy_tote_bag_colour_brown.jpg"
+      },
+      {
+       "caption": "What fits in this tote?",
+       "layout": "poster",
+       "photo": "libra_classy_tote_bag_colour_brown.jpg"
+      },
+      {
+       "caption": "Fits your notebooks, headphones and makeup bag.",
+       "layout": "poster",
+       "photo": "libra_classy_tote_bag_colour_brown.jpg"
+      },
+      {
+       "caption": "Notebooks, makeup? All in.",
+       "layout": "poster",
+       "photo": "libra_classy_tote_bag_colour_brown.jpg"
+      },
+      {
+       "caption": "Holds a lot. Doesn't look it.",
+       "colour": "Black",
+       "format": "split_compare",
+       "layout": "ad",
+       "scene": "p00_s05_split_compare"
+      },
+      {
+       "caption": "Holds a lot. Never looks bulky.",
+       "layout": "poster",
+       "photo": "libra_classy_tote_bag_colour_brown.jpg"
+      },
+      {
+       "caption": "Packed full. You'd never know.",
+       "colour": "White",
+       "format": "wall_peg_still",
+       "layout": "ad",
+       "scene": "p00_s07_wall_peg_still"
+      },
+      {
+       "caption": "Fits a lot. Still looks neat.",
+       "layout": "poster",
+       "photo": "libra_classy_tote_bag_colour_brown.jpg"
+      },
+      {
+       "caption": "From class to dinner, one tote.",
+       "layout": "poster",
+       "photo": "libra_classy_tote_bag_colour_brown.jpg"
+      },
+      {
+       "caption": "Work bag by day. Dinner bag by night.",
+       "layout": "poster",
+       "photo": "libra_classy_tote_bag_colour_brown.jpg"
+      },
+      {
+       "caption": "One tote for class, work and nights out.",
+       "layout": "poster",
+       "photo": "libra_classy_tote_bag_colour_brown.jpg"
+      },
+      {
+       "caption": "Dinner after work? Same tote.",
+       "layout": "poster",
+       "photo": "libra_classy_tote_bag_colour_brown.jpg"
+      },
+      {
+       "caption": "For the friend who carries it all.",
+       "layout": "poster",
+       "photo": "libra_classy_tote_bag_colour_brown.jpg"
+      },
+      {
+       "caption": "Black, white or brown? Pick her color.",
+       "colour": "Black",
+       "format": "color_card",
+       "layout": "ad",
+       "scene": "p00_s14_color_card"
+      },
+      {
+       "caption": "A gift she'll use every day.",
+       "colour": "Black",
+       "format": "giant_numerals",
+       "layout": "ad",
+       "scene": "p00_s15_giant_numerals"
+      },
+      {
+       "caption": "For work, school and nights out.",
+       "layout": "poster",
+       "photo": "libra_classy_tote_bag_colour_brown.jpg"
       }
      ],
      "videos": []

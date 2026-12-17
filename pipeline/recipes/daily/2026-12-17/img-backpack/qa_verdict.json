@@ -1,0 +1,129 @@
+{
+ "pass": false,
+ "batch": "B079",
+ "product": "2-in-1 Convertible Backpack",
+ "checks": "make_batch.py check: ok (0 problems); batch_repeats: [] (first batch of this product, no earlier statics); every word read by eye + tesseract; every bag compared with the site packshots in site/; ad_copy.csv: lengths, US English, no dates, no prices, no urgency checked",
+ "blocking": [
+  "S11: 'Rain beads up.' (headline, top) is set over a dry studio packshot: the picture shows no rain and no beading, so the line and the picture say different things (STORY_SYSTEM 4), and 'beads up' is a property the product facts do not state (facts: 'water-resistant' only). The line was written for the AS07 water-drop macro that was rejected by eye; the poster fallback kept it. Fix: reword the poster line to what the facts and a packshot carry (e.g. 'Rainy commute? It's water-resistant.' without repeating S10's 'Caught in the rain?'), then render --only S11."
+ ],
+ "batch_notes": [
+  "4 of 16 are AI scenes (S01, S03, S05, S09), all faithful to the real backpack (perforation stripes, two gold front zips, bear charm + pom-pom, woven crossbody strap); 12 are 2D posters of the site packshots.",
+  "Offer: '50% OFF' on all 16; the free matching pouch is in the words only on S13-S16 (all four show the pouch) and in every ad's headline_2 ('50% Off + Free Matching Pouch').",
+  "Ad copy matches each image project's story (convertible / laptop / rain / gift); all lengths within limits; no dates, prices or urgency.",
+  "Plan warning stands: no value static in this batch (keep_winners)."
+ ],
+ "files": {
+  "LC_261217_2In1ConvertibleBackpack_Christmas_B079_S01_trainseat": {
+   "ok": true,
+   "problems": [],
+   "soft": [
+    "AI still dropped the matching pouch (the reference packshot has it); words don't name the pouch, so OK",
+    "no LIBRA CASES wordmark on the AI ad"
+   ]
+  },
+  "LC_261217_2In1ConvertibleBackpack_Christmas_B079_S02_posterposter": {
+   "ok": true,
+   "problems": [],
+   "soft": []
+  },
+  "LC_261217_2In1ConvertibleBackpack_Christmas_B079_S03_sunledge": {
+   "ok": true,
+   "problems": [],
+   "soft": [
+    "AI teal is a little more saturated than the site's Blue Green; shape, zips, charm, strap match",
+    "no LIBRA CASES wordmark"
+   ]
+  },
+  "LC_261217_2In1ConvertibleBackpack_Christmas_B079_S04_posterbigpct": {
+   "ok": true,
+   "problems": [],
+   "soft": [
+    "headline wraps awkwardly: 'On your back, in / hand or crossbody.'",
+    "thin white cutout fringe under the bag where the strap meets the bottom (visible on the red)"
+   ]
+  },
+  "LC_261217_2In1ConvertibleBackpack_Christmas_B079_S05_windowdesk": {
+   "ok": true,
+   "problems": [],
+   "soft": [
+    "no LIBRA CASES wordmark"
+   ]
+  },
+  "LC_261217_2In1ConvertibleBackpack_Christmas_B079_S06_postercallout": {
+   "ok": true,
+   "problems": [],
+   "soft": [
+    "callout look with no callouts; bag about half the frame with an empty band top right"
+   ]
+  },
+  "LC_261217_2In1ConvertibleBackpack_Christmas_B079_S07_posterposter": {
+   "ok": true,
+   "problems": [],
+   "soft": []
+  },
+  "LC_261217_2In1ConvertibleBackpack_Christmas_B079_S08_posterpaper": {
+   "ok": true,
+   "problems": [],
+   "soft": [
+    "sticky note touches the end of the crossbody strap"
+   ]
+  },
+  "LC_261217_2In1ConvertibleBackpack_Christmas_B079_S09_rainwindow": {
+   "ok": true,
+   "problems": [],
+   "soft": [
+    "no LIBRA CASES wordmark"
+   ]
+  },
+  "LC_261217_2In1ConvertibleBackpack_Christmas_B079_S10_postersplit": {
+   "ok": true,
+   "problems": [],
+   "soft": [
+    "wine-red bag on the red half is low contrast; white cutout sliver between pouch and bag bottom"
+   ]
+  },
+  "LC_261217_2In1ConvertibleBackpack_Christmas_B079_S11_postercallout": {
+   "ok": false,
+   "problems": [
+    "'Rain beads up.' (headline, top) is set over a dry studio packshot: the picture shows no rain and no beading, so the line and the picture say different things (STORY_SYSTEM 4), and 'beads up' is a property the product facts do not state (facts: 'water-resistant' only). The line was written for the AS07 water-drop macro that was rejected by eye; the poster fallback kept it. Fix: reword the poster line to what the facts and a packshot carry (e.g. 'Rainy commute? It's water-resistant.' without repeating S10's 'Caught in the rain?'), then render --only S11."
+   ],
+   "soft": []
+  },
+  "LC_261217_2In1ConvertibleBackpack_Christmas_B079_S12_posterbigword": {
+   "ok": true,
+   "problems": [],
+   "soft": []
+  },
+  "LC_261217_2In1ConvertibleBackpack_Christmas_B079_S13_posterbigpct": {
+   "ok": true,
+   "problems": [],
+   "soft": [
+    "white cutout sliver between the pouch and the bag bottom (red background)"
+   ]
+  },
+  "LC_261217_2In1ConvertibleBackpack_Christmas_B079_S14_postersplit": {
+   "ok": true,
+   "problems": [],
+   "soft": [
+    "'Comes with a matching pouch.' does not say it is free (S13/S15/S16 do); 'For her.' alone is a thin headline",
+    "wine-red bag on the black half is low contrast; empty yellow middle; white cutout sliver at the bottom"
+   ]
+  },
+  "LC_261217_2In1ConvertibleBackpack_Christmas_B079_S15_posterpaper": {
+   "ok": true,
+   "problems": [],
+   "soft": []
+  },
+  "LC_261217_2In1ConvertibleBackpack_Christmas_B079_S16_posterbigword": {
+   "ok": true,
+   "problems": [],
+   "soft": [
+    "white cutout sliver between the pouch and the bag bottom (green background)"
+   ]
+  }
+ },
+ "pending_owner_accept_heads_up": {
+  "AS04 (S06 flat lay)": "looks fine on qa/ai_stills.jpg (bag whole, laptop/phone/keys); OK to accept if the owner agrees",
+  "AS06 (S10 cafe awning)": "looks fine on qa/ai_stills.jpg; OK to accept if the owner agrees"
+ }
+}

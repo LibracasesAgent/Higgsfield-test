@@ -1,0 +1,204 @@
+{
+ "ads": [
+  {
+   "look": "bigword",
+   "palette": "cream",
+   "word": "INSIDE",
+   "headline": "Notebooks, headphones, makeup bag. All inside.",
+   "layout": "poster",
+   "photo": "site/libra_classy_tote_bag_colour_brown.jpg",
+   "pct": 50,
+   "name": "LC_261217_ToteBag_Christmas_B081_S01_posterbigword"
+  },
+  {
+   "look": "bigword",
+   "palette": "blush",
+   "word": "FITS",
+   "headline": "What fits in this tote?",
+   "sub": "Notebooks, headphones and your whole makeup bag.",
+   "layout": "poster",
+   "photo": "site/libra_classy_tote_bag_colour_brown.jpg",
+   "pct": 50,
+   "name": "LC_261217_ToteBag_Christmas_B081_S02_posterbigword"
+  },
+  {
+   "look": "bigword",
+   "headline": "Fits your notebooks, headphones and makeup bag.",
+   "word": "ROOMY",
+   "palette": "butter",
+   "layout": "poster",
+   "photo": "site/libra_classy_tote_bag_colour_brown.jpg",
+   "name": "LC_261217_ToteBag_Christmas_B081_S03_posterbigword",
+   "pct": 50
+  },
+  {
+   "look": "paper",
+   "headline": "Notebooks, makeup? All in.",
+   "palette": "blush",
+   "layout": "poster",
+   "photo": "site/libra_classy_tote_bag_colour_brown.jpg",
+   "name": "LC_261217_ToteBag_Christmas_B081_S04_posterpaper",
+   "pct": 50
+  },
+  {
+   "layout": "ad",
+   "photo": "ai/AS03.png",
+   "format": "split_compare",
+   "words": [
+    "Holds a lot. Doesn't look it.",
+    "Bulky tote",
+    "Doesn't look bulky",
+    "50% OFF"
+   ],
+   "headline": "Holds a lot. Doesn't look it.",
+   "name": "LC_261217_ToteBag_Christmas_B081_S05_compare",
+   "ai": {
+    "id": "AS03",
+    "scene": "p00_s05_split_compare",
+    "colour": "Black",
+    "format": "split_compare"
+   }
+  },
+  {
+   "look": "bigpct",
+   "headline": "Holds a lot. Never looks bulky.",
+   "palette": "red",
+   "layout": "poster",
+   "photo": "site/libra_classy_tote_bag_colour_brown.jpg",
+   "name": "LC_261217_ToteBag_Christmas_B081_S06_posterbigpct",
+   "pct": 50
+  },
+  {
+   "layout": "ad",
+   "photo": "ai/AS04.png",
+   "format": "wall_peg_still",
+   "words": [
+    "Packed full. You'd never know.",
+    "50% OFF"
+   ],
+   "headline": "Packed full. You'd never know.",
+   "name": "LC_261217_ToteBag_Christmas_B081_S07_wallpegstill",
+   "ai": {
+    "id": "AS04",
+    "scene": "p00_s07_wall_peg_still",
+    "colour": "White",
+    "format": "wall_peg_still"
+   }
+  },
+  {
+   "look": "callout",
+   "headline": "Fits a lot. Still looks neat.",
+   "points": [
+    {
+     "x": 0.2,
+     "y": 0.8,
+     "text": "soft PU leather"
+    },
+    {
+     "x": 0.9,
+     "y": 0.6,
+     "text": "a timeless shape"
+    }
+   ],
+   "palette": "sage",
+   "layout": "poster",
+   "photo": "site/libra_classy_tote_bag_colour_brown.jpg",
+   "name": "LC_261217_ToteBag_Christmas_B081_S08_postercallout",
+   "pct": 50,
+   "pill_size": 62
+  },
+  {
+   "look": "bigpct",
+   "palette": "butter",
+   "headline": "From class to dinner, one tote.",
+   "layout": "poster",
+   "photo": "site/libra_classy_tote_bag_colour_brown.jpg",
+   "pct": 50,
+   "name": "LC_261217_ToteBag_Christmas_B081_S09_posterbigpct"
+  },
+  {
+   "look": "bigword",
+   "palette": "cranberry",
+   "word": "NIGHT",
+   "headline": "Work bag by day. Dinner bag by night.",
+   "layout": "poster",
+   "photo": "site/libra_classy_tote_bag_colour_brown.jpg",
+   "pct": 50,
+   "name": "LC_261217_ToteBag_Christmas_B081_S10_posterbigword"
+  },
+  {
+   "look": "bigpct",
+   "headline": "One tote for class, work and nights out.",
+   "palette": "snow",
+   "layout": "poster",
+   "photo": "site/libra_classy_tote_bag_colour_brown.jpg",
+   "name": "LC_261217_ToteBag_Christmas_B081_S11_posterbigpct",
+   "pct": 50
+  },
+  {
+   "look": "paper",
+   "headline": "Dinner after work? Same tote.",
+   "palette": "cream",
+   "layout": "poster",
+   "photo": "site/libra_classy_tote_bag_colour_brown.jpg",
+   "name": "LC_261217_ToteBag_Christmas_B081_S12_posterpaper",
+   "pct": 50
+  },
+  {
+   "look": "split",
+   "palette": "snow",
+   "word": "TOTE BAG",
+   "headline": "For the friend who carries it all.",
+   "layout": "poster",
+   "photo": "site/libra_classy_tote_bag_colour_brown.jpg",
+   "pct": 50,
+   "name": "LC_261217_ToteBag_Christmas_B081_S13_postersplit"
+  },
+  {
+   "layout": "ad",
+   "photo": "ai/AS08.png",
+   "format": "color_card",
+   "words": [
+    "Black, white or brown? Pick her color.",
+    "50% OFF"
+   ],
+   "headline": "Black, white or brown? Pick her color.",
+   "name": "LC_261217_ToteBag_Christmas_B081_S14_colorcard",
+   "ai": {
+    "id": "AS08",
+    "scene": "p00_s14_color_card",
+    "colour": "Black",
+    "format": "color_card"
+   }
+  },
+  {
+   "layout": "ad",
+   "photo": "ai/AS09.png",
+   "format": "giant_numerals",
+   "words": [
+    "50%",
+    "OFF",
+    "A gift she'll use every day."
+   ],
+   "headline": "A gift she'll use every day.",
+   "name": "LC_261217_ToteBag_Christmas_B081_S15_numerals",
+   "ai": {
+    "id": "AS09",
+    "scene": "p00_s15_giant_numerals",
+    "colour": "Black",
+    "format": "giant_numerals"
+   }
+  },
+  {
+   "look": "bigword",
+   "headline": "For work, school and nights out.",
+   "word": "GIFT",
+   "palette": "pine",
+   "layout": "poster",
+   "photo": "site/libra_classy_tote_bag_colour_brown.jpg",
+   "name": "LC_261217_ToteBag_Christmas_B081_S16_posterbigword",
+   "pct": 50
+  }
+ ],
+ "card_photos": []
+}

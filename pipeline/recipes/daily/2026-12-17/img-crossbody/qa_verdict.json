@@ -1,0 +1,141 @@
+{
+ "pass": false,
+ "batch": "B080",
+ "product": "Medium Hobo Crossbody Bag",
+ "checks": "make_batch.py check: ok (0 problems); batch_repeats: [] (first batch of this product, no earlier statics); every word read by eye + tesseract; every bag compared with the site packshots in site/; ad_copy.csv: lengths, US English, no dates, no prices, no urgency checked",
+ "blocking": [
+  "S04: the 50% sticker (top right) is printed over the bag's top-right corner and covers the right strap ring/tab, so the whole bag is not in view. Fix: re-render the poster with the 50% sticker clear of the bag and its strap (move it into the empty corner or scale the packshot down ~10%); Julian's rule: words never over the bag or its strap",
+  "S07: the 50% sticker (top left) is printed over the bag's top-left corner and covers the left strap ring, so the whole bag is not in view. Fix: re-render the poster with the 50% sticker clear of the bag and its strap (move it into the empty corner or scale the packshot down ~10%); Julian's rule: words never over the bag or its strap",
+  "S11: the 50% sticker (top right) is printed over the bag's top-right corner and covers the right strap ring/tab, so the whole bag is not in view. Fix: re-render the poster with the 50% sticker clear of the bag and its strap (move it into the empty corner or scale the packshot down ~10%); Julian's rule: words never over the bag or its strap",
+  "S12: the 50% sticker (top left) is printed over the bag's top-left corner and covers the left strap ring, so the whole bag is not in view. Fix: re-render the poster with the 50% sticker clear of the bag and its strap (move it into the empty corner or scale the packshot down ~10%); Julian's rule: words never over the bag or its strap",
+  "S13: the 50% sticker (top right) is printed over the bag's top-right corner and covers the right strap ring/tab, so the whole bag is not in view. Fix: re-render the poster with the 50% sticker clear of the bag and its strap (move it into the empty corner or scale the packshot down ~10%); Julian's rule: words never over the bag or its strap",
+  "S15: the bag is small: about 27% of the frame height (y 390-760 of 1350) with empty bands above (y 100-380) and below (y 900-1120); fails 'the bag whole and big, no empty space' (rulebook statics.art). Fix: scale the M-[bag]-M word and the bag up to fill the width (bag about half the height) and close the gaps, or ship AS09 (note card, bag big) if the owner accepts it, then render --only S15."
+ ],
+ "batch_notes": [
+  "One root cause for 5 blockers (S04, S07, S11, S12, S13): poster_statics puts the 50% sticker over the corner of this wide square packshot; tote/backpack stickers are clear.",
+  "AI scenes S02, S05, S10, S14 are faithful to the real bag (square pebbled body, front zip pocket, tassel pull, thin strap); S10's seven swatches match the seven colors.",
+  "Ad copy matches each project's story. Soft: S01-S04 primary_text_2 says 'The removable inner pouch also works on its own.': true per the site description, but the product notes say no photo shows the inner pouch and no static shows it.",
+  "Plan warning stands: no value static in this batch (keep_winners)."
+ ],
+ "files": {
+  "LC_261217_MediumHoboCrossbodyBag_Christmas_B080_S01_studio": {
+   "ok": true,
+   "problems": [],
+   "soft": [
+    "studio fallback for AS01 (pending owner accept)"
+   ]
+  },
+  "LC_261217_MediumHoboCrossbodyBag_Christmas_B080_S02_sizetag": {
+   "ok": true,
+   "problems": [],
+   "soft": [
+    "no LIBRA CASES wordmark on the AI ad"
+   ]
+  },
+  "LC_261217_MediumHoboCrossbodyBag_Christmas_B080_S03_postersplit": {
+   "ok": true,
+   "problems": [],
+   "soft": [
+    "checklist words (Errands / Outings / Travel days) are small at phone size"
+   ]
+  },
+  "LC_261217_MediumHoboCrossbodyBag_Christmas_B080_S04_posterbigword": {
+   "ok": false,
+   "problems": [
+    "the 50% sticker (top right) is printed over the bag's top-right corner and covers the right strap ring/tab, so the whole bag is not in view. Fix: re-render the poster with the 50% sticker clear of the bag and its strap (move it into the empty corner or scale the packshot down ~10%); Julian's rule: words never over the bag or its strap"
+   ],
+   "soft": []
+  },
+  "LC_261217_MediumHoboCrossbodyBag_Christmas_B080_S05_countermomen": {
+   "ok": true,
+   "problems": [],
+   "soft": [
+    "no LIBRA CASES wordmark"
+   ],
+   "held": "Content passes by eye (burgundy bag faithful, words right, no person). The file exists, but qa/report.json carries the hard flag 'face detected (1)': the detector hit is the blurred coffee grinder on the back shelf (x 672-734, y 437-506), not a face. upload skips S05 until the owner runs ai_gen.py accept for AS03 and S05 is re-rendered (static_qa then reads it as 'passed by eye')."
+  },
+  "LC_261217_MediumHoboCrossbodyBag_Christmas_B080_S06_postercallout": {
+   "ok": true,
+   "problems": [],
+   "soft": [
+    "handwritten callouts 'Front pocket' / 'Top zip' are small at phone size; the 'Top zip' dot points at an edge the packshot does not show open"
+   ]
+  },
+  "LC_261217_MediumHoboCrossbodyBag_Christmas_B080_S07_posterposter": {
+   "ok": false,
+   "problems": [
+    "the 50% sticker (top left) is printed over the bag's top-left corner and covers the left strap ring, so the whole bag is not in view. Fix: re-render the poster with the 50% sticker clear of the bag and its strap (move it into the empty corner or scale the packshot down ~10%); Julian's rule: words never over the bag or its strap"
+   ],
+   "soft": []
+  },
+  "LC_261217_MediumHoboCrossbodyBag_Christmas_B080_S08_posterbigpct": {
+   "ok": true,
+   "problems": [],
+   "soft": [
+    "white cutout patch under the bag's bottom-left corner, between the tassel and the base, visible on the dark green (x 180-240, y 1040-1060): clean the packshot matte"
+   ]
+  },
+  "LC_261217_MediumHoboCrossbodyBag_Christmas_B080_S09_studio": {
+   "ok": true,
+   "problems": [],
+   "soft": [
+    "studio fallback for AS05 (pending owner accept)"
+   ]
+  },
+  "LC_261217_MediumHoboCrossbodyBag_Christmas_B080_S10_swatchstack": {
+   "ok": true,
+   "problems": [],
+   "soft": [
+    "no LIBRA CASES wordmark"
+   ]
+  },
+  "LC_261217_MediumHoboCrossbodyBag_Christmas_B080_S11_posterbigword": {
+   "ok": false,
+   "problems": [
+    "the 50% sticker (top right) is printed over the bag's top-right corner and covers the right strap ring/tab, so the whole bag is not in view. Fix: re-render the poster with the 50% sticker clear of the bag and its strap (move it into the empty corner or scale the packshot down ~10%); Julian's rule: words never over the bag or its strap"
+   ],
+   "soft": []
+  },
+  "LC_261217_MediumHoboCrossbodyBag_Christmas_B080_S12_posterposter": {
+   "ok": false,
+   "problems": [
+    "the 50% sticker (top left) is printed over the bag's top-left corner and covers the left strap ring, so the whole bag is not in view. Fix: re-render the poster with the 50% sticker clear of the bag and its strap (move it into the empty corner or scale the packshot down ~10%); Julian's rule: words never over the bag or its strap"
+   ],
+   "soft": [
+    "headline names Black over a Dark Blue bag (resolved by the sub-line, but a stranger may pause)"
+   ]
+  },
+  "LC_261217_MediumHoboCrossbodyBag_Christmas_B080_S13_posterbigword": {
+   "ok": false,
+   "problems": [
+    "the 50% sticker (top right) is printed over the bag's top-right corner and covers the right strap ring/tab, so the whole bag is not in view. Fix: re-render the poster with the 50% sticker clear of the bag and its strap (move it into the empty corner or scale the packshot down ~10%); Julian's rule: words never over the bag or its strap"
+   ],
+   "soft": []
+  },
+  "LC_261217_MediumHoboCrossbodyBag_Christmas_B080_S14_wraptable": {
+   "ok": true,
+   "problems": [],
+   "soft": [
+    "no LIBRA CASES wordmark"
+   ]
+  },
+  "LC_261217_MediumHoboCrossbodyBag_Christmas_B080_S15_posterletter": {
+   "ok": false,
+   "problems": [
+    "the bag is small: about 27% of the frame height (y 390-760 of 1350) with empty bands above (y 100-380) and below (y 900-1120); fails 'the bag whole and big, no empty space' (rulebook statics.art). Fix: scale the M-[bag]-M word and the bag up to fill the width (bag about half the height) and close the gaps, or ship AS09 (note card, bag big) if the owner accepts it, then render --only S15."
+   ],
+   "soft": []
+  },
+  "LC_261217_MediumHoboCrossbodyBag_Christmas_B080_S16_posterpaper": {
+   "ok": true,
+   "problems": [],
+   "soft": [
+    "the packshot's white box shows faintly inside the polaroid frame"
+   ]
+  }
+ },
+ "pending_owner_accept_heads_up": {
+  "AS04 (S06 macro)": "do NOT accept: a macro of the front pocket that crops the bag (whole-bag rule; the backpack's AS07 macro was rejected for the same reason). Keep the S06 poster.",
+  "AS01 (S01 catch-all tray), AS05 (S09 outfit grid), AS09 (S15 note card)": "look fine on qa/ai_stills.jpg; accepting AS09 also resolves the S15 blocker"
+ }
+}

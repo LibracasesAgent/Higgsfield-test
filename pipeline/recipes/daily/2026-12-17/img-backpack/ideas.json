@@ -1,0 +1,348 @@
+{
+ "product": "2-in-1 Convertible Backpack",
+ "theme": "christmas",
+ "date": "2026-12-17",
+ "request": "Image ads only for the new bag (owner 2026-12-17: 'we need statics for these also, like how we did previously, the only-statics batch we did'): 4 image projects x 4 design variations = 16 statics, like B070-B075. Each project one story in 4 clearly different designs, each project unique; Christmas as a light touch in one project only (the gift, one prop or one line); no dates.",
+ "research": [
+  "Facts only from the libracases.com product page (product file facts): wear it 3 ways (backpack, tote or crossbody, convertible straps); fits a laptop, travel must-haves and daily essentials; soft, durable, water-resistant, scratch-resistant leather; a FREE matching pouch; 50% off ($52.50, was $105: no price figures on the images); colors Brown, Black, Blue Green, Wine Red. Ignored on purpose: the site's 'Ends Tonight' and 'Free Delivery' (no dates, no countdowns, no shipping line), 'built to last' and 'scratch-proof' (absolutes the rulebook refuses). No reviews of its own, no footage, no earlier batch, no performance data.",
+  "Packshots (site/ folder, looked at full size): Brown = _00 / colour_brown (with the pouch, cream woven strap), Black = _06 / colour_black (no pouch, brown-cream woven strap), Blue Green = _07 (with the pouch, grey woven strap), Wine Red = _08 (with the pouch, red woven strap); _09 is the Wine Red side view, _04 a front/side/back/bottom collage, _01 a worn photo with faces, _02/_03/_05 annotated collages: not used. The 'faces' flagged on _07/_08 are the teddy-bear charm, not a person. The bag: a structured backpack, top zip, two long gold zips down the front, a perforated center stripe, one top handle, two backpack straps, a woven crossbody strap on side clips, a fur pom-pom charm, a matching zip pouch with a wrist strap.",
+  "2D poster looks test-rendered with these packshots before choosing (scratchpad sheets): bigword, bigpct, poster and paper keep the bag big; split, callout and letter leave the bag small with empty space (the B070/B073 QA faults), so none of those three is used.",
+  "Winner transcripts read (raw172_H4, c9_V2, raw198_H5, raw139_H4): 172-H4's doubt and answer ('I thought a secure bag meant a tiny, cramped one. But this fits ... my laptop' + 'It looks nothing like a typical anti-theft bag ... It just looks like a beautiful leather hobo bag') is I02; c9_V2 / 198-H5's leather promise ('the leather is thick, sturdy' / 'quality leather that doesn't crack or peel') told as the rainy day is I03; Julian's own headline 'Looks expensive, works three ways' (2026-11-05) is I01; Julian's gifting angle + every winner's close (the % with a free matching extra) is I04.",
+  "Our proven statics (packet, performance.json): one idea + the offer + a short proof line over the picture that proves it (B017 S04 'Yes, the zip locks.' 2.46); question openings beat offer openings (52% / 2.45 vs 43% / 1.39). The weekly brief has no ads for this bag (new product).",
+  "Approved models studied: B070 Silhouette (new product, packshots only: notes, sheet, QA verdict) and B074 Hobo (notes, QA verdict), plus the QA faults of B072/B073/B075: no tag or sticker over the bag, short handwritten notes so they set large, no letter/callout for a bag that renders small, the sheet must say what ships.",
+  "Design: docs/references/statics/README.md + the library sheets (editorial_photo, flatlay_callout R150, typography_poster, sale_offer) and 144 fresh Pinterest pins: $OUT/refs (24, the base bag-ad searches + 'leather backpack ad poster', 'convertible backpack flat lay') and $OUT/more/refs (120 from 8 searches made for these four stories: leather backpack in rain, desk with laptop, backpack on a hook, gift with red ribbon, bag on a chair, big-type poster, rain on a window, work flat lay). Each static names the pin it takes its one idea from."
+ ],
+ "projects": [],
+ "statics": [
+  {
+   "id": "S01",
+   "image_project": "I01",
+   "image_title": "Backpack, tote or crossbody",
+   "ref_pin": "/tmp/run/img-backpack/train/refs/img/002.jpg",
+   "layout": "ad",
+   "format": "train_seat",
+   "format_name": "Commuter train seat",
+   "people": "none",
+   "art": "A candid real phone photograph taken from the next seat inside a quiet, empty commuter train carriage in soft morning daylight: worn navy-blue fabric seats, a big window with the city softly blurred outside, real textures and natural light, nothing glossy; the bag sits upright on the seat as the hero, large, sharp and fully in frame; the words set big in a clean bold sans-serif in the calm upper third of the frame, the offer in a solid red rounded label; the carriage is empty, nobody in the picture.",
+   "words": [
+    "Backpack on the train. Tote at your desk.",
+    "50% OFF"
+   ],
+   "headline": "Backpack on the train. Tote at your desk.",
+   "story": "ways",
+   "feature": "CONVERTIBLE STRAPS",
+   "idea": "The commute: the Brown bag sits on the empty seat next to you on a morning train, its backpack straps up; the line says the day plainly: you wear it as a backpack on the train and carry it as a tote at your desk.",
+   "scene": {
+    "colour": "Brown",
+    "prompt": "The closed brown backpack stands upright on an empty navy-blue fabric seat of a commuter train, next to the window, large and fully in frame, its top handle and its two backpack straps up and its long woven crossbody strap resting in a loose loop on the seat beside it; morning daylight through the window, the city softly out of focus outside; the carriage empty; the matching pouch is not in the picture; the top third of the frame calm and uncluttered for the words."
+   },
+   "copy": {
+    "primary_text_1": "Backpack on the train, tote at your desk. Same bag.\nThe 2-in-1 Convertible Backpack is 50% off.",
+    "primary_text_2": "The 2-in-1 Convertible Backpack switches between backpack, tote and crossbody with its convertible straps.\nSoft, durable, water-resistant leather.\nA matching pouch comes free.\nIt's 50% off right now.",
+    "headline_1": "Backpack, Tote or Crossbody",
+    "headline_2": "50% Off + Free Matching Pouch",
+    "description": "Wear it your way"
+   }
+  },
+  {
+   "id": "S02",
+   "image_project": "I01",
+   "image_title": "Backpack, tote or crossbody",
+   "ref_pin": "/tmp/run/img-backpack/more/refs/img/104.jpg",
+   "layout": "poster",
+   "look": "poster",
+   "story": "ways",
+   "feature": "CONVERTIBLE STRAPS",
+   "palette": "cream",
+   "colour": "Wine Red",
+   "idea": "A printed street poster: the question every backpack buyer has (backpack or tote?) in bold black caps, the real Wine Red bag under it, the answer in one bold line: both, and crossbody too; the 50% on a sticker.",
+   "headline": "Backpack or tote?",
+   "sub": "Both. Crossbody too."
+  },
+  {
+   "id": "S03",
+   "image_project": "I01",
+   "image_title": "Backpack, tote or crossbody",
+   "ref_pin": "/tmp/run/img-backpack/more/refs/img/014.jpg",
+   "layout": "ad",
+   "format": "sun_ledge",
+   "format_name": "Sunlit stone ledge",
+   "people": "none",
+   "art": "A real editorial photograph in hard afternoon sun: the bag stands on a pale travertine ledge against a warm plaster wall, crisp diagonal shadows, a folded cream knit sweater on the ledge beside it, real stone and leather textures, calm and quietly luxurious, nothing glossy; the bag large and sharp, every strap visible; the words set big in an elegant serif on the calm plaster wall above, the offer in a solid deep-red rounded label; nobody in the picture.",
+   "words": [
+    "One bag. Backpack, tote or crossbody.",
+    "50% OFF"
+   ],
+   "headline": "One bag. Backpack, tote or crossbody.",
+   "story": "ways",
+   "feature": "CONVERTIBLE STRAPS",
+   "idea": "One bag, three ways, on the picture that shows them: the Blue Green bag in hard sun on a stone ledge with its top handle, backpack straps and long crossbody strap all in view; the line names the ways (after Julian's 'works three ways', without the number).",
+   "scene": {
+    "colour": "Blue Green",
+    "prompt": "The closed blue-green backpack stands upright on a pale travertine ledge against a warm sand-colored plaster wall, large and fully in frame; its top handle, its two backpack straps and its long patterned crossbody strap all clearly visible, the long strap hanging in a loose loop over the front edge of the ledge; a folded cream knit sweater on the ledge to its left; hard afternoon sun from the right casting a crisp diagonal shadow on the wall; the matching pouch is not in the picture; the wall above the bag calm and clear for the words."
+   }
+  },
+  {
+   "id": "S04",
+   "image_project": "I01",
+   "image_title": "Backpack, tote or crossbody",
+   "ref_pin": "/tmp/run/img-backpack/refs/img/010.jpg",
+   "layout": "poster",
+   "look": "bigpct",
+   "story": "ways",
+   "feature": "CONVERTIBLE STRAPS",
+   "palette": "red",
+   "colour": "Black",
+   "idea": "A color-block sale poster: 50% in giant cream numerals on bright red, the real Black bag standing over them, one serif line under it: on your back, in your hand or crossbody.",
+   "headline": "On your back. In hand. Or crossbody."
+  },
+  {
+   "id": "S05",
+   "image_project": "I02",
+   "image_title": "Your laptop fits, it still looks good",
+   "ref_pin": "/tmp/run/img-backpack/more/refs/img/020.jpg",
+   "layout": "ad",
+   "format": "window_desk",
+   "format_name": "Desk by the window",
+   "people": "none",
+   "art": "A candid real phone photo of a bright office desk by a big window in morning light: a pale oak desk, a closed silver laptop lying flat, a plain takeaway coffee cup, the street outside softly out of focus, real reflections and soft shadows, nothing glossy; the bag stands on the desk as the hero, large and sharp; the words set big in a clean modern serif on the calm white wall above the desk, the offer in a solid black rounded label; nobody in the picture.",
+   "words": [
+    "Your laptop fits. It still looks this good.",
+    "50% OFF"
+   ],
+   "headline": "Your laptop fits. It still looks this good.",
+   "story": "problem_fix",
+   "feature": "FITS A LAPTOP",
+   "idea": "The doubt of every woman who carries a laptop (laptop bags look like laptop bags) answered on her desk: the Brown bag in soft leather stands next to the closed laptop it carries; the line says both halves: it fits, and the bag still looks this good.",
+   "scene": {
+    "colour": "Brown",
+    "prompt": "The closed brown backpack stands upright on a pale oak desk by a large window, large and fully in frame, its top handle up; beside it lies a closed slim silver laptop with no logo, a little narrower than the bag, and a plain white takeaway coffee cup with no logo or writing; morning daylight from the window, the street outside softly out of focus; the matching pouch is not in the picture; the white wall above the desk calm and clear for the words."
+   },
+   "copy": {
+    "primary_text_1": "Your laptop fits, and it still looks like a soft leather bag.\nThe 2-in-1 Convertible Backpack is 50% off.",
+    "primary_text_2": "The 2-in-1 Convertible Backpack fits your laptop, your travel must-haves and your daily essentials.\nWear it as a backpack, a tote or a crossbody.\nA matching pouch comes free.\nIt's 50% off right now.",
+    "headline_1": "Fits Your Laptop, Still Looks Good",
+    "headline_2": "50% Off + Free Matching Pouch",
+    "description": "Room for your laptop"
+   }
+  },
+  {
+   "id": "S06",
+   "image_project": "I02",
+   "image_title": "Your laptop fits, it still looks good",
+   "ref_pin": "/tmp/run/img-backpack/more/refs/img/030.jpg",
+   "layout": "ad",
+   "format": "flat_lay",
+   "words": [
+    "Laptop, phone and keys? All in one bag.",
+    "50% OFF"
+   ],
+   "headline": "Laptop, phone and keys? All in one bag.",
+   "story": "problem_fix",
+   "feature": "FITS A LAPTOP",
+   "idea": "A work-day flat lay from above: the closed Black bag and, next to it, what it carries: a closed laptop a little narrower than the bag, a phone and keys; the line names exactly what lies there and that it all goes in the one bag.",
+   "scene": {
+    "colour": "Black",
+    "prompt": "Seen from directly above on a warm light-oak tabletop: the closed black backpack lies flat, front up, large in the left half of the frame, its top handle and straps laid neatly; to its right, evenly spaced and not touching it: a closed slim silver laptop with no logo, a little narrower than the bag, a black smartphone lying with its plain back up, and a ring of three brass house keys; nothing else on the table; soft daylight from the left, small natural contact shadows; the top margin calm and empty for the headline."
+   }
+  },
+  {
+   "id": "S07",
+   "image_project": "I02",
+   "image_title": "Your laptop fits, it still looks good",
+   "ref_pin": "/tmp/run/img-backpack/refs/img/011.jpg",
+   "layout": "poster",
+   "look": "poster",
+   "story": "problem_fix",
+   "feature": "FITS A LAPTOP",
+   "palette": "butter",
+   "colour": "Blue Green",
+   "idea": "A printed street poster on butter yellow: the doubt asked out loud in bold black caps (will your laptop fit?), the real Blue Green bag under it, the answer in one bold line: yes, and your phone and keys too; the 50% on a black sticker.",
+   "headline": "Will your laptop fit?",
+   "sub": "Yes. Phone and keys too."
+  },
+  {
+   "id": "S08",
+   "image_project": "I02",
+   "image_title": "Your laptop fits, it still looks good",
+   "ref_pin": "docs/references/statics/sheets/flatlay_callout_1.jpg#R150",
+   "layout": "poster",
+   "look": "paper",
+   "story": "problem_fix",
+   "feature": "FITS A LAPTOP",
+   "palette": "snow",
+   "colour": "Wine Red",
+   "idea": "A desk scrapbook page: the real Wine Red bag in a taped polaroid, a yellow sticky note in handwriting asks and answers the question (work laptop? it fits), the 50% OFF on a torn red strip.",
+   "headline": "Work laptop? It fits."
+  },
+  {
+   "id": "S09",
+   "image_project": "I03",
+   "image_title": "Caught in the rain, it's water-resistant",
+   "ref_pin": "/tmp/run/img-backpack/more/refs/img/116.jpg",
+   "layout": "ad",
+   "format": "rain_window",
+   "format_name": "Rainy window seat",
+   "people": "none",
+   "art": "A real, quiet photograph of a window seat on a grey rainy day: rain running down the glass, the street outside softly out of focus, cool daylight, a few real water droplets beaded on the bag's leather as if it just came in from outside, real textures, calm and a little moody but bright enough to read, nothing glossy; the bag large and sharp on the seat; the words set big in a clean white serif in the calm upper part of the rainy window, the offer in a solid warm-red rounded label; nobody in the picture.",
+   "words": [
+    "Rainy day? This leather is water-resistant.",
+    "50% OFF"
+   ],
+   "headline": "Rainy day? This leather is water-resistant.",
+   "story": "moment",
+   "feature": "WATER-RESISTANT LEATHER",
+   "idea": "Just in from the rain: the Black bag on a window seat, rain running down the glass behind it and a few drops beaded on its leather; the line asks the rainy-day worry and answers it with the fact: the leather is water-resistant.",
+   "scene": {
+    "colour": "Black",
+    "prompt": "The closed black backpack stands upright on a wooden window seat with a folded grey wool blanket, large and fully in frame, its top handle and backpack straps up; a few clear water droplets beaded on its top and front leather; behind it a large window with rain running down the glass, the street outside soft and grey; soft cool daylight; the upper part of the window calm for the words."
+   },
+   "copy": {
+    "primary_text_1": "Rain on the way to work? This soft leather is water-resistant.\nThe 2-in-1 Convertible Backpack is 50% off.",
+    "primary_text_2": "The 2-in-1 Convertible Backpack is made of soft, durable, water-resistant leather.\nWear it as a backpack, a tote or a crossbody.\nA matching pouch comes free.\nIt's 50% off right now.",
+    "headline_1": "Soft Leather, Ready for Rain",
+    "headline_2": "50% Off + Free Matching Pouch",
+    "description": "Water-resistant soft leather"
+   }
+  },
+  {
+   "id": "S10",
+   "image_project": "I03",
+   "image_title": "Caught in the rain, it's water-resistant",
+   "ref_pin": "/tmp/run/img-backpack/more/refs/img/005.jpg",
+   "layout": "ad",
+   "format": "cafe_awning",
+   "format_name": "Cafe terrace in the rain",
+   "people": "none",
+   "art": "A real candid photograph from a cafe's covered terrace on a rainy day: a small round marble cafe table and a wooden chair under a dark green awning, the cobbled street beyond wet and shining with rain, soft grey daylight and warm light from the cafe window, real textures, nothing glossy; the bag sits on the chair as the hero, large and sharp, a few raindrops beaded on its leather; the words set big in a clean elegant serif on the calm dark awning band at the top, the offer in a solid deep-red rounded label; the street is empty, nobody in the picture.",
+   "words": [
+    "Caught in the rain? It's water-resistant.",
+    "50% OFF"
+   ],
+   "headline": "Caught in the rain? It's water-resistant.",
+   "story": "moment",
+   "feature": "WATER-RESISTANT LEATHER",
+   "idea": "Waiting out a shower at a cafe: the Wine Red bag on the terrace chair under the awning, raindrops beaded on its leather, light rain falling on the wet street beyond; the line asks the rainy-day worry and answers with the fact: it's water-resistant.",
+   "scene": {
+    "colour": "Wine Red",
+    "prompt": "The closed wine red backpack sits on a wooden cafe chair beside a small round marble cafe table under a dark green awning, large and fully in frame, its top handle up; a few clear raindrops beaded on its leather; a white cup of coffee on the table; beyond the awning, light rain falls on an empty cobbled street that shines with wet reflections; soft grey daylight; the matching pouch is not in the picture; the dark awning band at the top calm for the words."
+   }
+  },
+  {
+   "id": "S11",
+   "image_project": "I03",
+   "image_title": "Caught in the rain, it's water-resistant",
+   "ref_pin": "/tmp/run/img-backpack/more/refs/img/004.jpg",
+   "layout": "ad",
+   "format": "macro_detail",
+   "words": [
+    "Rainy commute? It's water-resistant.",
+    "50% OFF"
+   ],
+   "headline": "Rainy commute? It's water-resistant.",
+   "story": "moment",
+   "feature": "WATER-RESISTANT LEATHER",
+   "idea": "The proof up close: water drops sitting in beads on the Brown bag's soft leather, a gold zip and the perforated stripe sharp beside them; the line says what you see and the fact behind it.",
+   "scene": {
+    "colour": "Brown",
+    "prompt": "A close crop of the front of the closed brown backpack: round clear water droplets beaded on the smooth brown leather, one long gold zip running down the side of the frame and a short run of the perforated dots of the front stripe in sharp focus; soft warm side light from the left; the background a soft warm blur; a calm band at the top of the frame for the words."
+   }
+  },
+  {
+   "id": "S12",
+   "image_project": "I03",
+   "image_title": "Caught in the rain, it's water-resistant",
+   "ref_pin": "/tmp/run/img-backpack/more/refs/img/106.jpg",
+   "layout": "poster",
+   "look": "bigword",
+   "story": "moment",
+   "feature": "WATER-RESISTANT LEATHER",
+   "palette": "sage",
+   "colour": "Blue Green",
+   "idea": "Big-type poster: RAIN set giant tone on tone on sage, the real Blue Green bag over it, the line under it asks and answers (rain on the way? this leather is water-resistant) and a small line says what it is: a soft leather backpack.",
+   "word": "RAIN",
+   "headline": "Rain on the way? This leather is water-resistant.",
+   "sub": "A soft leather backpack."
+  },
+  {
+   "id": "S13",
+   "image_project": "I04",
+   "image_title": "A gift that comes with a pouch",
+   "ref_pin": "/tmp/run/img-backpack/more/refs/img/085.jpg",
+   "layout": "ad",
+   "format": "bow_chair",
+   "format_name": "Red bow on a chair",
+   "people": "none",
+   "art": "A real editorial interior photograph: the bag sits on the seat of a simple vintage wooden chair against a warm honey-colored wood-paneled wall in soft window daylight, a big red satin bow tied on its top handle, its matching pouch standing against it on the seat, real wood grain and soft shadows, warm and calm, nothing glossy; the bag large and sharp, the bow the only festive touch; the words set big in a clean elegant serif on the calm wall above, the offer in a solid red rounded label; nobody in the picture.",
+   "words": [
+    "Gift for her? The matching pouch is free.",
+    "50% OFF"
+   ],
+   "headline": "Gift for her? The matching pouch is free.",
+   "story": "gift",
+   "feature": "FREE MATCHING POUCH",
+   "idea": "The bag itself is the gift: the Blue Green bag on a wooden chair with a big red satin bow on its top handle (the one Christmas touch), its matching pouch beside it on the seat; the line asks the gift-giver's question and answers with the extra: the matching pouch is free.",
+   "scene": {
+    "colour": "Blue Green",
+    "prompt": "The closed blue-green backpack sits on the seat of a simple vintage wooden chair against a warm honey-colored wood-paneled wall, large and fully in frame; a big red satin ribbon tied in a bow on its top handle, the ribbon tails hanging down beside the bag, not across its front; the matching blue-green zip pouch with its wrist strap stands on the seat against the bag's front corner; soft window daylight from the left; the wall above the chair calm and clear for the words."
+   },
+   "copy": {
+    "primary_text_1": "A gift for her that comes with a free matching pouch.\nThe 2-in-1 Convertible Backpack is 50% off.",
+    "primary_text_2": "Wear it as a backpack, a tote or a crossbody.\nIt fits her laptop and her daily essentials.\nThe matching pouch in the same color comes free.\nIt's 50% off right now. 🎁",
+    "headline_1": "A Gift That Comes With a Pouch",
+    "headline_2": "50% Off + Free Matching Pouch",
+    "description": "Free matching pouch included"
+   }
+  },
+  {
+   "id": "S14",
+   "image_project": "I04",
+   "image_title": "A gift that comes with a pouch",
+   "ref_pin": "/tmp/run/img-backpack/more/refs/img/059.jpg",
+   "layout": "ad",
+   "format": "gift_moment",
+   "words": [
+    "For her",
+    "Free matching pouch included.",
+    "50% OFF"
+   ],
+   "headline": "Free matching pouch included.",
+   "story": "gift",
+   "feature": "FREE MATCHING POUCH",
+   "idea": "The minute before giving: the Wine Red bag on a walnut sideboard, a big kraft gift tag on red-and-white twine tied to its handle reading For her, the matching pouch beside it; the line says the gift's extra: it comes with a matching pouch.",
+   "scene": {
+    "colour": "Wine Red",
+    "prompt": "The closed wine red backpack stands on a dark walnut sideboard in a warm living room in soft daylight, large and fully in frame; a large kraft-paper gift tag tied with red-and-white baker's twine to its top handle lies flat on the sideboard to the right of the bag, clear of the bag and turned to the camera, its handwriting large; the matching wine red zip pouch lies flat on the sideboard in front of the bag's left corner; soft shadows, real wood grain; the wall above calm for the headline."
+   }
+  },
+  {
+   "id": "S15",
+   "image_project": "I04",
+   "image_title": "A gift that comes with a pouch",
+   "ref_pin": "/tmp/run/img-backpack/refs/img/023.jpg",
+   "layout": "poster",
+   "look": "paper",
+   "story": "gift",
+   "feature": "FREE MATCHING POUCH",
+   "palette": "blush",
+   "colour": "Brown",
+   "idea": "A gift-list scrapbook page on blush: the real Brown bag and its matching pouch in a taped polaroid, a yellow sticky note in handwriting (for her, free pouch included: kept short so it sets large), the 50% OFF on a torn red strip.",
+   "headline": "For her. Free pouch included."
+  },
+  {
+   "id": "S16",
+   "image_project": "I04",
+   "image_title": "A gift that comes with a pouch",
+   "ref_pin": "/tmp/run/img-backpack/refs/img/006.jpg",
+   "layout": "poster",
+   "look": "bigword",
+   "story": "gift",
+   "feature": "FREE MATCHING POUCH",
+   "palette": "pine",
+   "colour": "Wine Red",
+   "idea": "Big-type gift poster: GIFT set giant tone on tone on pine green, the real Wine Red bag and its pouch over it, the line under it: a gift for her, free matching pouch; pine and wine red are the only Christmas touch.",
+   "word": "GIFT",
+   "headline": "A gift for her. Free matching pouch."
+  }
+ ]
+}

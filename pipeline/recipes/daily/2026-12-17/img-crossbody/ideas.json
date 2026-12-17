@@ -1,0 +1,355 @@
+{
+ "product": "Medium Hobo Crossbody Bag",
+ "theme": "christmas",
+ "date": "2026-12-17",
+ "request": "Image ads only for the new bag (owner 2026-12-17: 'we need statics for these also, like how we did previously, the only-statics batch we did'): 4 image projects x 4 designs like B070-B075. Each project ONE story in 4 clearly different designs; Christmas as a light touch in one project only (the gift), the other three year-round.",
+ "research": [
+  "Facts only from the libracases.com product page (product file facts): medium size, 'not too big, not too small', fits your daily essentials without bulk, ideal for errands, outings or travel days; a front zip pocket for quick-access items; one main compartment; a secure zip closure; a removable inner pouch that also works on its own; neutral enough to go with any outfit; seven colors (Brown, Black, Red, Dusty Rose, Burgundy, Dark Grey, Dark Blue); 50% off ($39.95 / $79.90: no price figures anywhere); no gift. The site's 'wide strap' and 'soft curved silhouette' are contradicted by the photos (thin strap, square body): never claimed. 'Sale ends tonight' ignored (no dates).",
+  "Photos looked at (pipeline/cache/new_products/medium-hobo-crossbody-bag/site/): one clean white-backdrop front packshot per color, all the same angle: a flat square body in pebbled leather-look, a horizontal front zip pocket across the upper front with a gold zip head and a long double tassel pull, gold rings, a thin strap. The top zip and the inner pouch are in no photo: neither is pictured (an AI still would invent them); the pouch is said once in words in I01's copy, never 'comes with'. The two worn photos carry a face flag: not used.",
+  "2D poster looks test-rendered with this bag's real packshots first (scratchpad postertest): the square bag stays big in bigword, poster, bigpct, paper and split; in callout it shrinks to about 15% of the page and letter (R[bag]SE) leaves the top 45% of the page empty (the B070 S13 fail): neither is used.",
+  "Weekly brief 30 Nov - 6 Dec (9.8 days old, stale, still the newest): no crossbody ads; the money is the Hobo Bag creator winners (198-H5 $4,074 at 2.82) and the 3-Piece Set statics '5' ($2,862 at 3.35) and '2' (4.68). This bag is the 3-Piece Set's crossbody, so the set's buyers already know it.",
+  "Our own proven statics (performance.json / packet): S09 pick your colour (ROAS 2.93, 76 purchases, our best ad ever) -> I03; B017 S04 'Yes, the zip locks.' (2.46: one short proof line over the picture that proves it) -> I01 / I02; question statics beat offer statics (52% / 2.45 vs 43% / 1.39) -> I02; Julian's gifting angle -> I04.",
+  "Winner transcripts (c9_V2, raw172_H4) and docs/research/2026-12-converting-stories.md: the doubt said out loud and answered ('I thought a secure bag meant a tiny, cramped one. But this fits ...'), features arriving as the end of an annoyance, overheard lines as hooks. I01 answers the size doubt; I02 ends the card-at-the-bottom annoyance; I04 opens on the line every family hears before the holidays ('I don't need anything').",
+  "B070-B075 (2026-12-15, owner-approved pattern) read first: B070 Silhouette (notes, sheet, QA verdict) and B074 Hobo (notes). Avoided what ran there: B074 I04 'a gift in her favorite color' (so the colors story here is year-round and the gift is a different reason), B075 Slouchy 'a gift that goes with any outfit', B071 3-Piece 'Quick errand? Grab the crossbody.' (this same crossbody: no errand-grab line here), the 'looks small, it fits' and 'keys never at the bottom' stories (here the size story is 'not too big, not too small' and the pocket story is the card at the register).",
+  "Design: docs/references/statics/README.md and the library sheets (typography_poster: R028 street poster, R030 M[bag]M, R076 dark name strip; editorial_photo: R238, R244). Fresh Pinterest pins pulled today (pinterest_refs worked this time): 24 base pins ($OUT/refs/sheet_0.jpg) and 140 from 12 idea-specific searches ($OUT/pins/g1-g4: size tags, what's-in-my-bag flat lays, cafe counters, leather zip macros, outfit flat lays, fabric swatch palettes, bows on bags, kraft gift wrapping). One pin per design, 16 in all: $OUT/refs/chosen/ and $OUT/refs/chosen.jpg."
+ ],
+ "projects": [],
+ "statics": [
+  {
+   "id": "S01",
+   "image_project": "I01",
+   "image_title": "Not too big, not too small",
+   "ref_pin": "/tmp/run/img-crossbody/refs/chosen/S01_g1-029.jpg",
+   "layout": "ad",
+   "format": "catchall_tray",
+   "format_name": "Catch-all tray, daily essentials",
+   "people": "none",
+   "art": "A real top-down photograph on a natural oatmeal linen tablecloth in soft even daylight, real fabric texture and small natural contact shadows: the closed bag lies flat in the upper half of the frame, large and whole, its thin strap in a loose curve around it; below it a small round ceramic catch-all tray holds a few everyday essentials; an elegant dark serif headline set big in the calm linen margin at the top, the offer in a solid red round sticker in a lower corner; nothing else on the linen, nobody in the picture.",
+   "words": [
+    "Your daily essentials fit. No bulk.",
+    "50% OFF"
+   ],
+   "headline": "Your daily essentials fit. No bulk.",
+   "story": "proof",
+   "feature": "EVERYDAY SIZE",
+   "idea": "The proof of the size: the Dark Blue bag lies flat next to the small tray you empty your pockets into (phone, keys, card holder, lip balm); the line says they fit, without bulk. The bag stays closed, nothing is shown inside it.",
+   "scene": {
+    "colour": "Dark Blue",
+    "prompt": "Seen from directly above on an oatmeal linen tablecloth: the closed dark blue bag lies flat in the upper half of the frame, front pocket up, large and fully in frame, its thin strap in a loose curve around it; below it a small round off-white ceramic tray holds a black smartphone lying screen down with a plain back and no logo, a ring of three brass keys, a slim tan card holder and a lip balm; soft even daylight with gentle contact shadows; the top band of the linen calm and empty for the headline."
+   },
+   "copy": {
+    "primary_text_1": "Not too big, not too small. Your daily essentials fit, without the bulk.",
+    "primary_text_2": "The Medium Hobo Crossbody Bag is the in-between size, made for errands, outings and travel days.\nA front zip pocket keeps quick-access things right where you can reach them.\nThe secure zip closure helps keep your things safe.\nThe removable inner pouch also works on its own.\nSeven colors, now 50% off.",
+    "headline_1": "Not Too Big, Not Too Small",
+    "headline_2": "Medium Hobo Crossbody: 50% Off",
+    "description": "Daily essentials, no bulk"
+   }
+  },
+  {
+   "id": "S02",
+   "image_project": "I01",
+   "image_title": "Not too big, not too small",
+   "ref_pin": "/tmp/run/img-crossbody/refs/chosen/S02_g1-000.jpg",
+   "layout": "ad",
+   "format": "size_tag",
+   "format_name": "Medium size tag",
+   "people": "none",
+   "art": "A real studio product photograph on a seamless warm sand-colored paper backdrop in soft daylight from the left with a gentle shadow: the bag stands upright, large and centered; an oversized cream card swing tag on a short cotton string hangs at the bag's side from the ring where the strap meets the bag, beside the bag and never in front of it, printed in bold black with the one word MEDIUM; the headline set big in a clean dark serif in the calm band above the bag, the offer in a solid red round sticker in a lower corner; nobody in the picture.",
+   "words": [
+    "Not a tote. Not a clutch. Just right.",
+    "MEDIUM",
+    "50% OFF"
+   ],
+   "headline": "Not a tote. Not a clutch. Just right.",
+   "story": "proof",
+   "feature": "EVERYDAY SIZE",
+   "idea": "The size in one word on a swing tag: MEDIUM, hung on the Dark Grey bag's strap ring; the line says what that means: bigger than a clutch, smaller than a tote, just right for every day.",
+   "scene": {
+    "colour": "Dark Grey",
+    "prompt": "The closed dark grey bag stands upright on a seamless warm sand-colored paper backdrop, large and centered, fully in frame; an oversized cream card swing tag hangs on a short cotton string from the metal ring where the strap meets the bag at its right side, turned to the camera and not covering the bag's front; the tag is printed in bold black capitals with the single word MEDIUM and nothing else; soft daylight from the left with a gentle shadow; the band above the bag calm and empty for the headline."
+   }
+  },
+  {
+   "id": "S03",
+   "image_project": "I01",
+   "image_title": "Not too big, not too small",
+   "ref_pin": "/tmp/run/img-crossbody/refs/chosen/S03_base-022.jpg",
+   "layout": "poster",
+   "look": "split",
+   "story": "proof",
+   "feature": "EVERYDAY SIZE",
+   "palette": "cream",
+   "colour": "Black",
+   "idea": "A two-tone poster (after the dark name-strip pin, R076): CROSSBODY set vertical in the red strip, the real Black bag across the split, the promise in bold caps, the three uses the site names as ticks, the 50% big.",
+   "headline": "Made for every day.",
+   "sub": "Your daily essentials, without the bulk.",
+   "word": "CROSSBODY",
+   "ticks": [
+    "Errands",
+    "Outings",
+    "Travel days"
+   ]
+  },
+  {
+   "id": "S04",
+   "image_project": "I01",
+   "image_title": "Not too big, not too small",
+   "ref_pin": "/tmp/run/img-crossbody/refs/chosen/S04_base-010.jpg",
+   "layout": "poster",
+   "look": "bigword",
+   "story": "proof",
+   "feature": "EVERYDAY SIZE",
+   "palette": "butter",
+   "colour": "Brown",
+   "idea": "Big-type poster: MEDIUM set giant tone on tone on butter yellow (the bag's own name and size), the real Brown bag over it, and the site's own line under it: not too big, not too small.",
+   "word": "MEDIUM",
+   "headline": "Not too big. Not too small."
+  },
+  {
+   "id": "S05",
+   "image_project": "I02",
+   "image_title": "Your card, right in front",
+   "ref_pin": "/tmp/run/img-crossbody/refs/chosen/S05_g2-016.jpg",
+   "layout": "ad",
+   "format": "counter_moment",
+   "format_name": "Coffee counter moment",
+   "people": "none",
+   "art": "A candid real photograph at counter height in a small neighborhood coffee shop in warm morning light: a worn wooden counter with real grain, a plain paper takeaway cup with no logo, a softly blurred back bar with shelves and a window; the bag stands on the counter as the hero, large, sharp and fully in frame, its front pocket facing the camera; natural colors, nothing glossy; the words set big in a clean white serif over the calm blurred upper part of the picture, the offer in a solid red rounded label; nobody in the picture.",
+   "words": [
+    "Card in the front pocket. Pay and go.",
+    "50% OFF"
+   ],
+   "headline": "Card in the front pocket. Pay and go.",
+   "story": "moment",
+   "feature": "FRONT ZIP POCKET",
+   "idea": "The moment you pay for your coffee: the Burgundy bag on the cafe counter, front pocket toward you; your card is in the front zip pocket, so you pay and go without opening the bag.",
+   "scene": {
+    "colour": "Burgundy",
+    "prompt": "The closed burgundy bag stands upright on a worn honey-colored wooden cafe counter, large and sharp, its front zip pocket and long tassel pull facing the camera, its thin strap folded down beside it; next to it a plain white paper takeaway coffee cup with a brown sleeve and no logo, and a small plate with a croissant; behind, softly out of focus, wooden shelves with jars and a bright window; warm morning light from the right; the upper third of the picture calm and blurred for the words."
+   },
+   "copy": {
+    "primary_text_1": "Digging for your card again? Keep it in the front zip pocket and grab it at the register.",
+    "primary_text_2": "The Medium Hobo Crossbody Bag has a front zip pocket for the things you reach for most.\nYour card and keys stay right where you can reach them.\nThe secure zip closure helps keep the rest of your things safe.\nIt's 50% off right now.",
+    "headline_1": "Your Card, Right in the Front Pocket",
+    "headline_2": "The Medium Crossbody, 50% Off",
+    "description": "A front pocket for quick grabs"
+   }
+  },
+  {
+   "id": "S06",
+   "image_project": "I02",
+   "image_title": "Your card, right in front",
+   "ref_pin": "/tmp/run/img-crossbody/refs/chosen/S06_g2-018.jpg",
+   "layout": "ad",
+   "format": "macro_detail",
+   "words": [
+    "Keys and card, right in front.",
+    "50% OFF"
+   ],
+   "headline": "Keys and card, right in front.",
+   "story": "moment",
+   "feature": "FRONT ZIP POCKET",
+   "idea": "The proof up close: the Brown bag's front zip pocket, its gold zip head and long tassel pull razor sharp; the line says what goes there (keys and card), and the words sit in the soft background above the bag, never on it.",
+   "scene": {
+    "colour": "Brown",
+    "prompt": "A close-up from a low angle across the upper front of the closed brown bag: the front zip pocket runs across the lower half of the frame, its gold zip head and long double leather tassel pull razor-sharp, the pebbled grain and stitching visible; the bag's top edge runs across the middle of the frame and above it only a soft out-of-focus warm cream background, calm and empty for the words; warm low side light from the left."
+   }
+  },
+  {
+   "id": "S07",
+   "image_project": "I02",
+   "image_title": "Your card, right in front",
+   "ref_pin": "/tmp/run/img-crossbody/refs/chosen/S07_base-011.jpg",
+   "layout": "poster",
+   "look": "poster",
+   "story": "moment",
+   "feature": "FRONT ZIP POCKET",
+   "palette": "blush",
+   "colour": "Red",
+   "idea": "A printed street poster (after the 'Have you seen this bag?' posters, R028): the annoyance asked the way people say it, in bold black caps on blush, the real Red bag under it, the fix in one bold line, the 50% on a sticker.",
+   "headline": "Digging for your card again?",
+   "sub": "It's in the front pocket."
+  },
+  {
+   "id": "S08",
+   "image_project": "I02",
+   "image_title": "Your card, right in front",
+   "ref_pin": "/tmp/run/img-crossbody/refs/chosen/S08_base-004.jpg",
+   "layout": "poster",
+   "look": "bigpct",
+   "story": "moment",
+   "feature": "FRONT ZIP POCKET",
+   "palette": "pine",
+   "colour": "Dusty Rose",
+   "idea": "A color-block sale poster: 50% in giant gold numerals on deep pine green, the real Dusty Rose bag over them, one serif line: the register moment and where your card is: the front pocket.",
+   "headline": "At the register? Card's in the front pocket."
+  },
+  {
+   "id": "S09",
+   "image_project": "I03",
+   "image_title": "Seven colors that go with anything",
+   "ref_pin": "/tmp/run/img-crossbody/refs/chosen/S09_g3-003.jpg",
+   "layout": "ad",
+   "format": "outfit_grid",
+   "format_name": "Everyday outfit flat lay",
+   "people": "none",
+   "art": "A real top-down outfit flat lay photographed on a plain white cotton bedsheet in soft daylight, the classic everyday-outfit post: the clothes laid out flat in outfit order (a folded white T-shirt above a pair of blue jeans, white sneakers below, a few small accessories), real fabric creases and soft shadows; the bag lies beside the outfit, large, closed and fully in frame, its thin strap in a loose curve; an elegant dark serif headline set big in the calm top margin, the offer in a solid red round sticker in a corner; nobody in the picture.",
+   "words": [
+    "Goes with whatever you wear.",
+    "50% OFF"
+   ],
+   "headline": "Goes with whatever you wear.",
+   "story": "problem_fix",
+   "feature": "7 COLORS",
+   "idea": "Will it go with my clothes? The everyday outfit flat lay (a white tee, jeans, sneakers) with the Black bag laid beside it: it goes, because it is neutral enough for any outfit, in seven colors.",
+   "scene": {
+    "colour": "Black",
+    "prompt": "Seen from directly above on a plain white cotton bedsheet: a white crew-neck T-shirt laid flat above a pair of light blue jeans, white canvas sneakers at the bottom, a slim gold watch and small gold hoop earrings beside them; the closed black bag lies flat to the right of the outfit, large and fully in frame, front pocket up, its thin strap in a loose curve; soft even daylight, gentle shadows; the top band calm and empty for the headline."
+   },
+   "copy": {
+    "primary_text_1": "Black, Brown, Dusty Rose, Dark Blue and more. Each one goes with whatever you wear.",
+    "primary_text_2": "The Medium Hobo Crossbody Bag is neutral enough to go with any outfit.\nPick from seven colors: Brown, Black, Red, Dusty Rose, Burgundy, Dark Grey and Dark Blue.\nNot too big, not too small, with a front zip pocket.\nAll seven are 50% off right now.",
+    "headline_1": "Seven Colors. Which One Is You?",
+    "headline_2": "Pick Your Color: 50% Off",
+    "description": "Goes with any outfit"
+   }
+  },
+  {
+   "id": "S10",
+   "image_project": "I03",
+   "image_title": "Seven colors that go with anything",
+   "ref_pin": "/tmp/run/img-crossbody/refs/chosen/S10_g3-018.jpg",
+   "layout": "ad",
+   "format": "swatch_stack",
+   "format_name": "Seven-color chip stack",
+   "people": "none",
+   "art": "A real still-life photograph on a pale oak table against a warm off-white plaster wall in soft window daylight: the bag stands upright on one side, large and fully in frame; beside it a neat stack of seven small pebbled leather color chips, each a different solid color, like a leather sample card in a design studio, real grain and soft shadows, no writing or labels on the chips; the headline set big in a clean dark serif on the calm wall above, the offer in a solid red round sticker; nobody in the picture.",
+   "words": [
+    "Seven colors. Which one is you?",
+    "50% OFF"
+   ],
+   "headline": "Seven colors. Which one is you?",
+   "story": "problem_fix",
+   "feature": "7 COLORS",
+   "idea": "Our best static ever (S09 pick your colour) as a new design: one bag, the Red one, and next to it the seven colors as a stack of small leather color chips (so nobody reads the bag as fabric); the question asks which one is you.",
+   "scene": {
+    "colour": "Red",
+    "prompt": "The closed red bag stands upright on a pale oak table against a warm off-white plaster wall, in the right half of the frame, large and fully in frame; in the left half a neat vertical stack of exactly seven small squares of pebbled leather, slightly offset like a leather color sample stack, from top to bottom: warm brown, black, deep red, dusty rose pink, burgundy, dark grey and dark navy blue, plain with no labels; soft window daylight from the left with gentle shadows; the wall above calm and empty for the headline."
+   }
+  },
+  {
+   "id": "S11",
+   "image_project": "I03",
+   "image_title": "Seven colors that go with anything",
+   "ref_pin": "/tmp/run/img-crossbody/refs/chosen/S11_base-006.jpg",
+   "layout": "poster",
+   "look": "bigword",
+   "story": "problem_fix",
+   "feature": "7 COLORS",
+   "palette": "cocoa",
+   "colour": "Dusty Rose",
+   "idea": "Big-type poster: PINK set giant tone on tone on cocoa brown, the real Dusty Rose bag over it, the line under it: a soft pink that is easy to wear (neutral enough for any outfit), and its color name small: one of seven.",
+   "word": "PINK",
+   "headline": "Soft pink, easy to wear.",
+   "sub": "Dusty Rose, one of seven colors."
+  },
+  {
+   "id": "S12",
+   "image_project": "I03",
+   "image_title": "Seven colors that go with anything",
+   "ref_pin": "/tmp/run/img-crossbody/refs/chosen/S12_base-016.jpg",
+   "layout": "poster",
+   "look": "poster",
+   "story": "problem_fix",
+   "feature": "7 COLORS",
+   "palette": "snow",
+   "colour": "Dark Blue",
+   "idea": "A printed poster in bold condensed caps: the saying everyone knows (black goes with everything) over the real Dark Blue bag, and the turn under it: so does Dark Blue.",
+   "headline": "Black goes with everything.",
+   "sub": "So does Dark Blue."
+  },
+  {
+   "id": "S13",
+   "image_project": "I04",
+   "image_title": "Needs nothing, she says",
+   "ref_pin": "/tmp/run/img-crossbody/refs/chosen/S13_g4-006.jpg",
+   "layout": "ad",
+   "format": "hook_bow",
+   "format_name": "Bow on the wall hook",
+   "people": "none",
+   "art": "A minimal real interior photograph: a plain warm-white plaster wall in soft window daylight with a gentle shadow; the bag hangs by its own thin strap from a single brass wall hook, large, closed and fully in frame, a red satin ribbon tied in a neat bow on the strap just above the bag (the bag itself is the gift: no box, no wrapping paper); the words set big in a clean dark serif on the calm wall below the bag, the offer in a solid red rounded label; nothing else, nobody in the picture.",
+   "words": [
+    "Needs nothing, she says? Give her this anyway.",
+    "50% OFF"
+   ],
+   "headline": "Needs nothing, she says? Give her this anyway.",
+   "story": "gift",
+   "idea": "The line every family hears before the holidays, finished with the answer: needs nothing, she says? Give her this anyway. The Dark Grey bag hangs on a brass hook with a red satin bow on its strap: the bag is the gift; the bow is the one Christmas touch.",
+   "scene": {
+    "colour": "Dark Grey",
+    "prompt": "The closed dark grey bag hangs by its own thin strap from a single brass hook on a plain warm-white plaster wall, in the upper middle of the frame, large and fully in frame, the strap rising in a V to the hook; a red satin ribbon is tied in a neat bow on the strap just above the bag, its two tails hanging beside the bag; soft daylight from a window at the left casting a gentle shadow on the wall; the lower third of the wall calm and empty for the words."
+   },
+   "copy": {
+    "primary_text_1": "Your mom says she doesn't need anything? Give her a bag she'll use every day.",
+    "primary_text_2": "The Medium Hobo Crossbody Bag fits her daily essentials without the bulk.\nA front zip pocket keeps her keys and card in reach.\nSeven colors, neutral enough to go with any outfit.\nIt's 50% off right now. 🎁",
+    "headline_1": "For Mom, Who Asks for Nothing",
+    "headline_2": "An Everyday Gift, 50% Off",
+    "description": "A gift she'll use every day"
+   }
+  },
+  {
+   "id": "S14",
+   "image_project": "I04",
+   "image_title": "Needs nothing, she says",
+   "ref_pin": "/tmp/run/img-crossbody/refs/chosen/S14_g4-021.jpg",
+   "layout": "ad",
+   "format": "wrap_table",
+   "format_name": "Wrapping table from above",
+   "people": "none",
+   "art": "A real top-down photograph of a gift-wrapping moment on a worn wooden table in warm window light: a sheet of plain brown kraft paper spread out, the closed bag lying on it large and whole as if about to be wrapped, a roll of kraft paper, brass scissors, a spool of red satin ribbon and a blank kraft tag around it, one small sprig of pine as the only seasonal touch; real paper creases and soft shadows; the headline set big in a clean dark serif on the calm kraft paper, the offer in a solid red round sticker; nobody in the picture.",
+   "words": [
+    "She needs nothing? Wrap this anyway.",
+    "50% OFF"
+   ],
+   "headline": "She needs nothing? Wrap this anyway.",
+   "story": "gift",
+   "idea": "The same story one step later: you are wrapping it anyway. The Burgundy bag lies on brown kraft paper with scissors, a red ribbon spool and a blank tag around it, one sprig of pine.",
+   "scene": {
+    "colour": "Burgundy",
+    "prompt": "Seen from directly above on a worn walnut table: a large sheet of plain brown kraft paper spread out, the closed burgundy bag lying flat on it in the middle, front pocket up, large and fully in frame, its thin strap in a loose curve; around the edges a roll of kraft paper at the top, brass scissors, a spool of red satin ribbon, a blank kraft gift tag on a string and one small sprig of pine; warm window light from the left with soft shadows; the lower part of the kraft paper calm and empty for the headline."
+   }
+  },
+  {
+   "id": "S15",
+   "image_project": "I04",
+   "image_title": "Needs nothing, she says",
+   "ref_pin": "/tmp/run/img-crossbody/refs/chosen/S15_g4-024.jpg",
+   "layout": "ad",
+   "format": "note_card",
+   "words": [
+    "For Mom, who asks for nothing.",
+    "50% OFF"
+   ],
+   "headline": "For Mom, who asks for nothing.",
+   "story": "gift",
+   "idea": "The gift card a real person writes: 'For Mom, who asks for nothing.' in big handwriting on a cream card leaning beside the Dusty Rose bag on a kitchen counter, the 50% on a red paper tag on the strap ring, one sprig of pine.",
+   "scene": {
+    "colour": "Dusty Rose",
+    "prompt": "On a light marble kitchen counter by a window in soft morning light: the closed dusty rose bag stands upright, large and fully in frame, its front pocket toward the camera; a large cream note card leans against the backsplash beside the bag at its left, close to the camera and facing it squarely, never covering the bag; a red paper tag hangs on a string from the metal ring where the strap meets the bag; one small sprig of pine lies on the counter; a softly blurred kitchen window behind."
+   }
+  },
+  {
+   "id": "S16",
+   "image_project": "I04",
+   "image_title": "Needs nothing, she says",
+   "ref_pin": "/tmp/run/img-crossbody/refs/chosen/S16_base-023.jpg",
+   "layout": "poster",
+   "look": "paper",
+   "story": "gift",
+   "palette": "cranberry",
+   "colour": "Brown",
+   "idea": "A scrapbook page on cranberry (the Christmas touch is the color): the real Brown bag in a taped polaroid, a yellow sticky note in handwriting like a note to yourself (Mom needs nothing? get her this), the 50% OFF on a torn strip.",
+   "headline": "Mom needs nothing? Get her this."
+  }
+ ]
+}
