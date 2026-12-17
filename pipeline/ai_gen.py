@@ -52,6 +52,8 @@ CLIP_MODELS = {                      # tested 2026-10-20 on the same two stills 
     #                                  pick of the 2026-12-08 b-roll bake-off (docs/research/2026-12-broll-bakeoff), every AI b-roll clip since
     "kling4_0": dict(model="kling4_0", params=dict(mode="image-to-video", resolution="1080p", duration=5), cost=18.75, trim=5.0),
     "kling3_0": dict(model="kling3_0", params=dict(mode="std", sound="off", duration=3), cost=4.5, trim=3.0),
+    "kling3_0_pro": dict(model="kling3_0", params=dict(mode="pro", sound="off", duration=5), cost=8.75, trim=5.0),   # b-roll since
+    #                                  2026-12-17 (owner: the weekly batch is capped at 250 credits; Kling 4.0 was 18.75 a clip)
     "minimax_hailuo": dict(model="minimax_hailuo", params=dict(variant="minimax-2.3", duration=6, resolution="768"),
                            cost=6.0, trim=3.2)}
 MOTION = dict(model="kling3_0", params=dict(mode="pro", sound="off", duration=5, aspect_ratio="1:1"), cost=8.75, seconds=5.0)
@@ -235,7 +237,7 @@ def motion_still_prompt(what, noun):
 
 
 def clip_model_for(scene):
-    return "kling4_0"          # (owner 2026-12-08: Kling 4.0 for all b-roll; kling3_0 / minimax_hailuo stay for older plans)
+    return "kling3_0_pro"      # (owner 2026-12-17: 250 credits a weekly batch; Kling 4.0, the 2026-12-08 bake-off pick, cost 18.75 a clip)
 
 
 def plan_ai(*, name, slug, refs, n_statics, n_clips, tts_est, seed, out, grade_refs=(), cap=None, reserve=RESERVE,

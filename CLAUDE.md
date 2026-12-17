@@ -174,8 +174,13 @@ those, and a count not named is 0 ("6 statics" = 6 statics and no videos). "N vi
 **Weekly plan (Wouter 2026-12-07, `rulebook.json batch.weekly`; 1 project = 4 variations):** Hobo Bag 7 video projects + 3 image
 projects a week, Hobo 2.0 3 + 3, Vintage Bag 3 + 3. A video project = one body x 4 hooks (as always); an image project = one static idea
 in 4 variations = 4 statics (`--statics 4` per image project). "The weekly batches" = one batch per bag with those numbers.
-**The weekly batches run without the credit cap** (owner 2026-12-08: "remove the credit cap"): plan them with `--budget 1000
---ai-cap 1000`, make 3 candidates of every AI static and keep the best (owner: "do the 3-candidate ones"), and report the credits used.
+**A weekly batch is capped at 250 credits, everything included** (owner 2026-12-17, replacing the 2026-12-08 "no cap": four weekly
+batches must last on 1,400 credits until the renewal; the 2026-12-14 week cost 2,096, 84% of it Kling 4.0 b-roll). `rulebook.json
+batch.weekly`: credit_cap 250, budget_split voice 100 / statics 30 / AI b-roll 90 / fixes 30, max_broll_clips 8, ai_static_candidates
+1. Plan with `--budget 250`; ONE candidate per AI static (a remake only when it fails); AI b-roll on Kling 3.0 pro 5 s (8.75 credits +
+a 2-credit start frame; `ai_gen.clip_model_for`), at most 8 clips a weekly batch, so the strategist writes the lines around what the
+footage library shows and saves AI for the one scene a project cannot do without; a voice take is remade only for a misread (dead air
+and noise are trimmed, not re-generated). Note the balance before each step; when the next step would pass 250, stop and ask the owner.
 
 ## A. The agent team (owner 2026-12-07: every batch from now on)
 

@@ -27,4 +27,6 @@ listed), jobs_wait, balance. Report: per project and version the length, scoreca
 **AI b-roll (owner 2026-12-08, docs/STORY_SYSTEM.md section 3):** every clip starts from a Pinterest reference of that exact scene
 (`pipeline/pinterest_refs.py --q "<scene>" --no-base`) plus the real packshot, as a GPT Image 2.6 high 9:16 start frame; then the b-roll
 model of docs/research/2026-12-broll-bakeoff/README.md at 1080p. People only from behind or far away, no close-up hands. Look at every
-frame; anything fake is made again (credits are not the limit, quality is).
+frame; anything fake is made again once, inside the batch's credit cap (a weekly batch: 250 credits in all, at most 8 AI b-roll
+clips on Kling 3.0 pro: rulebook.json batch.weekly, CLAUDE.md); past the cap the line takes its library fallback and you tell the
+orchestrator, who asks the owner.

@@ -52,7 +52,7 @@ The voiceover is the story; the picture shows exactly what is being said, all th
 2. **Start frame:** GPT Image 2.6, quality high, 2k, 9:16, with TWO references: the Pinterest photo (the scene, the light, the framing)
    and the real packshot (the bag). People only from behind or far away; no face; no hands in close-up (they come out fake).
 3. **Motion:** the image-to-video model chosen in the 2026-12-08 b-roll bake-off (`docs/research/2026-12-broll-model-bakeoff.md`),
-   5 s, 1080p, sound off, a short prompt of what moves (her walk, light through a window, steam), "the bag stays exactly the same".
+   5 s, 1080p, sound off, a short prompt of what moves (her walk, light through a window, steam), "the bag stays exactly the same". Under the weekly cap (owner 2026-12-17: 250 credits a weekly batch) the model is Kling 3.0 pro 5 s (8.75 credits), at most 8 AI clips a weekly batch: write each line around footage the library has first; AI is for the one scene a project cannot do without.
 4. **Look at every frame** before it ships: the bag identical, nothing morphing, no extra bag, the street / room a real place. When in
    doubt, rewrite the line to something the library shows.
 

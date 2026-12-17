@@ -1,6 +1,6 @@
 {
   "_help": "The machine half of docs/RULEBOOK.md: what pipeline/playbook_check.py enforces on every hook, spoken line, static's words and ad copy line, and the targets the weekly review measures against. EDIT THIS FILE after a weekly performance review (or run `python3 pipeline/weekly_review.py add ...`): a new banned phrase, a phrase that won, a changed target. Every rule has `why` (who said it, when, the evidence) and `level`: `hard` stops `ideas.py check` / `plan` (exit 2), `soft` is a warning in the plan output and the run report. Patterns are case-insensitive Python regexes matched on whole words. Keep the change log at the bottom: one line per meeting.",
-  "version": "2026-12-07",
+  "version": "2026-12-17",
   "kpi": {
     "_help": "Targets the weekly review (weekly_review.py report) compares every ad against. Hook rate = 3-second video plays / impressions; hold rate = ThruPlays / 3-second plays; Meta's own columns.",
     "hook_rate": {
@@ -58,7 +58,16 @@
         "image_projects": 3
       },
       "variations_per_project": 4,
-      "note": "1 project = 4 variations: a video project = 1 body x 4 hooks; an image project = 1 static idea in 4 variations (4 statics)"
+      "note": "1 project = 4 variations: a video project = 1 body x 4 hooks; an image project = 1 static idea in 4 variations (4 statics)",
+      "credit_cap": 250,
+      "budget_split": {
+        "voice": 100,
+        "statics": 30,
+        "broll": 90,
+        "fixes": 30
+      },
+      "max_broll_clips": 8,
+      "ai_static_candidates": 1
     }
   },
   "hooks": {
@@ -720,6 +729,26 @@
       "date": "2026-12-07",
       "who": "weekly review",
       "change": "batch.weekly: None -> {'Hobo Bag': {'video_projects': 7, 'image_projects': 3}, 'Hobo 2.0': {'video_projects': 3, 'image_projects': 3}, 'Vintage Bag': {'video_projects': 3, 'image_projects': 3}, 'variations_per_project': 4, 'note': '1 project = 4 variations: a video project = 1 body x 4 hooks; an image project = 1 static idea in 4 variations (4 statics)'} (Wouter 2026-12-07: the weekly setup (Hobo 7 video + 3 image projects, Hobo 2.0 3 + 3, Vintage 3 + 3; 1 project = 4 variations))"
+    },
+    {
+      "date": "2026-12-17",
+      "who": "owner",
+      "change": "batch.weekly.credit_cap: None -> 250 (owner 2026-12-17: 4 weekly batches must last on 1,400 credits until the renewal in the first week of next month (the 2026-12-14 week cost 2,096, 84% Kling 4.0 b-roll))"
+    },
+    {
+      "date": "2026-12-17",
+      "who": "owner",
+      "change": "batch.weekly.budget_split: None -> {'voice': 100, 'statics': 30, 'broll': 90, 'fixes': 30} (owner 2026-12-17: 4 weekly batches must last on 1,400 credits until the renewal in the first week of next month (the 2026-12-14 week cost 2,096, 84% Kling 4.0 b-roll))"
+    },
+    {
+      "date": "2026-12-17",
+      "who": "owner",
+      "change": "batch.weekly.max_broll_clips: None -> 8 (owner 2026-12-17: 4 weekly batches must last on 1,400 credits until the renewal in the first week of next month (the 2026-12-14 week cost 2,096, 84% Kling 4.0 b-roll): Kling 3.0 pro 5 s = 8.75 + a 2-credit start frame)"
+    },
+    {
+      "date": "2026-12-17",
+      "who": "owner",
+      "change": "batch.weekly.ai_static_candidates: None -> 1 (owner 2026-12-17: 4 weekly batches must last on 1,400 credits until the renewal in the first week of next month (the 2026-12-14 week cost 2,096, 84% Kling 4.0 b-roll) (was 3))"
     }
   ]
 }
