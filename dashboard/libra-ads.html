@@ -1,0 +1,517 @@
+<title>Libra Ads Control</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: an operator console. Pipelines down the left, the selected pipeline's chat in the middle, credits and runs on the right; one column on phones. */
+:root {
+  --bg: #f4f5f6; --panel: #ffffff; --ink: #1c2026; --muted: #626a75; --line: #e1e4e8; --soft: #eef0f2;
+  --accent: #8b5a2b; --accent-ink: #ffffff; --accent-soft: #f4ebe2;
+  --ok: #217a4b; --ok-soft: #e3f2e9; --warn: #9a5b00; --warn-soft: #fbf0dc; --bad: #b3261e; --bad-soft: #fbe5e3;
+  --sans: "Instrument Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, Menlo, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #121417; --panel: #1a1d21; --ink: #e8eaed; --muted: #9aa1ab; --line: #2b2f35; --soft: #22262b;
+  --accent: #d39a62; --accent-ink: #1a1208; --accent-soft: #33261a;
+  --ok: #5ccf8f; --ok-soft: #173326; --warn: #e8b05a; --warn-soft: #33270f; --bad: #f08b82; --bad-soft: #3a1c1a; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #121417; --panel: #1a1d21; --ink: #e8eaed; --muted: #9aa1ab; --line: #2b2f35; --soft: #22262b;
+  --accent: #d39a62; --accent-ink: #1a1208; --accent-soft: #33261a;
+  --ok: #5ccf8f; --ok-soft: #173326; --warn: #e8b05a; --warn-soft: #33270f; --bad: #f08b82; --bad-soft: #3a1c1a; color-scheme: dark }
+* { box-sizing: border-box; }
+body { background: var(--bg); color: var(--ink); font: 15px/1.5 var(--sans); }
+button, input, select, textarea { font: inherit; color: inherit; }
+button { cursor: pointer; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.shell { max-width: 1320px; margin: 0 auto; padding-block: 1rem 2rem;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: flex; flex-direction: column; gap: 1rem; }
+claude-header, .topbar { display: flex; align-items: center; gap: .75rem; flex-wrap: wrap; }
+.brand { display: flex; flex-direction: column; margin-right: auto; min-width: 0; }
+.brand b { font-size: 1.2rem; font-weight: 700; letter-spacing: -.01em; }
+.brand span { font-size: .82rem; color: var(--muted); }
+.chip { display: inline-flex; align-items: center; gap: .4rem; border: 1px solid var(--line); background: var(--panel); border-radius: 999px; padding: .3rem .75rem; font-size: .85rem; }
+.chip .num { font-family: var(--mono); font-variant-numeric: tabular-nums; }
+.btn { border: 1px solid var(--line); background: var(--panel); border-radius: 8px; padding: .45rem .8rem; font-weight: 500; }
+.btn:hover { background: var(--soft); }
+.btn.primary { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); font-weight: 600; }
+.btn.primary:hover { filter: brightness(1.05); }
+.btn:disabled { opacity: .5; cursor: not-allowed; }
+.grid { display: grid; grid-template-columns: 250px minmax(0, 1fr) 320px; gap: 1rem; align-items: start; }
+@media (max-width: 1080px) { .grid { grid-template-columns: 220px minmax(0, 1fr); } .side { grid-column: 1 / -1; } }
+@media (max-width: 720px) { .grid { grid-template-columns: minmax(0, 1fr); } }
+.panel { background: var(--panel); border: 1px solid var(--line); border-radius: 12px; }
+.lanes { display: flex; flex-direction: column; padding: .4rem; gap: .2rem; }
+@media (max-width: 720px) { .lanes { flex-direction: row; overflow-x: auto; } .lane { min-width: 11rem; } }
+.lane { text-align: left; border: 0; background: transparent; border-radius: 9px; padding: .65rem .7rem; display: flex; flex-direction: column; gap: .15rem; }
+.lane:hover { background: var(--soft); }
+.lane[aria-current="true"] { background: var(--accent-soft); }
+.lane .t { display: flex; justify-content: space-between; gap: .5rem; font-weight: 600; }
+.lane .cap { font: 500 .75rem var(--mono); color: var(--muted); white-space: nowrap; }
+.lane .d { font-size: .8rem; color: var(--muted); }
+.chat { display: flex; flex-direction: column; min-height: 34rem; }
+.chat-head { padding: .9rem 1rem; border-bottom: 1px solid var(--line); display: flex; flex-direction: column; gap: .2rem; }
+.chat-head h1 { margin: 0; font-size: 1.15rem; text-wrap: balance; }
+.chat-head p { margin: 0; color: var(--muted); font-size: .88rem; }
+.rules { display: flex; flex-wrap: wrap; gap: .35rem; margin-top: .35rem; }
+.rule { font-size: .75rem; background: var(--soft); border-radius: 6px; padding: .15rem .5rem; color: var(--muted); }
+.thread { flex: 1; padding: 1rem; display: flex; flex-direction: column; gap: .75rem; overflow-y: auto; max-height: 30rem; min-height: 14rem; }
+.msg { max-width: 85%; padding: .6rem .8rem; border-radius: 12px; white-space: pre-wrap; overflow-wrap: anywhere; }
+.msg.you { align-self: flex-end; background: var(--accent); color: var(--accent-ink); border-bottom-right-radius: 4px; }
+.msg.bot { align-self: flex-start; background: var(--soft); border-bottom-left-radius: 4px; }
+.msg.sys { align-self: center; background: transparent; color: var(--muted); font-size: .82rem; text-align: center; }
+.empty { color: var(--muted); font-size: .9rem; display: flex; flex-direction: column; gap: .5rem; }
+.example { align-self: flex-start; border: 1px dashed var(--line); background: transparent; border-radius: 8px; padding: .35rem .6rem; font-size: .85rem; color: var(--ink); }
+.plan { margin: 0 1rem 1rem; border: 1px solid var(--line); border-radius: 10px; padding: .8rem; display: flex; flex-direction: column; gap: .6rem; }
+.plan h2 { margin: 0; font-size: .8rem; text-transform: uppercase; letter-spacing: .07em; color: var(--muted); font-weight: 600; }
+.kv { display: grid; grid-template-columns: repeat(auto-fit, minmax(8rem, 1fr)); gap: .5rem; }
+.kv div { display: flex; flex-direction: column; }
+.kv span { font-size: .75rem; color: var(--muted); }
+.kv b { font-weight: 600; overflow-wrap: anywhere; }
+.guard { font-size: .85rem; border-radius: 8px; padding: .5rem .7rem; }
+.guard.ok { background: var(--ok-soft); color: var(--ok); }
+.guard.warn { background: var(--warn-soft); color: var(--warn); }
+.guard.bad { background: var(--bad-soft); color: var(--bad); }
+.plan-actions { display: flex; gap: .5rem; flex-wrap: wrap; align-items: center; }
+.composer { border-top: 1px solid var(--line); padding: .75rem; display: flex; gap: .5rem; align-items: flex-end; }
+.composer textarea { flex: 1; min-width: 0; resize: vertical; min-height: 2.6rem; max-height: 10rem; border: 1px solid var(--line); border-radius: 10px; padding: .55rem .7rem; background: var(--bg); }
+.side { display: flex; flex-direction: column; gap: 1rem; }
+.card { padding: .9rem 1rem; display: flex; flex-direction: column; gap: .6rem; }
+.card h3 { margin: 0; font-size: .8rem; text-transform: uppercase; letter-spacing: .07em; color: var(--muted); font-weight: 600; display: flex; justify-content: space-between; align-items: center; gap: .5rem; }
+.big { font: 500 1.7rem/1.1 var(--mono); font-variant-numeric: tabular-nums; }
+.sub { font-size: .82rem; color: var(--muted); }
+.bars { display: flex; flex-direction: column; gap: .45rem; }
+.bar { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: .2rem .5rem; font-size: .82rem; }
+.bar .track { grid-column: 1 / -1; height: 6px; background: var(--soft); border-radius: 3px; overflow: hidden; }
+.bar .fill { height: 100%; background: var(--accent); border-radius: 3px; }
+.bar .n { font-family: var(--mono); font-variant-numeric: tabular-nums; }
+.runs { display: flex; flex-direction: column; gap: .55rem; }
+.run { display: flex; flex-direction: column; gap: .15rem; padding-bottom: .55rem; border-bottom: 1px solid var(--line); font-size: .85rem; }
+.run:last-child { border-bottom: 0; padding-bottom: 0; }
+.run .top { display: flex; justify-content: space-between; gap: .5rem; align-items: center; }
+.run .req { color: var(--muted); overflow-wrap: anywhere; }
+.pill { font-size: .72rem; border-radius: 999px; padding: .1rem .5rem; background: var(--soft); color: var(--muted); white-space: nowrap; }
+.pill.working { background: var(--warn-soft); color: var(--warn); }
+.pill.done { background: var(--ok-soft); color: var(--ok); }
+.pill.failed { background: var(--bad-soft); color: var(--bad); }
+a { color: var(--accent); }
+.note { font-size: .82rem; color: var(--muted); }
+.err { font-size: .82rem; color: var(--bad); }
+.settings { display: grid; grid-template-columns: repeat(auto-fit, minmax(12rem, 1fr)); gap: .7rem; padding: 1rem; }
+.settings label { display: flex; flex-direction: column; gap: .25rem; font-size: .82rem; color: var(--muted); }
+.settings input, .settings select { border: 1px solid var(--line); border-radius: 8px; padding: .45rem .6rem; background: var(--bg); color: var(--ink); }
+.settings .full { grid-column: 1 / -1; display: flex; gap: .5rem; align-items: center; flex-wrap: wrap; }
+.copybox { width: 100%; min-height: 8rem; font: .8rem/1.4 var(--mono); border: 1px solid var(--line); border-radius: 8px; padding: .5rem; background: var(--bg); }
+@media (prefers-reduced-motion: no-preference) { .msg { animation: in .18s ease-out; } @keyframes in { from { transform: translateY(4px); opacity: .6; } to { transform: none; opacity: 1; } } }
+</style>
+
+<div class="shell">
+  <claude-header>
+    <div class="brand"><b>Libra Ads Control</b><span>Type a request in a pipeline, check what it understood, press Run. Each run is a Claude cloud session.</span></div>
+    <span class="chip" title="Higgsfield credits left">Higgsfield <span class="num" id="balChip">…</span></span>
+    <span class="chip" title="Credits reserved by runs started in the last 7 days, against the weekly ceiling">This week <span class="num" id="weekChip">…</span></span>
+    <button class="btn" id="settingsBtn" type="button" aria-expanded="false" aria-controls="settingsPanel">Settings</button>
+  </claude-header>
+
+  <section class="panel" id="settingsPanel" hidden aria-label="Settings">
+    <form class="settings" id="settingsForm">
+      <label>Winners cap <input id="cap_winners" type="number" min="0" step="10"></label>
+      <label>Weekly batch cap <input id="cap_weekly" type="number" min="0" step="10"></label>
+      <label>Statics only cap <input id="cap_statics" type="number" min="0" step="5"></label>
+      <label>New product cap <input id="cap_newproduct" type="number" min="0" step="10"></label>
+      <label>Weekly ceiling (all runs, 7 days) <input id="weekCeiling" type="number" min="0" step="50"></label>
+      <label>Stop when Higgsfield balance is under <input id="balanceFloor" type="number" min="0" step="10"></label>
+      <label>Code branch the runs use <input id="branch" type="text" autocomplete="off"></label>
+      <label>Cloud environment id <input id="envId" type="text" autocomplete="off"></label>
+      <label>Permission mode
+        <select id="permMode"><option value="auto">auto (recommended)</option><option value="acceptEdits">acceptEdits</option><option value="default">default (asks, stalls when nobody watches)</option></select>
+      </label>
+      <div class="full"><button class="btn primary" type="submit">Save settings</button><span class="note" id="settingsMsg"></span></div>
+    </form>
+  </section>
+
+  <div class="grid">
+    <nav class="panel lanes" id="lanes" aria-label="Pipelines"></nav>
+
+    <main class="panel chat" aria-live="polite">
+      <div class="chat-head">
+        <h1 id="laneTitle"></h1>
+        <p id="laneBlurb"></p>
+        <div class="rules" id="laneRules"></div>
+      </div>
+      <div class="thread" id="thread"></div>
+      <div class="plan" id="planBox" hidden>
+        <h2>What will run</h2>
+        <div class="kv" id="planKv"></div>
+        <div class="guard" id="guard"></div>
+        <div class="plan-actions">
+          <button class="btn primary" id="runBtn" type="button">Run</button>
+          <label class="note"><input type="checkbox" id="overrideWeek"> start even if it passes the weekly ceiling</label>
+          <span class="note" id="runMsg"></span>
+        </div>
+        <div id="copyFallback" hidden>
+          <p class="note">Starting a session from this page isn't available for your account. Copy this and paste it into a new Claude Code session on the Higgsfield-test repository:</p>
+          <textarea class="copybox" id="copyText" readonly></textarea>
+          <button class="btn" type="button" id="copyBtn">Copy</button>
+        </div>
+      </div>
+      <form class="composer" id="composer">
+        <label for="input" hidden>Request</label>
+        <textarea id="input" rows="2" placeholder="Type a request for this pipeline"></textarea>
+        <button class="btn primary" type="submit" id="sendBtn">Send</button>
+      </form>
+    </main>
+
+    <aside class="side">
+      <section class="panel card">
+        <h3>Higgsfield credits <button class="btn" type="button" id="refreshCredits">Refresh</button></h3>
+        <div><div class="big" id="balBig">…</div><div class="sub" id="balSub">Loading the balance</div></div>
+        <div class="sub" id="spendHead">Recent spend by model</div>
+        <div class="bars" id="spendBars"></div>
+        <div class="err" id="creditErr" hidden></div>
+      </section>
+      <section class="panel card">
+        <h3>Runs <button class="btn" type="button" id="refreshRuns">Refresh</button></h3>
+        <div class="runs" id="runs"><p class="note">No runs started from the dashboard yet. Type a request and press Run.</p></div>
+        <div class="err" id="runsErr" hidden></div>
+      </section>
+    </aside>
+  </div>
+</div>
+
+<script>
+(() => {
+  const REPO = "https://github.com/LibracasesAgent/Higgsfield-test";
+  const CCR = "Claude Code Remote", HF = "Higgsfield";
+  const PRODUCTS = ["Hobo Bag", "Hobo 2.0", "Vintage Bag", "3-Piece Set", "Slouchy Bag", "2-in-1 Convertible Backpack", "Medium Hobo Crossbody Bag", "PU Leather Tote Bag"];
+  const DEFAULTS = { caps: { winners: 120, weekly: 250, statics: 40, newproduct: 150, review: 0 },
+    weekCeiling: 1000, balanceFloor: 100, branch: "claude/epic-cori-4jcsuw", envId: "env_011WtzGv6wHh6gMshtbvXS4c", permMode: "auto" };
+
+  const LANES = [
+    { id: "winners", name: "Winners", blurb: "New versions of this week's winning ads, read from the newest research brief in Drive.",
+      rules: ["reads the newest Research Brief", "proven bodies kept, new hooks", "statics of the top winner's bag"],
+      examples: ["New batch for the winners", "Winners, 2 projects and 6 statics"],
+      run: c => `Pipeline: WINNERS (CLAUDE.md section 1). Read the newest brief in Drive Research Briefs and name it with its age in the reply (stale = older than 8 days: still run, say so). No numbers in the request = the default winners batch.` },
+    { id: "weekly", name: "Weekly batch", blurb: "The weekly batch for a bag: video projects and statics with the story system.",
+      rules: ["one batch per bag", "AI b-roll on Kling 3.0 pro, at most 8 clips", "one candidate per AI static"],
+      examples: ["Weekly batch for the Vintage Bag", "Weekly batches for Hobo Bag and Hobo 2.0"],
+      run: c => `Pipeline: the WEEKLY BATCH (CLAUDE.md 'weekly batches', rulebook batch.weekly) for each bag named, one batch per bag. Each bag's batch is capped at ${c} credits, everything included.` },
+    { id: "statics", name: "Statics only", blurb: "Statics and nothing else. No videos, no voiceover, no presenter, no video clips.",
+      rules: ["0 videos, always", "no voiceover or presenter", "default 12 statics"],
+      examples: ["8 Christmas statics for the Hobo 2.0", "12 statics for the 3-Piece Set, gift theme"],
+      run: c => `Pipeline: STATICS ONLY. Plan with --statics N --projects 0 (N from the request, 12 when none is named) and render/upload with --only S. Make no video, no voiceover, no presenter, no AI video clip and no motion still. If plan lists any video, voiceover line or presenter item, stop and report it instead of running it.` },
+    { id: "newproduct", name: "New product", blurb: "Ads for a product from its folder in Drive New Products: photos, clips and notes.",
+      rules: ["reads the Drive folder, not the website", "no presenter", "no folder named = every untested folder"],
+      examples: ["New product ad sets for the PU Leather Tote Bag", "New products"],
+      run: c => `Pipeline: NEW PRODUCTS (CLAUDE.md section 2) for the folder named (none named: every folder whose tests are 0, one run each). No presenter: the strategist sheet says "no_presenter": "dashboard new-product pipeline".` },
+    { id: "review", name: "Weekly review", blurb: "Last week's ad numbers into the report and the rulebook. Makes no ads and spends no credits.",
+      rules: ["no Higgsfield generation", "writes docs/reviews and the rulebook", "rulebook changes only when the request agrees"],
+      examples: ["Weekly review for the week of 14 Dec", "Julian: no more gift hooks"],
+      run: c => `Pipeline: WEEKLY REVIEW (CLAUDE.md section W). Generate nothing in Higgsfield. Data: the Ads Manager export the request names in Drive; else Meta insights through Higgsfield's Meta Ads read tools if a Meta ad account is connected (read actions only); else reply with exactly what is missing. Apply only the rulebook changes the request agrees with; commit them.` },
+  ];
+
+  const $ = id => document.getElementById(id);
+  const state = { lane: "winners", chats: {}, plans: {}, settings: structuredClone(DEFAULTS), balance: null, runs: [], busy: false };
+  let mcp = null, sample = null, db = null, canCreate = null;
+
+  // ---------- per-viewer chat memory ----------
+  try { const saved = JSON.parse(localStorage.getItem("lac.chats") || "{}"); if (saved && typeof saved === "object") state.chats = saved; } catch {}
+  try { const l = localStorage.getItem("lac.lane"); if (LANES.some(x => x.id === l)) state.lane = l; } catch {}
+  const saveChats = () => { try { localStorage.setItem("lac.chats", JSON.stringify(state.chats)); localStorage.setItem("lac.lane", state.lane); } catch {} };
+  const chat = id => (state.chats[id] ||= []);
+
+  // ---------- rendering ----------
+  const laneOf = id => LANES.find(l => l.id === id);
+  const capOf = id => Number(state.settings.caps?.[id] ?? DEFAULTS.caps[id]) || 0;
+  function el(tag, cls, text) { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; }
+
+  function renderLanes() {
+    const nav = $("lanes"); nav.replaceChildren();
+    for (const l of LANES) {
+      const b = el("button", "lane"); b.type = "button"; b.setAttribute("aria-current", String(l.id === state.lane));
+      const t = el("span", "t"); t.append(el("span", null, l.name), el("span", "cap", l.id === "review" ? "0 cr" : `≤ ${capOf(l.id)} cr`));
+      b.append(t, el("span", "d", l.blurb));
+      b.addEventListener("click", () => { state.lane = l.id; saveChats(); renderAll(); $("input").focus(); });
+      nav.append(b);
+    }
+  }
+
+  function renderHead() {
+    const l = laneOf(state.lane);
+    $("laneTitle").textContent = l.name;
+    $("laneBlurb").textContent = l.blurb;
+    const r = $("laneRules"); r.replaceChildren(...l.rules.map(x => el("span", "rule", x)), el("span", "rule", l.id === "review" ? "spends 0 credits" : `cap ${capOf(l.id)} credits`));
+    $("input").placeholder = `e.g. ${l.examples[0]}`;
+  }
+
+  function renderThread() {
+    const th = $("thread"); th.replaceChildren();
+    const msgs = chat(state.lane);
+    if (!msgs.length) {
+      const e = el("div", "empty"); e.append(el("span", null, "Try one of these, or type your own:"));
+      for (const ex of laneOf(state.lane).examples) { const b = el("button", "example", ex); b.type = "button"; b.addEventListener("click", () => { $("input").value = ex; $("input").focus(); }); e.append(b); }
+      th.append(e);
+    }
+    for (const m of msgs) th.append(el("div", "msg " + (m.role === "user" ? "you" : m.role === "sys" ? "sys" : "bot"), m.text));
+    th.scrollTop = th.scrollHeight;
+  }
+
+  function reservedThisWeek() {
+    const since = Date.now() - 7 * 864e5;
+    return state.runs.filter(r => (r.startedAt || 0) >= since && r.status !== "failed").reduce((s, r) => s + (Number(r.cap) || 0), 0);
+  }
+
+  function guardFor(laneId) {
+    const cap = capOf(laneId), s = state.settings;
+    if (laneId === "review") return { level: "ok", text: "Spends no Higgsfield credits." };
+    if (state.balance != null && state.balance - cap < Number(s.balanceFloor || 0))
+      return { level: "bad", block: true, text: `Higgsfield has ${fmt(state.balance)} credits. This run may use up to ${cap}, which would take it under the ${s.balanceFloor} floor.` };
+    const week = reservedThisWeek();
+    if (week + cap > Number(s.weekCeiling || 0))
+      return { level: "warn", weekly: true, text: `Runs started in the last 7 days reserve ${fmt(week)} credits. This one adds up to ${cap}, past the weekly ceiling of ${s.weekCeiling}.` };
+    return { level: "ok", text: `Up to ${cap} credits. ${state.balance != null ? `Higgsfield has ${fmt(state.balance)}.` : ""} This week: ${fmt(week)} of ${s.weekCeiling} reserved.` };
+  }
+
+  function renderPlan() {
+    const box = $("planBox"), msgs = chat(state.lane), plan = state.plans[state.lane];
+    const hasUser = msgs.some(m => m.role === "user");
+    box.hidden = !hasUser;
+    if (!hasUser) return;
+    const kv = $("planKv"); kv.replaceChildren();
+    const p = normalisedPlan(state.lane, plan);
+    const rows = [["Pipeline", laneOf(state.lane).name], ["Product", p.product || (state.lane === "winners" ? "from the brief" : state.lane === "newproduct" ? "untested folders" : "—")],
+      ["Statics", p.statics == null ? "default" : String(p.statics)], ["Video projects", p.projects == null ? "default" : String(p.projects)],
+      ["Theme", p.theme || "—"], ["Credit cap", state.lane === "review" ? "0" : String(capOf(state.lane))]];
+    for (const [k, v] of rows) { const d = el("div"); d.append(el("span", null, k), el("b", null, v)); kv.append(d); }
+    if (p.notes) { const d = el("div"); d.style.gridColumn = "1 / -1"; d.append(el("span", null, "Notes"), el("b", null, p.notes)); kv.append(d); }
+    const g = guardFor(state.lane), gd = $("guard");
+    gd.className = "guard " + g.level; gd.textContent = (plan?.out_of_lane ? plan.out_of_lane + " " : "") + g.text;
+    const blocked = g.block || (g.weekly && !$("overrideWeek").checked) || state.busy || (plan && plan.ready === false) || !!plan?.out_of_lane;
+    $("runBtn").disabled = blocked;
+    $("overrideWeek").parentElement.hidden = !g.weekly;
+  }
+
+  function renderRuns() {
+    const box = $("runs");
+    const list = state.runs.slice(0, 12);
+    if (!list.length) { box.replaceChildren(el("p", "note", "No runs started from the dashboard yet. Type a request and press Run.")); }
+    else box.replaceChildren(...list.map(r => {
+      const d = el("div", "run"), top = el("div", "top");
+      const left = el("b", null, `${laneOf(r.lane)?.name || r.lane}`);
+      const pill = el("span", "pill " + (r.status || ""), ({ working: "running", done: "finished", failed: "failed", blocked: "needs you" })[r.status] || r.status || "started");
+      top.append(left, pill); d.append(top, el("span", "req", r.request || ""));
+      const meta = el("span", "note", new Date(r.startedAt || 0).toLocaleString([], { dateStyle: "medium", timeStyle: "short" }) + ` · cap ${r.cap ?? "?"}`);
+      d.append(meta);
+      if (r.sessionId && /^session_[A-Za-z0-9]+$/.test(r.sessionId)) { const a = el("a", null, "Open the session"); a.href = "https://claude.ai/code/" + r.sessionId; a.target = "_blank"; a.rel = "noopener"; d.append(a); }
+      return d;
+    }));
+    $("weekChip").textContent = `${fmt(reservedThisWeek())} / ${state.settings.weekCeiling}`;
+  }
+
+  function renderSettings() {
+    const s = state.settings;
+    for (const id of ["winners", "weekly", "statics", "newproduct"]) $("cap_" + id).value = capOf(id);
+    $("weekCeiling").value = s.weekCeiling; $("balanceFloor").value = s.balanceFloor; $("branch").value = s.branch; $("envId").value = s.envId; $("permMode").value = s.permMode;
+  }
+
+  function renderAll() { renderLanes(); renderHead(); renderThread(); renderPlan(); renderRuns(); }
+  const fmt = n => (Math.round(Number(n) * 10) / 10).toLocaleString();
+
+  // ---------- understanding a request ----------
+  function normalisedPlan(laneId, plan) {
+    const p = Object.assign({ product: null, statics: null, projects: null, theme: null, notes: null }, plan?.plan || {});
+    const int = v => (v == null || v === "" || isNaN(Number(v))) ? null : Math.max(0, Math.round(Number(v)));
+    p.statics = int(p.statics); p.projects = int(p.projects);
+    if (laneId === "statics") { p.projects = 0; if (p.statics == null) p.statics = 12; }
+    if (laneId === "review") { p.statics = 0; p.projects = 0; }
+    return p;
+  }
+
+  async function understand(laneId) {
+    const l = laneOf(laneId), msgs = chat(laneId);
+    if (!sample) return { reply: "Got it. I can't read requests here, so the run will get your words as typed. Press Run when ready.", ready: true, plan: { notes: msgs.filter(m => m.role === "user").map(m => m.text).join(" / ") } };
+    const instructions = `You are the request desk of the Libra Cases ad dashboard (handbags; ads are made by a cloud pipeline). The viewer is typing in the "${l.name}" pipeline.
+This pipeline: ${l.blurb} Rules: ${l.rules.join("; ")}.
+Known products: ${PRODUCTS.join(", ")}. New products are folders in Drive "New Products".
+Read the whole conversation and turn it into one run. Do not invent numbers: leave a field null when the viewer did not say it (the pipeline then uses its default).
+${laneId === "statics" ? "This pipeline never makes videos. If the viewer asks for videos, set out_of_lane to a short sentence pointing them to the Weekly batch or Winners pipeline." : ""}
+${laneId === "review" ? "This pipeline makes no ads. If the viewer asks for ads, set out_of_lane to a short sentence pointing them to another pipeline." : ""}
+${laneId === "winners" ? "The winners come from the newest research brief; the viewer does not need to name a product." : ""}
+Set ready false only when a run is impossible without one more fact (for example the weekly batch with no bag named), and ask for it in reply.
+Answer with JSON only, exactly this shape:
+{"reply": "one or two plain sentences to the viewer: what will be made, or the one thing you still need", "ready": true, "out_of_lane": null, "plan": {"product": "name or null", "statics": number or null, "projects": number or null, "theme": "words or null", "notes": "anything else the run must know, or null"}}`;
+    const convo = [{ role: "user", content: instructions + "\n\nConversation so far follows." }, { role: "assistant", content: "Understood. Send the conversation." }];
+    for (const m of msgs) if (m.role === "user" || m.role === "bot") convo.push({ role: m.role === "user" ? "user" : "assistant", content: m.text });
+    if (convo[convo.length - 1].role !== "user") convo.push({ role: "user", content: "(no new message)" });
+    return await sample.json(convo, { modelTier: "default", cache: false });
+  }
+
+  $("composer").addEventListener("submit", async e => {
+    e.preventDefault();
+    const text = $("input").value.trim(); if (!text || state.busy) return;
+    const laneId = state.lane;
+    chat(laneId).push({ role: "user", text }); $("input").value = ""; saveChats(); renderThread();
+    state.busy = true; $("sendBtn").disabled = true;
+    const thinking = el("div", "msg bot", "Reading the request…"); $("thread").append(thinking);
+    try {
+      const ans = await understand(laneId);
+      state.plans[laneId] = ans || null;
+      chat(laneId).push({ role: "bot", text: String(ans?.reply || "Ready to run.") });
+    } catch (err) {
+      const code = err?.code;
+      chat(laneId).push({ role: "sys", text: code === "rate_limited" ? "Claude is busy for your account right now. Wait a minute and send again." :
+        code === "not_granted" ? "Reading requests isn't allowed on this page. The run will get your words as typed." : "Couldn't read that request. You can still press Run: the run gets your words as typed." });
+      state.plans[laneId] = { ready: true, plan: { notes: chat(laneId).filter(m => m.role === "user").map(m => m.text).join(" / ") } };
+    } finally {
+      state.busy = false; $("sendBtn").disabled = false; saveChats(); renderThread(); renderPlan();
+    }
+  });
+  $("input").addEventListener("keydown", e => { if (e.key === "Enter" && !e.shiftKey) { e.preventDefault(); $("composer").requestSubmit(); } });
+  $("overrideWeek").addEventListener("change", renderPlan);
+
+  // ---------- starting a run ----------
+  function buildPrompt(laneId) {
+    const l = laneOf(laneId), cap = capOf(laneId), p = normalisedPlan(laneId, state.plans[laneId]);
+    const words = chat(laneId).filter(m => m.role === "user").map(m => m.text).join("\n");
+    const understood = [p.product && `product ${p.product}`, p.statics != null && `${p.statics} statics`, p.projects != null && `${p.projects} video projects`, p.theme && `theme "${p.theme}"`, p.notes && `notes: ${p.notes}`].filter(Boolean).join("; ") || "no numbers given: the pipeline's defaults";
+    return `Dashboard run: ${l.name} pipeline (started from the Libra Ads Control dashboard on ${new Date().toISOString().slice(0, 10)}).
+Nobody is watching this session: follow CLAUDE.md (section 0 setup first), never ask follow-up questions, decide sensibly and reply once at the end.
+
+The request, as typed:
+${words}
+
+Understood as: ${understood}.
+
+${l.run(cap)}
+
+Hard limits for this run:
+- Credit cap: ${laneId === "review" ? "0 credits: no Higgsfield generation at all." : `${cap} credits for everything this run generates (voice, images, video, presenter). Note the Higgsfield balance before you start; when the next step would pass the cap, stop that step and say so in the reply.`}
+- Only the models CLAUDE.md and pipeline/ai_gen.py name; no presets, no Ads Studio.
+- Never publish anywhere. Never delete or move Drive files.
+
+Finish as CLAUDE.md section 5 says: upload with make_batch.py upload, commit the specs and data files on this session's branch and push. The reply: batch id and Drive folder link, what was made, warnings and QA flags, credits before -> after.`;
+  }
+
+  $("runBtn").addEventListener("click", async () => {
+    const laneId = state.lane, l = laneOf(laneId), g = guardFor(laneId);
+    if (g.block || (g.weekly && !$("overrideWeek").checked)) return;
+    const prompt = buildPrompt(laneId);
+    const request = chat(laneId).filter(m => m.role === "user").map(m => m.text).join(" / ").slice(0, 300);
+    $("copyText").value = prompt;
+    if (!mcp || canCreate === false) { $("copyFallback").hidden = false; $("runMsg").textContent = ""; return; }
+    state.busy = true; renderPlan(); $("runMsg").textContent = "Starting the cloud session…";
+    try {
+      const s = state.settings;
+      const input = { prompt, source_url: REPO, environment_id: s.envId, title: `Dashboard · ${l.name} · ${request.slice(0, 60)}`, tags: ["dashboard", "lane:" + laneId], permission_mode: s.permMode };
+      if (s.branch) input.source_revision = s.branch;
+      const res = await mcp.callTool(CCR, "create_session", input, { cache: false });
+      const blob = JSON.stringify(res?.payload ?? res?.content ?? "");
+      const sessionId = (blob.match(/session_[A-Za-z0-9]{8,}/) || [])[0] || null;
+      const run = { lane: laneId, request, cap: laneId === "review" ? 0 : capOf(laneId), startedAt: Date.now(), sessionId, status: "working" };
+      if (db) { try { await db.collection("runs").add(run); } catch { state.runs.unshift(run); } } else state.runs.unshift(run);
+      chat(laneId).push({ role: "sys", text: `Run started${sessionId ? "" : " (session id not returned: check claude.ai/code)"}. It reports back in its own session when done.` });
+      delete state.plans[laneId]; state.chats[laneId] = chat(laneId).filter(m => m.role === "sys").slice(-1);
+      saveChats(); $("runMsg").textContent = ""; renderAll();
+    } catch (err) {
+      const code = err?.code;
+      if (code === "not_in_manifest" || code === "blocked_by_policy" || code === "server_not_connected" || code === "held_export") { canCreate = false; $("copyFallback").hidden = false; $("runMsg").textContent = ""; }
+      else if (code === "approval_required") $("runMsg").textContent = "Starting a session needs your approval. Press Run again and allow it.";
+      else if (code === "needs_reauth") $("runMsg").textContent = "Reconnect Claude Code Remote in claude.ai Settings → Connectors, then press Run.";
+      else $("runMsg").textContent = "The session may or may not have started (" + (code || "error") + "). Check claude.ai/code before pressing Run again.";
+    } finally { state.busy = false; renderPlan(); }
+  });
+
+  $("copyBtn").addEventListener("click", () => {
+    const t = $("copyText").value;
+    if (navigator.clipboard?.writeText) navigator.clipboard.writeText(t).then(() => { $("copyBtn").textContent = "Copied"; }, () => { $("copyText").select(); });
+    else $("copyText").select();
+  });
+
+  // ---------- credits ----------
+  async function loadCredits() {
+    if (!mcp) { $("balSub").textContent = "Connectors aren't available in this view."; return; }
+    $("creditErr").hidden = true;
+    try {
+      const b = (await mcp.callTool(HF, "balance", {}, { cache: { refresh: true } })).payload;
+      state.balance = Number(b?.credits);
+      $("balBig").textContent = fmt(state.balance); $("balChip").textContent = fmt(state.balance);
+      $("balSub").textContent = `credits left · ${b?.subscription_plan_type || ""} plan`;
+    } catch (err) { creditError(err); }
+    try {
+      const t = (await mcp.callTool(HF, "transactions", { size: 100 }, { cache: { refresh: true } })).payload;
+      const items = Array.isArray(t?.items) ? t.items.filter(i => i.action === "spend") : [];
+      const by = {}; let first = null, last = null;
+      for (const i of items) { const k = String(i.display_name || "other"); by[k] = (by[k] || 0) + Math.abs(Number(i.credits) || 0); const d = new Date(i.created_at); if (!first || d < first) first = d; if (!last || d > last) last = d; }
+      const rows = Object.entries(by).sort((a, b) => b[1] - a[1]), max = rows[0]?.[1] || 1, total = rows.reduce((s, r) => s + r[1], 0);
+      $("spendHead").textContent = items.length ? `Last ${items.length} charges: ${fmt(total)} credits, ${first.toLocaleDateString([], { day: "numeric", month: "short" })} – ${last.toLocaleDateString([], { day: "numeric", month: "short" })}` : "No recent charges.";
+      $("spendBars").replaceChildren(...rows.map(([k, v]) => { const d = el("div", "bar"); const tr = el("div", "track"), f = el("div", "fill"); f.style.width = (100 * v / max).toFixed(1) + "%"; tr.append(f); d.append(el("span", null, k), el("span", "n", fmt(v)), tr); return d; }));
+    } catch (err) { creditError(err); }
+    renderPlan(); renderRuns();
+  }
+  function creditError(err) {
+    const c = err?.code, e = $("creditErr"); e.hidden = false;
+    e.textContent = c === "server_not_connected" ? "Higgsfield isn't connected: check claude.ai Settings → Connectors." :
+      c === "needs_reauth" ? "Reconnect Higgsfield in claude.ai Settings → Connectors." :
+      c === "not_in_manifest" ? "Higgsfield is turned off for this page (the page's Permissions menu)." :
+      c === "approval_required" ? "Allow Higgsfield for this page, then press Refresh." : "Couldn't read Higgsfield just now. Press Refresh to try again.";
+    if (c === "server_not_connected" || c === "needs_reauth" || c === "not_in_manifest") { state.balance = null; $("balBig").textContent = "–"; $("balChip").textContent = "–"; }
+  }
+
+  // ---------- runs ----------
+  async function refreshStatuses() {
+    if (!mcp) return;
+    $("runsErr").hidden = true;
+    const open = state.runs.filter(r => r.sessionId && r.status !== "done" && r.status !== "failed").slice(0, 8);
+    for (const r of open) {
+      try {
+        const p = JSON.stringify((await mcp.callTool(CCR, "get_session", { session_id: r.sessionId }, { cache: false })).payload || "");
+        const b = (p.match(/STATUS_BUCKET_([A-Z_]+)/) || [])[1] || "";
+        const st = { WORKING: "working", BLOCKED: "blocked", REVIEW_READY: "done", COMPLETED: "done", FAILED: "failed" }[b];
+        if (st && st !== r.status) { r.status = st; if (db && r._id) db.doc("runs/" + r._id).update({ status: st }).catch(() => {}); }
+      } catch (err) { if (err?.code === "not_in_manifest" || err?.code === "blocked_by_policy") { $("runsErr").hidden = false; $("runsErr").textContent = "Run status isn't available on this page for your account; open each session to see it."; break; } }
+    }
+    renderRuns();
+  }
+  $("refreshRuns").addEventListener("click", refreshStatuses);
+  $("refreshCredits").addEventListener("click", loadCredits);
+
+  // ---------- settings ----------
+  $("settingsBtn").addEventListener("click", () => { const p = $("settingsPanel"); p.hidden = !p.hidden; $("settingsBtn").setAttribute("aria-expanded", String(!p.hidden)); if (!p.hidden) renderSettings(); });
+  $("settingsForm").addEventListener("submit", async e => {
+    e.preventDefault();
+    const num = (id, d) => { const v = Number($(id).value); return isFinite(v) && v >= 0 ? v : d; };
+    const s = { caps: { winners: num("cap_winners", 120), weekly: num("cap_weekly", 250), statics: num("cap_statics", 40), newproduct: num("cap_newproduct", 150), review: 0 },
+      weekCeiling: num("weekCeiling", 1000), balanceFloor: num("balanceFloor", 100), branch: $("branch").value.trim(), envId: $("envId").value.trim() || DEFAULTS.envId, permMode: $("permMode").value };
+    state.settings = s; renderAll();
+    if (!db) { $("settingsMsg").textContent = "Saved for this visit only (shared storage isn't available)."; return; }
+    try { await db.doc("settings/main").set(s); $("settingsMsg").textContent = "Saved for everyone who uses this dashboard."; }
+    catch { $("settingsMsg").textContent = "Couldn't save: you may only have view access to this dashboard."; }
+  });
+
+  // ---------- boot ----------
+  renderAll();
+  claude.use("sample").then(s => { sample = s; });
+  claude.use("db").then(d => {
+    db = d; if (!db) return;
+    db.doc("settings/main").onSnapshot(snap => {
+      if (snap.exists) { const v = snap.data() || {}; state.settings = Object.assign(structuredClone(DEFAULTS), v, { caps: Object.assign({}, DEFAULTS.caps, v.caps || {}) }); renderAll(); if (!$("settingsPanel").hidden) renderSettings(); }
+    }, () => {});
+    db.collection("runs").orderBy("startedAt", "desc").limit(40).onSnapshot(snap => {
+      const local = state.runs.filter(r => !r._id);
+      state.runs = snap.docs.map(d => Object.assign({ _id: d.id }, d.data() || {})).concat(local).sort((a, b) => (b.startedAt || 0) - (a.startedAt || 0));
+      renderRuns(); renderPlan();
+    }, () => { $("runsErr").hidden = false; $("runsErr").textContent = "Couldn't load the run list."; });
+  });
+  claude.use("mcp").then(m => {
+    mcp = m;
+    if (!mcp) { $("balSub").textContent = "Connectors aren't available in this view."; canCreate = false; return; }
+    mcp.listTools().then(r => {
+      const ccr = (r.servers || []).find(s => s.server === CCR);
+      if (!ccr || (ccr.tools && ccr.tools.length && !ccr.tools.some(t => t.name === "create_session"))) canCreate = false;
+    }).catch(() => {});
+    loadCredits();
+    setTimeout(refreshStatuses, 1500);
+  });
+})();
+</script>
