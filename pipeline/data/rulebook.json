@@ -1,6 +1,6 @@
 {
   "_help": "The machine half of docs/RULEBOOK.md: what pipeline/playbook_check.py enforces on every hook, spoken line, static's words and ad copy line, and the targets the weekly review measures against. EDIT THIS FILE after a weekly performance review (or run `python3 pipeline/weekly_review.py add ...`): a new banned phrase, a phrase that won, a changed target. Every rule has `why` (who said it, when, the evidence) and `level`: `hard` stops `ideas.py check` / `plan` (exit 2), `soft` is a warning in the plan output and the run report. Patterns are case-insensitive Python regexes matched on whole words. Keep the change log at the bottom: one line per meeting.",
-  "version": "2026-12-17",
+  "version": "2026-12-18",
   "kpi": {
     "_help": "Targets the weekly review (weekly_review.py report) compares every ad against. Hook rate = 3-second video plays / impressions; hold rate = ThruPlays / 3-second plays; Meta's own columns.",
     "hook_rate": {
@@ -651,6 +651,12 @@
         "id": "pouch_not_bag",
         "rule": "Footage stills that show the pouch more than the bag",
         "evidence": "Julian 2026-11-05: 'I would not launch this one'"
+      },
+      {
+        "id": "ai_video_muse_kling_never_shows_",
+        "rule": "AI video (Muse, Kling) never shows a zip moving or the bag open: the AI draws the top zip splitting the front panel and the inside as a plain black hole, which reads as a defective bag. Every zip, pocket, opening and inside shot is real library footage; the AI host only talks and holds the bag closed.",
+        "evidence": "owner 2026-12-18 on the Muse UGC tests: 'the zip of the bag is not actually real, like a defective bag'; real Hobo Bag: top zip corner to corner along the top edge, grey lining with divided pockets",
+        "added": "2026-12-18"
       }
     ]
   },
@@ -749,6 +755,11 @@
       "date": "2026-12-17",
       "who": "owner",
       "change": "batch.weekly.ai_static_candidates: None -> 1 (owner 2026-12-17: 4 weekly batches must last on 1,400 credits until the renewal in the first week of next month (the 2026-12-14 week cost 2,096, 84% Kling 4.0 b-roll) (was 3))"
+    },
+    {
+      "date": "2026-12-18",
+      "who": "owner 2026-12-18",
+      "change": "lose: AI video (Muse, Kling) never shows a zip moving or the bag open: the AI draws the top zip splitting the front panel and the inside as a plain black hole, which reads as a defective bag. Every zip, pocket, opening and inside shot is real library footage; the AI host only talks and holds the bag closed. (owner 2026-12-18 on the Muse UGC tests: 'the zip of the bag is not actually real, like a defective bag'; real Hobo Bag: top zip corner to corner along the top edge, grey lining with divided pockets)"
     }
   ]
 }
