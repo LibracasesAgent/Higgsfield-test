@@ -159,6 +159,56 @@ def compact(rows):
     return out
 
 
+def _norm(s):
+    return re.sub(r'[^a-z0-9]', '', s.lower())
+
+
+def fb_block(fb, rows):
+    """Facebook results (fb_results.py) matched to the dashboard's rows by the ad name's batch and item
+    (LC_261117_..._B052_S05_x -> B052 S05; a video project's hooks add up, with each hook kept under h).
+    The first batches' names carry no batch number: their date and product find the batch."""
+    keys = {(r['b'], r['n'].split(' ')[0]) for r in rows}
+    days = collections.defaultdict(set)
+    for r in rows:
+        days[r['d'][2:].replace('-', '')].add((r['b'], _norm(r['p'])))
+    ads, other = {}, []
+    add = lambda t, v: [round(x + y, 2) for x, y in zip(t, v)]
+    for name, *v in fb['ads']:
+        mi = re.search(r'_([SPV]\d{2})(?:_(H\d))?(?:_|$)', name)
+        mb = re.search(r'_(B\d{3}(?:r\d+)?)_', name)
+        b = mb.group(1) if mb else None
+        if not b and mi:
+            f = name.split('_')
+            cand = days.get(f[1], set()) if len(f) > 2 else set()
+            same = [x for x, pn in cand if pn == _norm(f[2])]
+            b = same[0] if len(same) == 1 else (next(iter(cand))[0] if len({x for x, _ in cand}) == 1 else None)
+        if not (b and mi and (b, mi.group(1)) in keys):
+            other.append([name] + v)
+            continue
+        e = ads.setdefault(f'{b} {mi.group(1)}', {'t': [0] * 5})
+        e['t'] = add(e['t'], v)
+        if mi.group(2):
+            e.setdefault('h', {})
+            e['h'][mi.group(2)] = add(e['h'].get(mi.group(2), [0] * 5), v)
+    other.sort(key=lambda x: -x[1])
+    return dict(updated=fb['updated'], cur=fb.get('currency', 'AUD'), months=fb['months'], ads=ads, other=other,
+                listed=len(fb['ads']), listed_spend=round(sum(x[1] for x in fb['ads']), 2))
+
+
+def drive_fb():
+    """The fb block the live data file has now (kept when a run brings no new Facebook numbers)."""
+    cfg = json.loads(CFG.read_text()) if CFG.exists() else {}
+    if not cfg.get('data_url'):
+        return None
+    try:
+        import urllib.request
+        with urllib.request.urlopen(cfg['data_url'], timeout=60) as r:
+            return json.load(r).get('fb')
+    except Exception as e:
+        print(f'warning: could not read the live fb block: {e}', file=sys.stderr)
+        return None
+
+
 def data_url(fid):
     return f'https://drive.usercontent.google.com/download?id={fid}&export=download'
 
@@ -222,6 +272,7 @@ def main():
     ap.add_argument('--drive', action='store_true', help='rewrite the live data file in Drive')
     ap.add_argument('--site', help='a folder for the Vercel page (index.html, reads the Drive file)')
     ap.add_argument('--no-fetch', action='store_true')
+    ap.add_argument('--fb', help="Facebook results JSON from fb_results.py (without it, --drive keeps the live file's)")
     a = ap.parse_args()
     if not (a.out or a.site or a.drive):
         ap.error('--out, --drive or --site')
@@ -232,13 +283,16 @@ def main():
             sys.exit('no ads found in the tracker')
         today = dt.date.today().isoformat()
         res.update(rows=len(rows), ads=sum(r['c'] for r in rows), batches=len({r['b'] for r in rows}))
+        fb = fb_block(json.loads(Path(a.fb).read_text()), rows) if a.fb else (drive_fb() if a.drive else None)
+        if fb:
+            res.update(fb_matched=len(fb['ads']), fb_other=len(fb['other']), fb_updated=fb['updated'])
         if a.out:
-            data = json.dumps(dict(today=today, ads=rows), separators=(',', ':')).replace('</', '<\\/')
+            data = json.dumps(dict(today=today, ads=rows, **({'fb': fb} if fb else {})), separators=(',', ':')).replace('</', '<\\/')
             Path(a.out).parent.mkdir(parents=True, exist_ok=True)
             Path(a.out).write_text(TEMPLATE.read_text().replace('__DATA__', data).replace('__DATA_URL__', ''))
             res['out'] = a.out
         if a.drive:
-            raw = json.dumps(dict(today=today, ads=compact(rows)), separators=(',', ':')).encode()
+            raw = json.dumps(dict(today=today, ads=compact(rows), **({'fb': fb} if fb else {})), separators=(',', ':')).encode()
             res['drive_file_id'] = push_drive(raw)
     if a.site:
         d = Path(a.site); d.mkdir(parents=True, exist_ok=True)

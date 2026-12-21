@@ -237,8 +237,31 @@ th.r,td.r{text-align:right}
 .dim{color:var(--ink3)}
 .go{color:var(--ink3);width:30px}
 .go svg{width:16px;height:16px;vertical-align:middle}
+/* facebook */
+.fbk{grid-column:1/-1;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:1px;background:var(--line);overflow:hidden}
+.fbk>div{background:var(--card);padding:18px 20px}
+.fbk .v{font-size:28px;font-weight:700;letter-spacing:-.03em;line-height:1.15;margin-top:6px}
+.fbk .d{font-size:12px;color:var(--ink3);margin-top:2px}
+.fbm{grid-column:span 7}.fbt{grid-column:span 5;display:flex;flex-direction:column}
+.mb{display:flex;gap:22px;height:190px;padding:0 4px;border-bottom:1px solid var(--line)}
+.mb>div{flex:1;display:flex;flex-direction:column;align-items:center}
+.mb .ro{font-size:12px;font-weight:600;color:var(--ink2);margin-bottom:6px;white-space:nowrap}
+.mb .pair{flex:1;display:flex;gap:4px;align-items:flex-end;width:100%;justify-content:center}
+.mb .pair b{width:min(36px,40%);border-radius:4px 4px 0 0;display:block}
+.mbx{display:flex;gap:22px;padding:8px 4px 0}.mbx div{flex:1;text-align:center;font-size:12px;color:var(--ink3)}
+.ftab{margin-top:16px}.ftab th,.ftab td{padding:9px 8px}
+.ftab tfoot td{font-weight:700;border-top:1px solid var(--line);border-bottom:0}
+.trk{display:grid;grid-template-columns:30px minmax(0,1fr) auto;gap:12px;align-items:center;width:calc(100% + 16px);margin:0 -8px;padding:6px 8px;border:0;background:none;border-radius:8px;cursor:pointer;text-align:left;font-size:13px}
+.trk:hover,.trk:focus-visible{background:var(--sunk)}
+.trk img,.trk .ni{width:30px;height:38px;border-radius:5px;object-fit:cover;background:var(--track);display:block}
+.trk b{display:block;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.trk small{display:block;color:var(--ink3);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.trk em{font-style:normal;text-align:right;white-space:nowrap;color:var(--ink3);font-size:12px}.trk em strong{display:block;color:var(--ink);font-size:15px;font-weight:700}
+.fnote{font-size:12px;color:var(--ink3);margin:auto 0 0;padding-top:14px}
+.cf{font-size:12px;color:var(--ink2);margin-top:3px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.cf b{font-weight:600;color:var(--ink)}
 footer{padding:56px 0 64px;font-size:13px;color:var(--ink3)}
-footer .wrap>div{border-top:1px solid var(--line);padding-top:22px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}
+footer .wrap>div{border-top:1px solid var(--line);padding-top:22px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px}
 footer p{margin:0}
 footer b{color:var(--ink2);font-weight:600;display:block;margin-bottom:4px}
 /* viewer */
@@ -267,7 +290,7 @@ dialog.vw::backdrop{background:rgba(8,10,12,.72);backdrop-filter:blur(4px)}
 .btn:hover{border-color:var(--ink3)}
 .btn.pri{background:var(--sel);color:var(--onsel);border-color:var(--sel)}
 .btn svg{width:15px;height:15px}
-@media (max-width:1020px){.steps{grid-template-columns:repeat(3,minmax(0,1fr))}footer .wrap>div{grid-template-columns:1fr 1fr}.hero,.kpi,.wk,.mo,.pr,.mx{grid-column:1/-1}.nav{display:none}.bar .wrap{gap:14px}.upd{margin-left:auto}}
+@media (max-width:1020px){.steps{grid-template-columns:repeat(3,minmax(0,1fr))}footer .wrap>div{grid-template-columns:1fr 1fr}.fbk{grid-template-columns:repeat(3,minmax(0,1fr))}.hero,.kpi,.wk,.mo,.pr,.mx,.fbm,.fbt{grid-column:1/-1}.nav{display:none}.bar .wrap{gap:14px}.upd{margin-left:auto}}
 @media (max-width:640px){
  .wrap{padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
  .logo small{display:none}
@@ -281,6 +304,7 @@ dialog.vw::backdrop{background:rgba(8,10,12,.72);backdrop-filter:blur(4px)}
  .bt thead{display:none}.bt tr{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 10px;padding:12px 14px;border-bottom:1px solid var(--line2)}.bt td{padding:0;border:0}.bt .hm,.bt .mh{display:none}
  .bt td.bid{grid-column:1;grid-row:1}.bt td.tot{grid-column:2;grid-row:1/3;align-self:center}.bt td.pc{grid-column:1;grid-row:2;color:var(--ink3);font-size:13px}
  footer .wrap>div{grid-template-columns:1fr}
+ .fbk{grid-template-columns:1fr 1fr}.fbk>div{padding:14px}.fbk .v{font-size:22px}.ftab .mh{display:none}.mb,.mbx{gap:10px}
  .vwg{grid-template-columns:minmax(0,1fr);overflow:auto}.vm{min-height:0}.vm iframe{height:60vh}.vm img{max-height:60vh}.vd{max-height:none;overflow:visible}
 }
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
@@ -289,7 +313,7 @@ dialog.vw::backdrop{background:rgba(8,10,12,.72);backdrop-filter:blur(4px)}
 <body>
 <header class="bar"><div class="wrap">
  <a class="logo" href="#top"><b>L</b><span>LIBRA CASES</span><small>AI agent ads</small></a>
- <nav class="nav" aria-label="Sections"><a href="#overview">Overview</a><a href="#ads">All ads</a><a href="#batches">Batches</a></nav>
+ <nav class="nav" aria-label="Sections"><a href="#overview">Overview</a><a href="#facebook">Facebook</a><a href="#ads">All ads</a><a href="#batches">Batches</a></nav>
  <div class="upd" id="upd"></div>
  <button class="tbtn" id="theme" type="button" aria-label="Switch light or dark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></button>
 </div></header>
@@ -322,7 +346,22 @@ dialog.vw::backdrop{background:rgba(8,10,12,.72);backdrop-filter:blur(4px)}
   </section>
   <div class="kpi" id="kpi"></div>
 
-  <div class="gh"><b>02</b><h2>Over time</h2><p>Weeks and months</p></div>
+  <div class="gh fbx" id="facebook"><b>02</b><h2>Facebook results</h2><p id="fbsub">Our ads on Meta</p></div>
+  <section class="card fbk fbx" id="fbk" aria-label="Facebook totals"></section>
+  <section class="card pad fbm fbx" aria-label="Facebook results by month">
+   <div class="ch"><div><h2>By month</h2><p>Spend and purchase value of our ads, from Ads Manager</p></div>
+    <div class="lg"><span style="--c:var(--bar)"><i></i>Spend</span><span style="--c:var(--good)"><i></i>Purchase value</span></div></div>
+   <div id="mbars"></div>
+   <div class="tw"><table class="ftab"><thead><tr><th>Month</th><th class="r">Spend</th><th class="r">Purchases</th><th class="r">Purchase value</th><th class="r">ROAS</th><th class="r mh">CTR</th></tr></thead><tbody id="ftb"></tbody><tfoot id="ftf"></tfoot></table></div>
+  </section>
+  <section class="card pad fbt fbx" aria-label="Top ads on Facebook">
+   <div class="ch"><div><h2>Top ads</h2><p>Click one to view it</p></div></div>
+   <div class="segc" id="tsort" role="group" aria-label="Rank by"><button type="button" data-v="r" aria-pressed="true">Best ROAS</button><button type="button" data-v="s" aria-pressed="false">Most spend</button><button type="button" data-v="p" aria-pressed="false">Most purchases</button></div>
+   <div id="tops" style="margin-top:12px"></div>
+   <p class="fnote" id="tnote"></p>
+  </section>
+
+  <div class="gh"><b>03</b><h2>Over time</h2><p>Weeks and months</p></div>
   <section class="card pad wk" aria-label="Ads per week">
    <div class="ch"><div><h2>Ads per week</h2><p>Week starting Monday · hover for details, click to see the ads</p></div>
     <div class="lg"><span style="--c:var(--s)"><i></i>Statics</span><span style="--c:var(--v)"><i></i>Videos</span></div></div>
@@ -336,7 +375,7 @@ dialog.vw::backdrop{background:rgba(8,10,12,.72);backdrop-filter:blur(4px)}
    <div class="avg" id="avg"></div>
   </section>
 
-  <div class="gh"><b>03</b><h2>What was made</h2><p>Bags, formats and themes</p></div>
+  <div class="gh"><b>04</b><h2>What was made</h2><p>Bags, formats and themes</p></div>
   <section class="card pad pr" aria-label="By product">
    <div class="ch"><div><h2>By product</h2><p>All time · click a bag to see its ads</p></div>
     <div class="lg"><span style="--c:var(--s)"><i></i>Statics</span><span style="--c:var(--v)"><i></i>Videos</span></div></div>
@@ -356,12 +395,13 @@ dialog.vw::backdrop{background:rgba(8,10,12,.72);backdrop-filter:blur(4px)}
  </div>
 
  <section class="sec" id="ads">
-  <div class="sh"><div><h2><span class="no">04</span>All ads</h2><p>Every ad in the tracker, newest first. Click one to view it here.</p></div></div>
+  <div class="sh"><div><h2><span class="no">05</span>All ads</h2><p>Every ad in the tracker, newest first. Click one to view it here.</p></div></div>
   <div class="fbar">
    <div class="segc" id="ak" role="group" aria-label="Type"><button type="button" data-v="" aria-pressed="true">All</button><button type="button" data-v="S" aria-pressed="false">Statics</button><button type="button" data-v="V" aria-pressed="false">Videos</button></div>
    <select id="am" aria-label="Month"><option value="">All months</option></select>
    <select id="ap" aria-label="Product"><option value="">All products</option></select>
    <select id="as" aria-label="Status"><option value="">Any status</option><option value="L">Launched on Meta</option><option value="N">Not launched yet</option></select>
+   <select id="ao" aria-label="Sort"><option value="">Newest first</option><option value="s">Most spend</option><option value="r">Best ROAS</option><option value="p">Most purchases</option></select>
    <label class="search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input type="search" id="aq" placeholder="Search words, batch, theme" aria-label="Search ads"></label>
   </div>
   <div class="chips" id="chips"></div>
@@ -372,12 +412,12 @@ dialog.vw::backdrop{background:rgba(8,10,12,.72);backdrop-filter:blur(4px)}
  </section>
 
  <section class="sec" id="batches">
-  <div class="sh"><div><h2><span class="no">05</span>Every batch</h2><p id="bsub">Newest first. Click a batch to see its ads.</p></div>
+  <div class="sh"><div><h2><span class="no">06</span>Every batch</h2><p id="bsub">Newest first. Click a batch to see its ads.</p></div>
    <div style="display:flex;gap:10px;flex-wrap:wrap">
     <select id="fm" aria-label="Batch month"><option value="">All months</option></select>
     <select id="fp" aria-label="Batch product"><option value="">All products</option></select>
    </div></div>
-  <div class="card tw"><table class="bt"><thead><tr><th>Batch</th><th class="mh">Date</th><th>Product</th><th class="hm">Preview</th><th class="r mh"><span class="ds">Statics</span></th><th class="r mh"><span class="dv">Videos</span></th><th class="r mh">Launched</th><th class="r">Total ads</th><th class="hm"></th></tr></thead><tbody id="tb"></tbody></table></div>
+  <div class="card tw"><table class="bt"><thead><tr><th>Batch</th><th class="mh">Date</th><th>Product</th><th class="hm">Preview</th><th class="r mh"><span class="ds">Statics</span></th><th class="r mh"><span class="dv">Videos</span></th><th class="r mh">Launched</th><th class="r mh">Spend</th><th class="r mh">ROAS</th><th class="r">Total ads</th><th class="hm"></th></tr></thead><tbody id="tb"></tbody></table></div>
   <div class="empty" id="bempty" hidden>No batches match these filters.</div>
  </section>
 </div>
@@ -386,7 +426,8 @@ dialog.vw::backdrop{background:rgba(8,10,12,.72);backdrop-filter:blur(4px)}
 <footer><div class="wrap"><div>
  <p><b>Made by AI agents</b>Each batch goes through the AI agent steps above: strategy, scripts, voice, statics, video edit and a QA check. It works only from Libra's own footage, photos and product facts, and every finished ad is saved to Drive and logged in the tracker.</p>
  <p><b>How ads are counted</b>Every static image is one ad and every video file is one ad. A video project comes in up to 4 versions with different opening hooks, so it counts as 4 ads. A moving version of a static is listed but not counted twice. Rows marked Skip in the tracker are left out.</p>
- <p><b>Where this comes from</b>Everything here is read from the Libra Cases ad tracker, the sheet the ads are launched from, and refreshes every day. "Launched" counts every batch up to the newest one marked launched in the tracker; the newer batches are not launched yet. Open in Drive takes you to the file in the Libra Cases Drive.</p>
+ <p><b>Where this comes from</b>Everything here is read from the Libra Cases ad tracker, the sheet the ads are launched from, and refreshes every day. "Launched" counts every batch up to the newest one marked launched in the tracker, and every ad with spend on Facebook. Open in Drive takes you to the file in the Libra Cases Drive.</p>
+ <p><b>Facebook results</b>Read from Meta Ads Manager (read only): every ad in the Libra Cases ad account named with the AI agent's naming (LC_…). Purchases and purchase value are Meta's own numbers; ROAS is purchase value divided by spend. Money is in the ad account's currency.</p>
 </div></div></footer>
 
 <dialog class="vw" id="vw" aria-label="Ad viewer"><div class="vwg">
@@ -419,6 +460,9 @@ for(const a of D.ads){if(!a.u)a.u=a.k==='P'?(a.fo?'https://drive.google.com/driv
 {const bn=a=>+(a.b.match(/\d+/)||[0])[0];let ld='',ln=0;for(const a of D.ads){if(!a.l||!a.c)continue;const n=bn(a);if(a.d>ld||(a.d===ld&&n>ln)){ld=a.d;ln=n}}
  if(ld)for(const a of D.ads){const n=bn(a);if(a.d<ld||(a.d===ld&&n<=ln))a.l=a.l||'Launched'}}
 const ADS=D.ads, nf=new Intl.NumberFormat('en-US'), F=n=>nf.format(n);
+const FB=D.fb&&D.fb.months&&D.fb.months.length?D.fb:null, fbk=a=>a.b+' '+a.n.split(' ')[0], fe=a=>FB&&FB.ads[fbk(a)]?FB.ads[fbk(a)].t:null;
+if(FB)for(const a of ADS){const f=fe(a);if(!a.l&&f&&f[0]>0)a.l='Launched'}  // spend on Meta means it runs, ticked or not
+const MF=new Intl.NumberFormat('en-US',{style:'currency',currency:(FB&&FB.cur)||'AUD',maximumFractionDigits:0}), M=n=>MF.format(n), R=(v,s)=>s?(v/s).toFixed(2):'–', CT=(c,i)=>(100*c/Math.max(i,1)).toFixed(2)+'%';
 const MON=['January','February','March','April','May','June','July','August','September','October','November','December'];
 const mName=k=>MON[+k.slice(5,7)-1]+' '+k.slice(0,4), mS=k=>MON[+k.slice(5,7)-1].slice(0,3);
 const dFmt=s=>mS(s)+' '+(+s.slice(8,10))+', '+s.slice(0,4), dShort=s=>mS(s)+' '+(+s.slice(8,10));
@@ -444,6 +488,7 @@ const bm={};for(const a of ADS){const r=bm[a.b]=bm[a.b]||{batch:a.b,date:a.d,the
  if(a.d<r.date)r.date=a.d;if(isS(a))r.s+=a.c;else if(isV(a))r.v+=a.c;if(a.c)r.prods[a.p]=(r.prods[a.p]||0)+a.c;if(a.l)r.lv+=a.c;if(a.t&&!r.theme)r.theme=a.t;if(a.id&&isS(a)&&r.th.length<3)r.th.push(a.id)}
 for(const a of ADS){const r=bm[a.b];if(a.id&&r.th.length<3&&!r.th.includes(a.id))r.th.push(a.id)}
 const rows=Object.values(bm).map(r=>{const e=Object.entries(r.prods).sort((x,y)=>y[1]-x[1]);r.product=e.length?e[0][0]:'';r.t=r.s+r.v;return r}).filter(r=>r.t>0).sort((a,b)=>a.date<b.date?1:a.date>b.date?-1:b.n-a.n);
+if(FB){for(const r of rows)r.fb=[0,0,0,0,0];for(const a of ADS){const f=fe(a),r=bm[a.b];if(f&&r.fb)r.fb=r.fb.map((x,k)=>x+f[k])}}
 const S=sum(rows,r=>r.s),V=sum(rows,r=>r.v),T=S+V,LV=sum(ADS.filter(a=>a.l),a=>a.c);
 const first=rows.reduce((m,r)=>r.date<m?r.date:m,rows[0].date);
 const today=iso(new Date()), cur=today.slice(0,7), day=+today.slice(8,10);
@@ -482,6 +527,29 @@ $('kpi').innerHTML=
  `<div class="card k"><div class="kl">Launched on Meta</div><div class="v">${F(LV)}</div><div class="d">${lp}% of all ads made</div><div class="meter" role="img" aria-label="${lp}% launched"><b style="width:${100*LV/T}%"></b></div></div>`+
  `<div class="card k"><div class="kl">Per batch</div><div class="v">${Math.round(T/rows.length)}</div><div class="d">ads in an average batch</div></div>`;
 delta($('d7'),w7,p7);if(p7)$('d7').title='vs the 7 days before ('+F(p7)+' ads)';
+
+// facebook
+let ts='r';
+if(!FB)for(const e of document.querySelectorAll('.fbx'))e.hidden=true;
+else{
+ const ms=FB.months, tt=ms.reduce((t,m)=>({s:t.s+m.s,i:t.i+m.i,c:t.c+m.c,p:t.p+m.p,v:t.v+m.v}),{s:0,i:0,c:0,p:0,v:0}), since=mS(ms[0].m+'-01')+' 1';
+ $('fbsub').textContent=`Our ads on Meta · ${since} – ${dFmt(FB.updated)}`;
+ const kc=(l,v,d)=>`<div><div class="kl">${l}</div><div class="v tab">${v}</div><div class="d">${d}</div></div>`;
+ $('fbk').innerHTML=kc('Spend',M(tt.s),'on our ads since '+since)+kc('Purchase value',M(tt.v),'sales Meta counts from our ads')+kc('ROAS',R(tt.v,tt.s),'purchase value ÷ spend')+
+  kc('Purchases',F(tt.p),M(tt.s/Math.max(tt.p,1))+' per purchase')+kc('Clicks',F(tt.c),CT(tt.c,tt.i)+' click rate (CTR)')+kc('Impressions',F(tt.i),M(1000*tt.s/Math.max(tt.i,1))+' per 1,000 (CPM)');
+ const mx=Math.max(...ms.map(m=>Math.max(m.s,m.v)),1);
+ $('mbars').innerHTML=`<div class="mb">${ms.map(m=>`<div><span class="ro tab">${R(m.v,m.s)} ROAS</span><span class="pair"><b style="height:${100*m.s/mx}%;background:var(--bar)" title="Spend ${M(m.s)}"></b><b style="height:${100*m.v/mx}%;background:var(--good)" title="Purchase value ${M(m.v)}"></b></span></div>`).join('')}</div><div class="mbx">${ms.map(m=>`<div>${MON[+m.m.slice(5,7)-1]}${m.m===cur?' (so far)':''}</div>`).join('')}</div>`;
+ const frow=m=>`<td class="r tab">${M(m.s)}</td><td class="r tab">${F(m.p)}</td><td class="r tab">${M(m.v)}</td><td class="r tab"><b>${R(m.v,m.s)}</b></td><td class="r tab mh">${CT(m.c,m.i)}</td>`;
+ $('ftb').innerHTML=[...ms].reverse().map(m=>`<tr><td style="white-space:nowrap">${mName(m.m)}${m.m===cur?'<span class="so">so far</span>':''}</td>${frow(m)}</tr>`).join('');
+ $('ftf').innerHTML=`<tr><td>Total</td>${frow(tt)}</tr>`;
+ const fbAds=ADS.filter(a=>fe(a)), osp=sum(FB.other||[],o=>o[1]);
+ const tops=()=>{const L=fbAds.filter(a=>ts!=='r'||fe(a)[0]>=100).sort((x,y)=>{const a=fe(x),b=fe(y);return ts==='r'?b[4]/b[0]-a[4]/a[0]:ts==='s'?b[0]-a[0]:b[3]-a[3]}).slice(0,8);
+  $('tops').innerHTML=L.map(a=>{const f=fe(a);return `<button type="button" class="trk" data-k="${esc(fbk(a))}">${a.id?`<img loading="lazy" alt="" src="${thumb(a.id,80)}">`:'<span class="ni"></span>'}<span><b>${esc(a.b)} ${esc(a.n.split(' · ').slice(0,2).join(' · '))}</b><small>${esc(a.p)} · ${M(f[0])} spend · ${F(f[3])} ${pl(f[3],'purchase')}</small></span><em><strong class="tab">${ts==='s'?M(f[0]):ts==='p'?F(f[3]):R(f[4],f[0])}</strong>${ts==='s'?'spend':ts==='p'?pl(f[3],'purchase'):'ROAS'}</em></button>`}).join('');
+  $('tnote').textContent=(ts==='r'?`Ads with at least ${M(100)} spend. `:'')+`Each ad's numbers come from the ${F(FB.listed)} ads with the most spend (${Math.round(100*FB.listed_spend/tt.s)}% of it).`+(FB.other&&FB.other.length?` ${FB.other.length} more of our ads are not in the tracker (${M(osp)} spend); the totals include them.`:'')};
+ tops();
+ $('tsort').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;ts=b.dataset.v;for(const x of $('tsort').children)x.setAttribute('aria-pressed',x===b);tops()});
+ $('tops').addEventListener('click',e=>{const b=e.target.closest('.trk');if(!b)return;const a=ADS.find(x=>fbk(x)===b.dataset.k);if(!a)return;setF({b:a.b});const i=list.indexOf(a);if(i>=0){if(i>=shown){shown=i+1;render()}openV(i)}});
+}
 
 // weekly chart
 const wmax=Math.max(...weeks.map(x=>x.s+x.v),1), step=[25,50,100,150,200,250,500,1000].find(s=>wmax/s<=4)||1000, top=Math.ceil(wmax/step)*step;
@@ -524,7 +592,7 @@ $('latest').innerHTML=rows.slice(0,5).map(r=>`<button type="button" class="lrow"
 for(const b of document.querySelectorAll('.lrow'))b.addEventListener('click',()=>setF({b:b.dataset.b}));
 
 // gallery
-const am=$('am'),ap=$('ap'),as=$('as'),aq=$('aq'),gal=$('gal'),more=$('more');
+const am=$('am'),ap=$('ap'),as=$('as'),ao=$('ao'),aq=$('aq'),gal=$('gal'),more=$('more');if(!FB)ao.hidden=true;
 let fk='',fb='',fwk='',list=[],shown=24;const PAGE=24;
 am.insertAdjacentHTML('beforeend',[...months].reverse().map(m=>`<option value="${m.k}">${mName(m.k)}</option>`).join(''));
 ap.insertAdjacentHTML('beforeend',prods.map(p=>`<option>${esc(p.p)}</option>`).join(''));
@@ -535,13 +603,14 @@ function setF(o){fk='';fb=o.b||'';fwk=o.wk||'';am.value=o.m||'';ap.value=o.p||''
 function paintSeg(){for(const b of $('ak').children)b.setAttribute('aria-pressed',b.dataset.v===fk)}
 $('ak').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;fk=b.dataset.v;paintSeg();filt()});
 const kindL=a=>a.k==='S'?'Static':a.k==='M'?'Moving static':a.k==='P'&&a.c>1?'Video · '+a.c+' hooks':'Video';
-function card(a,i){const vid=a.k!=='S';
+function card(a,i){const vid=a.k!=='S',f=fe(a);
  return `<button type="button" class="ad" data-i="${i}" aria-label="View ${esc(a.b+' '+a.n)}"><span class="th">${a.id?`<img loading="lazy" alt="" src="${thumb(a.id,480)}">`:`<span class="pv">${vid?IC.vid:IC.img}<span>No preview</span></span>`}<span class="tg ${vid?'v':'s'}">${vid?IC.play:IC.img2}${esc(kindL(a))}</span>${a.l?'<span class="lv">Launched</span>':''}${vid&&a.id?'<span class="play"></span>':''}</span>
- <span class="cb"><span class="cm"><b>${esc(a.b)}</b> · ${dShort(a.d)}</span><span class="cn" title="${esc(a.n)}">${esc(a.n)}</span><span class="cp">${esc(a.p)}${a.t?' · '+esc(a.t):''}</span></span></button>`}
+ <span class="cb"><span class="cm"><b>${esc(a.b)}</b> · ${dShort(a.d)}</span><span class="cn" title="${esc(a.n)}">${esc(a.n)}</span><span class="cp">${esc(a.p)}${a.t?' · '+esc(a.t):''}</span>${f?`<span class="cf"><b>${M(f[0])}</b> spend · <b>${R(f[4],f[0])}</b> ROAS · ${F(f[3])} ${pl(f[3],'sale')}</span>`:''}</span></button>`}
 gal.addEventListener('error',e=>{const im=e.target;if(im.tagName==='IMG')im.outerHTML=`<span class="pv">${IC.img}<span>Preview in Drive</span></span>`},true);
 function filt(){const q=aq.value.trim().toLowerCase(),we=fwk?addD(fwk,6):'';
  list=ADS.filter(a=>(!fb||a.b===fb)&&(!fwk||(a.d>=fwk&&a.d<=we))&&(!am.value||a.d.startsWith(am.value))&&(!ap.value||a.p===ap.value)&&(!fk||(fk==='S'?a.k==='S':a.k!=='S'))
   &&(!as.value||(as.value==='L'?!!a.l:as.value==='N'?!a.l:/review/i.test(a.st)))&&(!q||(a.b+' '+a.n+' '+a.p+' '+a.t+' '+a.sc+' '+a.f).toLowerCase().includes(q)));
+ const o=ao.value;if(o&&FB){const k=a=>{const f=fe(a);return !f?-2:o==='s'?f[0]:o==='p'?f[3]:(f[0]>=50?f[4]/f[0]:-1)};list=list.slice().sort((x,y)=>k(y)-k(x))}
  shown=PAGE;render()}
 function render(){gal.innerHTML=list.slice(0,shown).map(card).join('');
  const ch=[];if(fb)ch.push(['b','Batch '+fb]);if(fwk)ch.push(['w','Week of '+dShort(fwk)]);if(am.value)ch.push(['m',mName(am.value)]);if(ap.value)ch.push(['p',ap.value]);if(fk)ch.push(['k',fk==='S'?'Statics':'Videos']);if(as.value)ch.push(['s',as.options[as.selectedIndex].text]);if(aq.value.trim())ch.push(['q','“'+aq.value.trim()+'”']);
@@ -552,12 +621,12 @@ function render(){gal.innerHTML=list.slice(0,shown).map(card).join('');
 more.addEventListener('click',()=>{shown+=PAGE*2;render()});
 $('chips').addEventListener('click',e=>{const b=e.target.closest('[data-k]');if(!b)return;const k=b.dataset.k,all=k==='all';
  if(all||k==='b')fb='';if(all||k==='w')fwk='';if(all||k==='m')am.value='';if(all||k==='p')ap.value='';if(all||k==='k'){fk='';paintSeg()}if(all||k==='s')as.value='';if(all||k==='q')aq.value='';filt()});
-for(const el of [am,ap,as])el.addEventListener('change',filt);aq.addEventListener('input',filt);
+for(const el of [am,ap,as,ao])el.addEventListener('change',filt);aq.addEventListener('input',filt);
 
 // batches table
 const fm=$('fm'),fp=$('fp'),bmx=Math.max(...rows.map(r=>r.t),1);
 function draw(){const f=rows.filter(r=>(!fm.value||r.date.startsWith(fm.value))&&(!fp.value||r.prods[fp.value]));
- $('tb').innerHTML=f.map(r=>`<tr data-b="${esc(r.batch)}" tabindex="0"><td class="bid">${esc(r.batch)}${r.theme?`<small title="${esc(r.theme)}">${esc(r.theme)}</small>`:''}</td><td class="dim mh" style="white-space:nowrap">${dShort(r.date)}</td><td class="pc">${esc(r.product)}</td><td class="hm"><span class="thumbs">${r.th.map(id=>`<img loading="lazy" alt="" src="${thumb(id,80)}">`).join('')}</span></td><td class="r tab mh">${r.s?`<span class="ds">${r.s}</span>`:'<span class="dim">0</span>'}</td><td class="r tab mh">${r.v?`<span class="dv">${r.v}</span>`:'<span class="dim">0</span>'}</td><td class="r tab mh ${r.lv?'lvn':'dim'}">${r.lv?r.lv:'–'}</td><td class="r tab tot" style="white-space:nowrap"><span class="mini">${hbar(r.s,r.v,bmx)}</span><b>${r.t}</b></td><td class="hm go">${IC.chev}</td></tr>`).join('');
+ $('tb').innerHTML=f.map(r=>`<tr data-b="${esc(r.batch)}" tabindex="0"><td class="bid">${esc(r.batch)}${r.theme?`<small title="${esc(r.theme)}">${esc(r.theme)}</small>`:''}</td><td class="dim mh" style="white-space:nowrap">${dShort(r.date)}</td><td class="pc">${esc(r.product)}</td><td class="hm"><span class="thumbs">${r.th.map(id=>`<img loading="lazy" alt="" src="${thumb(id,80)}">`).join('')}</span></td><td class="r tab mh">${r.s?`<span class="ds">${r.s}</span>`:'<span class="dim">0</span>'}</td><td class="r tab mh">${r.v?`<span class="dv">${r.v}</span>`:'<span class="dim">0</span>'}</td><td class="r tab mh ${r.lv?'lvn':'dim'}">${r.lv?r.lv:'–'}</td><td class="r tab mh">${r.fb&&r.fb[0]?M(r.fb[0]):'<span class="dim">–</span>'}</td><td class="r tab mh">${r.fb&&r.fb[0]?R(r.fb[4],r.fb[0]):'<span class="dim">–</span>'}</td><td class="r tab tot" style="white-space:nowrap"><span class="mini">${hbar(r.s,r.v,bmx)}</span><b>${r.t}</b></td><td class="hm go">${IC.chev}</td></tr>`).join('');
  $('bsub').textContent=`${f.length} ${pl(f.length,'batch','batches')} · ${F(sum(f,r=>r.t))} ads · newest first. Click a batch to see its ads.`;$('bempty').hidden=f.length>0}
 fm.addEventListener('change',draw);fp.addEventListener('change',draw);draw();
 $('tb').addEventListener('click',e=>{const tr=e.target.closest('tr[data-b]');if(tr)setF({b:tr.dataset.b})});
@@ -567,13 +636,15 @@ $('tb').addEventListener('keydown',e=>{if(e.key==='Enter'&&e.target.matches('tr[
 const dlg=$('vw');let vi=0,vv=0;const safe=u=>/^https:\/\//.test(u)?u:'';
 function media(a){if(a.k==='S')return a.id?`<img alt="${esc(a.b+' '+a.n)}" src="${thumb(a.id,1600)}">`:'';
  const id=a.k==='P'&&a.vs&&a.vs[vv]?a.vs[vv][0]:a.id;return id?`<iframe src="https://drive.google.com/file/d/${encodeURIComponent(id)}/preview" allow="autoplay; fullscreen" allowfullscreen title="Video ${esc(a.b+' '+a.n)}"></iframe>`:''}
+function fbkv(a,tabs){const x=FB&&FB.ads[fbk(a)];if(!x)return [];const hk=tabs&&a.vs[vv]?a.vs[vv][1].split(' ')[0]:'',h=hk&&x.h&&x.h[hk],f=h||x.t,l=h?' ('+hk+')':a.k==='P'?' (all hooks)':'';
+ return [['Spend'+l,M(f[0])],['Purchases',F(f[3])],['Purchase value',M(f[4])],['ROAS',R(f[4],f[0])],['Click rate',CT(f[2],f[1])],['Impressions',F(f[1])]]}
 function openV(i){vi=i;vv=0;paint();if(!dlg.open)dlg.showModal()}
 function paint(){const a=list[vi];if(!a)return;
  $('vm').innerHTML=media(a)||`<span class="pv" style="color:#8a929c">${IC.img}<span>No preview</span></span>`;
  $('vpos').textContent=`${vi+1} of ${list.length}`;
  $('vh').innerHTML=`<small>${esc(a.b)} · ${esc(a.p)}</small>${esc(a.n)}`;
  const tabs=a.k==='P'&&a.vs&&a.vs.length>1;$('vtabs').hidden=!tabs;$('vtabs').innerHTML=tabs?a.vs.map((v,j)=>`<button type="button" data-j="${j}" aria-pressed="${j===vv}">${esc(v[1])}</button>`).join(''):'';
- const kv=[['Type',a.k==='S'?'Static image':a.k==='M'?'Moving static (not counted)':a.k==='P'?`Video project · ${a.c} hook ${pl(a.c,'version')}`:'Video'],['Date',dFmt(a.d)],['Theme',a.t],['Status',a.st.replace(/^[^A-Za-z]+/,'')],['Meta',a.l?'Launched':'Not launched yet'],['Meta status',a.ms],['Insights',a.i],['Counts as',a.c+' '+pl(a.c,'ad')]].filter(x=>x[1]);
+ const kv=[['Type',a.k==='S'?'Static image':a.k==='M'?'Moving static (not counted)':a.k==='P'?`Video project · ${a.c} hook ${pl(a.c,'version')}`:'Video'],['Date',dFmt(a.d)],['Theme',a.t],['Status',a.st.replace(/^[^A-Za-z]+/,'')],['Meta',a.l?'Launched':'Not launched yet'],...fbkv(a,tabs),['Meta status',a.ms],['Insights',a.i],['Counts as',a.c+' '+pl(a.c,'ad')]].filter(x=>x[1]);
  $('vkv').innerHTML=kv.map(([k,v])=>`<dt>${k}</dt><dd>${esc(v)}</dd>`).join('');
  const sc=a.sc?a.sc.split(/\s*\/\s*/).join('\n'):'';$('vsc').textContent=sc;$('vsc').hidden=!sc;$('vsl').hidden=!sc;
  const u=safe(a.u),su=safe(a.su);$('vacts').innerHTML=(u?`<a class="btn pri" href="${esc(u)}" target="_blank" rel="noopener">${IC.ext}Open in Drive${a.k==='P'?' (folder)':''}</a>`:'')+(su?`<a class="btn" href="${esc(su)}" target="_blank" rel="noopener">${IC.doc}Script</a>`:'');
