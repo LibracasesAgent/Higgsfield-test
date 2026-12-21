@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Build the public "Libra ads delivered" page from the batch ledger.
 
-Reads pipeline/data/batch_ledger.json on every remote branch (batches are recorded on their own branches
-until merge-batches folds them in), keeps the batches uploaded to Drive, and writes one self-contained HTML
+Counts the ad tracker (the Drive sheet the media buyer launches from, pipeline/tracker.py; rows marked Skip
+left out), takes each batch's product from the batch ledger on every branch, and writes one self-contained HTML
 page: ads per month (statics + video files) and every batch, newest first. No requests, no links, no
 internal notes: the page is meant for a public link.
 
@@ -10,7 +10,7 @@ internal notes: the page is meant for a public link.
 
 An ad = one static image or one video file (each hook version of a video project is its own file).
 """
-import argparse, datetime as dt, html, json, subprocess, sys
+import argparse, collections, datetime as dt, html, json, re, subprocess, sys
 from collections import OrderedDict
 from pathlib import Path
 
@@ -23,34 +23,66 @@ def git(*a):
     return subprocess.run(['git', '-C', str(ROOT), *a], capture_output=True, text=True).stdout
 
 
-def batches(fetch=True):
+def ledger_info(fetch=True):
+    """{batch id: ledger row} from the batch ledger on every remote branch: only for each batch's product and type."""
     if fetch:
         subprocess.run(['git', '-C', str(ROOT), 'fetch', '-q', 'origin', '+refs/heads/*:refs/remotes/origin/*'],
                        capture_output=True)
     refs = git('for-each-ref', '--format=%(refname:short)', 'refs/remotes/origin/').split() + ['HEAD']
-    seen = {}
+    info = {}
     for r in refs:
         try:
             d = json.loads(git('show', f'{r}:{LEDGER}'))
         except Exception:
             continue
         for b in d.get('batches', []):
-            if b.get('status') == 'uploaded':
-                seen[(b['id'], b.get('rev') or 1)] = b
-    try:  # the working copy may hold a batch not yet committed
-        for b in json.loads((ROOT / LEDGER).read_text()).get('batches', []):
-            if b.get('status') == 'uploaded':
-                seen[(b['id'], b.get('rev') or 1)] = b
-    except Exception:
-        pass
+            rev = b.get('rev') or 1
+            info[b['id'] + (f'r{rev}' if rev > 1 else '')] = b
+    return info
+
+
+def batches(fetch=True):
+    """One row per batch of the ad tracker (Drive sheet): its statics and video files. The tracker is the count."""
+    sys.path.insert(0, str(ROOT / 'pipeline'))
+    import tracker as t
+    du, tok = t.token()
+    _, keyed, _ = t.read_tracker(t.export(du, tok, t.load_cfg()['sheet_id']))
+    led = ledger_info(fetch)
+    acc = {}
+    for key, r in keyed.items():
+        bid, name = key.split('|', 1)
+        if str(r.get('Status') or '').startswith('\u26d4'):       # Skip: not an ad
+            continue
+        proj = str(r.get('Project') or '')
+        b = acc.setdefault(bid, dict(batch=bid, dates=[], names=[], themes=collections.Counter(), statics=0, videos=0))
+        d = r.get('Date')
+        if isinstance(d, (dt.datetime, dt.date)):
+            b['dates'].append(d.date() if isinstance(d, dt.datetime) else d)
+        b['names'].append(name)
+        if r.get('Holiday'):
+            b['themes'][str(r['Holiday']).strip()] += 1
+        if re.fullmatch(r'P\d+', name):                        # a video project: one row, N hook versions
+            m = re.search(r'(\d+) hooks?', proj)
+            b['videos'] += int(m.group(1)) if m else 1
+        elif 'motion video' in proj:                            # a static's motion version: not counted twice
+            continue
+        elif re.search(r'(?:^|_)V\d+', name):
+            b['videos'] += 1
+        elif re.search(r'(?:^|_)S\d+', name):
+            b['statics'] += 1
     rows = []
-    for (bid, rev), b in seen.items():
-        st, p, h = int(b.get('statics') or 0), int(b.get('projects') or 0), int(b.get('hooks') or 1)
-        rows.append(dict(batch=bid + (f'r{rev}' if rev > 1 else ''), n=b.get('n', 0), rev=rev, date=b['date'],
-                         product=b.get('product') or '', theme=(b.get('theme') or '').strip(),
-                         pipeline=PIPE.get(b.get('pipeline') or '', (b.get('pipeline') or '').title()),
-                         statics=st, videos=p * h, total=st + p * h))
-    rows.sort(key=lambda r: (r['date'], r['n'], r['rev']), reverse=True)
+    for bid, b in acc.items():
+        if not b['dates'] or b['statics'] + b['videos'] == 0:
+            continue
+        l = led.get(bid, {})
+        names = [n for n in b['names'] if not re.fullmatch(r'P\d+', n)]
+        product = l.get('product') or (t.product_of(names[0], '') if names else '')
+        theme = b['themes'].most_common(1)[0][0] if b['themes'] else (l.get('theme') or '')
+        pipe = PIPE.get(l.get('pipeline') or '', (l.get('pipeline') or '').title())
+        n = int(re.search(r'\d+', bid).group())
+        rows.append(dict(batch=bid, n=n, date=min(b['dates']).isoformat(), product=product, theme=theme.strip(),
+                         pipeline=pipe, statics=b['statics'], videos=b['videos'], total=b['statics'] + b['videos']))
+    rows.sort(key=lambda r: (r['date'], r['n'], r['batch']), reverse=True)
     return rows
 
 
@@ -155,7 +187,7 @@ footer p{{margin:0 0 6px;max-width:75ch}}
 <header class="band"><div class="wrap">
 <div class="tab">Libra Cases · ad pipeline</div>
 <h1>{total} ads delivered since {first}</h1>
-<p class="lede">{batches} batches uploaded to Drive: {statics} statics and {videos} videos. Updated {updated}.</p>
+<p class="lede">{batches} batches in the ad tracker: {statics} statics and {videos} videos. Updated {updated}.</p>
 <div class="figs">
 <div class="fig"><div class="k">{cur_name}, so far</div><div class="v">{cur_total}</div><div class="d">{cur_detail}</div></div>
 <div class="fig"><div class="k">Average per full month</div><div class="v">{avg}</div><div class="d">over {nmonths}</div></div>
@@ -179,7 +211,7 @@ footer p{{margin:0 0 6px;max-width:75ch}}
 
 <footer class="band"><div class="wrap">
 <p>How ads are counted: every static image is one ad, and every video file is one ad. A video project usually comes as 4 versions with different opening hooks, so it counts as 4 ads.</p>
-<p>Only batches uploaded to the Libra Cases Drive are counted. The numbers come from the pipeline's batch log.</p>
+<p>The numbers come from the Libra Cases ad tracker: every row in it is counted, except rows marked Skip. A motion version of a static is not counted twice.</p>
 </div></footer>
 
 <script>new MutationObserver(()=>{{for(const c of document.querySelectorAll('.stack td:not([data-l])')){{let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}}}).observe(document,{{childList:true,subtree:true}})</script>
