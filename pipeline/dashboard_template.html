@@ -1,0 +1,302 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Libra Cases · Ads delivered</title>
+<meta name="description" content="Every ad the Libra Cases ad pipeline has delivered: totals, ads per month, by product, and every batch.">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,500;8..60,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#0f171c);--soft:light-dark(#f3f6f8,#16222a);--card:light-dark(#ffffff,#16222a);
+--ink:light-dark(#121212,#eef2f4);--mute:light-dark(#5d6873,#9aabb5);--rule:light-dark(#e1e7eb,#263640);
+--red:#e3120b;--slate:light-dark(#2e6f8e,#6cb0d0);--track:light-dark(#e9eef1,#22313a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,-apple-system,sans-serif;overflow-x:clip}
+.band{padding-block:clamp(28px,4.5vw,64px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1180px;margin:0 auto}
+.serif{font-family:"Source Serif 4",Georgia,serif}
+.num{font-variant-numeric:tabular-nums}
+/* top bar */
+.top{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-block:18px;border-bottom:1px solid var(--rule)}
+.brand{display:flex;align-items:center;gap:10px;font-weight:600;font-size:15px}
+.brand i{width:22px;height:22px;background:var(--red);border-radius:3px;display:block}
+.upd{font-size:14px;color:var(--mute)}
+/* hero */
+.hero{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:end}
+.kick{font-size:15px;color:var(--mute);margin:0 0 6px}
+.big{font:600 clamp(72px,11vw,132px)/.92 "Source Serif 4",Georgia,serif;letter-spacing:-.02em;margin:0}
+.bigsub{font-size:18px;margin:14px 0 0;max-width:34ch}
+.split{margin-top:22px}
+.splitbar{display:flex;height:14px;border-radius:7px;overflow:hidden;background:var(--track)}
+.splitbar b{display:block;height:100%}
+.legend{display:flex;gap:18px;flex-wrap:wrap;margin-top:10px;font-size:14px;color:var(--mute)}
+.legend span{display:inline-flex;align-items:center;gap:7px}
+.legend span::before{content:"";width:10px;height:10px;border-radius:2px;background:var(--c)}
+.legend strong{color:var(--ink);font-weight:600}
+.tiles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1px;background:var(--rule);border:1px solid var(--rule);border-radius:10px;overflow:hidden}
+.tile{background:var(--card);padding:18px 20px}
+.tile .k{font-size:14px;color:var(--mute)}
+.tile .v{font:600 clamp(30px,3.6vw,40px)/1.1 "Source Serif 4",Georgia,serif;margin-top:2px}
+.tile .d{font-size:13px;color:var(--mute);margin-top:2px}
+/* nav */
+.nav{display:flex;gap:4px;flex-wrap:wrap}
+.nav a{font-size:14px;color:var(--mute);text-decoration:none;padding:8px 10px;border-radius:6px}
+.nav a:hover{color:var(--ink);background:var(--soft)}
+/* ad gallery */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,230px),1fr));gap:16px}
+.ad{background:var(--card);border:1px solid var(--rule);border-radius:10px;overflow:hidden;display:flex;flex-direction:column}
+.th{position:relative;aspect-ratio:4/5;background:var(--track);display:flex;align-items:center;justify-content:center;overflow:hidden}
+.th img{width:100%;height:100%;object-fit:cover;display:block}
+.th .ph{display:flex;flex-direction:column;align-items:center;gap:6px;color:var(--mute);font-size:13px;text-align:center;padding:12px}
+.th .ph svg{width:34px;height:34px}
+.badge{position:absolute;top:10px;left:10px;font-size:12px;font-weight:600;padding:3px 8px;border-radius:99px;color:#fff}
+.badge.s{background:var(--red)}.badge.v{background:var(--slate)}
+.ad .bd{padding:12px 14px 14px;display:flex;flex-direction:column;gap:6px;flex:1}
+.ad .t1{display:flex;justify-content:space-between;gap:8px;align-items:baseline}
+.ad .t1 b{font-size:15px}
+.ad .t1 span{font-size:12px;color:var(--mute);white-space:nowrap}
+.ad .nm2{font-size:14px;color:var(--mute);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.ad .sc{font-size:13px;line-height:1.45;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.ad .meta{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto;padding-top:6px}
+.pill{font-size:12px;padding:2px 8px;border-radius:99px;background:var(--soft);color:var(--mute);white-space:nowrap}
+.pill.ok{color:light-dark(#1f7a3a,#7fd39a)}.pill.rv{color:light-dark(#9a6a00,#f0c060)}.pill.live{background:light-dark(#e3f4e8,#1d3a28);color:light-dark(#1f7a3a,#8fe0a8)}
+.acts{display:flex;gap:8px;margin-top:8px}
+.btn{flex:1;text-align:center;font-size:14px;font-weight:500;text-decoration:none;color:var(--ink);border:1px solid var(--rule);border-radius:8px;padding:9px 8px;min-height:40px}
+.btn:hover{border-color:var(--ink)}
+.btn.pri{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.more{display:block;margin:24px auto 0;font:500 15px Inter,system-ui,sans-serif;padding:12px 22px;border-radius:8px;border:1px solid var(--ink);background:transparent;color:var(--ink);cursor:pointer;min-height:44px}
+.more:hover{background:var(--ink);color:var(--bg)}
+/* sections */
+.soft{background:var(--soft)}
+h2{font:600 clamp(26px,3vw,34px)/1.12 "Source Serif 4",Georgia,serif;margin:0}
+.sub{color:var(--mute);margin:6px 0 0;font-size:15px}
+.head{display:flex;justify-content:space-between;align-items:end;gap:16px;flex-wrap:wrap;margin-bottom:22px}
+/* month chart */
+.chartbox{position:relative;overflow-x:auto;padding-bottom:4px}
+.cols{display:flex;align-items:flex-end;gap:clamp(10px,2.5vw,28px);height:300px;min-width:min-content;border-bottom:1px solid var(--ink);padding-top:28px}
+.col{flex:1 0 64px;max-width:200px;display:flex;flex-direction:column;align-items:stretch;height:100%;justify-content:flex-end;cursor:default}
+.col .tot{text-align:center;font:600 22px/1 "Source Serif 4",Georgia,serif;margin-bottom:8px}
+.col .stack{display:flex;flex-direction:column-reverse;border-radius:6px 6px 0 0;overflow:hidden}
+.col .stack b{display:block;width:100%}
+.col.cur .stack{background-image:repeating-linear-gradient(135deg,transparent 0 6px,rgba(255,255,255,.18) 6px 12px)}
+.mlabels{display:flex;gap:clamp(10px,2.5vw,28px);min-width:min-content;margin-top:8px}
+.mlabels div{flex:1 0 64px;max-width:200px;text-align:center;font-size:13px;color:var(--mute);line-height:1.3}
+.mlabels b{display:block;color:var(--ink);font-weight:600;font-size:14px}
+.tip{position:absolute;pointer-events:none;background:var(--card);border:1px solid var(--rule);box-shadow:0 8px 24px rgba(0,0,0,.12);border-radius:8px;padding:10px 12px;font-size:13px;line-height:1.5;opacity:0;transition:opacity .12s;white-space:nowrap;z-index:2}
+.tip b{font-size:14px}
+/* month table */
+.mt{margin-top:28px}
+/* products */
+.prods{display:grid;gap:14px}
+.prod{display:grid;grid-template-columns:minmax(0,260px) minmax(0,1fr) 64px;gap:14px;align-items:center}
+.prod .nm{font-weight:500;font-size:15px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.prod .tr{height:12px;background:var(--track);border-radius:6px;overflow:hidden;display:flex}
+.prod .tr b{display:block;height:100%}
+.prod .n{text-align:right;font-weight:600}
+.prod small{display:block;font-size:12px;color:var(--mute);font-weight:400}
+/* table */
+.filters{display:flex;gap:10px;flex-wrap:wrap;align-items:end}
+.filters label{display:block;font-size:13px;color:var(--mute);margin-bottom:4px}
+select{max-width:100%;text-overflow:ellipsis}
+select,input[type=search]{font:16px Inter,system-ui,sans-serif;min-height:44px;padding:0 12px;border:1px solid var(--rule);background:var(--card);color:var(--ink);border-radius:8px}
+input[type=search]{width:200px}
+select:focus-visible,input:focus-visible,button:focus-visible{outline:2px solid var(--slate);outline-offset:2px}
+.count{font-size:14px;color:var(--mute);margin:14px 0 8px}
+.scroll{overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th{text-align:left;font-weight:600;font-size:13px;color:var(--mute);padding:10px 12px 10px 0;border-bottom:2px solid var(--ink);white-space:nowrap}
+td{padding:12px 12px 12px 0;border-bottom:1px solid var(--rule);vertical-align:middle}
+th.r,td.r{text-align:right}
+.bid{font-weight:600}
+.chip{display:inline-block;font-size:12px;padding:2px 8px;border-radius:99px;background:var(--soft);color:var(--mute);margin-left:6px;white-space:nowrap}
+.mini{display:inline-flex;height:8px;width:72px;border-radius:4px;overflow:hidden;background:var(--track);vertical-align:middle;margin-right:8px}
+.mini b{display:block;height:100%}
+.empty{padding:28px 0;color:var(--mute)}
+footer{font-size:14px;color:var(--mute);border-top:1px solid var(--rule)}
+footer p{margin:0 0 8px;max-width:78ch}
+@media (max-width:820px){.hero{grid-template-columns:minmax(0,1fr)}.prod{grid-template-columns:minmax(0,1fr) 56px}.prod .tr{grid-column:1/-1;grid-row:2}}
+@media (max-width:640px){
+ input[type=search],select{width:100%}.filters{display:grid;grid-template-columns:1fr 1fr;width:100%}.filters>div:last-child{grid-column:1/-1}.nav{display:none}.brand{white-space:nowrap}.top{flex-wrap:wrap}
+ table{font-size:14px}.stack-t thead{display:none}.stack-t tr{display:grid;grid-template-columns:1fr auto;padding:12px 0;border-bottom:1px solid var(--rule)}
+ .stack-t td{border:0;padding:2px 0}.stack-t td.r{text-align:right}
+ .stack-t td[data-l]::before{content:attr(data-l) " ";color:var(--mute);font-size:13px}
+ .cols{height:240px}.col .tot{font-size:18px}
+ .grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.ad .bd{padding:10px}.ad .sc{-webkit-line-clamp:2;font-size:12px}.ad .t1 span{display:none}.ad .nm2{font-size:13px}.btn{font-size:13px;padding:8px 4px}.badge{font-size:11px;top:6px;left:6px}.ad .meta .pill:nth-child(n+3){display:none}
+}
+@media (prefers-reduced-motion:no-preference){.col .stack,.prod .tr b,.splitbar b{transition:height .5s ease,width .5s ease}}
+</style>
+</head>
+<body>
+<div class="band" style="padding-block:0"><div class="wrap top">
+ <div class="brand"><i></i>Libra Cases · Ad pipeline</div>
+ <nav class="nav"><a href="#months">Months</a><a href="#products">Products</a><a href="#ads">All ads</a><a href="#batches">Batches</a></nav>
+ <div class="upd" id="upd"></div>
+</div></div>
+
+<header class="band"><div class="wrap hero">
+ <div>
+  <p class="kick" id="curKick"></p>
+  <p class="big num" id="curTotal">0</p>
+  <p class="bigsub" id="curSub"></p>
+  <div class="split">
+   <div class="splitbar" id="curBar" role="img"></div>
+   <div class="legend" id="curLegend"></div>
+  </div>
+ </div>
+ <div class="tiles" id="tiles"></div>
+</div></header>
+
+<section class="band soft" id="months"><div class="wrap">
+ <div class="head"><div><h2>Ads per month</h2><p class="sub">Statics and videos delivered each month. Point at a bar for the details.</p></div>
+  <div class="legend"><span style="--c:var(--red)">Statics</span><span style="--c:var(--slate)">Videos</span></div></div>
+ <div class="chartbox" id="chartbox"><div class="cols" id="cols" role="img"></div><div class="mlabels" id="mlabels"></div><div class="tip" id="tip"></div></div>
+</div></section>
+
+<section class="band" id="products"><div class="wrap">
+ <div class="head"><div><h2>By product</h2><p class="sub">All ads delivered for each bag, all time.</p></div>
+  <div class="legend"><span style="--c:var(--red)">Statics</span><span style="--c:var(--slate)">Videos</span></div></div>
+ <div class="prods" id="prods"></div>
+</div></section>
+
+<section class="band" id="ads"><div class="wrap">
+ <div class="head"><div><h2>All ads</h2><p class="sub">Every ad in the tracker, newest first. Open one to see it in Drive.</p></div></div>
+ <div class="filters" style="margin-bottom:6px">
+  <div><label for="am">Month</label><select id="am"><option value="">All months</option></select></div>
+  <div><label for="ap">Product</label><select id="ap"><option value="">All products</option></select></div>
+  <div><label for="ak">Type</label><select id="ak"><option value="">Statics and videos</option><option value="S">Statics</option><option value="V">Videos</option></select></div>
+  <div><label for="as">Status</label><select id="as"><option value="">Any status</option></select></div>
+  <div><label for="aq">Search</label><input type="search" id="aq" placeholder="Words, batch, theme…"></div>
+ </div>
+ <div class="count" id="acount"></div>
+ <div class="grid" id="agrid"></div>
+ <div class="empty" id="aempty" hidden>No ads match these filters.</div>
+ <button class="more" id="amore" type="button">Show more ads</button>
+</div></section>
+
+<section class="band soft" id="batches"><div class="wrap">
+ <div class="head"><div><h2>Every batch</h2><p class="sub">Newest first. Each batch is one delivery of ads.</p></div>
+  <div class="filters">
+   <div><label for="fm">Month</label><select id="fm"><option value="">All months</option></select></div>
+   <div><label for="fp">Product</label><select id="fp"><option value="">All products</option></select></div>
+   <div><label for="fq">Search</label><input type="search" id="fq" placeholder="Batch, theme…"></div>
+  </div></div>
+ <div class="count" id="count"></div>
+ <div class="scroll"><table class="stack-t"><thead><tr><th>Batch</th><th>Date</th><th>Product</th><th class="r">Statics</th><th class="r">Videos</th><th class="r">Total ads</th></tr></thead><tbody id="tb"></tbody></table></div>
+ <div class="empty" id="empty" hidden>No batches match these filters.</div>
+</div></section>
+
+<footer class="band"><div class="wrap">
+ <p><b>How ads are counted.</b> Every static image is one ad and every video file is one ad. A video project usually comes in 4 versions with different opening hooks, so it counts as 4 ads. A moving version of a static is not counted twice.</p>
+ <p>Everything on this page comes from the Libra Cases ad tracker, the sheet ads are launched from. Rows marked Skip are left out. This page refreshes every day. Previews and links open for people who have access to the Libra Cases Drive.</p>
+</div></footer>
+
+<script id="data" type="application/json">__DATA__</script>
+<script>
+{
+const D=JSON.parse(document.getElementById('data').textContent);
+const ADS=D.ads, nf=new Intl.NumberFormat('en-US');
+const isVid=a=>a.k==='P'||a.k==='V';
+const bm={};for(const a of ADS){const r=bm[a.b]=bm[a.b]||{batch:a.b,date:a.d,product:a.p,theme:'',prods:{},statics:0,videos:0,total:0,n:+(a.b.match(/\d+/)||[0])[0]};
+ if(a.d<r.date)r.date=a.d; if(a.k==='S')r.statics+=a.c; else if(isVid(a))r.videos+=a.c; r.prods[a.p]=(r.prods[a.p]||0)+a.c; if(a.t&&!r.theme)r.theme=a.t}
+const rows=Object.values(bm).map(r=>{r.product=Object.entries(r.prods).sort((x,y)=>y[1]-x[1])[0][0];r.total=r.statics+r.videos;r.type='';return r}).filter(r=>r.total>0).sort((a,b)=>a.date<b.date?1:a.date>b.date?-1:b.n-a.n);
+const MON=['January','February','March','April','May','June','July','August','September','October','November','December'];
+const mName=k=>MON[+k.slice(5,7)-1]+' '+k.slice(0,4), mShort=k=>MON[+k.slice(5,7)-1].slice(0,3);
+const dFmt=s=>MON[+s.slice(5,7)-1].slice(0,3)+' '+(+s.slice(8,10))+', '+s.slice(0,4);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const $=id=>document.getElementById(id);
+const sum=(a,f)=>a.reduce((t,r)=>t+f(r),0);
+
+// months, oldest first
+const mm={};for(const r of rows){const k=r.date.slice(0,7);(mm[k]=mm[k]||{k,s:0,v:0,b:0});mm[k].s+=r.statics;mm[k].v+=r.videos;mm[k].b++}
+const months=Object.values(mm).sort((a,b)=>a.k<b.k?-1:1);
+const cur=D.today.slice(0,7), cm=mm[cur]||{k:cur,s:0,v:0,b:0};
+const full=months.filter(m=>m.k!==cur), avg=full.length?Math.round(sum(full,m=>m.s+m.v)/full.length):0;
+const S=sum(rows,r=>r.statics), V=sum(rows,r=>r.videos), T=S+V;
+
+$('upd').textContent='Updated '+dFmt(D.today);
+$('curKick').textContent=mName(cur)+', so far';
+$('curTotal').textContent=nf.format(cm.s+cm.v);
+$('curSub').textContent='ads delivered in '+cm.b+' batch'+(cm.b===1?'':'es')+(avg?' · a full month averages '+nf.format(avg):'');
+const ct=cm.s+cm.v||1;
+$('curBar').innerHTML=`<b style="width:${100*cm.s/ct}%;background:var(--red)"></b><b style="width:${100*cm.v/ct}%;background:var(--slate)"></b>`;
+$('curBar').setAttribute('aria-label',cm.s+' statics and '+cm.v+' videos this month');
+$('curLegend').innerHTML=`<span style="--c:var(--red)"><strong>${nf.format(cm.s)}</strong> statics</span><span style="--c:var(--slate)"><strong>${nf.format(cm.v)}</strong> videos</span>`;
+const first=rows.reduce((a,r)=>r.date<a?r.date:a,rows[0].date);
+$('tiles').innerHTML=[
+ ['All time',nf.format(T),'since '+dFmt(first)],
+ ['Batches',nf.format(rows.length),'deliveries to Drive'],
+ ['Statics',nf.format(S),Math.round(100*S/T)+'% of all ads'],
+ ['Videos',nf.format(V),Math.round(100*V/T)+'% of all ads']
+].map(([k,v,d])=>`<div class="tile"><div class="k">${k}</div><div class="v num">${v}</div><div class="d">${d}</div></div>`).join('');
+
+// month columns
+const peak=Math.max(...months.map(m=>m.s+m.v),1);
+$('cols').innerHTML=months.map((m,i)=>{const t=m.s+m.v,h=78*t/peak;return `<div class="col${m.k===cur?' cur':''}" data-i="${i}" tabindex="0" aria-label="${mName(m.k)}: ${t} ads, ${m.s} statics, ${m.v} videos, ${m.b} batches"><div class="tot num">${nf.format(t)}</div><div class="stack" style="height:${h}%"><b style="height:${100*m.s/(t||1)}%;background:var(--red)"></b><b style="height:${100*m.v/(t||1)}%;background:var(--slate)"></b></div></div>`}).join('');
+$('cols').setAttribute('aria-label','Ads per month, '+months.map(m=>mName(m.k)+' '+(m.s+m.v)).join(', '));
+$('mlabels').innerHTML=months.map(m=>`<div><b>${mShort(m.k)}</b>${m.k.slice(0,4)}${m.k===cur?' · so far':''}</div>`).join('');
+const tip=$('tip'),box=$('chartbox');
+function show(el){const m=months[+el.dataset.i],t=m.s+m.v;tip.innerHTML=`<b>${mName(m.k)}${m.k===cur?' (so far)':''}</b><br>${nf.format(t)} ads in ${m.b} batch${m.b===1?'':'es'}<br><span style="color:var(--red)">■</span> ${nf.format(m.s)} statics &nbsp;<span style="color:var(--slate)">■</span> ${nf.format(m.v)} videos`;
+ const b=box.getBoundingClientRect(),r=el.getBoundingClientRect();tip.style.opacity=1;let x=r.left-b.left+box.scrollLeft+r.width/2-tip.offsetWidth/2;x=Math.max(0,Math.min(x,box.scrollWidth-tip.offsetWidth));tip.style.left=x+'px';tip.style.top='0px'}
+for(const c of document.querySelectorAll('.col')){c.addEventListener('mouseenter',()=>show(c));c.addEventListener('focus',()=>show(c));c.addEventListener('mouseleave',()=>tip.style.opacity=0);c.addEventListener('blur',()=>tip.style.opacity=0)}
+box.scrollLeft=box.scrollWidth;
+
+// products
+const pm={};for(const a of ADS){if(!a.c)continue;const p=a.p||'Other';const o=pm[p]=pm[p]||{p,s:0,v:0,bs:new Set()};if(a.k==='S')o.s+=a.c;else o.v+=a.c;o.bs.add(a.b)}for(const o of Object.values(pm))o.b=o.bs.size;
+const prods=Object.values(pm).sort((a,b)=>(b.s+b.v)-(a.s+a.v)), pp=Math.max(...prods.map(p=>p.s+p.v),1);
+$('prods').innerHTML=prods.map(p=>`<div class="prod"><div class="nm" title="${esc(p.p)}">${esc(p.p)}<small>${p.b} batch${p.b===1?'':'es'} · ${nf.format(p.s)} statics · ${nf.format(p.v)} videos</small></div><div class="tr" role="img" aria-label="${esc(p.p)}: ${p.s} statics, ${p.v} videos"><b style="width:${100*p.s/pp}%;background:var(--red)"></b><b style="width:${100*p.v/pp}%;background:var(--slate)"></b></div><div class="n num">${nf.format(p.s+p.v)}</div></div>`).join('');
+
+// table
+const fm=$('fm'),fp=$('fp'),fq=$('fq');
+fm.insertAdjacentHTML('beforeend',[...months].reverse().map(m=>`<option value="${m.k}">${mName(m.k)}</option>`).join(''));
+fp.insertAdjacentHTML('beforeend',prods.map(p=>`<option>${esc(p.p)}</option>`).join(''));
+const tpeak=Math.max(...rows.map(r=>r.total),1);
+function draw(){const q=fq.value.trim().toLowerCase();
+ const f=rows.filter(r=>(!fm.value||r.date.startsWith(fm.value))&&(!fp.value||r.prods[fp.value])&&(!q||(r.batch+' '+Object.keys(r.prods).join(' ')+' '+r.theme).toLowerCase().includes(q)));
+ $('tb').innerHTML=f.map(r=>`<tr><td class="bid">${esc(r.batch)}${r.theme?`<span class="chip">${esc(r.theme)}</span>`:''}</td><td class="r-d" data-l="">${dFmt(r.date)}</td><td>${esc(r.product)}</td><td class="r num" data-l="Statics">${r.statics}</td><td class="r num" data-l="Videos">${r.videos}</td><td class="r num"><span class="mini"><b style="width:${100*r.statics/tpeak}%;background:var(--red)"></b><b style="width:${100*r.videos/tpeak}%;background:var(--slate)"></b></span><b>${r.total}</b></td></tr>`).join('');
+ const a=sum(f,r=>r.total);$('count').textContent=f.length+' batch'+(f.length===1?'':'es')+' · '+nf.format(a)+' ads ('+nf.format(sum(f,r=>r.statics))+' statics, '+nf.format(sum(f,r=>r.videos))+' videos)';
+ $('empty').hidden=f.length>0}
+for(const el of [fm,fp])el.addEventListener('change',draw);fq.addEventListener('input',draw);draw();
+
+// all ads gallery
+const am=$('am'),ap=$('ap'),ak=$('ak'),as=$('as'),aq=$('aq'),grid=$('agrid'),more=$('amore');
+am.innerHTML=fm.innerHTML;ap.innerHTML=fp.innerHTML;
+const sts=[...new Set(ADS.map(a=>a.st).filter(Boolean))];as.insertAdjacentHTML('beforeend',sts.map(x=>`<option>${esc(x)}</option>`).join(''));
+const ICON={img:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="9" cy="9" r="2"/><path d="M21 15l-5-5L5 21"/></svg>',
+ vid:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="2" y="5" width="15" height="14" rx="2"/><path d="M17 10l5-3v10l-5-3z"/></svg>'};
+const safe=u=>/^https:\/\//.test(u)?u:'';
+const PAGE=24;let shown=PAGE,list=[];
+function kindLabel(a){return a.k==='S'?'Static':a.k==='M'?'Motion':a.k==='P'?`Video · ${a.c} versions`:'Video'}
+function pillSt(s){if(!s)return'';const c=/ready/i.test(s)?'ok':/review/i.test(s)?'rv':'';return `<span class="pill ${c}">${esc(s)}</span>`}
+function card(a){
+ const vid=a.k!=='S', th=a.id?`<img loading="lazy" alt="" src="https://drive.google.com/thumbnail?id=${encodeURIComponent(a.id)}&sz=w480">`:'';
+ const ph=`<div class="ph">${vid?ICON.vid:ICON.img}<span>${esc(kindLabel(a))}</span></div>`;
+ const live=a.l?`<span class="pill live">Launched ${esc(a.l)}</span>`:'';
+ const ms=a.ms?`<span class="pill">${esc(a.ms)}</span>`:'';
+ const u=safe(a.u), su=safe(a.su);
+ return `<article class="ad"><div class="th">${th||ph}<span class="badge ${vid?'v':'s'}">${esc(kindLabel(a))}</span></div>
+ <div class="bd"><div class="t1"><b>${esc(a.b)}</b><span>${dFmt(a.d)}</span></div>
+ <div class="nm2" title="${esc(a.n)}">${esc(a.n)}</div>
+ ${a.sc?`<div class="sc">${esc(a.sc.replace(/\s*\/\s*/g,' · '))}</div>`:''}
+ <div class="meta"><span class="pill">${esc(a.p)}</span>${a.t?`<span class="pill">${esc(a.t)}</span>`:''}${pillSt(a.st)}${live}${ms}</div>
+ <div class="acts">${u?`<a class="btn pri" href="${esc(u)}" target="_blank" rel="noopener">Open${a.k==='P'?' folder':''}</a>`:''}${su?`<a class="btn" href="${esc(su)}" target="_blank" rel="noopener">Script</a>`:''}</div>
+ </div></article>`}
+grid.addEventListener('error',e=>{const im=e.target;if(im.tagName==='IMG'){const a=im.closest('.ad');im.outerHTML=`<div class="ph">${ICON.img}<span>Preview in Drive</span></div>`}},true);
+function filt(){const q=aq.value.trim().toLowerCase();
+ list=ADS.filter(a=>(!am.value||a.d.startsWith(am.value))&&(!ap.value||a.p===ap.value)&&(!ak.value||(ak.value==='S'?a.k==='S':isVid(a)||a.k==='M'))&&(!as.value||a.st===as.value)&&(!q||(a.b+' '+a.n+' '+a.p+' '+a.t+' '+a.sc+' '+a.f).toLowerCase().includes(q)));
+ shown=PAGE;render()}
+function render(){grid.innerHTML=list.slice(0,shown).map(card).join('');
+ const n=sum(list,a=>a.c),s=sum(list.filter(a=>a.k==='S'),a=>a.c);
+ $('acount').textContent=`${nf.format(n)} ads (${nf.format(s)} statics, ${nf.format(n-s)} videos) · showing ${Math.min(shown,list.length)} of ${list.length} cards`;
+ more.hidden=shown>=list.length;$('aempty').hidden=list.length>0}
+more.addEventListener('click',()=>{shown+=PAGE*2;render()});
+for(const el of [am,ap,ak,as])el.addEventListener('change',filt);aq.addEventListener('input',filt);filt();
+}
+</script>
+</body>
+</html>
