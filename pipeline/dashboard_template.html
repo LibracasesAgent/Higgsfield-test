@@ -72,6 +72,42 @@ body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-
 .btn.pri{background:var(--ink);color:var(--bg);border-color:var(--ink)}
 .more{display:block;margin:24px auto 0;font:500 15px Inter,system-ui,sans-serif;padding:12px 22px;border-radius:8px;border:1px solid var(--ink);background:transparent;color:var(--ink);cursor:pointer;min-height:44px}
 .more:hover{background:var(--ink);color:var(--bg)}
+/* viewer */
+button.th{all:unset;box-sizing:border-box;position:relative;display:flex;width:100%;aspect-ratio:4/5;background:var(--track);align-items:center;justify-content:center;overflow:hidden;cursor:zoom-in}
+button.th:focus-visible{outline:2px solid var(--slate);outline-offset:-2px}
+button.th img{transition:transform .35s ease}
+button.th:hover img{transform:scale(1.03)}
+.play{position:absolute;inset:auto auto 10px 10px;width:34px;height:34px;border-radius:50%;background:rgba(0,0,0,.55);display:flex;align-items:center;justify-content:center}
+.play::before{content:"";border-left:11px solid #fff;border-top:7px solid transparent;border-bottom:7px solid transparent;margin-left:3px}
+dialog.view{padding:0;border:0;border-radius:14px;width:min(1120px,94vw);max-width:none;max-height:92vh;background:var(--card);color:var(--ink);overflow:hidden;box-shadow:0 30px 80px rgba(0,0,0,.35)}
+dialog.view::backdrop{background:rgba(8,12,16,.75)}
+.vw{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);max-height:92vh}
+.vm{background:#0b0f12;display:flex;align-items:center;justify-content:center;min-height:460px}
+.vm img{max-width:100%;max-height:92vh;object-fit:contain;display:block}
+.vm iframe{width:100%;height:min(86vh,820px);border:0;display:block}
+.vd{padding:22px 24px 24px;overflow:auto;display:flex;flex-direction:column;gap:14px;max-height:92vh}
+.vtop{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.vtop .k{font-size:13px;color:var(--mute)}
+.vh{font:600 26px/1.15 "Source Serif 4",Georgia,serif;margin:0}
+.ibtn{font:500 14px Inter,system-ui,sans-serif;min-height:40px;min-width:40px;padding:0 12px;border-radius:8px;border:1px solid var(--rule);background:var(--card);color:var(--ink);cursor:pointer}
+.ibtn:hover{border-color:var(--ink)}
+.vtabs{display:flex;gap:6px;flex-wrap:wrap}
+.vtabs button{font:500 13px Inter,system-ui,sans-serif;padding:7px 12px;border-radius:99px;border:1px solid var(--rule);background:var(--card);color:var(--ink);cursor:pointer;min-height:36px}
+.vtabs button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.kv{display:grid;grid-template-columns:max-content 1fr;gap:6px 16px;font-size:14px;margin:0}
+.kv dt{color:var(--mute)}.kv dd{margin:0}
+.vscript{white-space:pre-line;font-size:15px;line-height:1.55;background:var(--soft);padding:14px 16px;border-radius:10px;margin:0}
+.vlabel{font-size:13px;color:var(--mute);margin-bottom:-8px}
+/* filters + clickables */
+.active{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+.fchip{font:500 13px Inter,system-ui,sans-serif;padding:6px 10px 6px 12px;border-radius:99px;border:1px solid var(--ink);background:var(--ink);color:var(--bg);cursor:pointer;min-height:34px}
+.fchip span{opacity:.7;margin-left:6px}
+.col{cursor:pointer}.col:hover .stack{filter:brightness(1.08)}
+.prod{cursor:pointer;padding:6px;margin:-6px;border-radius:10px}.prod:hover{background:var(--soft)}
+.pimg{width:44px;height:55px;border-radius:6px;object-fit:cover;background:var(--track);flex:none}
+.pn{display:flex;gap:12px;align-items:center;min-width:0}
+#tb tr{cursor:pointer}#tb tr:hover td{background:light-dark(rgba(0,0,0,.025),rgba(255,255,255,.03))}
+.go{color:var(--mute);font-size:13px;white-space:nowrap}
 /* sections */
 .soft{background:var(--soft)}
 h2{font:600 clamp(26px,3vw,34px)/1.12 "Source Serif 4",Georgia,serif;margin:0}
@@ -94,7 +130,7 @@ h2{font:600 clamp(26px,3vw,34px)/1.12 "Source Serif 4",Georgia,serif;margin:0}
 .mt{margin-top:28px}
 /* products */
 .prods{display:grid;gap:14px}
-.prod{display:grid;grid-template-columns:minmax(0,260px) minmax(0,1fr) 64px;gap:14px;align-items:center}
+.prod{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr) 64px;gap:14px;align-items:center}
 .prod .nm{font-weight:500;font-size:15px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .prod .tr{height:12px;background:var(--track);border-radius:6px;overflow:hidden;display:flex}
 .prod .tr b{display:block;height:100%}
@@ -127,6 +163,7 @@ footer p{margin:0 0 8px;max-width:78ch}
  .stack-t td{border:0;padding:2px 0}.stack-t td.r{text-align:right}
  .stack-t td[data-l]::before{content:attr(data-l) " ";color:var(--mute);font-size:13px}
  .cols{height:240px}.col .tot{font-size:18px}
+ .vw{grid-template-columns:minmax(0,1fr);overflow:auto}.vm{min-height:0}.vm iframe{height:62vh}.vm img{max-height:62vh}.vd{max-height:none;overflow:visible}
  .grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.ad .bd{padding:10px}.ad .sc{-webkit-line-clamp:2;font-size:12px}.ad .t1 span{display:none}.ad .nm2{font-size:13px}.btn{font-size:13px;padding:8px 4px}.badge{font-size:11px;top:6px;left:6px}.ad .meta .pill:nth-child(n+3){display:none}
 }
 @media (prefers-reduced-motion:no-preference){.col .stack,.prod .tr b,.splitbar b{transition:height .5s ease,width .5s ease}}
@@ -153,19 +190,19 @@ footer p{margin:0 0 8px;max-width:78ch}
 </div></header>
 
 <section class="band soft" id="months"><div class="wrap">
- <div class="head"><div><h2>Ads per month</h2><p class="sub">Statics and videos delivered each month. Point at a bar for the details.</p></div>
+ <div class="head"><div><h2>Ads per month</h2><p class="sub">Statics and videos delivered each month. Click a bar to see that month's ads.</p></div>
   <div class="legend"><span style="--c:var(--red)">Statics</span><span style="--c:var(--slate)">Videos</span></div></div>
  <div class="chartbox" id="chartbox"><div class="cols" id="cols" role="img"></div><div class="mlabels" id="mlabels"></div><div class="tip" id="tip"></div></div>
 </div></section>
 
 <section class="band" id="products"><div class="wrap">
- <div class="head"><div><h2>By product</h2><p class="sub">All ads delivered for each bag, all time.</p></div>
+ <div class="head"><div><h2>By product</h2><p class="sub">All ads delivered for each bag, all time. Click one to see its ads.</p></div>
   <div class="legend"><span style="--c:var(--red)">Statics</span><span style="--c:var(--slate)">Videos</span></div></div>
  <div class="prods" id="prods"></div>
 </div></section>
 
 <section class="band" id="ads"><div class="wrap">
- <div class="head"><div><h2>All ads</h2><p class="sub">Every ad in the tracker, newest first. Open one to see it in Drive.</p></div></div>
+ <div class="head"><div><h2>All ads</h2><p class="sub">Every ad in the tracker, newest first. Click a picture to view the ad here.</p></div></div>
  <div class="filters" style="margin-bottom:6px">
   <div><label for="am">Month</label><select id="am"><option value="">All months</option></select></div>
   <div><label for="ap">Product</label><select id="ap"><option value="">All products</option></select></div>
@@ -173,6 +210,7 @@ footer p{margin:0 0 8px;max-width:78ch}
   <div><label for="as">Status</label><select id="as"><option value="">Any status</option></select></div>
   <div><label for="aq">Search</label><input type="search" id="aq" placeholder="Words, batch, theme…"></div>
  </div>
+ <div class="active" id="aactive"></div>
  <div class="count" id="acount"></div>
  <div class="grid" id="agrid"></div>
  <div class="empty" id="aempty" hidden>No ads match these filters.</div>
@@ -180,16 +218,29 @@ footer p{margin:0 0 8px;max-width:78ch}
 </div></section>
 
 <section class="band soft" id="batches"><div class="wrap">
- <div class="head"><div><h2>Every batch</h2><p class="sub">Newest first. Each batch is one delivery of ads.</p></div>
+ <div class="head"><div><h2>Every batch</h2><p class="sub">Newest first. Click a batch to see its ads.</p></div>
   <div class="filters">
    <div><label for="fm">Month</label><select id="fm"><option value="">All months</option></select></div>
    <div><label for="fp">Product</label><select id="fp"><option value="">All products</option></select></div>
    <div><label for="fq">Search</label><input type="search" id="fq" placeholder="Batch, theme…"></div>
   </div></div>
  <div class="count" id="count"></div>
- <div class="scroll"><table class="stack-t"><thead><tr><th>Batch</th><th>Date</th><th>Product</th><th class="r">Statics</th><th class="r">Videos</th><th class="r">Total ads</th></tr></thead><tbody id="tb"></tbody></table></div>
+ <div class="scroll"><table class="stack-t"><thead><tr><th>Batch</th><th>Date</th><th>Product</th><th class="r">Statics</th><th class="r">Videos</th><th class="r">Total ads</th><th></th></tr></thead><tbody id="tb"></tbody></table></div>
  <div class="empty" id="empty" hidden>No batches match these filters.</div>
 </div></section>
+
+<dialog class="view" id="view" aria-label="Ad viewer"><div class="vw">
+ <div class="vm" id="vm"></div>
+ <div class="vd">
+  <div class="vtop"><span class="k" id="vpos"></span><div style="display:flex;gap:6px"><button class="ibtn" id="vprev" type="button" aria-label="Previous ad">&larr;</button><button class="ibtn" id="vnext" type="button" aria-label="Next ad">&rarr;</button><button class="ibtn" id="vclose" type="button" aria-label="Close">Close</button></div></div>
+  <h3 class="vh" id="vh"></h3>
+  <div class="vtabs" id="vtabs"></div>
+  <dl class="kv" id="vkv"></dl>
+  <div class="vlabel" id="vsl">Words in the ad</div>
+  <p class="vscript" id="vsc"></p>
+  <div class="acts" id="vacts"></div>
+ </div>
+</div></dialog>
 
 <footer class="band"><div class="wrap">
  <p><b>How ads are counted.</b> Every static image is one ad and every video file is one ad. A video project usually comes in 4 versions with different opening hooks, so it counts as 4 ads. A moving version of a static is not counted twice.</p>
@@ -232,9 +283,12 @@ $('curBar').innerHTML=`<b style="width:${100*cm.s/ct}%;background:var(--red)"></
 $('curBar').setAttribute('aria-label',cm.s+' statics and '+cm.v+' videos this month');
 $('curLegend').innerHTML=`<span style="--c:var(--red)"><strong>${nf.format(cm.s)}</strong> statics</span><span style="--c:var(--slate)"><strong>${nf.format(cm.v)}</strong> videos</span>`;
 const first=rows.reduce((a,r)=>r.date<a?r.date:a,rows[0].date);
+const iso=d=>d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
+const wk=new Date(nw);wk.setDate(wk.getDate()-6);const wkS=iso(wk);
+const w7=ADS.filter(a=>a.d>=wkS), w7n=sum(w7,a=>a.c), w7b=new Set(w7.map(a=>a.b)).size;
 $('tiles').innerHTML=[
- ['All time',nf.format(T),'since '+dFmt(first)],
- ['Batches',nf.format(rows.length),'deliveries to Drive'],
+ ['All time',nf.format(T),rows.length+' batches since '+dFmt(first)],
+ ['Last 7 days',nf.format(w7n),w7b+' batch'+(w7b===1?'':'es')],
  ['Statics',nf.format(S),Math.round(100*S/T)+'% of all ads'],
  ['Videos',nf.format(V),Math.round(100*V/T)+'% of all ads']
 ].map(([k,v,d])=>`<div class="tile"><div class="k">${k}</div><div class="v num">${v}</div><div class="d">${d}</div></div>`).join('');
@@ -247,13 +301,14 @@ $('mlabels').innerHTML=months.map(m=>`<div><b>${mShort(m.k)}</b>${m.k.slice(0,4)
 const tip=$('tip'),box=$('chartbox');
 function show(el){const m=months[+el.dataset.i],t=m.s+m.v;tip.innerHTML=`<b>${mName(m.k)}${m.k===cur?' (so far)':''}</b><br>${nf.format(t)} ads in ${m.b} batch${m.b===1?'':'es'}<br><span style="color:var(--red)">■</span> ${nf.format(m.s)} statics &nbsp;<span style="color:var(--slate)">■</span> ${nf.format(m.v)} videos`;
  const b=box.getBoundingClientRect(),r=el.getBoundingClientRect();tip.style.opacity=1;let x=r.left-b.left+box.scrollLeft+r.width/2-tip.offsetWidth/2;x=Math.max(0,Math.min(x,box.scrollWidth-tip.offsetWidth));tip.style.left=x+'px';tip.style.top='0px'}
-for(const c of document.querySelectorAll('.col')){c.addEventListener('mouseenter',()=>show(c));c.addEventListener('focus',()=>show(c));c.addEventListener('mouseleave',()=>tip.style.opacity=0);c.addEventListener('blur',()=>tip.style.opacity=0)}
+for(const c of document.querySelectorAll('.col')){c.addEventListener('click',()=>{am.value=months[+c.dataset.i].k;fb='';filt();jump()});c.addEventListener('keydown',e=>{if(e.key==='Enter')c.click()});c.addEventListener('mouseenter',()=>show(c));c.addEventListener('focus',()=>show(c));c.addEventListener('mouseleave',()=>tip.style.opacity=0);c.addEventListener('blur',()=>tip.style.opacity=0)}
 box.scrollLeft=box.scrollWidth;
 
 // products
 const pm={};for(const a of ADS){if(!a.c)continue;const p=a.p||'Other';const o=pm[p]=pm[p]||{p,s:0,v:0,bs:new Set()};if(a.k==='S')o.s+=a.c;else o.v+=a.c;o.bs.add(a.b)}for(const o of Object.values(pm))o.b=o.bs.size;
 const prods=Object.values(pm).sort((a,b)=>(b.s+b.v)-(a.s+a.v)), pp=Math.max(...prods.map(p=>p.s+p.v),1);
-$('prods').innerHTML=prods.map(p=>`<div class="prod"><div class="nm" title="${esc(p.p)}">${esc(p.p)}<small>${p.b} batch${p.b===1?'':'es'} · ${nf.format(p.s)} statics · ${nf.format(p.v)} videos</small></div><div class="tr" role="img" aria-label="${esc(p.p)}: ${p.s} statics, ${p.v} videos"><b style="width:${100*p.s/pp}%;background:var(--red)"></b><b style="width:${100*p.v/pp}%;background:var(--slate)"></b></div><div class="n num">${nf.format(p.s+p.v)}</div></div>`).join('');
+const pic={};for(const a of ADS){if(a.id&&!pic[a.p]&&a.k==='S')pic[a.p]=a.id}for(const a of ADS){if(a.id&&!pic[a.p])pic[a.p]=a.id}
+$('prods').innerHTML=prods.map(p=>`<div class="prod" tabindex="0" data-p="${esc(p.p)}"><div class="pn">${pic[p.p]?`<img class="pimg" loading="lazy" alt="" src="https://drive.google.com/thumbnail?id=${encodeURIComponent(pic[p.p])}&sz=w200">`:''}<div class="nm" title="${esc(p.p)}">${esc(p.p)}<small>${p.b} batch${p.b===1?'':'es'} · ${nf.format(p.s)} static${p.s===1?'':'s'} · ${nf.format(p.v)} video${p.v===1?'':'s'}</small></div></div><div class="tr" role="img" aria-label="${esc(p.p)}: ${p.s} statics, ${p.v} videos"><b style="width:${100*p.s/pp}%;background:var(--red)"></b><b style="width:${100*p.v/pp}%;background:var(--slate)"></b></div><div class="n num">${nf.format(p.s+p.v)}</div></div>`).join('');
 
 // table
 const fm=$('fm'),fp=$('fp'),fq=$('fq');
@@ -262,13 +317,17 @@ fp.insertAdjacentHTML('beforeend',prods.map(p=>`<option>${esc(p.p)}</option>`).j
 const tpeak=Math.max(...rows.map(r=>r.total),1);
 function draw(){const q=fq.value.trim().toLowerCase();
  const f=rows.filter(r=>(!fm.value||r.date.startsWith(fm.value))&&(!fp.value||r.prods[fp.value])&&(!q||(r.batch+' '+Object.keys(r.prods).join(' ')+' '+r.theme).toLowerCase().includes(q)));
- $('tb').innerHTML=f.map(r=>`<tr><td class="bid">${esc(r.batch)}${r.theme?`<span class="chip">${esc(r.theme)}</span>`:''}</td><td class="r-d" data-l="">${dFmt(r.date)}</td><td>${esc(r.product)}</td><td class="r num" data-l="Statics">${r.statics}</td><td class="r num" data-l="Videos">${r.videos}</td><td class="r num"><span class="mini"><b style="width:${100*r.statics/tpeak}%;background:var(--red)"></b><b style="width:${100*r.videos/tpeak}%;background:var(--slate)"></b></span><b>${r.total}</b></td></tr>`).join('');
+ $('tb').innerHTML=f.map(r=>`<tr data-b="${esc(r.batch)}" tabindex="0"><td class="bid">${esc(r.batch)}${r.theme?`<span class="chip">${esc(r.theme)}</span>`:''}</td><td class="r-d" data-l="">${dFmt(r.date)}</td><td>${esc(r.product)}</td><td class="r num" data-l="Statics">${r.statics}</td><td class="r num" data-l="Videos">${r.videos}</td><td class="r num"><span class="mini"><b style="width:${100*r.statics/tpeak}%;background:var(--red)"></b><b style="width:${100*r.videos/tpeak}%;background:var(--slate)"></b></span><b>${r.total}</b></td><td class="r go">View ads &rarr;</td></tr>`).join('');
  const a=sum(f,r=>r.total);$('count').textContent=f.length+' batch'+(f.length===1?'':'es')+' · '+nf.format(a)+' ads ('+nf.format(sum(f,r=>r.statics))+' statics, '+nf.format(sum(f,r=>r.videos))+' videos)';
  $('empty').hidden=f.length>0}
 for(const el of [fm,fp])el.addEventListener('change',draw);fq.addEventListener('input',draw);draw();
 
 // all ads gallery
-const am=$('am'),ap=$('ap'),ak=$('ak'),as=$('as'),aq=$('aq'),grid=$('agrid'),more=$('amore');
+const am=$('am'),ap=$('ap'),ak=$('ak'),as=$('as'),aq=$('aq'),grid=$('agrid'),more=$('amore');let fb='';
+function jump(){$('ads').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'})}
+for(const p of document.querySelectorAll('.prod')){const go=()=>{ap.value=p.dataset.p;fb='';filt();jump()};p.addEventListener('click',go);p.addEventListener('keydown',e=>{if(e.key==='Enter')go()})}
+$('tb').addEventListener('click',e=>{const tr=e.target.closest('tr[data-b]');if(!tr)return;fb=tr.dataset.b;am.value='';ap.value='';ak.value='';as.value='';aq.value='';filt();jump()});
+$('tb').addEventListener('keydown',e=>{if(e.key==='Enter'&&e.target.matches('tr[data-b]'))e.target.click()});
 am.innerHTML=fm.innerHTML;ap.innerHTML=fp.innerHTML;
 const sts=[...new Set(ADS.map(a=>a.st).filter(Boolean))];as.insertAdjacentHTML('beforeend',sts.map(x=>`<option>${esc(x)}</option>`).join(''));
 const ICON={img:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="9" cy="9" r="2"/><path d="M21 15l-5-5L5 21"/></svg>',
@@ -277,13 +336,13 @@ const safe=u=>/^https:\/\//.test(u)?u:'';
 const PAGE=24;let shown=PAGE,list=[];
 function kindLabel(a){return a.k==='S'?'Static':a.k==='M'?'Motion':a.k==='P'?`Video · ${a.c} versions`:'Video'}
 function pillSt(s){if(!s)return'';const c=/ready/i.test(s)?'ok':/review/i.test(s)?'rv':'';return `<span class="pill ${c}">${esc(s)}</span>`}
-function card(a){
+function card(a,i){
  const vid=a.k!=='S', th=a.id?`<img loading="lazy" alt="" src="https://drive.google.com/thumbnail?id=${encodeURIComponent(a.id)}&sz=w480">`:'';
  const ph=`<div class="ph">${vid?ICON.vid:ICON.img}<span>${esc(kindLabel(a))}</span></div>`;
  const live=a.l?`<span class="pill live">Launched ${esc(a.l)}</span>`:'';
  const ms=a.ms?`<span class="pill">${esc(a.ms)}</span>`:'';
  const u=safe(a.u), su=safe(a.su);
- return `<article class="ad"><div class="th">${th||ph}<span class="badge ${vid?'v':'s'}">${esc(kindLabel(a))}</span></div>
+ return `<article class="ad"><button class="th" type="button" data-i="${i}" aria-label="View ${esc(a.b+' '+a.n)}">${th||ph}<span class="badge ${vid?'v':'s'}">${esc(kindLabel(a))}</span>${vid&&a.id?'<span class="play"></span>':''}</button>
  <div class="bd"><div class="t1"><b>${esc(a.b)}</b><span>${dFmt(a.d)}</span></div>
  <div class="nm2" title="${esc(a.n)}">${esc(a.n)}</div>
  ${a.sc?`<div class="sc">${esc(a.sc.replace(/\s*\/\s*/g,' · '))}</div>`:''}
@@ -292,13 +351,40 @@ function card(a){
  </div></article>`}
 grid.addEventListener('error',e=>{const im=e.target;if(im.tagName==='IMG'){const a=im.closest('.ad');im.outerHTML=`<div class="ph">${ICON.img}<span>Preview in Drive</span></div>`}},true);
 function filt(){const q=aq.value.trim().toLowerCase();
- list=ADS.filter(a=>(!am.value||a.d.startsWith(am.value))&&(!ap.value||a.p===ap.value)&&(!ak.value||(ak.value==='S'?a.k==='S':isVid(a)||a.k==='M'))&&(!as.value||a.st===as.value)&&(!q||(a.b+' '+a.n+' '+a.p+' '+a.t+' '+a.sc+' '+a.f).toLowerCase().includes(q)));
+ list=ADS.filter(a=>(!fb||a.b===fb)&&(!am.value||a.d.startsWith(am.value))&&(!ap.value||a.p===ap.value)&&(!ak.value||(ak.value==='S'?a.k==='S':isVid(a)||a.k==='M'))&&(!as.value||a.st===as.value)&&(!q||(a.b+' '+a.n+' '+a.p+' '+a.t+' '+a.sc+' '+a.f).toLowerCase().includes(q)));
  shown=PAGE;render()}
 function render(){grid.innerHTML=list.slice(0,shown).map(card).join('');
+ const ch=[];if(fb)ch.push(['b','Batch '+fb]);if(am.value)ch.push(['m',mName(am.value)]);if(ap.value)ch.push(['p',ap.value]);if(ak.value)ch.push(['k',ak.value==='S'?'Statics':'Videos']);if(as.value)ch.push(['s',as.value]);if(aq.value.trim())ch.push(['q','“'+aq.value.trim()+'”']);
+ $('aactive').innerHTML=ch.map(([k,t])=>`<button class="fchip" type="button" data-k="${k}">${esc(t)}<span aria-hidden="true">✕</span></button>`).join('')+(ch.length>1?'<button class="fchip" type="button" data-k="all" style="background:transparent;color:var(--ink)">Clear all</button>':'');
  const n=sum(list,a=>a.c),s=sum(list.filter(a=>a.k==='S'),a=>a.c);
  $('acount').textContent=`${nf.format(n)} ads (${nf.format(s)} statics, ${nf.format(n-s)} videos) · showing ${Math.min(shown,list.length)} of ${list.length} cards`;
  more.hidden=shown>=list.length;$('aempty').hidden=list.length>0}
 more.addEventListener('click',()=>{shown+=PAGE*2;render()});
+$('aactive').addEventListener('click',e=>{const b=e.target.closest('.fchip');if(!b)return;const k=b.dataset.k;
+ if(k==='b'||k==='all')fb='';if(k==='m'||k==='all')am.value='';if(k==='p'||k==='all')ap.value='';if(k==='k'||k==='all')ak.value='';if(k==='s'||k==='all')as.value='';if(k==='q'||k==='all')aq.value='';filt()});
+// viewer
+const dlg=$('view');let vi=0,vv=0;
+function media(a){if(a.k==='S')return a.id?`<img alt="${esc(a.b+' '+a.n)}" src="https://drive.google.com/thumbnail?id=${encodeURIComponent(a.id)}&sz=w1600">`:'';
+ const id=a.k==='P'&&a.vs&&a.vs[vv]?a.vs[vv][0]:a.id;return id?`<iframe src="https://drive.google.com/file/d/${encodeURIComponent(id)}/preview" allow="autoplay; fullscreen" allowfullscreen title="Video ${esc(a.b+' '+a.n)}"></iframe>`:''}
+function openV(i){vi=i;vv=0;paint();if(!dlg.open)dlg.showModal()}
+function paint(){const a=list[vi];if(!a)return;
+ $('vm').innerHTML=media(a)||`<div class="ph" style="color:#9aabb5">${ICON.img}<span>No preview</span></div>`;
+ $('vpos').textContent=`${vi+1} of ${list.length}`;
+ $('vh').textContent=a.b+' · '+a.n;
+ $('vtabs').innerHTML=a.k==='P'&&a.vs&&a.vs.length>1?a.vs.map((v,j)=>`<button type="button" data-j="${j}" aria-pressed="${j===vv}">${esc(v[1])}</button>`).join(''):'';
+ const kv=[['Type',kindLabel(a)],['Date',dFmt(a.d)],['Product',a.p],['Theme',a.t],['Status',a.st],['Launched',a.l],['Meta status',a.ms],['Insights',a.i],['Counts as',a.c+' ad'+(a.c===1?'':'s')]].filter(x=>x[1]);
+ $('vkv').innerHTML=kv.map(([k,v])=>`<dt>${k}</dt><dd>${esc(v)}</dd>`).join('');
+ const sc=a.sc?a.sc.split(/\s*\/\s*/).join('\n'):'';$('vsc').textContent=sc;$('vsc').hidden=!sc;$('vsl').hidden=!sc;
+ const u=safe(a.u),su=safe(a.su);$('vacts').innerHTML=(u?`<a class="btn pri" href="${esc(u)}" target="_blank" rel="noopener">Open in Drive${a.k==='P'?' (folder)':''}</a>`:'')+(su?`<a class="btn" href="${esc(su)}" target="_blank" rel="noopener">Script</a>`:'');
+ $('vprev').disabled=vi===0;$('vnext').disabled=vi>=list.length-1}
+grid.addEventListener('click',e=>{const b=e.target.closest('button.th');if(b)openV(+b.dataset.i)});
+$('vtabs').addEventListener('click',e=>{const b=e.target.closest('button[data-j]');if(!b)return;vv=+b.dataset.j;paint()});
+$('vprev').addEventListener('click',()=>{if(vi>0){vi--;vv=0;paint()}});
+$('vnext').addEventListener('click',()=>{if(vi<list.length-1){vi++;vv=0;if(vi>=shown){shown=vi+1;render()}paint()}});
+$('vclose').addEventListener('click',()=>dlg.close());
+dlg.addEventListener('click',e=>{if(e.target===dlg)dlg.close()});
+dlg.addEventListener('close',()=>{$('vm').innerHTML=''});
+dlg.addEventListener('keydown',e=>{if(e.key==='ArrowLeft')$('vprev').click();if(e.key==='ArrowRight')$('vnext').click()});
 for(const el of [am,ap,ak,as])el.addEventListener('change',filt);aq.addEventListener('input',filt);filt();
 })();
 </script>

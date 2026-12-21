@@ -24,6 +24,7 @@ ROOT = Path(__file__).resolve().parent.parent
 LEDGER = 'pipeline/data/batch_ledger.json'
 TEMPLATE = ROOT / 'pipeline' / 'dashboard_template.html'
 CFG = ROOT / 'pipeline' / 'data' / 'dashboard.json'
+ALIAS = {'Hobo Bag 3-Piece Set': '3-Piece Set', 'Slouchy Soft 3-Piece Set': 'Slouchy Set', 'Mixed': 'Several bags'}
 HL = re.compile(r'HYPERLINK\("([^"]+)"\s*,\s*"([^"]*)"\)')
 
 
@@ -69,19 +70,24 @@ def folder_id(url):
     return m.group(1) if m else ''
 
 
-def first_video(du, tok, fid, cache={}):
-    """The H1 (else first) video file in a video project's folder: its preview stands for the project."""
+def project_videos(du, tok, fid, cache={}):
+    """The hook versions in a video project's folder, H1 first: [[file id, 'H1 · angle'], ...]."""
     if fid in cache:
         return cache[fid]
     q = urllib.parse.quote(f"'{fid}' in parents and trashed=false and mimeType contains 'video/'")
     try:
         with du.api('GET', f'https://www.googleapis.com/drive/v3/files?q={q}&fields=files(id,name)&pageSize=50'
                            '&supportsAllDrives=true&includeItemsFromAllDrives=true', tok) as r:
-            fs = sorted(json.load(r).get('files', []), key=lambda f: ('_H1' not in f['name'], f['name']))
+            fs = json.load(r).get('files', [])
     except Exception:
         fs = []
-    cache[fid] = fs[0]['id'] if fs else ''
-    return cache[fid]
+    out = []
+    for f in fs:
+        m = re.search(r'_(H\d+)(?:_([A-Za-z0-9]+))?', f['name'])
+        out.append([f['id'], (m.group(1) + (' · ' + m.group(2) if m.group(2) else '')) if m else f['name'].rsplit('.', 1)[0]])
+    out.sort(key=lambda v: (int(re.match(r'H(\d+)', v[1]).group(1)) if re.match(r'H\d+', v[1]) else 99, v[1]))
+    cache[fid] = out
+    return out
 
 
 def ads(fetch=True):
@@ -127,9 +133,11 @@ def ads(fetch=True):
             else:
                 product = t.product_of(name, bprod)
             if not product or product == 'Mixed':
-                product = bprod or 'Other'
+                product = bprod or 'Several bags'
+            product = ALIAS.get(product, product)
             out.append(dict(b=bid, d=d.isoformat(), k=kind, c=count, n=label, f=name if kind != 'P' else '',
-                            p=product, t=cell(r.get('Holiday')), u=url, id=drive_id(url) if kind in 'SVM' else first_video(du, tok, folder_id(url)),
+                            p=product, t=cell(r.get('Holiday')), u=url, id=drive_id(url) if kind in 'SVM' else ((project_videos(du, tok, folder_id(url)) or [['']])[0][0]),
+                            vs=project_videos(du, tok, folder_id(url)) if kind == 'P' else [],
                             sc=script[:400], su=su, st=status, l=cell(r.get('Launched (Meta)')),
                             ms=cell(r.get('Meta status')), i=cell(r.get('Insights'))))
     out.sort(key=lambda a: (a['d'], int(re.search(r'\d+', a['b']).group()), a['b'], a['n']), reverse=True)
@@ -145,9 +153,9 @@ def compact(rows):
             r['u'] = ''
         elif r['k'] == 'P' and folder_id(r['u']):
             r['fo'], r['u'] = folder_id(r['u']), ''
-        r['sc'] = r['sc'][:220]
+        r['sc'] = r['sc'][:700]
         r.pop('f', None)
-        out.append({k: v for k, v in r.items() if v not in ('', None)})
+        out.append({k: v for k, v in r.items() if v not in ('', None, [])})
     return out
 
 
