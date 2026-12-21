@@ -7,7 +7,12 @@ tracker fields (date, batch, link, script, status, launched / Meta status / insi
 the totals, ads per month, per product and per batch. The product of a batch comes from the batch ledger on
 every branch (else from the file name).
 
-    python3 pipeline/ads_dashboard.py --out DIR/index.html [--no-fetch]
+    python3 pipeline/ads_dashboard.py --out DIR/index.html [--no-fetch]     one file, the data inside
+    python3 pipeline/ads_dashboard.py --drive [--no-fetch]                  the live data: rewrites the public JSON file in Drive
+    python3 pipeline/ads_dashboard.py --site DIR                            the Vercel page (index.html) that reads that file
+
+The Vercel site (pipeline/data/dashboard.json "site") is one static index.html; it fetches the data from the Drive file
+(drive.usercontent.google.com allows cross-site reads of a public file), so a refresh only runs --drive: no redeploy.
 
 The page is pipeline/dashboard_template.html with the data put in. An ad = one static image or one video file
 (a video project of 4 hook versions = 4 ads); a moving version of a static is listed but not counted again.
@@ -18,6 +23,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 LEDGER = 'pipeline/data/batch_ledger.json'
 TEMPLATE = ROOT / 'pipeline' / 'dashboard_template.html'
+CFG = ROOT / 'pipeline' / 'data' / 'dashboard.json'
 HL = re.compile(r'HYPERLINK\("([^"]+)"\s*,\s*"([^"]*)"\)')
 
 
@@ -130,19 +136,109 @@ def ads(fetch=True):
     return out
 
 
+def compact(rows):
+    """The data file's rows: empty fields dropped, links that follow from the file / folder id left out."""
+    out = []
+    for r in rows:
+        r = dict(r)
+        if r['k'] != 'P' and r['id'] and r['u'].startswith(f"https://drive.google.com/file/d/{r['id']}/"):
+            r['u'] = ''
+        elif r['k'] == 'P' and folder_id(r['u']):
+            r['fo'], r['u'] = folder_id(r['u']), ''
+        r['sc'] = r['sc'][:220]
+        r.pop('f', None)
+        out.append({k: v for k, v in r.items() if v not in ('', None)})
+    return out
+
+
+def data_url(fid):
+    return f'https://drive.usercontent.google.com/download?id={fid}&export=download'
+
+
+def push_drive(raw):
+    """Create (once: public, in the tracker's Drive folder) or rewrite the dashboard's data file. Returns its id."""
+    sys.path.insert(0, str(ROOT / 'pipeline'))
+    import tracker as t
+    du, tok = t.token()
+    cfg = json.loads(CFG.read_text()) if CFG.exists() else {}
+    fid = cfg.get('drive_file_id')
+    hdr = {'Content-Type': 'application/json'}
+    if fid:
+        with du.api('PATCH', f'https://www.googleapis.com/upload/drive/v3/files/{fid}?uploadType=media&supportsAllDrives=true',
+                    tok, data=raw, headers=hdr) as r:
+            json.load(r)
+        return fid
+    meta = json.dumps(dict(name='Ads dashboard data (made by the pipeline, do not edit).json', mimeType='application/json',
+                           parents=[t.load_cfg()['folder']])).encode()
+    boundary = 'libraDash7f3a'
+    body = (f'--{boundary}\r\nContent-Type: application/json; charset=UTF-8\r\n\r\n'.encode() + meta +
+            f'\r\n--{boundary}\r\nContent-Type: application/json\r\n\r\n'.encode() + raw + f'\r\n--{boundary}--'.encode())
+    with du.api('POST', 'https://www.googleapis.com/upload/drive/v3/files?uploadType=multipart&supportsAllDrives=true&fields=id',
+                tok, data=body, headers={'Content-Type': f'multipart/related; boundary={boundary}'}) as r:
+        fid = json.load(r)['id']
+    with du.api('POST', f'https://www.googleapis.com/drive/v3/files/{fid}/permissions?supportsAllDrives=true', tok,
+                data=json.dumps(dict(type='anyone', role='reader')).encode(), headers=hdr) as r:
+        json.load(r)
+    cfg.update(drive_file_id=fid, data_url=data_url(fid))
+    CFG.write_text(json.dumps(cfg, indent=1) + '\n')
+    return fid
+
+
+API_JS = '''// Serves the dashboard's data: the public JSON file the pipeline rewrites in Drive (ads_dashboard.py --drive).
+module.exports = async (req, res) => {
+  try {
+    const r = await fetch('__DATA_URL__', { cache: 'no-store' });
+    if (!r.ok) throw new Error('drive ' + r.status);
+    const text = await r.text();
+    JSON.parse(text);
+    res.setHeader('Content-Type', 'application/json; charset=utf-8');
+    res.setHeader('Cache-Control', 's-maxage=300, stale-while-revalidate=86400');
+    res.status(200).send(text);
+  } catch (e) {
+    res.status(502).json({ error: String(e.message || e) });
+  }
+};
+'''
+
+
+def site_html():
+    cfg = json.loads(CFG.read_text()) if CFG.exists() else {}
+    if not cfg.get('drive_file_id'):
+        sys.exit('no Drive data file yet: run --drive first')
+    return TEMPLATE.read_text().replace('__DATA__', '').replace('__DATA_URL__', data_url(cfg['drive_file_id']))
+
+
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument('--out', required=True)
+    ap.add_argument('--out', help='one HTML file with the data inside')
+    ap.add_argument('--drive', action='store_true', help='rewrite the live data file in Drive')
+    ap.add_argument('--site', help='a folder for the Vercel page (index.html, reads the Drive file)')
     ap.add_argument('--no-fetch', action='store_true')
     a = ap.parse_args()
-    rows = ads(not a.no_fetch)
-    if not rows:
-        sys.exit('no ads found in the tracker')
-    data = json.dumps(dict(today=dt.date.today().isoformat(), ads=rows), separators=(',', ':')).replace('</', '<\\/')
-    Path(a.out).parent.mkdir(parents=True, exist_ok=True)
-    Path(a.out).write_text(TEMPLATE.read_text().replace('__DATA__', data))
-    print(json.dumps(dict(out=a.out, rows=len(rows), ads=sum(r['c'] for r in rows),
-                          batches=len({r['b'] for r in rows}))))
+    if not (a.out or a.site or a.drive):
+        ap.error('--out, --drive or --site')
+    res = {}
+    if a.out or a.drive:
+        rows = ads(not a.no_fetch)
+        if not rows:
+            sys.exit('no ads found in the tracker')
+        today = dt.date.today().isoformat()
+        res.update(rows=len(rows), ads=sum(r['c'] for r in rows), batches=len({r['b'] for r in rows}))
+        if a.out:
+            data = json.dumps(dict(today=today, ads=rows), separators=(',', ':')).replace('</', '<\\/')
+            Path(a.out).parent.mkdir(parents=True, exist_ok=True)
+            Path(a.out).write_text(TEMPLATE.read_text().replace('__DATA__', data).replace('__DATA_URL__', ''))
+            res['out'] = a.out
+        if a.drive:
+            raw = json.dumps(dict(today=today, ads=compact(rows)), separators=(',', ':')).encode()
+            res['drive_file_id'] = push_drive(raw)
+    if a.site:
+        d = Path(a.site); d.mkdir(parents=True, exist_ok=True)
+        (d / 'index.html').write_text(site_html())
+        (d / 'api').mkdir(exist_ok=True)
+        (d / 'api' / 'data.js').write_text(API_JS.replace('__DATA_URL__', json.loads(CFG.read_text())['data_url']))
+        res['site'] = str(d)
+    print(json.dumps(res))
 
 
 if __name__ == '__main__':

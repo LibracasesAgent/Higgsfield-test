@@ -193,13 +193,17 @@ footer p{margin:0 0 8px;max-width:78ch}
 
 <footer class="band"><div class="wrap">
  <p><b>How ads are counted.</b> Every static image is one ad and every video file is one ad. A video project usually comes in 4 versions with different opening hooks, so it counts as 4 ads. A moving version of a static is not counted twice.</p>
- <p>Everything on this page comes from the Libra Cases ad tracker, the sheet ads are launched from. Rows marked Skip are left out. This page refreshes every day. Previews and links open for people who have access to the Libra Cases Drive.</p>
+ <p>Everything on this page comes from the Libra Cases ad tracker, the sheet ads are launched from. Rows marked Skip are left out. This page refreshes every day. Open takes you to the file in the Libra Cases Drive.</p>
 </div></footer>
 
 <script id="data" type="application/json">__DATA__</script>
 <script>
-{
-const D=JSON.parse(document.getElementById('data').textContent);
+(async()=>{
+let D;const inl=document.getElementById('data').textContent.trim();
+if(inl&&inl[0]==='{')D=JSON.parse(inl);
+else{for(const u of ['/api/data','__DATA_URL__']){try{const r=await fetch(u,{cache:'no-store'});if(!r.ok)throw new Error(r.status);D=await r.json();break}catch(e){}}
+ if(!D){document.getElementById('curSub').textContent='The ad data could not load right now. Refresh the page in a minute.';return}}
+for(const a of D.ads){if(!a.u)a.u=a.k==='P'?(a.fo?'https://drive.google.com/drive/folders/'+a.fo:''):(a.id?'https://drive.google.com/file/d/'+a.id+'/view':'');a.f=a.f||'';a.sc=a.sc||'';a.su=a.su||'';a.t=a.t||'';a.st=a.st||'';a.l=a.l||'';a.ms=a.ms||'';a.i=a.i||''}
 const ADS=D.ads, nf=new Intl.NumberFormat('en-US');
 const isVid=a=>a.k==='P'||a.k==='V';
 const bm={};for(const a of ADS){const r=bm[a.b]=bm[a.b]||{batch:a.b,date:a.d,product:a.p,theme:'',prods:{},statics:0,videos:0,total:0,n:+(a.b.match(/\d+/)||[0])[0]};
@@ -215,7 +219,7 @@ const sum=(a,f)=>a.reduce((t,r)=>t+f(r),0);
 // months, oldest first
 const mm={};for(const r of rows){const k=r.date.slice(0,7);(mm[k]=mm[k]||{k,s:0,v:0,b:0});mm[k].s+=r.statics;mm[k].v+=r.videos;mm[k].b++}
 const months=Object.values(mm).sort((a,b)=>a.k<b.k?-1:1);
-const cur=D.today.slice(0,7), cm=mm[cur]||{k:cur,s:0,v:0,b:0};
+const nw=new Date(), cur=nw.getFullYear()+'-'+String(nw.getMonth()+1).padStart(2,'0'), cm=mm[cur]||{k:cur,s:0,v:0,b:0};
 const full=months.filter(m=>m.k!==cur), avg=full.length?Math.round(sum(full,m=>m.s+m.v)/full.length):0;
 const S=sum(rows,r=>r.statics), V=sum(rows,r=>r.videos), T=S+V;
 
@@ -296,7 +300,7 @@ function render(){grid.innerHTML=list.slice(0,shown).map(card).join('');
  more.hidden=shown>=list.length;$('aempty').hidden=list.length>0}
 more.addEventListener('click',()=>{shown+=PAGE*2;render()});
 for(const el of [am,ap,ak,as])el.addEventListener('change',filt);aq.addEventListener('input',filt);filt();
-}
+})();
 </script>
 </body>
 </html>
