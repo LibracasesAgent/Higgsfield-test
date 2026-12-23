@@ -24,6 +24,9 @@ Budget: the dashboard's daily cap (default 20 credits); the videos cost 0, only 
    `-H<n>` or a video concept number; not statics). Rank by purchases, keep ROAS at or above the account's 7-day ROAS
    (the same call with `"level":"account"`). Take the top ones that were not multiplied in the last 3 days
    (`pipeline/data/batch_ledger.json`: batches whose pipeline is winners and whose winner keys match).
+   No Higgsfield tools in this session (a scheduled run without the connector): use the newest research brief instead
+   (`--winners latest` reads it, CLAUDE.md section 1), and if it names no prepared winner, rotate through the prepared
+   `winner_raws` (not draft, not left out for a dated line), the one multiplied longest ago first. Say which source you used.
 3. **Its RAW.** Match each winner to `pipeline/data/clip_bank.json` `winner_raws` (key or `ad`). Not there: prepare it
    (CLAUDE.md section 1, `winner_prep.py "<ad name>" --write`, review the draft like an editor, `--check`, `projects.py
    cadence`); if it cannot be prepared in this run, take the next winner and say so.
