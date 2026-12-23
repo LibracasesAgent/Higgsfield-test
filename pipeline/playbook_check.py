@@ -311,17 +311,37 @@ def sheet_problems(sheet, pr, ctx=None, exclude=None, log=None):
     return P, W
 
 
+def raw_quote_groups(out):
+    """The placement groups of $OUT whose hook_first_line quotes a winner RAW (remix projects): ad_copy writes the creator's own
+    cold open there in quotes (source 'raw_quote'); the rulebook's hook formulas are for the lines we write, so ad_copy.why_not
+    never lints a RAW quote with them (it can't be reworded) and neither does the batch check."""
+    try:
+        p = json.load(open(os.path.join(out, "plan.json")))
+    except (OSError, ValueError):
+        return set()
+    gs = p.get("projects") or [dict(id=v.get("id"), engine=v.get("engine")) for v in p.get("videos") or []]
+    return {x.get("id") for x in gs if x.get("engine") == "remix"}
+
+
+def is_raw_quote(row, raws):
+    v = (row.get("hook_first_line") or "").strip()
+    return row.get("placement_group") in raws and len(v) > 1 and v[0] == v[-1] == '"'
+
+
 def copy_records(out, ctx=None):
-    """[{where, text, category: 'playbook', term: rule id, why, level}] of $OUT/ad_copy.csv: the shape compliance.json's problems have."""
+    """[{where, text, category: 'playbook', term: rule id, why, level}] of $OUT/ad_copy.csv: the shape compliance.json's problems have.
+    A winner RAW's quoted cold open (hook_first_line of a remix project) is the creator's own line: compliance checks it, the
+    hook formulas don't (raw_quote_groups)."""
     recs = []
     f = os.path.join(out, "ad_copy.csv")
     if not os.path.exists(f):
         return recs
+    raws = raw_quote_groups(out)
     for row in csv.DictReader(open(f, newline="", encoding="utf-8")):
         ad = row.get("ad_name") or "?"
         for k, v in row.items():
             role = "headline" if (k or "").startswith("headline") else k
-            if role not in COPY_ROLES or not v:
+            if role not in COPY_ROLES or not v or (k == "hook_first_line" and is_raw_quote(row, raws)):
                 continue
             for lvl, msgs in zip(("hard", "soft"), lint([dict(where=f"{ad} {k}", text=v, role=role)], ctx=ctx)):
                 for m in msgs:
@@ -336,11 +356,12 @@ def check_out(out, pr=None, ctx=None):
     items = []
     f = os.path.join(out, "ad_copy.csv")
     if os.path.exists(f):
+        raws = raw_quote_groups(out)
         for row in csv.DictReader(open(f, newline="", encoding="utf-8")):
             ad = row.get("ad_name") or "?"
             for k, v in row.items():
                 role = "headline" if (k or "").startswith("headline") else k
-                if role in COPY_ROLES and v:
+                if role in COPY_ROLES and v and not (k == "hook_first_line" and is_raw_quote(row, raws)):
                     items.append(dict(where=f"{ad} {k}", text=v.split("\n")[0] if role == "primary_text_1" else v, role=role))
     P, W = lint(items, ctx=ctx)
     json.dump(dict(problems=P, warnings=W), open(os.path.join(out, "playbook.json"), "w"), indent=1)

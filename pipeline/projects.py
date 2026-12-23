@@ -787,7 +787,32 @@ def expand(out, hooks=4, seed=1, only=None, budget=None, quiet=False):
         eng = v.get("engine", "storyboard")
         kk = seed - 1 + k
         hooks_out = []                       # (hid, spec, entry fields)
-        if eng == "remix":
+        if eng == "remix" and v.get("multiplier"):   # the winner multiplier (multiplier.py): N versions, each tests one thing
+            import multiplier
+            w = v.get("winner") or {}
+            key = w.get("key")
+            if sent is None:
+                sent = sent_openings()
+            mv = multiplier.versions(key, spec, n=int(v["multiplier"].get("versions") or multiplier.DEFAULT_VERSIONS),
+                                     seed=seed + remix_uses.get(key, 0), product=w.get("product"), h1=spec.get("cold_open"),
+                                     sent=sent)
+            remix_uses[key] = remix_uses.get(key, 0) + 1
+            who = w.get("brief_name") or key
+            warnings.extend(f"{pid} ({who}): {x}" for x in mv["warnings"])
+            for j, x in enumerate(mv["versions"]):
+                hid = f"H{j + 1}"
+                s = multiplier.spec_for(spec, x)
+                if json.dumps(s, sort_keys=True) == json.dumps(spec, sort_keys=True):
+                    s = spec                          # (H1 = the planned spec: renamed, not rewritten)
+                est = round((v.get("est_seconds") or 0) - co_len(spec.get("cold_open")) + co_len(x["cold_open"]) +
+                            multiplier.opener_secs(s), 1)
+                hooks_out.append((hid, s, dict(hook_text=x["text"], hook_label=x["label"], hook_type=x["type"],
+                                               cold_open=x["cold_open"], est_seconds=est, winner=dict(w, cold_open=x["cold_open"]),
+                                               kind=x["kind"], tests=x["tests"], angle_tag=x["angle"],
+                                               **({"opener": x["opener"]} if x.get("opener") else {}),
+                                               **({"cutaways": len(x["cutaways"]), "proof_clips": x.get("clips") or []}
+                                                  if x.get("cutaways") else {}))))
+        elif eng == "remix":
             w = v.get("winner") or {}
             key = w.get("key")
             opts = cold_open_options(key, spec) if key else []
@@ -993,8 +1018,12 @@ def expand(out, hooks=4, seed=1, only=None, budget=None, quiet=False):
                     **({"closer": True} if v.get("closer") else {}))
         if eng == "remix":
             proj["winner"] = {x: (v.get("winner") or {}).get(x) for x in ("key", "ad", "brief_name", "roas", "action", "product")}
+        if v.get("multiplier"):
+            proj["multiplier"] = True
         for hid, s, fields in hooks_out:
             name = hook_name(v["name"], vid, pid, hid)
+            if fields.get("angle_tag"):          # a multiplier version: the angle says what it tests (..._P01_H5_openerstreet)
+                name = name.rsplit("_", 1)[0] + "_" + fields["angle_tag"]
             e = dict(v, name=name, id=f"{pid}{hid}", project=pid, hook=hid, **fields)
             entries.append(e)
             if hid == "H1" and s is spec:
@@ -1006,7 +1035,8 @@ def expand(out, hooks=4, seed=1, only=None, budget=None, quiet=False):
             proj["hooks"].append(dict(hook=hid, id=e["id"], name=name, hook_text=fields["hook_text"], label=fields["hook_label"],
                                       type=fields["hook_type"], **({"cold_open": fields["cold_open"]} if eng == "remix" else
                                                                     {"shot": fields["opening_shot"]}),
-                                      est_seconds=fields["est_seconds"]))
+                                      est_seconds=fields["est_seconds"],
+                                      **{k_: fields[k_] for k_ in ("kind", "tests", "opener", "cutaways") if k_ in fields}))
         floor = 15 if eng == "remix" else 60 if v.get("format") == "story" else mb().QA_SECONDS["closer"][0] if v.get("closer") else \
             mb().QA_SECONDS["ugc"][0] if v.get("ugc") else 35
         #                                       (make_batch QA_SECONDS: a winner body is as long as it is; the story format runs
@@ -1201,8 +1231,8 @@ def body_of(s):
     """A spec without its hook: what must be identical across a project's versions."""
     s = copy.deepcopy(s)
     if "raw" in s:
-        s.pop("cold_open", None)
-        s.pop("hook_label", None)
+        for k in ("cold_open", "hook_label", "opener", "cutaways"):   # (opener / cutaways: what a multiplier version tests;
+            s.pop(k, None)                                            # the RAW body and its sound stay identical)
         return s
     s["blocks"] = s["blocks"][1:]
     s["overlays"] = [o for o in s.get("overlays") or [] if not (o.get("block") == 0 and o.get("type") == "label")]
@@ -1211,7 +1241,8 @@ def body_of(s):
 
 def srcs_of(s):
     if "raw" in s:
-        return [s["raw"]] + [x[0] for x in (s.get("reviews") or {}).get("broll", [])]
+        return [s["raw"]] + [x[0] for x in (s.get("reviews") or {}).get("broll", [])] + \
+            ([s["opener"]["src"]] if (s.get("opener") or {}).get("src") else []) + [c["src"] for c in s.get("cutaways") or []]
     return [x[0] for x in [y for b in s["blocks"] for y in b.get("broll", [])] if x != "TALK"] + \
         [b["clip"] for b in s["blocks"] if "clip" in b] + \
         ([x[0] for b in s["blocks"] for x in b.get("spare", [])] + [x[0] for x in s.get("spare_broll") or []]
@@ -1266,6 +1297,18 @@ def check(out, build=False):
             vals = [norm(h[fld]) for h in hs]
             if len(set(vals)) < len(vals):
                 (probs if pr["engine"] != "remix" else info).append(f"{what} repeat: {[h[fld] for h in hs]}")
+        if pr["engine"] == "remix" and pr.get("multiplier"):
+            opn = {}
+            for h in hs:                          # the first 3 s on screen: the scene opener (clip) or the spoken opening
+                s_ = sp.get(h["hook"]) or {}
+                k_ = (json.dumps([(s_.get("opener") or {}).get("src"), (s_.get("opener") or {}).get("text")]), json.dumps(s_.get("cold_open")))
+                if k_ in opn:
+                    probs.append(f"{h['hook']} opens like {opn[k_]} (the same opening picture and line in its first 3 s)")
+                opn.setdefault(k_, h["hook"])
+            for h in hs:
+                s_ = sp.get(h["hook"]) or {}
+                if s_.get("cutaways") and s_.get("burned_captions"):
+                    probs.append(f"{h['hook']}: cutaways over a RAW with burned-in captions")
         if pr["engine"] == "remix":
             cos = [json.dumps(h.get("cold_open")) + h["label"] for h in hs]
             if len(set(cos)) < len(cos):
@@ -1430,13 +1473,17 @@ def hook_end(out, s):
     ends less than remix.PAUSE s before the body's first (remix), or after the hook block (storyboard)."""
     if "raw" in s:
         r = s.get("cold_open")
+        od = 0.0
+        if (s.get("opener") or {}).get("src"):     # a scene opener plays before the cold open / the RAW's top
+            import multiplier
+            od = multiplier.opener_secs(s)
         if not r:
-            return 0.0
+            return od
         import remix
         ws, body = remix.committed(str(s["raw"])) or [], remix.body_pieces(s, s.get("end") or 1e9)
         got = remix.spoken_in(ws, *r)
         if not got or not body:
-            return co_len(r)
+            return od + co_len(r)
         tail, p0 = max(r[1] - ws[got[-1]]["e"], 0.0), body[0]
         if p0 == "REVIEWS":                   # (the narration's own mp3 lead-in gives ~0.1 s)
             short = remix.PAUSE - 0.1 - tail
@@ -1444,7 +1491,7 @@ def hook_end(out, s):
             g = remix.spoken_in(ws, *p0)
             edit = any(abs(p0[0] - e) < 0.02 for _, e in remix.claim_ranges(s))
             short = ((remix.PAUSE_EDIT if edit else remix.PAUSE) - tail - max(ws[g[0]]["s"] - p0[0], 0.0)) if g else 0
-        return co_len(r) + (round(max(short, 0.12), 2) if short > 0 else 0.0)
+        return od + co_len(r) + (round(max(short, 0.12), 2) if short > 0 else 0.0)
     if s["blocks"][0].get("talk"):        # a presenter's hook: her take from her first word to her last, the edges kept + the hook pad
         import storyboard
         from remix import words
@@ -1518,6 +1565,10 @@ def sheet(out, only=None):
                 d.text((14, y + 84 + j * 24), ln, fill=(60, 60, 60), font=fnt(18))
             where = (f"cold open {h['cold_open'][0]:.1f}-{h['cold_open'][1]:.1f}" if h.get("cold_open") else
                      "no cold open" if pr["engine"] == "remix" else f"shot {shot_name(h['shot'][0], bank)}" if h.get("shot") else "")
+            if h.get("kind") == "opener":
+                where = f"scene opener: {(h.get('opener') or {}).get('scene', '')}"
+            elif h.get("cutaways"):
+                where += f" + {h['cutaways']} cutaways"
             d.text((14, y + FH - 58), where[:40], fill=(110, 110, 110), font=fnt(16))
             d.text((14, y + FH - 32), f"{lens[h['hook']]:.1f} s · body from {ends[h['hook']]:.1f} s" if vids[h["hook"]] else
                    "not rendered yet", fill=(110, 110, 110), font=fnt(16))
@@ -1542,7 +1593,7 @@ def sheet(out, only=None):
                 if fr:
                     im.paste(fr, (x, y))
                 d.text((x + 6, y + 6), f"{t:.1f}s", fill=(255, 255, 255), font=fnt(16, "Bold"), stroke_width=2, stroke_fill=(0, 0, 0))
-        match = body_match(vids, ends, lens, ref)
+        match = body_match(vids, ends, lens, ref, {h["hook"]: broll_windows(out, h["name"]) for h in hs})
         d.text((14, H_ - 40), f"body vs {ref} (mean pixel difference, <10 = same): " +
                ("  ".join(f"{k}: {v}" for k, v in match.items()) or "not rendered yet"), fill=(60, 60, 60), font=fnt(18))
         fn = os.path.join(out, "qa", f"{pr['id']}.jpg")
@@ -1552,26 +1603,58 @@ def sheet(out, only=None):
     return made
 
 
-def body_match(vids, ends, lens, ref="H1"):
+def broll_windows(out, name):
+    """[(a, b)] seconds of a rendered remix version where library b-roll replaces the RAW picture (multiplier cutaways), from
+    the EDL remix.py left next to the specs (_<name>_longform.json); [] for anything else."""
+    lf = load_json(os.path.join(out, f"_{name}_longform.json"), {}) or {}
+    res, t = [], 0.0
+    for sg in lf.get("segments") or []:
+        L = float(sg.get("dur") or 0)
+        if sg.get("cutaway"):
+            res.append((t, t + L))
+        t += L
+    return res
+
+
+def body_match(vids, ends, lens, ref="H1", avoid=None):
     """Mean grey-level difference between the reference version's body (H1's) and each other version's body at 3
-    points (captions are re-made per version, so a few points of difference are normal; a different body is far
-    above 10)."""
+    points, each the closest frame within 0.1 s (captions are re-made per version, so a few points of difference are normal; a
+    different body is far above 10). avoid: {hook: [(a, b)]} b-roll windows (multiplier cutaways: the version's test, its RAW body and sound
+    are the same): the points are taken where neither version shows one."""
     import numpy as np
     res = {}
     f1 = vids.get(ref)
     if not f1:
         return res
+    avoid = avoid or {}
+
+    def clear(hid, t):
+        return not any(a - 0.3 <= t <= b + 0.3 for a, b in avoid.get(hid) or [])
     for hid, f in vids.items():
         if hid == ref or not f:
             continue
         body = min(lens[ref] - ends[ref], lens[hid] - ends[hid])
         if body <= 2:
             continue
+        qs = [q for q in (0.25, 0.5, 0.75) if clear(ref, ends[ref] + body * q) and clear(hid, ends[hid] + body * q)]
+        if len(qs) < 3 and (avoid.get(ref) or avoid.get(hid)):
+            qs += [q for q in (0.2, 0.3, 0.4, 0.45, 0.55, 0.6, 0.65, 0.7, 0.8, 0.85) if q not in qs and
+                   clear(ref, ends[ref] + body * q) and clear(hid, ends[hid] + body * q)][:3 - len(qs)]
         ds = []
-        for q in (0.25, 0.5, 0.75):
-            a, b = grab(f1, ends[ref] + body * q, 90, 160), grab(f, ends[hid] + body * q, 90, 160)
-            if a and b:
-                ds.append(float(np.abs(np.asarray(a.convert("L"), float) - np.asarray(b.convert("L"), float)).mean()))
+        for q in qs:                  # (each point: the closest of the frames within 0.1 s: two versions' bodies may start a frame
+            a = grab(f1, ends[ref] + body * q, 90, 160)          # apart, which at a shot change reads as another picture)
+            if not a:
+                continue
+            ga, best = np.asarray(a.convert("L"), float), None
+            for dt in (0.0, -0.05, 0.05, -0.1, 0.1):
+                b = grab(f, ends[hid] + body * q + dt, 90, 160)
+                if b:
+                    x = float(np.abs(ga - np.asarray(b.convert("L"), float)).mean())
+                    best = x if best is None else min(best, x)
+                    if best < 10:
+                        break
+            if best is not None:
+                ds.append(best)
         if ds:
             res[hid] = round(max(ds), 1)
     return res

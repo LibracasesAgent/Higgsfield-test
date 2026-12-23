@@ -506,7 +506,8 @@ def check(key, e):
     if ed.get("offer_word"):
         oa = ed.get("offer_after")
         oa = (ins or 0) - 1 if oa is None else oa
-        w0 = next((x for x in ws if ed["offer_word"] in x["w"] and x["s"] >= oa), None)
+        import remix
+        w0 = next((x for x in ws if remix.offer_hit(x["w"], ed["offer_word"]) and x["s"] >= oa), None)
         print(f"   offer card on {ed['offer_word']!r} after {oa}: {w0['s'] if w0 else 'NOT FOUND'}")
         if not w0:
             warn.append("offer word not found")

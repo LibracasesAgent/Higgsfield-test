@@ -456,6 +456,71 @@ BODY_HURT = re.compile(r"\b(?:straps?|bags?|handles?|it|this)\b(?:\W+\w+){0,3}?\
 
 STORY_MED = _words(r"doctors?", r"nurses?", r"lose function")    # medical story words (never a claim by themselves)
 
+# Julian 2026-12-07 (rulebook.json banned 'dates'): no dates in any ad, the RAW audio a winner version plays included: a daily run
+# must never ship 'this crazy deal ends tonight' a week later. The rulebook's own pattern + the countdowns a creator says that it
+# doesn't list ('before midnight', 'final night', 'the last few hours'). A dated RAW line is a problem like a health claim: cut it
+# (edit.claim_cuts) or the winner is left out (make_batch: unmatched); a dated cold open is never used.
+RAW_COUNTDOWN = re.compile(r"\b(?:(?:before|at|by|until) midnight|final (?:night|day|hours?)|(?:the )?last (?:night|day|few hours|"
+                           r"\d+ hours|hours)\b(?! of)|(?:only|just) (?:a few|one|two|three|\d+) (?:more )?(?:hours?|days?) left|"
+                           r"ends? in (?:a few|one|two|three|\d+) (?:hours?|days?))\b", re.I)
+_DATES = []
+
+
+def dated(text):
+    """The first dated words of a RAW line (rulebook.json 'dates' + RAW_COUNTDOWN), '' when none."""
+    if not _DATES:
+        try:
+            R = json.load(open(os.path.join(HERE, "data", "rulebook.json")))
+            rx = next(r["rx"] for r in R["banned"]["rules"] if r.get("id") == "dates")
+            _DATES.append(re.compile(rx, re.I))
+        except (OSError, ValueError, KeyError, StopIteration):
+            _DATES.append(None)
+    for rx in (_DATES[0], RAW_COUNTDOWN):
+        for m in (rx.finditer(text or "") if rx is not None else ()):
+            if WORD_ORDINAL.match(m.group(0)) and not MONTH_NEXT.match((text or "")[m.end():]):
+                continue                      # ('from the first day', 'the second time': speech, no date; 'the first of May' is one)
+            return m.group(0)
+    return ""
+
+
+WORD_ORDINAL = re.compile(r"^the (?:[a-z]+-)?[a-z]+(?: of)?$", re.I)
+MONTH_NEXT = re.compile(r"^(?: of)? (?:jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]*\b", re.I)
+
+
+# A seasonal RAW line ('our Christmas sale', 'the perfect Mother's Day gift') is true only in its season: inside the window it
+# plays and is listed for a human; outside it the winner is left out (make_batch winners: unmatched, so the daily picker takes the
+# next winner) and its cold opens that say it are not used. (season, words, (from MM-DD, until MM-DD): the window it may run in)
+SEASONS = [("christmas", r"christmas|xmas|santa|stocking stuffers?", ("11-01", "12-26")),
+           ("new year", r"new year'?s?", ("12-20", "01-10")),
+           ("black friday", r"black friday", ("10-20", "11-30")),
+           ("cyber monday", r"cyber (?:monday|week)", ("11-20", "12-03")),
+           ("holidays", r"holiday (?:season|sale|gifts?|shopping)|the holidays", ("11-01", "12-31")),
+           ("boxing day", r"boxing day", ("12-20", "12-31")),
+           ("valentine's day", r"valentine'?s", ("01-20", "02-14")),
+           ("mother's day", r"mother'?s day", ("03-01", "05-12")),
+           ("father's day", r"father'?s day", ("05-20", "06-21")),
+           ("easter", r"easter", ("03-10", "04-25")),
+           ("halloween", r"halloween", ("10-01", "10-31")),
+           ("thanksgiving", r"thanksgiving", ("11-01", "11-28")),
+           ("back to school", r"back[- ]to[- ]school", ("07-20", "09-10"))]
+_SEASON_RX = [(n, re.compile(r"\b(?:%s)\b" % rx, re.I), w) for n, rx, w in SEASONS]
+
+
+def season_of(text):
+    """(season, words, (from, until)) of the first seasonal words in a line, None when it names no season."""
+    for n, rx, w in _SEASON_RX:
+        m = rx.search(text or "")
+        if m:
+            return n, m.group(0), w
+    return None
+
+
+def in_season(window, today=None):
+    """today (a date; default: today) inside the MM-DD window (a window may run over New Year: 12-20 .. 01-10)."""
+    d = (today or datetime.date.today()).strftime("%m-%d")
+    a, b = window
+    return a <= d <= b if a <= b else (d >= a or d <= b)
+
 
 def raw_sentences(ws, ranges):
     """The sentences heard in the RAW pieces `ranges` ([a, b] RAW seconds): [(text, start, end)], only the words inside
@@ -481,9 +546,18 @@ def raw_audit(ws, ranges):
     """(claims, story) in the RAW words a remix plays (ranges). claims = problems: a health word in a line that says the
     bag helps (BENEFIT: prevents, relieves, no more ...) or a line about the bag hurting the body (BODY_HURT), and any
     drugs / politics / religion / blood / violence / profanity word. story = the approved story's own health / crime
-    words (arthritis, her doctor, robbed): heard as is, listed for a human. Each: dict(text, start, end, category, term)."""
+    words (arthritis, her doctor, robbed): heard as is, listed for a human. A dated line ('ends tonight', 'before midnight':
+    dated()) is a claim too (category 'dated'); a seasonal one ('our Christmas sale': season_of()) goes into story with
+    category 'seasonal' and its 'season' / 'window' (raw_seasonal decides in or out of season).
+    Each: dict(text, start, end, category, term)."""
     claims, story = [], []
     for text, s, e in raw_sentences(ws, ranges):
+        dt, sea = dated(text), season_of(text)
+        if dt:
+            claims.append(dict(text=text, start=round(s, 2), end=round(e, 2), category="dated", term=dt))
+        if sea:
+            story.append(dict(text=text, start=round(s, 2), end=round(e, 2), category="seasonal", term=sea[1], season=sea[0],
+                              window=list(sea[2])))
         hurt, ben = BODY_HURT.search(text), BENEFIT.search(text)
         found = []
         for cat, rx, _ in CATEGORIES:
@@ -516,6 +590,16 @@ def remix_ranges(spec, dur=None, body_only=False):
     return co + [p for p in remix.body_pieces(spec, dur or spec.get("end") or 9999) if p != "REVIEWS"]
 
 
+def raw_seasonal(key, edit, dur=None, today=None, body_only=True):
+    """The seasonal lines a winner RAW plays ([{text, start, end, season, term, window, in_season}]), body only by default (a
+    cold open that says one is chosen by cold_opens)."""
+    ws = raw_words(key)
+    if not ws:
+        return []
+    _, story = raw_audit(ws, remix_ranges(edit, dur or winner_raw_dur(key), body_only=body_only))
+    return [dict(x, in_season=in_season(x["window"], today)) for x in story if x["category"] == "seasonal"]
+
+
 def winner_raw_dur(key):
     try:
         return (json.load(open(os.path.join(HERE, "data", "clip_bank.json")))["winner_raws"].get(key) or {}).get("dur")
@@ -532,7 +616,10 @@ def cold_opens(key, cos):
     for c in cos or []:
         r = c.get("range")
         claims, story = raw_audit(ws, [r]) if r and ws else ([], [])
-        if claims or HEALTH.search(c.get("label") or ""):
+        if claims or HEALTH.search(c.get("label") or "") or dated(c.get("label") or ""):
+            continue                          # (a health claim, a dated line: never; a seasonal one: only in its season)
+        if any(x["category"] == "seasonal" and not in_season(x["window"]) for x in story) or \
+                ((season_of(c.get("label") or "") or (0, 0, None))[2] and not in_season(season_of(c["label"])[2])):
             continue
         med = bool(HEALTH.search(c.get("line") or "") or any(x["category"] == "health" for x in story))
         res.append(dict(c, medical=med) if med else dict(c))
@@ -555,6 +642,10 @@ def raw_human_notes(key, edit, dur=None, name=None):
         out.append(f"{who}: Julian's health rule: \"{said}\" is cut out of its proven body (RAW {r[0]:.1f}-{r[1]:.1f} s), so it "
                    f"says \"...{' '.join(w['w'] for w in before)}.\": needs a human to listen to that line once")
     _, story = raw_audit(ws, remix_ranges(edit, dur, body_only=True))
+    for x in story:
+        if x["category"] == "seasonal":
+            out.append(f"{who}: needs a human: its RAW says \"{x['text']}\" ({x['season']}: true only {x['window'][0]} to "
+                       f"{x['window'][1]}); it runs in season and is left out after it (compliance.raw_seasonal)")
     med = list(dict.fromkeys(x["text"] for x in story if x["category"] == "health"))
     opens = [c.get("label") for c in cold_opens(key, edit.get("cold_opens")) if c.get("medical")]
     if med or opens:
@@ -587,7 +678,10 @@ def raw_checks(out, p):
                 continue
             probs[k] = dict(where=f"{vid} RAW audio of {key} {c['start']:.1f}-{c['end']:.1f} s", text=c["text"],
                             category=c["category"], term=c["term"],
-                            why=f"{'a health claim' if c['category'] == 'health' else 'a ' + c['category'] + ' word'} in "
+                            why=(f"a dated line in the client's RAW (Julian 2026-12-07: no dates, it gets old: a daily run "
+                                 f"must never ship it): cut the sentence (clip_bank winner_raws[{key}].edit.claim_cuts, on word "
+                                 f"boundaries) or leave the winner out") if c["category"] == "dated" else
+                                f"{'a health claim' if c['category'] == 'health' else 'a ' + c['category'] + ' word'} in "
                                 f"the client's RAW (Julian 2026-10-09: never, not even in approved RAW audio): cut the "
                                 f"sentence (clip_bank winner_raws[{key}].edit.claim_cuts, on word boundaries) or leave "
                                 f"the winner out")
@@ -806,6 +900,8 @@ def batch_items(out):
             for x in [spec.get("hook_label")] + [lb.get("text") for lb in spec.get("labels") or []]:
                 if x:
                     sink.append(dict(where=f"{vid} label", text=x, source="raw" if raw else "ours", raw=raw))
+            if (spec.get("opener") or {}).get("text"):     # a scene opener's hook line (the winner multiplier): our words
+                sink.append(dict(where=f"{vid} scene opener", text=spec["opener"]["text"], source="ours"))
             for k in ("offer_title", "offer_sub", "end_title", "end_sub"):
                 if spec.get(k):
                     sink.append(dict(where=f"{vid} {k}", text=spec[k], source="ours"))

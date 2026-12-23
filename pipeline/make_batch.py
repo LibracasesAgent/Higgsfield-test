@@ -975,7 +975,8 @@ def est_seconds(spec, texts, rw=None):
             b - a for a, b in list(spec.get("cut") or []) + remix.claim_ranges(spec))
         co = spec.get("cold_open")
         rv = spec.get("reviews")
-        return round(body + (co[1] - co[0] if co else 0) + (len(rv["text"].split()) / WPS + 0.4 if rv else 0), 1)
+        od = float((spec.get("opener") or {}).get("dur") or 0) if (spec.get("opener") or {}).get("src") else 0.0
+        return round(body + (co[1] - co[0] if co else 0) + od + (len(rv["text"].split()) / WPS + 0.4 if rv else 0), 1)
     t = 0.45                          # storyboard: the hook's and the last line's longer pauses (HOOK_PAD, END_PAD)
     for blk in spec["blocks"]:
         t += len(texts.get(blk["vo"], "").split()) / WPS + 0.25 + blk.get("hold", 0.0) if "vo" in blk else \
@@ -1282,6 +1283,21 @@ def plan(a):
         sheet = ideas.load(a.ideas)
         if a.statics is None and a.videos is None and getattr(a, "projects", None) is None and not getattr(a, "batch", False):
             a.statics, a.projects = len(sheet.get("statics") or []), len(sheet.get("projects") or [])
+    if getattr(a, "versions", None) is not None:      # the winner multiplier: one project per winner, N versions
+        if pipe != "winners":
+            print("--versions is the winner multiplier: use it with --pipeline winners --winners <key or ad name>", file=sys.stderr)
+            sys.exit(2)
+        if a.versions < 2:
+            print("--versions N needs N >= 2 (one version is the winner itself)", file=sys.stderr)
+            sys.exit(2)
+        if a.statics is None and a.videos is None and getattr(a, "projects", None) is None and getattr(a, "winner_videos", None) is None \
+                and not getattr(a, "batch", False):
+            w_ = (a.winners or "latest").strip().lower()
+            a.statics, a.projects = 0, (1 if w_ in ("latest", "all") or w_.endswith(".json") else
+                                         len([t for t in re.split(r"[,;]+", a.winners) if t.strip()]))
+            early.append(f"--versions {a.versions}: the winner multiplier, {a.projects} winner project(s) x {a.versions} versions, "
+                         f"no statics (add --statics N for some)")
+        a.no_fill = True              # (a winner that can't be remixed is named in unmatched, never replaced by voiced projects)
     size = counts(a)
     warnings = early + list(size.pop("notes"))
     intake = np_intake(a, pdir) if pipe == "new-product" else None
@@ -1442,7 +1458,17 @@ def plan(a):
             wpct = deal_of(wp_["offer"])[0]
             claims = compliance.raw_audit(compliance.raw_words(w["key"]), compliance.remix_ranges(
                 rw[w["key"]]["edit"], rw[w["key"]].get("dur"), body_only=True))[0]
-            if claims:        # Julian 2026-10-09: no health claim even in the client's RAW (a cut must remove it first)
+            off = [x for x in compliance.raw_seasonal(w["key"], rw[w["key"]]["edit"], rw[w["key"]].get("dur")) if not x["in_season"]]
+            if claims and claims[0]["category"] == "dated":   # Julian 2026-12-07: no dates (a daily run would ship it stale)
+                c0 = claims[0]
+                sel["unmatched"].append(dict(name=w.get("name") or w["key"], roas=w.get("roas"), action=w.get("action"),
+                                             product=wp_["name"], why=f"its RAW body says \"{c0['text']}\" ({c0['start']:.1f}-"
+                                             f"{c0['end']:.1f} s): a dated line ('{c0['term']}', Julian 2026-12-07: no dates); cut "
+                                             f"it on word boundaries (clip_bank winner_raws[{w['key']}].edit.claim_cuts, then "
+                                             f"projects.py cadence) before it can run (not remixed)",
+                                             client=f"its video says \"{c0['text']}\": a dated line that gets old; it needs that "
+                                                    f"line cut first"))
+            elif claims:        # Julian 2026-10-09: no health claim even in the client's RAW (a cut must remove it first)
                 c0 = claims[0]
                 sel["unmatched"].append(dict(name=w.get("name") or w["key"], roas=w.get("roas"), action=w.get("action"),
                                              product=wp_["name"], why=f"its RAW body says \"{c0['text']}\" ({c0['start']:.1f}-"
@@ -1451,6 +1477,13 @@ def plan(a):
                                              f"claim_cuts, then projects.py cadence) before it can run (not remixed)",
                                              client=f"its video says \"{c0['text']}\": a health claim Julian's rules don't "
                                                     f"allow; it needs that line cut first"))
+            elif off:           # a seasonal line out of its season: left out until the season comes back (the daily picker
+                o0 = off[0]     # takes the next winner)
+                sel["unmatched"].append(dict(name=w.get("name") or w["key"], roas=w.get("roas"), action=w.get("action"),
+                                             product=wp_["name"], why=f"its RAW body says \"{o0['text']}\" ({o0['start']:.1f}-"
+                                             f"{o0['end']:.1f} s): {o0['season']} only ({o0['window'][0]} to {o0['window'][1]}), out "
+                                             f"of season today: left out until then, or cut that line (edit.claim_cuts)",
+                                             client=f"its video says \"{o0['text']}\": a {o0['season']} line, out of season now"))
             elif ow.isdigit() and (not wpct or wpct < int(ow)):
                 now = f"{wpct}% off" if wpct else "no discount"
                 sel["unmatched"].append(dict(name=w.get("name") or w["key"], roas=w.get("roas"), action=w.get("action"),
@@ -1460,7 +1493,8 @@ def plan(a):
             else:
                 keep.append(w)
         if not keep:
-            msg = "every winner's RAW promises more than the site's offer now (see unmatched): no winner remixes"
+            msg = ("every winner was left out (see unmatched: a health claim, a dated or out-of-season line in its RAW, or a "
+                   "bigger % than the site gives now): no winner remixes")
             if sel["source"] == "codes":
                 print(json.dumps(sel["unmatched"], indent=1, ensure_ascii=False) + "\n" + msg, file=sys.stderr)
                 sys.exit(2)
@@ -1468,7 +1502,13 @@ def plan(a):
             W = 0
         sel["winners"] = keep
     wrows = [sel["winners"][i % len(sel["winners"])] for i in range(W)] if W else []   # cycling through the winners
-    if W and a.hooks > 1:   # project mode: a project holds up to --hooks of its winner's cold opens (projects.py); another
+    if W and getattr(a, "versions", None):   # the multiplier: one project per winner (its N versions are the variety)
+        wrows = list({w["key"]: w for w in sel["winners"]}.values())[:W]
+        if len(wrows) < W:
+            warnings.append(f"{W} winner projects asked with --versions: {len(wrows)} (one project per winner; its "
+                            f"{a.versions} versions are the variety)")
+        W = len(wrows)
+    elif W and a.hooks > 1:   # project mode: a project holds up to --hooks of its winner's cold opens (projects.py); another
         # project of the same winner only when its RAW has --hooks more, else it would repeat them under new names
         def n_cos(k):
             return len({(json.dumps(c.get("range")), (c.get("label") or "").upper())
@@ -1536,7 +1576,8 @@ def plan(a):
                 again = n0_ if b0_ and b0_.get("status") == "planned" else None
             except (OSError, ValueError, AttributeError):
                 pass
-            b_ = ledger.reserve(pr["name"], tname, pipe, a.request, a.statics, a.videos + a.winner_videos, a.hooks, a.seed,
+            b_ = ledger.reserve(pr["name"], tname, pipe, a.request, a.statics, a.videos + a.winner_videos,
+                                getattr(a, "versions", None) or a.hooks, a.seed,
                                 datetime.date.today().isoformat(), number=asked or again, reuse=bool(again and not asked),
                                 claim=None if (asked or again) else claim_)
             if again and not asked:
@@ -2184,6 +2225,7 @@ def plan(a):
         specs[name] = spec
         videos.append(dict(name=name, id=vid, format="remix", engine="remix", hook=co.get("line") or "",
                            hook_label=co.get("label") or "",
+                           **({"multiplier": dict(versions=a.versions)} if getattr(a, "versions", None) else {}),
                            winner=dict(key=w["key"], ad=e.get("ad"), brief_name=w.get("name"), roas=w.get("roas"),
                                        action=w.get("action"), product=wp["name"], cold_open=co.get("range"),
                                        reviews=list(ns), intro=intro)))
@@ -3229,7 +3271,8 @@ def plan(a):
                         for k, v in enumerate(x for x in videos if x["engine"] == "storyboard"))
         warnings.append(f"--lines keys not used: {', '.join(unused)}. Keys: hero, bold, colours, <id>_hook / <id>_close for "
                         f"the storyboard videos {ids or '(none in this plan)'}")
-    pm = a.hooks > 1 and bool(videos)   # project mode: every video becomes project Pnn in a.hooks versions (projects.py)
+    pm = (a.hooks > 1 or bool(getattr(a, "versions", None))) and bool(videos)   # project mode: every video becomes project Pnn
+    #                                     in a.hooks versions (projects.py; a multiplier winner project in --versions)
     keep, ponly = videos, None          # keep: the videos this plan makes; ponly: --only for projects.expand (P02, P02H3)
     if a.only:      # a redo of some ads: only these are voiced, rendered and uploaded (their names keep their numbers)
         ids, statics_all, videos_all = only_ids(a.only, pm), statics, videos
@@ -3469,8 +3512,13 @@ def plan(a):
             for h in x["hooks"]:
                 r = h.get("cold_open")
                 co = (f", cold open {r[0]:.1f}-{r[1]:.1f} s" if r else ", no cold open") if x["engine"] == "remix" else ""
+                if h.get("kind") == "opener":
+                    co = f", scene opener {(h.get('opener') or {}).get('scene')} then the RAW from its top"
+                elif h.get("cutaways"):
+                    co += f", {h['cutaways']} proof cutaways"
                 e["versions"].append(f"{h['hook']} [{h['type']}] {h['label']}: \"{h['hook_text']}\" "
-                                     f"(~{(vs.get(h['name']) or {}).get('est_seconds') or 0:.0f} s{co})")
+                                     f"(~{(vs.get(h['name']) or {}).get('est_seconds') or 0:.0f} s{co})" +
+                                     (f" · tests {h['tests']}" if h.get("tests") else ""))
             listing["project_hooks"].append(e)
         by_line = {}                  # a storyboard hook line that opens more than 2 versions of this batch: say so
         for x in p["projects"]:
@@ -3536,6 +3584,18 @@ def ad_id(name):
     return re.sub(r"^LC_\d{6}_[^_]+_[^_]+_B\d{3}(?:r\d+)?_", "", name)
 
 
+def fp_line(v):
+    """The line a video version is known by in the ledger (ledger.video_fp): its spoken hook; a winner-multiplier version
+    (multiplier.py) by what it tests: a scene opener by its on-screen line and scene (its first spoken line is the RAW's own top,
+    the same in every opener version), a proof cut by its opening + '[proof]' (the same opening as a plain version, other b-roll)."""
+    op = v.get("opener") or {}
+    if v.get("kind") == "opener" and op.get("text"):
+        return f"{op['text']} [{op.get('scene') or ''}]"
+    if v.get("kind") == "proof":
+        return f"{v.get('hook_text') or v.get('hook_label') or ''} [proof {' '.join(v.get('proof_clips') or [])}]"
+    return v.get("hook_text") or ""
+
+
 def batch_repeats(out, product, batch_n):
     """['repeat: S04_native ...'] for the ads of this plan that an earlier batch of the product already had (ledger.py: the same static =
     layout + photo + words, the same hook line; the novelty log covers batches from before the ledger). Said in the plan's warnings, so
@@ -3544,7 +3604,7 @@ def batch_repeats(out, product, batch_n):
         import ledger
         pj = json.load(open(os.path.join(out, "plan.json")))
         fps = {s["name"]: ledger.static_fp(s) for s in json.load(open(os.path.join(out, "statics.json"))).get("ads") or []}
-        fps.update({v["name"]: ledger.video_fp(v.get("hook_text") or "") for v in pj.get("videos") or [] if v.get("hook_text")})
+        fps.update({v["name"]: ledger.video_fp(fp_line(v)) for v in pj.get("videos") or [] if fp_line(v)})
         hits = ledger.repeats(product, fps, novelty.batches(product), exclude=batch_n or None)
     except Exception:  # noqa: BLE001 - a check, never a reason to stop a plan
         return []
@@ -3685,7 +3745,8 @@ def prefetch(out, videos):
     for v in videos:
         s = json.load(open(os.path.join(out, v["name"] + ".json")))
         if v.get("engine") == "remix":
-            srcs = [s["raw"]] + [x[0] for x in (s.get("reviews") or {}).get("broll", [])]
+            srcs = [s["raw"]] + [x[0] for x in (s.get("reviews") or {}).get("broll", [])] + \
+                ([s["opener"]["src"]] if (s.get("opener") or {}).get("src") else []) + [c["src"] for c in s.get("cutaways") or []]
         else:
             srcs = [x[0] for blk in s["blocks"] for x in blk.get("broll", [])] + [blk["clip"] for blk in s["blocks"] if "clip" in blk]
             if s.get("mode") == "ugc":        # (a long phrase is split onto its block's spare shots, then the board's)
@@ -3734,6 +3795,27 @@ def footage_match(out, v):
     except OSError:
         pass
     return hard, soft, rows
+
+
+def cutaway_match(out, v):
+    """The footage blocker for a remix version's cutaways (the winner multiplier): every b-roll shot over the creator's words
+    must show what they name (shotmatch.audit on _<name>_longform.json, only the cutaway segments judged: the RAW's own
+    picture, the held beats and a scene opener play under no feature words of ours). ['shot mismatch: ...'] (HARD) or []."""
+    try:
+        import shotmatch
+        lf = json.load(open(os.path.join(out, f"_{v['name']}_longform.json")))
+    except (OSError, ValueError, ImportError):
+        return []
+    if not any(sg.get("cutaway") for sg in lf.get("segments") or []):
+        return []
+    rows = shotmatch.audit(lf, skip={str(sg.get("src")) for sg in lf.get("segments") or [] if not sg.get("cutaway")})
+    bad, _ = shotmatch.audit_lines(rows)
+    try:
+        json.dump(dict(name=v["name"], rows=rows), open(os.path.join(out, "qa", f"{v['id']}_footage.json"), "w"), indent=1)
+    except OSError:
+        pass
+    return [f"shot mismatch: {len(bad)} cutaway(s) do not show what is said: " + " | ".join(x.split(": ", 1)[1] for x in bad[:3])] \
+        if bad else []
 
 
 def rules_of(section):
@@ -3841,6 +3923,11 @@ def render_one(out, v):
     if ok and eng == "storyboard":         # the footage / caption blocker on the exact frames used (rulebook.json footage)
         fh, fs, _ = footage_match(out, v)
         problems += fh + fs
+    if ok and eng == "remix":              # a multiplier version: its proof cutaways must show what the creator says over them
+        drop = [x.split("cutaway:", 1)[1].strip() for x in r.stderr.splitlines() if x.startswith("cutaway:")]
+        if drop:
+            problems.append(f"cutaways left out: {'; '.join(drop[:3])}")
+        problems += cutaway_match(out, v)
     return dict(name=v["name"], id=v["id"], engine=eng, format=v.get("format"), seconds=round(L, 1), ok=ok and not problems,
                 problems=problems, hard=[x for x in problems if x.startswith(HARD)], **({"music": mus} if mus else {}),
                 **({"scorecard": card} if card else {}))
@@ -4622,7 +4709,7 @@ def upload(a):
             ads = [dict(name=n_, kind=k_, fp=ledger.static_fp(sads[n_]), label=sads[n_].get("caption") or sads[n_].get("headline") or "",
                         flags=qa_.get(n_) or [])
                    for n_, k_, _ in uploaded if k_ == "static" and n_ in sads] + \
-                  [dict(name=n_, kind=k_, fp=ledger.video_fp(vads[n_].get("hook_text") or ""), label=vads[n_].get("hook_text") or "",
+                  [dict(name=n_, kind=k_, fp=ledger.video_fp(fp_line(vads[n_])), label=fp_line(vads[n_]),
                         flags=qa_.get(n_) or [])
                    for n_, k_, _ in uploaded if k_ == "video" and n_ in vads]
             bt = ledger.uploaded(lbt["n"], name, link, ads)
@@ -4735,6 +4822,11 @@ def main():
     pl.add_argument("--hook-seed", type=int, help="variation of the hook versions only (default: --seed); the same --seed "
                     "with another --hook-seed keeps every body and changes the H2-H4 hooks")
     pl.add_argument("--winners", default="latest", help="latest (newest brief) | all | brief.json | '94-H4,148-H5' | '94,148'")
+    pl.add_argument("--versions", type=int, help="the winner multiplier (multiplier.py): ONE project per winner with N versions "
+                    "(default when given alone: 8) that each test one thing at 0 credits: its cold opens (up to 4), real library "
+                    "scene openers (data/scene_openers.json) before the RAW's top, and proof cuts (a spoken opening + library b-roll "
+                    "over the creator's feature lines); every version opens differently in its first 3 s, the RAW body plays intact. "
+                    "Winners pipeline only; without counts: no statics, one project per --winners entry")
     pl.add_argument("--product", help="built-in bag or a pipeline/data/products file (default: top winner's, else Hobo Bag; "
                     "new-product: the folder when --new-product is not given)")
     pl.add_argument("--products-dir", help="product files folder (default pipeline/data/products, or $LC_PRODUCTS_DIR)")

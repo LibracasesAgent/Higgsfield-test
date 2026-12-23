@@ -201,7 +201,7 @@
     "labels": [{"text": "REASON 1", "word": "1", "after": 6.2}, {"text": "REASON 2", "word": "2", "after": 6.2}, {"text": "REASON 3", "word": "3", "after": 19.1}, {"text": "REASON 4", "word": "4", "after": 38.4}],
     "end_title": "The Hobo 3-Piece Set",
     "cold_opens": [
-     {"range": [16.1, 19.1], "label": "DON'T WATCH THIS", "line": "So if saving money bothers you, skip this.", "type": "warning"},
+     {"range": [16.1, 19.1], "label": "SKIP THIS IF SAVING BOTHERS YOU", "line": "So if saving money bothers you, skip this.", "type": "warning"},
      {"range": [19.58, 25.83], "label": "ONE BAG FAILING YOU?", "line": "You're perfectly happy with one bag failing at every single job. The Hobo handles your full day.", "type": "problem"},
      {"range": [49.44, 52.46], "label": "SCUFFS AND STAINS?", "line": "You're totally unbothered by scuffs and stains.", "type": "question"},
      {"range": [43.14, 48.92], "label": "THE NIGHT-OUT POUCH", "line": "The mini pouch is for those evenings where you just need your card, your keys, the quick essentials.", "type": "feature"},

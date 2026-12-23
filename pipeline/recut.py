@@ -14,6 +14,8 @@ EDL format:
   "vo": "voiceover.mp3",                        # optional narrator track (path relative to the EDL)
   "vo_start": 1.8,                              # seconds into the ad the VO starts
   "bed_gain": 0.3,                              # clip sound level under the VO (foley bed)
+  "norm": "linear",                             # optional: the final mix moved to -14 LUFS by one measured gain (default: the
+                                                # dynamic loudnorm, which lifts a quiet first 3 s: remix sets it for a scene opener)
   "sfx": [{"src": "click.wav", "at": 0.0, "gain": 1.0}],   # optional one-shot sounds (paths relative to the EDL)
   "segments": [
     {"src": "<drive id or file>", "start": 3.0, "dur": 1.6,
@@ -37,6 +39,7 @@ import argparse
 import concurrent.futures as cf
 import json
 import os
+import re
 import shutil
 import subprocess
 import sys
@@ -110,7 +113,7 @@ def trim_cache(cap=None, keep_s=CACHE_KEEP_S):
     `keep_s` seconds stays. A render of 9 projects reads ~200 clips of 40-90 MB: without this a fresh session's disk fills up."""
     cap = MEDIA_CAP if cap is None else cap
     try:
-        files = [(os.path.join(MEDIA_CACHE, n), None) for n in os.listdir(MEDIA_CACHE) if DRIVE_ID.match(n)]
+        files = [(os.path.join(MEDIA_CACHE, n), None) for n in os.listdir(MEDIA_CACHE) if DRIVE_ID.match(n) or URL_CACHED.match(n)]
         files = [(f, os.stat(f)) for f, _ in files if os.path.isfile(f)]
     except OSError:
         return 0
@@ -129,9 +132,41 @@ def trim_cache(cap=None, keep_s=CACHE_KEEP_S):
     return gone
 
 
+URL_CACHED = re.compile(r"^[0-9a-f]{32}(\.[A-Za-z0-9]{2,5})?$")   # an https source cached by url_source / remix.loc (md5 of the URL)
+
+
+def url_source(s):
+    """An https source (an AI clip we already have, ai_assets.json) downloaded once into MEDIA_CACHE as <md5 of the URL><ext>, the
+    name remix.loc gives it (a render fetched it there already for its length): ffmpeg reads the file, never the URL again per
+    segment. A failed download returns the URL (read over HTTP as before)."""
+    import hashlib
+    import urllib.request
+    local = os.path.join(MEDIA_CACHE, hashlib.md5(s.encode()).hexdigest() + os.path.splitext(s.split("?")[0])[1])
+    if os.path.exists(local):
+        try:
+            os.utime(local)
+        except OSError:
+            pass
+        return local
+    try:
+        os.makedirs(MEDIA_CACHE, exist_ok=True)
+        trim_cache()
+        part = f"{local}.part.{os.getpid()}"
+        urllib.request.urlretrieve(s, part)
+        os.replace(part, local)
+        return local
+    except Exception:  # noqa: BLE001
+        return s
+
+
 def source(s):
-    """Local path for a Drive clip (cached download when small), else the direct URL for range reads."""
-    if os.path.exists(s) or not DRIVE_ID.match(s):
+    """Local path for a Drive clip (cached download when small), an https source cached (url_source), else the direct URL
+    for range reads."""
+    if os.path.exists(s):
+        return s
+    if s.startswith("https://"):
+        return url_source(s)
+    if not DRIVE_ID.match(s):
         return s
     local = os.path.join(MEDIA_CACHE, s)
     if os.path.exists(local):
@@ -349,6 +384,21 @@ def cached_segment(seg, i, tmp, hook, audio_mode, hook_y, edl_dir):
     return hit
 
 
+def linear_norm(inputs, fc, mixed, tgt="I=-14:TP=-1.5:LRA=20"):
+    """The loudnorm filter for an EDL with "norm": "linear": the mix measured once, then moved to -14 LUFS by one gain (linear=true),
+    so its own dynamics stay as made (a scene opener's sound low under nothing, then the voice). Falls back to the dynamic filter
+    when the measurement can't be read."""
+    r = subprocess.run(["ffmpeg", "-hide_banner", "-nostats", *inputs, "-filter_complex",
+                        ";".join(fc + [f"{mixed},loudnorm={tgt}:print_format=json[aout]"]), "-map", "[aout]", "-f", "null", "-"],
+                       capture_output=True, text=True, timeout=1800)
+    try:
+        m = json.loads(r.stderr[r.stderr.rindex("{"):r.stderr.rindex("}") + 1])
+        return (f"loudnorm={tgt}:measured_I={m['input_i']}:measured_LRA={m['input_lra']}:measured_TP={m['input_tp']}:"
+                f"measured_thresh={m['input_thresh']}:offset={m['target_offset']}:linear=true")
+    except (ValueError, KeyError):
+        return "loudnorm=I=-14:TP=-1.5:LRA=11"
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("edl")
@@ -385,7 +435,10 @@ def main():
         ms = int(float(x.get("at", 0)) * 1000)
         fc.append(f"[{k}:a]aresample=48000,volume={x.get('gain', 1.0)},adelay={ms}|{ms}[x{k}]")
         labels.append(f"[x{k}]")
-    fc.append(f"{''.join(labels)}amix=inputs={len(labels)}:duration=first:normalize=0,{norm}[aout]")
+    mixed = f"{''.join(labels)}amix=inputs={len(labels)}:duration=first:normalize=0"
+    if edl.get("norm") == "linear":   # (remix with a scene opener: one gain for the whole mix, the opener's quiet sound stays quiet;
+        norm = linear_norm(inputs, fc, mixed)   # the dynamic loudnorm lifts a quiet first 3 s by up to ~30 dB)
+    fc.append(f"{mixed},{norm}[aout]")
     subprocess.run(["ffmpeg", "-hide_banner", "-loglevel", "error", *inputs,
                     "-filter_complex", ";".join(fc), "-map", "0:v", "-map", "[aout]", "-c:v", "copy",     # (the shots are encoded already, same
                     "-c:a", "aac", "-b:a", "160k", "-ar", "48000",                                      # settings: no second video encode)

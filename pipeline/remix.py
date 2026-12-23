@@ -25,9 +25,20 @@ remix.json (paths relative to the JSON; any src may also be a Drive file id or a
   "offer_title": "50% OFF", "offer_sub": "+ FREE MATCHING WALLET",   # "" sub: title only
   "end_title": "The Luxury Hobo Bag", "end_sub": "Tap the link below", "keywords": [...],
   "claim_cuts": [{"range": [31.88, 33.3], "said": "that prevents shoulder pain."}],   # health claims cut from the body
-  "music": false                      # default: the proven RAW keeps its own sound ({"seed": N}: a bed, music.py;
+  "music": false,                     # default: the proven RAW keeps its own sound ({"seed": N}: a bed, music.py;
                                       # {"auto": true, "seed": N}: a bed only when the RAW has no sound under the voice)
+  "opener": {"src": "<library clip>", "start": 3.1, "dur": 2.2,     # optional (the winner multiplier, multiplier.py): a real
+             "text": "Okay, who keeps taking my bag?",             # library scene BEFORE the cold open / RAW start, 1.5-3 s,
+             "gain_db": -18, "focus": [0.5, 0.5],                  # its own sound low (gain_db; "mute": true: silence, an AI
+             "mute": false},                                       # clip's sound), the text big in the top third
+                                                                    # (longform 'hook'), then the creator's voice starts
+  "cutaways": [{"at": 32.0, "dur": 2.0, "src": "<library clip>", "start": 3.4}]   # optional: real b-roll over the RAW
+                                      # picture for [at, at+dur] RAW seconds while the RAW sound plays on (the creator says
+                                      # "hidden pocket": the pocket). Each 1.2-3 s, inside one body piece, never over the
+                                      # cold open, the offer card or the end card, none with burned_captions (dropped with a
+                                      # 'cutaway:' line on stderr)
 }
+Specs without opener / cutaways build exactly as before (same segments, same sound).
 Captions use the RAW's committed transcript through the edit (punctuated sentences; no transcription of the final mix).
 Cadence (the client's rule: every cut lands where a sentence naturally ends): every RAW piece (cold open, body pieces
 around cuts and the insert point) should start at a sentence start and end at a sentence end, i.e. final punctuation and
@@ -59,6 +70,15 @@ EDGE = 0.2       # whisper starts words early (most in run-on speech): a piece m
 MAX_SHOT = 4.0   # longest B-roll shot (s): longer ones are split over spare shots
 PAUSE_EDIT = 0.6    # silence after a sentence shortened by a claim cut (claim_ranges): it lands like a full stop (the
                     # transcript's word ends run late: 0.45 measured ~0.3 s; the speaker's own sentence pauses are ~0.5 s)
+OPENER_DUR = (1.5, 3.0)   # a scene opener's length (s): something happens, then the creator's value
+OPENER_GAIN = -14.0       # its own sound (street, keys, a door) under nothing: this many dB under the creator's voice (the
+OPENER_BOOST = 10.0       # voice is levelled to -16 LUFS, the opener to -30), never boosted more than OPENER_BOOST dB (hiss)
+OPENER_HOLD = 0.5         # the hook text stays this long into the creator's first words (read to the end)
+HOOK_Y = 470              # centre of the opener's hook text (longform 'hook'): the top third, below the 270 px UI zone
+CUT_DUR = (1.2, 3.0)      # a cutaway's length (s)
+CUT_CLEAR = 0.7           # no cutaway this close (s, RAW time) before the offer word ...
+CUT_OFFER = 3.6           # ... or within this long after it (the offer card, 3.2 s), nor in the last END_CLEAR s of the body
+END_CLEAR = 3.4           # (the end card is the last 2.6 s, after the TAIL beat)
 
 
 def loc(d, s):
@@ -270,7 +290,7 @@ def cadence(ws, a, b, what="piece", start=True, end=True):
     if end:
         if ws[i1]["e"] > b + 0.05:
             probs.append(f"{what} {a:.2f}-{b:.2f} ends inside the word {ws[i1]['w']!r} ({ws[i1]['s']:.2f}-{ws[i1]['e']:.2f} s)")
-        elif not sentence_end(ws, i1):
+        elif i1 + 1 < len(ws) and not sentence_end(ws, i1):     # (the recording's last word ends it, punctuated or not)
             nxt = ws[i1 + 1]
             probs.append(f"{what} {a:.2f}-{b:.2f} ends at {ws[i1]['w']!r} but the speaker goes on: {nxt['w']!r} "
                          f"{max(nxt['s'] - ws[i1]['e'], 0):.2f} s later (a sentence end needs final punctuation and {PAUSE} s)")
@@ -334,8 +354,11 @@ def still_frame(d, src, t):
     f = os.path.join(d, name)
     if not os.path.exists(f):
         part = f"{f}.{os.getpid()}.jpg"
-        subprocess.run(["ffmpeg", "-v", "error", "-ss", f"{max(t, 0):.3f}", "-i", loc(d, src), "-frames:v", "1", "-q:v", "2",
-                        "-y", part], check=True)
+        for back in (0.0, 0.1, 0.25, 0.5, 1.0):   # t past the last frame's start (a RAW whose sound outlasts its picture by a
+            subprocess.run(["ffmpeg", "-v", "error", "-ss", f"{max(t - back, 0):.3f}", "-i", loc(d, src), "-frames:v", "1",   # frame,
+                            "-q:v", "2", "-y", part], check=True)                                              # raw198_H5): ffmpeg
+            if os.path.exists(part):                                                                           # writes nothing:
+                break                                                                                          # a bit earlier
         os.replace(part, f)
     return name
 
@@ -372,9 +395,86 @@ def card_starts(vw, cards, text, L):
     return starts
 
 
+_AUD = {}
+
+
+def has_audio(f):
+    """f (a local file) has an audio stream: a library clip may be silent (then a scene opener plays silence)."""
+    if f not in _AUD:
+        if str(f).lower().endswith(STILL):
+            _AUD[f] = False
+        else:
+            r = subprocess.run(["ffprobe", "-v", "error", "-select_streams", "a", "-show_entries", "stream=index", "-of", "csv=p=0", f],
+                               capture_output=True, text=True)
+            _AUD[f] = bool(r.stdout.strip())
+    return _AUD[f]
+
+
+def offer_hit(w, ow):
+    """Transcript token w is the offer word ow as a whole token ('50', '50%', '50,' or 'fifty' for '50'; 'deal.' for 'deal'),
+    never a number that only contains it ('4,500', '150')."""
+    t = str(w).lower().replace("’", "'").strip(".,!?;:\"'()[]…")
+    o = str(ow).lower().strip()
+    return bool(o) and (t == o or (t.endswith("%") and (t[:-1] == o or NUMBER.get(t[:-1]) == o)) or NUMBER.get(t) == o)
+
+
+def offer_raw_time(r, ws, R=None):
+    """RAW second of the word the offer card anchors to (as build places it: the first offer_word after offer_after or
+    insert_at - 1 that the body plays), None when the spec has no offer word (the card then goes just before the end card)."""
+    ow, after = r.get("offer_word"), r.get("offer_after")
+    if not ow or not r.get("offer_title", "50% OFF"):
+        return None
+    after = (r.get("insert_at") or 0) - 1 if after is None else after
+    pieces = [p for p in body_pieces(r, R or 1e9) if p != "REVIEWS"]
+    return next((w["s"] for w in ws if offer_hit(w["w"], ow) and w["s"] >= after and any(a <= w["s"] <= b for a, b in pieces)), None)
+
+
+def cutaway_list(r, ws, R, quiet=False):
+    """The spec's cutaways that may play, sorted: [{at, dur, src, start, ...}] in RAW seconds, each CUT_DUR long (clamped),
+    inside one body piece (never across a cut, a claim cut or the review insert, never over the cold open that opens the
+    video: that is no body piece), clear of the offer card and the end card, none closer than 0.4 s to the previous one;
+    none at all when the RAW has burned-in captions (b-roll would hide them mid-sentence). A dropped one prints a 'cutaway:'
+    line on stderr (make_batch render lists it)."""
+    cw = r.get("cutaways") or []
+    if not cw:
+        return []
+
+    def drop(c, why):
+        if not quiet:
+            print(f"cutaway: {c.get('at')}+{c.get('dur')} s dropped: {why}", file=sys.stderr)
+    if r.get("burned_captions"):
+        for c in cw:
+            drop(c, "the RAW has burned-in captions (b-roll would cut them off mid-sentence)")
+        return []
+    pieces = [p for p in body_pieces(r, R) if p != "REVIEWS"]
+    last = max((b for _, b in pieces), default=R)
+    ofs = offer_raw_time(r, ws, R)
+    end_zone = END_CLEAR + (3.4 if ofs is None and r.get("offer_title", "50% OFF") else 0.0)   # (no offer word: the card is
+    res, prev = [], -1e9                                                                       # just before the end card)
+    for c in sorted(cw, key=lambda c: float(c.get("at") or 0)):
+        a = float(c.get("at") or 0)
+        L = round(min(max(float(c.get("dur") or 0), CUT_DUR[0]), CUT_DUR[1]), 3)
+        b = a + L
+        if not c.get("src"):
+            drop(c, "no src")
+        elif not any(p0 - 0.01 <= a and b <= p1 + 0.01 for p0, p1 in pieces):
+            drop(c, "not inside one body piece (it would cross a cut, the review insert or the RAW's end)")
+        elif ofs is not None and a < ofs + CUT_OFFER and b > ofs - CUT_CLEAR:
+            drop(c, f"over the offer card (offer word at {ofs:.2f} s)")
+        elif b > last - end_zone:
+            drop(c, "over the end card")
+        elif a < prev + 0.4:
+            drop(c, "overlaps the previous cutaway")
+        else:
+            res.append(dict(c, at=round(a, 3), dur=L))
+            prev = b
+    return res
+
+
 def build(r, d, info=None):
     """-> segs, audio, overlays, total, breaks. info (a dict) also gets 'words': what is said, in ad seconds (the RAW's
-    committed transcript through the edit, the review VO's script on its word timings), for longform's captions."""
+    committed transcript through the edit, the review VO's script on its word timings), for longform's captions; with an
+    opener / cutaways also 'opener' (its seconds) and 'cutaways' ([(out a, out b)] where b-roll replaces the RAW picture)."""
     raw = r["raw"]
     R = dur(loc(d, raw))
     ws = words(loc(d, raw))
@@ -382,10 +482,24 @@ def build(r, d, info=None):
     body = body_pieces(r, R)                # RAW pieces between the cuts (+ "REVIEWS" where the review section goes)
     for p in remix_cadence(r, ws, R):
         print("cadence:", p, file=sys.stderr)
+    cws = cutaway_list(r, ws, R)            # real b-roll over the RAW picture (the RAW sound plays on)
 
     segs, audio, ov, t = [], [], [], 0.0
     raw_to_out = []                         # (raw_a, raw_b, out_a) for mapping RAW times to output times
     gap = [None, None]                      # silence after the last word so far (s); RAW time the picture stopped at
+    cut_out = []                            # (out a, out b) of every cutaway that plays
+    op, od, op_hook = r.get("opener") or {}, 0.0, None
+    if op.get("src"):                       # a real library scene first: something happens, then the creator's value
+        od = round(min(max(float(op.get("dur") or 2.2), OPENER_DUR[0]), OPENER_DUR[1]), 3)
+        st, sp = fit(d, op["src"], float(op.get("start") or 0), od)
+        segs.append(dict(src=op["src"], start=st, dur=od, opener=True, **({"speed": sp} if sp != 1.0 else {}),
+                         **({"focus": op["focus"]} if op.get("focus") else {})))
+        f_ = loc(d, op["src"])
+        audio.append(("slice", op["src"], st, round(st + od, 3), float(op.get("gain_db", OPENER_GAIN)))
+                     if sp == 1.0 and not op.get("mute") and has_audio(f_) else ("silence", od))   # (mute: an AI clip's sound)
+        t = od
+        if (op.get("text") or "").strip():
+            op_hook = dict(type="hook", text=op["text"].strip(), at=0.0, dur=od, y=op.get("y", HOOK_Y))
 
     def heard(a, b):
         """(lead, tail): silence before the first and after the last word of RAW piece [a, b] (None: no words)."""
@@ -415,13 +529,29 @@ def build(r, d, info=None):
 
     edit_ends = [e_ for _, e_ in claim_ranges(r)]
 
-    def raw_seg(a, b, **ex):
+    def raw_seg(a, b, body=False, **ex):
         nonlocal t
         lead, tail = heard(a, b)
         need = PAUSE_EDIT if any(abs(a - e_) < 0.02 for e_ in edit_ends) else PAUSE   # a shortened sentence: a full stop
         if gap[0] is not None and lead is not None and gap[0] + lead < need:
             beat(need - gap[0] - lead, gap[1] if gap[1] is not None else a)
-        segs.append(dict(src=raw, start=round(a, 3), dur=round(b - a, 3), **ex))
+        here = [c for c in cws if a - 0.01 <= c["at"] and c["at"] + c["dur"] <= b + 0.01] if body else []
+        if not here:
+            segs.append(dict(src=raw, start=round(a, 3), dur=round(b - a, 3), **ex))
+        else:                               # the RAW picture with b-roll in between; one RAW sound slice under it all
+            x = a
+            for c in here:
+                c0 = x if c["at"] - x < 0.05 else c["at"]          # (no sliver of RAW picture shorter than 2 frames)
+                c1 = b if b - (c["at"] + c["dur"]) < 0.05 else c["at"] + c["dur"]
+                if c0 > x:
+                    segs.append(dict(src=raw, start=round(x, 3), dur=round(c0 - x, 3), **ex))
+                st, sp = fit(d, c["src"], float(c.get("start") or 0), c1 - c0)
+                segs.append(dict(src=c["src"], start=st, dur=round(c1 - c0, 3), cutaway=True, **({"speed": sp} if sp != 1.0 else {}),
+                                 **({"focus": c["focus"]} if c.get("focus") else {})))
+                cut_out.append((round(t + c0 - a, 3), round(t + c1 - a, 3)))
+                x = c1
+            if b - x > 0.0:
+                segs.append(dict(src=raw, start=round(x, 3), dur=round(b - x, 3), **ex))
         audio.append(("slice", raw, a, b))
         raw_to_out.append((a, b, t))
         t += b - a
@@ -431,9 +561,11 @@ def build(r, d, info=None):
     hook = None
     if co:
         raw_seg(co[0], co[1])
-        hook = dict(type="label", text=r.get("hook_label", "WAIT FOR IT"), at=0.1, dur=min(1.6, co[1] - co[0]), y=300)
+        hook = dict(type="label", text=r.get("hook_label", "WAIT FOR IT"), at=round(od + 0.1, 2), dur=min(1.6, co[1] - co[0]), y=300)
     elif r.get("hook_label"):
-        hook = dict(type="label", text=r["hook_label"], at=0.1, dur=1.6, y=300)
+        hook = dict(type="label", text=r["hook_label"], at=round(od + 0.1, 2), dur=1.6, y=300)
+    if op_hook and not hook:                # the opener's text stays into the creator's first words (no label follows)
+        op_hook["dur"] = round(od + OPENER_HOLD, 2)
     review_at = None
     for p in body:
         if p == "REVIEWS":
@@ -453,7 +585,7 @@ def build(r, d, info=None):
             t += L
             gap[:] = [0.4, None]
         else:
-            raw_seg(p[0], p[1])
+            raw_seg(p[0], p[1], body=True)
     if gap[0] is not None and gap[0] < TAIL + 0.15:   # the last word finishes before the video (and the end card) ends
         beat(TAIL + 0.15 - gap[0], gap[1] if gap[1] is not None else R)   # (+0.15: a word decays past whisper's end)
 
@@ -489,7 +621,7 @@ def build(r, d, info=None):
     elif r.get("offer_word") and title:
         after = r.get("offer_after")
         after = (ins or 0) - 1 if after is None else after
-        cands = [x for x in ws if r["offer_word"] in x["w"] and out_time(x["s"]) is not None and x["s"] >= after]
+        cands = [x for x in ws if offer_hit(x["w"], r["offer_word"]) and out_time(x["s"]) is not None and x["s"] >= after]
         if cands:
             a = out_time(cands[0]["s"])
             ov.append(dict(type="offer", title=title, sub=sub, at=round(a - 0.2, 2), dur=3.2, y=420) if sub else
@@ -498,6 +630,8 @@ def build(r, d, info=None):
             print(f"overlay anchor not found: offer word {r['offer_word']!r}", file=sys.stderr)
     if hook:                       # label box ends at y~412, the offer card starts at 420: both can show at once
         ov.insert(0, hook)
+    if op_hook:
+        ov.insert(0, op_hook)
     ep = r.get("end_photo")                   # a studio packshot (relative to the spec) and the sale's pill: the studio end card
     ep = (ep if os.path.isabs(ep) else os.path.join(d, ep)) if ep else None
     ov.append(dict(type="end", title=r.get("end_title", "The Luxury Hobo Bag"), sub=r.get("end_sub", "Tap the link below"),
@@ -505,7 +639,7 @@ def build(r, d, info=None):
                    **({"offer": r["end_offer"]} if r.get("end_offer") else {}),
                    **({"photo": ep} if ep and os.path.exists(ep) else {})))
     breaks = sorted({round(x[2], 2) for x in raw_to_out} | ({round(review_at, 2), round(review_end, 2)} if review_at is not None
-                                                              else set()))
+                                                              else set()) | ({round(od, 2)} if od else set()))
     if info is not None:
         kn = []
         for a, b, oa in raw_to_out:          # the RAW's words through the edit (cold open, body pieces)
@@ -518,6 +652,10 @@ def build(r, d, info=None):
             kn += [dict(w, s=round(review_at + w["s"], 3), e=round(review_at + w["e"], 3))
                    for w in (script_words(rv["text"], vw) if rv.get("text") else vw)]
         info["words"] = sorted(kn, key=lambda w: w["s"])
+        if od:
+            info["opener"] = od
+        if cws:
+            info["cutaways"] = cut_out
     return segs, audio, ov, t, breaks
 
 
@@ -577,13 +715,42 @@ def master_ugc(inputs, fc, k, T, music, out):
             break
 
 
+def lufs(f, a=None, b=None):
+    """Integrated loudness (LUFS) of file f (or its a-b seconds), None when it can't be measured (silence: about -70)."""
+    af = (f"atrim={a}:{b}," if a is not None else "") + "ebur128"
+    r = subprocess.run(["ffmpeg", "-hide_banner", "-nostats", "-i", f, "-af", af, "-f", "null", "-"], capture_output=True, text=True)
+    m = re.findall(r" I:\s+(-?[\d.]+) LUFS", r.stderr)
+    return float(m[-1]) if m else None
+
+
 def mix_audio(audio, d, out, music=None, master=None):
     """The pieces (slices of recordings, voiceover files, silences) in order, loudness-normalised (-16 LUFS); music
     (music.resolve(): path, gain_db) adds a bed under it: looped to length, 1 s fade in, 1.8 s fade out, ducked a further
     ~6-8 dB whenever someone speaks (sidechain on the voice track). master "ugc": master_ugc (-14 LUFS, LRA <= 4 LU)."""
+    op = audio[0] if audio and audio[0][0] == "slice" and len(audio[0]) > 4 else None
+    if op is not None and master is None and len(audio) > 1:
+        # a scene opener (remix 'opener'): levelled on its own to OPENER_GAIN under the voice and put in front of the voice
+        # AFTER its loudnorm (in it, the dynamic filter lifts the quiet first 3 s to the voice's level)
+        mix_audio(audio[1:], d, out + ".voice.wav", music)
+        L = op[3] - op[2]
+        f = loc(d, op[1])
+        lv = lufs(f, op[2], op[3])
+        g = 0.0 if lv is None or lv < -65 else min(-16.0 + float(op[4]) - lv, OPENER_BOOST)
+        fc = (f"[0:a]atrim={op[2]}:{op[3]},asetpts=N/SR/TB,aresample=48000,aformat=channel_layouts=stereo,volume={g:.2f}dB,"
+              f"afade=t=in:d=0.2,afade=t=out:st={max(L - 0.35, 0):.3f}:d=0.35,apad=whole_dur={L:.3f},atrim=0:{L:.3f}[o];"
+              f"[1:a]aresample=48000,aformat=channel_layouts=stereo[v];[o][v]concat=n=2:v=0:a=1[out]")
+        subprocess.run(["ffmpeg", "-hide_banner", "-loglevel", "error", "-i", f, "-i", out + ".voice.wav", "-filter_complex", fc,
+                        "-map", "[out]", "-y", out], check=True)
+        os.remove(out + ".voice.wav")
+        return
     inputs, fc, k = [], [], 0
     for p in audio:
-        if p[0] == "slice":
+        if p[0] == "slice" and len(p) > 4:     # (an opener inside the mix: only without a voice to follow it)
+            inputs += ["-i", loc(d, p[1])]
+            L = p[3] - p[2]
+            fc.append(f"[{k}:a]atrim={p[2]}:{p[3]},asetpts=N/SR/TB,aresample=48000,aformat=channel_layouts=stereo,volume={p[4]}dB,"
+                      f"afade=t=in:d=0.2,afade=t=out:st={max(L - 0.35, 0):.3f}:d=0.35,apad=whole_dur={L:.3f},atrim=0:{L:.3f}[p{k}]")
+        elif p[0] == "slice":
             inputs += ["-i", loc(d, p[1])]
             L = p[3] - p[2]
             fc.append(f"[{k}:a]atrim={p[2]}:{p[3]},asetpts=N/SR/TB,aresample=48000,aformat=channel_layouts=stereo,"
@@ -635,6 +802,8 @@ def main():
                breaks=breaks, transcript=info.get("words") or [], **caption_opts(r))
     if r.get("burned_captions"):
         edl["no_captions"] = [[0, 9999]]
+    if (r.get("opener") or {}).get("src"):    # one measured gain for the final mix: the opener's sound stays under the voice
+        edl["norm"] = "linear"
     lj = os.path.join(d, f"_{name}_longform.json")
     json.dump(edl, open(lj, "w"), indent=1)
     subprocess.run([sys.executable, os.path.join(HERE, "longform.py"), lj, "--out", a.out], check=True)

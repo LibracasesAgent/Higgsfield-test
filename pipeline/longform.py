@@ -42,7 +42,9 @@ ad.json (paths relative to the JSON):
     {"type": "tag",    "text": "KEYS → GOLD SIDE ZIP", "at": 20, "dur": 2.5},
     {"type": "review", "n": 7, "at": 40.0, "dur": 3.0},      # from pipeline/data/reviews.json (verbatim)
     {"type": "offer",  "title": "50% OFF", "sub": "+ FREE WALLET WITH EVERY ORDER", "at": 50, "dur": 4},
-    {"type": "end",    "title": "The Hobo Bag", "sub": "Tap the link below", "at": 56, "dur": 3}
+    {"type": "end",    "title": "The Hobo Bag", "sub": "Tap the link below", "at": 56, "dur": 3},
+    {"type": "hook",   "text": "Okay, who keeps taking my bag?", "at": 0, "dur": 2.6, "y": 470}   # a scene opener's text:
+                                                             # black on white boxes, top third (remix 'opener')
   ]
 }
 """
@@ -629,6 +631,15 @@ def label_png(path, o):
     im.save(path)
 
 
+def hook_png(path, o):
+    """A scene opener's hook text (remix 'opener', the winner multiplier): big black words on white boxes, one per line, in
+    the top third (centre o['y'], default 470: below the 270 px UI zone), the native look of a creator's on-screen text."""
+    im = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    d = ImageDraw.Draw(im)
+    recut.boxed_text(d, o["text"], o.get("y", 470), o.get("size", 76), max_w=o.get("max_w", 880))
+    im.save(path)
+
+
 def tag_png(path, o):
     """Item -> pocket tag: dark pill with white text, e.g. 'PASSPORT → BACK POCKET'."""
     im = Image.new("RGBA", (W, H), (0, 0, 0, 0))
@@ -806,7 +817,8 @@ def text_events(e, words, tmp, spots=None):
     reviews = json.load(open(os.path.join(HERE, "data", "reviews.json")))["reviews"]
     for j, o in enumerate(e.get("overlays", [])):
         png = os.path.join(tmp, f"ov{j:02d}.png")
-        {"label": label_png, "offer": offer_png, "end": end_png, "tag": tag_png}.get(o["type"], lambda p, o: review_png(p, o, reviews))(png, o)
+        {"label": label_png, "offer": offer_png, "end": end_png, "tag": tag_png, "hook": hook_png}.get(
+            o["type"], lambda p, o: review_png(p, o, reviews))(png, o)
         events.append((o["at"], o["at"] + o["dur"], png, 2))
         ovs.append((o["at"], o["at"] + o["dur"], o, alpha_rows(png)))
     caps, st = caption_events(e, words, ovs, tmp, spots)
@@ -825,7 +837,7 @@ def main():
     t0 = time.time()
 
     # 1) base cut without any text
-    base_edl = {k: v for k, v in e.items() if k in ("segments", "audio", "vo", "vo_start", "bed_gain", "sfx")}
+    base_edl = {k: v for k, v in e.items() if k in ("segments", "audio", "vo", "vo_start", "bed_gain", "sfx", "norm")}
     base_edl["segments"] = [{k: v for k, v in s.items() if k not in ("caption", "caption_pos")} for s in e["segments"]]
     bj = os.path.join(edl_dir, f"_base_edl_{os.getpid()}.json")  # unique: several renders may share a folder
     json.dump(base_edl, open(bj, "w"))
