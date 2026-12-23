@@ -1,0 +1,1823 @@
+{
+ "_help": "Hooks that sound like a person (owner 2026-12-23: 'the hooks we're providing are not human-like ... very Claude kind of hooks'; the best one we made: a woman walking, a guy bumps into her, then Susan's story: hook, then value). The strategist takes a project's hooks from here and from scene_openers.json FIRST (docs/RULEBOOK.md section 3b), then writes new ones in the same voice. Order: the real winners' openings verbatim (the RAWs' first lines and cold opens, pipeline/data/transcripts, clip_bank.json winner_raws), then the customers' own words (reviews.json, the category reviews), then new lines.",
+ "fields": {
+  "text": "the hook as said (or shown); verbatim where source names a RAW",
+  "pattern": "what kind of hook it is (see patterns)",
+  "source": "the winner (key, ad, money), the review, or 'new'",
+  "products": "product names (ideas.product_of) it is true for, or ['any']",
+  "picture": "what the first 2 s show, in clip_index.json tag words; the first tag is the opening picture (a movement or a person: ideas.check)",
+  "voice": "'creator': first person, only a real person who used the bag says it (a winner RAW as is, or a real UGC creator's brief); 'any': true for anyone, no invented experience: the AI voice, the presenter or on-screen text may use it",
+  "use": "story (a story video's spoken hook: passes ideas.check), closer (an offer video), label (on-screen hook / headline), static (a static's line), raw (the winner RAW's own cold open only), brief (a line for a real creator)",
+  "note": "what to watch"
+ },
+ "patterns": {
+  "moment": "a small real moment the viewer sees (keys at the bottom, someone bumps into you, hands full at the checkout)",
+  "confession": "a real person admits something about herself (only a real creator: first person)",
+  "family": "a daughter, a mom, a grandma: the bag passed around, borrowed, asked about",
+  "overheard": "a line someone else says, quoted as heard ('Mom, where did you get that bag?')",
+  "objection": "the doubt said out loud, then the story answers it",
+  "proof": "a fact the picture proves, said plainly",
+  "curiosity": "a question a person really asks",
+  "reaction": "a first reaction to the bag in the hand ('Wait, ...', 'Oh, ...', 'Okay, ...')",
+  "warning": "a spoken warning with a reason ('Before you buy one of my bags, I need to warn you')",
+  "money": "the offer as news: closers, statics and labels only (a story never opens on the sale)",
+  "maker": "Susan the maker's own words (client-approved story): her RAWs only"
+ },
+ "not_included": [
+  "'Selling Out for the 7th Time!' (static, ROAS 3.46), '103 Left. 50% Off. This Really Is the End.': stock claims nobody confirmed (rulebook scarcity_invented)",
+  "'SALE ENDS TONIGHT' (static, ROAS 2.96), 113-H2 'This crazy deal ends tonight.': a day (Julian 2026-12-07: no dates)",
+  "123-H4 'this is the biggest discount I've ever offered', 148-H5 'the lowest price it'll ever be': rulebook biggest_sale",
+  "139-H4 'the bag everyone won't stop talking about': invented social proof in our voice (the RAW keeps it)",
+  "'Leather that only gets more beautiful with age' (147-H1, 86-2, 290-H5): compliance material (vegan leather: no ageing claim)",
+  "'designed after her sister was robbed': a crime word, only as a label repeating the RAW",
+  "290-H5 'She thinks it's too young for me': an age premise (Meta personal attributes when said to the viewer)"
+ ],
+ "version": "2026-12-23",
+ "hooks": [
+  {
+   "id": "w01",
+   "text": "The worst mistake of my life was showing my daughter this bag.",
+   "pattern": "family",
+   "source": "raw290_H5 'The Bag Your Daughter Won't Give Back' (ACH-Viktor-290-H5: A$27.8k in 14 days, ROAS 2.20, the account's #1); its first line",
+   "products": [
+    "Hobo Bag"
+   ],
+   "picture": [
+    "handheld"
+   ],
+   "voice": "creator",
+   "use": [
+    "raw"
+   ],
+   "note": "a narrator speaking as the mother over AI pictures: our AI voice may not say it (first person); the RAW itself may"
+  },
+  {
+   "id": "w02",
+   "text": "She hasn't given it back.",
+   "pattern": "family",
+   "source": "raw290_H5, second line",
+   "products": [
+    "Hobo Bag"
+   ],
+   "picture": [
+    "worn",
+    "walking"
+   ],
+   "voice": "creator",
+   "use": [
+    "raw"
+   ]
+  },
+  {
+   "id": "w03",
+   "text": "If you're about to buy a new handbag, don't make the mistake I just made.",
+   "pattern": "warning",
+   "source": "raw339_H5 'Don't Pay Full Price. It's 50% Off.' (ACH-SAN-ANKIT-339-H5); its first line",
+   "products": [
+    "Hobo Bag"
+   ],
+   "picture": [
+    "handheld"
+   ],
+   "voice": "creator",
+   "use": [
+    "raw"
+   ],
+   "note": "15 words: as the RAW's own opening only"
+  },
+  {
+   "id": "w04",
+   "text": "Before you buy one of my bags, I need to warn you about something.",
+   "pattern": "warning",
+   "source": "raw158_H2 (MAX-158-H2: $2,425, ROAS 2.81, CTR 9.0%); its first line",
+   "products": [
+    "Hobo Bag"
+   ],
+   "picture": [
+    "handheld"
+   ],
+   "voice": "creator",
+   "use": [
+    "raw"
+   ],
+   "note": "Susan (client-approved story)"
+  },
+  {
+   "id": "w05",
+   "text": "Before you click buy, let me be completely honest with you.",
+   "pattern": "warning",
+   "source": "raw198_H5 (ACH-SVIT-198-H5: ROAS 3.2-3.3); its first line",
+   "products": [
+    "Hobo Bag"
+   ],
+   "picture": [
+    "handheld"
+   ],
+   "voice": "creator",
+   "use": [
+    "raw"
+   ],
+   "note": "Susan"
+  },
+  {
+   "id": "w06",
+   "text": "I love your mom's bags, but can you ask her to lower the price?",
+   "pattern": "overheard",
+   "source": "raw147_H1 (MAX-147-H1: $5,180, ROAS 2.88, CTR 10.5%); its first line",
+   "products": [
+    "Hobo Bag"
+   ],
+   "picture": [
+    "handheld"
+   ],
+   "voice": "creator",
+   "use": [
+    "raw"
+   ],
+   "note": "a price word: never a story hook (ideas.check), the RAW's own opening"
+  },
+  {
+   "id": "w07",
+   "text": "Grandma, you're literally in love with this bag. Why?",
+   "pattern": "family",
+   "source": "raw121_H2 (MAX-121-H2, grandma dialogue); its first line",
+   "products": [
+    "Hobo Bag"
+   ],
+   "picture": [
+    "handheld"
+   ],
+   "voice": "creator",
+   "use": [
+    "raw"
+   ]
+  },
+  {
+   "id": "w08",
+   "text": "I'd check my purse three times before leaving the house.",
+   "pattern": "confession",
+   "source": "raw121_H2, cold open 'ALWAYS CHECKING YOUR PURSE?' (second sentence)",
+   "products": [
+    "Hobo Bag"
+   ],
+   "picture": [
+    "handheld"
+   ],
+   "voice": "creator",
+   "use": [
+    "raw",
+    "brief"
+   ]
+  },
+  {
+   "id": "w09",
+   "text": "My mom has made luxury bags by hand for 31 years.",
+   "pattern": "family",
+   "source": "raw86_2 (ACH-YRK-86(2), the maker's daughter); its first line",
+   "products": [
+    "Hobo Bag"
+   ],
+   "picture": [
+    "handheld"
+   ],
+   "voice": "creator",
+   "use": [
+    "raw"
+   ],
+   "note": "the maker's story: only the RAW (no new claims)"
+  },
+  {
+   "id": "w10",
+   "text": "I grew up falling asleep to the sound of her stitching.",
+   "pattern": "family",
+   "source": "raw86_2, second line",
+   "products": [
+    "Hobo Bag"
+   ],
+   "picture": [
+    "handheld"
+   ],
+   "voice": "creator",
+   "use": [
+    "raw"
+   ]
+  },
+  {
+   "id": "w11",
+   "text": "When I was 20, she made me my first luxury hobo bag. I'm 36 now.",
+   "pattern": "proof",
+   "source": "raw86_2, cold open '16 YEARS, SAME BAG'",
+   "products": [
+    "Hobo Bag"
+   ],
+   "picture": [
+    "worn"
+   ],
+   "voice": "creator",
+   "use": [
+    "raw"
+   ]
+  },
+  {
+   "id": "w12",
+   "text": "I genuinely regret buying this bag.",
+   "pattern": "confession",
+   "source": "raw172_H4 (ACH-YEVH-172-H4, Hobo 2.0: ROAS 2.95, CTR 7.1%); its first line",
+   "products": [
+    "Hobo 2.0"
+   ],
+   "picture": [
+    "handheld"
+   ],
+   "voice": "creator",
+   "use": [
+    "raw",
+    "brief"
+   ],
+   "note": "the anti-sell turn: the regret is not buying it sooner"
+  },
+  {
+   "id": "w13",
+   "text": "I stopped clutching my purse in crowds within a day.",
+   "pattern": "confession",
+   "source": "raw172_H4, cold open 'NO MORE PURSE CLUTCHING' (its first clause)",
+   "products": [
+    "Hobo 2.0"
+   ],
+   "picture": [
+    "worn",
+    "walking"
+   ],
+   "voice": "creator",
+   "use": [
+    "raw",
+    "brief"
+   ]
+  },
+  {
+   "id": "w14",
+   "text": "It looks nothing like a typical anti-theft bag.",
+   "pattern": "objection",
+   "source": "raw172_H4, cold open 'NO TACTICAL STRAPS'",
+   "products": [
+    "Hobo Bag",
+    "Hobo Bag 3-Piece Set"
+   ],
+   "picture": [
+    "worn",
+    "walking"
+   ],
+   "voice": "any",
+   "use": [
+    "story",
+    "label"
+   ],
+   "note": "a statement about the bag, true for anyone; the Hobo 2.0's facts say 'security', not 'anti-theft': for it, 'It doesn't look like a security bag. That's the point.'"
+  },
+  {
+   "id": "w15",
+   "text": "I almost didn't buy this because I'm 44, and I thought it was too flashy.",
+   "pattern": "confession",
+   "source": "c9_V2 'HappyWrong' (Kate Creatives, Vintage: ROAS 2.84, CPA $22.6); its first line",
+   "products": [
+    "Vintage Bag"
+   ],
+   "picture": [
+    "handheld"
+   ],
+   "voice": "creator",
+   "use": [
+    "raw"
+   ],
+   "note": "15 words, the speaker's own age: as the RAW only (never 'women your age' to the viewer)"
+  },
+  {
+   "id": "w16",
+   "text": "I've never been so happy to be wrong.",
+   "pattern": "confession",
+   "source": "c9_V2, cold open 'HAPPY TO BE WRONG'",
+   "products": [
+    "Vintage Bag"
+   ],
+   "picture": [
+    "handheld"
+   ],
+   "voice": "creator",
+   "use": [
+    "raw",
+    "brief"
+   ]
+  },
+  {
+   "id": "w17",
+   "text": "My old bag was one big black hole.",
+   "pattern": "confession",
+   "source": "raw139_H4 (MAX-139-H4: $2,406, ROAS 2.72), cold open 'SOUND FAMILIAR?'",
+   "products": [
+    "Hobo Bag"
+   ],
+   "picture": [
+    "inside",
+    "packing"
+   ],
+   "voice": "creator",
+   "use": [
+    "raw",
+    "brief"
+   ]
+  },
+  {
+   "id": "w18",
+   "text": "Most bags look terrible after a year. Mine looks better after a decade.",
+   "pattern": "proof",
+   "source": "raw94_H4 (MAX-94-H4: ROAS 3.84, CPA $22.5), cold open '10 YEARS LATER'",
+   "products": [
+    "Hobo Bag"
+   ],
+   "picture": [
+    "handheld"
+   ],
+   "voice": "creator",
+   "use": [
+    "raw"
+   ],
+   "note": "Susan"
+  },
+  {
+   "id": "w19",
+   "text": "No more dumping your entire bag out just to find your keys.",
+   "pattern": "moment",
+   "source": "raw94_H4, cold open 'NO MORE DIGGING'",
+   "products": [
+    "Hobo Bag",
+    "Hobo Bag 3-Piece Set"
+   ],
+   "picture": [
+    "packing",
+    "inside"
+   ],
+   "voice": "any",
+   "use": [
+    "story",
+    "label",
+    "raw"
+   ],
+   "note": "'you' form, true for anyone"
+  },
+  {
+   "id": "w20",
+   "text": "I'm closing my workshop after 30 years.",
+   "pattern": "maker",
+   "source": "raw94_H4, first line (Susan)",
+   "products": [
+    "Hobo Bag"
+   ],
+   "picture": [
+    "handheld"
+   ],
+   "voice": "creator",
+   "use": [
+    "raw"
+   ],
+   "note": "Susan's story: her RAWs only, never a new claim"
+  },
+  {
+   "id": "w21",
+   "text": "This is the most organized bag I've ever owned.",
+   "pattern": "proof",
+   "source": "raw142_H1, its first line: the 'most organized bag' long runner (a creator, 49 days live in the Ad Library on 2026-12-07; Julian's $150k ad)",
+   "products": [
+    "Hobo Bag"
+   ],
+   "picture": [
+    "inside",
+    "packing"
+   ],
+   "voice": "creator",
+   "use": [
+    "raw",
+    "brief"
+   ]
+  },
+  {
+   "id": "w22",
+   "text": "Okay, I have two non-negotiables for a bag.",
+   "pattern": "curiosity",
+   "source": "Ad Library long runner, 3-Piece Set 'times three' (a creator, 44 days live)",
+   "products": [
+    "Hobo Bag 3-Piece Set"
+   ],
+   "picture": [
+    "handheld"
+   ],
+   "voice": "creator",
+   "use": [
+    "raw",
+    "brief"
+   ],
+   "note": "the RAW goes on: 'She has to be cute and she has to actually do her job.'"
+  },
+  {
+   "id": "w23",
+   "text": "Too flashy for me. I've said that to myself for years.",
+   "pattern": "objection",
+   "source": "Ad Library long runner, Vintage (an older customer, 68 days live)",
+   "products": [
+    "Vintage Bag"
+   ],
+   "picture": [
+    "handheld"
+   ],
+   "voice": "creator",
+   "use": [
+    "raw"
+   ]
+  },
+  {
+   "id": "w24",
+   "text": "Can I open it? This is what I wanted.",
+   "pattern": "reaction",
+   "source": "testi_black (a customer's unboxing)",
+   "products": [
+    "Hobo Bag"
+   ],
+   "picture": [
+    "handheld",
+    "zip_hand"
+   ],
+   "voice": "creator",
+   "use": [
+    "raw",
+    "brief"
+   ]
+  },
+  {
+   "id": "w25",
+   "text": "So I have this great new purse that I just got.",
+   "pattern": "reaction",
+   "source": "vin_becky_testimony (a customer, Vintage)",
+   "products": [
+    "Vintage Bag"
+   ],
+   "picture": [
+    "handheld"
+   ],
+   "voice": "creator",
+   "use": [
+    "raw",
+    "brief"
+   ]
+  },
+  {
+   "id": "w26",
+   "text": "Same bag, every day, still going strong.",
+   "pattern": "proof",
+   "source": "raw198_H5, cold open 'SAME BAG, EVERY DAY' (Susan)",
+   "products": [
+    "Hobo Bag"
+   ],
+   "picture": [
+    "worn"
+   ],
+   "voice": "creator",
+   "use": [
+    "raw"
+   ]
+  },
+  {
+   "id": "w27",
+   "text": "If a lipstick leaks, it ruins one pocket, not the whole bag.",
+   "pattern": "proof",
+   "source": "raw290_H5 (#1 ad), the body's line on the compartments",
+   "products": [
+    "Hobo Bag",
+    "Hobo Bag 3-Piece Set"
+   ],
+   "picture": [
+    "inside",
+    "packing"
+   ],
+   "voice": "any",
+   "use": [
+    "story",
+    "label"
+   ],
+   "note": "a 'you' fact: the compartments"
+  },
+  {
+   "id": "w28",
+   "text": "No more digging around like a raccoon for your keys.",
+   "pattern": "moment",
+   "source": "raw339_H5, the body ('so you're not digging around like a raccoon every time you need your keys')",
+   "products": [
+    "Hobo Bag",
+    "Hobo Bag 3-Piece Set"
+   ],
+   "picture": [
+    "packing",
+    "inside"
+   ],
+   "voice": "any",
+   "use": [
+    "story",
+    "label"
+   ]
+  },
+  {
+   "id": "w29",
+   "text": "The bag your daughter won't give back.",
+   "pattern": "family",
+   "source": "290-H5's headline (A$27.8k, ROAS 2.20)",
+   "products": [
+    "any"
+   ],
+   "picture": [
+    "worn",
+    "walking"
+   ],
+   "voice": "any",
+   "use": [
+    "label",
+    "static"
+   ],
+   "note": "a headline / label; spoken, use 'Careful, your daughter will want this one.'"
+  },
+  {
+   "id": "w30",
+   "text": "Don't pay full price. It's 50% off.",
+   "pattern": "money",
+   "source": "339-H5's headline",
+   "products": [
+    "Hobo Bag",
+    "Hobo 2.0",
+    "Vintage Bag"
+   ],
+   "picture": [
+    "handheld"
+   ],
+   "voice": "any",
+   "use": [
+    "closer",
+    "label",
+    "static"
+   ],
+   "note": "the offer: closers and statics only (no story hook opens on the sale)"
+  },
+  {
+   "id": "w31",
+   "text": "Four reasons not to buy this.",
+   "pattern": "objection",
+   "source": "368-H3 (3-Piece Set: ROAS 2.86)",
+   "products": [
+    "any"
+   ],
+   "picture": [
+    "zip_hand",
+    "handheld"
+   ],
+   "voice": "any",
+   "use": [
+    "story",
+    "closer",
+    "label"
+   ],
+   "note": "the count must be the video's numbered chapters (four)"
+  },
+  {
+   "id": "w32",
+   "text": "Every woman I see rushing through an airport needs this bag.",
+   "pattern": "moment",
+   "source": "raw350_H2 'Five Reasons to Travel With This Bag' (Hobo 2.0); its first line",
+   "products": [
+    "Hobo 2.0"
+   ],
+   "picture": [
+    "handheld"
+   ],
+   "voice": "creator",
+   "use": [
+    "raw",
+    "brief"
+   ],
+   "note": "the RAW goes on: 'Here are five reasons why.'"
+  },
+  {
+   "id": "w33",
+   "text": "Five reasons to travel with this bag.",
+   "pattern": "proof",
+   "source": "350-H2 (Hobo 2.0)",
+   "products": [
+    "Hobo 2.0",
+    "Hobo Bag"
+   ],
+   "picture": [
+    "packing",
+    "pocket"
+   ],
+   "voice": "any",
+   "use": [
+    "story",
+    "label"
+   ],
+   "note": "five numbered chapters"
+  },
+  {
+   "id": "w34",
+   "text": "50% off, no code needed.",
+   "pattern": "money",
+   "source": "a 3.18 ROAS winner",
+   "products": [
+    "Hobo Bag",
+    "Hobo 2.0",
+    "Vintage Bag"
+   ],
+   "picture": [
+    "handheld"
+   ],
+   "voice": "any",
+   "use": [
+    "closer",
+    "label",
+    "static"
+   ]
+  },
+  {
+   "id": "w35",
+   "text": "The most organized bag yet.",
+   "pattern": "proof",
+   "source": "a winner's headline ('The Most Organized Bag Yet')",
+   "products": [
+    "Hobo Bag",
+    "Hobo Bag 3-Piece Set"
+   ],
+   "picture": [
+    "inside",
+    "packing"
+   ],
+   "voice": "any",
+   "use": [
+    "story",
+    "label",
+    "static"
+   ]
+  },
+  {
+   "id": "w36",
+   "text": "Yes, the zip locks.",
+   "pattern": "proof",
+   "source": "B017 S04 native (Hobo 2.0: ROAS 2.46, 21 purchases)",
+   "products": [
+    "Hobo 2.0"
+   ],
+   "picture": [
+    "lock",
+    "zip_hand"
+   ],
+   "voice": "any",
+   "use": [
+    "story",
+    "label",
+    "static"
+   ],
+   "note": "our own best static's line"
+  },
+  {
+   "id": "r01",
+   "text": "Wait, how many pockets does this thing have?",
+   "pattern": "reaction",
+   "source": "reviews 10 + 12 ('other zipper compartments', 'lots of pockets')",
+   "products": [
+    "any"
+   ],
+   "picture": [
+    "inside",
+    "pocket"
+   ],
+   "voice": "any",
+   "use": [
+    "story",
+    "label"
+   ]
+  },
+  {
+   "id": "r02",
+   "text": "How does all of this fit in there?",
+   "pattern": "curiosity",
+   "source": "review 10 ('It holds many things')",
+   "products": [
+    "any"
+   ],
+   "picture": [
+    "packing",
+    "inside"
+   ],
+   "voice": "any",
+   "use": [
+    "story",
+    "label"
+   ]
+  },
+  {
+   "id": "r03",
+   "text": "Getting this for your daughter, or for you?",
+   "pattern": "family",
+   "source": "review 9 ('Got this bag for my daughter for Christmas and she adores it')",
+   "products": [
+    "any"
+   ],
+   "picture": [
+    "worn",
+    "walking"
+   ],
+   "voice": "any",
+   "use": [
+    "story",
+    "label",
+    "static"
+   ]
+  },
+  {
+   "id": "r04",
+   "text": "Buying one for a friend too?",
+   "pattern": "family",
+   "source": "review 7 ('Already bought for friends')",
+   "products": [
+    "any"
+   ],
+   "picture": [
+    "packing",
+    "pouch"
+   ],
+   "voice": "any",
+   "use": [
+    "story",
+    "label"
+   ]
+  },
+  {
+   "id": "r05",
+   "text": "Does this bag look expensive to you?",
+   "pattern": "objection",
+   "source": "review 8 ('Looks expensive but price was so nice')",
+   "products": [
+    "Hobo Bag",
+    "Hobo 2.0",
+    "Hobo Bag 3-Piece Set"
+   ],
+   "picture": [
+    "worn",
+    "walking"
+   ],
+   "voice": "any",
+   "use": [
+    "story",
+    "label"
+   ]
+  },
+  {
+   "id": "r06",
+   "text": "Where did you get that bag?",
+   "pattern": "overheard",
+   "source": "review 12 ('I've received so many compliments')",
+   "products": [
+    "any"
+   ],
+   "picture": [
+    "worn",
+    "walking"
+   ],
+   "voice": "any",
+   "use": [
+    "story",
+    "label",
+    "static"
+   ],
+   "note": "the question a stranger asks"
+  },
+  {
+   "id": "r07",
+   "text": "Traveling solo? Your cards stay zipped against you.",
+   "pattern": "moment",
+   "source": "review 11, Sarah M. ('I travel solo a lot ... lockable zippers and RFID lining')",
+   "products": [
+    "Hobo 2.0"
+   ],
+   "picture": [
+    "pocket",
+    "zip_hand"
+   ],
+   "voice": "any",
+   "use": [
+    "story",
+    "label"
+   ]
+  },
+  {
+   "id": "r08",
+   "text": "Is this your travel bag or your everyday bag?",
+   "pattern": "curiosity",
+   "source": "review 6 ('The best bag for travel and every day use')",
+   "products": [
+    "any"
+   ],
+   "picture": [
+    "worn",
+    "walking"
+   ],
+   "voice": "any",
+   "use": [
+    "story",
+    "label"
+   ]
+  },
+  {
+   "id": "r09",
+   "text": "Is that strap actually comfortable all day?",
+   "pattern": "objection",
+   "source": "review 2 ('the strong strap is super comfortable')",
+   "products": [
+    "Hobo Bag",
+    "Hobo 2.0",
+    "Hobo Bag 3-Piece Set",
+    "Slouchy Soft 3-Piece Set"
+   ],
+   "picture": [
+    "strap",
+    "worn"
+   ],
+   "voice": "any",
+   "use": [
+    "story",
+    "label"
+   ]
+  },
+  {
+   "id": "r10",
+   "text": "Digging through your purse again?",
+   "pattern": "moment",
+   "source": "the category's reviews ('No more digging through my purse')",
+   "products": [
+    "any"
+   ],
+   "picture": [
+    "packing",
+    "inside"
+   ],
+   "voice": "any",
+   "use": [
+    "story",
+    "label"
+   ]
+  },
+  {
+   "id": "r11",
+   "text": "Does your travel bag make you look like a tourist?",
+   "pattern": "objection",
+   "source": "the category's reviews ('I just don't want to look like an easy mark', 'neon-signed me as a tourist')",
+   "products": [
+    "Hobo 2.0",
+    "Hobo Bag"
+   ],
+   "picture": [
+    "worn",
+    "walking"
+   ],
+   "voice": "any",
+   "use": [
+    "story",
+    "label"
+   ],
+   "note": "the Hobo 2.0's real hook: a security bag that looks like a handbag"
+  },
+  {
+   "id": "r12",
+   "text": "Packed metro, and your zips are locked.",
+   "pattern": "moment",
+   "source": "the category's reviews ('The locking zipper was great, I felt safe, even on the Metro')",
+   "products": [
+    "Hobo 2.0"
+   ],
+   "picture": [
+    "lock",
+    "worn"
+   ],
+   "voice": "any",
+   "use": [
+    "story",
+    "label"
+   ]
+  },
+  {
+   "id": "n01",
+   "text": "On a busy street, someone bumps right into you.",
+   "pattern": "moment",
+   "source": "new (owner 2026-12-23: the bump on the street, then Susan's story)",
+   "products": [
+    "Hobo Bag",
+    "Hobo 2.0",
+    "Hobo Bag 3-Piece Set",
+    "Slouchy Soft 3-Piece Set"
+   ],
+   "picture": [
+    "walking",
+    "street"
+   ],
+   "voice": "any",
+   "use": [
+    "story",
+    "label"
+   ],
+   "note": "the street walk is library footage (street+walking); the bump itself is one AI clip at most"
+  },
+  {
+   "id": "n02",
+   "text": "Did that guy just bump into you on purpose?",
+   "pattern": "overheard",
+   "source": "new (the bump)",
+   "products": [
+    "Hobo Bag",
+    "Hobo 2.0",
+    "Hobo Bag 3-Piece Set",
+    "Slouchy Soft 3-Piece Set"
+   ],
+   "picture": [
+    "walking",
+    "street"
+   ],
+   "voice": "any",
+   "use": [
+    "story",
+    "label"
+   ]
+  },
+  {
+   "id": "n03",
+   "text": "A guy just bumped right into me, and my bag was still zipped.",
+   "pattern": "confession",
+   "source": "new (the bump, for a real creator)",
+   "products": [
+    "Hobo Bag",
+    "Hobo 2.0",
+    "Hobo Bag 3-Piece Set",
+    "Slouchy Soft 3-Piece Set"
+   ],
+   "picture": [
+    "walking",
+    "street"
+   ],
+   "voice": "creator",
+   "use": [
+    "brief"
+   ]
+  },
+  {
+   "id": "n04",
+   "text": "Someone bumps into you, and your bag's still zipped.",
+   "pattern": "moment",
+   "source": "new (the bump)",
+   "products": [
+    "Hobo Bag",
+    "Hobo 2.0",
+    "Hobo Bag 3-Piece Set",
+    "Slouchy Soft 3-Piece Set"
+   ],
+   "picture": [
+    "walking",
+    "side_zip"
+   ],
+   "voice": "any",
+   "use": [
+    "story",
+    "label"
+   ]
+  },
+  {
+   "id": "n05",
+   "text": "Your keys are at the bottom again, aren't they?",
+   "pattern": "moment",
+   "source": "new",
+   "products": [
+    "any"
+   ],
+   "picture": [
+    "packing",
+    "inside"
+   ],
+   "voice": "any",
+   "use": [
+    "story",
+    "label"
+   ]
+  },
+  {
+   "id": "n06",
+   "text": "Your phone's ringing somewhere in that bag again.",
+   "pattern": "moment",
+   "source": "new",
+   "products": [
+    "any"
+   ],
+   "picture": [
+    "packing",
+    "pocket"
+   ],
+   "voice": "any",
+   "use": [
+    "story",
+    "label"
+   ]
+  },
+  {
+   "id": "n07",
+   "text": "Coffee in one hand, and you still can't find your keys.",
+   "pattern": "moment",
+   "source": "new",
+   "products": [
+    "any"
+   ],
+   "picture": [
+    "packing",
+    "side_zip"
+   ],
+   "voice": "any",
+   "use": [
+    "story",
+    "label"
+   ]
+  },
+  {
+   "id": "n08",
+   "text": "Hands full at the checkout, and now you need your card.",
+   "pattern": "moment",
+   "source": "new",
+   "products": [
+    "Hobo Bag",
+    "Hobo 2.0",
+    "Hobo Bag 3-Piece Set"
+   ],
+   "picture": [
+    "pocket",
+    "zip_hand"
+   ],
+   "voice": "any",
+   "use": [
+    "story",
+    "label"
+   ]
+  },
+  {
+   "id": "n09",
+   "text": "Toss it on the car seat, and it stays shut.",
+   "pattern": "moment",
+   "source": "new",
+   "products": [
+    "Hobo Bag",
+    "Vintage Bag"
+   ],
+   "picture": [
+    "placed",
+    "car"
+   ],
+   "voice": "any",
+   "use": [
+    "label"
+   ],
+   "note": "the car-seat clips show the bag placed: a label over the scene, not a story hook's opening picture"
+  },
+  {
+   "id": "n10",
+   "text": "Your bag's hanging on the chair behind you again.",
+   "pattern": "moment",
+   "source": "new",
+   "products": [
+    "Hobo 2.0",
+    "Hobo Bag"
+   ],
+   "picture": [
+    "tie",
+    "placed"
+   ],
+   "voice": "any",
+   "use": [
+    "story",
+    "label"
+   ]
+  },
+  {
+   "id": "n11",
+   "text": "Leaving the house with your arms full again?",
+   "pattern": "moment",
+   "source": "new",
+   "products": [
+    "any"
+   ],
+   "picture": [
+    "worn",
+    "walking"
+   ],
+   "voice": "any",
+   "use": [
+    "story",
+    "label"
+   ]
+  },
+  {
+   "id": "n12",
+   "text": "Stuck digging at the front door again?",
+   "pattern": "moment",
+   "source": "new",
+   "products": [
+    "any"
+   ],
+   "picture": [
+    "side_zip",
+    "zip_hand"
+   ],
+   "voice": "any",
+   "use": [
+    "story",
+    "label"
+   ],
+   "note": "front door: the keys come out of the side zip"
+  },
+  {
+   "id": "n13",
+   "text": "Car keys in your hand before you reach the car.",
+   "pattern": "moment",
+   "source": "new",
+   "products": [
+    "Hobo Bag",
+    "Hobo 2.0",
+    "Hobo Bag 3-Piece Set"
+   ],
+   "picture": [
+    "side_zip",
+    "zip_hand"
+   ],
+   "voice": "any",
+   "use": [
+    "story",
+    "label"
+   ]
+  },
+  {
+   "id": "n14",
+   "text": "Arms full of groceries, bag still on your shoulder.",
+   "pattern": "moment",
+   "source": "new",
+   "products": [
+    "any"
+   ],
+   "picture": [
+    "worn",
+    "strap"
+   ],
+   "voice": "any",
+   "use": [
+    "story",
+    "label"
+   ]
+  },
+  {
+   "id": "n15",
+   "text": "The keys are always at the very bottom.",
+   "pattern": "moment",
+   "source": "new",
+   "products": [
+    "any"
+   ],
+   "picture": [
+    "packing",
+    "inside"
+   ],
+   "voice": "any",
+   "use": [
+    "story",
+    "label"
+   ]
+  },
+  {
+   "id": "n16",
+   "text": "Whatever you do, don't show your daughter this bag.",
+   "pattern": "family",
+   "source": "new (after 290-H5's first line, in 'you' form)",
+   "products": [
+    "any"
+   ],
+   "picture": [
+    "worn",
+    "walking"
+   ],
+   "voice": "any",
+   "use": [
+    "story",
+    "label"
+   ]
+  },
+  {
+   "id": "n17",
+   "text": "Careful, your daughter will want this one.",
+   "pattern": "family",
+   "source": "new (after 290-H5)",
+   "products": [
+    "any"
+   ],
+   "picture": [
+    "worn",
+    "walking"
+   ],
+   "voice": "any",
+   "use": [
+    "story",
+    "label"
+   ]
+  },
+  {
+   "id": "n18",
+   "text": "Mom, where did you get that bag?",
+   "pattern": "overheard",
+   "source": "new (after 147-H1's overheard question)",
+   "products": [
+    "any"
+   ],
+   "picture": [
+    "worn",
+    "walking"
+   ],
+   "voice": "any",
+   "use": [
+    "story",
+    "label"
+   ]
+  },
+  {
+   "id": "n19",
+   "text": "Called it a mom bag, and now she's borrowing it?",
+   "pattern": "family",
+   "source": "new (after 290-H5)",
+   "products": [
+    "any"
+   ],
+   "picture": [
+    "worn",
+    "walking"
+   ],
+   "voice": "any",
+   "use": [
+    "story",
+    "label"
+   ],
+   "note": "'she': a family story's daughter"
+  },
+  {
+   "id": "n20",
+   "text": "Grandma, how many pockets does this thing have?",
+   "pattern": "overheard",
+   "source": "new (after 121-H2's grandma dialogue)",
+   "products": [
+    "any"
+   ],
+   "picture": [
+    "inside",
+    "pocket"
+   ],
+   "voice": "any",
+   "use": [
+    "story",
+    "label"
+   ]
+  },
+  {
+   "id": "n21",
+   "text": "For your mom, or for you this time?",
+   "pattern": "family",
+   "source": "new (the gift season)",
+   "products": [
+    "any"
+   ],
+   "picture": [
+    "worn",
+    "pouch"
+   ],
+   "voice": "any",
+   "use": [
+    "story",
+    "label",
+    "static"
+   ]
+  },
+  {
+   "id": "n22",
+   "text": "Okay, I didn't think a handbag could be this organized.",
+   "pattern": "confession",
+   "source": "new (for a real creator)",
+   "products": [
+    "Hobo Bag",
+    "Hobo 2.0",
+    "Hobo Bag 3-Piece Set"
+   ],
+   "picture": [
+    "inside",
+    "packing"
+   ],
+   "voice": "creator",
+   "use": [
+    "brief"
+   ]
+  },
+  {
+   "id": "n23",
+   "text": "I bought it for the pockets. I kept it for the looks.",
+   "pattern": "confession",
+   "source": "new (for a real creator)",
+   "products": [
+    "Hobo Bag",
+    "Hobo 2.0",
+    "Hobo Bag 3-Piece Set"
+   ],
+   "picture": [
+    "worn",
+    "pocket"
+   ],
+   "voice": "creator",
+   "use": [
+    "brief"
+   ]
+  },
+  {
+   "id": "n24",
+   "text": "This is why I stopped carrying a tote.",
+   "pattern": "confession",
+   "source": "new (owner's example, for a real creator)",
+   "products": [
+    "any"
+   ],
+   "picture": [
+    "inside",
+    "packing"
+   ],
+   "voice": "creator",
+   "use": [
+    "brief"
+   ],
+   "note": "she shows her old tote: a tote must be on screen"
+  },
+  {
+   "id": "n25",
+   "text": "My keys have their own zip now, and I'm weirdly happy.",
+   "pattern": "confession",
+   "source": "new (for a real creator)",
+   "products": [
+    "Hobo Bag",
+    "Hobo 2.0",
+    "Hobo Bag 3-Piece Set"
+   ],
+   "picture": [
+    "side_zip",
+    "zip_hand"
+   ],
+   "voice": "creator",
+   "use": [
+    "brief"
+   ]
+  },
+  {
+   "id": "n26",
+   "text": "I didn't need a new bag. I just wanted my keys back.",
+   "pattern": "confession",
+   "source": "new (for a real creator)",
+   "products": [
+    "any"
+   ],
+   "picture": [
+    "packing",
+    "inside"
+   ],
+   "voice": "creator",
+   "use": [
+    "brief"
+   ]
+  },
+  {
+   "id": "n27",
+   "text": "Okay, I'll admit it. I bought this for the back pocket.",
+   "pattern": "confession",
+   "source": "new (for a real creator)",
+   "products": [
+    "Hobo Bag",
+    "Hobo 2.0",
+    "Hobo Bag 3-Piece Set"
+   ],
+   "picture": [
+    "pocket",
+    "zip_hand"
+   ],
+   "voice": "creator",
+   "use": [
+    "brief"
+   ]
+  },
+  {
+   "id": "n28",
+   "text": "Honestly, I thought security bags all looked like hiking gear.",
+   "pattern": "objection",
+   "source": "new (for a real creator; docs/research/2026-11-all-time-best-ad.md: 'look like tourist gear')",
+   "products": [
+    "Hobo 2.0"
+   ],
+   "picture": [
+    "worn",
+    "walking"
+   ],
+   "voice": "creator",
+   "use": [
+    "brief"
+   ]
+  },
+  {
+   "id": "n29",
+   "text": "It doesn't look like a security bag. That's the point.",
+   "pattern": "objection",
+   "source": "new (after 172-H4 'nobody would ever guess')",
+   "products": [
+    "Hobo 2.0"
+   ],
+   "picture": [
+    "worn",
+    "walking"
+   ],
+   "voice": "any",
+   "use": [
+    "story",
+    "label"
+   ]
+  },
+  {
+   "id": "n30",
+   "text": "Yes, it's a security bag. No, it doesn't look like one.",
+   "pattern": "objection",
+   "source": "new (after B017's 'Yes, the zip locks.')",
+   "products": [
+    "Hobo 2.0"
+   ],
+   "picture": [
+    "worn",
+    "lock"
+   ],
+   "voice": "any",
+   "use": [
+    "story",
+    "label"
+   ]
+  },
+  {
+   "id": "n31",
+   "text": "Looks like a designer bag, without a logo anywhere.",
+   "pattern": "objection",
+   "source": "raw339_H5 ('it looks like a designer bag without a flashy logo on it')",
+   "products": [
+    "Hobo Bag",
+    "Hobo Bag 3-Piece Set"
+   ],
+   "picture": [
+    "worn",
+    "walking"
+   ],
+   "voice": "any",
+   "use": [
+    "label",
+    "static"
+   ],
+   "note": "names nothing to see: a label or a static line, not a spoken hook"
+  },
+  {
+   "id": "n32",
+   "text": "Wait, this bag has a pocket on the back?",
+   "pattern": "reaction",
+   "source": "new",
+   "products": [
+    "Hobo Bag",
+    "Hobo 2.0",
+    "Hobo Bag 3-Piece Set"
+   ],
+   "picture": [
+    "pocket",
+    "zip_hand"
+   ],
+   "voice": "any",
+   "use": [
+    "story",
+    "label"
+   ]
+  },
+  {
+   "id": "n33",
+   "text": "Okay, what is this little strap for?",
+   "pattern": "reaction",
+   "source": "new",
+   "products": [
+    "Hobo 2.0"
+   ],
+   "picture": [
+    "tie",
+    "strap"
+   ],
+   "voice": "any",
+   "use": [
+    "story",
+    "label"
+   ],
+   "note": "the table strap"
+  },
+  {
+   "id": "n34",
+   "text": "Why does a handbag have a strap for your chair?",
+   "pattern": "curiosity",
+   "source": "new",
+   "products": [
+    "Hobo 2.0"
+   ],
+   "picture": [
+    "tie",
+    "placed"
+   ],
+   "voice": "any",
+   "use": [
+    "story",
+    "label"
+   ]
+  },
+  {
+   "id": "n35",
+   "text": "Hold on, there's a zip on each side?",
+   "pattern": "reaction",
+   "source": "new",
+   "products": [
+    "Hobo Bag",
+    "Hobo 2.0",
+    "Hobo Bag 3-Piece Set"
+   ],
+   "picture": [
+    "side_zip",
+    "zip_hand"
+   ],
+   "voice": "any",
+   "use": [
+    "story",
+    "label"
+   ]
+  },
+  {
+   "id": "n36",
+   "text": "There's a pocket on this bag you'd never find.",
+   "pattern": "curiosity",
+   "source": "new",
+   "products": [
+    "Hobo Bag",
+    "Hobo 2.0",
+    "Hobo Bag 3-Piece Set"
+   ],
+   "picture": [
+    "pocket",
+    "zip_hand"
+   ],
+   "voice": "any",
+   "use": [
+    "story",
+    "label"
+   ]
+  },
+  {
+   "id": "n37",
+   "text": "Nobody notices this zip until they need it.",
+   "pattern": "curiosity",
+   "source": "new",
+   "products": [
+    "Hobo Bag",
+    "Hobo 2.0",
+    "Hobo Bag 3-Piece Set"
+   ],
+   "picture": [
+    "side_zip",
+    "zip_hand"
+   ],
+   "voice": "any",
+   "use": [
+    "story",
+    "label"
+   ]
+  },
+  {
+   "id": "n38",
+   "text": "Okay, that zip sound is so satisfying.",
+   "pattern": "reaction",
+   "source": "new",
+   "products": [
+    "Hobo Bag",
+    "Hobo 2.0",
+    "Hobo Bag 3-Piece Set",
+    "Slouchy Soft 3-Piece Set"
+   ],
+   "picture": [
+    "zip_hand",
+    "zip"
+   ],
+   "voice": "any",
+   "use": [
+    "story",
+    "label"
+   ],
+   "note": "a proof shot with the clip's own sound"
+  },
+  {
+   "id": "n39",
+   "text": "Oh, it snaps shut. With one hand.",
+   "pattern": "reaction",
+   "source": "new",
+   "products": [
+    "Vintage Bag"
+   ],
+   "picture": [
+    "snap",
+    "handheld"
+   ],
+   "voice": "any",
+   "use": [
+    "story",
+    "label"
+   ]
+  },
+  {
+   "id": "n40",
+   "text": "That little click when it shuts, though.",
+   "pattern": "reaction",
+   "source": "new",
+   "products": [
+    "Vintage Bag"
+   ],
+   "picture": [
+    "snap",
+    "handheld"
+   ],
+   "voice": "any",
+   "use": [
+    "story",
+    "label"
+   ]
+  },
+  {
+   "id": "n41",
+   "text": "Your keys don't touch your phone in here.",
+   "pattern": "proof",
+   "source": "new (after raw290_H5 'the keys don't touch the phone')",
+   "products": [
+    "Hobo Bag",
+    "Hobo 2.0",
+    "Hobo Bag 3-Piece Set"
+   ],
+   "picture": [
+    "inside",
+    "pocket"
+   ],
+   "voice": "any",
+   "use": [
+    "story",
+    "label"
+   ]
+  },
+  {
+   "id": "n42",
+   "text": "Rushing through the airport, and where's your passport?",
+   "pattern": "moment",
+   "source": "new (after raw350_H2's airport opening)",
+   "products": [
+    "Hobo 2.0"
+   ],
+   "picture": [
+    "pocket",
+    "packing"
+   ],
+   "voice": "any",
+   "use": [
+    "story",
+    "label"
+   ]
+  },
+  {
+   "id": "n43",
+   "text": "Your passport goes in the back, against you.",
+   "pattern": "moment",
+   "source": "new (the travel angle)",
+   "products": [
+    "Hobo 2.0"
+   ],
+   "picture": [
+    "pocket",
+    "packing"
+   ],
+   "voice": "any",
+   "use": [
+    "story",
+    "label"
+   ]
+  },
+  {
+   "id": "n44",
+   "text": "Careful where you hang your bag at a cafe.",
+   "pattern": "warning",
+   "source": "new (UK travel advice: keep belongings close in restaurants)",
+   "products": [
+    "Hobo 2.0",
+    "Hobo Bag"
+   ],
+   "picture": [
+    "tie",
+    "placed"
+   ],
+   "voice": "any",
+   "use": [
+    "story",
+    "label"
+   ]
+  },
+  {
+   "id": "n45",
+   "text": "Whatever you do, don't put your cards in the front pocket.",
+   "pattern": "warning",
+   "source": "new (travel advice: valuables close to the body)",
+   "products": [
+    "Hobo Bag",
+    "Hobo 2.0",
+    "Hobo Bag 3-Piece Set"
+   ],
+   "picture": [
+    "pocket",
+    "zip_hand"
+   ],
+   "voice": "any",
+   "use": [
+    "story",
+    "label"
+   ]
+  },
+  {
+   "id": "n46",
+   "text": "Still paying full price for handbags?",
+   "pattern": "money",
+   "source": "new (after 339-H5's 'don't make the mistake I just made': she paid full price)",
+   "products": [
+    "Hobo Bag",
+    "Hobo 2.0",
+    "Vintage Bag"
+   ],
+   "picture": [
+    "handheld"
+   ],
+   "voice": "any",
+   "use": [
+    "closer",
+    "label"
+   ]
+  },
+  {
+   "id": "n47",
+   "text": "Half price, and it still comes with the wallet.",
+   "pattern": "money",
+   "source": "new (the offer)",
+   "products": [
+    "Hobo Bag",
+    "Hobo 2.0"
+   ],
+   "picture": [
+    "pouch",
+    "handheld"
+   ],
+   "voice": "any",
+   "use": [
+    "closer",
+    "label",
+    "static"
+   ]
+  },
+  {
+   "id": "n48",
+   "text": "No code to type, it's already half off.",
+   "pattern": "money",
+   "source": "new (after '50% Off, No Code Needed')",
+   "products": [
+    "Hobo Bag",
+    "Hobo 2.0",
+    "Vintage Bag"
+   ],
+   "picture": [
+    "handheld"
+   ],
+   "voice": "any",
+   "use": [
+    "closer",
+    "label",
+    "static"
+   ]
+  }
+ ]
+}

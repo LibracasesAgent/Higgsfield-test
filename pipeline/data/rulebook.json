@@ -1,6 +1,6 @@
 {
   "_help": "The machine half of docs/RULEBOOK.md: what pipeline/playbook_check.py enforces on every hook, spoken line, static's words and ad copy line, and the targets the weekly review measures against. EDIT THIS FILE after a weekly performance review (or run `python3 pipeline/weekly_review.py add ...`): a new banned phrase, a phrase that won, a changed target. Every rule has `why` (who said it, when, the evidence) and `level`: `hard` stops `ideas.py check` / `plan` (exit 2), `soft` is a warning in the plan output and the run report. Patterns are case-insensitive Python regexes matched on whole words. Keep the change log at the bottom: one line per meeting.",
-  "version": "2026-12-18",
+  "version": "2026-12-23",
   "kpi": {
     "_help": "Targets the weekly review (weekly_review.py report) compares every ad against. Hook rate = 3-second video plays / impressions; hold rate = ThruPlays / 3-second plays; Meta's own columns.",
     "hook_rate": {
@@ -115,8 +115,8 @@
         "id": "number",
         "name": "A number of specific things",
         "rx": "^(?:\\d+|one|two|three|four|five|six|seven)\\b|\\b(?:\\d+|two|three|four|five) (?:things|reasons|ways|mistakes|signs|places|pockets|zips|seconds)\\b",
-        "example": "Three things this bag does that yours doesn't.",
-        "source": "Halbert: '7 Ways To Collect Your Unpaid Bills'; winners MAX-33-H5 ('3 reasons'), 139-H4 ('4 reasons')"
+        "example": "Four reasons not to buy this.",
+        "source": "Halbert: '7 Ways To Collect Your Unpaid Bills'; winners MAX-33-H5 ('3 reasons'), 139-H4 ('4 reasons'); 368-H3 'Four reasons not to buy this' (ROAS 2.86)"
       },
       {
         "id": "mistakes",
@@ -129,21 +129,21 @@
         "id": "warning",
         "name": "Before you buy / a warning",
         "rx": "^(?:before you|don't buy|do not buy|warning|careful|whatever you do|this is your (?:final|last) warning|don't say (?:nobody|no one|i didn't) (?:told|warned))\\b|\\bbefore you (?:buy|pay|click)\\b|^once (?:this|it)(?:'s| is) gone\\b|^don't (?:miss|pay full price|leave|wait)\\b",
-        "example": "Before you buy another handbag, look at its back.",
+        "example": "Whatever you do, don't show your daughter this bag.",
         "source": "winner 158-H2 ('Before you buy one of my bags, I need to warn you'); Halbert: 'Using A Lawyer May Be Dangerous To Your Wealth'; the 30-day winners 190 and 198 (Nov 2026, docs/research/2026-11-winners-30d.md): all ten openings are warnings, 'Once this is gone, I promise you it's gone' (190-H3, $19.9k) and 'Before you click buy, let me be completely honest' (198-H5)"
       },
       {
         "id": "contrast",
         "name": "Ordinary vs this / then vs now",
         "rx": "\\b(?:vs\\.?|versus|instead of|not like|unlike|ordinary|most bags|other bags|your old)\\b",
-        "example": "Most bags hang open in a crowd. Watch this one.",
+        "example": "Your old bag eats your keys. This one has a zip for them.",
         "source": "our only AI winner B017 P04 'ordinary bag vs the Hobo 2.0' (ROAS 2.97); Halbert: 'Don't Try This With Any Other Copier'"
       },
       {
         "id": "watch",
-        "name": "A command to watch a demo",
+        "name": "Look / see / listen: a demo said like a person (never 'Watch ...': banned in hooks 2026-12-23)",
         "rx": "^(?:watch|look|see|try|listen)\\b|\\bwatch (?:this|what|how)\\b",
-        "example": "Watch what one pull of this zip does.",
+        "example": "Listen to that zip.",
         "source": "Halbert: 'Throw Away Your Oars!'; the proof shot of every story video"
       },
       {
@@ -162,9 +162,9 @@
       },
       {
         "id": "truth",
-        "name": "The truth / what nobody tells you",
+        "name": "The real reason (said plainly; never 'The truth about' / 'what nobody tells you': banned in hooks 2026-12-23)",
         "rx": "\\b(?:truth about|nobody tells you|what everybody ought to know|the real reason|here's why|the reason)\\b",
-        "example": "The truth about big bags: they swallow your phone.",
+        "example": "The real reason your keys sink is one big open bag.",
         "source": "Halbert: 'The Truth About Getting Rich', 'What Everybody Ought To Know About ...'"
       },
       {
@@ -185,7 +185,7 @@
         "id": "who_else",
         "name": "Who else / for the woman who",
         "rx": "^(?:who else|for (?:the )?(?:woman|women|anyone|everyone) who|to (?:the )?(?:woman|women) who)\\b",
-        "example": "For the woman who changes bags before every plan.",
+        "example": "Who else has a bag that eats their keys?",
         "source": "Halbert: 'For The Woman Who Is Older Than She Looks', 'To Men Who Want To Quit Work Someday'"
       },
       {
@@ -210,13 +210,10 @@
         "finally",
         "new",
         "now",
-        "watch",
         "imagine",
-        "the truth about",
         "buyer's guide",
         "test drive",
         "show me",
-        "unlock",
         "remarkable",
         "timely",
         "just in time",
@@ -255,7 +252,15 @@
         "amazing",
         "incredible",
         "unbelievable",
-        "shocking"
+        "shocking",
+        "watch (as an opener)",
+        "the truth about",
+        "unlike most",
+        "what nobody tells you",
+        "effortless",
+        "seamless",
+        "elevate",
+        "unlock (as an opener)"
       ]
     },
     "spoken_3s_words": 12,
@@ -375,6 +380,118 @@
         "level": "soft",
         "where": "all",
         "why": "owner 2026-12-07 on the voice-test script: 'Where are your keys right now? Yeah...' reads like an AI script made into a video, not a believable continuous story: no self-answered questions, no filler openers (weekly review 2026-12-07)"
+      },
+      {
+        "id": "watch_command",
+        "rx": "\\bwatch(?:es|ing)?\\b",
+        "level": "hard",
+        "where": "hook",
+        "why": "owner 2026-12-23 on the B076-B078 hooks: 'not human-like ... very Claude kind of hooks that won't interest people': 'Watch two gold zips clip together on one of my last bags.' (B076 P01 H4), 'Watch your cards slip into a lining that blocks card scanners.' (B076 P02 H4). No real winner opens on 'Watch': open on the moment and let the picture show it (weekly review 2026-12-23)"
+      },
+      {
+        "id": "unlike_most",
+        "rx": "\\bunlike\\b",
+        "level": "hard",
+        "where": "hook",
+        "why": "owner 2026-12-23 on the B076-B078 hooks: 'not human-like ... very Claude kind of hooks that won't interest people': 'Unlike most security bags, this one looks good at dinner.' (B076 P02 H1): a copywriter's contrast; say the doubt the way a person does ('It doesn't look like a security bag. That's the point.') (weekly review 2026-12-23)"
+      },
+      {
+        "id": "truth_about",
+        "rx": "\\b(?:the (?:honest |real |ugly |simple )?truth about|what (?:nobody|no one) (?:tells|told) you|(?:nobody|no one) (?:ever )?(?:tells|told) you|(?:nobody|no one) talks about|the secret (?:to|of|behind))\\b",
+        "level": "hard",
+        "where": "hook",
+        "why": "owner 2026-12-23 on the B076-B078 hooks: 'not human-like ... very Claude kind of hooks that won't interest people': 'The truth about looking expensive: soft leather and gold zips.' (B078 P05 H1): a headline formula, not a thing anyone says (weekly review 2026-12-23)"
+      },
+      {
+        "id": "rhetorical_question_opener",
+        "rx": "^(?:so,? |okay,? |but )?(?:think|thought|still think|you think|ever (?:wonder(?:ed)?|notice(?:d)?|wish(?:ed)?|feel like)|did you know|would you (?:ever )?(?:guess|believe)|can you guess|guess (?:what|which)|what if i told you|know someone|raise your hand if)\\b",
+        "level": "hard",
+        "where": "hook",
+        "why": "owner 2026-12-23 on the B076-B078 hooks: 'not human-like ... very Claude kind of hooks that won't interest people': 'Think a bag needs a designer name to look expensive?' (B078 P05 H2), 'Thought a safe bag had to look like travel gear?' (B078 P02 H1), 'Would you guess this soft handbag has a strap for your chair?' (B076 P02 H2), 'Ever wonder who makes the bag you carry every day?' (B077 P01 H3): a quiz the ad answers itself. Ask what a person really asks ('Mom, where did you get that bag?') (weekly review 2026-12-23)"
+      },
+      {
+        "id": "look_at_this_one",
+        "rx": "^(?:so,? )?(?:before you|if you|if your|when you|when your|next time you|unlike)\\b[^.?!]{0,80}[,.?!]\\s+(?:so |then |just |now )?(?:look at|take a look at|check out|check|see|hold|feel|try|meet|hear|consider)\\b|[.?!]\\s+(?:look at|take a look at|check out|check|see|hold|meet|hear|consider) (?:this|these|its|the (?:back|inside|side|front|zip|strap)\\b|why)\\b",
+        "level": "hard",
+        "where": "hook",
+        "why": "owner 2026-12-23 on the B076-B078 hooks: 'not human-like ... very Claude kind of hooks that won't interest people': 'Before you write off security bags, look at this one.' (B076 P02 H3), 'Before you fly home, check the back of this bag.' (B076 P03 H3), 'If your wallet always sinks to the bottom, look at this bag.' (B077 P02 H2): the 'if / before X, look at this' template. The winners' warnings carry a person and a reason: 'Before you buy one of my bags, I need to warn you about something.' (158-H2) (weekly review 2026-12-23)"
+      },
+      {
+        "id": "heres_why_opener",
+        "rx": "^(?:so,? |okay,? )?here(?:'|’)?s (?:why|how|what|the thing|the deal|the secret|the trick)\\b",
+        "level": "hard",
+        "where": "hook",
+        "why": "owner 2026-12-23 on the B076-B078 hooks: 'not human-like ... very Claude kind of hooks that won't interest people': 'Here's why this small bag feels so organized inside.' (B077 P02 H1): an explainer's opener; open on the moment (weekly review 2026-12-23)"
+      },
+      {
+        "id": "colon_in_hook",
+        "rx": "(?<!pov)(?<!\\d):(?!\\d)|;",
+        "level": "hard",
+        "where": "hook",
+        "why": "owner 2026-12-23 on the B076-B078 hooks: 'not human-like ... very Claude kind of hooks that won't interest people': 'Car, cafe, shops, home: one bag, and everything stays in its place.' (B078 P01 H4), 'Soft leather, gold zips, even seams: no designer name needed.' (B078 P05 H4), 'Listen: I made this flap ...' (B077 P01 H4): nobody speaks a colon; written copy, lists and triads. A spoken hook is one or two plain sentences ('POV:' and clock times stay) (weekly review 2026-12-23)"
+      },
+      {
+        "id": "ai_opener",
+        "rx": "^(?:discover|experience|unlock|upgrade|elevate|transform|say goodbye to|calling all|ready (?:to|for)|picture this|fun fact|pro tip)\\b|\\bstop scrolling\\b|\\bstop what you(?:'|’)?re doing\\b",
+        "level": "hard",
+        "where": "hook",
+        "why": "owner 2026-12-23 on the B076-B078 hooks: 'not human-like ... very Claude kind of hooks that won't interest people': the stock openers of AI ad copy (Discover / Say goodbye to / Ready to / Picture this / Stop scrolling) (weekly review 2026-12-23)"
+      },
+      {
+        "id": "not_just_a_bag",
+        "rx": "\\b(?:more than just|not just|isn(?:'|’)?t just|not only) (?:a|an|another|any|your)\\b",
+        "level": "hard",
+        "where": "hook",
+        "why": "owner 2026-12-23 on the B076-B078 hooks: 'not human-like ... very Claude kind of hooks that won't interest people': 'It's not just a bag, it's ...': the most recognisable AI copy shape (weekly review 2026-12-23)"
+      },
+      {
+        "id": "whether_you",
+        "rx": "^whether\\b|\\bwhether you(?:(?:'|’)re| are)\\b",
+        "level": "hard",
+        "where": "hook",
+        "why": "owner 2026-12-23 on the B076-B078 hooks: 'not human-like ... very Claude kind of hooks that won't interest people': 'Whether you're commuting or traveling ...': a brochure line, no moment in it (weekly review 2026-12-23)"
+      },
+      {
+        "id": "ai_vocabulary",
+        "rx": "\\b(?:effortless(?:ly)?|seamless(?:ly)?|elevated?|curated|sleek|sophisticat\\w*|versatile|(?:perfect|everyday|essential|ultimate) companion|meets (?:function|style)|form and function|style and (?:function|substance)|desk to dinner|day to night)\\b",
+        "level": "soft",
+        "where": "hook",
+        "why": "owner 2026-12-23 on the B076-B078 hooks: 'not human-like ... very Claude kind of hooks that won't interest people': words people don't say about a handbag out loud (say what she does with it) (weekly review 2026-12-23)"
+      },
+      {
+        "id": "you_deserve",
+        "rx": "\\byou deserve\\b|\\btreat yourself\\b|\\bbecause you(?:(?:'|’)re| are) worth it\\b",
+        "level": "soft",
+        "where": "hook",
+        "why": "owner 2026-12-23 on the B076-B078 hooks: 'not human-like ... very Claude kind of hooks that won't interest people': a slogan, not a moment (weekly review 2026-12-23)"
+      },
+      {
+        "id": "youll_ever_need",
+        "rx": "\\b(?:you(?:'|’)ll|you will) ever (?:need|carry|own|buy|want)\\b",
+        "level": "soft",
+        "where": "hook",
+        "why": "owner 2026-12-23 on the B076-B078 hooks: 'not human-like ... very Claude kind of hooks that won't interest people': 'This might be the most organized bag you'll ever carry.' (B078 P01 H1): the copywriter's superlative (the creator's own 'the most organized bag I've ever owned' is a person talking) (weekly review 2026-12-23)"
+      },
+      {
+        "id": "stacked_fragments",
+        "rx": "^(?:[^.!?]{1,14}[.!?]\\s+){2,}[^.!?]{1,14}[.!?]?$",
+        "level": "soft",
+        "where": "hook",
+        "why": "owner 2026-12-23 on the B076-B078 hooks: 'not human-like ... very Claude kind of hooks that won't interest people': 'One snap. Shut. Done.': three clipped fragments read as an ad robot (strategist.md: no stacked fragments) (weekly review 2026-12-23)"
+      },
+      {
+        "id": "for_the_woman_who",
+        "rx": "^(?:to|for) (?:the|every|all the) (?:woman|women|one|ones|mom|moms|girl|girls|lady|ladies) who\\b",
+        "level": "soft",
+        "where": "hook",
+        "why": "owner 2026-12-23 on the B076-B078 hooks: 'not human-like ... very Claude kind of hooks that won't interest people': 'To the woman who buys the nice things for everyone else.' (B078 P06 H2): a dedication, not a moment (weekly review 2026-12-23)"
+      },
+      {
+        "id": "designed_for",
+        "rx": "^(?:designed|crafted|made|built|perfect) for\\b",
+        "level": "soft",
+        "where": "hook",
+        "why": "owner 2026-12-23 on the B076-B078 hooks: 'not human-like ... very Claude kind of hooks that won't interest people': a product-page opener (weekly review 2026-12-23)"
       }
     ]
   },
@@ -607,6 +724,12 @@
         "id": "simple_real_statics",
         "rule": "Simple, real-photo brand statics (colours, value, bold offer, meet-the-bag) outsell the AI-designed formats so far: every batch keeps one or two of the proven layouts next to the new formats",
         "evidence": "Oct 6 - Nov 4: our first batches (real-photo layouts) 8,162 AUD at ROAS 2.57 (234 purchases) vs B016-B029 (AI concepts / ads) 4,952 AUD at 1.67; the account's other ads 2.06. (The early ads had longer to run.)"
+      },
+      {
+        "id": "scene_first_then_the_line_the_ho",
+        "rule": "Scene first, then the line: the hook is a small real moment the viewer SEES in the first 1.5-3 s (someone bumps into her on the street, the bag dropped on a car seat, keys going into the side zip at the door), then ONE short line a real person would say or text (a reaction, a confession, an overheard line), then the value. Take the hooks from data/hook_library.json and the opening scenes from data/scene_openers.json first (docs/RULEBOOK.md 3b).",
+        "evidence": "owner 2026-12-23: 'the best hook you have ever did is that woman walking and then some guy bumps into her and she gets scared and then Susan comes ... hook and then value'; the account's top ads open on a person and a moment: 290-H5 'The worst mistake of my life was showing my daughter this bag.' (A$27.8k in 14 days, ROAS 2.20), 147-H1 'I love your mom's bags, but can you ask her to lower the price?' (ROAS 2.88, CTR 10.5%), C9_V2 'I almost didn't buy this ...' (2.84), 172-H4 'I genuinely regret buying this bag.' (2.95)",
+        "added": "2026-12-23"
       }
     ]
   },
@@ -657,6 +780,12 @@
         "rule": "AI video (Muse, Kling) never shows a zip moving or the bag open: the AI draws the top zip splitting the front panel and the inside as a plain black hole, which reads as a defective bag. Every zip, pocket, opening and inside shot is real library footage; the AI host only talks and holds the bag closed.",
         "evidence": "owner 2026-12-18 on the Muse UGC tests: 'the zip of the bag is not actually real, like a defective bag'; real Hobo Bag: top zip corner to corner along the top edge, grey lining with divided pockets",
         "added": "2026-12-18"
+      },
+      {
+        "id": "ai_copywriter_hooks_template_ope",
+        "rule": "AI-copywriter hooks: template openers (Watch ..., Unlike most ..., Before you X look at this one, The truth about ..., Think X?, Here's why ...), tidy written sentences with colons and triads, a feature said like a spec sheet.",
+        "evidence": "owner 2026-12-23 on B076-B078 ('very Claude kind of hooks that won't interest people'); the rulebook bans them in hooks since 2026-12-23",
+        "added": "2026-12-23"
       }
     ]
   },
@@ -760,6 +889,101 @@
       "date": "2026-12-18",
       "who": "owner 2026-12-18",
       "change": "lose: AI video (Muse, Kling) never shows a zip moving or the bag open: the AI draws the top zip splitting the front panel and the inside as a plain black hole, which reads as a defective bag. Every zip, pocket, opening and inside shot is real library footage; the AI host only talks and holds the bag closed. (owner 2026-12-18 on the Muse UGC tests: 'the zip of the bag is not actually real, like a defective bag'; real Hobo Bag: top zip corner to corner along the top edge, grey lining with divided pockets)"
+    },
+    {
+      "date": "2026-12-23",
+      "who": "owner 2026-12-23",
+      "change": "ban (hard, hook): watch command: owner 2026-12-23 on the B076-B078 hooks: 'not human-like ... very Claude kind of hooks that won't interest people': 'Watch two gold zips clip together on one of my last bags.' (B076 P01 H4), 'Watch your cards slip into a lining that blocks card scanners.' (B076 P02 H4). No real winner opens on 'Watch': open on the moment and let the picture show it"
+    },
+    {
+      "date": "2026-12-23",
+      "who": "owner 2026-12-23",
+      "change": "ban (hard, hook): unlike most: owner 2026-12-23 on the B076-B078 hooks: 'not human-like ... very Claude kind of hooks that won't interest people': 'Unlike most security bags, this one looks good at dinner.' (B076 P02 H1): a copywriter's contrast; say the doubt the way a person does ('It doesn't look like a security bag. That's the point.')"
+    },
+    {
+      "date": "2026-12-23",
+      "who": "owner 2026-12-23",
+      "change": "ban (hard, hook): truth about: owner 2026-12-23 on the B076-B078 hooks: 'not human-like ... very Claude kind of hooks that won't interest people': 'The truth about looking expensive: soft leather and gold zips.' (B078 P05 H1): a headline formula, not a thing anyone says"
+    },
+    {
+      "date": "2026-12-23",
+      "who": "owner 2026-12-23",
+      "change": "ban (hard, hook): rhetorical question opener: owner 2026-12-23 on the B076-B078 hooks: 'not human-like ... very Claude kind of hooks that won't interest people': 'Think a bag needs a designer name to look expensive?' (B078 P05 H2), 'Thought a safe bag had to look like travel gear?' (B078 P02 H1), 'Would you guess this soft handbag has a strap for your chair?' (B076 P02 H2), 'Ever wonder who makes the bag you carry every day?' (B077 P01 H3): a quiz the ad answers itself. Ask what a person really asks ('Mom, where did you get that bag?')"
+    },
+    {
+      "date": "2026-12-23",
+      "who": "owner 2026-12-23",
+      "change": "ban (hard, hook): look at this one: owner 2026-12-23 on the B076-B078 hooks: 'not human-like ... very Claude kind of hooks that won't interest people': 'Before you write off security bags, look at this one.' (B076 P02 H3), 'Before you fly home, check the back of this bag.' (B076 P03 H3), 'If your wallet always sinks to the bottom, look at this bag.' (B077 P02 H2): the 'if / before X, look at this' template. The winners' warnings carry a person and a reason: 'Before you buy one of my bags, I need to warn you about something.' (158-H2)"
+    },
+    {
+      "date": "2026-12-23",
+      "who": "owner 2026-12-23",
+      "change": "ban (hard, hook): heres why opener: owner 2026-12-23 on the B076-B078 hooks: 'not human-like ... very Claude kind of hooks that won't interest people': 'Here's why this small bag feels so organized inside.' (B077 P02 H1): an explainer's opener; open on the moment"
+    },
+    {
+      "date": "2026-12-23",
+      "who": "owner 2026-12-23",
+      "change": "ban (hard, hook): colon in hook: owner 2026-12-23 on the B076-B078 hooks: 'not human-like ... very Claude kind of hooks that won't interest people': 'Car, cafe, shops, home: one bag, and everything stays in its place.' (B078 P01 H4), 'Soft leather, gold zips, even seams: no designer name needed.' (B078 P05 H4), 'Listen: I made this flap ...' (B077 P01 H4): nobody speaks a colon; written copy, lists and triads. A spoken hook is one or two plain sentences ('POV:' and clock times stay)"
+    },
+    {
+      "date": "2026-12-23",
+      "who": "owner 2026-12-23",
+      "change": "ban (hard, hook): ai opener: owner 2026-12-23 on the B076-B078 hooks: 'not human-like ... very Claude kind of hooks that won't interest people': the stock openers of AI ad copy (Discover / Say goodbye to / Ready to / Picture this / Stop scrolling)"
+    },
+    {
+      "date": "2026-12-23",
+      "who": "owner 2026-12-23",
+      "change": "ban (hard, hook): not just a bag: owner 2026-12-23 on the B076-B078 hooks: 'not human-like ... very Claude kind of hooks that won't interest people': 'It's not just a bag, it's ...': the most recognisable AI copy shape"
+    },
+    {
+      "date": "2026-12-23",
+      "who": "owner 2026-12-23",
+      "change": "ban (hard, hook): whether you: owner 2026-12-23 on the B076-B078 hooks: 'not human-like ... very Claude kind of hooks that won't interest people': 'Whether you're commuting or traveling ...': a brochure line, no moment in it"
+    },
+    {
+      "date": "2026-12-23",
+      "who": "owner 2026-12-23",
+      "change": "ban (soft, hook): ai vocabulary: owner 2026-12-23 on the B076-B078 hooks: 'not human-like ... very Claude kind of hooks that won't interest people': words people don't say about a handbag out loud (say what she does with it)"
+    },
+    {
+      "date": "2026-12-23",
+      "who": "owner 2026-12-23",
+      "change": "ban (soft, hook): you deserve: owner 2026-12-23 on the B076-B078 hooks: 'not human-like ... very Claude kind of hooks that won't interest people': a slogan, not a moment"
+    },
+    {
+      "date": "2026-12-23",
+      "who": "owner 2026-12-23",
+      "change": "ban (soft, hook): youll ever need: owner 2026-12-23 on the B076-B078 hooks: 'not human-like ... very Claude kind of hooks that won't interest people': 'This might be the most organized bag you'll ever carry.' (B078 P01 H1): the copywriter's superlative (the creator's own 'the most organized bag I've ever owned' is a person talking)"
+    },
+    {
+      "date": "2026-12-23",
+      "who": "owner 2026-12-23",
+      "change": "ban (soft, hook): stacked fragments: owner 2026-12-23 on the B076-B078 hooks: 'not human-like ... very Claude kind of hooks that won't interest people': 'One snap. Shut. Done.': three clipped fragments read as an ad robot (strategist.md: no stacked fragments)"
+    },
+    {
+      "date": "2026-12-23",
+      "who": "owner 2026-12-23",
+      "change": "ban (soft, hook): for the woman who: owner 2026-12-23 on the B076-B078 hooks: 'not human-like ... very Claude kind of hooks that won't interest people': 'To the woman who buys the nice things for everyone else.' (B078 P06 H2): a dedication, not a moment"
+    },
+    {
+      "date": "2026-12-23",
+      "who": "owner 2026-12-23",
+      "change": "ban (soft, hook): designed for: owner 2026-12-23 on the B076-B078 hooks: 'not human-like ... very Claude kind of hooks that won't interest people': a product-page opener"
+    },
+    {
+      "date": "2026-12-23",
+      "who": "owner 2026-12-23",
+      "change": "win: Scene first, then the line: the hook is a small real moment the viewer SEES in the first 1.5-3 s (someone bumps into her on the street, the bag dropped on a car seat, keys going into the side zip at the door), then ONE short line a real person would say or text (a reaction, a confession, an overheard line), then the value. Take the hooks from data/hook_library.json and the opening scenes from data/scene_openers.json first (docs/RULEBOOK.md 3b). (owner 2026-12-23: 'the best hook you have ever did is that woman walking and then some guy bumps into her and she gets scared and then Susan comes ... hook and then value'; the account's top ads open on a person and a moment: 290-H5 'The worst mistake of my life was showing my daughter this bag.' (A$27.8k in 14 days, ROAS 2.20), 147-H1 'I love your mom's bags, but can you ask her to lower the price?' (ROAS 2.88, CTR 10.5%), C9_V2 'I almost didn't buy this ...' (2.84), 172-H4 'I genuinely regret buying this bag.' (2.95))"
+    },
+    {
+      "date": "2026-12-23",
+      "who": "owner 2026-12-23",
+      "change": "lose: AI-copywriter hooks: template openers (Watch ..., Unlike most ..., Before you X look at this one, The truth about ..., Think X?, Here's why ...), tidy written sentences with colons and triads, a feature said like a spec sheet. (owner 2026-12-23 on B076-B078 ('very Claude kind of hooks that won't interest people'); the rulebook bans them in hooks since 2026-12-23)"
+    },
+    {
+      "date": "2026-12-23",
+      "who": "owner 2026-12-23",
+      "change": "hook formula examples rewritten in a person's voice (the old ones are banned now): warning: 'Before you buy another handbag, look at its back.' -> \"Whatever you do, don't show your daughter this bag.\"; contrast: 'Most bags hang open in a crowd. Watch this one.' -> 'Your old bag eats your keys. This one has a zip for them.'; watch: 'Watch what one pull of this zip does.' -> 'Listen to that zip.'; truth: 'The truth about big bags: they swallow your phone.' -> 'The real reason your keys sink is one big open bag.'; who_else: 'For the woman who changes bags before every plan.' -> 'Who else has a bag that eats their keys?'; number: \"Three things this bag does that yours doesn't.\" -> 'Four reasons not to buy this.'; attention words: 'watch' and 'the truth about' moved to avoid; 'unlock' too (the ai_opener ban)"
     }
   ]
 }

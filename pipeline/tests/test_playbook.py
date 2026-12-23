@@ -139,8 +139,124 @@ def test_weekly_review_round_trip():
         shutil.rmtree(d, ignore_errors=True)
 
 
+HUMAN_BANS = {"watch_command", "unlike_most", "truth_about", "rhetorical_question_opener", "look_at_this_one", "heres_why_opener",
+              "colon_in_hook", "ai_opener", "not_just_a_bag", "whether_you", "ai_vocabulary", "you_deserve", "youll_ever_need",
+              "stacked_fragments", "for_the_woman_who", "designed_for"}       # owner 2026-12-23: hooks that read as AI
+
+
+def winner_openings():
+    """The real winners' openings: every cold open line and label of clip_bank.json winner_raws, the first two sentences of every
+    winner transcript, the account's winning ad names."""
+    import glob
+    import re
+    data = os.path.join(HERE, "..", "data")
+    out = []
+    for k, v in json.load(open(os.path.join(data, "clip_bank.json")))["winner_raws"].items():
+        for c in (v.get("edit") or {}).get("cold_opens") or []:
+            out += [(k, x) for x in (c.get("line"), c.get("label")) if x]
+    for f in sorted(glob.glob(os.path.join(data, "transcripts", "*_words.json"))):
+        d = json.load(open(f))
+        ws = d.get("words") if isinstance(d, dict) else d
+        t = " ".join((w.get("word") or w.get("w") or w.get("text") or "") if isinstance(w, dict) else str(w[0]) for w in ws)
+        t = re.sub(r"\s+([,.?!%])", r"\1", re.sub(r"\s+", " ", t)).replace(" '", "'").replace(" -", "-")
+        out += [(os.path.basename(f), s) for s in re.split(r"(?<=[.?!])\s+", t.strip())[:2]]
+    out += [("ad name", t) for t in ("The Bag Your Daughter Won't Give Back", "Don't Pay Full Price. It's 50% Off.", "The Most Organized Bag Yet",
+                                     "Five Reasons to Travel With This Bag", "Four Reasons Not to Buy This", "50% Off, No Code Needed",
+                                     "Yes, the zip locks.", "This is the most organized bag I've ever owned.")]
+    return out
+
+
+def test_human_hooks():
+    """Owner 2026-12-23 ('very Claude kind of hooks'): the AI-copywriter hooks of B076-B078 are refused, the real winners' openings
+    and every hook of data/hook_library.json pass the new bans, the library's 'any' story hooks pass the whole hook check."""
+    R = json.load(open(pc.RULEBOOK))
+    assert HUMAN_BANS <= {r["id"] for r in R["banned"]["rules"]}, "the 2026-12-23 hook bans are missing from rulebook.json"
+    for t in ("Watch two gold zips clip together on one of my last bags.", "Unlike most security bags, this one looks good at dinner.",
+              "Before you write off security bags, look at this one.", "The truth about looking expensive: soft leather and gold zips.",
+              "Think a bag needs a designer name to look expensive?", "Watch your cards slip into a lining that blocks card scanners.",
+              "Thought a safe bag had to look like travel gear?", "Car, cafe, shops, home: one bag, and everything stays in its place.",
+              "Here's why this small bag feels so organized inside.", "If your wallet always sinks to the bottom, look at this bag.",
+              "Ever wonder who makes the bag you carry every day?", "Before you fly home, check the back of this bag.",
+              "It's not just a bag, it's your everyday companion.", "Ready to ditch the messy tote?"):
+        P, _ = lint1(t)
+        assert ids(P) & HUMAN_BANS, (t, P)
+    for where, t in winner_openings():
+        P, W = lint1(t)
+        assert not (ids(P + W) & HUMAN_BANS), (where, t, P + W)
+    for t in ("Okay, feel how soft this is.", "Mom, where did you get that bag?", "POV: your keys finally have a home.",
+              "Before you buy one of my bags, I need to warn you about something.", "Packed train at 8:15. Where's your phone?"):
+        P, W = lint1(t)
+        assert not (ids(P + W) & HUMAN_BANS), (t, P + W)
+    import compliance
+    import footage_index
+    lib = json.load(open(os.path.join(HERE, "..", "data", "hook_library.json")))
+    hooks = lib["hooks"]
+    names = ["Hobo Bag", "Hobo 2.0", "Vintage Bag", "Hobo Bag 3-Piece Set", "Slouchy Soft 3-Piece Set"]
+    ctx = {n: compliance.context(ideas.product_of(n)) for n in names}
+    assert len(hooks) >= 60 and len({h["id"] for h in hooks}) == len(hooks) and len({h["text"].lower() for h in hooks}) == len(hooks)
+    assert sum(1 for h in hooks if h["source"].startswith(("raw", "c9_V2", "testi", "vin_"))) >= 20      # the real openings first
+    for h in hooks:
+        assert {"id", "text", "pattern", "source", "products", "picture", "voice", "use"} <= set(h), h
+        assert h["voice"] in ("creator", "any") and h["pattern"] in lib["patterns"] and set(h["use"]) <= \
+            {"story", "closer", "label", "static", "raw", "brief"}, h
+        assert set(h["picture"]) <= set(footage_index.TAGS) | {"handheld"}, h
+        P, W = lint1(h["text"])
+        assert not (ids(P + W) & HUMAN_BANS), (h["id"], h["text"], P + W)
+        if h["voice"] != "any":
+            continue
+        for n in (names if h["products"] == ["any"] else h["products"]):
+            nums = [int(m.group(1)) if m.group(1).isdigit() else compliance.ONES[m.group(1).lower()]
+                    for m in compliance.COUNT_WORD.finditer(h["text"])]       # ('Four reasons ...': the video's own count)
+            assert not compliance.check([h["text"]], ctx=ctx[n], allowed_numbers=nums), (h["id"], n)
+            for role in {"story": "hook", "closer": "hook", "label": "label", "static": "static"}.keys() & set(h["use"]):
+                P, _ = lint1(h["text"], role={"story": "hook", "closer": "hook"}.get(role, role), ctx=ctx[n])
+                assert not P, (h["id"], n, role, P)
+        if "story" in h["use"]:
+            assert not ideas.PRICE_WORDS.search(h["text"]) and not ideas.CTA_WORDS.search(h["text"]), h
+            assert h["picture"][0] in ideas.PROOF_TAGS | ideas.PEOPLE_TAGS, h      # (ideas.check: a hook opens on the bag doing something)
+
+
+def test_scene_openers():
+    """data/scene_openers.json (the multiplier's opener versions, the strategist's opening scenes): the shape the multiplier reads,
+    lines of at most 8 words true for anyone and clean for every product named, 5+ eligible library clips per product."""
+    import re
+    import compliance
+    rows = json.load(open(os.path.join(HERE, "..", "data", "clip_index.json")))
+    ops = json.load(open(os.path.join(HERE, "..", "data", "scene_openers.json")))
+    lib_products = ["Hobo Bag", "Hobo 2.0", "Vintage Bag", "Slouchy"]          # (clip_index.json's names: what the multiplier matches)
+    ctx = {n: compliance.context(ideas.product_of(n)) for n in lib_products}
+    assert 15 <= len(ops) <= 25 and len({o["id"] for o in ops}) == len(ops)
+
+    def clips(product, tags):
+        n = 0
+        for r in rows:
+            try:
+                w, h, d = int(r.get("width") or 0), int(r.get("height") or 0), float(r.get("duration") or 0)
+            except (TypeError, ValueError):
+                continue
+            if (r.get("product") == product and r.get("usable") == "yes" and r.get("faces") == "none" and r.get("text") in (None, "", "none")
+                    and min(w, h) >= 720 and h >= w and d >= 2.5 and not re.search(r"\bRAW\b|Concept \d|Creative Delivery|Kate Creatives", r.get("path") or "")
+                    and any(m.get("q", "good") == "good" and set(tags) <= set(m.get("tags") or ()) for m in r.get("moments") or [])):
+                n += 1
+        return n
+    for o in ops:
+        assert set(o) == {"id", "scene", "tags", "lines", "products"}, o
+        assert 2 <= len(o["lines"]) <= 3 and o["tags"] and o["scene"], o
+        prods = lib_products if o["products"] == ["any"] else o["products"]
+        assert set(prods) <= set(lib_products), o
+        for p in prods:
+            assert clips(p, o["tags"]) >= 5, (o["id"], p, o["tags"])
+        for ln in o["lines"]:
+            assert len(ln.split()) <= 8 and not re.search(r"\b(?:i|i'm|i've|i'd|my|me|mine)\b", ln, re.I), (o["id"], ln)
+            P, W = lint1(ln)
+            assert not (ids(P + W) & HUMAN_BANS), (o["id"], ln, P + W)
+            for p in prods:
+                assert not compliance.check([ln], ctx=ctx[p]), (o["id"], p, ln)
+
+
 TESTS = [test_hooks, test_lines_and_copy, test_claim_words_need_facts, test_the_rulebook_reads_and_every_regex_compiles,
-         test_presenters_per_batch, test_verify_and_audit, test_render_swaps_a_pick_that_does_not_show_its_words, test_weekly_review_round_trip]
+         test_presenters_per_batch, test_verify_and_audit, test_render_swaps_a_pick_that_does_not_show_its_words, test_weekly_review_round_trip,
+         test_human_hooks, test_scene_openers]
 
 
 def main():

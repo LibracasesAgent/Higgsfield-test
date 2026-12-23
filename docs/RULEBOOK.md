@@ -47,29 +47,31 @@ packed train, a crowd, coffee in one hand) or a number. Opens on a different pic
 hooks (a hand at the zip, the bag worn), never on the bag just sitting there. Never the first four words of a hook from the product's
 last 8 batches (Meta groups ads with one look and story as one ad: B030-B034 opened 14 hooks with "Black Friday prices are live now").
 
-**Write every hook on one of these formulas** (three or more different ones per project; the check warns when a hook follows none, and
-refuses it when it also names nothing to see):
+**Human hooks first (section 3b):** take a project's hooks from `data/hook_library.json` and its opening scenes from
+`data/scene_openers.json`, then check them against these formulas. The formulas are shapes the check recognises (three or more
+different ones per project; it warns when a hook follows none, and refuses it when it also names nothing to see), never a template to
+fill: a hook that reads like a headline formula is the AI copy the owner rejected on 2026-12-23.
 
 | Formula | Halbert's original | Our bag version |
 |---|---|---|
 | How to ... | "How To Make A Fortune Today Starting From Scratch" | "How to carry your cards through a crowd without checking your bag." |
 | A question only the target says yes to | "Are You Ever Tongue-Tied At A Party?" | "Still digging for your keys at the front door?" |
-| A number of specific things | "7 Ways To Collect Your Unpaid Bills" | "Three things this bag does that yours doesn't." (three numbered chapters) |
+| A number of specific things | "7 Ways To Collect Your Unpaid Bills" | "Four reasons not to buy this." (368-H3, ROAS 2.86; four numbered chapters) |
 | The costly mistake | "The 5 Most Costly Mistakes In Business" | "The mistake that leaves your phone at the bottom of your bag." |
-| A warning / before you buy | "Using A Lawyer May Be Dangerous To Your Wealth" + winners 158-H2, 190-H3, 198-H1/H5 | "Before you buy another handbag, look at its back." · closers: "Once this is gone, it's gone." "Don't pay full price for a handbag this month." |
-| Contrast | "Don't Try This With Any Other Copier" + our winner B017 | "Most bags hang open in a crowd. Watch this one." |
-| Watch / look (a demo command) | "Throw Away Your Oars!" | "Watch what one pull of this zip does." |
+| A warning / before you buy | "Using A Lawyer May Be Dangerous To Your Wealth" + winners 158-H2, 190-H3, 198-H1/H5 | "Whatever you do, don't show your daughter this bag." (the winners' warnings carry a person and a reason: "Before you buy one of my bags, I need to warn you about something.", never "Before you X, look at this one") · closers: "Once this is gone, it's gone." "Don't pay full price for a handbag this month." |
+| Contrast | "Don't Try This With Any Other Copier" + our winner B017 | "Your old bag eats your keys. This one has a zip for them." (never "Unlike most ...") |
+| Look / see / listen (a demo said like a person) | "Throw Away Your Oars!" | "Listen to that zip." (never "Watch ...": banned in hooks 2026-12-23) |
 | A specific moment | "Suppose This Happened On Your Wedding Day!" | "Packed train, both hands on the rail. Where's your phone?" |
 | News: at last / finally / new | "At Last ..." | "At last, a soft bag that zips all the way shut." |
-| The truth about / what nobody tells you | "The Truth About Getting Rich" | "The truth about big bags: they swallow your phone." |
+| The real reason | "The Truth About Getting Rich" | "The real reason your keys sink is one big open bag." (never "The truth about" / "what nobody tells you": banned) |
 | Imagine / what if | "Imagine Working Until 4 A.M. - And Loving It" | "What if your keys had their own place in your bag?" |
 | If you can X, you can Y | "If You Can Lick A Stamp - You Can Lick Your Weight Problem" | "If you can snap a clasp, you can close this bag one-handed." |
-| Who else / for the woman who | "For The Woman Who Is Older Than She Looks" | "For the woman who changes bags before every plan." |
+| Who else | "For The Woman Who Is Older Than She Looks" | "Who else has a bag that eats their keys?" ("To the woman who ..." is warned: a dedication, not a moment) |
 | The hidden one (literal features only) | "Profits That Lie Hidden In Your Farm" | "The pocket nobody behind you can reach." |
 | The offer as news (one hook a project at most) | "Take Any 3 Of These ... For Only $8.95" | "Three bags for the price of one this Black Friday." |
 
-**Attention words that fit the brand:** at last, finally, new, now, watch, imagine, the truth about, buyer's guide, test drive, show
-me, unlock, timely, just in time, savvy, insider, spotlight, revisited, word of mouth, measure up, stash, heritage, upscale, affordable.
+**Attention words that fit the brand:** at last, finally, new, now, imagine, buyer's guide, test drive, show
+me, timely, just in time, savvy, insider, spotlight, revisited, word of mouth, measure up, stash, heritage, upscale, affordable.
 **What we never take from Halbert:** his health, weight, income, "miracle", "secret to", "guaranteed", "amazing" headlines: they break
 Meta's rules and our compliance, and read as hype. We borrow his *shapes*, never his claims.
 
@@ -78,6 +80,36 @@ hobo."), "game changer", "must-have", "obsessed", "you won't believe", "you need
 (warned): amazing, incredible, stunning, perfect, ultimate.
 
 The hook's `type` must fit its words: a `question` ends with "?", a `price` hook says the offer.
+
+## 3b. Human hooks (owner 2026-12-23)
+
+*"The hooks we're providing are not human-like ... very Claude kind of hooks that won't interest people. The best hook you ever did: a
+woman walking, a guy bumps into her, she gets scared, then Susan comes. Hook, then value."* What wins in this account is a person and a
+moment: "The worst mistake of my life was showing my daughter this bag." (290-H5, A$27.8k in 14 days), "I love your mom's bags, but can
+you ask her to lower the price?" (147-H1), "I genuinely regret buying this bag." (172-H4).
+
+1. **Scene first, then the line.** The first 1.5-3 s show a small real moment (someone bumps into her on the street, the bag dropped on
+   a car seat, keys going into the side zip at the door); then ONE short line a person would say or text (a reaction, a confession, an
+   overheard line); then the value. The picture and the line are one beat: the line reacts to what the viewer just saw.
+2. **Take them from the library first.** `pipeline/data/hook_library.json` (96 hooks: the winners' real openings verbatim, then the
+   customers' own words, then new lines in that voice; each with its pattern, source, products, the opening picture in footage tags and
+   its voice) and `pipeline/data/scene_openers.json` (21 scenes the library shows with 5+ clips per product, each with 3 lines of at most
+   8 words; the winner multiplier's opener versions use them as is). A line in `hook_library.json` with `"voice": "creator"` is first
+   person: only a real person who used the bag says it (the winner RAW as is, or a real creator's brief), never our AI voice or the
+   presenter. `"voice": "any"` lines are true for anyone. `use` says where a line goes (story, closer, label, static, raw, brief).
+3. **Writing a new one:** say it out loud as a voice note to a friend. Short (most under 10 words), specific (keys, the car seat, the
+   checkout, your daughter), a little messy ("Okay,", "Wait,", "Hold on,"), a reaction or a confession or an overheard line, contractions.
+   A question only when a real person would ask it ("Mom, where did you get that bag?"), never a quiz the ad answers itself. Then check
+   it: would anyone say this in a kitchen? If it sounds like a headline, rewrite it. Add a good new one to `hook_library.json` (source
+   "new") so the next batch has it.
+4. **Banned in hooks** (`rulebook.json`, hard unless marked): "Watch ..." · "Unlike ..." · "The truth about" / "what nobody tells you" /
+   "the secret to" · rhetorical openers ("Think ...?", "Thought ...?", "Ever wonder", "Did you know", "Would you guess", "Know someone")
+   · "Before you / If you X, look at / check / hold / hear this one" · "Here's why / how / what ..." · a colon or a semicolon (lists and
+   triads with a colon: "Car, cafe, shops, home: one bag") · "Discover / Say goodbye to / Ready to / Picture this / Stop scrolling" ·
+   "not just a bag" · "Whether you're ...". Warned (soft): effortless, seamless, elevated, sleek, versatile, "everyday companion", "you
+   deserve", "you'll ever need", three stacked fragments ("One snap. Shut. Done."), "To the woman who ...", "Designed for ...".
+5. **The rules that stay:** only the packet's true facts (PLAYBOOK section 1), no health words, US English, no dates, no price in a story
+   hook, our AI voice and the presenter never say "I bought / my bag" (a real creator's own words stay as said).
 
 ## 4. Scripts: one story, shown not told
 
@@ -188,3 +220,8 @@ pipeline/tests/test_playbook.py` checks it still reads.
   batch, presenter rules (no sale hook, no label, footage on the words, no pauses), statics rules (offer once, benefit headlines, no
   review card, us vs them, the bag big), "free shipping", keep the colours + value winners in every batch.
 - 2026-11-09 (the 30-day winners check): the warning formula takes the proven closer openers of 190/198; closers (25-35 s offer videos) live next to the 55-80 s stories and never count toward the presenter quota.
+- 2026-12-23 (owner: "the hooks are not human-like ... very Claude kind of hooks"): section 3b Human hooks; `data/hook_library.json`
+  (96 hooks) and `data/scene_openers.json` (21 library scenes) come first; 16 hook bans (Watch, Unlike, The truth about, rhetorical
+  openers, "Before you X, look at this one", Here's why, colons, AI openers, not just a bag, Whether you; soft: AI vocabulary, you
+  deserve, you'll ever need, stacked fragments, To the woman who, Designed for); the win rule "scene first, then the line"; the formula
+  examples rewritten in a person's voice.

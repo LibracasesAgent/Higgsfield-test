@@ -48,7 +48,7 @@
    {"text": "If your bag is one big black hole, this is for you.", "type": "problem", "labels": ["SOUND FAMILIAR?"], "feature": "SMART COMPARTMENTS"},
    {"text": "Most bags look the same from the front. Turn this one around.", "type": "curiosity", "labels": ["TURN IT AROUND", "LOOK CLOSER"], "feature": "HIDDEN BACK POCKET"},
    {"text": "This bag has a pocket you can't see from the front.", "type": "curiosity", "labels": ["LOOK CLOSER", "HIDDEN POCKET"], "feature": "HIDDEN BACK POCKET"},
-   {"text": "Be honest: how long does it take you to find your keys?", "type": "question", "labels": ["BE HONEST"], "feature": "GOLD SIDE ZIPS"},
+   {"text": "Be honest, how long does it take you to find your keys?", "type": "question", "labels": ["BE HONEST"], "feature": "GOLD SIDE ZIPS"},
    {"text": "Where do you keep your cards when you're out?", "type": "question", "labels": ["QUICK QUESTION"], "feature": "HIDDEN BACK POCKET"},
    {"text": "One bag, three ways to wear it.", "type": "feature", "labels": ["3 WAYS TO WEAR"], "feature": "3 WAYS TO WEAR"},
    {"text": "Soft leather that's water-resistant and scratch-proof.", "type": "feature", "labels": ["SCRATCH-PROOF LEATHER", "SOFT LEATHER"], "feature": "SOFT LEATHER"},
@@ -67,12 +67,12 @@
    {"text": "This bag's lining blocks card scanners.", "type": "feature", "labels": ["RFID LINING"], "feature": "RFID LINING"},
    {"text": "This bag straps to your chair.", "type": "feature", "labels": ["TABLE STRAP"], "feature": "TABLE SECURITY STRAP"},
    {"text": "Hobo 2.0 is {price_sp} right now[, with {gift_sp}].", "type": "offer", "labels": ["{P} OFF"]},
-   {"text": "A gift for anyone who travels: a bag with lockable zippers.", "type": "gift", "labels": ["GIFT IDEA"], "feature": "LOCKABLE ZIPPERS"},
+   {"text": "Got a friend who travels? The zippers on this one lock.", "type": "gift", "labels": ["GIFT IDEA"], "feature": "LOCKABLE ZIPPERS"},
    {"text": "Heading somewhere crowded? Lock your zips before you go.", "type": "travel", "labels": ["TRAVEL TIP"], "feature": "LOCKABLE ZIPPERS"},
    {"text": "You sit down at a cafe and your bag stays strapped to the chair.", "type": "POV", "labels": ["POV: IT STAYS PUT"], "feature": "TABLE SECURITY STRAP"}
   ],
   "3-piece set": [
-   {"text": "Which would you carry first: the hobo, the crossbody or the pouch?", "type": "question", "labels": ["PICK ONE"], "feature": "3 BAGS, 1 PRICE"},
+   {"text": "Which would you grab first, the hobo or the crossbody?", "type": "question", "labels": ["PICK ONE"], "feature": "3 BAGS, 1 PRICE"},
    {"text": "You don't get one bag here. You get three.", "type": "curiosity", "labels": ["WAIT FOR IT"], "feature": "3 BAGS, 1 PRICE"},
    {"text": "This is what a matching three-piece set looks like.", "type": "curiosity", "labels": ["LOOK CLOSER"]},
    {"text": "Switching bags shouldn't mean emptying everything out.", "type": "problem", "labels": ["EASY SWITCH", "SOUND FAMILIAR?"], "feature": "MATCHING POUCH"},
@@ -80,7 +80,7 @@
    {"text": "Soft, scratch-proof leather, in a set of three.", "type": "feature", "labels": ["SCRATCH-PROOF LEATHER"], "feature": "SCRATCH-PROOF LEATHER"},
    {"text": "The 3-piece set is {off_sp} right now.", "type": "offer", "labels": ["{P} OFF"]},
    {"text": "One gift, three matching pieces.", "type": "gift", "labels": ["3-IN-1 GIFT", "GIFT IDEA"], "feature": "3 BAGS, 1 PRICE"},
-   {"text": "Travel tip: take the crossbody out, leave the big bag behind.", "type": "travel", "labels": ["TRAVEL LIGHT"], "feature": "HOBO + CROSSBODY"},
+   {"text": "On a trip, take the crossbody out and leave the big bag.", "type": "travel", "labels": ["TRAVEL LIGHT"], "feature": "HOBO + CROSSBODY"},
    {"text": "Your hobo, your crossbody and your pouch, all matching.", "type": "POV", "labels": ["POV: IT ALL MATCHES"], "feature": "3 BAGS, 1 PRICE"}
   ],
   "vintage": [
@@ -99,7 +99,7 @@
    {"text": "Soft, slouchy, and it comes as a set of three.", "type": "curiosity", "labels": ["WAIT FOR IT"], "feature": "3-PIECE SET"},
    {"text": "A soft, slouchy silhouette with a relaxed, unstructured shape.", "type": "feature", "labels": ["SOFT + SLOUCHY"], "feature": "SOFT + SLOUCHY"},
    {"text": "Anti-theft zips on a bag this relaxed? Look closer.", "type": "curiosity", "labels": ["LOOK CLOSER", "ANTI-THEFT ZIPS"], "feature": "ANTI-THEFT ZIPS"},
-   {"text": "Be honest: do you like your bag soft and slouchy?", "type": "question", "labels": ["BE HONEST"]},
+   {"text": "Be honest, do you like your bag soft and slouchy?", "type": "question", "labels": ["BE HONEST"]},
    {"text": "Everything sinking to the bottom of your bag? Thoughtful pockets fix that.", "type": "problem", "labels": ["SOUND FAMILIAR?", "STAY ORGANISED"], "feature": "STAYS ORGANIZED"},
    {"text": "A big, open bag with your valuables on show? Not with these anti-theft zips.", "type": "problem", "labels": ["ANTI-THEFT ZIPS", "BEEN THERE?"], "feature": "ANTI-THEFT ZIPS"},
    {"text": "The Slouchy Set is {off_sp} right now.", "type": "offer", "labels": ["{P} OFF"]},

@@ -1,0 +1,353 @@
+[
+ {
+  "id": "street_bump",
+  "scene": "a stranger bumps into her on the street",
+  "tags": [
+   "street",
+   "walking"
+  ],
+  "lines": [
+   "Someone just bumped right into you.",
+   "Did that guy just walk into you?",
+   "Busy street, and your bag's still zipped."
+  ],
+  "products": [
+   "Hobo Bag",
+   "Slouchy"
+  ]
+ },
+ {
+  "id": "walking_away",
+  "scene": "she walks off with the bag",
+  "tags": [
+   "walking",
+   "worn"
+  ],
+  "lines": [
+   "Who keeps walking out with your bag?",
+   "And there goes your bag. Again.",
+   "Your daughter just borrowed it. Again."
+  ],
+  "products": [
+   "Hobo Bag",
+   "Slouchy"
+  ]
+ },
+ {
+  "id": "hip_side_zip",
+  "scene": "her hand drops to the side zip",
+  "tags": [
+   "side_zip",
+   "worn"
+  ],
+  "lines": [
+   "Your keys, right there at your hip.",
+   "Reach down, and there are your keys.",
+   "No more stopping to dig for keys."
+  ],
+  "products": [
+   "Hobo Bag",
+   "Hobo 2.0"
+  ]
+ },
+ {
+  "id": "keys_side_zip",
+  "scene": "keys go into the side zip",
+  "tags": [
+   "side_zip",
+   "zip_hand"
+  ],
+  "lines": [
+   "This is where your keys live now.",
+   "No more dumping your bag out for keys.",
+   "Keys go here. Done digging."
+  ],
+  "products": [
+   "Hobo Bag",
+   "Hobo 2.0"
+  ]
+ },
+ {
+  "id": "zip_pocket",
+  "scene": "cards go into a zip pocket",
+  "tags": [
+   "pocket",
+   "zip_hand"
+  ],
+  "lines": [
+   "Your cards get their own zip.",
+   "So that's where the cards go.",
+   "Okay, how many zips does this have?"
+  ],
+  "products": [
+   "Hobo Bag",
+   "Hobo 2.0"
+  ]
+ },
+ {
+  "id": "phone_pocket",
+  "scene": "the phone goes into a pocket",
+  "tags": [
+   "packing",
+   "pocket"
+  ],
+  "lines": [
+   "Phone's ringing, and you know where it is.",
+   "Your phone, right where you left it.",
+   "Wallet out without digging. Finally."
+  ],
+  "products": [
+   "Hobo Bag",
+   "Hobo 2.0"
+  ]
+ },
+ {
+  "id": "cafe_seat",
+  "scene": "the bag on a cafe seat",
+  "tags": [
+   "cafe"
+  ],
+  "lines": [
+   "Where does your bag go at dinner?",
+   "Your bag's on the chair behind you again.",
+   "Coffee's here. Where did your bag go?"
+  ],
+  "products": [
+   "Hobo Bag",
+   "Hobo 2.0"
+  ]
+ },
+ {
+  "id": "table_strap",
+  "scene": "the strap clipped to the table",
+  "tags": [
+   "tie"
+  ],
+  "lines": [
+   "Okay, what's this little strap for?",
+   "It clips to your chair. Seriously.",
+   "Your bag stays clipped to the table."
+  ],
+  "products": [
+   "Hobo 2.0"
+  ]
+ },
+ {
+  "id": "car_seat",
+  "scene": "the bag dropped on the car seat",
+  "tags": [
+   "car",
+   "placed"
+  ],
+  "lines": [
+   "Passenger seat, and you're off.",
+   "Toss it on the seat and go.",
+   "Where does your bag ride when you drive?"
+  ],
+  "products": [
+   "Hobo Bag",
+   "Vintage Bag"
+  ]
+ },
+ {
+  "id": "home_table",
+  "scene": "the bag on the table at home",
+  "tags": [
+   "home",
+   "placed"
+  ],
+  "lines": [
+   "Okay, where did the keys go?",
+   "Every morning, the same hunt for keys.",
+   "Not again."
+  ],
+  "products": [
+   "Hobo Bag",
+   "Hobo 2.0",
+   "Vintage Bag"
+  ]
+ },
+ {
+  "id": "pack_in_a_rush",
+  "scene": "packing the bag in a rush",
+  "tags": [
+   "home",
+   "packing"
+  ],
+  "lines": [
+   "Running late and still packing your bag?",
+   "Everything in, and out the door.",
+   "Late again? Throw it all in."
+  ],
+  "products": [
+   "Hobo Bag",
+   "Hobo 2.0"
+  ]
+ },
+ {
+  "id": "everything_in",
+  "scene": "everything goes into the bag",
+  "tags": [
+   "packing",
+   "inside"
+  ],
+  "lines": [
+   "All of this fits in there?",
+   "Okay, how does all that fit?",
+   "Every pocket has a job in here."
+  ],
+  "products": [
+   "Hobo Bag",
+   "Hobo 2.0",
+   "Vintage Bag"
+  ]
+ },
+ {
+  "id": "inside_open",
+  "scene": "the bag held open",
+  "tags": [
+   "inside",
+   "pocket"
+  ],
+  "lines": [
+   "So this is the inside.",
+   "Wait, how many pockets does this have?",
+   "Your phone gets its own pocket in here."
+  ],
+  "products": [
+   "Hobo Bag",
+   "Hobo 2.0",
+   "Vintage Bag"
+  ]
+ },
+ {
+  "id": "desk_pack_up",
+  "scene": "packing up at the desk",
+  "tags": [
+   "office",
+   "packing"
+  ],
+  "lines": [
+   "End of the workday, everything goes in.",
+   "Leaving work with your hands full again?",
+   "Done for the day. Everything goes in."
+  ],
+  "products": [
+   "Hobo Bag"
+  ]
+ },
+ {
+  "id": "hands_free",
+  "scene": "the bag across her, hands busy",
+  "tags": [
+   "strap",
+   "worn"
+  ],
+  "lines": [
+   "Across your body, and out the door.",
+   "Hands full, and it's still on you.",
+   "Arms full, nothing slipping off your shoulder."
+  ],
+  "products": [
+   "any"
+  ]
+ },
+ {
+  "id": "one_hand_clasp",
+  "scene": "one hand snaps it shut",
+  "tags": [
+   "snap",
+   "handheld"
+  ],
+  "lines": [
+   "One hand, and it snaps shut.",
+   "Hear that click?",
+   "Coffee in one hand, bag shut."
+  ],
+  "products": [
+   "Vintage Bag"
+  ]
+ },
+ {
+  "id": "matching_wallet",
+  "scene": "the matching wallet comes out",
+  "tags": [
+   "pouch"
+  ],
+  "lines": [
+   "Wait, it comes with a wallet?",
+   "And there's a little matching wallet.",
+   "Your cards, in their own little wallet."
+  ],
+  "products": [
+   "Hobo Bag",
+   "Hobo 2.0"
+  ]
+ },
+ {
+  "id": "zip_pulls_lock",
+  "scene": "the two zips clip together",
+  "tags": [
+   "lock"
+  ],
+  "lines": [
+   "Yes, the zip locks.",
+   "The two zips clip together. Like this.",
+   "Why do these zips clip together?"
+  ],
+  "products": [
+   "Hobo 2.0"
+  ]
+ },
+ {
+  "id": "getting_ready",
+  "scene": "the bag goes on before she leaves",
+  "tags": [
+   "home",
+   "worn"
+  ],
+  "lines": [
+   "Mom, where did you get that bag?",
+   "Is your daughter borrowing this one too?",
+   "Okay, this goes with everything."
+  ],
+  "products": [
+   "Hobo Bag",
+   "Vintage Bag"
+  ]
+ },
+ {
+  "id": "soft_leather",
+  "scene": "a hand squeezes the leather",
+  "tags": [
+   "leather",
+   "handheld"
+  ],
+  "lines": [
+   "Okay, feel how soft this is.",
+   "Soft. Like, really soft.",
+   "Okay, that leather though."
+  ],
+  "products": [
+   "any"
+  ]
+ },
+ {
+  "id": "out_the_door",
+  "scene": "out the door, bag in hand",
+  "tags": [
+   "outdoor",
+   "handheld"
+  ],
+  "lines": [
+   "Grab it and go.",
+   "Out the door, bag in hand.",
+   "Late again, and it's already packed."
+  ],
+  "products": [
+   "Hobo Bag",
+   "Vintage Bag",
+   "Slouchy"
+  ]
+ }
+]

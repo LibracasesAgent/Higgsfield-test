@@ -69,6 +69,21 @@ script has been made into a video"). Before writing, read 3-4 of the real creato
 - Every phrase you write must have a picture: write each chapter's `show` so the edit director can find or make that exact shot.
 - Read the whole script out loud before handing it over: if any line sounds like an ad wrote it, rewrite it.
 
+**Human hooks (owner 2026-12-23: "the hooks are not human-like ... very Claude kind of hooks that won't interest people"; the best
+one we made: a woman walking, a guy bumps into her, she gets scared, then Susan's story; docs/RULEBOOK.md section 3b):**
+- Hooks come from `pipeline/data/hook_library.json` and `pipeline/data/scene_openers.json` FIRST: filter by the product and by
+  `voice` / `use` (our AI voice and the presenter take only `"voice": "any"`; a `"creator"` line is first person, for a real creator's
+  brief or the winner RAW itself), prefer ones the novelty log has not used, adapt the wording only to fit the story. Write a new one
+  only when none fits, and add it to `hook_library.json` (source "new").
+- Scene first, then the line: the hook's first `show` tag is the moment the viewer SEES in 1.5-3 s (a scene from scene_openers.json:
+  the street walk, keys into the side zip, the bag dropped on the car seat), the line reacts to it, then the value comes.
+- A new hook sounds like a voice note: short, specific, a little messy ("Okay,", "Wait,", "Hold on,"), a reaction, a confession or an
+  overheard line ("Mom, where did you get that bag?"). Say it out loud; if it sounds like a headline, rewrite it.
+- Never (the check refuses them in hooks): "Watch ...", "Unlike ...", "The truth about" / "what nobody tells you", "Think ...?" /
+  "Thought ...?" / "Ever wonder" / "Did you know" / "Would you guess", "Before you X, look at this one", "Here's why ...", a colon or a
+  list with a colon, "Discover / Ready to / Picture this / Stop scrolling", "not just a bag", "Whether you're ...". Warned: effortless,
+  seamless, sleek, versatile, "you'll ever need", "One snap. Shut. Done." fragments, "To the woman who ...".
+
 **Statics look real or they don't ship (owner 2026-12-08: "see the hand ... not even real ... these will cost us our client").**
 Read `docs/references/statics/README.md` and LOOK at its contact sheets (`docs/references/statics/sheets/`, hundreds of Pinterest bag
 ads) and at fresh pins (`python3 pipeline/pinterest_refs.py --out $OUT --theme "<theme>"`). Each static takes ONE idea from a numbered
