@@ -31,12 +31,18 @@ Budget: the dashboard's daily cap (default 20 credits); the videos cost 0, only 
    (`poster` looks: poster, bigword, split, callout, bigpct: no AI, 0 credits), remakes of the account's current winning
    static ideas (the same Meta call without the video filter; the static winners' words), lines from
    `hook_library.json`, the product's own % on every one; `ideas.py check` must pass.
-5. **Plan** into a fresh `OUT=/tmp/run/daily-<date>`:
-   `python3 pipeline/make_batch.py plan --pipeline winners --winners "<key>[,<key>]" --versions <N> [--statics <S> --ideas $OUT/ideas.json] --seed <day of the year> --request "Daily batch <date>" --out $OUT`.
-   Read every warning; est_credits must fit the cap.
-6. **Render** (`render --out $OUT`, detached, statics first when there are any), **QA** as CLAUDE.md section 5 step 4
-   (every `qa/P*.jpg`: each version opens differently, the right product, no face but the creator's, captions readable,
-   no black frames; `shot mismatch` fixed or that version left out). Then **Finish**.
+5. **Plan** into a fresh `OUT=/tmp/run/daily-<date>` (preview first: `python3 pipeline/multiplier.py show <key> --versions <N> --seed $(date +%j)`):
+   `python3 pipeline/make_batch.py plan --pipeline winners --winners "<key>[,<key>]" --versions <N> [--statics <S> --ideas $OUT/ideas.json] --seed $(date +%j) --request "Daily batch <date>" --out $OUT`
+   then `python3 pipeline/projects.py check --out $OUT --build` (every version opens differently; exit 0).
+   Read every warning: a winner left out for a dated or out-of-season line is skipped (take the next one); est_credits
+   must fit the cap. Each project = one winner: its cold opens (the creator's own lines), real scene openers
+   (`scene_openers.json`) and proof cuts (real footage over the creator's feature lines). 0 credits, 0 voice lines.
+6. **Render** detached (`setsid nohup python3 pipeline/make_batch.py render --out $OUT > $OUT/render.log 2>&1 < /dev/null &`,
+   statics first with `--only S` when there are any), then **QA** as CLAUDE.md section 5 step 4: every `qa/P*.jpg` (each
+   version opens differently, the bag in the cutaways is the story's bag and colour, no face but the RAW's own people,
+   captions readable, no black frames), `qa/report.json` (`shot mismatch` or `too short`: that version is not uploaded).
+   Specs go to `pipeline/recipes/winners/<date>/daily-<date>` (Finish step 3): the next days' openers rotate from them.
+   Then **Finish**.
 
 ## Winner versions
 
