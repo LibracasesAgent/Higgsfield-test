@@ -1,0 +1,271 @@
+{
+ "product": "Hobo Bag 3-Piece Set",
+ "theme": "new year",
+ "date": "2026-12-23",
+ "request": "New Year statics (Christmas into New Year): remakes of what is winning in Meta right now (ad account, last 14 days), in our true wording. Statics only; videos are made separately.",
+ "research": [
+  "Ad account, last 14 days (pulled by the orchestrator 2026-12-23): the three best statics in the account are simple 3-Piece Set designs at ROAS 2.96-3.46: '5' (black page, deep red spotlight, the brown set, SALE ENDS TONIGHT, a value line, Free Shipping / Limited Stock icon rows, a CLAIM YOURS ribbon), 'US-Flexible' (white page, giant condensed black headline 'Selling Out for the 7th Time!', the set, six color dots, LIBRA) and 'LIBRA DEC08' (peach page, the set on a dusty-pink rounded card, 'Get the Viral 3-Piece ... Now at 60% OFF!', a black pill 'Feel confident every time you step out.', a black bar 'Buy Once, Use for Years'). This sheet remakes each twice, keeping the look and structure, every untrue or banned line replaced.",
+  "Our own best December static (Meta): B052 S05 doorstep parcel (the Purple Red set in an open parcel on a doorstep, 'Three bags. One parcel.' + 60% OFF sticker): A$4.3k spend, 92 sales, ROAS 2.2. Downloaded from Drive and looked at; remade twice for the New Year (S07, S08).",
+  "Weekly brief 30 Nov - 6 Dec (16 days old, stale): '5' $2,862 at ROAS 3.35, 94 purchases, CTR 7.27%; 'LIBRA DEC08_1 - Copy' ROAS 3.20 (increase). The set's statics carry the account; the newer account pull agrees.",
+  "Banned in the winners and replaced: SALE ENDS TONIGHT (dates / fake urgency), Limited Stock / Selling Out for the 7th Time / Get yours now (invented scarcity and social proof), Viral (hype ban), Buy Once, Use for Years (durability claim), CLAIM YOURS ribbon and the bar's arrow (button-like UI). Kept: the dark luxury spotlight, the giant condensed headline on white, the soft peach card with a pill and a bar, the plain value line, the free-shipping row.",
+  "Theme: New Year, bridged from Christmas (these go live 24-27 Dec and run into January): 'new year, new bags', 'out with the old bag', 'start the year with all three', 'got Christmas money?', 'everyone else got a gift, now it's your turn'. No dates, no days, no years printed (a year would date the ad).",
+  "Facts used only from the packet: three pieces (hobo bag, crossbody, matching pouch), the hobo for every day, the crossbody to go light, the pouch keeps cards and cash in one place, soft water-resistant leather that looks expensive, 60% off, free shipping. No warranty or money-back line (not in the set's packet facts). No scratch words (B071 cold read).",
+  "Novelty log: 65+ earlier set statics; none of B071's formats or lines; new format ids for every AI design; no line an earlier static carried.",
+  "References: the winners themselves (scratchpad winners_img), fresh pins $OUT/refs/sheet_0.jpg (005 luxury offer with an icon row, 010/016 dark luxury sale pages, 008 cream minimal offer card) and the library (R279 'Carry Elegance', R255 spotlight plinth, R285 dark moody still, R126 offer + colors row).",
+  "AI budget: 5 AI statics here (GPT Image 2.6 high, one candidate each, ~2 credits), 3 free 2D posters; about 8 AI statics across the four New Year sheets."
+ ],
+ "projects": [],
+ "statics": [
+  {
+   "id": "S01",
+   "layout": "ad",
+   "format": "redlight_sale",
+   "format_name": "Red spotlight sale (after the winner '5')",
+   "people": "none",
+   "art": "A premium studio sale ad in portrait: a black background with a deep crimson spotlight glowing behind the subject like stage light, a glossy black floor with a soft reflection, a thin gold double-line frame inset around the edges. A column of type on the left: the headline in heavy white sans-serif caps on two lines, a thin gold rule, the offer in very large bold white numerals, a second thin gold rule, then a small line beside a simple gold outline parcel icon. Across the bottom a wide deep-red banner with angled ends carries the short band line in cream caps; it is a printed banner, never a button (no arrow, no bevel, no glow). Rich and dramatic, a real studio product photograph, not CGI.",
+   "words": [
+    "NEW YEAR. NEW BAGS.",
+    "60% OFF",
+    "3 BAGS · 1 SET",
+    "Free shipping"
+   ],
+   "headline": "NEW YEAR. NEW BAGS.",
+   "story": "value",
+   "feature": "3 BAGS, 1 PRICE",
+   "idea": "Remake of the account's #1 static '5' (after the winner itself + pin 016 / R255): the same black page, crimson spotlight, gold frame, left type column and bottom ribbon; SALE ENDS TONIGHT becomes NEW YEAR. NEW BAGS., the offer moves up as big numerals, Limited Stock goes, CLAIM YOURS becomes a plain 3 BAGS · 1 SET band. One sentence: it's a new year, get three new matching bags in one set, 60% off.",
+   "scene": {
+    "kind": "object",
+    "colour": "Brown",
+    "ref": "3_piece_set_00.jpg",
+    "prompt": "The brown bag set stands on the glossy black floor in the right half of the picture: the hobo bag upright at the back right, the crossbody leaning at its left, the pouch lying in front; a soft white key light from the front left shows the true brown leather and its stitching; the crimson glow only on the backdrop behind; the left third dark and calm for the type, the bottom strip calm for the banner."
+   },
+   "copy": {
+    "primary_text_1": "New year, new bags. The 3-Piece Set gives you three matching ones at once, 60% off.",
+    "primary_text_2": "The hobo for every day.\nThe crossbody for when you want to go light.\nThe pouch keeps your cards and cash in one place.\nThe whole set is 60% off its full price, with free shipping.",
+    "headline_1": "New Year. New Bags.",
+    "headline_2": "3 Matching Bags, 60% Off",
+    "description": "Hobo, crossbody and pouch"
+   }
+  },
+  {
+   "id": "S02",
+   "layout": "ad",
+   "format": "redlight_plinth",
+   "format_name": "Red spotlight plinth (after the winner '5')",
+   "people": "none",
+   "art": "A dark luxury studio sale ad in portrait: a black room, one deep crimson spotlight falling from above onto a low round black plinth with a thin gold edge, the subject on the plinth in the center, a thin gold frame line inset around the edges. The question set large across the top in heavy white sans-serif caps, the second line under it in white italic serif, the offer in big bold gold numerals in the dark space under the plinth, and the last short line small in white between two thin gold rules at the very bottom. Dramatic, rich, a real studio photograph, not CGI.",
+   "words": [
+    "GOT CHRISTMAS MONEY?",
+    "Treat yourself to all three bags.",
+    "60% OFF",
+    "Free shipping"
+   ],
+   "headline": "Got Christmas money?",
+   "story": "gift",
+   "idea": "Second remake of '5' (after the winner + R285 / pin 010): the same dark crimson spotlight luxury, the set centered on a gold-edged plinth; the urgent headline becomes the after-Christmas question GOT CHRISTMAS MONEY? and the answer 'Treat yourself to all three bags.' One sentence: if you got money for Christmas, treat yourself to the three-bag set at 60% off.",
+   "scene": {
+    "kind": "object",
+    "colour": "Black",
+    "prompt": "The black bag set on the low round plinth in the middle of the picture: the hobo bag upright at the back, the crossbody beside it on the left, the pouch leaning in front; a soft white key light from the front shows the black leather's grain, its stitching and gold zips; the crimson light glows on the backdrop and rims the edges; the top quarter and the dark floor under the plinth calm for the words."
+   },
+   "copy": {
+    "primary_text_1": "Got Christmas money? Treat yourself to all three bags. The 3-Piece Set is 60% off.",
+    "primary_text_2": "You get the hobo bag, a crossbody and a matching pouch.\nThe hobo for every day, the crossbody for when you want to go light.\nSoft, water-resistant leather that looks expensive.\nThe set is 60% off its full price, with free shipping.",
+    "headline_1": "Treat Yourself to All Three",
+    "headline_2": "The 3-Piece Set, 60% Off",
+    "description": "Three bags, one set"
+   }
+  },
+  {
+   "id": "S03",
+   "layout": "poster",
+   "look": "poster",
+   "story": "value",
+   "feature": "3 BAGS, 1 PRICE",
+   "colour": "Black",
+   "bg": [
+    250,
+    249,
+    246
+   ],
+   "accent": [
+    196,
+    22,
+    34
+   ],
+   "ink": [
+    16,
+    16,
+    16
+   ],
+   "headline": "OUT WITH THE OLD BAG.",
+   "sub": "IN WITH THREE NEW ONES.",
+   "idea": "Remake of 'US-Flexible' (after the winner + R412 bold condensed type): a white page, the giant condensed black headline, the set big, LIBRA CASES small; 'Selling Out for the 7th Time!' (invented) becomes the New Year line everyone knows, 'Out with the old bag. In with three new ones.', and the 60% OFF goes on a red sticker. One sentence: new year, swap your old bag for three new matching ones at 60% off. (2D poster, free.)",
+   "copy": {
+    "primary_text_1": "Out with the old bag, in with three new ones. The 3-Piece Set is 60% off.",
+    "primary_text_2": "The set comes with the hobo bag, a crossbody and a matching pouch.\nOne for every day, one to go light, one for your cards and cash.\n60% off its full price, with free shipping.",
+    "headline_1": "Out With the Old Bag",
+    "headline_2": "Three New Bags, One Set",
+    "description": "60% off the full set"
+   }
+  },
+  {
+   "id": "S04",
+   "layout": "poster",
+   "look": "split",
+   "story": "ways",
+   "feature": "HOBO + CROSSBODY",
+   "colour": "Red",
+   "bg": [
+    250,
+    249,
+    246
+   ],
+   "accent": [
+    18,
+    18,
+    18
+   ],
+   "ink": [
+    18,
+    18,
+    18
+   ],
+   "word": "3-PIECE SET",
+   "headline": "WORK. ERRANDS. YOUR CARDS.",
+   "sub": "All three in one set.",
+   "ticks": [
+    "Hobo for work days",
+    "Crossbody for errands",
+    "Pouch for your cards"
+   ],
+   "idea": "Second remake of 'US-Flexible' (after the winner's left-hand giant headline + R127 vertical type): black and white only, the condensed headline on the left, the red set crossing into a black strip with 3-PIECE SET set vertical, three ticks, the 60% big. 'Selling out' becomes what the set does: a work bag and an errand bag. One sentence: the hobo is for work days, the crossbody for quick errands, the pouch for your cards. (2D poster, free.)",
+   "copy": {
+    "primary_text_1": "A work bag, an errand bag and a pouch for your cards. All three come in one set, 60% off.",
+    "primary_text_2": "The hobo is your everyday bag for work.\nThe crossbody is for quick errands, when you want to go light.\nThe pouch keeps your cards and cash in one place.\nThe set is 60% off its full price, with free shipping.",
+    "headline_1": "Work, Errands and Your Cards",
+    "headline_2": "Hobo, Crossbody and Pouch",
+    "description": "60% off the set"
+   }
+  },
+  {
+   "id": "S05",
+   "layout": "ad",
+   "format": "peach_card",
+   "format_name": "Soft promo card (after the winner LIBRA DEC08)",
+   "people": "none",
+   "art": "A clean flat graphic sale ad, not a room: a pale peach page; a large rounded rectangle card in dusty rose-beige fills the middle two thirds; the subject photographed inside the card, large, with a soft natural floor shadow; above the card the headline in a bold warm terracotta-brown sans-serif, two centered lines; a black rounded pill overlapping the card's top edge carries the short line in white; a solid black bar across the very bottom edge holds the last line in white, left-aligned, nothing else in the bar (no arrow, no icon). Crisp and simple, a real product photograph on flat graphic shapes.",
+   "words": [
+    "Get the 3-Piece Set, now 60% OFF",
+    "Three bags for every day.",
+    "Free shipping"
+   ],
+   "headline": "Three bags for every day.",
+   "story": "ways",
+   "feature": "HOBO + CROSSBODY",
+   "idea": "Remake of 'LIBRA DEC08' (after the winner + pin 008 minimal offer card): the same peach page, rose card, two-line terracotta headline with the offer in it, black pill and black bottom bar; 'Viral' and 'Luxury' go, the pill names the set: 'Three bags for every day.', the bar's 'Buy Once, Use for Years' (a durability claim) and its arrow become 'Free shipping'. One sentence: get the three-bag set at 60% off and use a bag for every day.",
+   "scene": {
+    "kind": "object",
+    "colour": "Brown",
+    "ref": "3_piece_set_00.jpg",
+    "prompt": "The brown bag set inside the rose-beige card: the hobo bag upright on the right, the crossbody standing at its left, the pouch lying in front; soft even studio light and a gentle shadow under the pieces; the peach page above the card calm for the headline, the bottom edge calm for the black bar."
+   },
+   "copy": {
+    "primary_text_1": "Three bags for every day: the 3-Piece Set is now 60% off.",
+    "primary_text_2": "Three matching pieces: the hobo bag, a crossbody and a pouch.\nSoft, water-resistant leather that looks expensive.\nSmart compartments keep everything in its place.\nThe set is 60% off its full price, with free shipping.",
+    "headline_1": "Three Bags for Every Day",
+    "headline_2": "The 3-Piece Set, Now 60% Off",
+    "description": "Free shipping"
+   }
+  },
+  {
+   "id": "S06",
+   "layout": "poster",
+   "look": "bigpct",
+   "story": "problem_fix",
+   "feature": "MATCHING POUCH",
+   "colour": "Purple Red",
+   "bg": [
+    252,
+    232,
+    220
+   ],
+   "accent": [
+    168,
+    72,
+    50
+   ],
+   "ink": [
+    72,
+    36,
+    26
+   ],
+   "headline": "3 bags. Even your cards get a pouch.",
+   "idea": "Second remake of 'LIBRA DEC08' (after the winner's offer-first headline + R201 giant %): the same soft peach page and terracotta type, the 60% set giant as the hero, the Purple Red set over it, one plain line: the set even gives your cards and cash their own pouch. One sentence: you get the hobo and the crossbody, and even a pouch so your cards and cash stop floating loose. (2D poster, free.)",
+   "copy": {
+    "primary_text_1": "3 bags in one set, and even your cards get a pouch. The 3-Piece Set is 60% off.",
+    "primary_text_2": "No more loose cards at the bottom of your bag.\nThe 3-Piece Set: the hobo bag, a crossbody and a matching pouch.\nThe hobo for every day, the crossbody to go light.\n60% off its full price, with free shipping.",
+    "headline_1": "Cards and Cash in One Pouch",
+    "headline_2": "Plus a Hobo and a Crossbody",
+    "description": "60% off the set"
+   }
+  },
+  {
+   "id": "S07",
+   "layout": "ad",
+   "format": "doorstep_turn",
+   "format_name": "Doorstep parcel, your turn (after B052 S05)",
+   "people": "none",
+   "art": "A real photograph of a front doorstep in soft winter morning light: a cardboard parcel just delivered, its flaps open, crisp white tissue paper folded back, a coir doormat and the edge of a dark green front door; the story line set big in clean bold white sans-serif across the top of the picture over the door, two lines; the offer printed huge in bold dark-red type on a cream paper label stuck on the box's front side. Candid and natural, nothing glossy.",
+   "words": [
+    "You gave everyone gifts. Now it's your turn.",
+    "60% OFF"
+   ],
+   "headline": "You gave everyone gifts. Now it's your turn.",
+   "story": "gift",
+   "idea": "Remake of our best December static B052 S05 'Three bags. One parcel.' (after the winner itself): the same open parcel on a doorstep with the set on tissue and the offer on a paper label on the box; the line becomes the after-Christmas turn: you gave everyone gifts, now it's your turn. One sentence: after buying everyone's gifts, treat yourself to the three-bag set, 60% off.",
+   "scene": {
+    "kind": "object",
+    "colour": "Purple Red",
+    "prompt": "An open cardboard parcel on a grey stone doorstep, the purple red hobo bag, crossbody and pouch sitting on the white tissue inside, all closed and whole; a coir doormat, the edge of a dark green door, a small potted evergreen at the side, cool soft morning light; the top of the picture over the door calm for the words."
+   },
+   "copy": {
+    "primary_text_1": "You gave everyone gifts. Now it's your turn: three matching bags, 60% off.",
+    "primary_text_2": "The 3-Piece Set comes in one parcel: the hobo bag, a crossbody and a pouch.\nThe hobo for every day, the crossbody for when you want to go light.\nThe set is 60% off its full price, with free shipping.",
+    "headline_1": "Now It's Your Turn",
+    "headline_2": "Three New Bags, 60% Off",
+    "description": "Delivered with free shipping"
+   }
+  },
+  {
+   "id": "S08",
+   "layout": "ad",
+   "format": "parcel_topdown",
+   "format_name": "Parcel from above (after B052 S05)",
+   "people": "none",
+   "art": "A real photograph looking straight down at an open cardboard parcel on a coir doormat: the box fills the middle, white tissue paper folded back, the doormat's texture around it, a strip of grey stone step at the top; the story line in big clean black serif type on a wide cream paper card lying on the mat above the box; the offer printed huge in bold red on a round paper sticker on the box's open flap; the last short line small in black at the card's bottom edge. Natural daylight, real textures, nothing glossy.",
+   "words": [
+    "Start the year with all three bags.",
+    "60% OFF",
+    "Free shipping"
+   ],
+   "headline": "Start the year with all three bags.",
+   "story": "value",
+   "feature": "3 BAGS, 1 PRICE",
+   "idea": "Second remake of B052 S05 (after the winner + pin 'parcel on doorstep' top-down shots): the parcel seen from straight above on the doormat, the brown set lying on the tissue, the line on a cream card, the % on a round sticker. One sentence: start the new year with all three bags of the set, 60% off, shipped free.",
+   "scene": {
+    "kind": "object",
+    "colour": "Brown",
+    "ref": "3_piece_set_00.jpg",
+    "prompt": "Seen from straight above: the open parcel on the coir doormat, the brown hobo bag, crossbody and pouch lying side by side on the white tissue, all closed, zipped and whole; soft daylight and gentle shadows; a wide cream card lies flat on the mat above the box, calm for the words."
+   },
+   "copy": {
+    "primary_text_1": "Start the year with all three bags: the hobo, a crossbody and a matching pouch. 60% off.",
+    "primary_text_2": "The hobo for every day.\nThe crossbody for when you want to go light.\nThe pouch keeps your cards and cash in one place.\nThe set is 60% off its full price, with free shipping to your door.",
+    "headline_1": "Start the Year With All Three Bags",
+    "headline_2": "3 Bags, 1 Set, 60% Off",
+    "description": "Free shipping"
+   }
+  }
+ ]
+}

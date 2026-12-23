@@ -1,0 +1,115 @@
+{
+ "ok": true,
+ "created": "2026-12-23",
+ "product": "Hobo Bag 3-Piece Set",
+ "theme": "default",
+ "theme_name": "NewYear",
+ "offer": "60% off",
+ "seed": 1,
+ "cta": "Shop Now",
+ "rows": 8,
+ "csv": "/tmp/run/ny-3piece/ad_copy.csv",
+ "statics": [
+  {
+   "id": "S01",
+   "ad_name": "LC_261223_HoboBag3PieceSet_NewYear_B084_S01_redlightsale",
+   "angle": "ad",
+   "primary_text_1": "New year, new bags. The 3-Piece Set gives you three matching ones at once, 60% off.",
+   "primary_text_2": "The hobo for every day.\nThe crossbody for when you want to go light.\nThe pouch keeps your cards and cash in one place.\nThe whole set is 60% off its full price, with free shipping.",
+   "headline_1": "New Year. New Bags.",
+   "headline_2": "3 Matching Bags, 60% Off",
+   "description": "Hobo, crossbody and pouch",
+   "cta": "Shop Now",
+   "cta_type": "SHOP_NOW"
+  },
+  {
+   "id": "S02",
+   "ad_name": "LC_261223_HoboBag3PieceSet_NewYear_B084_S02_redlightplin",
+   "angle": "ad",
+   "primary_text_1": "Got Christmas money? Treat yourself to all three bags. The 3-Piece Set is 60% off.",
+   "primary_text_2": "You get the hobo bag, a crossbody and a matching pouch.\nThe hobo for every day, the crossbody for when you want to go light.\nSoft, water-resistant leather that looks expensive.\nThe set is 60% off its full price, with free shipping.",
+   "headline_1": "Treat Yourself to All Three",
+   "headline_2": "The 3-Piece Set, 60% Off",
+   "description": "Three bags, one set",
+   "cta": "Shop Now",
+   "cta_type": "SHOP_NOW"
+  },
+  {
+   "id": "S03",
+   "ad_name": "LC_261223_HoboBag3PieceSet_NewYear_B084_S03_posterposter",
+   "angle": "poster",
+   "primary_text_1": "Out with the old bag, in with three new ones. The 3-Piece Set is 60% off.",
+   "primary_text_2": "The set comes with the hobo bag, a crossbody and a matching pouch.\nOne for every day, one to go light, one for your cards and cash.\n60% off its full price, with free shipping.",
+   "headline_1": "Out With the Old Bag",
+   "headline_2": "Three New Bags, One Set",
+   "description": "60% off the full set",
+   "cta": "Shop Now",
+   "cta_type": "SHOP_NOW"
+  },
+  {
+   "id": "S04",
+   "ad_name": "LC_261223_HoboBag3PieceSet_NewYear_B084_S04_postersplit",
+   "angle": "poster",
+   "primary_text_1": "A work bag, an errand bag and a pouch for your cards. All three come in one set, 60% off.",
+   "primary_text_2": "The hobo is your everyday bag for work.\nThe crossbody is for quick errands, when you want to go light.\nThe pouch keeps your cards and cash in one place.\nThe set is 60% off its full price, with free shipping.",
+   "headline_1": "Work, Errands and Your Cards",
+   "headline_2": "Hobo, Crossbody and Pouch",
+   "description": "60% off the set",
+   "cta": "Shop Now",
+   "cta_type": "SHOP_NOW"
+  },
+  {
+   "id": "S05",
+   "ad_name": "LC_261223_HoboBag3PieceSet_NewYear_B084_S05_peachcard",
+   "angle": "ad",
+   "primary_text_1": "Three bags for every day: the 3-Piece Set is now 60% off.",
+   "primary_text_2": "Three matching pieces: the hobo bag, a crossbody and a pouch.\nSoft, water-resistant leather that looks expensive.\nSmart compartments keep everything in its place.\nThe set is 60% off its full price, with free shipping.",
+   "headline_1": "Three Bags for Every Day",
+   "headline_2": "The 3-Piece Set, Now 60% Off",
+   "description": "Free shipping",
+   "cta": "Shop Now",
+   "cta_type": "SHOP_NOW"
+  },
+  {
+   "id": "S06",
+   "ad_name": "LC_261223_HoboBag3PieceSet_NewYear_B084_S06_posterbigpct",
+   "angle": "poster",
+   "primary_text_1": "3 bags in one set, and even your cards get a pouch. The 3-Piece Set is 60% off.",
+   "primary_text_2": "No more loose cards at the bottom of your bag.\nThe 3-Piece Set: the hobo bag, a crossbody and a matching pouch.\nThe hobo for every day, the crossbody to go light.\n60% off its full price, with free shipping.",
+   "headline_1": "Cards and Cash in One Pouch",
+   "headline_2": "Plus a Hobo and a Crossbody",
+   "description": "60% off the set",
+   "cta": "Shop Now",
+   "cta_type": "SHOP_NOW"
+  },
+  {
+   "id": "S07",
+   "ad_name": "LC_261223_HoboBag3PieceSet_NewYear_B084_S07_doorstepturn",
+   "angle": "ad",
+   "primary_text_1": "You gave everyone gifts. Now it's your turn: three matching bags, 60% off.",
+   "primary_text_2": "The 3-Piece Set comes in one parcel: the hobo bag, a crossbody and a pouch.\nThe hobo for every day, the crossbody for when you want to go light.\nThe set is 60% off its full price, with free shipping.",
+   "headline_1": "Now It's Your Turn",
+   "headline_2": "Three New Bags, 60% Off",
+   "description": "Delivered with free shipping",
+   "cta": "Shop Now",
+   "cta_type": "SHOP_NOW"
+  },
+  {
+   "id": "S08",
+   "ad_name": "LC_261223_HoboBag3PieceSet_NewYear_B084_S08_hero",
+   "angle": "hero",
+   "primary_text_1": "Start the year with all three bags: the hobo, a crossbody and a matching pouch. 60% off.",
+   "primary_text_2": "The hobo for every day.\nThe crossbody for when you want to go light.\nThe pouch keeps your cards and cash in one place.\nThe set is 60% off its full price, with free shipping to your door.",
+   "headline_1": "Start the Year With All Three Bags",
+   "headline_2": "3 Bags, 1 Set, 60% Off",
+   "description": "Free shipping",
+   "cta": "Shop Now",
+   "cta_type": "SHOP_NOW"
+  }
+ ],
+ "projects": [],
+ "notes": [
+  "theme 'NewYear' is not built in: the copy uses the evergreen lines; refine it with the theme's words (true claims only) and re-run compliance.py"
+ ],
+ "problems": []
+}

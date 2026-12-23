@@ -1,0 +1,111 @@
+{
+ "pass": false,
+ "reviewed": "2026-12-23, independent QA (qa-reviewer)",
+ "files": {
+  "v1/v1_H1.mp4": {
+   "ad": "LC_261223_HoboBag_NewYear_B086_P01_H1_daughter",
+   "ok": false,
+   "problems": [
+    "From 24.8 to 25.5 s, under 'that sits flat against your body': the worn shot (clip 1LjnCWc5SyUt, start 18.3) runs past the moment the woman walks out of frame. The bag half-leaves at 24.8 s and from 25.05 to 25.5 s the screen is an empty grey cabinet with no bag and no person. shotmatch's audit also flags 'shot mismatch: 23.3s sits flat against your body'. Fix: end that segment at clip 19.8 s (dur 1.5) and fill the rest with the back-pocket clip 1pwD5FXA8 (continue it past 8.0 s), or another worn frame that stays in shot; then re-render.",
+    "Story rule (STORY_SYSTEM 1.4 / qa-reviewer: 'ends without saying why the bag fits the viewer before the offer'): the last beat before the offer is a feature list (compartments, back pocket, strap), then 'Spending your Christmas money? It's fifty percent off...'. Nothing tells the viewer why the bag fits her. Fix: a one-line host beat before the offer (a new take), or the owner explicitly accepts the winner-290 script as it is."
+   ],
+   "soft": [
+    "28.8-30.9 s: 'to shoulder bag to crossbody' (crossbody highlighted) shows the bag on the shoulder only. The board's crossbody cut-in (worn570 @0.8, at 10) is not in the render: put it back under 'crossbody'.",
+    "26.3-26.9 s: Maya swings the AI bag. The gold hardware smears and for about 0.3 s a dark gap at the top can read as the bag open. Look at it; if it reads open, start the real strap/worn footage earlier.",
+    "10.7-12.8 s (topzip2 clip): a third-party deodorant can shows legible packaging text ('NON STOP PROTECTION / 72h'). No logo is visible. The same clip is in v1_H2, v2_H1/H2 and v3_H1.",
+    "'Get one for you, and one for her.' is a two-bag close: Wouter 2026-12-08 asked for one bag in the story. It is spoken uncaptioned over the end card, and the video never says 'Tap the link below.' (only the end card's button does).",
+    "'Spending your Christmas money?' goes stale by mid-January (a season, not a date).",
+    "Length 40.3 s, about 132 wpm: outside both the 55-80 s ugc band and the 25-35 s closer band. The owner approved this format.",
+    "shotmatch --coverage: 33% raw. The tool counts Maya's own takes as 'unchecked'. Without her takes it is 70%; judged by eye phrase by phrase, about 88% before the fix above.",
+    "The file decodes (ffmpeg -xerror). There are no black frames. Loudness is -13.7 to -14.2 LUFS with LRA 1.8-3.0, true peak about -1.5 dBFS, no clipping. The Whisper medium.en transcript of the final audio matches the board text word for word. The end card's % equals the product's %."
+   ]
+  },
+  "v1/v1_H2.mp4": {
+   "ad": "LC_261223_HoboBag_NewYear_B086_P01_H2_daughter",
+   "ok": false,
+   "problems": [
+    "Same defect as H1, here from 20.8 to 21.5 s: an empty cabinet frame with no bag or person under 'that sits flat against your body' (clip 1LjnCWc5SyUt @18.3, segment 19.27-21.47), and a shotmatch mismatch at 19.3 s. Same fix.",
+    "Same story-rule problem as H1: a feature list, then the offer, with no beat on why the bag fits the viewer."
+   ],
+   "soft": [
+    "24.8-26.8 s: 'crossbody' shows a shoulder carry. 22.3-22.9 s: the AI bag swings (same as H1).",
+    "Rulebook lint: the hook 'Buy this bag, and your daughter will try to keep it.' hits hook_generic (hard in ideas.py check: no formula, nothing concrete). It is not the live-ad line the owner accepted for H1.",
+    "Deodorant label in the inside shot at 6.7-8.8 s. Length 36.2 s. Coverage: 37% raw, 70% without the host takes.",
+    "The file decodes (ffmpeg -xerror). There are no black frames. Loudness is -13.7 to -14.2 LUFS with LRA 1.8-3.0, true peak about -1.5 dBFS, no clipping. The Whisper medium.en transcript of the final audio matches the board text word for word. The end card's % equals the product's %."
+   ]
+  },
+  "v2/v2_H1.mp4": {
+   "ad": "LC_261223_HoboBag_NewYear_B086_P02_H1_fullprice",
+   "ok": true,
+   "problems": [],
+   "soft": [
+    "Closer structure: 'full price' is in the hook and the offer comes at 4.3 s. That is allowed for closers (CLAUDE.md section 4 / RULEBOOK 4) but breaks the general 'no offer in the hook' rule; launch it as a closer.",
+    "22.8-24.3 s: a blurred white hanging shop sign with a script logo-like mark sits top right behind Maya. It is not legible as a brand, but it lands while she says 'without the logo'.",
+    "9.22-9.5 s: the DIVIDED COMPARTMENTS tag appears over the closed AI bag about 0.3 s before the inside footage.",
+    "'there's no code to type' and 'looks like a designer bag, without the logo' are readings of the site price and 'looks expensive', not packet facts; confirm with the owner.",
+    "The deodorant label in the inside shot at 9.5-11.3 s. Length 27.0 s, about 177 wpm.",
+    "Coverage: 54% raw, 100% without the host takes.",
+    "The file decodes (ffmpeg -xerror). There are no black frames. Loudness is -13.7 to -14.2 LUFS with LRA 1.8-3.0, true peak about -1.5 dBFS, no clipping. The Whisper medium.en transcript of the final audio matches the board text word for word. The end card's % equals the product's %."
+   ]
+  },
+  "v2/v2_H2.mp4": {
+   "ad": "LC_261223_HoboBag_NewYear_B086_P02_H2_fullprice",
+   "ok": true,
+   "problems": [],
+   "soft": [
+    "Closer hook 'Don't pay full price for your next handbag.': see H1.",
+    "23.3 s: a green shop sign with AI-gibberish letters (not a brand). Background pedestrians are blurred with no faces.",
+    "Length 27.5 s. Coverage: 53% raw, 100% without the host takes.",
+    "The file decodes (ffmpeg -xerror). There are no black frames. Loudness is -13.7 to -14.2 LUFS with LRA 1.8-3.0, true peak about -1.5 dBFS, no clipping. The Whisper medium.en transcript of the final audio matches the board text word for word. The end card's % equals the product's %."
+   ]
+  },
+  "v3/v3_H1.mp4": {
+   "ad": "LC_261223_HoboBag3PieceSet_NewYear_B084_P01_H1_reasonsnot",
+   "ok": false,
+   "problems": [
+    "23.03-26.53 s, under 'All three are sixty percent off right now' (with the 60% card): the packshot site/3_piece_set_00.jpg fills the 9:16 frame cropped (zoom 1.0-1.06). The crossbody is cut off on the left, the hobo and its strap on the right, the pouch at the bottom. It is also a 3.5 s still in the body (freezedetect 24.1-26.6 s), and the same photo is the end card right after. This breaks PLAYBOOK 4r: the whole bag in every picture, and no packshot slideshows (a photo only as the end card). Fix: use moving footage of the set there, for example Maya's own bed take with all three pieces (_tp_df155bb4b343 / the hook take). If a photo must stay, fit it whole on a backdrop."
+   ],
+   "soft": [
+    "4.0-6.9 s: 'One: you like digging for your keys' (keys highlighted) shows Maya lifting the hobo, with no keys and no digging. A real keys or digging clip there would carry the joke.",
+    "11.2-16.4 s: 'Two: you like carrying a big bag everywhere' plays while she lifts the small crossbody (it works as the setup, but the picture says the opposite).",
+    "The AI set drifts from the real set: the AI crossbody has one straight front zip with the pull on the right (the real one has two zips, one diagonal), and the AI pouch lacks the curved front seam. All bags stay closed. It reads as the set at phone size.",
+    "Compliance flags 'Two' and 'REASON 2' as numbers not in the facts. These are list numbering (false positives).",
+    "Length 29.6 s, about 144 wpm. Coverage: 10% raw (the tool counts the host takes as unchecked), 54% of the 4.3 s of b-roll, about 75% by eye.",
+    "The file decodes (ffmpeg -xerror). There are no black frames. Loudness is -13.7 to -14.2 LUFS with LRA 1.8-3.0, true peak about -1.5 dBFS, no clipping. The Whisper medium.en transcript of the final audio matches the board text word for word. The end card's % equals the product's %."
+   ]
+  },
+  "v4/v4_H1.mp4": {
+   "ad": "LC_261223_Hobo20_NewYear_B087_P01_H1_onebag",
+   "ok": false,
+   "problems": [
+    "Another brand's logo: from 13.10 to about 13.8 s, under 'in a hidden pocket with RFID protection', the cards slid into the back pocket are Monzo bank cards, with 'monzo' printed on the white card and on the coral card (clip 1_pbWyiMT0R3 'RDIF Credit Cards Back Pocket', start 0.0). Fix: start the clip at about 0.75 s (both cards are inside by then) and stretch or hold to fill, or blur the card faces for the first 0.7 s, or use the back-pocket zip close-up (h20_hung @10.8) for this phrase.",
+    "Day-bound hook: 'Going away for New Year?' (0-1.7 s) is a premise that is a day, which Julian's 2026-12-07 hard rules ban ('a premise that is a day'). It is stale after 1 Jan. Fix: launch H2 ('The one bag to bring through airport security.') alone, or re-cut H1 with a date-free opening."
+   ],
+   "soft": [
+    "21.9-22.5 s: part of the Apple logo on the iPhone back (h20_crossbody clip @1.0) is visible between the fingers; it is small and tone-on-tone. Starting that clip at about 1.7 s avoids it.",
+    "28.0-32.0 s: 'with a free pouch wallet' shows the bag hung and a side-zip close-up, never the pouch.",
+    "The AI pouch in Maya's takes has a silver grommet the real pouch does not have, and the AI strap ends in long gold clips. The bag stays closed throughout.",
+    "Rulebook lint marks the H1 hook hook_generic (hard); the question formula regex missed it.",
+    "Length 34.9 s, about 139 wpm. Coverage: 58% raw, 88% without the host takes, about 92% by eye.",
+    "The file decodes (ffmpeg -xerror). There are no black frames. Loudness is -13.7 to -14.2 LUFS with LRA 1.8-3.0, true peak about -1.5 dBFS, no clipping. The Whisper medium.en transcript of the final audio matches the board text word for word. The end card's % equals the product's %."
+   ]
+  },
+  "v4/v4_H2.mp4": {
+   "ad": "LC_261223_Hobo20_NewYear_B087_P01_H2_onebag",
+   "ok": false,
+   "problems": [
+    "Same Monzo cards as H1, here from 12.73 to about 13.45 s, under 'in a hidden pocket with RFID protection' (clip 1_pbWyiMT0R3 @0.0). Same fix."
+   ],
+   "soft": [
+    "21.5-22.1 s: the partial Apple logo (same as H1). 27.6-31.6 s: no pouch under 'free pouch wallet'.",
+    "She says 'cut resistance' (accepted); the caption reads 'The strap is cut-resistant'.",
+    "Length 34.5 s. Coverage: 59% raw, 88% without the host takes.",
+    "The file decodes (ffmpeg -xerror). There are no black frames. Loudness is -13.7 to -14.2 LUFS with LRA 1.8-3.0, true peak about -1.5 dBFS, no clipping. The Whisper medium.en transcript of the final audio matches the board text word for word. The end card's % equals the product's %."
+   ]
+  }
+ },
+ "not_reviewed": [
+  "v3/v3_H2.mp4 exists in the folder but was not in the request: not judged, do not upload it on this verdict"
+ ],
+ "coverage_note": "shotmatch.py --coverage counts the presenter's own Muse takes (_tp_*.mp4) as 'unchecked'. The raw numbers (v1 33/37, v2 54/53, v3 10, v4 58/59 %) understate host-led videos, so each video also lists the share without the host takes and a by-eye phrase judgment."
+}

@@ -1,0 +1,48 @@
+{
+ "ads": [
+  {
+   "layout": "studio",
+   "photo": "site/hobo_2_0_colour_dark_sienna.jpg",
+   "pct": 50,
+   "name": "LC_261223_Hobo20_NewYear_B087_S01_studio",
+   "headline": "Bring the bag with zippers that lock."
+  },
+  {
+   "look": "callout",
+   "headline": "Take it on every trip.",
+   "sub": "Plus a free pouch wallet.",
+   "points": [
+    {
+     "x": 0.34,
+     "y": 0.43,
+     "text": "Zippers that lock"
+    },
+    {
+     "x": 0.76,
+     "y": 0.6,
+     "text": "RFID lining blocks card scanners"
+    }
+   ],
+   "bg": [
+    222,
+    232,
+    240
+   ],
+   "accent": [
+    176,
+    24,
+    40
+   ],
+   "ink": [
+    24,
+    30,
+    40
+   ],
+   "layout": "poster",
+   "photo": "site/hobo_2_0_colour_galaxy_black.jpg",
+   "name": "LC_261223_Hobo20_NewYear_B087_S02_postercallout",
+   "pct": 50
+  }
+ ],
+ "card_photos": []
+}

@@ -1,0 +1,43 @@
+{
+ "ok": true,
+ "created": "2026-12-23",
+ "product": "Hobo Bag",
+ "theme": "default",
+ "theme_name": "NewYear",
+ "offer": "50% off + free matching pouch wallet",
+ "seed": 1,
+ "cta": "Shop Now",
+ "rows": 2,
+ "csv": "/tmp/run/ny-hobo/ad_copy.csv",
+ "statics": [
+  {
+   "id": "S01",
+   "ad_name": "LC_261223_HoboBag_NewYear_B086_S01_borrowedhook",
+   "angle": "ad",
+   "primary_text_1": "So nice your daughter will want to borrow it. The Hobo Bag is 50% off, with a free matching wallet.",
+   "primary_text_2": "Soft, water-resistant leather that looks expensive.\nTwo gold side zips for your keys and phone.\nA hidden pocket on the back for your cards.\nFree shipping and a one-year warranty.",
+   "headline_1": "Your Daughter Will Want to Borrow It",
+   "headline_2": "50% Off + a Free Wallet",
+   "description": "Soft leather, gold zips",
+   "cta": "Shop Now",
+   "cta_type": "SHOP_NOW"
+  },
+  {
+   "id": "S02",
+   "ad_name": "LC_261223_HoboBag_NewYear_B086_S02_posterbigword",
+   "angle": "poster",
+   "primary_text_1": "Good luck keeping it from your daughter. The Hobo Bag is 50% off, with a free matching wallet.",
+   "primary_text_2": "Soft, water-resistant leather that looks expensive.\nTwo straps: wear it on the shoulder, as a handbag or crossbody.\nDivided compartments, so nothing sinks to the bottom.\nFree shipping and a one-year warranty.",
+   "headline_1": "Good Luck Keeping It From Her",
+   "headline_2": "The Hobo Bag, 50% Off",
+   "description": "Free matching wallet",
+   "cta": "Shop Now",
+   "cta_type": "SHOP_NOW"
+  }
+ ],
+ "projects": [],
+ "notes": [
+  "theme 'NewYear' is not built in: the copy uses the evergreen lines; refine it with the theme's words (true claims only) and re-run compliance.py"
+ ],
+ "problems": []
+}

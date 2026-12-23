@@ -1,0 +1,65 @@
+{
+ "product": "Hobo Bag",
+ "theme": "new year",
+ "date": "2026-12-23",
+ "request": "New Year statics (Christmas into New Year): remakes of what is winning in Meta right now (ad account, last 14 days), in our true wording. Statics only; videos are made separately.",
+ "research": [
+  "The account's #1 ad (pulled 2026-12-23): video 290 'The Bag Your Daughter Won't Give Back.' (Hobo Bag, A$27.8k): 'Your daughter will say it's too young for you. Then she'll borrow it and never give it back.' Its tension: a bag good-looking enough that the daughter takes it; its promise: it looks expensive (packet fact: soft, water-resistant leather that looks expensive). Both statics tell that story without a person.",
+  "Kept out of the remake: 'too young for you' (an age assertion about the viewer, Meta's personal-attributes rule); two matching bags with 'hers' / 'yours' tags (a two-bag premise: Wouter 2026-12-08 'it looks like you try to sell 2 bags'). ONE bag in each static.",
+  "Offer from the packet: 50% off + a free matching pouch wallet, free shipping.",
+  "Novelty: none of the Hobo Bag's earlier formats (packet section 5) and no earlier static line; one new AI format id.",
+  "Budget: 1 AI static (GPT Image 2.6 high, one candidate), 1 free 2D poster."
+ ],
+ "projects": [],
+ "statics": [
+  {
+   "id": "S01",
+   "layout": "ad",
+   "format": "borrowed_hook",
+   "format_name": "The borrowed bag (after video 290)",
+   "people": "none",
+   "art": "A real candid photograph of a home hallway: one bag hanging alone from a brass wall hook on a warm white wall, soft daylight from the side; a large square yellow sticky note stuck on the wall beside the bag carries the note in thick black marker handwriting, big and close enough to read on a phone; the story line set in clean dark serif type across the top of the picture; the offer in big bold white type on a round red sticker on the wall below the note. Lived-in and natural, nothing staged or glossy.",
+   "words": [
+    "Your daughter will want to borrow it.",
+    "MOM'S. GIVE IT BACK.",
+    "50% OFF"
+   ],
+   "headline": "Your daughter will want to borrow it.",
+   "story": "moment",
+   "feature": "SOFT LEATHER",
+   "idea": "Remake of the #1 ad, video 290 'The Bag Your Daughter Won't Give Back.' as a still (after the winner's premise + R237 a bag alone in a real place): the Burgundy Hobo Bag on a hallway hook, Mom's big sticky note next to it, 'MOM'S. GIVE IT BACK.', and the plain line above. One sentence: this bag is so nice your daughter will want to borrow it, and it's half price.",
+   "scene": {
+    "kind": "object",
+    "colour": "Burgundy",
+    "prompt": "The burgundy bag hangs by its shoulder strap from a brass hook on a warm white hallway wall, closed and zipped, whole and large in the frame; a narrow wooden console below it with a ceramic key dish; the big yellow sticky note on the wall to the right of the bag; soft daylight from a window at the left; the top of the picture calm for the line."
+   },
+   "copy": {
+    "primary_text_1": "So nice your daughter will want to borrow it. The Hobo Bag is 50% off, with a free matching wallet.",
+    "primary_text_2": "Soft, water-resistant leather that looks expensive.\nTwo gold side zips for your keys and phone.\nA hidden pocket on the back for your cards.\nFree shipping and a one-year warranty.",
+    "headline_1": "Your Daughter Will Want to Borrow It",
+    "headline_2": "50% Off + a Free Wallet",
+    "description": "Soft leather, gold zips"
+   }
+  },
+  {
+   "id": "S02",
+   "layout": "poster",
+   "look": "bigword",
+   "story": "moment",
+   "feature": "SOFT LEATHER",
+   "colour": "Dark Sienna",
+   "palette": "blush",
+   "headline": "Good luck keeping it from your daughter.",
+   "sub": "Plus a free matching wallet.",
+   "idea": "Second remake of video 290 (after its hook + R199 giant word): a blush page, MOM'S set giant tone on tone behind the real Dark Sienna bag, the line a friend would say, 'Good luck keeping it from your daughter.', the free wallet under it, the 50% sticker. One sentence: this bag is so nice your daughter will try to take it. (2D poster, free; the bigword look because the poster look takes at most 6 words.)",
+   "copy": {
+    "primary_text_1": "Good luck keeping it from your daughter. The Hobo Bag is 50% off, with a free matching wallet.",
+    "primary_text_2": "Soft, water-resistant leather that looks expensive.\nTwo straps: wear it on the shoulder, as a handbag or crossbody.\nDivided compartments, so nothing sinks to the bottom.\nFree shipping and a one-year warranty.",
+    "headline_1": "Good Luck Keeping It From Her",
+    "headline_2": "The Hobo Bag, 50% Off",
+    "description": "Free matching wallet"
+   },
+   "word": "MOM'S"
+  }
+ ]
+}

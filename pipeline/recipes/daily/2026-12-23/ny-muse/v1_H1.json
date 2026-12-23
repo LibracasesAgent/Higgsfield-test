@@ -1,0 +1,209 @@
+{
+ "mode": "ugc",
+ "voice_speed": 1.0,
+ "presenter": "maya",
+ "overlay_y": 960,
+ "blocks": [
+  {
+   "talk": "talk/hookA.mp4",
+   "text": "Your daughter will say this bag is too young for you.",
+   "broll": [
+    [
+     "TALK",
+     0,
+     1.0,
+     {
+      "at": 0
+     }
+    ]
+   ]
+  },
+  {
+   "talk": "talk/rest.mp4",
+   "text": "Then she'll borrow it, and you'll never see it again. And honestly, she has a point.",
+   "broll": [
+    [
+     "TALK",
+     0,
+     1.0,
+     {
+      "at": 0
+     }
+    ]
+   ]
+  },
+  {
+   "talk": "talk/c1.mp4",
+   "text": "Inside, it has divided compartments, so your keys stay away from your phone.",
+   "broll": [
+    [
+     "1f7GnzS0MEhMODNOxh34xkeJ28bjzWR9x",
+     0.3,
+     1.0,
+     {
+      "at": 0
+     }
+    ],
+    [
+     "1pvfDGeb5u1umKgTKeBxI18dXDGkCTSeF",
+     0.4,
+     1.0,
+     {
+      "at": 3
+     }
+    ],
+    [
+     "10uhhKdeKztcGarl-uoLMO4kJk8phF54N",
+     5.8,
+     1.0,
+     {
+      "at": 6
+     }
+    ]
+   ]
+  },
+  {
+   "talk": "talk/c2.mp4",
+   "text": "There's a hidden pocket on the back that sits flat against your body.",
+   "broll": [
+    [
+     "1pwD5FXA8_dLwraTdrWKc0HJ8tZzzDD06",
+     4.4,
+     1.0,
+     {
+      "at": 0
+     }
+    ],
+    [
+     "1LjnCWc5SyUtUqAnV-9nnxMILweyDJdL5",
+     17.2,
+     1.0,
+     {
+      "at": 8
+     }
+    ]
+   ]
+  },
+  {
+   "talk": "talk/c3.mp4",
+   "text": "And the strap adjusts, from handbag to shoulder bag to crossbody.",
+   "broll": [
+    [
+     "1f_9Fjvv6B2cnF8Z0lFf__xn_RJEvpLQ0",
+     1.0,
+     1.0,
+     {
+      "at": 0
+     }
+    ],
+    [
+     "1CXTJ01nq_YILemvHR5CmfoiRIcIFkjtZ",
+     0.5,
+     1.0,
+     {
+      "at": 6
+     }
+    ],
+    [
+     "1XHyroj2cSjTIaPdcN3ChZsYMkRGRtRsG",
+     0.8,
+     1.0,
+     {
+      "at": 9
+     }
+    ]
+   ]
+  },
+  {
+   "talk": "talk/c4.mp4",
+   "text": "Spending your Christmas money? It's fifty percent off right now, with a free pouch wallet. Get one for you, and one for her.",
+   "broll": [
+    [
+     "TALK",
+     0,
+     1.0,
+     {
+      "at": 0
+     }
+    ],
+    [
+     "1Y2oMC5e85phr54mvZG21xJhEj0dTaI2J",
+     0.6,
+     1.0,
+     {
+      "at": 5
+     }
+    ],
+    [
+     "TALK",
+     0,
+     1.0,
+     {
+      "at": 15
+     }
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "tag",
+   "text": "DIVIDED COMPARTMENTS",
+   "block": 2,
+   "word": "divided",
+   "dur": 2.4,
+   "y": 960
+  },
+  {
+   "type": "tag",
+   "text": "HIDDEN BACK POCKET",
+   "block": 3,
+   "word": "hidden",
+   "dur": 2.4,
+   "y": 960
+  },
+  {
+   "type": "tag",
+   "text": "3 WAYS TO WEAR",
+   "block": 4,
+   "word": "strap",
+   "dur": 2.2,
+   "y": 960
+  }
+ ],
+ "offer": {
+  "block": 5,
+  "word": "50",
+  "title": "50% OFF",
+  "sub": "+ FREE POUCH WALLET"
+ },
+ "end_title": "The Luxury Hobo Bag",
+ "end_photo": "site/hobo_bag_colour_dark_sienna.jpg",
+ "end_offer": "50% OFF",
+ "keywords": [
+  "50%",
+  "free",
+  "pouch",
+  "wallet",
+  "daughter",
+  "hidden",
+  "pocket",
+  "compartments",
+  "crossbody"
+ ],
+ "spare_broll": [
+  [
+   "1GQ2ZD0p_Gjpu6vmjXYAxMCOEJqfX1IL-",
+   4.5,
+   1.0
+  ],
+  [
+   "1pwD5FXA8_dLwraTdrWKc0HJ8tZzzDD06",
+   8.0,
+   1.0
+  ]
+ ],
+ "music": {
+  "seed": 3
+ }
+}

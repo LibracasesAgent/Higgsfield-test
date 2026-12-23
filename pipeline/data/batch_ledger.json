@@ -7804,7 +7804,195 @@
      "flags": []
     }
    ]
+  },
+  {
+   "id": "B084",
+   "n": 84,
+   "rev": 1,
+   "date": "2026-12-23",
+   "product": "Hobo Bag 3-Piece Set",
+   "theme": "NewYear",
+   "pipeline": "catalog",
+   "request": "New Year weekly batch: statics remade from the account's current winners (3-piece set).",
+   "statics": 8,
+   "projects": 0,
+   "hooks": 4,
+   "seed": 1,
+   "status": "uploaded",
+   "folder": "B084 – 2026-12-23 – Hobo Bag 3-Piece Set New Year – 8 statics + 1 Muse video",
+   "link": "https://drive.google.com/drive/folders/1L6RR46BrGES8JvNiAHBc7RTCHVgBUbH0",
+   "ads": [
+    {
+     "name": "LC_261223_HoboBag3PieceSet_NewYear_B084_S01_redlightsale",
+     "kind": "static",
+     "fp": "s|ad|AS01.png|new year. new bags.",
+     "label": "NEW YEAR. NEW BAGS.",
+     "flags": []
+    },
+    {
+     "name": "LC_261223_HoboBag3PieceSet_NewYear_B084_S02_redlightplin",
+     "kind": "static",
+     "fp": "s|ad|AS02.png|got christmas money?",
+     "label": "Got Christmas money?",
+     "flags": []
+    },
+    {
+     "name": "LC_261223_HoboBag3PieceSet_NewYear_B084_S03_posterposter",
+     "kind": "static",
+     "fp": "s|poster|3_piece_set_00.jpg|out with the old bag.",
+     "label": "OUT WITH THE OLD BAG.",
+     "flags": []
+    },
+    {
+     "name": "LC_261223_HoboBag3PieceSet_NewYear_B084_S04_postersplit",
+     "kind": "static",
+     "fp": "s|poster|3_piece_set_00.jpg|work. errands. your cards.",
+     "label": "WORK. ERRANDS. YOUR CARDS.",
+     "flags": []
+    },
+    {
+     "name": "LC_261223_HoboBag3PieceSet_NewYear_B084_S05_peachcard",
+     "kind": "static",
+     "fp": "s|ad|AS03.png|three bags for every day.",
+     "label": "Three bags for every day.",
+     "flags": []
+    },
+    {
+     "name": "LC_261223_HoboBag3PieceSet_NewYear_B084_S06_posterbigpct",
+     "kind": "static",
+     "fp": "s|poster|3_piece_set_00.jpg|3 bags. even your cards get a pouch.",
+     "label": "3 bags. Even your cards get a pouch.",
+     "flags": []
+    },
+    {
+     "name": "LC_261223_HoboBag3PieceSet_NewYear_B084_S07_doorstepturn",
+     "kind": "static",
+     "fp": "s|ad|AS04.png|you gave everyone gifts. now it's your turn.",
+     "label": "You gave everyone gifts. Now it's your turn.",
+     "flags": []
+    },
+    {
+     "name": "LC_261223_HoboBag3PieceSet_NewYear_B084_S08_hero",
+     "kind": "static",
+     "fp": "s|poster|3_piece_set_00.jpg|start the year with all three bags.",
+     "label": "Start the year with all three bags.",
+     "flags": []
+    }
+   ]
+  },
+  {
+   "id": "B085",
+   "n": 85,
+   "rev": 2,
+   "date": "2026-12-23",
+   "product": "Vintage Bag",
+   "theme": "NewYear",
+   "pipeline": "catalog",
+   "request": "New Year weekly batch: statics remade from the account's current winners (vintage).",
+   "statics": 4,
+   "projects": 0,
+   "hooks": 4,
+   "seed": 1,
+   "status": "uploaded",
+   "folder": "B085r2 – 2026-12-23 – Vintage Bag NewYear – 4 statics",
+   "link": "https://drive.google.com/drive/folders/1bcdJoK33flxfUHG0Vf_cA3T4JVU0qpP9",
+   "ads": [
+    {
+     "name": "LC_261223_VintageBag_NewYear_B085r2_S01_studio",
+     "kind": "static",
+     "fp": "s|studio|vintage_colour_ginger_brown.jpg|one bag. handbag or crossbody.",
+     "label": "One bag. Handbag or crossbody.",
+     "flags": []
+    },
+    {
+     "name": "LC_261223_VintageBag_NewYear_B085r2_S02_posterposter",
+     "kind": "static",
+     "fp": "s|poster|vintage_colour_chocolate.jpg|short for dinner. long for errands.",
+     "label": "SHORT FOR DINNER. LONG FOR ERRANDS.",
+     "flags": []
+    },
+    {
+     "name": "LC_261223_VintageBag_NewYear_B085r2_S03_posterbigword",
+     "kind": "static",
+     "fp": "s|poster|vintage_colour_red.jpg|hands full? it snaps shut with one hand.",
+     "label": "Hands full? It snaps shut with one hand.",
+     "flags": []
+    },
+    {
+     "name": "LC_261223_VintageBag_NewYear_B085r2_S04_posterbigword",
+     "kind": "static",
+     "fp": "s|poster|vintage_colour_ginger_brown.jpg|ginger, red, black or chocolate. pick yours.",
+     "label": "Ginger, red, black or chocolate. Pick yours.",
+     "flags": []
+    }
+   ]
+  },
+  {
+   "id": "B086",
+   "n": 86,
+   "rev": 1,
+   "date": "2026-12-23",
+   "product": "Hobo Bag",
+   "theme": "NewYear",
+   "pipeline": "catalog",
+   "request": "New Year weekly batch: statics remade from the account's current winners (hobo bag).",
+   "statics": 2,
+   "projects": 0,
+   "hooks": 4,
+   "seed": 1,
+   "status": "uploaded",
+   "folder": "B086 – 2026-12-23 – Hobo Bag New Year – 2 statics + 2 Muse videos",
+   "link": "https://drive.google.com/drive/folders/1vAgeuHLXLlWeKjPebnrLrgek1-URfWkp",
+   "ads": [
+    {
+     "name": "LC_261223_HoboBag_NewYear_B086_S01_borrowedhook",
+     "kind": "static",
+     "fp": "s|ad|AS01.png|your daughter will want to borrow it.",
+     "label": "Your daughter will want to borrow it.",
+     "flags": []
+    },
+    {
+     "name": "LC_261223_HoboBag_NewYear_B086_S02_posterbigword",
+     "kind": "static",
+     "fp": "s|poster|hobo_bag_colour_dark_sienna.jpg|good luck keeping it from your daughter.",
+     "label": "Good luck keeping it from your daughter.",
+     "flags": []
+    }
+   ]
+  },
+  {
+   "id": "B087",
+   "n": 87,
+   "rev": 1,
+   "date": "2026-12-23",
+   "product": "Hobo 2.0",
+   "theme": "NewYear",
+   "pipeline": "catalog",
+   "request": "New Year weekly batch: statics remade from the account's current winners (hobo 2.0).",
+   "statics": 2,
+   "projects": 0,
+   "hooks": 4,
+   "seed": 1,
+   "status": "uploaded",
+   "folder": "B087 – 2026-12-23 – Hobo 2.0 New Year – 2 statics + 1 Muse video",
+   "link": "https://drive.google.com/drive/folders/1OzMlCat4GpK1SsjCW1M5rjcTGnKbdLlf",
+   "ads": [
+    {
+     "name": "LC_261223_Hobo20_NewYear_B087_S01_studio",
+     "kind": "static",
+     "fp": "s|studio|hobo_2_0_colour_dark_sienna.jpg|bring the bag with zippers that lock.",
+     "label": "Bring the bag with zippers that lock.",
+     "flags": []
+    },
+    {
+     "name": "LC_261223_Hobo20_NewYear_B087_S02_postercallout",
+     "kind": "static",
+     "fp": "s|poster|hobo_2_0_colour_galaxy_black.jpg|take it on every trip.",
+     "label": "Take it on every trip.",
+     "flags": []
+    }
+   ]
   }
  ],
- "next": 82
+ "next": 88
 }

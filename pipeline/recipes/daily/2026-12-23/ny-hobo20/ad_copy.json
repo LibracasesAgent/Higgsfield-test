@@ -1,0 +1,43 @@
+{
+ "ok": true,
+ "created": "2026-12-23",
+ "product": "Hobo 2.0",
+ "theme": "default",
+ "theme_name": "NewYear",
+ "offer": "50% off + free pouch wallet",
+ "seed": 1,
+ "cta": "Shop Now",
+ "rows": 2,
+ "csv": "/tmp/run/ny-hobo20/ad_copy.csv",
+ "statics": [
+  {
+   "id": "S01",
+   "ad_name": "LC_261223_Hobo20_NewYear_B087_S01_studio",
+   "angle": "studio",
+   "primary_text_1": "First trip of the year? Bring the bag with zippers that lock. The Hobo 2.0 is 50% off.",
+   "primary_text_2": "Lockable zippers, so nobody can open it in a crowd.\nAn RFID lining that blocks card scanners.\nHidden pockets and smart compartments for everything else.\nPlus a free pouch wallet and free shipping.",
+   "headline_1": "Zippers That Lock, for Every Trip",
+   "headline_2": "The Hobo 2.0, 50% Off",
+   "description": "Free pouch wallet",
+   "cta": "Shop Now",
+   "cta_type": "SHOP_NOW"
+  },
+  {
+   "id": "S02",
+   "ad_name": "LC_261223_Hobo20_NewYear_B087_S02_postercallout",
+   "angle": "poster",
+   "primary_text_1": "Take it on every trip. The Hobo 2.0 is 50% off, with a free pouch wallet.",
+   "primary_text_2": "Zippers that lock, so nobody can open it in a crowd.\nAn RFID lining that blocks card scanners.\nTwo straps: a handbag strap and a wide crossbody strap.\nFree shipping.",
+   "headline_1": "Take It on Every Trip",
+   "headline_2": "Hobo 2.0: 50% Off + Free Wallet",
+   "description": "Lockable zippers, RFID",
+   "cta": "Shop Now",
+   "cta_type": "SHOP_NOW"
+  }
+ ],
+ "projects": [],
+ "notes": [
+  "theme 'NewYear' is not built in: the copy uses the evergreen lines; refine it with the theme's words (true claims only) and re-run compliance.py"
+ ],
+ "problems": []
+}

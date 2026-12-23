@@ -1,0 +1,66 @@
+{
+ "prefix": "LC_261223_Hobo20_NewYear_B087",
+ "rev": 1,
+ "batch_id": {
+  "id": "B087",
+  "n": 87,
+  "rev": 1
+ },
+ "created": "2026-12-23",
+ "request": "New Year weekly batch: statics remade from the account's current winners (hobo 2.0).",
+ "product": "Hobo 2.0",
+ "product_key": "hobo 2.0",
+ "product_source": "built-in",
+ "theme": "default",
+ "theme_name": "NewYear",
+ "offer": "50% off + free pouch wallet",
+ "statics": [
+  "LC_261223_Hobo20_NewYear_B087_S01_studio",
+  "LC_261223_Hobo20_NewYear_B087_S02_postercallout"
+ ],
+ "videos": [],
+ "tts_lines": 0,
+ "tts_dupes": {},
+ "est_credits": 0.0,
+ "budget": 100.0,
+ "colour_images": {
+  "Galaxy Black": "/tmp/run/ny-hobo20/site/hobo_2_0_colour_galaxy_black.jpg",
+  "Dark Sienna": "/tmp/run/ny-hobo20/site/hobo_2_0_colour_dark_sienna.jpg",
+  "Beige": "/tmp/run/ny-hobo20/site/hobo_2_0_colour_beige.jpg"
+ },
+ "packshots": [
+  "/tmp/run/ny-hobo20/site/hobo_2_0_colour_galaxy_black.jpg",
+  "/tmp/run/ny-hobo20/site/hobo_2_0_colour_dark_sienna.jpg",
+  "/tmp/run/ny-hobo20/site/hobo_2_0_colour_beige.jpg"
+ ],
+ "brief": null,
+ "ai": {
+  "stills": 1,
+  "clips": 0,
+  "est_credits": 2,
+  "budget": {
+   "cap": 100.0,
+   "tts_est": 0.0,
+   "reserve": 8.0
+  },
+  "scenes": [
+   "p00_s01_trip_table"
+  ],
+  "next": "python3 pipeline/ai_gen.py show --out /tmp/run/ny-hobo20"
+ },
+ "winners_source": null,
+ "winners_note": null,
+ "winners_used": [],
+ "unmatched_winners": [],
+ "warnings": [
+  "theme 'new year' is not built in: the ads use the evergreen lines and are named ..._NewYear_...; write its hooks and closes with --lines",
+  "Hobo 2.0: reviews [7, 8, 6] left out: reviews.json does not say they are about this bag (Julian 2026-11-19: quotes only from reviews of the bag in the ad)",
+  "ideas: 1 AI statics of 2 (1 designed ads, 0 studio scenes; about 1 credits plus retries)",
+  "Hobo 2.0 has 7 earlier batch(es) in the novelty log: the statics start 7 step(s) further in their photo / headline cycle (other photos and captions than before)"
+ ],
+ "winner_reviews": false,
+ "seed": 1,
+ "hooks": 1,
+ "pipeline": "catalog",
+ "video_format": "classic"
+}

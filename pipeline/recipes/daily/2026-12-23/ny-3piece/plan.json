@@ -1,0 +1,81 @@
+{
+ "prefix": "LC_261223_HoboBag3PieceSet_NewYear_B084",
+ "rev": 1,
+ "batch_id": {
+  "id": "B084",
+  "n": 84,
+  "rev": 1
+ },
+ "created": "2026-12-23",
+ "request": "New Year weekly batch: statics remade from the account's current winners (3-piece set).",
+ "product": "Hobo Bag 3-Piece Set",
+ "product_key": "3-piece set",
+ "product_source": "built-in",
+ "theme": "default",
+ "theme_name": "NewYear",
+ "offer": "60% off",
+ "statics": [
+  "LC_261223_HoboBag3PieceSet_NewYear_B084_S01_redlightsale",
+  "LC_261223_HoboBag3PieceSet_NewYear_B084_S02_redlightplin",
+  "LC_261223_HoboBag3PieceSet_NewYear_B084_S03_posterposter",
+  "LC_261223_HoboBag3PieceSet_NewYear_B084_S04_postersplit",
+  "LC_261223_HoboBag3PieceSet_NewYear_B084_S05_peachcard",
+  "LC_261223_HoboBag3PieceSet_NewYear_B084_S06_posterbigpct",
+  "LC_261223_HoboBag3PieceSet_NewYear_B084_S07_doorstepturn",
+  "LC_261223_HoboBag3PieceSet_NewYear_B084_S08_hero"
+ ],
+ "videos": [],
+ "tts_lines": 0,
+ "tts_dupes": {},
+ "est_credits": 0.0,
+ "budget": 100.0,
+ "colour_images": {
+  "Black": "/tmp/run/ny-3piece/site/3_piece_set_colour_black.jpg",
+  "Blue": "/tmp/run/ny-3piece/site/3_piece_set_colour_blue.jpg",
+  "Grey": "/tmp/run/ny-3piece/site/3_piece_set_colour_grey.jpg",
+  "Purple Red": "/tmp/run/ny-3piece/site/3_piece_set_colour_purple_red.jpg",
+  "Red": "/tmp/run/ny-3piece/site/3_piece_set_colour_red.jpg"
+ },
+ "packshots": [
+  "/tmp/run/ny-3piece/site/3_piece_set_colour_black.jpg",
+  "/tmp/run/ny-3piece/site/3_piece_set_colour_blue.jpg",
+  "/tmp/run/ny-3piece/site/3_piece_set_colour_grey.jpg",
+  "/tmp/run/ny-3piece/site/3_piece_set_colour_purple_red.jpg",
+  "/tmp/run/ny-3piece/site/3_piece_set_colour_red.jpg"
+ ],
+ "brief": null,
+ "ai": {
+  "stills": 5,
+  "clips": 0,
+  "est_credits": 10,
+  "budget": {
+   "cap": 100.0,
+   "tts_est": 0.0,
+   "reserve": 8.0
+  },
+  "scenes": [
+   "p00_s01_redlight_sale",
+   "p00_s02_redlight_plinth",
+   "p00_s05_peach_card",
+   "p00_s07_doorstep_turn",
+   "p00_s08_parcel_topdown"
+  ],
+  "next": "python3 pipeline/ai_gen.py show --out /tmp/run/ny-3piece"
+ },
+ "winners_source": null,
+ "winners_note": null,
+ "winners_used": [],
+ "unmatched_winners": [],
+ "warnings": [
+  "theme 'new year' is not built in: the ads use the evergreen lines and are named ..._NewYear_...; write its hooks and closes with --lines",
+  "Hobo Bag 3-Piece Set: reviews [7, 8, 9, 6] left out: reviews.json does not say they are about this bag (Julian 2026-11-19: quotes only from reviews of the bag in the ad)",
+  "ideas: playbook keep_winners: no value static in this batch: a batch of 6+ statics carries the proven winners' layouts (pick your colour ROAS 2.93; set value 2.57) next to the new formats",
+  "ideas: 5 AI statics of 8 (5 designed ads, 0 studio scenes; about 5 credits plus retries)",
+  "Hobo Bag 3-Piece Set has 7 earlier batch(es) in the novelty log: the statics start 7 step(s) further in their photo / headline cycle (other photos and captions than before)"
+ ],
+ "winner_reviews": false,
+ "seed": 1,
+ "hooks": 1,
+ "pipeline": "catalog",
+ "video_format": "classic"
+}

@@ -1,0 +1,161 @@
+{
+ "mode": "ugc",
+ "voice_speed": 1.0,
+ "presenter": "maya",
+ "overlay_y": 960,
+ "blocks": [
+  {
+   "talk": "talk/hook.mp4",
+   "text": "Three reasons not to start the new year with this set.",
+   "broll": [
+    [
+     "TALK",
+     0,
+     1.0,
+     {
+      "at": 0
+     }
+    ]
+   ]
+  },
+  {
+   "talk": "talk/c1.mp4",
+   "text": "One: you like digging for your keys. This hobo has divided compartments, so everything has its own spot.",
+   "broll": [
+    [
+     "TALK",
+     0,
+     1.0,
+     {
+      "at": 0
+     }
+    ],
+    [
+     "1f7GnzS0MEhMODNOxh34xkeJ28bjzWR9x",
+     0.3,
+     1.0,
+     {
+      "at": 7
+     }
+    ],
+    [
+     "1pvfDGeb5u1umKgTKeBxI18dXDGkCTSeF",
+     0.4,
+     1.0,
+     {
+      "at": 12
+     }
+    ]
+   ]
+  },
+  {
+   "talk": "talk/c2.mp4",
+   "text": "Two: you like carrying a big bag everywhere. The crossbody is for the days you only need the essentials.",
+   "broll": [
+    [
+     "TALK",
+     0,
+     1.0,
+     {
+      "at": 0
+     }
+    ]
+   ]
+  },
+  {
+   "talk": "talk/c3.mp4",
+   "text": "Three: you don't like saving money. All three are sixty percent off right now.",
+   "broll": [
+    [
+     "TALK",
+     0,
+     1.0,
+     {
+      "at": 0
+     }
+    ],
+    [
+     "site/3_piece_set_00.jpg",
+     0,
+     1.0,
+     {
+      "at": 6,
+      "fit": "pad",
+      "zoom": [
+       1.0,
+       1.05
+      ]
+     }
+    ]
+   ]
+  },
+  {
+   "talk": "talk/c4.mp4",
+   "text": "No reasons left? Tap the link below.",
+   "broll": [
+    [
+     "TALK",
+     0,
+     1.0,
+     {
+      "at": 0
+     }
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "tag",
+   "text": "REASON 1",
+   "block": 1,
+   "word": "one",
+   "dur": 2.0,
+   "y": 960
+  },
+  {
+   "type": "tag",
+   "text": "REASON 2",
+   "block": 2,
+   "word": "two",
+   "dur": 2.0,
+   "y": 960
+  },
+  {
+   "type": "tag",
+   "text": "REASON 3",
+   "block": 3,
+   "word": "three",
+   "dur": 2.0,
+   "y": 960
+  }
+ ],
+ "offer": {
+  "block": 3,
+  "word": "60",
+  "title": "60% OFF",
+  "sub": "3 BAGS \u00b7 1 SET"
+ },
+ "end_title": "The 3-Piece Hobo Bag Set",
+ "end_photo": "site/3_piece_set_00.jpg",
+ "end_offer": "60% OFF",
+ "keywords": [
+  "60%",
+  "three",
+  "set",
+  "reasons",
+  "keys",
+  "crossbody",
+  "compartments"
+ ],
+ "spare_broll": [
+  [
+   "1Y2oMC5e85phr54mvZG21xJhEj0dTaI2J",
+   0.6,
+   1.0
+  ]
+ ],
+ "music": {
+  "seed": 5
+ }
+}

@@ -1,0 +1,207 @@
+{
+ "mode": "ugc",
+ "voice_speed": 1.0,
+ "presenter": "maya",
+ "overlay_y": 960,
+ "blocks": [
+  {
+   "talk": "talk/hook.mp4",
+   "text": "Before you spend your Christmas money on a bag at full price, watch this.",
+   "broll": [
+    [
+     "TALK",
+     0,
+     1.0,
+     {
+      "at": 0
+     }
+    ]
+   ]
+  },
+  {
+   "talk": "talk/c1.mp4",
+   "text": "This bag is fifty percent off right now, and there's no code to type.",
+   "broll": [
+    [
+     "TALK",
+     0,
+     1.0,
+     {
+      "at": 0
+     }
+    ],
+    [
+     "1GQ2ZD0p_Gjpu6vmjXYAxMCOEJqfX1IL-",
+     4.5,
+     1.0,
+     {
+      "at": 3
+     }
+    ]
+   ]
+  },
+  {
+   "talk": "talk/c2.mp4",
+   "text": "Here's what you get. Divided compartments, so you're never digging for your keys.",
+   "broll": [
+    [
+     "TALK",
+     0,
+     1.0,
+     {
+      "at": 0
+     }
+    ],
+    [
+     "1f7GnzS0MEhMODNOxh34xkeJ28bjzWR9x",
+     0.3,
+     1.0,
+     {
+      "at": 4
+     }
+    ],
+    [
+     "10uhhKdeKztcGarl-uoLMO4kJk8phF54N",
+     5.8,
+     1.0,
+     {
+      "at": 8
+     }
+    ]
+   ]
+  },
+  {
+   "talk": "talk/c3.mp4",
+   "text": "A hidden pocket on the back for your phone and cards.",
+   "broll": [
+    [
+     "1pwD5FXA8_dLwraTdrWKc0HJ8tZzzDD06",
+     3.8,
+     1.0,
+     {
+      "at": 0
+     }
+    ],
+    [
+     "1pwD5FXA8_dLwraTdrWKc0HJ8tZzzDD06",
+     7.0,
+     1.0,
+     {
+      "at": 6
+     }
+    ]
+   ]
+  },
+  {
+   "talk": "talk/c4.mp4",
+   "text": "A strap you can wear three ways.",
+   "broll": [
+    [
+     "1f_9Fjvv6B2cnF8Z0lFf__xn_RJEvpLQ0",
+     11.2,
+     1.0,
+     {
+      "at": 0
+     }
+    ],
+    [
+     "1XHyroj2cSjTIaPdcN3ChZsYMkRGRtRsG",
+     0.8,
+     1.0,
+     {
+      "at": 4
+     }
+    ]
+   ]
+  },
+  {
+   "talk": "talk/c5.mp4",
+   "text": "And it looks like a designer bag, without the logo.",
+   "broll": [
+    [
+     "TALK",
+     0,
+     1.0,
+     {
+      "at": 0
+     }
+    ]
+   ]
+  },
+  {
+   "talk": "talk/c6.mp4",
+   "text": "Don't pay full price. Tap the link below.",
+   "broll": [
+    [
+     "TALK",
+     0,
+     1.0,
+     {
+      "at": 0
+     }
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "tag",
+   "text": "DIVIDED COMPARTMENTS",
+   "block": 2,
+   "word": "divided",
+   "dur": 2.4,
+   "y": 960
+  },
+  {
+   "type": "tag",
+   "text": "HIDDEN BACK POCKET",
+   "block": 3,
+   "word": "hidden",
+   "dur": 2.4,
+   "y": 960
+  },
+  {
+   "type": "tag",
+   "text": "3 WAYS TO WEAR",
+   "block": 4,
+   "word": "strap",
+   "dur": 2.2,
+   "y": 960
+  }
+ ],
+ "offer": {
+  "block": 1,
+  "word": "50",
+  "title": "50% OFF",
+  "sub": "+ FREE POUCH WALLET"
+ },
+ "end_title": "The Luxury Hobo Bag",
+ "end_photo": "site/hobo_bag_colour_dark_sienna.jpg",
+ "end_offer": "50% OFF",
+ "keywords": [
+  "50%",
+  "free",
+  "pouch",
+  "wallet",
+  "full",
+  "price",
+  "hidden",
+  "pocket",
+  "compartments"
+ ],
+ "spare_broll": [
+  [
+   "1GQ2ZD0p_Gjpu6vmjXYAxMCOEJqfX1IL-",
+   4.5,
+   1.0
+  ],
+  [
+   "1CXTJ01nq_YILemvHR5CmfoiRIcIFkjtZ",
+   4.2,
+   1.0
+  ]
+ ],
+ "music": {
+  "seed": 4
+ }
+}

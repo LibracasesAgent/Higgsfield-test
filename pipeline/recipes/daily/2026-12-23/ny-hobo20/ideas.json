@@ -1,0 +1,90 @@
+{
+ "product": "Hobo 2.0",
+ "theme": "new year",
+ "date": "2026-12-23",
+ "request": "New Year statics (Christmas into New Year): remakes of what is winning in Meta right now (ad account, last 14 days), in our true wording. Statics only; videos are made separately.",
+ "research": [
+  "The account's #2 ad (pulled 2026-12-23): video 350 'Five Reasons to Travel With This Bag.' (A$20.5k): security in crowds, a hidden pocket for passport and cards, crossbody. Its tension: a trip in crowds; its promise: a bag nobody can get into; its proof: features you can point at. Remade as two travel statics, no people.",
+  "Facts used (packet): lockable zippers so nobody can open it in a crowd, an RFID lining that blocks card scanners, hidden pockets, two straps; 50% off + a free pouch wallet, free shipping. 'Back pocket' is not a Hobo 2.0 fact, so the passport sits on the table, not in a named pocket. No 'theft-proof'.",
+  "Julian 2026-11-05: anti-theft in crowds, trains and travel is a good angle for the Hobo 2.0 and the Hobo Bag.",
+  "Theme: New Year as the first trip of the year; no dates.",
+  "Budget: 1 AI static (GPT Image 2.6 high, one candidate), 1 free 2D poster."
+ ],
+ "projects": [],
+ "statics": [
+  {
+   "id": "S01",
+   "layout": "ad",
+   "format": "trip_table",
+   "format_name": "Packed for the trip (after video 350)",
+   "people": "none",
+   "art": "A real candid photograph on a wooden table by a bright window while packing for a trip: the bag standing closed on the table, a plain navy passport with a blank cover and a folded blank paper ticket in front of it, a white ceramic mug, a folded knit scarf; the question set big in clean bold dark sans-serif across the top, the second line under it smaller; the offer in bold white type on a solid red round sticker in a lower corner. Natural daylight, real textures, a lived-in room.",
+   "words": [
+    "First trip of the year?",
+    "Bring the bag with zippers that lock.",
+    "50% OFF"
+   ],
+   "headline": "First trip of the year?",
+   "story": "moment",
+   "feature": "LOCKABLE ZIPPERS",
+   "idea": "Remake of video 350 'Five Reasons to Travel With This Bag.' as one travel moment (after its premise + R238 a bag on a table with everyday things): the Dark Sienna Hobo 2.0 on a table by the window with a passport and a ticket, the New Year question and the one reason that matters in a crowd, the zippers lock. One sentence: taking a trip this year? Bring the bag whose zippers lock, half price.",
+   "scene": {
+    "kind": "object",
+    "colour": "Dark Sienna",
+    "prompt": "The dark sienna bag stands closed and zipped on a light oak table by a bright window, whole and large; in front of it a plain navy passport with a blank cover and a folded blank paper ticket; a white ceramic mug and a folded cream knit scarf at the side; soft morning daylight; the top third calm for the words."
+   },
+   "copy": {
+    "primary_text_1": "First trip of the year? Bring the bag with zippers that lock. The Hobo 2.0 is 50% off.",
+    "primary_text_2": "Lockable zippers, so nobody can open it in a crowd.\nAn RFID lining that blocks card scanners.\nHidden pockets and smart compartments for everything else.\nPlus a free pouch wallet and free shipping.",
+    "headline_1": "Zippers That Lock, for Every Trip",
+    "headline_2": "The Hobo 2.0, 50% Off",
+    "description": "Free pouch wallet"
+   }
+  },
+  {
+   "id": "S02",
+   "layout": "poster",
+   "look": "callout",
+   "story": "proof",
+   "feature": "LOCKABLE ZIPPERS",
+   "colour": "Galaxy Black",
+   "bg": [
+    222,
+    232,
+    240
+   ],
+   "accent": [
+    176,
+    24,
+    40
+   ],
+   "ink": [
+    24,
+    30,
+    40
+   ],
+   "headline": "Take it on every trip.",
+   "sub": "Plus a free pouch wallet.",
+   "points": [
+    {
+     "x": 0.34,
+     "y": 0.43,
+     "text": "Zippers that lock"
+    },
+    {
+     "x": 0.76,
+     "y": 0.6,
+     "text": "RFID lining blocks card scanners"
+    }
+   ],
+   "idea": "Second remake of video 350 (after its 'reasons' + R122 a bag with its points labelled): the real Galaxy Black packshot on a pale sky-blue page, a serif headline, two of the winner's reasons as handwritten labels on thin lines (the zippers lock, the RFID lining), the free pouch in the sub, the 50% pill. One sentence: take this bag on every trip, its zippers lock and its lining blocks card scanners. (2D poster, free.)",
+   "copy": {
+    "primary_text_1": "Take it on every trip. The Hobo 2.0 is 50% off, with a free pouch wallet.",
+    "primary_text_2": "Zippers that lock, so nobody can open it in a crowd.\nAn RFID lining that blocks card scanners.\nTwo straps: a handbag strap and a wide crossbody strap.\nFree shipping.",
+    "headline_1": "Take It on Every Trip",
+    "headline_2": "Hobo 2.0: 50% Off + Free Wallet",
+    "description": "Lockable zippers, RFID"
+   }
+  }
+ ]
+}

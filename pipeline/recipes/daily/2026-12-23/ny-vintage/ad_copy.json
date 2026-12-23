@@ -1,0 +1,67 @@
+{
+ "ok": true,
+ "created": "2026-12-23",
+ "product": "Vintage Bag",
+ "theme": "default",
+ "theme_name": "NewYear",
+ "offer": "50% off",
+ "seed": 1,
+ "cta": "Shop Now",
+ "rows": 4,
+ "csv": "/tmp/run/ny-vintage/ad_copy.csv",
+ "statics": [
+  {
+   "id": "S01",
+   "ad_name": "LC_261223_VintageBag_NewYear_B085r2_S01_studio",
+   "angle": "studio",
+   "primary_text_1": "Same bag, short strap or long: a handbag or a crossbody. The Vintage Bag is 50% off.",
+   "primary_text_2": "The strap adjusts, so it goes from handbag to crossbody.\nThe clasp snaps shut with one hand.\nThere's room for your phone, wallet and keys, each in its own spot.\n50% off, with free shipping.",
+   "headline_1": "Same Bag, Short or Long Strap",
+   "headline_2": "The Vintage Bag, 50% Off",
+   "description": "Handbag or crossbody",
+   "cta": "Shop Now",
+   "cta_type": "SHOP_NOW"
+  },
+  {
+   "id": "S02",
+   "ad_name": "LC_261223_VintageBag_NewYear_B085r2_S02_posterposter",
+   "angle": "poster",
+   "primary_text_1": "Short for dinner, long for errands. The Vintage Bag's strap adjusts, and it's 50% off.",
+   "primary_text_2": "It carries as a handbag or a crossbody.\nThe clasp snaps shut with one hand.\nYour phone, wallet and keys each have their own spot.\n50% off, with free shipping.",
+   "headline_1": "Short for Dinner. Long for Errands.",
+   "headline_2": "The Vintage Bag, Now 50% Off",
+   "description": "Adjustable strap",
+   "cta": "Shop Now",
+   "cta_type": "SHOP_NOW"
+  },
+  {
+   "id": "S03",
+   "ad_name": "LC_261223_VintageBag_NewYear_B085r2_S03_posterbigword",
+   "angle": "poster",
+   "primary_text_1": "Hands full? The Vintage Bag snaps shut with one hand. Now 50% off.",
+   "primary_text_2": "One press of the clasp and it's closed.\nThe strap adjusts, so it's a handbag or a crossbody.\nComes in red, black, chocolate and ginger brown.\n50% off, with free shipping.",
+   "headline_1": "Snaps Shut With One Hand",
+   "headline_2": "Red, Black, Chocolate or Ginger",
+   "description": "50% off the Vintage Bag",
+   "cta": "Shop Now",
+   "cta_type": "SHOP_NOW"
+  },
+  {
+   "id": "S04",
+   "ad_name": "LC_261223_VintageBag_NewYear_B085r2_S04_posterbigword",
+   "angle": "poster",
+   "primary_text_1": "Ginger, red, black or chocolate. Pick yours: the Vintage Bag is 50% off.",
+   "primary_text_2": "The clasp snaps shut with one hand.\nThe strap adjusts, so it's a handbag or a crossbody.\nYour phone, wallet and keys each have their own spot.\n50% off, with free shipping.",
+   "headline_1": "Pick Your Color",
+   "headline_2": "The Vintage Bag, 50% Off",
+   "description": "Four colors to pick from",
+   "cta": "Shop Now",
+   "cta_type": "SHOP_NOW"
+  }
+ ],
+ "projects": [],
+ "notes": [
+  "theme 'NewYear' is not built in: the copy uses the evergreen lines; refine it with the theme's words (true claims only) and re-run compliance.py"
+ ],
+ "problems": []
+}

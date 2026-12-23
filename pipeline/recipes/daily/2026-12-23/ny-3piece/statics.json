@@ -1,0 +1,185 @@
+{
+ "ads": [
+  {
+   "layout": "ad",
+   "photo": "ai/AS01.png",
+   "format": "redlight_sale",
+   "words": [
+    "NEW YEAR. NEW BAGS.",
+    "60% OFF",
+    "3 BAGS \u00b7 1 SET",
+    "Free shipping"
+   ],
+   "headline": "NEW YEAR. NEW BAGS.",
+   "name": "LC_261223_HoboBag3PieceSet_NewYear_B084_S01_redlightsale",
+   "ai": {
+    "id": "AS01",
+    "scene": "p00_s01_redlight_sale",
+    "colour": "Brown",
+    "format": "redlight_sale",
+    "eye_ok": true
+   }
+  },
+  {
+   "layout": "ad",
+   "photo": "ai/AS02.png",
+   "format": "redlight_plinth",
+   "words": [
+    "GOT CHRISTMAS MONEY?",
+    "Treat yourself to all three bags.",
+    "60% OFF",
+    "Free shipping"
+   ],
+   "headline": "Got Christmas money?",
+   "name": "LC_261223_HoboBag3PieceSet_NewYear_B084_S02_redlightplin",
+   "ai": {
+    "id": "AS02",
+    "scene": "p00_s02_redlight_plinth",
+    "colour": "Black",
+    "format": "redlight_plinth"
+   }
+  },
+  {
+   "look": "poster",
+   "headline": "OUT WITH THE OLD BAG.",
+   "sub": "IN WITH THREE NEW ONES.",
+   "bg": [
+    250,
+    249,
+    246
+   ],
+   "accent": [
+    196,
+    22,
+    34
+   ],
+   "ink": [
+    16,
+    16,
+    16
+   ],
+   "layout": "poster",
+   "photo": "site/3_piece_set_00.jpg",
+   "name": "LC_261223_HoboBag3PieceSet_NewYear_B084_S03_posterposter",
+   "pct": 60,
+   "sticker_xy": [
+    0.88,
+    0.4
+   ]
+  },
+  {
+   "look": "split",
+   "headline": "WORK. ERRANDS. YOUR CARDS.",
+   "sub": "All three in one set.",
+   "word": "3-PIECE SET",
+   "ticks": [
+    "Hobo for work days",
+    "Crossbody for errands",
+    "Pouch for your cards"
+   ],
+   "bg": [
+    250,
+    249,
+    246
+   ],
+   "accent": [
+    18,
+    18,
+    18
+   ],
+   "ink": [
+    18,
+    18,
+    18
+   ],
+   "layout": "poster",
+   "photo": "site/3_piece_set_00.jpg",
+   "name": "LC_261223_HoboBag3PieceSet_NewYear_B084_S04_postersplit",
+   "pct": 60
+  },
+  {
+   "layout": "ad",
+   "photo": "ai/AS03.png",
+   "format": "peach_card",
+   "words": [
+    "Get the 3-Piece Set, now 60% OFF",
+    "Three bags for every day.",
+    "Free shipping"
+   ],
+   "headline": "Three bags for every day.",
+   "name": "LC_261223_HoboBag3PieceSet_NewYear_B084_S05_peachcard",
+   "ai": {
+    "id": "AS03",
+    "scene": "p00_s05_peach_card",
+    "colour": "Brown",
+    "format": "peach_card",
+    "eye_ok": true
+   }
+  },
+  {
+   "look": "bigpct",
+   "headline": "3 bags. Even your cards get a pouch.",
+   "bg": [
+    252,
+    232,
+    220
+   ],
+   "accent": [
+    168,
+    72,
+    50
+   ],
+   "ink": [
+    72,
+    36,
+    26
+   ],
+   "layout": "poster",
+   "photo": "site/3_piece_set_00.jpg",
+   "name": "LC_261223_HoboBag3PieceSet_NewYear_B084_S06_posterbigpct",
+   "pct": 60
+  },
+  {
+   "layout": "ad",
+   "photo": "ai/AS04.png",
+   "format": "doorstep_turn",
+   "words": [
+    "You gave everyone gifts. Now it's your turn.",
+    "60% OFF"
+   ],
+   "headline": "You gave everyone gifts. Now it's your turn.",
+   "name": "LC_261223_HoboBag3PieceSet_NewYear_B084_S07_doorstepturn",
+   "ai": {
+    "id": "AS04",
+    "scene": "p00_s07_doorstep_turn",
+    "colour": "Purple Red",
+    "format": "doorstep_turn"
+   }
+  },
+  {
+   "look": "bigword",
+   "word": "THREE",
+   "headline": "Start the year with all three bags.",
+   "bg": [
+    30,
+    28,
+    30
+   ],
+   "accent": [
+    178,
+    34,
+    40
+   ],
+   "ink": [
+    246,
+    240,
+    232
+   ],
+   "layout": "poster",
+   "photo": "site/3_piece_set_00.jpg",
+   "name": "LC_261223_HoboBag3PieceSet_NewYear_B084_S08_hero",
+   "pct": 60
+  }
+ ],
+ "card_photos": []
+}

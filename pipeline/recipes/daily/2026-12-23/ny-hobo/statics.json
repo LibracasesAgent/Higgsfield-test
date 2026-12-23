@@ -1,0 +1,38 @@
+{
+ "ads": [
+  {
+   "layout": "ad",
+   "photo": "ai/AS01.png",
+   "format": "borrowed_hook",
+   "words": [
+    "Your daughter will want to borrow it.",
+    "MOM'S. GIVE IT BACK.",
+    "50% OFF"
+   ],
+   "headline": "Your daughter will want to borrow it.",
+   "name": "LC_261223_HoboBag_NewYear_B086_S01_borrowedhook",
+   "ai": {
+    "id": "AS01",
+    "scene": "p00_s01_borrowed_hook",
+    "colour": "Burgundy",
+    "format": "borrowed_hook"
+   }
+  },
+  {
+   "look": "bigword",
+   "headline": "Good luck keeping it from your daughter.",
+   "sub": "Plus a free matching wallet.",
+   "word": "MOM'S",
+   "palette": "blush",
+   "layout": "poster",
+   "photo": "site/hobo_bag_colour_dark_sienna.jpg",
+   "name": "LC_261223_HoboBag_NewYear_B086_S02_posterbigword",
+   "pct": 50,
+   "sticker_xy": [
+    0.16,
+    0.43
+   ]
+  }
+ ],
+ "card_photos": []
+}

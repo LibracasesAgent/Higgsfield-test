@@ -1,0 +1,79 @@
+{
+ "ads": [
+  {
+   "layout": "studio",
+   "photo": "site/vintage_colour_ginger_brown.jpg",
+   "headline": "One bag. Handbag or crossbody.",
+   "pct": 50,
+   "name": "LC_261223_VintageBag_NewYear_B085r2_S01_studio"
+  },
+  {
+   "look": "poster",
+   "headline": "SHORT FOR DINNER. LONG FOR ERRANDS.",
+   "sub": "THE STRAP ADJUSTS.",
+   "palette": "cream",
+   "layout": "poster",
+   "photo": "site/vintage_colour_chocolate.jpg",
+   "name": "LC_261223_VintageBag_NewYear_B085r2_S02_posterposter",
+   "pct": 50,
+   "sticker_xy": [
+    0.88,
+    0.42
+   ]
+  },
+  {
+   "look": "bigword",
+   "headline": "Hands full? It snaps shut with one hand.",
+   "sub": "Also in black, chocolate and ginger.",
+   "word": "RED",
+   "bg": [
+    120,
+    16,
+    26
+   ],
+   "accent": [
+    250,
+    226,
+    190
+   ],
+   "ink": [
+    255,
+    246,
+    236
+   ],
+   "layout": "poster",
+   "photo": "site/vintage_colour_red.jpg",
+   "name": "LC_261223_VintageBag_NewYear_B085r2_S03_posterbigword",
+   "pct": 50,
+   "sticker_xy": [
+    0.87,
+    0.37
+   ]
+  },
+  {
+   "look": "bigword",
+   "headline": "Ginger, red, black or chocolate. Pick yours.",
+   "word": "GINGER",
+   "bg": [
+    138,
+    74,
+    36
+   ],
+   "accent": [
+    250,
+    232,
+    200
+   ],
+   "ink": [
+    255,
+    246,
+    236
+   ],
+   "layout": "poster",
+   "photo": "site/vintage_colour_ginger_brown.jpg",
+   "name": "LC_261223_VintageBag_NewYear_B085r2_S04_posterbigword",
+   "pct": 50
+  }
+ ],
+ "card_photos": []
+}

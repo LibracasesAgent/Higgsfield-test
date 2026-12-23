@@ -1,0 +1,203 @@
+{
+ "mode": "ugc",
+ "voice_speed": 1.0,
+ "presenter": "maya",
+ "overlay_y": 960,
+ "blocks": [
+  {
+   "talk": "talk/hookB.mp4",
+   "text": "The one bag to bring through airport security.",
+   "broll": [
+    [
+     "TALK",
+     0,
+     1.0,
+     {
+      "at": 0
+     }
+    ]
+   ]
+  },
+  {
+   "talk": "talk/c1.mp4",
+   "text": "At security, everything has its own compartment, so you grab what you need while the line waits.",
+   "broll": [
+    [
+     "TALK",
+     0,
+     1.0,
+     {
+      "at": 0
+     }
+    ],
+    [
+     "1vmTxJC0hHDHI8fE7nHMaRrI0IJtv8Vg_",
+     4.0,
+     1.0,
+     {
+      "at": 2
+     }
+    ],
+    [
+     "1xckKfgWOCLTomMMu9jksmpS5IW_mI78-",
+     7.4,
+     1.0,
+     {
+      "at": 8
+     }
+    ]
+   ]
+  },
+  {
+   "talk": "talk/c2.mp4",
+   "text": "Your passport and cards go in a hidden pocket with RFID protection, and the zips lock.",
+   "broll": [
+    [
+     "1vmTxJC0hHDHI8fE7nHMaRrI0IJtv8Vg_",
+     8.4,
+     1.0,
+     {
+      "at": 0
+     }
+    ],
+    [
+     "1q92559Q2tuT8XdkFxrNeoJ9r-S_8bymJ",
+     9.6,
+     1.0,
+     {
+      "at": 5
+     }
+    ],
+    [
+     "1juPX-JUyhBssX6HkWEaTlZSS1WdrwQZz",
+     0.5,
+     1.0,
+     {
+      "at": 12
+     }
+    ]
+   ]
+  },
+  {
+   "talk": "talk/c3.mp4",
+   "text": "The strap is cut-resistant, and there's a crossbody strap for when you need both hands.",
+   "broll": [
+    [
+     "TALK",
+     0,
+     1.0,
+     {
+      "at": 0
+     }
+    ],
+    [
+     "1ukNYoREClAtiOwqccv6XJTEM4e5yC4M6",
+     2.6,
+     1.0,
+     {
+      "at": 5
+     }
+    ],
+    [
+     "1KrR781UEs1Kq_ZgfUAylQx5lumykwiBB",
+     0.4,
+     1.0,
+     {
+      "at": 10
+     }
+    ]
+   ]
+  },
+  {
+   "talk": "talk/c4.mp4",
+   "text": "It's fifty percent off right now, with a free pouch wallet. Pack it first. Tap the link below.",
+   "broll": [
+    [
+     "TALK",
+     0,
+     1.0,
+     {
+      "at": 0
+     }
+    ],
+    [
+     "1q92559Q2tuT8XdkFxrNeoJ9r-S_8bymJ",
+     5.0,
+     1.0,
+     {
+      "at": 1
+     }
+    ],
+    [
+     "TALK",
+     0,
+     1.0,
+     {
+      "at": 11
+     }
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "tag",
+   "text": "RFID PROTECTION",
+   "block": 2,
+   "word": "rfid",
+   "dur": 2.4,
+   "y": 960
+  },
+  {
+   "type": "tag",
+   "text": "LOCKABLE ZIPS",
+   "block": 2,
+   "word": "zips",
+   "dur": 2.0,
+   "y": 960
+  },
+  {
+   "type": "tag",
+   "text": "CUT-RESISTANT STRAP",
+   "block": 3,
+   "word": "strap",
+   "dur": 2.4,
+   "y": 960
+  }
+ ],
+ "offer": {
+  "block": 4,
+  "word": "50",
+  "title": "50% OFF",
+  "sub": "+ FREE POUCH WALLET"
+ },
+ "end_title": "The Hobo 2.0",
+ "end_photo": "site/hobo_2_0_colour_galaxy_black.jpg",
+ "end_offer": "50% OFF",
+ "keywords": [
+  "50%",
+  "free",
+  "pouch",
+  "wallet",
+  "passport",
+  "rfid",
+  "lock",
+  "crossbody",
+  "security"
+ ],
+ "spare_broll": [
+  [
+   "1q92559Q2tuT8XdkFxrNeoJ9r-S_8bymJ",
+   5.0,
+   1.0
+  ],
+  [
+   "1xckKfgWOCLTomMMu9jksmpS5IW_mI78-",
+   4.0,
+   1.0
+  ]
+ ],
+ "music": {
+  "seed": 6
+ }
+}
