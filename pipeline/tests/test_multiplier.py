@@ -125,7 +125,8 @@ def test_multiplier_versions():
     ed = e["edit"]
     spec = dict(raw=e["id"], start=0.0, end=None, cut=ed.get("cut") or [], insert_at=ed.get("insert_at"), offer_word=ed.get("offer_word"),
                 offer_after=None, burned_captions=False, cold_open=ed["cold_opens"][0]["range"], hook_label=ed["cold_opens"][0]["label"])
-    mv = multiplier.versions(key, spec, n=8, seed=1, product="Hobo Bag", h1=spec["cold_open"], sent={})
+    mv = multiplier.versions(key, spec, n=8, seed=1, product="Hobo Bag", h1=spec["cold_open"], sent={},
+                             opener_sent=dict(clips=set(), recent=set(), lines=set(), scenes={}))
     vs = mv["versions"]
     kinds = [v["kind"] for v in vs]
     assert vs[0]["kind"] == "cold" and vs[0]["cold_open"] == spec["cold_open"]      # H1 = the planned opening
@@ -179,6 +180,85 @@ def test_ai_opener_fallback():
         multiplier.load_openers = real
     v = dict(kind="opener", label="x", cold_open=None, opener=dict(src="https://x/y.mp4", start=0.3, dur=2.4, text="x", ai="id", mute=True))
     assert multiplier.spec_for({"raw": "r"}, v)["opener"]["mute"] is True
+
+
+def test_colour_choice():
+    """Every winner RAW names its bag colour; the multiplier never shows a clearly different colour (owner 2026-12-23: no black
+    bag in a brown-bag story): a moment's colour comes from its own description, then the clip's colour field / folder."""
+    import multiplier as M
+    assert M.families("woman in red top, brown bag on shoulder") == {"brown"}          # (the top is no bag)
+    assert M.families("hand opens zipped inner pocket inside black bag") == {"black"}
+    assert M.families("navy bag on car seat") == {"blue"} and M.families("black/brown", anchored=False) == {"black", "brown"}
+    assert M.colour_fit({"brown"}, {"brown"}) == 2 and M.colour_fit({"black"}, {"brown"}) == 0
+    assert M.colour_fit({"black", "brown"}, {"brown"}) == 0 and M.colour_fit({"black", "brown"}, {"brown", "black"}) == 2
+    assert M.colour_fit(set(), {"brown"}) == 1 and M.colour_fit({"black"}, set()) == 1
+    bank = json.load(open(M.BANK))["winner_raws"]
+    for k, e in bank.items():
+        f = M.families(e.get("colour") or "", anchored=False)
+        assert f and (f == {"mixed"} or f <= set(M.FAMILY.values())), (k, e.get("colour"))
+    assert M.winner_colour(bank["raw290_H5"]) == {"brown"} and M.winner_colour(bank["raw339_H5"]) == set()
+    e = bank["raw290_H5"]
+    spec = dict(raw=e["id"], start=0.0, end=None, cut=[], insert_at=e["edit"]["insert_at"], offer_word="50", burned_captions=False)
+    mv = M.versions("raw290_H5", spec, n=8, seed=1, product="Hobo Bag", sent={}, opener_sent=dict(clips=set(), recent=set(), lines=set(), scenes={}))
+    lib = {r["id"]: r for r in M.library("Hobo Bag")}
+    shown = []
+    for v in mv["versions"]:
+        for c in ([v["opener"]] if v.get("opener") else []) + (v.get("cutaways") or []):
+            r = lib[c["src"]]
+            t = c["start"] + c["dur"] * 0.35
+            m = min(r["moments"], key=lambda m: abs(float(m["t"]) - t))
+            shown.append(M.colour_fit(M.moment_colour(r, m), {"brown"}))
+    assert shown and 0 not in shown and shown.count(2) >= len(shown) - 1, shown
+    ops, _ = M.pick_openers("Hobo Bag", 4, colour={"black"}, sent=dict(clips=set(), recent=set(), lines=set(), scenes={}))
+    assert ops and all(o["colour"] in ("black", "colour unknown") for o in ops), [o["colour"] for o in ops]
+
+
+def test_opener_freshness():
+    """A daily run takes another opener clip than the ones a batch of the last 7 days used (committed recipes), while another
+    eligible clip exists; a clip used a month ago is fresh again; with nothing else left the recent one is used and flagged."""
+    import datetime
+    import multiplier as M
+    with tempfile.TemporaryDirectory() as d:
+        today = datetime.date(2026, 12, 23)
+        for day, src in ((today - datetime.timedelta(days=3), "CLIP_RECENT"), (today - datetime.timedelta(days=30), "CLIP_OLD")):
+            f = os.path.join(d, day.isoformat(), "mult")
+            os.makedirs(f)
+            json.dump(dict(raw="x", opener=dict(src=src, text="Hello there you.", scene="busy_street")), open(os.path.join(f, "a.json"), "w"))
+        sent = M.sent_openers(roots=[d], today=today)
+        assert sent["recent"] == {"CLIP_RECENT"} and sent["clips"] == {"CLIP_RECENT", "CLIP_OLD"}
+    fresh = dict(clips=set(), recent=set(), lines=set(), scenes={})
+    first, _ = M.pick_openers("Hobo Bag", 1, seed=1, sent=fresh, colour={"brown"})
+    again, _ = M.pick_openers("Hobo Bag", 1, seed=1, sent=dict(fresh, recent={first[0]["src"]}, clips={first[0]["src"]}), colour={"brown"})
+    assert again[0]["id"] == first[0]["id"] and again[0]["src"] != first[0]["src"] and not again[0]["recent"]
+    lib = M.library("Hobo Bag")
+    op = next(o for o in M.load_openers() if o["id"] == first[0]["id"])
+    others = {c[1]["id"] for c in M.opener_clips(lib, op, {"brown"})} - {first[0]["src"]}
+    real = M.load_openers
+    try:
+        M.load_openers = lambda: [op]
+        last, _ = M.pick_openers("Hobo Bag", 1, seed=1, avoid_clips=others, colour={"brown"},
+                                 sent=dict(fresh, recent={first[0]["src"]}, clips={first[0]["src"]}))
+    finally:
+        M.load_openers = real
+    assert last and last[0]["src"] == first[0]["src"] and last[0]["recent"]            # nothing else fits: used, flagged
+
+
+def test_two_winners_one_plan():
+    """One plan with two winners (the daily batch with winners: 2): no opener clip twice in the plan, every version named by
+    what it tests, 0 credits; the remix length range reaches 150 s (the #1 winner, 290-H5, runs 134 s)."""
+    import make_batch
+    assert make_batch.qa_range(dict(engine="remix", format="remix")) == (15, 150)
+    with tempfile.TemporaryDirectory() as d:
+        r = subprocess.run([sys.executable, os.path.join(HERE, "..", "make_batch.py"), "plan", "--pipeline", "winners", "--winners",
+                            "raw290_H5,raw198_H5", "--versions", "8", "--no-ledger", "--request", "test", "--out", d],
+                           capture_output=True, text=True, timeout=900)
+        assert r.returncode == 0, r.stderr[-2000:]
+        p = json.load(open(os.path.join(d, "plan.json")))
+        assert len(p["projects"]) == 2 and p["est_credits"] == 0
+        ops = [json.load(open(os.path.join(d, h["name"] + ".json"))).get("opener") for x in p["projects"] for h in x["hooks"]]
+        srcs, lines = [o["src"] for o in ops if o], [o["text"].lower() for o in ops if o]
+        assert len(srcs) >= 4 and len(srcs) == len(set(srcs)), srcs
+        assert len(lines) == len(set(lines)), lines                                 # (no opener line twice either)
 
 
 def test_burned_captions_no_proof():

@@ -511,6 +511,9 @@ def check(key, e):
         print(f"   offer card on {ed['offer_word']!r} after {oa}: {w0['s'] if w0 else 'NOT FOUND'}")
         if not w0:
             warn.append("offer word not found")
+    if not e.get("colour"):           # the winner multiplier's cutaways and scene openers show the RAW's own bag colour
+        warn.append("no \"colour\" (the RAW's bag: brown, black, brown/black, or mixed when it shows several): "
+                    "multiplier.py can't keep its b-roll to that colour")
     body = body_len(ed, dur)
     print(f"   body {body:.1f} s, min_reviews {ed.get('min_reviews')} (rule {min_reviews(body)}), end {ed.get('end_title')!r}, "
           f"intro {ed.get('review_intro')}")

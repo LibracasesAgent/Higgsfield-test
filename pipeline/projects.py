@@ -780,6 +780,7 @@ def expand(out, hooks=4, seed=1, only=None, budget=None, quiet=False):
     new_tts, new_dupes, new_specs, entries, projects, said_new = [], {}, {}, [], [], {}
     renames = []
     remix_uses, same_types, remix_had, went_out, all_used, sent = {}, [], {}, [], [], None
+    mult_used, mult_lines = set(), set()   # the multiplier's opener / cutaway clips and opener lines of this plan's earlier projects
     for k, v in enumerate(vids):
         vid, spec = v["id"], specs[v["name"]]
         mm = re.match(r"[A-Z]+0*(\d+)$", vid)
@@ -795,7 +796,10 @@ def expand(out, hooks=4, seed=1, only=None, budget=None, quiet=False):
                 sent = sent_openings()
             mv = multiplier.versions(key, spec, n=int(v["multiplier"].get("versions") or multiplier.DEFAULT_VERSIONS),
                                      seed=seed + remix_uses.get(key, 0), product=w.get("product"), h1=spec.get("cold_open"),
-                                     sent=sent)
+                                     sent=sent, avoid=mult_used, avoid_lines=mult_lines)   # (no opener clip or line twice in one plan)
+            mult_used.update(c for x in mv["versions"] for c in [(x.get("opener") or {}).get("src")] +
+                             [cw["src"] for cw in x.get("cutaways") or []] if c)
+            mult_lines.update((x.get("opener") or {}).get("text") for x in mv["versions"] if (x.get("opener") or {}).get("text"))
             remix_uses[key] = remix_uses.get(key, 0) + 1
             who = w.get("brief_name") or key
             warnings.extend(f"{pid} ({who}): {x}" for x in mv["warnings"])

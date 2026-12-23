@@ -36,7 +36,7 @@ videos V01, V02 ... as before.
      Winner videos come first (P01..), one project per winner in brief order: a project holds up to --hooks of its
      winner's cold opens, so a winner gets a 2nd project only when its RAW has --hooks more (else the extra projects
      are left out with a warning: they would repeat its openings; --hooks 1: cycling, each reuse gets another cold open);
-     a winner keeps its RAW body (0 voiceover lines; 15-110 s); storyboard videos follow (formats: showcase when the
+     a winner keeps its RAW body (0 voiceover lines; 15-150 s); storyboard videos follow (formats: showcase when the
      product has real customer clips, then features, reviews, colours). --product omitted: the top winner's product, else Hobo Bag.
      Winner openings that already went out in a committed batch (pipeline/recipes/daily) are named in a warning.
      Products: the built-in bags below or pipeline/data/products/<slug>.json (new_product.py); an unknown or
@@ -129,7 +129,7 @@ MAX_CREDITS = float(ai_gen.cfg().get("max_credits_per_batch") or 100)   # credit
 MIN_SECONDS = 25   # a storyboard shorter than this is never made (35-95 s is the QA range; 25-35 s is uploaded, flagged)
 PLAN_SECONDS = MIN_SECONDS + 2   # plan leaves a storyboard out when it estimates under this: the real voice runs a second or
 #                                  two off the words / 2.7 estimate, and a render under MIN_SECONDS is never uploaded
-QA_SECONDS = {"storyboard": (35, 95), "remix": (15, 110),    # a winner body is as long as it is: RAW + cold open, no
+QA_SECONDS = {"storyboard": (35, 95), "remix": (15, 150),    # a winner body is as long as it is: RAW + cold open, no
               "story": (60, 130),                             # padding (113-H2 runs ~18 s); never under the floor. story:
               "ugc": (55, 85), "closer": (22, 45)}                                # the classic 1.5-2 min storytelling format (Julian, 2026-10-09);
 FLOOR = {"storyboard": MIN_SECONDS, "remix": 15}                # ugc: the default storyboard format (owner 2026-10-14: 55-80 s)

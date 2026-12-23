@@ -94,6 +94,63 @@ def window(r, t, L):
     return round(max(0.0, min(t - 0.35 * L, D - L - 0.15)), 2)
 
 
+# ---------------------------------------------------------------- colour (owner 2026-12-23: no black bag in a brown-bag story)
+FAMILY = {"brown": "brown", "tan": "brown", "cognac": "brown", "camel": "brown", "ginger": "brown", "choco": "brown",
+          "chocolate": "brown", "chestnut": "brown", "caramel": "brown", "sienna": "brown", "mocha": "brown", "orange": "brown",
+          "black": "black", "blue": "blue", "navy": "blue", "grey": "grey", "gray": "grey", "red": "red", "burgundy": "red",
+          "wine": "red", "maroon": "red", "purple": "red", "beige": "beige", "cream": "beige", "nude": "beige", "apricot": "beige",
+          "pink": "pink", "white": "white", "green": "green"}
+_CW = "|".join(sorted(FAMILY, key=len, reverse=True))
+BAG_COLOUR = re.compile(r"\b(%s)(?:[- ](?:and|&|/)[- ](%s))?\s+(?:[a-z]+\s+)?(?:bags?|bag's|hobos?|handbags?|purses?|pouch|leather|"
+                        r"crossbody|totes?|sets?|wallets?)\b" % (_CW, _CW), re.I)
+ANY_COLOUR = re.compile(r"\b(%s)\b" % _CW, re.I)
+MIXED = {"mixed", "multi", "colours", "various"}
+
+
+def families(text, anchored=True):
+    """The colour families a text names: anchored = only a colour word before a bag word ('woman in red top, brown bag' ->
+    {brown}); else any colour word (a clip_index colour field 'black/brown', a folder name 'Hobo Bag/Black - indoor')."""
+    t = text or ""
+    if anchored:
+        return {FAMILY[w.lower()] for m in BAG_COLOUR.finditer(t) for w in m.groups() if w}
+    if any(x in t.lower() for x in MIXED):
+        return {"mixed"}
+    return {FAMILY[m.group(1).lower()] for m in ANY_COLOUR.finditer(t)}
+
+
+def winner_colour(e):
+    """The colour families of a winner RAW's bag (clip_bank winner_raws[key].colour: 'brown', 'black', 'brown/black'); empty
+    (no preference) when it has none or is 'mixed' (a RAW that shows several colours)."""
+    f = families(str((e or {}).get("colour") or ""), anchored=False)
+    return set() if "mixed" in f else f
+
+
+def moment_colour(r, m=None):
+    """The colour families a library moment shows: its own description first ('hand opens brown bag's side zip'), then the
+    clip's colour field, then its folder words; an AI clip's colour / summary. Empty when nobody wrote one down."""
+    for t, anch in (((m or {}).get("desc"), True), (r.get("colour"), False), (r.get("shows"), True), (r.get("path"), False)):
+        f = families(t, anch) if t else set()
+        if f:
+            return f
+    return set()
+
+
+def colour_fit(fam, want):
+    """2: the winner's colour; 1: no colour known (either side: allowed, not preferred); 0: a clearly different colour or a
+    clip of several colours where the winner has one (never used)."""
+    if not want:
+        return 1
+    if not fam:
+        return 1
+    if "mixed" in fam:
+        return 0
+    return 2 if fam <= want else 0
+
+
+def colour_name(fam):
+    return "/".join(sorted(fam)) if fam else "colour unknown"
+
+
 # ---------------------------------------------------------------- scene openers
 def load_openers():
     """data/scene_openers.json: [{id, scene, tags, lines, products, (dur), (desc)}] (a list, or {"openers": [...]}): valid
@@ -111,12 +168,22 @@ def load_openers():
     return res
 
 
-def sent_openers(roots=None):
-    """Scene openers already delivered (committed specs under pipeline/recipes): {'clips': {(src, start)}, 'lines': {line},
-    'scenes': {opener id: times}} so a new batch takes fresh ones first."""
-    res = dict(clips=set(), lines=set(), scenes={})
+RECENT_DAYS = 7                     # an opener clip a batch used in the last 7 days is taken again only when no other clip fits
+
+
+def sent_openers(roots=None, today=None, days=RECENT_DAYS):
+    """Scene openers already delivered (committed specs under pipeline/recipes/<kind>/<YYYY-MM-DD>/...): {'clips': {src},
+    'recent': {src used in the last `days` days}, 'lines': {line}, 'scenes': {opener id: times}} so a new batch takes fresh
+    ones first and a daily run never shows this week's opener clips again while another clip fits."""
+    import datetime
+    today = today or datetime.date.today()
+    res = dict(clips=set(), recent=set(), lines=set(), scenes={})
     for root in roots or RECIPES:
         for dp, _, fs in os.walk(root):
+            try:
+                day = datetime.date.fromisoformat(os.path.relpath(dp, root).split(os.sep)[0])
+            except ValueError:
+                day = None
             for f in fs:
                 if not f.endswith(".json"):
                     continue
@@ -124,6 +191,8 @@ def sent_openers(roots=None):
                 op = s.get("opener") if isinstance(s, dict) else None
                 if isinstance(op, dict) and op.get("src"):
                     res["clips"].add(str(op["src"]))
+                    if day and 0 <= (today - day).days <= days:
+                        res["recent"].add(str(op["src"]))
                     res["lines"].add((op.get("text") or "").strip().lower())
                     if op.get("scene"):
                         res["scenes"][op["scene"]] = res["scenes"].get(op["scene"], 0) + 1
@@ -153,9 +222,10 @@ def line_ok(line, product):
     return _OKL[k]
 
 
-def opener_clips(lib, op):
-    """[(score, row, t)] library moments that show an opener's scene: a 'good' moment carrying all of its tags (and its
-    'desc' words, when the entry names them), clips with their own sound first (the opener plays it low)."""
+def opener_clips(lib, op, colour=frozenset()):
+    """[(score, row, t, colour fit)] library moments that show an opener's scene: a 'good' moment carrying all of its tags (and
+    its 'desc' words, when the entry names them), never one of a clearly different colour than the winner's (colour_fit 0),
+    the winner's colour first, then clips with their own sound (the opener plays it low)."""
     want = set(op["tags"])
     rx = re.compile(op["desc"], re.I) if op.get("desc") else None
     res = []
@@ -166,10 +236,13 @@ def opener_clips(lib, op):
                 continue
             if rx and not rx.search(m.get("desc") or ""):
                 continue
+            fit = colour_fit(moment_colour(r, m), colour)
+            if not fit:
+                continue
             sc = 2.0 * bool(r.get("audio")) + 0.5 * len(set(m.get("tags") or ()) & {"worn", "walking", "handheld", "placed"}) + \
-                (0.5 if min(int(r["width"]), int(r["height"])) >= 2000 else 0)
+                (0.5 if min(int(r["width"]), int(r["height"])) >= 2000 else 0) + 3.0 * (fit == 2)
             if best is None or sc > best[0]:
-                best = (sc, r, float(m.get("t") or 0))
+                best = (sc, r, float(m.get("t") or 0), fit)
         if best:
             res.append(best)
     return sorted(res, key=lambda x: -x[0])
@@ -186,26 +259,31 @@ def ai_clips(product):
         if x.get("product") not in (product, "none", None) or float(x.get("dur") or 0) < 2.0:
             continue
         res.append(dict(id=x["url"], duration=float(x["dur"]), tags=list(x.get("tags") or []), ai=x.get("id"),
-                        review_tag=x.get("review_tag"), shows=(x.get("summary") or "").split(" | ")[0][:90]))
+                        review_tag=x.get("review_tag"), shows=(x.get("summary") or "").split(" | ")[0][:90],
+                        colour=x.get("colour") or ""))
     return res
 
 
-def ai_opener_clips(product, op):
-    """[(score, row, t)] AI clips whose tags carry all of an opener's tags (none with a face, text or an unasked season)."""
+def ai_opener_clips(product, op, colour=frozenset()):
+    """[(score, row, t, colour fit)] AI clips whose tags carry all of an opener's tags (none with a face, text or an unasked
+    season, none of a clearly different colour)."""
     want = set(op["tags"])
     res = []
     for r in ai_clips(product):
         tg = set(r["tags"])
-        if want <= tg and not (tg & AI_SKIP_TAGS - want):
-            res.append((0.5 * len(tg & {"from_behind", "walking", "worn"}) + (1.0 if r.get("review_tag") else 0), r,
-                        min(0.3 + OPENER_DUR * 0.35, r["duration"] / 2)))
+        fit = colour_fit(moment_colour(r), colour)
+        if want <= tg and not (tg & AI_SKIP_TAGS - want) and fit:
+            res.append((0.5 * len(tg & {"from_behind", "walking", "worn"}) + (1.0 if r.get("review_tag") else 0) + 3.0 * (fit == 2), r,
+                        min(0.3 + OPENER_DUR * 0.35, r["duration"] / 2), fit))
     return sorted(res, key=lambda x: -x[0])
 
 
-def pick_openers(product, n, seed=1, avoid_clips=(), sent=None):
-    """Up to n scene openers for `product`: [{id, scene, src, start, dur, text, tags, audio}], different scenes first (one
-    line and one clip each), then more lines of the scenes that have clips; scenes, clips and lines delivered in earlier
-    batches last; never a clip in avoid_clips. seed rotates which scene, clip and line come first."""
+def pick_openers(product, n, seed=1, avoid_clips=(), sent=None, colour=frozenset(), avoid_lines=()):
+    """Up to n scene openers for `product`: [{id, scene, src, start, dur, text, tags, audio, colour}], different scenes first
+    (one line and one clip each), then more lines of the scenes that have clips; scenes and lines delivered in earlier
+    batches last; never a clip in avoid_clips (this plan's other projects) and never one of a clearly different colour than
+    the winner's (`colour`: its families); a clip a batch used in the last RECENT_DAYS days only when no other fits; the
+    winner's colour before an unknown one. seed rotates which scene, clip and line come first."""
     if n <= 0:
         return [], []
     ops = [o for o in load_openers() if "any" in o["products"] or product in o["products"]]
@@ -216,21 +294,26 @@ def pick_openers(product, n, seed=1, avoid_clips=(), sent=None):
     k = (seed - 1) % len(ops)
     ops = ops[k:] + ops[:k]
     ops.sort(key=lambda o: sent["scenes"].get(o["id"], 0))          # (stable: the seed's order among equally fresh scenes)
-    used, lines_used, res, notes = set(avoid_clips), set(), [], []
+    used, lines_used, res, notes = set(avoid_clips), {x.lower() for x in avoid_lines}, [], []   # (avoid_lines: this plan's
+    #                                                         other projects' opener lines: one plan never says one twice)
     for rnd in range(3):                                            # round 0: one per scene; then second lines / clips
         for o in ops:
             if len(res) >= n:
                 break
-            real = opener_clips(lib, o)
+            real = opener_clips(lib, o, colour)
             cands = [c for c in real if c[1]["id"] not in used]
             if not cands and len(real) < AI_BELOW:          # the library can't show this scene (enough): an AI clip we have
-                cands = [c for c in ai_opener_clips(product, o) if c[1]["id"] not in used]
+                cands = [c for c in ai_opener_clips(product, o, colour) if c[1]["id"] not in used]
             if not cands:
                 if rnd == 0:
                     notes.append(f"scene opener {o['id']!r}: no usable face-free {product} clip shows {'+'.join(o['tags'])}")
                 continue
+            recent = sent.get("recent", set())
+            cands = [c for c in cands if c[1]["id"] not in recent] or cands      # (this week's clips only when nothing else fits)
+            best = max(c[3] for c in cands)
+            cands = [c for c in cands if c[3] == best]                           # (the winner's colour before an unknown one)
             cands.sort(key=lambda c: (c[1]["id"] in sent["clips"], -c[0]))
-            sc, r, t = cands[(seed - 1 + rnd) % min(len(cands), 3)]
+            sc, r, t, _ = cands[(seed - 1 + rnd) % min(len(cands), 3)]
             lines = [ln for ln in o["lines"] if ln.lower() not in lines_used and line_ok(ln, product)]
             if not lines:
                 if rnd == 0 and not [ln for ln in o["lines"] if line_ok(ln, product)]:
@@ -246,8 +329,10 @@ def pick_openers(product, n, seed=1, avoid_clips=(), sent=None):
                 continue
             used.add(r["id"])
             lines_used.add(line.lower())
+            mo = next((m for m in r.get("moments") or [] if abs(float(m.get("t") or 0) - t) < 0.01), None)
             res.append(dict(id=o["id"], scene=o.get("scene") or o["id"], src=r["id"], start=window(r, t, L), dur=round(L, 2),
                             text=line, tags=o["tags"], audio=bool(r.get("audio")) and not r.get("ai"),
+                            colour=colour_name(moment_colour(r, mo)), recent=r["id"] in recent,
                             **({"ai": r["ai"]} if r.get("ai") else {}),
                             shows=r.get("shows") or next((m.get("desc") for m in r.get("moments") or []
                                                           if abs(float(m.get("t") or 0) - t) < 0.01), "")))
@@ -373,9 +458,9 @@ def cut_slots(key, spec, R):
     return [s for s in res if (s["at"], min(max(s["dur"], remix.CUT_DUR[0]), remix.CUT_DUR[1])) in keep]
 
 
-def moment_options(lib, slot):
-    """[(score, row, t, tags)] library moments that show what a slot's words ask for (shotmatch.score; a specific want must
-    be answered), best first."""
+def moment_options(lib, slot, colour=frozenset()):
+    """[(score, row, t, tags, colour fit)] library moments that show what a slot's words ask for (shotmatch.score; a specific
+    want must be answered), never one of a clearly different colour than the winner's, the winner's colour first."""
     import shotmatch
     res = []
     for r in lib:
@@ -389,15 +474,18 @@ def moment_options(lib, slot):
             sc = shotmatch.score(tg, slot["want"], "good")
             if sc <= 0 or float(r["duration"]) < slot["dur"] + 0.3:
                 continue
-            sc += desc_bonus(slot["text"], m.get("desc"), tg)
+            fit = colour_fit(moment_colour(r, m), colour)
+            if not fit:
+                continue
+            sc += desc_bonus(slot["text"], m.get("desc"), tg) + 2.0 * (fit == 2)
             if best is None or sc > best[0]:
-                best = (sc + (0.3 if min(int(r["width"]), int(r["height"])) >= 2000 else 0), r, float(m.get("t") or 0), sorted(tg))
+                best = (sc + (0.3 if min(int(r["width"]), int(r["height"])) >= 2000 else 0), r, float(m.get("t") or 0), sorted(tg), fit)
         if best:
             res.append(best)
     return sorted(res, key=lambda x: -x[0])
 
 
-def proof_sets(key, spec, product, k, seed=1, avoid_clips=(), R=None):
+def proof_sets(key, spec, product, k, seed=1, avoid_clips=(), R=None, colour=frozenset()):
     """k sets of cutaways for proof versions ([[{at, dur, src, start, why, shows}]]): the best slots (specific features
     first), at most MAX_CUTS a version with CUT_GAP s of the creator between two; each set its own clips (no clip twice in a
     project), the seed rotating which of the good moments each set takes."""
@@ -406,7 +494,7 @@ def proof_sets(key, spec, product, k, seed=1, avoid_clips=(), R=None):
     R = R or float(((load(BANK, {}) or {}).get("winner_raws", {}).get(key) or {}).get("dur") or 9999)
     slots = cut_slots(key, spec, R)
     lib = library(product)
-    opts = {i: moment_options(lib, s) for i, s in enumerate(slots)}
+    opts = {i: moment_options(lib, s, colour) for i, s in enumerate(slots)}
     order = sorted(range(len(slots)), key=lambda i: (-len(slots[i]["specific"]), -max(slots[i]["want"].values()), slots[i]["at"]))
     used, sets = set(avoid_clips), []
     for j in range(k):
@@ -417,12 +505,14 @@ def proof_sets(key, spec, product, k, seed=1, avoid_clips=(), R=None):
             s = slots[i]
             if any(abs(s["at"] - x["at"]) < CUT_GAP + x["dur"] for x in cur):
                 continue
-            cands = [o for o in opts[i] if o[1]["id"] not in used and o[1]["id"] not in taken][:4]
+            cands = [o for o in opts[i] if o[1]["id"] not in used and o[1]["id"] not in taken]
             if not cands:
                 continue
-            sc, r, t, tg = cands[(seed - 1 + j) % len(cands)] if j else cands[(seed - 1) % min(len(cands), 2)]
+            cands = [o for o in cands if o[4] == max(x[4] for x in cands)][:4]   # (the winner's colour before an unknown one)
+            sc, r, t, tg, _ = cands[(seed - 1 + j) % len(cands)] if j else cands[(seed - 1) % min(len(cands), 2)]
             taken.append(r["id"])
-            cur.append(dict(at=s["at"], dur=s["dur"], src=r["id"], start=window(r, t, s["dur"]),
+            mo = next((m for m in r.get("moments") or [] if abs(float(m.get("t") or 0) - t) < 0.01), None)
+            cur.append(dict(at=s["at"], dur=s["dur"], src=r["id"], start=window(r, t, s["dur"]), colour=colour_name(moment_colour(r, mo)),
                             why=s["text"][:80], shows="/".join(t_ for t_ in tg if t_ in s["want"]) or "/".join(tg[:3])))
         if len(cur) < MIN_CUTS:
             break
@@ -440,14 +530,20 @@ def raw_top_label(text):
     return re.sub(r"[^A-Z0-9%' ]", "", " ".join(first).upper()).strip() if 2 <= len(first) <= 5 else ""
 
 
-def versions(key, spec, n=DEFAULT_VERSIONS, seed=1, product=None, h1=None, sent=None):
+def versions(key, spec, n=DEFAULT_VERSIONS, seed=1, product=None, h1=None, sent=None, avoid=(), opener_sent=None, avoid_lines=()):
     """The N versions of one winner project: {versions: [{kind, angle, label, text, type, cold_open, opener, cutaways,
-    tests}], warnings}. h1: the planned spec's cold open (range), kept as H1 when it is one of the cold opens."""
+    tests, colours}], warnings}. h1: the planned spec's cold open (range), kept as H1 when it is one of the cold opens. avoid:
+    opener / cutaway clips this plan's earlier projects use (never an opener clip twice in one plan). The clips are of the
+    winner's bag colour (winner_raws[key].colour) or of no known colour, never of another one."""
     import projects
     e = (load(BANK, {}) or {}).get("winner_raws", {}).get(key) or {}
     product = product or e.get("product") or "Hobo Bag"
     R = float(e.get("dur") or 9999)
     warnings = []
+    colour = winner_colour(e)
+    if not colour:
+        warnings.append(f"{key}: winner_raws has no single bag colour ({e.get('colour') or 'none'}): its cutaways and openers "
+                        f"may show any colour")
     opts = projects.cold_open_options(key, spec)
     sent = projects.sent_openings() if sent is None else sent
     before = lambda o: any(projects.same_opening(o["range"], r) for r, _, _ in sent.get(key, []))  # noqa: E731
@@ -469,7 +565,7 @@ def versions(key, spec, n=DEFAULT_VERSIONS, seed=1, product=None, h1=None, sent=
     burned = bool(spec.get("burned_captions"))
     want_proof = 0 if burned or n < 4 else min(N_PROOF, n)
     want_open = 0 if n < 3 else N_OPENER
-    psets = proof_sets(key, spec, product, want_proof, seed, R=R) if want_proof else []
+    psets = proof_sets(key, spec, product, want_proof, seed, R=R, colour=colour) if want_proof else []
     if want_proof and len(psets) < want_proof:
         warnings.append(f"{key}: {len(psets)} proof version(s) of {want_proof}: the body names too few things the {product} "
                         f"footage shows (shotmatch) or the clips ran out")
@@ -488,8 +584,11 @@ def versions(key, spec, n=DEFAULT_VERSIONS, seed=1, product=None, h1=None, sent=
         cold = [o for o in cold if o is cold[0] or not before(o)]
         warnings.append(f"{key}: cold open(s) {', '.join(repr(o['label']) for o in gone)} went out in an earlier batch "
                         f"(pipeline/recipes): scene openers instead")
-    avoid = {c["src"] for s in psets for c in s}
-    ops, notes = pick_openers(product, max(n - len(cold) - n_proof, 0), seed, avoid)
+    ops, notes = pick_openers(product, max(n - len(cold) - n_proof, 0), seed, {c["src"] for s in psets for c in s} | set(avoid),
+                              sent=opener_sent, colour=colour, avoid_lines=avoid_lines)
+    if any(x.get("recent") for x in ops):
+        warnings.append(f"{key}: opener clip(s) a batch of the last {RECENT_DAYS} days used: "
+                        f"{', '.join(x['id'] for x in ops if x.get('recent'))} (no other clip fits)")
     warnings += notes
     out = []
     for o in cold:
@@ -499,7 +598,8 @@ def versions(key, spec, n=DEFAULT_VERSIONS, seed=1, product=None, h1=None, sent=
     for x in ops:
         out.append(dict(kind="opener", angle="opener" + slug(x["id"]), label=x["text"], text=top_line,
                         type="scene", cold_open=None, cutaways=None,
-                        tests=f"scene hook: {x['scene']} ({'AI scene clip ' + str(x['ai'])[:8] + ': ' if x.get('ai') else ''}{x['shows'][:50]})",
+                        tests=f"scene hook: {x['id']} ({x['colour']}; {'AI scene clip ' + str(x['ai'])[:8] + ': ' if x.get('ai') else ''}{x['shows'][:50]})",
+                        colours=[x["colour"]],
                         opener={k: x[k] for k in ("src", "start", "dur", "text")} | {"scene": x["id"]} |
                         ({"ai": x["ai"], "mute": True} if x.get("ai") else {})))
     for o, cs in zip(proof_open, psets):
@@ -507,8 +607,8 @@ def versions(key, spec, n=DEFAULT_VERSIONS, seed=1, product=None, h1=None, sent=
         feat = min(tags_, key=lambda t: FEATURE_TAGS.index(t) if t in FEATURE_TAGS else 99) if tags_ else "broll"
         out.append(dict(kind="proof", angle="proof" + slug(feat), label=o["label"], text=o["text"], type=o["type"],
                         clips=[c["src"][:10] for c in cs],
-                        cold_open=o.get("range"), opener=None, tests=f"proof shots: {len(cs)} cutaways over " +
-                        ", ".join(sorted({c['shows'].split('/')[0] for c in cs})),
+                        cold_open=o.get("range"), opener=None, tests=f"proof shots: {len(cs)} cutaways ({', '.join(sorted({c['colour'] for c in cs}))}) over " +
+                        ", ".join(sorted({c['shows'].split('/')[0] for c in cs})), colours=[c["colour"] for c in cs],
                         cutaways=[{k: c[k] for k in ("at", "dur", "src", "start")} for c in cs]))
     if len(out) < n:
         warnings.append(f"{key}: {len(out)} versions of {n} asked ({len(cold)} cold opens, {len(ops)} scene openers, "
