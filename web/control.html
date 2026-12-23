@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Libra Cases · Pipelines</title>
+<meta name="description" content="The Libra Cases AI agent's pipelines: daily batches of new versions of the winning ads, new ideas and new products, with every run and its result.">
+<meta name="robots" content="noindex">
+<script>try{var t=localStorage.getItem('lc-theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,500;14..32,600;14..32,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/control.css">
+<link rel="stylesheet" href="/assets/shell.css">
+</head>
+<body>
+<header class="bar"><div class="wrap">
+ <a class="logo" href="/"><b>L</b><span>LIBRA CASES</span><small>AI agent ads</small></a>
+ <nav class="appnav" aria-label="Pages"><a href="/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg>Results</a><a href="/control" aria-current="page"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="5" cy="6" r="2.5"/><circle cx="19" cy="18" r="2.5"/><path d="M7.5 6H14a3 3 0 0 1 3 3v6.5M5 8.5V15a3 3 0 0 0 3 3h8.5"/></svg>Pipelines</a></nav><span class="brk" aria-hidden="true"></span>
+ <nav class="nav" aria-label="Sections"><a href="#daily">Daily batches</a><a href="#ask">Ask for ads</a><a href="#runs">Runs</a><a href="#credits">Credits</a></nav>
+ <div class="upd" id="who" hidden></div>
+ <button class="tbtn" id="theme" type="button" aria-label="Switch light or dark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></button>
+ <a class="tbtn signout" href="/logout" aria-label="Sign out" title="Sign out"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M15 4h3a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2h-3"/><path d="M10 17l-5-5 5-5"/><path d="M5 12h11"/></svg></a>
+</div></header>
+
+<main id="top">
+<section class="intro"><div class="wrap">
+ <span class="aichip"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l1.9 5.6L19.5 9.5l-5.6 1.9L12 17l-1.9-5.6L4.5 9.5l5.6-1.9zM19 14l.9 2.6 2.6.9-2.6.9L19 21l-.9-2.6-2.6-.9 2.6-.9z"/></svg>Runs in the background on Claude</span>
+ <h1>New ads from <em>what already works</em>, every day</h1>
+ <p class="lead">The AI agent remakes the ads that are winning right now into new versions to test, every day by itself. Anything else, a new idea or a new product, is one request away: it is picked up within the hour and comes back as finished ads in Drive, the ad tracker and Results.</p>
+ <div class="facts" id="facts">
+  <div><strong class="tab sk">&nbsp;</strong><span>Higgsfield credits</span><small>&nbsp;</small></div>
+  <div><strong class="sk">&nbsp;</strong><span>Daily batches</span><small>&nbsp;</small></div>
+  <div><strong class="tab sk">&nbsp;</strong><span>Runs in the last 7 days</span><small>&nbsp;</small></div>
+ </div>
+ <p class="stl">How a request becomes ads</p>
+ <ol class="steps" aria-label="How a request becomes ads">
+  <li><b>01</b><span>Ask</span><small>Pick a pipeline and say what you want, or let the daily batch run</small></li>
+  <li><b>02</b><span>Picked up</span><small>Within the hour a Claude session starts the run in the background</small></li>
+  <li><b>03</b><span>Made and checked</span><small>Real footage and real voices first; every file is checked</small></li>
+  <li><b>04</b><span>Delivered</span><small>A Drive folder, a row in the ad tracker and the ads in Results</small></li>
+ </ol>
+</div></section>
+
+<div class="wrap">
+ <div id="notices"></div>
+
+ <section class="blk" id="daily">
+  <header class="bh"><span class="bn">1</span><div><h2>Daily batches</h2><p>Every day the agent takes the ads that are winning right now and makes new versions of them from the footage we already have. Nobody needs to type anything.</p></div><span class="state" id="dailyState"></span></header>
+  <div class="grid12">
+   <div class="card pad span7">
+    <h3 class="ct">What each daily run does</h3>
+    <ol class="flow">
+     <li><i>1</i><div><b>Reads the ad account</b><span>Which ads are winning right now: spend, sales and return on ad spend over the last 7 days.</span></div></li>
+     <li><i>2</i><div><b>Makes new versions of the winners</b><span>From footage we already have: new openings, scene openers and proof cuts. The creator's real voice stays.</span></div></li>
+     <li><i>3</i><div><b>Adds simple poster statics</b><span>Of the top static ideas, from real product photos.</span></div></li>
+     <li><i>4</i><div><b>Checks and delivers</b><span>Every file is checked, uploaded to Drive, added to the ad tracker and shown in Results.</span></div></li>
+    </ol>
+   </div>
+   <form class="card pad span5 dset" id="dailyForm" novalidate>
+    <div class="ct row"><h3>Settings</h3><label class="switch"><input type="checkbox" id="d_enabled" role="switch"><span aria-hidden="true"></span><em id="d_enabled_t">On</em></label></div>
+    <p class="when" id="dailyWhen"></p>
+    <div class="steppers">
+     <label class="st"><span>Winning videos a day</span><div class="num"><button type="button" data-step="-1" aria-label="Fewer">−</button><input id="d_winners" type="number" inputmode="numeric" min="1" max="3"><button type="button" data-step="1" aria-label="More">+</button></div></label>
+     <label class="st"><span>Versions of each winner</span><div class="num"><button type="button" data-step="-1" aria-label="Fewer">−</button><input id="d_versions" type="number" inputmode="numeric" min="4" max="12"><button type="button" data-step="1" aria-label="More">+</button></div></label>
+     <label class="st"><span>Poster statics a day</span><div class="num"><button type="button" data-step="-1" aria-label="Fewer">−</button><input id="d_statics" type="number" inputmode="numeric" min="0" max="8"><button type="button" data-step="1" aria-label="More">+</button></div></label>
+     <label class="st"><span>Credit cap a day</span><div class="num"><button type="button" data-step="-5" aria-label="Lower">−</button><input id="d_cap" type="number" inputmode="numeric" min="0" max="500" step="5"><button type="button" data-step="5" aria-label="Higher">+</button></div></label>
+    </div>
+    <p class="sum" id="dailySum"></p>
+    <div class="acts admin-only"><button class="btn primary" type="submit" id="dailySave">Save</button><button class="btn" type="button" id="dailyNow">Run one now</button><span class="msg" id="dailyMsg" role="status"></span></div>
+    <p class="ro client-only">Only the team login changes these settings.</p>
+   </form>
+   <div class="card span12">
+    <div class="ch"><h3>Recent daily runs</h3></div>
+    <div class="runs" id="dailyRuns"></div>
+   </div>
+  </div>
+ </section>
+
+ <section class="blk" id="ask">
+  <header class="bh"><span class="bn">2</span><div><h2>Ask for ads</h2><p id="askSub">Three pipelines, each for one kind of job. Fill in what you know or tap an example; anything left empty gets a sensible default. A request is picked up within the hour.</p></div></header>
+  <div class="pipes" id="pipes"></div>
+  <h3 class="more">More pipelines</h3>
+  <div class="pipes two" id="pipesMore"></div>
+ </section>
+
+ <section class="blk" id="runs">
+  <header class="bh"><span class="bn">3</span><div><h2>Runs</h2><p>Every request and daily batch, newest first. A finished run links its folder in Drive, says what was made and how many credits it used.</p></div>
+   <div class="segc" id="runFilter" role="group" aria-label="Show"><button type="button" data-f="all" aria-pressed="true">All</button><button type="button" data-f="req" aria-pressed="false">Requests</button><button type="button" data-f="daily" aria-pressed="false">Daily</button></div></header>
+  <div class="card"><div class="runs" id="runList"></div></div>
+ </section>
+
+ <section class="blk" id="credits">
+  <header class="bh"><span class="bn">4</span><div><h2>Credits and limits</h2><p>Video versions made from our own footage cost next to nothing; new pictures, AI scenes and voiceovers use Higgsfield credits. Every run stops at its cap.</p></div></header>
+  <div class="grid12">
+   <div class="card pad span4 bal">
+    <h3 class="ct">Higgsfield credits</h3>
+    <div class="big tab" id="balBig">–</div>
+    <p class="sub" id="balSub">&nbsp;</p>
+    <div class="meter"><div class="mh"><span>Reserved in the last 7 days</span><b class="tab" id="weekTxt"></b></div><div class="track"><i id="weekBar"></i></div></div>
+    <dl id="balUse"></dl>
+   </div>
+   <form class="card pad span5 limits" id="limitsForm" novalidate>
+    <h3 class="ct">Limits</h3>
+    <div class="lgrid" id="capGrid"></div>
+    <div class="lgrid two">
+     <label>Weekly ceiling<input id="weekCeiling" type="number" inputmode="numeric" min="0" step="50"><small>Runs of the last 7 days together</small></label>
+     <label>Keep at least<input id="balanceFloor" type="number" inputmode="numeric" min="0" step="10"><small>Credits left in Higgsfield</small></label>
+    </div>
+    <details class="adv admin-only"><summary>How runs are started</summary>
+     <div class="lgrid">
+      <label>Code branch<input id="branch" type="text" spellcheck="false" autocomplete="off"></label>
+      <label>Cloud environment<input id="envId" type="text" spellcheck="false" autocomplete="off"></label>
+      <p class="store">Queue store: <code id="storeBase">–</code><small>The agents read the queue from here (pipeline/control_sync.py setup --blob-base).</small></p>
+      <label>Permission mode<select id="permMode"><option value="auto">auto (recommended)</option><option value="acceptEdits">acceptEdits</option><option value="default">default (asks, stalls when nobody watches)</option></select></label>
+     </div>
+    </details>
+    <div class="acts admin-only"><button class="btn primary" type="submit">Save limits</button><span class="msg" id="limitsMsg" role="status"></span></div>
+    <p class="ro client-only">Only the team login changes the limits.</p>
+   </form>
+   <div class="span3 links">
+    <a class="card pad lk" id="trackerLink" href="#" target="_blank" rel="noopener"><span class="li"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M3 15h18M9 3v18"/></svg></span><b>Ad tracker</b><span>Every ad, its status and the launch columns the media buyer fills in.</span><em>Open the sheet ↗</em></a>
+    <a class="card pad lk" href="/"><span class="li"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg></span><b>Results</b><span>Every ad made so far, with previews and Facebook results.</span><em>Open Results →</em></a>
+   </div>
+  </div>
+ </section>
+</div>
+</main>
+
+<footer><div class="wrap"><div>
+ <p><b>Where the runs happen</b>Each run is a Claude Code session on the Libra Cases repository, started in the background within the hour. It follows the same rules as every batch: Libra's own footage, photos and product facts first, true claims only, and nothing is published by itself.</p>
+ <p><b>Who can do what</b>The team login sends requests, cancels queued runs and changes the settings. The client login sees everything on this page and in Results.</p>
+</div></div></footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+<script src="/assets/control.js" defer></script>
+</body>
+</html>

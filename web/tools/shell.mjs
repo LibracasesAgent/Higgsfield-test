@@ -1,0 +1,6 @@
+// The site navigation markup, the same on both pages (Results gets it injected by build-results.mjs).
+const ICON_RESULTS = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg>';
+const ICON_PIPES = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="5" cy="6" r="2.5"/><circle cx="19" cy="18" r="2.5"/><path d="M7.5 6H14a3 3 0 0 1 3 3v6.5M5 8.5V15a3 3 0 0 0 3 3h8.5"/></svg>';
+export const appNav = current => `<nav class="appnav" aria-label="Pages"><a href="/"${current === 'results' ? ' aria-current="page"' : ''}>${ICON_RESULTS}Results</a><a href="/control"${current === 'pipelines' ? ' aria-current="page"' : ''}>${ICON_PIPES}Pipelines</a></nav><span class="brk" aria-hidden="true"></span>`;
+export const signOut = '<a class="tbtn signout" href="/logout" aria-label="Sign out" title="Sign out"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M15 4h3a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2h-3"/><path d="M10 17l-5-5 5-5"/><path d="M5 12h11"/></svg></a>';
+export const shellCss = '<link rel="stylesheet" href="/assets/shell.css">';

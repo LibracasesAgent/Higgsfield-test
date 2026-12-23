@@ -1,0 +1,16 @@
+{
+  "name": "libra-ads",
+  "private": true,
+  "type": "module",
+  "description": "libra-ads.vercel.app: the client dashboard (Results) and the control center (Pipelines), behind one login.",
+  "dependencies": {
+    "@vercel/blob": "3.0.1"
+  },
+  "scripts": {
+    "dev": "node dev/server.mjs",
+    "test": "node --test test/*.test.mjs",
+    "shots": "node test/shots.mjs",
+    "results": "node tools/build-results.mjs",
+    "payload": "node tools/deploy-payload.mjs"
+  }
+}

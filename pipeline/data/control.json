@@ -1,0 +1,6 @@
+{
+ "_help": "The control center (web/, libra-ads.vercel.app/control): status_url is the public Drive status file that pipeline/control_sync.py writes and the site reads (Vercel env CONTROL_STATUS_URL); blob_base_url is the public Vercel Blob store the site writes the queue, runs and settings to. `control_sync.py setup` fills both.",
+ "status_file_id": null,
+ "status_url": null,
+ "blob_base_url": null
+}
