@@ -54,7 +54,8 @@ test('with a team login: roles, queue, cancel, settings, and a run recorded by c
     assert.equal(r.status, 200);
     assert.ok(results.includes('<a href="/" aria-current="page">') && results.includes('href="/control"') && results.includes('href="/logout"'));
     r = await get(B, '/control', cl.cookie);
-    assert.equal(r.status, 200); assert.match(await r.text(), /Ask for ads/);
+    assert.equal(r.status, 200); const page = await r.text();
+    for (const h of ['Daily winning ads', 'New ideas', 'New products', 'Runs']) assert.ok(page.includes(`<h2>${h}</h2>`), h);
     assert.equal((await get(B, '/control.html', cl.cookie)).headers.get('location'), '/control', 'clean URLs');
 
     // client: sees, can't start
@@ -115,12 +116,15 @@ test('with a team login: roles, queue, cancel, settings, and a run recorded by c
     const byId = Object.fromEntries(c.runs.map(x => [x.id, x]));
     assert.equal(byId[w.id].status, 'done');
     assert.equal(byId[w.id].sessionId, 'session_01ABCdef');
-    assert.deepEqual(byId[w.id].result, { batch: 'B071', link: 'https://drive.google.com/drive/folders/xyz', summary: '8 versions of 290-H5.', credits: 3 });
+    assert.deepEqual(byId[w.id].result, { batch: 'B071', link: 'https://drive.google.com/drive/folders/xyz', summary: '8 versions of 290-H5.', ads: null }, 'the client: no credits');
     assert.equal(byId[q2.id].status, 'cancelled');
     assert.equal(byId['daily-2026-12-22'].lane, 'daily');
     assert.equal(byId['daily-2026-12-22'].status, 'skipped');
-    assert.equal(c.balance.credits, 1234.5);
-    assert.ok(!JSON.stringify(c).includes('Hard limits for this run'), 'no prompts in /api/control');
+    assert.equal(c.balance, undefined, 'the client: no balance');
+    const ac = await (await get(B, '/api/control', ad.cookie)).json();
+    assert.equal(ac.balance.credits, 1234.5);
+    assert.equal(ac.runs.find(x => x.id === w.id).result.credits, 3, 'the team sees credits');
+    assert.ok(!JSON.stringify(c).includes('Hard limits for this run') && !JSON.stringify(ac).includes('Hard limits for this run'), 'no prompts in /api/control');
 
     // settings
     r = await post(B, '/api/settings', ad.cookie, { daily: { enabled: false, versions: 10 }, caps: { daily: 25 } });
@@ -157,5 +161,84 @@ test('without a team login: no admin, requests off, everything still shows', asy
     assert.deepEqual(c.requests, { on: false, why: 'no-admin' });
     assert.equal(c.me.canRequest, false);
     assert.equal((await post(s.base, '/api/runs', cl.cookie, { lane: 'winners' })).status, 403);
+  } finally { await s.close(); await rm(dir, { recursive: true, force: true }); }
+});
+
+
+// Every key name the client must never get, at any depth of /api/control.
+const MONEY = ['credits', 'balance', 'cap', 'caps', 'reserved', 'ceiling', 'weekCeiling', 'balanceFloor', 'storage', 'branch', 'envId', 'permMode'];
+function keysDeep(o, out = new Set()) {
+  if (Array.isArray(o)) o.forEach(x => keysDeep(x, out));
+  else if (o && typeof o === 'object') for (const [k, v] of Object.entries(o)) { out.add(k); keysDeep(v, out); }
+  return out;
+}
+
+test('three pipelines: scheduled runs from control_sync.py, the New ideas schedule, the automatic ideas run, no credits for the client', async () => {
+  const dir = await mkdtemp(join(tmpdir(), 'lc-api-'));
+  const s = await start({ dir });
+  try {
+    const B = s.base;
+    const cl = (await login(B, DEV_LOGINS.client)).cookie, ad = (await login(B, DEV_LOGINS.admin)).cookie;
+    const today = new Date().toISOString().slice(0, 10), back = n => new Date(Date.now() - n * 864e5).toISOString().slice(0, 10);
+
+    // honest empty state: nothing written yet
+    let c = await (await get(B, '/api/control', cl)).json();
+    assert.deepEqual(c.runs, []);
+    assert.deepEqual(c.delivered, { runs: 0, batches: 0, ads: null });
+    assert.equal(c.ideas.due, true); assert.equal(c.ideas.product, 'Hobo Bag'); assert.equal(c.ideas.last, null);
+    let a = await (await get(B, '/api/control', ad)).json();
+    assert.equal(a.balance, null, 'no balance until the dispatcher records one');
+
+    // the schedules' own runs: no queue entry, written by control_sync.py only
+    sync(dir, 'set', 'daily-' + back(1), '--status', 'running', '--lane', 'daily', '--session', 'session_01D');
+    sync(dir, 'result', 'daily-' + back(1), '--status', 'done', '--batch', 'B080', '--link', 'https://drive.google.com/drive/folders/d', '--ads', '12', '--credits', '1');
+    sync(dir, 'set', 'ideas-' + back(1), '--status', 'running', '--lane', 'ideas', '--product', 'Vintage Bag', '--session', 'session_01I');
+    sync(dir, 'result', 'ideas-' + back(1), '--status', 'done', '--batch', 'B081', '--link', 'https://drive.google.com/drive/folders/i', '--ads', '14', '--credits', '60');
+    sync(dir, 'balance', '900');
+    c = await (await get(B, '/api/control', cl)).json();
+    const ids = c.runs.map(r => [r.id, r.lane, r.scheduled, r.status]);
+    assert.deepEqual(ids.sort(), [['daily-' + back(1), 'daily', true, 'done'], ['ideas-' + back(1), 'ideas', true, 'done']].sort());
+    assert.equal(c.runs.find(r => r.lane === 'ideas').product, 'Vintage Bag');
+    assert.deepEqual(c.delivered, { runs: 2, batches: 2, ads: 26 });
+    // the schedule: last run yesterday, every 3 days, the bag after the Vintage Bag; the same answer as control_sync.py due ideas
+    const due = sync(dir, 'due', 'ideas', '--date', today);
+    assert.deepEqual({ due: c.ideas.due, product: c.ideas.product, last: c.ideas.last }, { due: due.due, product: due.product, last: due.last });
+    assert.deepEqual([c.ideas.due, c.ideas.product, c.ideas.last], [false, 'Hobo 2.0', today], 'it started today (its start time counts, not its name)');
+
+    // no credits or limits for the client, anywhere in the answer
+    const leak = [...keysDeep(c)].filter(k => MONEY.includes(k));
+    assert.deepEqual(leak, [], 'client /api/control has no ' + leak.join(', '));
+    assert.equal(c.week, undefined, 'no 7-day reserve');
+    assert.deepEqual(Object.keys(c.settings).sort(), ['daily', 'ideas']);
+    a = await (await get(B, '/api/control', ad)).json();
+    assert.ok(a.balance && a.week && a.settings.caps && a.runs.every(r => 'cap' in r), 'the team login sees them');
+
+    // ideas schedule settings: saved, clamped, read by the agents
+    let r = await post(B, '/api/settings', ad, { ideas: { enabled: true, everyDays: 2, products: ['Hobo 2.0', 'Vintage Bag', 'Not a bag'], projects: 1, statics: 20 }, caps: { ideas: 80 } });
+    assert.equal(r.status, 200);
+    const set = sync(dir, 'settings');
+    assert.deepEqual(set.ideas, { enabled: true, everyDays: 2, products: ['Hobo 2.0', 'Vintage Bag'], projects: 1, statics: 12 });
+    assert.equal(set.caps.ideas, 80);
+    assert.equal((await post(B, '/api/settings', cl, { ideas: { enabled: false } })).status, 403);
+    c = await (await get(B, '/api/control', cl)).json();
+    assert.deepEqual([c.ideas.everyDays, c.ideas.product], [2, 'Hobo 2.0'], 'Vintage Bag ran last; in [Hobo 2.0, Vintage Bag] the next is Hobo 2.0');
+
+    // "Run one now" on the New ideas schedule: the bag in turn, the schedule's numbers, the research prompt
+    r = await post(B, '/api/runs', ad, { lane: 'ideas', auto: true });
+    assert.equal(r.status, 201);
+    const auto = await r.json();
+    assert.deepEqual(auto.run.fields, { product: 'Hobo 2.0', videos: 1, statics: 12 });
+    assert.equal(auto.run.cap, 80); assert.equal(auto.run.auto, true);
+    assert.ok(auto.prompt.includes('Pipeline: NEW IDEAS, the automatic run (every 2 days') && auto.prompt.includes('Bag: Hobo 2.0.'));
+    const pend = sync(dir, 'pending');
+    assert.equal(pend.pending[0].id, auto.id); assert.equal(pend.pending[0].auto, true);
+    sync(dir, 'set', auto.id, '--status', 'running', '--session', 'session_01A');
+    const st = JSON.parse(await readFile(join(dir, 'status.json'), 'utf8')).runs[auto.id];
+    assert.deepEqual([st.lane, st.product, st.auto], ['ideas', 'Hobo 2.0', true], 'the bag and lane come from the site run file');
+    c = await (await get(B, '/api/control', cl)).json();
+    const row = c.runs.find(x => x.id === auto.id);
+    assert.deepEqual([row.lane, row.auto, row.product, row.status], ['ideas', true, 'Hobo 2.0', 'running']);
+    assert.deepEqual([c.ideas.last, c.ideas.product, c.ideas.due], [today, 'Vintage Bag', false], 'the run started today moves the clock and the rotation');
+    assert.deepEqual(sync(dir, 'due', 'ideas', '--date', today).product, 'Vintage Bag');
   } finally { await s.close(); await rm(dir, { recursive: true, force: true }); }
 });

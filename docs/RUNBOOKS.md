@@ -1,12 +1,15 @@
 # Runbooks: the dashboard pipelines and the daily batch
 
-Every cloud run started from the **Libra Ads Control** dashboard (https://claude.ai/artifact/WzNpKwQp4XfBpdrAw8cD1u) or by
-the daily schedule follows one section below, then **Finish** and **Record the result**. Nobody is watching these runs:
+Every cloud run started from the control center (https://libra-ads.vercel.app/control, the "Pipelines" page) or by a
+schedule (the daily winning-ads batch; the new-ideas batch every 2-3 days) follows one section below, then **Finish**
+and **Record the result**. Nobody is watching these runs:
 never ask a question, decide sensibly, reply once at the end. CLAUDE.md still holds (section 0 setup first, the hard
 rules, QA in section 5); where this file is more specific, this file wins.
 
-The owner's goal (2026-12-23): a system that takes a winning ad and makes many versions of it to test, cheaply, every
-day, plus two chat pipelines: new ideas and new products. Real people's voices and real footage first; hooks that sound
+The owner's model (2026-12-26): three pipelines. **Daily winning ads** (automatic, every day): repurposing proven
+winners from footage we already have, about 0 credits, our main source. **New ideas** (automatic every 2-3 days, and on
+request): research competitors' winning ads, compare them with our numbers, test new ideas; AI generation allowed within
+its cap. **New products** (on request): ads for a product from its Drive folder. Real people's voices and real footage first; hooks that sound
 like a person, never like an AI copywriter (docs/RULEBOOK.md "Human hooks", pipeline/data/hook_library.json,
 pipeline/data/scene_openers.json).
 
@@ -15,9 +18,9 @@ pipeline/data/scene_openers.json).
 Runs every day by itself (scheduled task "Daily batch") or when someone presses "Queue one run now" on the dashboard.
 Budget: the dashboard's daily cap (default 20 credits); the videos cost 0, only AI fixes or statics may cost anything.
 
-1. **Settings.** Read the dashboard settings (Record the result, below, says how to reach the database): document
-   `settings/main`, field `daily` = {enabled, winners, versions, statics}; `caps.daily` = the credit cap. If
-   `enabled` is false, record the run as `skipped` and stop. Missing settings: winners 1, versions 8, statics 4, cap 20.
+1. **Settings.** `python3 pipeline/control_sync.py settings` (the control center's settings): `daily` = {enabled,
+   winners, versions, statics}, `caps.daily` = the credit cap. If `enabled` is false, record the run as `skipped`
+   (Record the result) and stop. Unreadable: winners 1, versions 8, statics 4, cap 20. Record the run as running.
 2. **Pick the winner(s).** Higgsfield `meta_ads_read` (read only), card `meta_insights`, action `get`, args
    `{"level":"ad","date_preset":"last_7d","fields":"ad_name,spend,purchase_roas,actions","filtering":"[{\"field\":\"spend\",\"operator\":\"GREATER_THAN\",\"value\":1000}]","sort":"spend_descending","limit":25,"action_types":"purchase"}`
    (on "too many rows" or a rate limit: wait a minute, retry with a higher spend floor). Videos only (names with
@@ -54,9 +57,28 @@ The dashboard pipeline "Winning ad → versions". Same as the daily batch steps 
 `winner_raws`). None named: step 2 picks one. Versions: the request's number, else 8. No statics unless the request
 asks for them (then step 4). Cap: the dashboard's.
 
+## New ideas (scheduled, every 2-3 days)
+
+Runs from the scheduled task "New ideas batch" every day; it only makes a batch when one is due.
+
+0. `python3 pipeline/control_sync.py due ideas` -> `{"due", "product", "last"}`. Not due: reply one line and stop (record
+   nothing). Due: `product` is the bag of this run (the rotation the control center sets). Settings
+   (`control_sync.py settings`): `ideas.projects` video projects, `ideas.statics` statics, `caps.ideas` the credit cap.
+   Record the run as running (run id `ideas-<date>`, lane `ideas`).
+1. **Research** (an hour at most). Competitors: 3-5 brands selling bags like this one to the same women (leather hobo,
+   organised / anti-theft everyday bags; US and Australia). What their best-performing ads do now: WebSearch for ad
+   library roundups, TikTok Creative Center top ads (bags), brand ad breakdowns, their own sites (the Meta Ad Library itself
+   is not reachable from here). Ours: Higgsfield `meta_ads_read` (read only) for our ads' last 14 days (best and worst,
+   hook rate, ROAS); without it, the tracker and the newest research brief. Write
+   `docs/research/<date>-competitors-<product>.md`: sources, [V]/[S]/[I]/[U] tags, and 3-5 ideas, each naming the
+   competitor ad it learns from, what ours does differently and why it should beat our current ads.
+2. **Make the batch** from those ideas: the section below with the settings' numbers (a count of 0 is 0), each project
+   one of the research ideas, `strategy_notes.md` citing the research file. Then **Finish** (the research file goes in
+   the commit) and **Record the result**.
+
 ## New ideas
 
-The dashboard pipeline "New ideas": a catalog batch with the strategist step (CLAUDE.md sections S, 3 and 5), built on
+The control center pipeline "New ideas" (and step 2 of the scheduled run): a catalog batch with the strategist step (CLAUDE.md sections S, 3 and 5), built on
 a named winner's framework (docs/STORY_SYSTEM.md). Hooks: start from `hook_library.json` / `scene_openers.json`, scene
 first and then the line; never the banned AI-copywriter forms (docs/RULEBOOK.md "Human hooks"). Numbers exactly as the
 request says (a count not named is 0; no numbers = `--batch`). Run the agent team where CLAUDE.md section A says so,
@@ -86,15 +108,13 @@ per product.
 
 ## Record the result
 
-The dashboard keeps its runs in its database: artifact slug `f2dbdc50-6390-4754-8ed9-12db89f6394c`, collection `runs`,
-one document per run (`runs/<run id>`; the run id is in the run's prompt; a scheduled daily run makes its own:
-`daily-<YYYY-MM-DD>`). Tools: ToolSearch `select:mcp__claude-artifacts__db_get,mcp__claude-artifacts__db_write`
-(or `ArtifactData` where that is the tool this session has).
+The control center reads every run's status from one status file that only `pipeline/control_sync.py` writes (it
+re-reads the file before each write). The run id is in the run's prompt ("Dashboard run id: ..."); a scheduled run uses
+`daily-<YYYY-MM-DD>` or `ideas-<YYYY-MM-DD>`.
 
-- A scheduled daily run, at its start: `db_write` op `set` on `runs/daily-<date>` (only if it does not exist yet) with
-  `{"lane": "daily", "request": "Daily batch <date>", "cap": <cap>, "startedAt": <epoch ms>, "status": "running",
-  "sessionId": "<this session's id: get_session with no id>", "title": "Daily batch <date>"}`.
-- Every run, at its end (also when it stopped early): `db_get` the document (for its version), then `db_write` op
-  `update` with `ifVersion` and `{"status": "done" | "failed" | "skipped", "result": {"batch": "B0xx", "link": "<Drive
-  folder link>", "summary": "<one or two plain sentences: what was made, anything left out>", "credits": <used>}}`.
-  A run whose document does not exist (its instructions were copied by hand): `set` it with the same fields.
+- At the start of a scheduled run: `python3 pipeline/control_sync.py set <run id> --lane daily|ideas --status running --session <this session's id>`
+  (get_session with no id gives it).
+- At the end of every run (also when it stopped early):
+  `python3 pipeline/control_sync.py result <run id> [--lane daily|ideas] --status done|failed|skipped --batch B0xx --link "<Drive folder link>" --summary "<one or two plain sentences: what was made, anything left out>" --credits <used>`.
+- If control_sync cannot reach the status file, say so in the reply; the batch itself still counts (Drive and the tracker
+  have it).

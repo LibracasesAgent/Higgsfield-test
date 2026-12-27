@@ -4,12 +4,14 @@
 // Storage is a folder (CONTROL_STORE_DIR) and the agents' status file a local JSON file served at /__dev/status.json, the
 // same file `python3 pipeline/control_sync.py --local DIR` writes.
 //
-//   node web/dev/server.mjs [--port 3000] [--dir /tmp/lc-dev] [--no-admin] [--dash-data FILE]
+//   node web/dev/server.mjs [--port 3000] [--dir /tmp/lc-dev] [--no-admin] [--dash-data FILE] [--demo]
+//   --demo fills the folder with demo runs (dev/seed.mjs); without it the page shows only what is really there.
 //   logins: client / client-pass, team / team-pass (local only)
 import http from 'node:http';
 import { readFile, mkdir, writeFile, access } from 'node:fs/promises';
 import { join, dirname, extname } from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
+import { seedDemo } from './seed.mjs';
 
 const WEB = join(dirname(fileURLToPath(import.meta.url)), '..');
 const TYPES = { '.html': 'text/html; charset=utf-8', '.css': 'text/css; charset=utf-8', '.js': 'text/javascript; charset=utf-8', '.json': 'application/json', '.svg': 'image/svg+xml', '.png': 'image/png', '.ico': 'image/x-icon' };
@@ -24,7 +26,7 @@ const PAGES = { '/': 'index.html', '/index': 'index.html', '/control': 'control.
 
 export const DEV_LOGINS = { client: ['client', 'client-pass'], admin: ['team', 'team-pass'] };
 
-export async function start({ port = 0, dir, admin = true, dashData = null, quiet = true } = {}) {
+export async function start({ port = 0, dir, admin = true, dashData = null, quiet = true, demo = false } = {}) {
   dir ||= '/tmp/lc-dev';
   await mkdir(join(dir, 'control'), { recursive: true });
   const statusFile = join(dir, 'status.json');
@@ -84,11 +86,15 @@ export async function start({ port = 0, dir, admin = true, dashData = null, quie
       if (!res.headersSent) { res.statusCode = 500; res.end('dev server error: ' + e.message); }
     }
   });
+  if (demo && admin) {
+    const r = await fetch(base + '/login', { method: 'POST', body: new URLSearchParams({ user: DEV_LOGINS.admin[0], pass: DEV_LOGINS.admin[1] }), redirect: 'manual' });
+    await seedDemo(base, dir, r.headers.get('set-cookie').split(';')[0]);
+  }
   return { base, dir, statusFile, close: () => new Promise(r => { server.closeAllConnections?.(); server.close(r); }) };
 }
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
   const arg = (k, d) => { const i = process.argv.indexOf(k); return i > 0 ? process.argv[i + 1] : d; };
-  const s = await start({ port: Number(arg('--port', 3000)), dir: arg('--dir', '/tmp/lc-dev'), admin: !process.argv.includes('--no-admin'), dashData: arg('--dash-data', null), quiet: false });
+  const s = await start({ port: Number(arg('--port', 3000)), dir: arg('--dir', '/tmp/lc-dev'), admin: !process.argv.includes('--no-admin'), dashData: arg('--dash-data', null), quiet: false, demo: process.argv.includes('--demo') });
   console.log(`${s.base}  (store ${s.dir}; logins: ${DEV_LOGINS.client.join(' / ')} and ${DEV_LOGINS.admin.join(' / ')})`);
 }

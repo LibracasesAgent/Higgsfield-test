@@ -9,15 +9,23 @@ re-reads it right before every write.
     python3 pipeline/control_sync.py pending                      queued runs not started yet and not cancelled, with prompts (JSON)
     python3 pipeline/control_sync.py set <id> --status running --session <session id>
     python3 pipeline/control_sync.py set daily-<YYYY-MM-DD> --status running --lane daily --request "Daily batch <date>" --session <id>
-    python3 pipeline/control_sync.py result <id> --status done|failed|skipped --batch B0xx --link <url> --summary "<text>" --credits <n>
+    python3 pipeline/control_sync.py set ideas-<YYYY-MM-DD> --status running --lane ideas --product "Hobo 2.0" --session <id>
+    python3 pipeline/control_sync.py result <id> --status done|failed|skipped --batch B0xx --link <url> --ads <n> --summary "<text>" --credits <n>
     python3 pipeline/control_sync.py balance <n>                   the Higgsfield balance (the hourly dispatcher)
-    python3 pipeline/control_sync.py settings                      the daily batch settings and caps the site saved (JSON)
+    python3 pipeline/control_sync.py settings                      the daily winning ads + New ideas settings and caps the site saved (JSON)
+    python3 pipeline/control_sync.py due ideas [--date YYYY-MM-DD] is a New ideas run due? {"due", "product" (the next bag in the
+                                                                   rotation), "last" (the date of the last ideas run), ...}
     python3 pipeline/control_sync.py status                        the status file as it is now (JSON)
     python3 pipeline/control_sync.py setup [--blob-base URL]       once: creates the public status file in Drive (next to the
                                                                    tracker), writes its id / URL and the Blob base URL into
                                                                    pipeline/data/control.json
 
 Statuses: queued, running, needs_attention, done, failed, skipped (cancelled is the site's: a queued run taken off the queue).
+Run ids: r... (queued from the site), daily-<date> and ideas-<date>[-x] (runs the schedules start themselves: they need no
+queue entry; give --lane on their first write). `--lane` and `--product` are kept from a run's first write.
+New ideas schedule (the same rules as the site, web/api/_lib/lanes.js ideasSchedule): an ideas run is a run with lane "ideas"
+that started (running, done, needs_attention); the next is due everyDays after the last one's UTC date; its bag is the one
+after the last run's bag in the settings' rotation (the first when none ran yet).
 `--local DIR` (tests, the local server in web/dev): the queue is read from DIR/control/... and the status file is DIR/status.json.
 Drive login: the same refresh-token login as pipeline/ads_dashboard.py --drive (tracker.token()).
 """
@@ -30,7 +38,9 @@ STATUSES = ('queued', 'running', 'needs_attention', 'done', 'failed', 'skipped')
 FINAL = ('done', 'failed', 'skipped')
 DEFAULTS = {
     'daily': {'enabled': True, 'winners': 1, 'versions': 8, 'statics': 4},
-    'caps': {'daily': 20, 'winners': 30, 'ideas': 250, 'newproduct': 150, 'statics': 40, 'review': 0},
+    'ideas': {'enabled': True, 'everyDays': 3, 'products': ['Hobo Bag', 'Vintage Bag', 'Hobo 2.0', 'Hobo Bag 3-Piece Set'],
+              'projects': 2, 'statics': 6},
+    'caps': {'daily': 20, 'winners': 30, 'ideas': 120, 'newproduct': 150, 'statics': 40, 'review': 0},
     'weekCeiling': 1000, 'balanceFloor': 100,
     'branch': 'claude/epic-cori-4jcsuw', 'envId': 'env_011WtzGv6wHh6gMshtbvXS4c', 'permMode': 'auto',
 }
@@ -47,8 +57,17 @@ def load_cfg():
     return json.loads(CFG.read_text()) if CFG.exists() else {}
 
 
+LANES = ('daily', 'ideas', 'newproduct', 'winners', 'statics', 'review')
+COUNTED = ('running', 'done', 'needs_attention')       # what counts as an ideas run for the schedule
+
+
 def valid_id(i):
-    return bool(re.fullmatch(r'r[a-z0-9]{8,16}|daily-\d{4}-\d{2}-\d{2}', i or ''))
+    return bool(re.fullmatch(r'r[a-z0-9]{8,16}|(daily|ideas)-\d{4}-\d{2}-\d{2}(-[a-z0-9]{1,12})?', i or ''))
+
+
+def scheduled_lane(i):
+    m = re.match(r'(daily|ideas)-\d{4}-', i or '')
+    return m.group(1) if m else None
 
 
 # ---------------------------------------------------------------- the two places
@@ -139,14 +158,38 @@ def change(pl, fn):
 
 
 def from_site(pl, rid):
-    """What the site stored for a queued run (lane, request, cap, createdAt), or {}."""
+    """What the site stored for a queued run (lane, request, cap, createdAt, product), or {}."""
     if not rid.startswith('r'):
         return {}
     try:
         run = pl.site(f'control/runs/{rid}.json') or {}
     except Exception:
         return {}
-    return {k: run[k] for k in ('lane', 'request', 'cap', 'createdAt') if k in run}
+    out = {k: run[k] for k in ('lane', 'request', 'cap', 'createdAt') if k in run}
+    if (run.get('fields') or {}).get('product'):
+        out['product'] = run['fields']['product']
+    if run.get('auto'):
+        out['auto'] = True
+    return out
+
+
+def check_lane(a):
+    if getattr(a, 'lane', None) and a.lane not in LANES:
+        sys.exit(f'--lane must be one of {", ".join(LANES)}')
+
+
+def first_write(r, a, known):
+    """A run's first record: what the site knows of it, the schedule's lane for daily-/ideas- ids, --lane, --product."""
+    if r:
+        return
+    r.update(known)
+    if a.lane:
+        r['lane'] = a.lane
+    elif scheduled_lane(a.id):
+        r.setdefault('lane', scheduled_lane(a.id))
+    if getattr(a, 'product', None):
+        r['product'] = a.product
+    r.setdefault('createdAt', now_ms())
 
 
 def cmd_set(a):
@@ -154,17 +197,15 @@ def cmd_set(a):
         sys.exit(f'not a run id: {a.id}')
     if a.status not in STATUSES:
         sys.exit(f'--status must be one of {", ".join(STATUSES)}')
-    known = from_site(place(a), a.id) if not a.lane else {}
+    check_lane(a)
+    known = from_site(place(a), a.id)
     def fn(data):
         r = data['runs'].setdefault(a.id, {})
-        if not r:
-            r.update(known)
-            if a.id.startswith('daily-'):
-                r.setdefault('lane', 'daily')
-                r.setdefault('createdAt', now_ms())
-        for k in ('lane', 'request'):
-            if getattr(a, k):
-                r[k] = getattr(a, k)
+        first_write(r, a, known)
+        if a.request:
+            r['request'] = a.request
+        if a.product and not r.get('product'):
+            r['product'] = a.product
         if a.cap is not None:
             r['cap'] = a.cap
         r['status'] = a.status
@@ -186,18 +227,22 @@ def cmd_result(a):
         sys.exit(f'not a run id: {a.id}')
     if a.link and not a.link.startswith(('https://drive.google.com/', 'https://docs.google.com/')):
         sys.exit('--link must be a Google Drive link')
+    if a.ads is not None and a.ads < 0:
+        sys.exit('--ads must be 0 or more')
+    check_lane(a)
     known = from_site(place(a), a.id)
     def fn(data):
         r = data['runs'].setdefault(a.id, {})
-        for k, v in known.items():
-            r.setdefault(k, v)
-        if a.id.startswith('daily-'):
-            r.setdefault('lane', 'daily')
+        first_write(r, a, known)
+        if a.request:
+            r['request'] = a.request
+        if a.product and not r.get('product'):
+            r['product'] = a.product
         r.update(status=a.status, updatedAt=now_ms(), finishedAt=now_ms())
         r.setdefault('createdAt', r.get('startedAt') or now_ms())
         if a.session:
             r['sessionId'] = a.session
-        r['result'] = {'batch': a.batch, 'link': a.link, 'summary': (a.summary or '')[:500] or None,
+        r['result'] = {'batch': a.batch, 'link': a.link, 'ads': a.ads, 'summary': (a.summary or '')[:500] or None,
                        'credits': a.credits}
         r.pop('note', None)
         return {a.id: r}
@@ -227,20 +272,61 @@ def cmd_pending(a):
         if not run or not run.get('prompt'):
             print(f'warning: run {rid} is in the queue but its file could not be read', file=sys.stderr)
             continue
-        out.append({k: run.get(k) for k in ('id', 'lane', 'title', 'request', 'understood', 'cap', 'createdAt',
+        out.append({k: run.get(k) for k in ('id', 'lane', 'title', 'request', 'understood', 'cap', 'createdAt', 'auto',
                                               'branch', 'envId', 'permMode', 'prompt')})
     print(json.dumps({'pending': out, 'count': len(out), 'queued_total': len(queue), 'cancelled': cancelled}, indent=1))
 
 
-def cmd_settings(a):
+def site_settings(pl):
     s = json.loads(json.dumps(DEFAULTS))
-    stored = place(a).site('control/settings.json') or {}
+    stored = pl.site('control/settings.json') or {}
     for k, v in stored.items():
         if isinstance(v, dict) and isinstance(s.get(k), dict):
             s[k].update(v)
         else:
             s[k] = v
-    print(json.dumps(s, indent=1))
+    return s
+
+
+def cmd_settings(a):
+    print(json.dumps(site_settings(place(a)), indent=1))
+
+
+def day_of(ms):
+    return time.strftime('%Y-%m-%d', time.gmtime(ms / 1000))
+
+
+def add_days(d, n):
+    import datetime as dt
+    return (dt.date.fromisoformat(d) + dt.timedelta(days=n)).isoformat()
+
+
+def ideas_due(runs, ideas, today):
+    """The New ideas schedule on `today` (YYYY-MM-DD) from the status file's runs and the ideas settings."""
+    products = [p for p in ideas.get('products') or [] if isinstance(p, str)] or DEFAULTS['ideas']['products']
+    every = int(ideas.get('everyDays') or 3)
+    started = lambda r: r.get('startedAt') or r.get('createdAt') or 0
+    done = sorted((r for i, r in runs.items() if isinstance(r, dict) and r.get('status') in COUNTED
+                   and (r.get('lane') or scheduled_lane(i)) == 'ideas'), key=started, reverse=True)
+    last = day_of(started(done[0])) if done else None
+    bag = next((r['product'] for r in done if r.get('product') in products), None)
+    product = products[(products.index(bag) + 1) % len(products)] if bag else products[0]
+    enabled = bool(ideas.get('enabled', True))
+    due = enabled and (last is None or add_days(last, every) <= today)
+    return {'due': due, 'product': product, 'last': last, 'enabled': enabled, 'everyDays': every,
+            'next': (today if due else add_days(last, every)) if enabled else None,
+            'projects': ideas.get('projects'), 'statics': ideas.get('statics')}
+
+
+def cmd_due(a):
+    pl = place(a)
+    today = a.date or time.strftime('%Y-%m-%d', time.gmtime())
+    if not re.fullmatch(r'\d{4}-\d{2}-\d{2}', today):
+        sys.exit('--date must be YYYY-MM-DD')
+    s = site_settings(pl)
+    out = ideas_due(pl.read_status().get('runs', {}), s.get('ideas') or {}, today)
+    out['cap'] = (s.get('caps') or {}).get('ideas')
+    print(json.dumps(out, indent=1))
 
 
 def cmd_status(a):
@@ -288,19 +374,22 @@ def main(argv=None):
     sub.add_parser('pending')
     p = sub.add_parser('set')
     p.add_argument('id'); p.add_argument('--status', required=True); p.add_argument('--session')
-    p.add_argument('--lane'); p.add_argument('--request'); p.add_argument('--cap', type=float); p.add_argument('--note')
+    p.add_argument('--lane', help='kept from the first write'); p.add_argument('--product', help='the bag (kept from the first write)')
+    p.add_argument('--request'); p.add_argument('--cap', type=float); p.add_argument('--note')
     p = sub.add_parser('result')
     p.add_argument('id'); p.add_argument('--status', required=True, choices=FINAL)
     p.add_argument('--batch'); p.add_argument('--link'); p.add_argument('--summary'); p.add_argument('--credits', type=float)
-    p.add_argument('--session')
+    p.add_argument('--ads', type=int, help='how many ad files the run delivered'); p.add_argument('--session')
+    p.add_argument('--lane', help='for a run with no record yet'); p.add_argument('--product'); p.add_argument('--request')
     p = sub.add_parser('balance'); p.add_argument('credits', type=float)
     sub.add_parser('settings'); sub.add_parser('status')
+    p = sub.add_parser('due', help='is a scheduled run due?'); p.add_argument('what', choices=['ideas']); p.add_argument('--date')
     p = sub.add_parser('setup'); p.add_argument('--blob-base')
     a = ap.parse_args(argv)
     if a.cmd == 'setup' and a.local:
         sys.exit('setup works on Drive only')
     {'pending': cmd_pending, 'set': cmd_set, 'result': cmd_result, 'balance': cmd_balance, 'settings': cmd_settings,
-     'status': cmd_status, 'setup': cmd_setup}[a.cmd](a)
+     'status': cmd_status, 'setup': cmd_setup, 'due': cmd_due}[a.cmd](a)
 
 
 if __name__ == '__main__':

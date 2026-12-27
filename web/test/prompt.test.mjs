@@ -39,9 +39,9 @@ test('new ideas: counts not named are 0, none named = defaults; the theme and pr
 
 test('daily (queued by hand) carries the daily settings; statics only keeps its hard limits', () => {
   const p = buildPrompt({ id: 'rabc12345xyz', lane: 'daily', settings: { daily: { winners: 2, versions: 10, statics: 0 } } });
-  assert.ok(p.includes('Pipeline: DAILY BATCH. Follow docs/RUNBOOKS.md section "Daily batch" step by step.'));
+  assert.ok(p.includes('Pipeline: DAILY BATCH (daily winning ads). Follow docs/RUNBOOKS.md section "Daily batch" step by step.'));
   assert.ok(p.includes('winning videos 2, versions per winner 10, poster statics 0'));
-  assert.ok(p.includes('(the daily batch, queued by hand from the control center)'));
+  assert.ok(p.includes('(the daily winning ads batch, queued by hand from the control center)'));
   const s = buildPrompt({ id: 'rabc12345xyz', lane: 'statics', request: '8 Christmas statics', fields: { statics: 8 } });
   assert.ok(s.includes('plan with --statics N --projects 0') && s.includes('no motion still'));
   const n = buildPrompt({ id: 'rabc12345xyz', lane: 'newproduct', request: '', fields: { folder: 'PU Leather Tote Bag' } });
@@ -94,4 +94,69 @@ test('ids, titles and the next daily run', () => {
   assert.equal(nextDaily(NOW), Date.UTC(2026, 11, 23, 18, 13));
   assert.equal(nextDaily(Date.UTC(2026, 11, 23, 19, 0)), Date.UTC(2026, 11, 24, 18, 13));
   assert.equal(runTitle('winners', '', { winner: '290-H5' }), 'Dashboard · Winning ad → versions · winner 290-H5; 8 versions');
+});
+
+// ---------------------------------------------------------------- the three-pipeline model (2026-12-26)
+import { ideasSchedule, clientRun, clientSettings, deliveredThisWeek, scheduledLane, DEFAULTS, PRODUCTS } from '../api/_lib/lanes.js';
+
+test('ideas settings: defaults, clamping, the rotation only takes known bags and never ends up empty', () => {
+  const s = settingsOf(null);
+  assert.deepEqual(s.ideas, { enabled: true, everyDays: 3, products: ['Hobo Bag', 'Vintage Bag', 'Hobo 2.0', 'Hobo Bag 3-Piece Set'], projects: 2, statics: 6 });
+  assert.equal(s.caps.ideas, 120);
+  for (const p of s.ideas.products) assert.ok(PRODUCTS.includes(p), p);
+  const m = mergeSettings(s, { ideas: { enabled: false, everyDays: 7, projects: 9, statics: -1, products: ['Vintage Bag', 'Nope', 'Hobo Bag'] }, caps: { ideas: 90 } });
+  assert.deepEqual(m.ideas, { enabled: false, everyDays: 3, products: ['Vintage Bag', 'Hobo Bag'], projects: 3, statics: 0 }, 'the order given, unknown bags dropped');
+  assert.equal(mergeSettings(s, { ideas: { everyDays: 1 } }).ideas.everyDays, 2);
+  assert.deepEqual(mergeSettings(s, { ideas: { products: [] } }).ideas.products, s.ideas.products, 'an empty choice keeps the current bags');
+  assert.equal(m.caps.ideas, 90);
+  assert.deepEqual(Object.keys(clientSettings(m)).sort(), ['daily', 'ideas'], 'the client sees the schedules only');
+});
+
+test('scheduled run ids and their lanes', () => {
+  for (const id of ['ideas-2026-12-27', 'ideas-2026-12-27-b', 'daily-2026-12-27']) assert.ok(validRunId(id), id);
+  for (const id of ['ideas-2026-12', 'weekly-2026-12-27', 'ideas-2026-12-27-TOOLONGSUFFIX1']) assert.ok(!validRunId(id), id);
+  assert.equal(scheduledLane('ideas-2026-12-27'), 'ideas'); assert.equal(scheduledLane('daily-2026-12-27'), 'daily'); assert.equal(scheduledLane('rabc12345xyz'), null);
+});
+
+test('the New ideas schedule: every N days after the last ideas run, the next bag in turn (control_sync.py due ideas has the same rules)', () => {
+  const D = (d, h = 1) => Date.parse(d + 'T00:00:00Z') + h * 3600e3;
+  const runs = mergeRuns([], { runs: {
+    'ideas-2026-12-20': { lane: 'ideas', status: 'done', product: 'Hobo Bag', startedAt: D('2026-12-20') },
+    'ideas-2026-12-23': { status: 'failed', product: 'Vintage Bag', startedAt: D('2026-12-23') },     // failed: does not count
+    'daily-2026-12-24': { status: 'done', startedAt: D('2026-12-24') },
+  } });
+  let s = ideasSchedule(runs, null, D('2026-12-22', 10));
+  assert.deepEqual(s, { enabled: true, everyDays: 3, last: '2026-12-20', due: false, product: 'Vintage Bag', nextDate: '2026-12-23' });
+  s = ideasSchedule(runs, null, D('2026-12-24', 10));
+  assert.equal(s.due, true); assert.equal(s.nextDate, '2026-12-24', 'due today, before the 18:13 UTC slot');
+  assert.equal(ideasSchedule(runs, null, D('2026-12-24', 20)).nextDate, '2026-12-25', 'after the slot: tomorrow');
+  assert.equal(ideasSchedule(runs, { ideas: { everyDays: 2 } }, D('2026-12-21', 10)).nextDate, '2026-12-22');
+  const wrap = mergeRuns([], { runs: { 'ideas-2026-12-20': { status: 'running', product: 'Hobo Bag 3-Piece Set', startedAt: D('2026-12-20') } } });
+  assert.equal(ideasSchedule(wrap, null, D('2026-12-21')).product, 'Hobo Bag', 'wraps around');
+  assert.deepEqual(ideasSchedule([], null, D('2026-12-27', 5)), { enabled: true, everyDays: 3, last: null, due: true, product: 'Hobo Bag', nextDate: '2026-12-27' });
+  const off = ideasSchedule(runs, { ideas: { enabled: false } }, D('2027-01-30'));
+  assert.equal(off.due, false); assert.equal(off.nextDate, null);
+});
+
+test('runs the schedules start themselves show with their lane; the client view of a run has no cap or credits', () => {
+  const r = mergeRuns([], { runs: {
+    'ideas-2026-12-26': { status: 'done', product: 'Vintage Bag', startedAt: NOW, result: { batch: 'B065', link: 'https://drive.google.com/drive/folders/x', ads: '14', credits: 64 } },
+    'daily-2026-12-26': { status: 'running', startedAt: NOW - 1 },
+  } });
+  assert.deepEqual(r.map(x => [x.id, x.lane, x.scheduled]), [['ideas-2026-12-26', 'ideas', true], ['daily-2026-12-26', 'daily', true]]);
+  assert.equal(r[0].product, 'Vintage Bag'); assert.equal(r[0].result.ads, 14);
+  const c = clientRun({ ...r[0], cap: 120 });
+  assert.equal('cap' in c, false); assert.equal('credits' in c.result, false); assert.equal(c.result.ads, 14);
+  assert.deepEqual(deliveredThisWeek(r, NOW + 1000), { runs: 1, batches: 1, ads: 14 });
+  assert.deepEqual(deliveredThisWeek([], NOW), { runs: 0, batches: 0, ads: null });
+});
+
+test('the automatic New ideas run queued by hand: research first, the bag in turn, the schedule numbers', () => {
+  const p = buildPrompt({ id: 'rabc12345xyz', lane: 'ideas', auto: true, fields: { product: 'Hobo 2.0', videos: 2, statics: 6 }, settings: null });
+  assert.ok(p.includes('Pipeline: NEW IDEAS, the automatic run (every 3 days'));
+  assert.ok(p.includes("competitors' ads that are winning now") && p.includes('meta_ads_read'));
+  assert.ok(p.includes('Bag: Hobo 2.0. Video projects: 2 (4 hook versions each). Statics: 6. The whole batch is capped at 120 credits.'));
+  assert.ok(p.includes('Understood as: the automatic New ideas run: Hobo 2.0; 2 video projects; 6 statics.'));
+  assert.ok(p.includes(`--ads <number of ad files uploaded>`));
+  assert.equal(runTitle('ideas', '', { product: 'Hobo 2.0' }, true), 'Dashboard · New ideas · automatic run: Hobo 2.0');
 });
