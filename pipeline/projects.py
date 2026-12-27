@@ -815,7 +815,8 @@ def expand(out, hooks=4, seed=1, only=None, budget=None, quiet=False):
                                                kind=x["kind"], tests=x["tests"], angle_tag=x["angle"],
                                                **({"opener": x["opener"]} if x.get("opener") else {}),
                                                **({"cutaways": len(x["cutaways"]), "proof_clips": x.get("clips") or []}
-                                                  if x.get("cutaways") else {}))))
+                                                  if x.get("cutaways") else {}),
+                                               **({"cover": x["cover"]} if x.get("cover") else {}))))
         elif eng == "remix":
             w = v.get("winner") or {}
             key = w.get("key")
@@ -1040,7 +1041,7 @@ def expand(out, hooks=4, seed=1, only=None, budget=None, quiet=False):
                                       type=fields["hook_type"], **({"cold_open": fields["cold_open"]} if eng == "remix" else
                                                                     {"shot": fields["opening_shot"]}),
                                       est_seconds=fields["est_seconds"],
-                                      **{k_: fields[k_] for k_ in ("kind", "tests", "opener", "cutaways") if k_ in fields}))
+                                      **{k_: fields[k_] for k_ in ("kind", "tests", "opener", "cutaways", "cover") if k_ in fields}))
         floor = 15 if eng == "remix" else 60 if v.get("format") == "story" else mb().QA_SECONDS["closer"][0] if v.get("closer") else \
             mb().QA_SECONDS["ugc"][0] if v.get("ugc") else 35
         #                                       (make_batch QA_SECONDS: a winner body is as long as it is; the story format runs
@@ -1235,8 +1236,8 @@ def body_of(s):
     """A spec without its hook: what must be identical across a project's versions."""
     s = copy.deepcopy(s)
     if "raw" in s:
-        for k in ("cold_open", "hook_label", "opener", "cutaways"):   # (opener / cutaways: what a multiplier version tests;
-            s.pop(k, None)                                            # the RAW body and its sound stay identical)
+        for k in ("cold_open", "hook_label", "opener", "cutaways", "caption_style"):   # (what a multiplier version tests or
+            s.pop(k, None)                                            # looks like; the RAW body and its sound stay identical)
         return s
     s["blocks"] = s["blocks"][1:]
     s["overlays"] = [o for o in s.get("overlays") or [] if not (o.get("block") == 0 and o.get("type") == "label")]
@@ -1313,6 +1314,11 @@ def check(out, build=False):
                 s_ = sp.get(h["hook"]) or {}
                 if s_.get("cutaways") and s_.get("burned_captions"):
                     probs.append(f"{h['hook']}: cutaways over a RAW with burned-in captions")
+                if h.get("kind") == "deep":           # a deep remix: library footage over 35 %+ of the body, or Meta sees the same ad
+                    cov = deep_cover(s_, (pr.get("winner") or {}).get("key"))
+                    if cov is not None and cov < DEEP_MIN_SHARE:
+                        probs.append(f"{h['hook']}: a deep remix shows library footage over only {cov:.0%} of its body "
+                                     f"(want {DEEP_MIN_SHARE:.0%}+: Meta would group it with the hook tests)")
         if pr["engine"] == "remix":
             cos = [json.dumps(h.get("cold_open")) + h["label"] for h in hs]
             if len(set(cos)) < len(cos):
@@ -1571,6 +1577,8 @@ def sheet(out, only=None):
                      "no cold open" if pr["engine"] == "remix" else f"shot {shot_name(h['shot'][0], bank)}" if h.get("shot") else "")
             if h.get("kind") == "opener":
                 where = f"scene opener: {(h.get('opener') or {}).get('scene', '')}"
+            elif h.get("kind") == "deep":
+                where = f"deep remix: {h.get('cutaways')} shots, {float(h.get('cover') or 0):.0%} + box captions"
             elif h.get("cutaways"):
                 where += f" + {h['cutaways']} cutaways"
             d.text((14, y + FH - 58), where[:40], fill=(110, 110, 110), font=fnt(16))
@@ -1597,14 +1605,78 @@ def sheet(out, only=None):
                 if fr:
                     im.paste(fr, (x, y))
                 d.text((x + 6, y + 6), f"{t:.1f}s", fill=(255, 255, 255), font=fnt(16, "Bold"), stroke_width=2, stroke_fill=(0, 0, 0))
-        match = body_match(vids, ends, lens, ref, {h["hook"]: broll_windows(out, h["name"]) for h in hs})
+        deep = [h["hook"] for h in hs if h.get("kind") == "deep"]
+        match = body_match({k: v for k, v in vids.items() if k not in deep or k == ref}, ends, lens, ref,
+                           {h["hook"]: broll_windows(out, h["name"]) for h in hs})
+        share = {k: deep_share(vids.get(ref), ends.get(ref, 0), lens.get(ref, 0), vids[k], ends[k], lens[k])
+                 for k in deep if k != ref and vids.get(k) and vids.get(ref)}
+        share = {k: v for k, v in share.items() if v is not None}
         d.text((14, H_ - 40), f"body vs {ref} (mean pixel difference, <10 = same): " +
-               ("  ".join(f"{k}: {v}" for k, v in match.items()) or "not rendered yet"), fill=(60, 60, 60), font=fnt(18))
+               ("  ".join(f"{k}: {v}" for k, v in match.items()) or "not rendered yet") +
+               ("   deep remix, body frames that differ (35%+): " + "  ".join(f"{k}: {v:.0%}" for k, v in share.items()) if share else ""),
+               fill=(60, 60, 60), font=fnt(18))
         fn = os.path.join(out, "qa", f"{pr['id']}.jpg")
         im.save(fn, quality=88)
-        made.append(dict(project=pr["id"], sheet=fn, seconds={k: round(v, 1) for k, v in lens.items()}, body_match=match))
+        made.append(dict(project=pr["id"], sheet=fn, seconds={k: round(v, 1) for k, v in lens.items()}, body_match=match,
+                         **({"deep_share": share} if share else {})))
         print(json.dumps(made[-1]), flush=True)
     return made
+
+
+DEEP_MIN_SHARE = 0.35          # a deep remix: this share of its body is another picture than H1's (Meta: a separate ad)
+DEEP_DIFF = 12.0               # a body point differs at this mean grey difference (the picture's middle band)
+DEEP_FPS = 5                   # frames a second compared (every frame of the body at this rate)
+DEEP_BAND = (50, 106)          # rows of a 90x160 grab: y 600-1260 of 1920, clear of captions (top or bottom band), labels, cards
+
+
+def deep_cover(s, key):
+    """Share (0-1) of a remix spec's body its valid cutaways cover (remix.cutaway_list on the RAW's committed transcript), None
+    when the RAW's transcript or length is unknown."""
+    import remix
+    raws = (load_json(BANK, {}) or {}).get("winner_raws", {})
+    R = float((raws.get(key) or {}).get("dur") or 0)
+    try:
+        ws = remix._norm(json.load(open(os.path.join(TRANS, f"{key}_words.json"))))
+    except (OSError, ValueError):
+        return None
+    if not R:
+        return None
+    pieces = [p for p in remix.body_pieces(s, R) if p != "REVIEWS"]
+    body = sum(b - a for a, b in pieces)
+    return round(sum(c["dur"] for c in remix.cutaway_list(s, ws, R, quiet=True)) / body, 3) if body else None
+
+
+def gray_frames(f, fps=5):
+    """Every frame of video f at `fps`, 90x160 grey (numpy uint8 [n, 160, 90]): one decode for a frame-by-frame comparison."""
+    import numpy as np
+    r = subprocess.run(["ffmpeg", "-v", "error", "-i", f, "-vf", f"fps={fps},scale=90:160,format=gray", "-f", "rawvideo", "-"],
+                       capture_output=True)
+    a = np.frombuffer(r.stdout, np.uint8)
+    return a[:len(a) // (90 * 160) * 90 * 160].reshape(-1, 160, 90)
+
+
+def deep_share(f1, e1, L1, f, e, L, fps=DEEP_FPS):
+    """Share (0-1) of a deep remix's body frames that show another picture than the reference version's (H1): both bodies decoded
+    at `fps` (the end card left out), every frame compared on the picture's middle band (DEEP_BAND: a deep remix has other
+    captions, which must not count) with the closest of the other's frames within one frame; a frame differs at DEEP_DIFF or
+    more. (40 seeks every ~3 s beat against a ~4 s b-roll rhythm: raw290's 46 % footage read as 37.5 %.) None: too short."""
+    import numpy as np
+    if not f1 or not f:
+        return None
+    body = min(L1 - e1, L - e) - 3.0
+    if body <= 2:
+        return None
+    A, B = gray_frames(f1, fps), gray_frames(f, fps)
+    hits = got = 0
+    for k in range(int(body * fps)):
+        i, j = int(round((e1 + k / fps) * fps)), int(round((e + k / fps) * fps))
+        if i >= len(A) or j + 1 >= len(B) or j < 1:
+            continue
+        a = A[i, DEEP_BAND[0]:DEEP_BAND[1]].astype(float)
+        best = min(float(np.abs(a - B[j + dj, DEEP_BAND[0]:DEEP_BAND[1]].astype(float)).mean()) for dj in (0, -1, 1))
+        got += 1
+        hits += best >= DEEP_DIFF
+    return round(hits / got, 3) if got else None
 
 
 def broll_windows(out, name):

@@ -12,10 +12,18 @@ first seconds, or the picture over some of her words, change.
     proof    a spoken opening no cold version uses (the RAW's own first line first) + real library b-roll cut in over the
              creator's feature lines while her voice plays on (shotmatch: 'hidden pocket' -> a back-pocket moment): tests
              PROOF SHOTS                                                                                  angle proof<feature>
+    deep     a DEEP REMIX (owner 2026-12-27: Meta's Andromeda groups near-identical creatives, so hook tests that share ~90 % of
+             their frames count as one ad): library footage covers 40-50 % of the body (1.5-3 s shots: matched to the words
+             where they name a feature, else the product in use in its colour: worn, walking, placed, leather), the second
+             caption look (white boxes, black text: longform 'box'), opened by the strongest cold open no other version uses
+             (the offer cold open first where there is one). The voice and the words stay the RAW's. Meta sees a separate ad;
+             projects.py checks that 35 %+ of its body frames differ from H1's.                       angle deepremix
   Every version opens differently in its first 3 s: no two share the opening picture and line (cold versions take the
   cold opens, proof versions the spoken openings left, openers fill the rest with other scenes and lines).
-  Default mix (n=8): 2 proof + 2 opener versions, the cold opens that leave a free spoken opening for the proof versions
-  (up to 4), openers fill the rest. A RAW with burned-in captions gets no proof versions (b-roll would hide them).
+  Default mix (n=8): 3 cold opens, 2 scene openers, 1 proof cut, 2 deep remixes. Short of spoken openings, fewer cold
+  versions (one at least); a RAW with burned-in captions gets no proof or deep versions (b-roll would hide them): scene
+  openers fill in. How to launch (launch_note): one ad set per project; the hook tests are one ad (keep the best opening);
+  each deep remix counts as a separate ad.
   Picture rules: only usable, face-free, text-free, >=720p vertical library clips of the winner's product (clip_index.json);
   an opener's or a cutaway's clip appears once per project; openers and lines used in committed batches come last.
 
@@ -38,8 +46,23 @@ BANK = os.path.join(DATA, "clip_bank.json")
 TRANS = os.path.join(DATA, "transcripts")
 RECIPES = [os.path.join(HERE, "recipes", d) for d in ("daily", "winners")]
 DEFAULT_VERSIONS = 8
-N_PROOF, N_OPENER = 2, 2            # proof-cut and scene-opener versions in a project of 4+ versions
-MAX_COLD = 4                        # cold-open versions at most (the rest test scenes and proof shots)
+N_PROOF, N_OPENER, N_DEEP = 1, 2, 2   # proof-cut, scene-opener and deep-remix versions in a project of 8 (fewer below)
+DEEP_COVER = (0.40, 0.50)           # the share of a deep remix's body that shows library footage (the frame check wants 35 %+
+DEEP_AIM = 0.47                     # of the frames different: some library shots look like the RAW's own; raw290 at 43 % -> 37.5 %)
+DEEP_LEN, DEEP_MIN, DEEP_MAX = 2.8, 1.5, 3.0    # a deep cutaway's length (s)
+DEEP_LEAD = 1.5                     # the creator first when a body piece starts (s)
+DEEP_CAPTIONS = "box"               # longform's second caption look: white boxes, black text, red keywords
+FACE_PART = re.compile(r"(?<!no )(?<!covers )(?<!hides )(?<!without )\b(?:jaw|chin|mouth|lips|face|faces|eyes?|nose)\b"
+                       r"(?! out of)(?! hidden)(?! not)", re.I)   # ('chin visible', 'face at right': out; 'no face', 'face out of frame': in)
+
+
+def face_noted(r):
+    """A labeller noted part of a face (a chin, a jaw, the face at the edge) in one of the clip's frames: the clip is never shown
+    (the index's face check sampled 4 frames; the labels saw more)."""
+    return any(FACE_PART.search(m.get("desc") or "") for m in r.get("moments") or [])
+THEME = {"worn": 1.0, "walking": 1.0, "handheld": 0.6, "placed": 0.6, "strap": 0.5, "leather": 0.5, "hero": 0.4, "street": 0.3,
+         "outdoor": 0.3, "cafe": 0.3, "home": 0.2}   # what a deep cutaway shows when the words name no feature: the bag in use
+MAX_COLD = 4                        # cold-open versions at most (the rest test scenes, proof shots and deep remixes)
 MAX_CUTS = 5                        # cutaways per proof version
 MIN_CUTS = 2                        # a proof version needs at least this many
 CUT_GAP = 3.0                       # RAW seconds of the creator on screen between two cutaways at least
@@ -64,10 +87,15 @@ def slug(s):
 
 
 # ---------------------------------------------------------------- the library
+LIBRARY_ALIAS = {"Hobo Bag 3-Piece Set": "Hobo Bag", "Slouchy Soft 3-Piece Set": "Slouchy"}   # a set's footage: its main bag
+#                                                     (clip_index has no set of its own; raw368_H3 got 4 versions of 8 without it)
+
+
 def library(product):
-    """Clip rows (clip_index.json) a multiplier may show for `product`: usable, no face, no on-screen text, >= 720p,
-    vertical (9:16 crops keep the bag), >= 2.5 s, not a winner's RAW or an agency export, the look the plan shows
-    (make_batch.clip_ok for a two-look product)."""
+    """Clip rows (clip_index.json) a multiplier may show for `product` (a set: its main bag, LIBRARY_ALIAS): usable, no face,
+    no on-screen text, >= 720p, vertical (9:16 crops keep the bag), >= 2.5 s, not a winner's RAW or an agency export, the look
+    the plan shows (make_batch.clip_ok for a two-look product), no clip whose labels note part of a face."""
+    product = LIBRARY_ALIAS.get(product, product)
     rows = load(INDEX, []) or []
     try:
         import make_batch
@@ -82,7 +110,8 @@ def library(product):
             continue
         if (r.get("product") == product and r.get("usable") == "yes" and r.get("faces") == "none"
                 and r.get("text") in (None, "", "none") and min(w, h) >= 720 and h >= w and D >= 2.5
-                and not re.search(r"\bRAW\b|Concept \d|Creative Delivery|Kate Creatives", r.get("path") or "") and ok(r)):
+                and not re.search(r"\bRAW\b|Concept \d|Creative Delivery|Kate Creatives", r.get("path") or "") and ok(r)
+                and not face_noted(r)):
             res.append(r)
     return res
 
@@ -177,7 +206,7 @@ def sent_openers(roots=None, today=None, days=RECENT_DAYS):
     ones first and a daily run never shows this week's opener clips again while another clip fits."""
     import datetime
     today = today or datetime.date.today()
-    res = dict(clips=set(), recent=set(), lines=set(), scenes={})
+    res = dict(clips=set(), recent=set(), recent_cut=set(), lines=set(), scenes={})
     for root in roots or RECIPES:
         for dp, _, fs in os.walk(root):
             try:
@@ -188,6 +217,8 @@ def sent_openers(roots=None, today=None, days=RECENT_DAYS):
                 if not f.endswith(".json"):
                     continue
                 s = load(os.path.join(dp, f))
+                if isinstance(s, dict) and day and 0 <= (today - day).days <= days:      # (a deep remix's clips: fresh ones first)
+                    res["recent_cut"].update(str(c.get("src")) for c in s.get("cutaways") or [] if isinstance(c, dict) and c.get("src"))
                 op = s.get("opener") if isinstance(s, dict) else None
                 if isinstance(op, dict) and op.get("src"):
                     res["clips"].add(str(op["src"]))
@@ -286,7 +317,8 @@ def pick_openers(product, n, seed=1, avoid_clips=(), sent=None, colour=frozenset
     winner's colour before an unknown one. seed rotates which scene, clip and line come first."""
     if n <= 0:
         return [], []
-    ops = [o for o in load_openers() if "any" in o["products"] or product in o["products"]]
+    ops = [o for o in load_openers() if "any" in o["products"] or product in o["products"] or
+           LIBRARY_ALIAS.get(product) in o["products"]]
     if not ops:
         return [], [f"no scene openers for {product} in {os.path.relpath(OPENERS, HERE)}: no opener versions"]
     sent = sent if sent is not None else sent_openers()
@@ -521,6 +553,131 @@ def proof_sets(key, spec, product, k, seed=1, avoid_clips=(), R=None, colour=fro
     return sets
 
 
+def deep_cutaways(key, spec, product, colour=frozenset(), R=None, avoid=(), recent=(), seed=1):
+    """A deep remix's cutaways: [{at, dur, src, start, colour, shows, why}] covering DEEP_COVER of the body (RAW seconds), and
+    the share they cover. A rhythm of DEEP_LEN library shots and the creator in between, laid over every body piece (the creator
+    first for DEEP_LEAD s, never in the offer or end card zone, never across a cut: remix.cutaway_list's rules), each shot cut on a
+    word start / end where one is near. A window whose words name a feature (shotmatch: the render's footage check judges it)
+    gets a moment that shows it, or keeps the creator; a window on a problem line about another bag keeps the creator; any other
+    gets the product in use (THEME) in the winner's colour. Every clip once in the version; clips in `avoid` (this plan) and in
+    `recent` (a batch of the last 7 days) only when nothing else is left. The gap is tuned until the share lands in DEEP_COVER."""
+    import remix
+    import shotmatch
+    R = R or float(((load(BANK, {}) or {}).get("winner_raws", {}).get(key) or {}).get("dur") or 9999)
+    ws = transcript(key)
+    pieces = [p for p in remix.body_pieces(spec, R) if p != "REVIEWS"]
+    body = sum(b - a for a, b in pieces) or 1.0
+    ofs = remix.offer_raw_time(spec, ws, R)
+    last = max((b for _, b in pieces), default=R)
+    end_zone = remix.END_CLEAR + (3.4 if ofs is None and spec.get("offer_title", "50% OFF") else 0.0)
+    blocked = [(last - end_zone - 0.05, 1e9)] + ([(ofs - remix.CUT_CLEAR - 0.05, ofs + remix.CUT_OFFER + 0.05)] if ofs is not None else [])
+    sents, _ = body_sentences(key, spec, R)
+    bad = [(a, b) for a, b, text, *_ in sents if problem_line(text)]
+    lib = library(product)
+    moms = []                                   # (clip, moment, tags, colour fit) of every usable moment, once
+    for r in lib:
+        for m in r.get("moments") or []:
+            if m.get("q", "good") != "good":
+                continue
+            fit = colour_fit(moment_colour(r, m), colour)
+            if fit:
+                moms.append((r, m, set(m.get("tags") or ()) | shotmatch.desc_tags(m.get("desc")), fit))
+    avoid, recent = set(avoid), set(recent)
+
+    def said(a, b):
+        return " ".join(w["w"] for w in ws if w["s"] < b - 0.08 and w["e"] > a + 0.08)
+
+    def pick(a, b, used, relax, seen):
+        text = said(a, b)
+        if any(x < b and y > a for x, y in bad):
+            return None
+        must = shotmatch.specific_wants(text)       # (what the footage check will ask of this shot)
+        allw = shotmatch.wants(text)
+        pref = slot_wants(text)
+        if must and not set(must) & set(pref):      # the check would ask for something the words don't mean ('so I'm closing
+            return None                             # my workshop' is no zip closing): the creator stays on screen
+        best = None
+        for r, m, tg, fit in moms:
+            if r["id"] in used or (not relax and r["id"] in avoid) or float(r["duration"]) < (b - a) + 0.3 or \
+                    (m.get("desc") or "").strip().lower() in seen:   # (near-duplicate clips share their description)
+                continue
+            if must and not shotmatch.answers(tg, allw):
+                continue
+            if not must and not (tg & set(THEME) or (pref and shotmatch.score(tg, pref) > 0)):
+                continue
+            sc = (2.0 if fit == 2 else 0.0) + max([THEME.get(t, 0.0) for t in tg] + [0.0]) + \
+                (shotmatch.score(tg, pref) if pref else 0.0) + desc_bonus(text, m.get("desc"), tg) - \
+                (3.0 if r["id"] in recent else 0.0) - (2.0 if r["id"] in avoid else 0.0) + \
+                (0.3 if min(int(r["width"]), int(r["height"])) >= 2000 else 0.0)
+            if best is None or sc > best[0]:
+                best = (sc, r, m, tg)
+        return best
+
+    def place(gap, relax):
+        res, used, seen = [], set(), set()
+        for p0, p1 in pieces:
+            t = p0 + DEEP_LEAD
+            while t + DEEP_MIN <= p1 - 0.05:
+                a = next((w["s"] for w in ws if t <= w["s"] <= t + 0.5), t)
+                tgt = a + DEEP_LEN
+                b = min((w["e"] for w in ws if a + DEEP_MIN <= w["e"] <= a + DEEP_MAX), key=lambda e: abs(e - tgt), default=tgt)
+                b = min(b, p1 - 0.05)
+                if b - a < DEEP_MIN:
+                    break
+                z = next(((x, y) for x, y in blocked if a < y and b > x), None)
+                if z:
+                    t = z[1] + 0.1
+                    continue
+                c = pick(a, b, used, relax, seen)
+                if c is None:
+                    t = a + 1.0
+                    continue
+                _, r, m, tg = c
+                used.add(r["id"])
+                seen.add((m.get("desc") or "").strip().lower())
+                res.append(dict(at=round(a, 2), dur=round(b - a, 2), src=r["id"], start=window(r, float(m.get("t") or 0), b - a),
+                                colour=colour_name(moment_colour(r, m)), shows="/".join(sorted(tg & (set(THEME) | set(FEATURE_TAGS)))[:3]),
+                                why=said(a, b)[:60]))
+                t = b + gap
+        ok = remix.cutaway_list(dict(spec, cutaways=res), ws, R, quiet=True)
+        keep = {(c["at"], c["src"]) for c in ok}
+        res = [c for c in res if (c["at"], c["src"]) in keep]
+        return res, round(sum(c["dur"] for c in res) / body, 3)
+    best = None
+    for relax in (False, True):                     # (this plan's clips only when the library runs out)
+        for gap in (3.0, 2.6, 2.3, 2.0, 1.8, 1.6, 1.4, 1.2):     # (the creator between two shots: the gap is tuned to DEEP_AIM)
+            res, cov = place(gap, relax)
+            inside = DEEP_COVER[0] <= cov <= DEEP_COVER[1]
+            if best is None or (inside, -abs(cov - DEEP_AIM)) > (best[2], -abs(best[1] - DEEP_AIM)):
+                best = (res, cov, inside)
+        if best[2]:
+            break
+    return best[0], best[1]
+
+
+def launch_note(projects):
+    """'How to launch: ...' for the plan, the run report and the ads.csv notes: one ad set per project; its hook tests are one ad
+    (keep the best opening); each deep remix counts as a separate ad. '' when no project has deep remixes."""
+    parts = []
+    for pr in projects or []:
+        hooks = pr.get("hooks") or []
+        deep = [h["hook"] for h in hooks if h.get("kind") == "deep"]
+        if not deep:
+            continue
+        tests = [h["hook"] for h in hooks if h.get("kind") != "deep"]
+        rng = (f"{tests[0]}-{tests[-1]}" if len(tests) > 1 else tests[0]) if tests else ""
+        parts.append((rng, ", ".join(deep), pr.get("id")))
+    if not parts:
+        return ""
+    same = len({(r, d) for r, d, _ in parts}) == 1
+    if same:
+        r, d, _ = parts[0]
+        return (f"How to launch: one ad set per project; {r} are hook tests of one ad (keep the best opening); "
+                f"the deep remixes ({d}) count as separate ads.")
+    return ("How to launch: one ad set per project; " + "; ".join(f"{pid}: {r} are hook tests of one ad (keep the best opening), "
+            f"{d} deep remixes count as separate ads" for r, d, pid in parts) + ".")
+
+
 # ---------------------------------------------------------------- versions
 def raw_top_label(text):
     """An on-screen label from the RAW's first line when its first clause is short ('Before you click buy, let me ...' ->
@@ -563,29 +720,57 @@ def versions(key, spec, n=DEFAULT_VERSIONS, seed=1, product=None, h1=None, sent=
     top_line = projects.raw_first_line(key, spec)
     top = dict(range=None, label=raw_top_label(top_line), text=top_line, type=projects.classify(top_line)) if top_line else None
     burned = bool(spec.get("burned_captions"))
-    want_proof = 0 if burned or n < 4 else min(N_PROOF, n)
+    want_deep = 0 if burned else (N_DEEP if n >= 7 else 1 if n >= 5 else 0)
+    want_proof = 0 if burned or n < 4 else N_PROOF
     want_open = 0 if n < 3 else N_OPENER
     psets = proof_sets(key, spec, product, want_proof, seed, R=R, colour=colour) if want_proof else []
     if want_proof and len(psets) < want_proof:
         warnings.append(f"{key}: {len(psets)} proof version(s) of {want_proof}: the body names too few things the {product} "
                         f"footage shows (shotmatch) or the clips ran out")
     if burned:
-        warnings.append(f"{key}: the RAW has burned-in captions: no proof versions (b-roll would hide them mid-sentence)")
+        warnings.append(f"{key}: the RAW has burned-in captions: no proof or deep versions (b-roll would hide them "
+                        f"mid-sentence): scene openers instead")
     n_proof = len(psets)
-    proof_open = ([top] if top else []) + spoken[::-1]       # the RAW's own first line first, then the last cold opens
-    proof_open = proof_open[:n_proof]
-    taken = [o for o in proof_open if o.get("range")]
-    n_cold = max(0, min(MAX_COLD, len([o for o in spoken if o not in taken]), n - n_proof - min(want_open, n)))
-    if spoken and n_cold == 0 and n >= 1:
-        n_cold = 1
-    cold = [o for o in spoken if o not in taken][:n_cold]
+    avail = len(spoken) + (1 if top else 0)          # spoken openings: the cold opens + the RAW's own top
+    n_cold = max(1 if spoken else 0, min(MAX_COLD, len(spoken), n - want_deep - n_proof - want_open))
+    while n_cold + want_deep + n_proof > avail and n_cold > 1:
+        n_cold -= 1                                  # (every version opens differently: short of openings, fewer cold ones)
+    while n_cold + want_deep + n_proof > avail and n_proof:
+        n_proof -= 1
+        psets = psets[:n_proof]
+    while n_cold + want_deep + n_proof > avail and want_deep:
+        want_deep -= 1
+    cold = spoken[:n_cold]
     gone = [o for o in cold[1:] if before(o)]        # a cold open an earlier batch delivered would be that ad again (only its
     if gone:                                         # offer / end card differ): H1 keeps the planned one, scene openers fill in
         cold = [o for o in cold if o is cold[0] or not before(o)]
         warnings.append(f"{key}: cold open(s) {', '.join(repr(o['label']) for o in gone)} went out in an earlier batch "
                         f"(pipeline/recipes): scene openers instead")
-    ops, notes = pick_openers(product, max(n - len(cold) - n_proof, 0), seed, {c["src"] for s in psets for c in s} | set(avoid),
-                              sent=opener_sent, colour=colour, avoid_lines=avoid_lines)
+    rest = [o for o in spoken if o not in cold and o not in gone]
+    rest = [o for o in rest if o.get("type") == "offer"] + [o for o in rest if o.get("type") != "offer"]   # (the offer first)
+    deep_open = rest[:want_deep]
+    if len(deep_open) < want_deep and top:
+        deep_open.append(top)
+    left = [o for o in rest if o not in deep_open]
+    proof_open = ([top] if top and top not in deep_open else []) + left[::-1]
+    proof_open = proof_open[:n_proof]
+    plan_used = {c["src"] for s_ in psets for c in s_} | set(avoid)
+    osent = opener_sent if opener_sent is not None else sent_openers()
+    # the scene openers choose first (each needs its own scene; a deep remix can show the bag in use anywhere): as many as the
+    # project could need if every deep remix fell out, the deep remixes avoid all of their clips, the extra ones are dropped
+    ops, notes = pick_openers(product, max(n - len(cold) - n_proof, 0), seed, plan_used, sent=osent, colour=colour,
+                              avoid_lines=avoid_lines)
+    plan_used |= {x["src"] for x in ops}
+    deeps = []
+    for o in deep_open:                              # a deep remix's footage: none of this plan's other clips (while any is left)
+        cs, cov = deep_cutaways(key, spec, product, colour, R, avoid=plan_used, recent=osent.get("recent_cut") or set(), seed=seed)
+        if cov < DEEP_COVER[0]:
+            warnings.append(f"{key}: a deep remix would show library footage over only {cov:.0%} of the body (want "
+                            f"{DEEP_COVER[0]:.0%}+): left out, a scene opener instead")
+            continue
+        deeps.append((o, cs, cov))
+        plan_used |= {c["src"] for c in cs}
+    ops = ops[:max(n - len(cold) - n_proof - len(deeps), 0)]
     if any(x.get("recent") for x in ops):
         warnings.append(f"{key}: opener clip(s) a batch of the last {RECENT_DAYS} days used: "
                         f"{', '.join(x['id'] for x in ops if x.get('recent'))} (no other clip fits)")
@@ -610,9 +795,15 @@ def versions(key, spec, n=DEFAULT_VERSIONS, seed=1, product=None, h1=None, sent=
                         cold_open=o.get("range"), opener=None, tests=f"proof shots: {len(cs)} cutaways ({', '.join(sorted({c['colour'] for c in cs}))}) over " +
                         ", ".join(sorted({c['shows'].split('/')[0] for c in cs})), colours=[c["colour"] for c in cs],
                         cutaways=[{k: c[k] for k in ("at", "dur", "src", "start")} for c in cs]))
+    for o, cs, cov in deeps:
+        out.append(dict(kind="deep", angle="deepremix", label=o["label"], text=o["text"], type=o["type"], cold_open=o.get("range"),
+                        opener=None, caption_style=DEEP_CAPTIONS, cover=cov, clips=[c["src"][:10] for c in cs[:8]],
+                        tests=f"deep remix: {len(cs)} library shots over {cov:.0%} of the body ({', '.join(sorted({c['colour'] for c in cs}))})"
+                              f" + the box captions: Meta sees another ad", colours=[c["colour"] for c in cs],
+                        cutaways=[{k: c[k] for k in ("at", "dur", "src", "start")} for c in cs]))
     if len(out) < n:
         warnings.append(f"{key}: {len(out)} versions of {n} asked ({len(cold)} cold opens, {len(ops)} scene openers, "
-                        f"{len(psets)} proof cuts): more need cold opens (winner_prep.py), scene openers in "
+                        f"{len(psets)} proof cuts, {len(deeps)} deep remixes): more need cold opens (winner_prep.py), scene openers in "
                         f"{os.path.relpath(OPENERS, HERE)} or labelled library clips of {product}")
     out = out[:n]
     sigs = {}
@@ -630,7 +821,7 @@ def versions(key, spec, n=DEFAULT_VERSIONS, seed=1, product=None, h1=None, sent=
 def spec_for(spec, v):
     """The remix spec of one version: the planned spec with this version's opening (cold open + label, or none), its
     scene opener and its cutaways; the body (start, end, cuts, claim cuts, offer, end card) untouched."""
-    s = {k: x for k, x in copy.deepcopy(spec).items() if k not in ("cold_open", "hook_label", "opener", "cutaways")}
+    s = {k: x for k, x in copy.deepcopy(spec).items() if k not in ("cold_open", "hook_label", "opener", "cutaways", "caption_style")}
     if v.get("cold_open"):
         s["cold_open"] = list(v["cold_open"])
     if v.get("kind") != "opener" and v.get("label"):
@@ -639,6 +830,8 @@ def spec_for(spec, v):
         s["opener"] = dict(v["opener"])
     if v.get("cutaways"):
         s["cutaways"] = [dict(c) for c in v["cutaways"]]
+    if v.get("caption_style"):          # (a deep remix: the second caption look)
+        s["caption_style"] = v["caption_style"]
     return s
 
 

@@ -154,8 +154,10 @@ def test_multiplier_versions():
             used.append(c["src"])
         if s.get("cutaways"):
             assert len(remix.cutaway_list(s, ws, e["dur"], quiet=True)) == len(s["cutaways"])
-            assert "workshop" not in " ".join(w["w"] for c in s["cutaways"] for w in ws
-                                               if c["at"] <= w["s"] < c["at"] + c["dur"])   # 'closing my workshop' is no zip
+            heard = " ".join(w["w"] for c in s["cutaways"] for w in ws if c["at"] <= w["s"] < c["at"] + c["dur"])
+            if v["kind"] == "proof":
+                assert "workshop" not in heard                                           # 'closing my workshop' is no zip
+            assert "closing my workshop" not in heard.lower()
     assert len(used) == len(set(used))                                               # a clip once per project
     names = [v["angle"] for v in vs]
     assert all(n.isalnum() and n == n.lower() for n in names)
@@ -261,13 +263,121 @@ def test_two_winners_one_plan():
         assert len(lines) == len(set(lines)), lines                                 # (no opener line twice either)
 
 
+def _versions(key, n=8, **kw):
+    import multiplier as M
+    e = json.load(open(M.BANK))["winner_raws"][key]
+    ed = e["edit"]
+    spec = dict(raw=e["id"], start=ed.get("start") or 0.0, end=ed.get("end"), cut=ed.get("cut") or [], insert_at=ed.get("insert_at"),
+                offer_word=ed.get("offer_word"), offer_after=ed.get("offer_after"), burned_captions=bool(ed.get("burned_captions")),
+                **({"claim_cuts": ed["claim_cuts"]} if ed.get("claim_cuts") else {}))
+    fresh = dict(clips=set(), recent=set(), recent_cut=set(), lines=set(), scenes={})
+    return e, spec, M.versions(key, spec, n, 1, e.get("product"), sent={}, opener_sent=fresh, **kw)
+
+
+def test_deep_remix_versions():
+    """Owner 2026-12-27 (Meta's Andromeda groups near-identical ads): the default 8 = 3 cold opens, 2 scene openers, 1 proof cut,
+    2 deep remixes. A deep remix shows real library footage over 36-50 % of the body (1.5-3 s shots, inside the body, clear of the
+    offer and end cards), every shot passing the render's footage check, of the winner's colour, no clip twice in the project and
+    none with a face noted, the box captions, and opens on the strongest cold open nobody else uses (the offer one first)."""
+    import multiplier as M
+    import remix
+    import shotmatch
+    e, spec, mv = _versions("raw290_H5")
+    vs = mv["versions"]
+    assert [v["kind"] for v in vs] == ["cold"] * 3 + ["opener"] * 2 + ["proof"] + ["deep"] * 2, [v["kind"] for v in vs]
+    deep = [v for v in vs if v["kind"] == "deep"]
+    assert deep[0]["type"] == "offer" and deep[0]["angle"] == "deepremix"                   # (its offer cold open, no dated line)
+    opens = [json.dumps(v["cold_open"]) for v in vs if v["kind"] != "opener"]
+    assert len(opens) == len(set(opens))                                                    # every version opens differently
+    ws, lib = M.transcript("raw290_H5"), {r["id"]: r for r in M.library("Hobo Bag")}
+    clips = [c["src"] for v in vs for c in ([v["opener"]] if v.get("opener") else []) + (v.get("cutaways") or [])]
+    assert len(clips) == len(set(clips))                                                    # no clip twice in the project
+    for v in deep:
+        s_ = M.spec_for(spec, v)
+        assert s_["caption_style"] == "box" and s_["cold_open"] == v["cold_open"]
+        assert M.DEEP_COVER[0] <= v["cover"] <= M.DEEP_COVER[1]
+        assert len(remix.cutaway_list(s_, ws, e["dur"], quiet=True)) == len(v["cutaways"])  # all valid: in the body, off the cards
+        for c in v["cutaways"]:
+            assert M.DEEP_MIN - 0.01 <= c["dur"] <= M.DEEP_MAX + 0.01
+            r = lib[c["src"]]
+            assert not M.face_noted(r) and r["faces"] == "none"
+            said = " ".join(w["w"] for w in ws if w["s"] < c["at"] + c["dur"] - 0.08 and w["e"] > c["at"] + 0.08)
+            assert shotmatch.verify(shotmatch.shows(c["src"], c["start"], c["dur"]), said)[0] == "ok", said
+            m = min(r["moments"], key=lambda m: abs(float(m["t"]) - (c["start"] + c["dur"] * 0.35)))
+            assert M.colour_fit(M.moment_colour(r, m), {"brown"}) > 0
+
+
+def test_deep_fallbacks():
+    """Short of spoken openings: fewer cold opens (raw198: 4 cold opens + its top = 5 openings for 2 cold, 2 deep, 1 proof);
+    burned-in captions: no proof, no deep, scene openers fill the 8 (raw339); 4 versions: no deep remix."""
+    _, _, mv = _versions("raw198_H5")
+    ks = [v["kind"] for v in mv["versions"]]
+    assert len(ks) == 8 and ks.count("deep") == 2 and ks.count("proof") == 1 and ks.count("cold") == 2, ks
+    _, _, mv = _versions("raw339_H5")
+    ks = [v["kind"] for v in mv["versions"]]
+    assert len(ks) == 8 and "deep" not in ks and "proof" not in ks and ks.count("opener") == 6, ks
+    _, _, mv = _versions("raw290_H5", n=4)
+    assert "deep" not in [v["kind"] for v in mv["versions"]]
+
+
+def test_deep_spec_checks(d, words):
+    """A deep remix's spec: its caption look passes to longform (remix.caption_opts), the body comparison ignores it (the voice
+    body is H1's), projects.deep_cover measures its footage share; projects.deep_share counts the body frames whose picture
+    differs from H1's (the caption bands left out)."""
+    import multiplier as M
+    import projects
+    e, spec, mv = _versions("raw290_H5")
+    v = next(x for x in mv["versions"] if x["kind"] == "deep")
+    s_ = M.spec_for(spec, v)
+    assert remix.caption_opts(s_)["caption_style"] == "box"
+    h1 = M.spec_for(spec, mv["versions"][0])
+    assert json.dumps(projects.body_of(s_), sort_keys=True) == json.dumps(projects.body_of(h1), sort_keys=True)
+    assert projects.deep_cover(s_, "raw290_H5") >= projects.DEEP_MIN_SHARE
+    assert projects.deep_cover(h1, "raw290_H5") == 0.0
+    a, b, c = (os.path.join(d, x) for x in ("h1.mp4", "deep.mp4", "same.mp4"))
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "lavfi", "-i", "testsrc2=s=180x320:r=24:d=20", "-pix_fmt", "yuv420p", a], check=True)
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", a, "-vf", "drawbox=x=0:y=0:w=iw:h=ih:color=black:t=fill:"
+                    "enable='between(t,4,8)+between(t,12,16)'", "-pix_fmt", "yuv420p", b], check=True)
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", a, "-vf", "drawbox=x=0:y=280:w=iw:h=40:color=white:t=fill",   # (a caption band)
+                    "-pix_fmt", "yuv420p", c], check=True)
+    sh = projects.deep_share(a, 0.0, 20.0, b, 0.0, 20.0)
+    assert 0.4 <= sh <= 0.55, sh                                                     # 8 of the 17 s body: ~47 %
+    assert projects.deep_share(a, 0.0, 20.0, c, 0.0, 20.0) == 0.0                     # other captions alone: no difference
+
+
+def test_launch_note_flags_fingerprint():
+    """How to launch (plan, run report, ads.csv notes); a deep remix under 35 % different frames is flagged (soft), never 'body
+    differs'; its ledger fingerprint carries its clips."""
+    import make_batch
+    import multiplier as M
+    hooks = [dict(hook=f"H{i}", kind=k, name=f"n_H{i}") for i, k in enumerate(["cold"] * 3 + ["opener"] * 2 + ["proof", "deep", "deep"], 1)]
+    assert M.launch_note([dict(id="P01", hooks=hooks)]) == ("How to launch: one ad set per project; H1-H6 are hook tests of one ad "
+                                                            "(keep the best opening); the deep remixes (H7, H8) count as separate ads.")
+    assert M.launch_note([dict(id="P01", hooks=hooks[:6])]) == ""
+    two = M.launch_note([dict(id="P01", hooks=hooks), dict(id="P02", hooks=hooks[:5] + hooks[6:7])])
+    assert "P01: H1-H6" in two and "P02: H1-H5" in two
+    with tempfile.TemporaryDirectory() as d:
+        os.makedirs(os.path.join(d, "videos"))
+        for h in hooks:
+            open(os.path.join(d, "videos", h["name"] + ".mp4"), "w").close()
+        p = dict(projects=[dict(id="P01", hooks=hooks)])
+        rows = {h["name"]: dict(problems=[], ok=True) for h in hooks}
+        sheet = dict(project="P01", body_match={"H2": 3.0, "H6": 12.0}, deep_share={"H7": 0.2, "H8": 0.44})
+        make_batch.body_flags(d, p, [sheet], rows)
+        assert rows["n_H7"]["problems"] and rows["n_H7"]["problems"][0].startswith(make_batch.DEEP_CLOSE)
+        assert not rows["n_H8"]["problems"] and rows["n_H2"]["ok"]
+        assert rows["n_H6"]["problems"][0].startswith(make_batch.BODY_DIFF)
+    a = make_batch.fp_line(dict(kind="deep", hook_text="Why is it 50% off?", proof_clips=["1abc", "1def"]))
+    assert a != make_batch.fp_line(dict(kind="deep", hook_text="Why is it 50% off?", proof_clips=["1xyz"])) and "[deep" in a
+
+
 def test_burned_captions_no_proof():
     import multiplier
     key = "raw198_H5"
     e = json.load(open(multiplier.BANK))["winner_raws"][key]
     spec = dict(raw=e["id"], start=0.0, end=None, cut=[], insert_at=e["edit"]["insert_at"], offer_word="50", burned_captions=True)
     mv = multiplier.versions(key, spec, n=6, seed=2, product="Hobo Bag", sent={})
-    assert not any(v["kind"] == "proof" for v in mv["versions"])
+    assert not any(v["kind"] in ("proof", "deep") for v in mv["versions"])
     assert any("burned-in captions" in w for w in mv["warnings"])
 
 

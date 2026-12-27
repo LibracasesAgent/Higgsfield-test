@@ -659,7 +659,8 @@ def build(r, d, info=None):
     return segs, audio, ov, t, breaks
 
 
-CAPTION_KEYS = ("caption_y", "caption_y_force", "caption_words", "caption_top", "caption_fix")
+CAPTION_KEYS = ("caption_y", "caption_y_force", "caption_words", "caption_top", "caption_fix", "caption_style")   # (caption_style
+#                                     "box": a multiplier deep remix's second caption look, longform's white boxes)
 
 
 def caption_opts(spec):

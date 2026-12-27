@@ -3495,6 +3495,13 @@ def plan(a):
             warnings = list(warnings) + [f"no --seed: each winner project's H1 is its first cold open; a new batch for "
                                          f"the same winners: --seed {datetime.date.today().timetuple().tm_yday} (the day "
                                          f"of the year) makes another opening H1"]
+        import multiplier as _mult
+        launch = _mult.launch_note(p.get("projects"))
+        if launch and p.get("launch") != launch:   # (one ad set per project; the hook tests are one ad, a deep remix another)
+            p["launch"] = launch
+            json.dump(p, open(os.path.join(out, "plan.json"), "w"), indent=1, ensure_ascii=False)
+        if launch:
+            summary["launch"] = launch
         summary.update(projects=len(p["projects"]), videos=len(p["videos"]), tts_lines=p["tts_lines"],
                        est_credits=p["est_credits"])
         if ai_sum and p["est_credits"] + ai_sum["est_credits"] > ((ai_sum.get("budget") or {}).get("cap") or 100):
@@ -3514,6 +3521,8 @@ def plan(a):
                 co = (f", cold open {r[0]:.1f}-{r[1]:.1f} s" if r else ", no cold open") if x["engine"] == "remix" else ""
                 if h.get("kind") == "opener":
                     co = f", scene opener {(h.get('opener') or {}).get('scene')} then the RAW from its top"
+                elif h.get("kind") == "deep":
+                    co += f", deep remix: {h.get('cutaways')} library shots over {float(h.get('cover') or 0):.0%} of the body, box captions"
                 elif h.get("cutaways"):
                     co += f", {h['cutaways']} proof cutaways"
                 e["versions"].append(f"{h['hook']} [{h['type']}] {h['label']}: \"{h['hook_text']}\" "
@@ -3591,8 +3600,8 @@ def fp_line(v):
     op = v.get("opener") or {}
     if v.get("kind") == "opener" and op.get("text"):
         return f"{op['text']} [{op.get('scene') or ''}]"
-    if v.get("kind") == "proof":
-        return f"{v.get('hook_text') or v.get('hook_label') or ''} [proof {' '.join(v.get('proof_clips') or [])}]"
+    if v.get("kind") in ("proof", "deep"):
+        return f"{v.get('hook_text') or v.get('hook_label') or ''} [{v['kind']} {' '.join(v.get('proof_clips') or [])}]"
     return v.get("hook_text") or ""
 
 
@@ -4049,6 +4058,8 @@ def load_plan(out):
 
 
 BODY_DIFF = "body differs from"   # a version whose body is not its project's (H1's): flagged, still uploaded
+DEEP_CLOSE = "deep remix too close to"   # a deep remix whose body frames differ from H1's under DEEP_MIN: flagged, still uploaded
+DEEP_MIN = 0.35
 
 
 def body_flags(out, p, sheets, rows):
@@ -4064,7 +4075,14 @@ def body_flags(out, p, sheets, rows):
             r = rows.get(h["name"])
             if not r:
                 continue
-            r["problems"] = [x for x in r.get("problems") or [] if not x.startswith(BODY_DIFF)]
+            r["problems"] = [x for x in r.get("problems") or [] if not x.startswith((BODY_DIFF, DEEP_CLOSE))]
+            if h.get("kind") == "deep":       # a deep remix: another picture over 35 %+ of the body is its point (Meta: another ad)
+                sh_ = (sh.get("deep_share") or {}).get(h["hook"])
+                if sh_ is not None and sh_ < DEEP_MIN:
+                    r["problems"].append(f"{DEEP_CLOSE} {ref}: only {sh_:.0%} of its body frames differ (want {DEEP_MIN:.0%}+: "
+                                         f"Meta may group it with the hook tests): look at qa/{sh['project']}.jpg")
+                r["ok"] = not r["problems"]
+                continue
             m = (sh.get("body_match") or {}).get(h["hook"])
             if m is not None and m >= 10:
                 r["problems"].append(f"{BODY_DIFF} {ref} (body match {m}; under 10 = the same body): look at "
@@ -4205,7 +4223,7 @@ def run_report(p, report, uploaded, skipped, name, flagged=(), notes=(), pending
         "new-product": f"new product (everything from Drive New Products / {ik.get('folder') or p['product']}: "
                        f"{rd.get('photos', '?')} photos, {len(rd.get('clips') or [])} clip(s), the notes; "
                        f"{ik['site'] if str(ik.get('site')).startswith('libracases') else 'libracases.com not read'})"}
-    L = [f"Libra Cases ads: {name}", f"Request: {p.get('request') or '-'}",
+    L = [f"Libra Cases ads: {name}", f"Request: {p.get('request') or '-'}"] + ([p["launch"]] if p.get("launch") else []) + [
          f"Pipeline: {what.get(pipe, 'catalog (the products and counts asked)')}" +
          (" · a full batch (no counts in the request)" if p.get("batch") else ""),
          f"Product: {p['product']} · Theme: {p.get('theme_name') or p['theme']} · Offer: {p.get('offer') or '-'} · "
@@ -4671,9 +4689,13 @@ def upload(a):
                     else:
                         x = vads.get(n) or {}
                         fmt, txt_, secs = (x.get("ugc") or {}).get("angle") or x.get("format") or "", x.get("hook_text") or "", r_.get("seconds") or ""
+                    note_ = ""
+                    if kind == "video" and p.get("launch") and x.get("kind"):    # (a multiplier version: what it is + how to launch it)
+                        note_ = (f"{x.get('project')} {x.get('hook')}: " + ("deep remix, a separate ad" if x["kind"] == "deep" else
+                                 f"hook test ({x['kind']})") + " · " + p["launch"])
                     rows_.append({"ad_name": n, "batch": lbt["id"], "kind": kind, "product": p["product"], "theme": p.get("theme_name") or "",
                                   "format": fmt, "hook_or_caption": txt_, "seconds": secs, "qa_flags": "; ".join(r_.get("problems") or []),
-                                  "launched": "", "notes": ""})
+                                  "launched": "", "notes": note_})
                 os.makedirs(os.path.join(out, "_upload"), exist_ok=True)
                 base_ = f"{p['prefix']}_ads.csv"
                 local_ = os.path.join(out, "_upload", base_)

@@ -46,7 +46,10 @@ Budget: the dashboard's daily cap (default 20 credits); the videos cost 0, only 
 6. **Render** detached (`setsid nohup python3 pipeline/make_batch.py render --out $OUT > $OUT/render.log 2>&1 < /dev/null &`,
    statics first with `--only S` when there are any), then **QA** as CLAUDE.md section 5 step 4: every `qa/P*.jpg` (each
    version opens differently, the bag in the cutaways is the story's bag and colour, no face but the RAW's own people,
-   captions readable, no black frames), `qa/report.json` (`shot mismatch` or `too short`: that version is not uploaded).
+   captions readable, no black frames), `qa/report.json` (`shot mismatch` or `too short`: that version is not uploaded;
+   `deep remix too close to H1`: say so in the reply). The default 8 = 3 cold opens, 2 scene openers, 1 proof cut and 2
+   deep remixes (real footage over 40-50% of the body, another caption look: Meta should count them as separate ads);
+   the run report's "How to launch" line goes into the reply and the result summary.
    Specs go to `pipeline/recipes/winners/<date>/daily-<date>` (Finish step 3): the next days' openers rotate from them.
    Then **Finish**.
 
