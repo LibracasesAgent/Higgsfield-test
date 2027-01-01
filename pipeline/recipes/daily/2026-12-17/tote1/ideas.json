@@ -1,0 +1,30 @@
+{
+ "product": "Tote Bag",
+ "theme": "evergreen",
+ "date": "2026-12-17",
+ "research": [
+  "Read the strategy packet and docs/references/statics/README.md: one AI still on GPT Image 2.6 high, bag and objects only, one idea from the references (giant word behind the bag on a plinth in hard window light), the offer once and big, one story line a stranger gets at a glance."
+ ],
+ "projects": [],
+ "statics": [
+  {
+   "id": "S01",
+   "layout": "ad",
+   "format": "bigword_editorial",
+   "story": "ways",
+   "feature": "WORK TO NIGHT",
+   "idea": "The tote on a pale stone plinth in hard window light with a giant WORK word behind it: the same bag carries the notebooks to the office and the makeup bag to the night out.",
+   "words": [
+    "WORK",
+    "Notebooks, headphones, makeup. One tote.",
+    "50% OFF"
+   ],
+   "headline": "Notebooks, headphones, makeup. One tote.",
+   "scene": {
+    "colour": "Black",
+    "prompt": "The black tote stands upright on a pale stone plinth against a warm plaster wall, hard window sunlight casting long soft shadow stripes, nothing else in the frame, the bag closed and large in the centre."
+   },
+   "ref_pin": "docs/references/statics R019 (typography_poster: giant word behind the bag)"
+  }
+ ]
+}

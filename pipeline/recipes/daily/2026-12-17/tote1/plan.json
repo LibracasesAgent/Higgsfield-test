@@ -1,0 +1,64 @@
+{
+ "prefix": "LC_261217_ToteBag_Evergreen_B082",
+ "rev": 1,
+ "batch_id": {
+  "id": "B082",
+  "n": 82,
+  "rev": 1
+ },
+ "created": "2026-12-17",
+ "request": "make 1 static for test, do it for tote bag",
+ "product": "Tote Bag",
+ "product_key": "tote bag",
+ "product_source": "/home/user/Higgsfield-test/pipeline/data/products/tote-bag.json",
+ "theme": "default",
+ "theme_name": "Evergreen",
+ "offer": "50% off",
+ "statics": [
+  "LC_261217_ToteBag_Evergreen_B082_S01_editorial"
+ ],
+ "videos": [],
+ "tts_lines": 0,
+ "tts_dupes": {},
+ "est_credits": 0.0,
+ "budget": 40.0,
+ "colour_images": {
+  "Black": "/tmp/run/tote1/site/libra_classy_tote_bag_colour_black.jpg",
+  "White": "/tmp/run/tote1/site/libra_classy_tote_bag_colour_white.jpg",
+  "Brown": "/tmp/run/tote1/site/libra_classy_tote_bag_colour_brown.jpg"
+ },
+ "packshots": [
+  "/tmp/run/tote1/site/libra_classy_tote_bag_colour_black.jpg",
+  "/tmp/run/tote1/site/libra_classy_tote_bag_colour_white.jpg",
+  "/tmp/run/tote1/site/libra_classy_tote_bag_colour_brown.jpg"
+ ],
+ "brief": null,
+ "ai": {
+  "stills": 1,
+  "clips": 0,
+  "est_credits": 2,
+  "budget": {
+   "cap": 100.0,
+   "tts_est": 0.0,
+   "reserve": 8.0
+  },
+  "scenes": [
+   "p00_s01_bigword_editorial"
+  ],
+  "next": "python3 pipeline/ai_gen.py show --out /tmp/run/tote1"
+ },
+ "winners_source": null,
+ "winners_note": null,
+ "winners_used": [],
+ "unmatched_winners": [],
+ "warnings": [
+  "ideas: 1 AI statics of 1 (1 designed ads, 0 studio scenes; about 1 credits plus retries)",
+  "ideas: the sheet's theme is 'evergreen', the request's ''",
+  "another batch of Tote Bag is being made right now (B081, not in Drive yet): its hooks and statics are not in the novelty log yet, so the two batches may share some; say so in the reply"
+ ],
+ "winner_reviews": false,
+ "seed": 1,
+ "hooks": 1,
+ "pipeline": "catalog",
+ "video_format": "classic"
+}

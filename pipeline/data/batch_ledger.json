@@ -7992,6 +7992,32 @@
      "flags": []
     }
    ]
+  },
+  {
+   "id": "B082",
+   "n": 82,
+   "rev": 1,
+   "date": "2026-12-17",
+   "product": "Tote Bag",
+   "theme": "Evergreen",
+   "pipeline": "catalog",
+   "request": "make 1 static for test, do it for tote bag",
+   "statics": 1,
+   "projects": 0,
+   "hooks": 4,
+   "seed": 1,
+   "status": "uploaded",
+   "folder": "B082 – 2026-12-17 – Tote Bag – 1 statics",
+   "link": "https://drive.google.com/drive/folders/17nzwtkvptG2sdTsKx85Dp7Hn-PoWS1fB",
+   "ads": [
+    {
+     "name": "LC_261217_ToteBag_Evergreen_B082_S01_editorial",
+     "kind": "static",
+     "fp": "s|ad|AS01.png|notebooks, headphones, makeup. one tote.",
+     "label": "Notebooks, headphones, makeup. One tote.",
+     "flags": []
+    }
+   ]
   }
  ],
  "next": 88
